@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { Table, Text, Badge, Group, ActionIcon } from "@mantine/core";
+import { Table, Text, Badge, Group, ActionIcon, Tooltip } from "@mantine/core";
 import { Eye, Edit } from "tabler-icons-react";
 
 export default function QuizTable({ filteredQuizzes }) {
@@ -12,13 +12,32 @@ export default function QuizTable({ filteredQuizzes }) {
       <Table.Td>
         <Text fw={500}>{quiz.name}</Text>
       </Table.Td>
-      <Table.Td>
+      {/* <Table.Td>
         <Badge color={quiz.score === "N/A" ? "gray" : "blue"} variant="light">
           {quiz.score}
         </Badge>
+      </Table.Td> */}
+      <Table.Td>
+        <Tooltip
+          label={quiz.groupName}
+          withArrow
+          position="top-start"
+          disabled={quiz.groupName.length <= 20}
+        >
+          <Text
+            size="sm"
+            style={{
+              maxWidth: 150,
+              overflow: "hidden",
+              textOverflow: "ellipsis",
+              whiteSpace: "nowrap",
+            }}
+          >
+            {quiz.groupName}
+          </Text>
+        </Tooltip>
       </Table.Td>
-      <Table.Td>{quiz.group}</Table.Td>
-      <Table.Td>{quiz.lastUpdate}</Table.Td>
+      <Table.Td>{new Date(quiz.updated_at).toLocaleString()}</Table.Td>
       <Table.Td>
         <Group gap="xs">
           <ActionIcon
@@ -50,7 +69,7 @@ export default function QuizTable({ filteredQuizzes }) {
       <Table.Thead>
         <Table.Tr>
           <Table.Th>Quiz Name</Table.Th>
-          <Table.Th>Your Score</Table.Th>
+          {/* <Table.Th>Your Score</Table.Th> */}
           <Table.Th>Group</Table.Th>
           <Table.Th>Last Updated</Table.Th>
           <Table.Th>Actions</Table.Th>

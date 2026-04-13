@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Container,
   Table,
@@ -15,56 +15,72 @@ import {
 } from "@mantine/core";
 import { Search, Edit, Eye, Filter } from "tabler-icons-react";
 import { useNavigate } from "react-router-dom";
-import QuizTable from "./QuizTable";
+import QuizTable from "../components/QuizTable";
+import { fetchQuizzes } from "../api";
 
 export default function QuizList() {
   // Mock user role - in real app, get from Auth context
-  const userRole = "admin"; // or "member"
+  const [quizzes, setQuizzes] = useState([]);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const initQuizzes = async () => {
+      try {
+        const fetchedQuizzes = await fetchQuizzes();
+        if (fetchedQuizzes) {
+          setQuizzes(fetchedQuizzes);
+        }
+      } catch (error) {
+        console.error("Error fetching quizzes:", error);
+      }
+    };
+    initQuizzes();
+  }, []);
 
   // Mock data
-  const [quizzes] = useState([
-    {
-      id: 1,
-      name: "General Knowledge",
-      score: "85%",
-      lastUpdate: "2023-10-01",
-      group: "Science",
-    },
-    {
-      id: 2,
-      name: "React Fundamentals",
-      score: "92%",
-      lastUpdate: "2023-10-05",
-      group: "IT",
-    },
-    {
-      id: 3,
-      name: "World History",
-      score: "70%",
-      lastUpdate: "2023-09-20",
-      group: "History",
-    },
-    {
-      id: 4,
-      name: "Advanced JS",
-      score: "N/A",
-      lastUpdate: "2023-10-10",
-      group: "IT",
-    },
-  ]);
+  // const [quizzes, setQuizzes] = useState([
+  //   {
+  //     id: 1,
+  //     name: "General Knowledge",
+  //     score: "85%",
+  //     lastUpdate: "2023-10-01",
+  //     group: "Science",
+  //   },
+  //   {
+  //     id: 2,
+  //     name: "React Fundamentals",
+  //     score: "92%",
+  //     lastUpdate: "2023-10-05",
+  //     group: "IT",
+  //   },
+  //   {
+  //     id: 3,
+  //     name: "World History",
+  //     score: "70%",
+  //     lastUpdate: "2023-09-20",
+  //     group: "History",
+  //   },
+  //   {
+  //     id: 4,
+  //     name: "Advanced JS",
+  //     score: "N/A",
+  //     lastUpdate: "2023-10-10",
+  //     group: "IT",
+  //   },
+  // ]);
 
   const [search, setSearch] = useState("");
   const [filterGroup, setFilterGroup] = useState("All");
 
-  const groups = ["All", ...new Set(quizzes.map((q) => q.group))];
+  // const groups = ["All", ...new Set(quizzes.map((q) => q.group))];
 
-  const filteredQuizzes = quizzes.filter((quiz) => {
-    const matchesSearch = quiz.name
-      .toLowerCase()
-      .includes(search.toLowerCase());
-    const matchesGroup = filterGroup === "All" || quiz.group === filterGroup;
-    return matchesSearch && matchesGroup;
-  });
+  // const filteredQuizzes = quizzes.filter((quiz) => {
+  //   const matchesSearch = quiz.name
+  //     .toLowerCase()
+  //     .includes(search.toLowerCase());
+  //   const matchesGroup = filterGroup === "All" || quiz.group === filterGroup;
+  //   return matchesSearch && matchesGroup;
+  // });
 
   // const rows = filteredQuizzes.map((quiz) => (
   //   <Table.Tr key={quiz.id}>
@@ -109,12 +125,9 @@ export default function QuizList() {
       <Stack spacing="md">
         <Group justify="space-between">
           <Title order={2}>Available Quizzes</Title>
-          <Badge size="lg" color={userRole === "admin" ? "red" : "green"}>
-            Role: {userRole.toUpperCase()}
-          </Badge>
         </Group>
 
-        <Paper withBorder p="md" radius="md">
+        {/* <Paper withBorder p="md" radius="md">
           <Group grow wrap="wrap">
             <TextInput
               placeholder="Search by name..."
@@ -130,11 +143,11 @@ export default function QuizList() {
               onChange={setFilterGroup}
             />
           </Group>
-        </Paper>
+        </Paper> */}
 
         <Paper withBorder radius="md">
           <ScrollArea>
-            <QuizTable filteredQuizzes={filteredQuizzes} />
+            <QuizTable filteredQuizzes={quizzes} />
             {/* <Table verticalSpacing="sm" highlightOnHover minWidth={600}>
               <Table.Thead>
                 <Table.Tr>

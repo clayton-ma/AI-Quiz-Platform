@@ -3,13 +3,13 @@ const { Schema } = mongoose;
 
 /**
  * @typedef {Object} Quiz
- * @property {string} title - The title of the quiz.
+ * @property {string} name - The name of the quiz.
  * @property {string} [description] - Optional details about the quiz.
  * @property
  */
 
 const QuizSchema = new Schema({
-  title: { type: String, required: true },
+  name: { type: String, required: true },
   description: String,
   status: {
     type: String,

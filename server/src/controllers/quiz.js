@@ -10,21 +10,41 @@ import asyncHandler from "express-async-handler";
  */
 export const getQuizzes = asyncHandler(async (req, res) => {
   const userId = req.user.user_id;
-  const { groupId } = req.query;
 
   let groupQuery = {
     $or: [{ members: userId }, { admins: userId }],
   };
 
-  if (groupId) {
-    groupQuery._id = groupId;
+  const groups = await Group.find(groupQuery).select(
+    "name quizzes admins members",
+  );
+
+  const quizMap = [];
+
+  for (const group of groups) {
+    const role = group.admins.some((id) => id.toString() === userId.toString())
+      ? "admin"
+      : "member";
+
+    const quizFilter = { _id: { $in: group.quizzes } };
+    if (role === "member") {
+      quizFilter.status = "published";
+    }
+    const quizzes = await Quiz.find(quizFilter).select(
+      "name updated_at status",
+    );
+
+    quizzes.forEach((quiz) => {
+      quizMap.push({
+        ...quiz.toObject(),
+        groupName: group.name,
+        groupId: group._id,
+        role: role,
+      });
+    });
   }
 
-  const groups = await Group.find(groupQuery).select("quizzes");
-  const quizIds = [...new Set(groups.flatMap((g) => g.quizzes))];
-
-  const quizzes = await Quiz.find({ _id: { $in: quizIds } });
-  res.json(quizzes);
+  res.json(quizMap);
 });
 
 /**
@@ -46,16 +66,25 @@ export const getQuiz = asyncHandler(async (req, res) => {
  * @access Authenticated (Teacher/Admin)
  */
 export const createQuiz = asyncHandler(async (req, res) => {
-  const { title, description, status, instant_result } = req.body;
+  const { name, description, status, instant_result, groupId } = req.body;
 
   const quiz = new Quiz({
-    title,
+    name,
     description,
     status,
     instant_result,
+    created_at: Date.now(),
+    updated_at: Date.now(),
   });
 
+  const group = await Group.findById(groupId);
+  if (!group) {
+    return res.status(404).json({ error: "Group not found" });
+  }
+
+  await group.assignQuiz(quiz._id);
   await quiz.save();
+
   res.status(201).json(quiz);
 });
 
@@ -65,14 +94,14 @@ export const createQuiz = asyncHandler(async (req, res) => {
  * @access Authenticated (Teacher/Admin)
  */
 export const updateQuiz = asyncHandler(async (req, res) => {
-  const { title, description, status, instant_result } = req.body;
+  const { name, description, status, instant_result } = req.body;
 
   const quiz = await Quiz.findById(req.params.id);
   if (!quiz) {
     return res.status(404).json({ error: "Quiz not found" });
   }
 
-  if (title !== undefined) quiz.title = title;
+  if (name !== undefined) quiz.name = name;
   if (description !== undefined) quiz.description = description;
   if (status !== undefined) quiz.status = status;
   if (instant_result !== undefined) quiz.instant_result = instant_result;

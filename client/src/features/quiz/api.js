@@ -1,34 +1,30 @@
-const API_BASE_URL = process.env.APIURL || "http://localhost:1989/api";
+import { API_BASE_URL, getAuthHeader } from "../../services/authHeader";
 
 export const fetchQuizzes = async () => {
-  const token = localStorage.getItem("jwt");
-  const response = await fetch(`${API_BASE_URL}/quizzes`, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
+  const response = await fetch(`${API_BASE_URL}/quiz`, {
+    headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to fetch quizzes");
+  if (!response.ok) {
+    error = await response.json();
+    throw new Error(error.error || "Failed to fetch quizzes");
+  }
   return await response.json();
 };
 
 export const fetchQuizById = async (quizId) => {
-  const token = localStorage.getItem("jwt");
-  const response = await fetch(`${API_BASE_URL}/quizzes/${quizId}`, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
+  const response = await fetch(`${API_BASE_URL}/quiz/${quizId}`, {
+    headers: getAuthHeader(),
   });
   if (!response.ok) throw new Error("Failed to fetch quiz");
   return await response.json();
 };
 
 export const createQuiz = async (quizData) => {
-  const token = localStorage.getItem("jwt");
-  const response = await fetch(`${API_BASE_URL}/quizzes`, {
+  const response = await fetch(`${API_BASE_URL}/quiz`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      Authorization: `Bearer ${token}`,
+      ...getAuthHeader(),
     },
     body: JSON.stringify(quizData),
   });
@@ -38,12 +34,11 @@ export const createQuiz = async (quizData) => {
 };
 
 export const updateQuiz = async (quizId, quizData) => {
-  const token = localStorage.getItem("jwt");
-  const response = await fetch(`${API_BASE_URL}/quizzes/${quizId}`, {
+  const response = await fetch(`${API_BASE_URL}/quiz/${quizId}`, {
     method: "PUT",
     headers: {
       "Content-Type": "application/json",
-      Authorization: `Bearer ${token}`,
+      ...getAuthHeader(),
     },
     body: JSON.stringify(quizData),
   });
@@ -53,12 +48,9 @@ export const updateQuiz = async (quizId, quizData) => {
 };
 
 export const deleteQuiz = async (quizId) => {
-  const token = localStorage.getItem("jwt");
-  const response = await fetch(`${API_BASE_URL}/quizzes/${quizId}`, {
+  const response = await fetch(`${API_BASE_URL}/quiz/${quizId}`, {
     method: "DELETE",
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
+    headers: getAuthHeader(),
   });
   if (!response.ok) throw new Error("Failed to delete quiz");
 };
