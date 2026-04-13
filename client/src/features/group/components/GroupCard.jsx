@@ -14,7 +14,7 @@ import { useNavigate } from "react-router-dom";
 export default function GroupCards({ group }) {
   const { user } = useAuth();
   const navigate = useNavigate();
-  const isAdmin = group.admins.includes(user?._id);
+  const isAdmin = group.role === "admin";
 
   return (
     <Card withBorder shadow="sm" radius="md" p="lg">
@@ -30,7 +30,7 @@ export default function GroupCards({ group }) {
         <Group gap={5}>
           <IconUsers size={16} color="gray" />
           <Text size="xs" c="dimmed">
-            {group.members?.length || 0} members
+            {group.memberCount || 0} members
           </Text>
         </Group>
       </Group>

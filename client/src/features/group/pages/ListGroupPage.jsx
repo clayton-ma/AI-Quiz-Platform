@@ -34,8 +34,8 @@ export default function ListGroup() {
 
   // Sort groups: Admins first, then Members
   const sortedGroups = [...groups].sort((a, b) => {
-    const aIsAdmin = a.admins.includes(user?._id);
-    const bIsAdmin = b.admins.includes(user?._id);
+    const aIsAdmin = a.role === "admin";
+    const bIsAdmin = b.role === "admin";
     if (aIsAdmin && !bIsAdmin) return -1;
     if (!aIsAdmin && bIsAdmin) return 1;
     return 0;

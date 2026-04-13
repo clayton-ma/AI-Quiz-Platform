@@ -15,6 +15,7 @@ export default function QuizTable({ filteredQuizzes }) {
           {/* Table Headers: Define the structure of the quiz list */}
           <Table.Th>Quiz Name</Table.Th>
           {/* <Table.Th>Your Score</Table.Th> */}
+          <Table.Th>Status</Table.Th>
           <Table.Th>Group</Table.Th>
           <Table.Th>Last Updated</Table.Th>
           <Table.Th>Actions</Table.Th>

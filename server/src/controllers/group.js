@@ -155,17 +155,36 @@ export const deleteGroup = asyncHandler(async (req, res) => {
 });
 
 /**
- * @desc List all groups user is involved in
+ * @desc List all groups where the user is either a member or an admin
+ * @route GET /api/group
  * @access Authenticated
+ * @returns {Promise<void>} JSON array of group objects with user-specific roles
  */
 export const listGroups = asyncHandler(async (req, res) => {
   const userId = req.user.user_id;
 
+  // Find groups where user exists in either the members or admins array
   const groups = await Group.find({
     $or: [{ members: userId }, { admins: userId }],
   }).select("name admins members");
 
-  res.json(groups);
+  // Transform the database documents into a simplified list for the UI
+  const groupList = groups.map((group) => {
+    // Determine the user's highest level of access in this specific group
+    const isAdmin = group.admins.some(
+      (id) => id.toString() === userId.toString(),
+    );
+
+    return {
+      _id: group._id,
+      name: group.name,
+      role: isAdmin ? "admin" : "member",
+      // Total count of all participants for display purposes
+      memberCount: group.members.length,
+    };
+  });
+
+  res.json(groupList);
 });
 
 /**

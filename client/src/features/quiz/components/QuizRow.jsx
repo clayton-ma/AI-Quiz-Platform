@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
-import { Table, Text, Group, ActionIcon, Tooltip } from "@mantine/core";
-import { Edit, Eye } from "tabler-icons-react";
+import { Table, Text, Group, ActionIcon, Tooltip, Badge } from "@mantine/core";
+import { Edit, Eye, CircleCheck, Clock, AlertCircle } from "tabler-icons-react";
 
 /**
  * QuizRow component renders a single row within the QuizTable.
@@ -16,11 +16,35 @@ import { Edit, Eye } from "tabler-icons-react";
 export default function QuizRow(quiz) {
   const navigate = useNavigate();
 
+  // Configuration for status badges to ensure visual consistency across the UI
+  const statusConfig = {
+    published: { color: "green", icon: <CircleCheck size={14} /> },
+    draft: { color: "gray", icon: <Clock size={14} /> },
+    archived: { color: "red", icon: <AlertCircle size={14} /> },
+  };
+  // Fallback to blue if status is undefined or doesn't match known keys
+  const config = statusConfig[quiz.status?.toLowerCase()] || {
+    color: "blue",
+    icon: null,
+  };
+
   return (
     <Table.Tr key={quiz._id}>
       {/* Quiz Title */}
       <Table.Td>
         <Text fw={500}>{quiz.name}</Text>
+      </Table.Td>
+
+      {/* Quiz Status Badge */}
+      <Table.Td>
+        <Badge
+          color={config.color}
+          variant="light"
+          leftSection={config.icon}
+          style={{ textTransform: "capitalize" }}
+        >
+          {quiz.status || "Unknown"}
+        </Badge>
       </Table.Td>
 
       {/* Group Name with Tooltip for long names */}

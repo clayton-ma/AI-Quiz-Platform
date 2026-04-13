@@ -27,8 +27,8 @@ export default function MainRoutes() {
             <Route path="profile" element={<Profile />} />
             <Route path="quiz">
               <Route path="" element={<ListQuiz />} />
-              <Route path="edit-quiz" element={<EditQuiz />} />
-              <Route path="view-quiz" element={<ViewQuiz />} />
+              <Route path="edit-quiz/:quizId" element={<EditQuiz />} />
+              <Route path="view-quiz/:quizId" element={<ViewQuiz />} />
             </Route>
             <Route path="group">
               <Route path="" element={<ListGroup />} />

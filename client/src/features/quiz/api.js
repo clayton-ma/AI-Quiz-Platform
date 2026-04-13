@@ -20,16 +20,23 @@ export const fetchQuizById = async (quizId) => {
 };
 
 export const createQuiz = async (quizData) => {
+  if (!quizData.name || !quizData.groupId) {
+    throw new Error("Quiz name and Group ID are required");
+  }
+
   const response = await fetch(`${API_BASE_URL}/quiz`, {
     method: "POST",
     headers: {
-      "Content-Type": "application/json",
       ...getAuthHeader(),
+      "Content-Type": "application/json",
     },
     body: JSON.stringify(quizData),
   });
 
-  if (!response.ok) throw new Error("Failed to create quiz");
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.error || "Failed to create quiz");
+  }
   return await response.json();
 };
 

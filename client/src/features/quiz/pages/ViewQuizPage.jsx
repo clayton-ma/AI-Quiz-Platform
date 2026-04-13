@@ -12,8 +12,10 @@ import {
   Pagination,
 } from "@mantine/core";
 import { Check, RotateClockwise } from "tabler-icons-react";
+import { useParams } from "react-router";
 
 export default function ViewQuiz() {
+  const quizId = useParams(quizId);
   // Mock data - in a real app, this would be fetched via API based on an ID
   const quizData = {
     title: "General Knowledge Quiz",
