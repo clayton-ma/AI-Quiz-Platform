@@ -22,6 +22,7 @@ import {
 } from "@/utils/validationFunction";
 import { registerUser } from "../api";
 import showNotification from "../../../components/ui/showNotification";
+import classes from "./RegisterPage.module.css";
 
 /**
  * Register component provides a form for new users to create an account.

@@ -82,22 +82,47 @@ export const updateGroup = asyncHandler(async (req, res) => {
   const notFoundEmails = [];
 
   if (admins && Array.isArray(admins)) {
+    const User = Group.db.model("User");
+    const currentAdmins = await User.find({ _id: { $in: group.admins } });
+    const currentAdminEmails = currentAdmins.map((u) => u.email);
+
+    // Add new admins
     for (const email of admins) {
-      try {
-        await group.addAdminByEmail(email);
-      } catch (e) {
-        notFoundEmails.push(email);
+      if (!currentAdminEmails.includes(email)) {
+        try {
+          await group.addAdminByEmail(email);
+        } catch (e) {
+          notFoundEmails.push(email);
+        }
+      }
+    }
+    // Remove admins not in the new list (preventing last admin removal)
+    for (const email of currentAdminEmails) {
+      if (!admins.includes(email) && group.admins.length > 1) {
+        await group.removeAdminByEmail(email);
       }
     }
   }
 
   if (members && Array.isArray(members)) {
+    const User = Group.db.model("User");
+    const currentMembers = await User.find({ _id: { $in: group.members } });
+    const currentMemberEmails = currentMembers.map((u) => u.email);
+
+    // Add new members
     for (const email of members) {
-      try {
-        console.log(email);
-        await group.addMemberByEmail(email);
-      } catch (e) {
-        notFoundEmails.push(email);
+      if (!currentMemberEmails.includes(email)) {
+        try {
+          await group.addMemberByEmail(email);
+        } catch (e) {
+          notFoundEmails.push(email);
+        }
+      }
+    }
+    // Remove members not in the new list
+    for (const email of currentMemberEmails) {
+      if (!members.includes(email)) {
+        await group.removeMemberByEmail(email);
       }
     }
   }
