@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import {
   TextInput,
   Button,
@@ -23,7 +23,7 @@ import {
   IconShieldCheck,
 } from "@tabler/icons-react";
 import { useForm } from "@mantine/form";
-import { fetchGroupById } from "../api";
+import { fetchGroupById, updateGroup } from "../api";
 import { useParams } from "react-router";
 import GroupUserCard from "../components/GroupUserCard";
 import { isValidEmail } from "../../../utils/validationFunction";
@@ -31,6 +31,7 @@ import showNotification from "../../../components/ui/showNotification";
 
 export default function EditGroup() {
   const { groupId } = useParams();
+  const [loading, setLoading] = useState(true);
 
   const form = useForm({
     initialValues: {
@@ -66,6 +67,7 @@ export default function EditGroup() {
       }
     };
     initGroupDetails();
+    setLoading(false);
   }, []);
 
   const handleAddMember = () => {
@@ -125,8 +127,31 @@ export default function EditGroup() {
     }
   };
 
-  const handleSave = (values) => {
-    console.log("Saving Group Details:", values);
+  const handleSave = async (values) => {
+    setLoading(true);
+    try {
+      const payload = {
+        name: values.name,
+        admins: values.admins.map((a) => a.email),
+        members: values.members.map((m) => m.email),
+      };
+      await updateGroup(groupId, payload);
+      showNotification({
+        id: "group-updated",
+        title: "Group Updated",
+        message: "The group has been updated successfully.",
+        type: "success",
+      });
+      setLoading(false);
+    } catch (error) {
+      showNotification({
+        id: "group-update-failed",
+        title: "Group Update Failed",
+        message: `An error occurred while updating the group. ${error}`,
+        type: "error",
+      });
+      setLoading(false);
+    }
   };
 
   return (
@@ -135,7 +160,12 @@ export default function EditGroup() {
         <Stack gap="xl">
           <Group justify="space-between">
             <Title order={2}>Edit Group Settings</Title>
-            <Button leftSection={<IconDeviceFloppy size={18} />} type="submit">
+            <Button
+              leftSection={<IconDeviceFloppy size={18} />}
+              type="submit"
+              loading={loading}
+              disabled={loading}
+            >
               Save Changes
             </Button>
           </Group>

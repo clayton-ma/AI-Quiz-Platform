@@ -24,11 +24,35 @@ GroupSchema.methods.addMember = async function (userId) {
   return this;
 };
 
+GroupSchema.methods.addMemberByEmail = async function (email) {
+  const User = mongoose.model("User");
+  const user = await User.findOne({ email });
+  if (!user) throw new Error("User not found");
+
+  if (!this.members.includes(user._id)) {
+    this.members.push(user._id);
+    await this.save();
+  }
+  return this;
+};
+
 GroupSchema.methods.removeMember = async function (userId) {
   this.members = this.members.filter(
     (id) => id.toString() !== userId.toString(),
   );
 
+  await this.save();
+  return this;
+};
+
+GroupSchema.methods.removeMemberByEmail = async function (email) {
+  const User = mongoose.model("User");
+  const user = await User.findOne({ email });
+  if (!user) throw new Error("User not found");
+
+  this.members = this.members.filter(
+    (id) => id.toString() !== user._id.toString(),
+  );
   await this.save();
   return this;
 };
@@ -41,9 +65,33 @@ GroupSchema.methods.addAdmin = async function (userId) {
   return this;
 };
 
+GroupSchema.methods.addAdminByEmail = async function (email) {
+  const User = mongoose.model("User");
+  const user = await User.findOne({ email });
+  if (!user) throw new Error("User not found");
+
+  if (!this.admins.includes(user._id)) {
+    this.admins.push(user._id);
+    await this.save();
+  }
+  return this;
+};
+
 GroupSchema.methods.removeAdmin = async function (userId) {
   this.admins = this.admins.filter((id) => id.toString() !== userId.toString());
 
+  await this.save();
+  return this;
+};
+
+GroupSchema.methods.removeAdminByEmail = async function (email) {
+  const User = mongoose.model("User");
+  const user = await User.findOne({ email });
+  if (!user) throw new Error("User not found");
+
+  this.admins = this.admins.filter(
+    (id) => id.toString() !== user._id.toString(),
+  );
   await this.save();
   return this;
 };

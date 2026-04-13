@@ -7,7 +7,7 @@ const toArray = (val) => (Array.isArray(val) ? val : []);
 /**
  * @desc Get Group Details
  * @route GET /api/group/:groupId
- * @access Admin | Member
+ * @access admin | Member
  * @param {Object} req - Express request object
  * @param {Object} res - Express response object
  */
@@ -19,7 +19,7 @@ export const getGroup = asyncHandler(async (req, res) => {
 
   let group;
 
-  // Admins can see both admin and member lists
+  // admins can see both admin and member lists
   if (req.group.groupRight === "admin") {
     group = await Group.findById(req.params.groupId)
       .populate("admins", "firstname lastname email -_id")
@@ -65,34 +65,63 @@ export const createGroup = asyncHandler(async (req, res) => {
 
 /**
  * @desc Update group metadata/arrays
- * @access Admin
+ * @access admin
  */
 export const updateGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "Admin") {
+  if (req.group.groupRight !== "admin") {
     return res.status(403).json({ error: "Admin rights required" });
   }
 
-  const { name, adminIds, memberIds, quizIds } = req.body;
+  const { name, admins, members } = req.body;
   const group = await Group.findById(req.params.groupId);
 
   if (!group) return res.status(404).json({ error: "Group not found" });
 
   if (name) group.name = name;
-  if (adminIds) group.admins = toArray(adminIds);
-  if (memberIds) group.members = toArray(memberIds);
-  if (quizIds) group.quizzes = toArray(quizIds);
+
+  const notFoundEmails = [];
+
+  if (admins && Array.isArray(admins)) {
+    for (const email of admins) {
+      try {
+        await group.addAdminByEmail(email);
+      } catch (e) {
+        notFoundEmails.push(email);
+      }
+    }
+  }
+
+  if (members && Array.isArray(members)) {
+    for (const email of members) {
+      try {
+        console.log(email);
+        await group.addMemberByEmail(email);
+      } catch (e) {
+        notFoundEmails.push(email);
+      }
+    }
+  }
 
   await group.save();
+
+  if (notFoundEmails.length > 0) {
+    return res.json({
+      message: "Group updated with some errors",
+      error: `Users not found for emails: ${notFoundEmails.join(", ")}`,
+      group,
+    });
+  }
+
   res.json({ message: "Group updated successfully", group });
 });
 
 /**
  * @desc Delete a group
- * @access Admin
+ * @access admin
  */
 export const deleteGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "Admin") {
-    return res.status(403).json({ error: "Admin rights required" });
+  if (req.group.groupRight !== "admin") {
+    return res.status(403).json({ error: "admin rights required" });
   }
 
   const group = await Group.findByIdAndDelete(req.params.groupId);
@@ -117,11 +146,11 @@ export const listGroups = asyncHandler(async (req, res) => {
 
 /**
  * @desc Add a specific member
- * @access Admin
+ * @access admin
  */
 export const addMemberToGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "Admin") {
-    return res.status(403).json({ error: "Admin rights required" });
+  if (req.group.groupRight !== "admin") {
+    return res.status(403).json({ error: "admin rights required" });
   }
 
   const { userId } = req.body;
@@ -138,10 +167,10 @@ export const addMemberToGroup = asyncHandler(async (req, res) => {
 
 /**
  * @desc Remove a specific member
- * @access Admin
+ * @access admin
  */
 export const removeMemberFromGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "Admin") {
+  if (req.group.groupRight !== "admin") {
     return res.status(403).json({ error: "Admin rights required" });
   }
 
@@ -156,11 +185,11 @@ export const removeMemberFromGroup = asyncHandler(async (req, res) => {
 });
 
 /**
- * @desc Promote a user to Admin
- * @access Admin
+ * @desc Promote a user to admin
+ * @access admin
  */
 export const addAdminToGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "Admin") {
+  if (req.group.groupRight !== "admin") {
     return res.status(403).json({ error: "Admin rights required" });
   }
 
@@ -177,11 +206,11 @@ export const addAdminToGroup = asyncHandler(async (req, res) => {
 });
 
 /**
- * @desc Demote/Remove an Admin
- * @access Admin
+ * @desc Demote/Remove an admin
+ * @access admin
  */
 export const removeAdminFromGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "Admin") {
+  if (req.group.groupRight !== "admin") {
     return res.status(403).json({ error: "Admin rights required" });
   }
 
