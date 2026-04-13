@@ -17,14 +17,17 @@ import { Search, Edit, Eye, Filter } from "tabler-icons-react";
 import { useNavigate } from "react-router-dom";
 import QuizTable from "../components/QuizTable";
 import { fetchQuizzes } from "../api";
+import LoadingState from "../../../components/ui/LoadingState";
 
 export default function QuizList() {
   // Mock user role - in real app, get from Auth context
   const [quizzes, setQuizzes] = useState([]);
+  const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
 
   useEffect(() => {
     const initQuizzes = async () => {
+      setLoading(true);
       try {
         const fetchedQuizzes = await fetchQuizzes();
         if (fetchedQuizzes) {
@@ -32,6 +35,8 @@ export default function QuizList() {
         }
       } catch (error) {
         console.error("Error fetching quizzes:", error);
+      } finally {
+        setLoading(false);
       }
     };
     initQuizzes();
@@ -72,7 +77,7 @@ export default function QuizList() {
   const [search, setSearch] = useState("");
   const [filterGroup, setFilterGroup] = useState("All");
 
-  // const groups = ["All", ...new Set(quizzes.map((q) => q.group))];
+  const groups = ["All", ...new Set(quizzes.map((q) => q.group))];
 
   // const filteredQuizzes = quizzes.filter((quiz) => {
   //   const matchesSearch = quiz.name
@@ -82,44 +87,6 @@ export default function QuizList() {
   //   return matchesSearch && matchesGroup;
   // });
 
-  // const rows = filteredQuizzes.map((quiz) => (
-  //   <Table.Tr key={quiz.id}>
-  //     <Table.Td>
-  //       <Text fw={500}>{quiz.name}</Text>
-  //     </Table.Td>
-  //     <Table.Td>
-  //       <Badge color={quiz.score === "N/A" ? "gray" : "blue"} variant="light">
-  //         {quiz.score}
-  //       </Badge>
-  //     </Table.Td>
-  //     <Table.Td>{quiz.group}</Table.Td>
-  //     <Table.Td>{quiz.lastUpdate}</Table.Td>
-  //     <Table.Td>
-  //       <Group gap="xs">
-  //         <ActionIcon
-  //           variant="subtle"
-  //           color="blue"
-  //           onClick={() => navigate("/quiz/view-quiz")}
-  //           title="View Quiz"
-  //         >
-  //           <Eye size={18} />
-  //         </ActionIcon>
-
-  //         {userRole === "admin" && (
-  //           <ActionIcon
-  //             variant="subtle"
-  //             color="orange"
-  //             onClick={() => navigate("/quiz/edit-quiz")}
-  //             title="Edit Quiz"
-  //           >
-  //             <Edit size={18} />
-  //           </ActionIcon>
-  //         )}
-  //       </Group>
-  //     </Table.Td>
-  //   </Table.Tr>
-  // ));
-
   return (
     <Container size="lg" py="xl">
       <Stack spacing="md">
@@ -127,7 +94,7 @@ export default function QuizList() {
           <Title order={2}>Available Quizzes</Title>
         </Group>
 
-        {/* <Paper withBorder p="md" radius="md">
+        <Paper withBorder p="md" radius="md">
           <Group grow wrap="wrap">
             <TextInput
               placeholder="Search by name..."
@@ -143,35 +110,15 @@ export default function QuizList() {
               onChange={setFilterGroup}
             />
           </Group>
-        </Paper> */}
+        </Paper>
 
         <Paper withBorder radius="md">
           <ScrollArea>
-            <QuizTable filteredQuizzes={quizzes} />
-            {/* <Table verticalSpacing="sm" highlightOnHover minWidth={600}>
-              <Table.Thead>
-                <Table.Tr>
-                  <Table.Th>Quiz Name</Table.Th>
-                  <Table.Th>Your Score</Table.Th>
-                  <Table.Th>Group</Table.Th>
-                  <Table.Th>Last Updated</Table.Th>
-                  <Table.Th>Actions</Table.Th>
-                </Table.Tr>
-              </Table.Thead>
-              <Table.Tbody>
-                {rows.length > 0 ? (
-                  rows
-                ) : (
-                  <Table.Tr style={{ textAlign: "center" }}>
-                    <Table.Td colSpan={5}>
-                      <Text ta="center" c="dimmed" py="xl">
-                        No quizzes found matching your criteria.
-                      </Text>
-                    </Table.Td>
-                  </Table.Tr>
-                )}
-              </Table.Tbody>
-            </Table> */}
+            {loading ? (
+              <LoadingState py="xl" size="lg" />
+            ) : (
+              <QuizTable filteredQuizzes={quizzes} />
+            )}
           </ScrollArea>
         </Paper>
       </Stack>

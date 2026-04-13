@@ -1,7 +1,7 @@
 import { Navigate, Outlet, useLocation } from "react-router-dom";
 import showNotification from "../components/ui/showNotification";
 import { useAuth } from "./providers/AuthContext";
-import { Loader, Center } from "@mantine/core";
+import LoadingState from "../components/ui/LoadingState";
 
 /**
  * ProtectedRoute component restricts access to authenticated users only.
@@ -18,11 +18,7 @@ export default function ProtectedRoute() {
 
   // Prevent flickering or premature redirects while the initial auth check is in progress
   if (loading) {
-    return (
-      <Center h="100vh">
-        <Loader />
-      </Center>
-    );
+    return <LoadingState />;
   }
 
   const isLoggedIn = user !== null;
