@@ -23,7 +23,6 @@ export default function QuizList() {
   // Mock user role - in real app, get from Auth context
   const [quizzes, setQuizzes] = useState([]);
   const [loading, setLoading] = useState(true);
-  const navigate = useNavigate();
 
   useEffect(() => {
     const initQuizzes = async () => {
@@ -77,15 +76,16 @@ export default function QuizList() {
   const [search, setSearch] = useState("");
   const [filterGroup, setFilterGroup] = useState("All");
 
-  const groups = ["All", ...new Set(quizzes.map((q) => q.group))];
+  const groups = ["All", ...new Set(quizzes?.map((q) => q.groupName))];
 
-  // const filteredQuizzes = quizzes.filter((quiz) => {
-  //   const matchesSearch = quiz.name
-  //     .toLowerCase()
-  //     .includes(search.toLowerCase());
-  //   const matchesGroup = filterGroup === "All" || quiz.group === filterGroup;
-  //   return matchesSearch && matchesGroup;
-  // });
+  const filteredQuizzes = quizzes.filter((quiz) => {
+    const matchesSearch = quiz.name
+      .toLowerCase()
+      .includes(search.toLowerCase());
+    const matchesGroup =
+      filterGroup === "All" || quiz.groupName === filterGroup;
+    return matchesSearch && matchesGroup;
+  });
 
   return (
     <Container size="lg" py="xl">
@@ -117,7 +117,7 @@ export default function QuizList() {
             {loading ? (
               <LoadingState py="xl" size="lg" />
             ) : (
-              <QuizTable filteredQuizzes={quizzes} />
+              <QuizTable filteredQuizzes={filteredQuizzes} />
             )}
           </ScrollArea>
         </Paper>
