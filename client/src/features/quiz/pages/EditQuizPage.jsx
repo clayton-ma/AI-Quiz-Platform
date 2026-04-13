@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   TextInput,
   Textarea,
@@ -11,18 +11,65 @@ import {
   Divider,
   Paper,
   Container,
+  Radio,
 } from "@mantine/core";
-import { Trash, Plus, DeviceFloppy } from "tabler-icons-react";
+import { IconTrash, IconPlus, IconDeviceFloppy } from "@tabler/icons-react";
+import { useParams, useNavigate } from "react-router-dom";
+import { fetchQuizById, updateQuiz } from "../api";
+import showNotification from "../../../components/ui/showNotification";
+import LoadingState from "../../../components/ui/LoadingState";
 
 export default function EditQuiz() {
+  const { quizId } = useParams();
+  const navigate = useNavigate();
+  const [loading, setLoading] = useState(true);
   const [quizDetails, setQuizDetails] = useState({
     title: "",
     description: "",
   });
-  const [questions, setQuestions] = useState([{ id: 1, text: "", answer: "" }]);
+  const [questions, setQuestions] = useState([]);
+
+  useEffect(() => {
+    const getQuizData = async () => {
+      try {
+        const data = await fetchQuizById(quizId);
+        setQuizDetails({
+          title: data.name || "",
+          description: data.description || "",
+        });
+        setQuestions(
+          data.questions || [
+            {
+              id: Date.now(),
+              text: "",
+              options: ["", "", "", ""],
+              answer: "",
+            },
+          ],
+        );
+      } catch (error) {
+        showNotification({
+          title: "Error",
+          message: "Failed to fetch quiz data",
+          type: "error",
+        });
+      } finally {
+        setLoading(false);
+      }
+    };
+    getQuizData();
+  }, [quizId]);
 
   const addQuestion = () => {
-    setQuestions([...questions, { id: Date.now(), text: "", answer: "" }]);
+    setQuestions([
+      ...questions,
+      {
+        id: Date.now(),
+        text: "",
+        options: ["", "", "", ""],
+        answer: "",
+      },
+    ]);
   };
 
   const removeQuestion = (id) => {
@@ -35,24 +82,60 @@ export default function EditQuiz() {
     );
   };
 
-  const handleSave = () => {
-    console.log("Saving Quiz:", { ...quizDetails, questions });
-    // Add API call logic here
+  const updateOption = (questionId, optionIndex, value) => {
+    setQuestions(
+      questions.map((q) => {
+        if (q.id !== questionId) return q;
+        const newOptions = [...q.options];
+        newOptions[optionIndex] = value;
+        return { ...q, options: newOptions };
+      }),
+    );
   };
+
+  const handleSave = async () => {
+    setLoading(true);
+    try {
+      const payload = {
+        name: quizDetails.title,
+        description: quizDetails.description,
+        questions: questions,
+      };
+      await updateQuiz(quizId, payload);
+      showNotification({
+        title: "Success",
+        message: "Quiz updated successfully",
+        type: "success",
+      });
+    } catch (error) {
+      showNotification({
+        title: "Update Failed",
+        message: error.message || "An error occurred",
+        type: "error",
+      });
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  if (loading) return <LoadingState />;
 
   return (
     <Container size="md" py="xl">
-      <Stack spacing="xl">
-        <Group position="apart">
+      <Stack gap="xl">
+        <Group justify="space-between">
           <Title order={2}>Edit Quiz</Title>
-          <Button leftSection={<DeviceFloppy size={18} />} onClick={handleSave}>
-            Save Quiz
+          <Button
+            leftSection={<IconDeviceFloppy size={18} />}
+            onClick={handleSave}
+            loading={loading}
+          >
+            Save Changes
           </Button>
         </Group>
 
-        {/* Quiz Details Section */}
         <Paper withBorder p="md" radius="md">
-          <Stack spacing="sm">
+          <Stack gap="sm">
             <Title order={4}>Quiz Details</Title>
             <TextInput
               label="Quiz Title"
@@ -78,10 +161,10 @@ export default function EditQuiz() {
         <Divider label="Questions" labelPosition="center" />
 
         {/* Questions List */}
-        <Stack spacing="md">
+        <Stack gap="md">
           {questions.map((question, index) => (
             <Card key={question.id} withBorder shadow="sm">
-              <Group position="apart" mb="xs">
+              <Group justify="space-between" mb="xs">
                 <Title order={5}>Question {index + 1}</Title>
                 <ActionIcon
                   color="red"
@@ -89,11 +172,11 @@ export default function EditQuiz() {
                   onClick={() => removeQuestion(question.id)}
                   disabled={questions.length === 1}
                 >
-                  <Trash size={16} />
+                  <IconTrash size={16} />
                 </ActionIcon>
               </Group>
 
-              <Stack spacing="sm">
+              <Stack gap="sm">
                 <TextInput
                   placeholder="Enter the question text"
                   label="Question"
@@ -102,14 +185,29 @@ export default function EditQuiz() {
                     updateQuestion(question.id, "text", e.target.value)
                   }
                 />
-                <TextInput
-                  placeholder="Enter the correct answer"
-                  label="Correct Answer"
+
+                <Radio.Group
+                  label="Options (Select the correct one)"
                   value={question.answer}
-                  onChange={(e) =>
-                    updateQuestion(question.id, "answer", e.target.value)
-                  }
-                />
+                  onChange={(val) => updateQuestion(question.id, "answer", val)}
+                  required
+                >
+                  <Stack gap="xs" mt="xs">
+                    {question.options.map((option, optIndex) => (
+                      <Group key={optIndex} gap="sm">
+                        <Radio value={option} disabled={!option} />
+                        <TextInput
+                          placeholder={`Option ${optIndex + 1}`}
+                          value={option}
+                          onChange={(e) =>
+                            updateOption(question.id, optIndex, e.target.value)
+                          }
+                          style={{ flex: 1 }}
+                        />
+                      </Group>
+                    ))}
+                  </Stack>
+                </Radio.Group>
               </Stack>
             </Card>
           ))}
@@ -117,7 +215,7 @@ export default function EditQuiz() {
 
         <Button
           variant="outline"
-          leftSection={<Plus size={18} />}
+          leftSection={<IconPlus size={18} />}
           onClick={addQuestion}
           fullWidth
         >

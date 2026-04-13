@@ -19,14 +19,8 @@ const QuizSchema = new Schema({
   created_at: { type: Date, default: Date.now },
   updated_at: { type: Date, default: Date.now },
   instant_result: { type: Boolean, default: false },
+  questions: [{ type: Schema.Types.ObjectId, ref: "Question" }],
   length: { type: Number, default: 0 },
-});
-
-// Virtual for 1:N relationship with Questions
-QuizSchema.virtual("questions", {
-  ref: "Question",
-  localField: "_id",
-  foreignField: "quiz_id",
 });
 
 const Quiz = mongoose.model("Quiz", QuizSchema);
