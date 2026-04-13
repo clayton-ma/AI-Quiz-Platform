@@ -198,7 +198,7 @@ export default function EditGroup() {
                 leftSection={<IconUserPlus size={18} />}
                 onClick={handleAddMember}
               >
-                Invite
+                Add
               </Button>
             </Group>
           </Paper>

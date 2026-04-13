@@ -76,6 +76,7 @@ export const updateGroup = async (groupId, groupData) => {
     const data = await response.json();
     throw new Error(data.error || "Failed to update group");
   }
+
   return await response.json();
 };
 

@@ -102,15 +102,14 @@ export const updateGroup = asyncHandler(async (req, res) => {
     }
   }
 
-  await group.save();
-
   if (notFoundEmails.length > 0) {
-    return res.status(207).json({
+    return res.status(400).json({
       message: "Group updated with some errors",
       error: `Users not found for emails: ${notFoundEmails.join(", ")}`,
-      group,
     });
   }
+
+  await group.save();
 
   res.status(200).json({ message: "Group updated successfully", group });
 });
