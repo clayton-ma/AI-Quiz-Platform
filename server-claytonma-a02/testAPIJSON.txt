@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "name": "IFN666-Assignment2",
+  "folders": [
+    {
+      "name": "Authentication",
+      "requests": [
+        {
+          "name": "Register User",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/auth/register",
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"username\": \"testuser\",\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\"\n}"
+          }
+        },
+        {
+          "name": "Login",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/auth/login",
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\"\n}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "User Management",
+      "requests": [
+        {
+          "name": "Get User Profile",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/user/<<userId>>",
+          "auth": {
+            "authType": "bearer",
+            "authActive": true,
+            "token": "<<jwtToken>>"
+          }
+        },
+        {
+          "name": "Update User",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/user/<<userId>>",
+          "auth": {
+            "authType": "bearer",
+            "authActive": true,
+            "token": "<<jwtToken>>"
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"username\": \"updatedName\"\n}"
+          }
+        },
+        {
+          "name": "Delete User",
+          "method": "DELETE",
+          "endpoint": "<<baseUrl>>/user/<<userId>>",
+          "auth": {
+            "authType": "bearer",
+            "authActive": true,
+            "token": "<<jwtToken>>"
+          }
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "headers": []
+}

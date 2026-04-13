@@ -1,0 +1,103 @@
+import Question from "../models/question.js";
+import Option from "../models/option.js";
+import asyncHandler from "express-async-handler";
+
+/**
+ * @desc Get all questions (Optional: filter by quiz)
+ * @route GET /api/question
+ * @access Authenticated
+ */
+export const getQuestions = asyncHandler(async (req, res) => {
+  const { quizId } = req.query;
+  const filter = quizId ? { quiz_id: quizId } : {};
+
+  const questions = await Question.find(filter).populate("options");
+  res.json(questions);
+});
+
+/**
+ * @desc Get a single question by ID
+ * @route GET /api/question/:id
+ * @access Authenticated
+ */
+export const getQuestion = asyncHandler(async (req, res) => {
+  const question = await Question.findById(req.params.id).populate("options");
+  if (!question) {
+    return res.status(404).json({ error: "Question not found" });
+  }
+  res.json(question);
+});
+
+/**
+ * @desc Create a new question
+ * @route POST /api/question
+ * @access Authenticated (Teacher/Admin)
+ */
+export const createQuestion = asyncHandler(async (req, res) => {
+  const { content, type, quiz_id, options } = req.body;
+
+  const question = new Question({
+    content,
+    type,
+    quiz_id,
+  });
+
+  // If options are provided in the initial creation
+  if (options && Array.isArray(options)) {
+    const createdOptions = await Option.insertMany(options);
+    question.options = createdOptions.map((opt) => opt._id);
+  }
+
+  await question.save();
+  res.status(201).json(question);
+});
+
+/**
+ * @desc Update an existing question
+ * @route PUT /api/question/:id
+ * @access Authenticated (Teacher/Admin)
+ */
+export const updateQuestion = asyncHandler(async (req, res) => {
+  const { content, type } = req.body;
+
+  const question = await Question.findById(req.params.id);
+  if (!question) {
+    return res.status(404).json({ error: "Question not found" });
+  }
+
+  if (content !== undefined) question.content = content;
+  if (type !== undefined) question.type = type;
+
+  await question.save();
+  res.json(question);
+});
+
+/**
+ * @desc Delete a question (and its options via middleware)
+ * @route DELETE /api/question/:id
+ * @access Authenticated (Teacher/Admin)
+ */
+export const deleteQuestion = asyncHandler(async (req, res) => {
+  const question = await Question.findById(req.params.id);
+  if (!question) {
+    return res.status(404).json({ error: "Question not found" });
+  }
+
+  await question.deleteOne(); // Triggers the pre('deleteOne') cleanup in model
+  res.status(204).send();
+});
+
+/**
+ * @desc Add a new option to a specific question
+ * @route POST /api/question/:id/options
+ * @access Authenticated (Teacher/Admin)
+ */
+export const addOptionToQuestion = asyncHandler(async (req, res) => {
+  const question = await Question.findById(req.params.id);
+  if (!question) {
+    return res.status(404).json({ error: "Question not found" });
+  }
+
+  await question.addOption(req.body);
+  res.status(201).json(question);
+});
