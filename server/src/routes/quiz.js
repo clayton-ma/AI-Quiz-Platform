@@ -9,7 +9,7 @@ const router = express.Router();
  * @description Routes for managing quizzes
  */
 
-router.route("/").get(controller.getQuizzes).post(controller.createQuiz);
+router.route("/").get(controller.listQuizzes).post(controller.createQuiz);
 
 router
   .route("/:id")
