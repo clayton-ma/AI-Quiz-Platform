@@ -32,7 +32,7 @@ export default function MainRoutes() {
             </Route>
             <Route path="group">
               <Route path="" element={<ListGroup />} />
-              <Route path="edit-group" element={<EditGroup />} />
+              <Route path="edit-group/:groupId" element={<EditGroup />} />
               <Route path="create-group" element={<CreateGroup />} />
             </Route>
           </Route>

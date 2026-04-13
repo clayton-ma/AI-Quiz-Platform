@@ -2,19 +2,15 @@ import { useEffect, useState } from "react";
 import {
   Container,
   Title,
-  Card,
-  Text,
   Group,
   Button,
-  Badge,
   Stack,
   SimpleGrid,
 } from "@mantine/core";
-import { IconUsers, IconSettings, IconShieldCheck } from "@tabler/icons-react";
 import { fetchGroups } from "../api";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "@/app/providers/AuthContext";
-import GroupCards from "../components/GroupCards";
+import GroupCards from "../components/GroupCard";
 
 export default function ListGroup() {
   const { user } = useAuth();

@@ -6,19 +6,37 @@ const toArray = (val) => (Array.isArray(val) ? val : []);
 
 /**
  * @desc Get Group Details
+ * @route GET /api/group/:groupId
  * @access Admin | Member
+ * @param {Object} req - Express request object
+ * @param {Object} res - Express response object
  */
 export const getGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight === "None") {
+  // Check if the user has at least member access (set by authoriseGroupAccess middleware)
+  if (req.group.groupRight !== "admin" && req.group.groupRight !== "member") {
     return res.status(403).json({ error: "Access Denied" });
   }
-  console.log(req.params.groupId);
-  const group = await Group.findById(req.params.groupId)
-    .populate("admins", "name email")
-    .populate("members", "name email");
-  // .populate("quizzes", "title");
 
+  let group;
+
+  // Admins can see both admin and member lists
+  if (req.group.groupRight === "admin") {
+    group = await Group.findById(req.params.groupId)
+      .populate("admins", "firstname lastname email -_id")
+      .populate("members", "firstname lastname email -_id");
+  }
+
+  // Members can only see the admin list (privacy: members cannot see other members)
+  if (req.group.groupRight === "member") {
+    group = await Group.findById(req.params.groupId).populate(
+      "admins",
+      "firstname lastname -_id",
+    );
+  }
+
+  // Final check to ensure the group exists in the database
   if (!group) return res.status(404).json({ error: "Group not found" });
+
   res.json(group);
 });
 

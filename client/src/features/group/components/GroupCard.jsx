@@ -44,7 +44,7 @@ export default function GroupCards({ group }) {
           <Button
             variant="light"
             leftSection={<IconSettings size={16} />}
-            onClick={() => navigate("/group/edit-group")}
+            onClick={() => navigate(`/group/edit-group/${group._id}`)}
           >
             Manage Group
           </Button>

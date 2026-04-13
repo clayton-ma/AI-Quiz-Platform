@@ -1,7 +1,6 @@
-import React, { useState } from "react";
+import React, { useEffect } from "react";
 import {
   TextInput,
-  Textarea,
   Button,
   Group,
   ActionIcon,
@@ -14,6 +13,7 @@ import {
   Badge,
   Avatar,
   Text,
+  ActionIcon as MantineActionIcon,
 } from "@mantine/core";
 import {
   IconTrash,
@@ -22,172 +22,195 @@ import {
   IconUserPlus,
   IconShieldCheck,
 } from "@tabler/icons-react";
+import { useForm } from "@mantine/form";
+import { fetchGroupById } from "../api";
+import { useParams } from "react-router";
+import GroupUserCard from "../components/GroupUserCard";
+import { isValidEmail } from "../../../utils/validationFunction";
+import showNotification from "../../../components/ui/showNotification";
 
 export default function EditGroup() {
-  const [groupDetails, setGroupDetails] = useState({
-    name: "Study Group Alpha",
-    description: "A group dedicated to mastering React and Mantine components.",
+  const { groupId } = useParams();
+
+  const form = useForm({
+    initialValues: {
+      name: "",
+      admins: [],
+      members: [],
+      newEmail: "",
+    },
+    validate: {
+      newEmail: (value) =>
+        value && !isValidEmail(value) ? "Invalid email" : null,
+    },
   });
 
-  const [admins, setAdmins] = useState(["admin@example.com"]);
-  const [members, setMembers] = useState([
-    "user1@example.com",
-    "user2@example.com",
-  ]);
-  const [newEmail, setNewEmail] = useState("");
+  useEffect(() => {
+    const initGroupDetails = async () => {
+      try {
+        const {
+          name: fetchedName,
+          members: fetchedMembers,
+          admins: fetchedAdmins,
+        } = await fetchGroupById(groupId);
+        console.log(fetchedAdmins);
+        if (fetchedName && fetchedMembers && fetchedAdmins) {
+          form.setValues({
+            name: fetchedName,
+            members: fetchedMembers,
+            admins: fetchedAdmins,
+          });
+        }
+      } catch (error) {
+        console.error(error);
+      }
+    };
+    initGroupDetails();
+  }, []);
 
   const handleAddMember = () => {
-    if (newEmail && !members.includes(newEmail) && !admins.includes(newEmail)) {
-      setMembers([...members, newEmail]);
-      setNewEmail("");
+    const email = form.values.newEmail;
+    form.validate();
+    const validation = form.validateField("newEmail");
+    if (validation.hasError) {
+      showNotification({
+        id: "invalid-email",
+        title: "Invalid Email",
+        message: "Please enter a valid email address.",
+        type: "error",
+      });
+      return;
+    } else if (
+      email &&
+      !form.values.members.some((m) => m.email === email) &&
+      !form.values.admins.some((a) => a.email === email)
+    ) {
+      form.insertListItem("members", { email });
+      form.setFieldValue("newEmail", "");
+    } else {
+      showNotification({
+        id: "duplicate-email",
+        title: "Email already exists",
+        message: "This user is already a member or admin of this group.",
+        type: "error",
+      });
     }
   };
 
   const promoteToAdmin = (email) => {
-    setMembers(members.filter((m) => m !== email));
-    setAdmins([...admins, email]);
+    const memberToPromote = form.values.members.find((m) => m.email === email);
+    if (!memberToPromote) return;
+
+    const newMembers = form.values.members.filter((m) => m.email !== email);
+    form.setFieldValue("members", newMembers);
+    form.insertListItem("admins", memberToPromote);
   };
 
   const removeUser = (email, isAdmin) => {
     if (isAdmin) {
-      setAdmins(admins.filter((a) => a !== email));
+      if (form.values.admins.length === 1) {
+        showNotification({
+          id: "last-admin",
+          title: "Last Admin",
+          message: "You must have at least one admin.",
+          type: "error",
+        });
+        return;
+      }
+      const newAdmins = form.values.admins.filter((a) => a.email !== email);
+      form.setFieldValue("admins", newAdmins);
     } else {
-      setMembers(members.filter((m) => m !== email));
+      const newMembers = form.values.members.filter((m) => m.email !== email);
+      form.setFieldValue("members", newMembers);
     }
   };
 
-  const handleSave = () => {
-    console.log("Saving Group Details:", { ...groupDetails, admins, members });
+  const handleSave = (values) => {
+    console.log("Saving Group Details:", values);
   };
 
   return (
     <Container size="md" py="xl">
-      <Stack gap="xl">
-        <Group justify="space-between">
-          <Title order={2}>Edit Group Settings</Title>
-          <Button
-            leftSection={<IconDeviceFloppy size={18} />}
-            onClick={handleSave}
-          >
-            Save Changes
-          </Button>
-        </Group>
-
-        {/* Group Info Section */}
-        <Paper withBorder p="md" radius="md">
-          <Stack gap="sm">
-            <Title order={4}>General Information</Title>
-            <TextInput
-              label="Group Name"
-              placeholder="Enter group name"
-              value={groupDetails.name}
-              onChange={(e) =>
-                setGroupDetails({ ...groupDetails, name: e.target.value })
-              }
-              required
-            />
-            <Textarea
-              label="Description"
-              placeholder="What is this group about?"
-              value={groupDetails.description}
-              onChange={(e) =>
-                setGroupDetails({
-                  ...groupDetails,
-                  description: e.target.value,
-                })
-              }
-              minRows={3}
-            />
-          </Stack>
-        </Paper>
-
-        <Divider label="Manage Members" labelPosition="center" />
-
-        {/* Add Member Input */}
-        <Paper withBorder p="md" radius="md">
-          <Group align="flex-end">
-            <TextInput
-              label="Add Member by Email"
-              placeholder="example@email.com"
-              style={{ flex: 1 }}
-              value={newEmail}
-              onChange={(e) => setNewEmail(e.target.value)}
-            />
-            <Button
-              leftSection={<IconUserPlus size={18} />}
-              onClick={handleAddMember}
-            >
-              Invite
+      <form onSubmit={form.onSubmit(handleSave)}>
+        <Stack gap="xl">
+          <Group justify="space-between">
+            <Title order={2}>Edit Group Settings</Title>
+            <Button leftSection={<IconDeviceFloppy size={18} />} type="submit">
+              Save Changes
             </Button>
           </Group>
-        </Paper>
 
-        {/* User Lists */}
-        <Stack gap="md">
-          <Title order={5}>Admins ({admins.length})</Title>
-          {admins.map((email) => (
-            <Card key={email} withBorder padding="sm" radius="md">
-              <Group justify="space-between">
-                <Group>
-                  <Avatar color="blue" radius="xl">
-                    <IconShieldCheck size={20} />
-                  </Avatar>
-                  <Text size="sm" fw={500}>
-                    {email}
-                  </Text>
-                  <Badge color="blue" variant="light">
-                    Admin
-                  </Badge>
-                </Group>
-                <ActionIcon
-                  color="red"
-                  variant="subtle"
-                  onClick={() => removeUser(email, true)}
-                  disabled={admins.length === 1}
-                >
-                  <IconTrash size={16} />
-                </ActionIcon>
-              </Group>
-            </Card>
-          ))}
+          {/* Group Info Section */}
+          <Paper withBorder p="md" radius="md">
+            <Stack gap="sm">
+              <Title order={4}>General Information</Title>
+              <TextInput
+                label="Group Name"
+                placeholder="Enter group name"
+                {...form.getInputProps("name")}
+                required
+              />
+            </Stack>
+          </Paper>
 
-          <Title order={5} mt="md">
-            Members ({members.length})
-          </Title>
-          {members.length === 0 && (
-            <Text c="dimmed" size="sm">
-              No members yet.
-            </Text>
-          )}
-          {members.map((email) => (
-            <Card key={email} withBorder padding="sm" radius="md">
-              <Group justify="space-between">
-                <Group>
-                  <Avatar radius="xl" />
-                  <Text size="sm">{email}</Text>
-                </Group>
-                <Group>
-                  <Button
-                    variant="light"
-                    size="xs"
-                    leftSection={<IconShieldCheck size={14} />}
-                    onClick={() => promoteToAdmin(email)}
-                  >
-                    Make Admin
-                  </Button>
-                  <ActionIcon
-                    color="red"
-                    variant="subtle"
-                    onClick={() => removeUser(email, false)}
-                  >
-                    <IconTrash size={16} />
-                  </ActionIcon>
-                </Group>
-              </Group>
-            </Card>
-          ))}
+          <Divider label="Manage Members" labelPosition="center" />
+
+          {/* Add Member Input */}
+          <Paper withBorder p="md" radius="md">
+            <Group align="flex-end">
+              <TextInput
+                label="Add Member by Email"
+                placeholder="example@email.com"
+                style={{ flex: 1 }}
+                {...form.getInputProps("newEmail")}
+              />
+              <Button
+                leftSection={<IconUserPlus size={18} />}
+                onClick={handleAddMember}
+              >
+                Invite
+              </Button>
+            </Group>
+          </Paper>
+
+          {/* User Lists */}
+          <Stack gap="md">
+            <Title order={5}>Admins ({form.values.admins.length})</Title>
+            {form.values.admins.map((admin) => (
+              <GroupUserCard
+                key={admin.email}
+                role="admin"
+                email={admin.email}
+                firstname={admin.firstname}
+                lastname={admin.lastname}
+                removeUser={removeUser}
+                canRemove={true}
+              />
+            ))}
+
+            <Title order={5} mt="md">
+              Members ({form.values.members.length})
+            </Title>
+            {form.values.members.length === 0 && (
+              <Text c="dimmed" size="sm">
+                No members yet.
+              </Text>
+            )}
+            {form.values.members.map((member) => (
+              <GroupUserCard
+                key={member.email}
+                role="member"
+                email={member.email}
+                firstname={member.firstname}
+                lastname={member.lastname}
+                removeUser={removeUser}
+                promoteToAdmin={promoteToAdmin}
+                canRemove={true}
+              />
+            ))}
+          </Stack>
         </Stack>
-      </Stack>
+      </form>
     </Container>
   );
 }
