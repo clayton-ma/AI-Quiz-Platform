@@ -24,7 +24,7 @@ import {
 } from "@tabler/icons-react";
 import { useForm } from "@mantine/form";
 import { fetchGroupById, updateGroup } from "../api";
-import { useParams } from "react-router";
+import { useNavigate, useParams } from "react-router";
 import GroupUserCard from "../components/GroupUserCard";
 import { isValidEmail } from "../../../utils/validationFunction";
 import showNotification from "../../../components/ui/showNotification";
@@ -32,6 +32,7 @@ import showNotification from "../../../components/ui/showNotification";
 export default function EditGroup() {
   const { groupId } = useParams();
   const [loading, setLoading] = useState(true);
+  const navigate = useNavigate();
 
   const form = useForm({
     initialValues: {
@@ -54,7 +55,6 @@ export default function EditGroup() {
           members: fetchedMembers,
           admins: fetchedAdmins,
         } = await fetchGroupById(groupId);
-        console.log(fetchedAdmins);
         if (fetchedName && fetchedMembers && fetchedAdmins) {
           form.setValues({
             name: fetchedName,
@@ -63,7 +63,13 @@ export default function EditGroup() {
           });
         }
       } catch (error) {
-        console.error(error);
+        navigate("/group");
+        showNotification({
+          id: "group-fetch-failed",
+          title: "Group Fetch Failed",
+          message: `An error occurred while fetching the group. ${error}`,
+          type: "error",
+        });
       }
     };
     initGroupDetails();
