@@ -1,59 +1,129 @@
 import { getAuthHeader, API_BASE_URL } from "../../services/authHeader";
 
+/**
+ * Fetches all groups available to the current user.
+ * @async
+ * @returns {Promise<Array>} A promise that resolves to the list of groups.
+ */
 export const fetchGroups = async () => {
   const response = await fetch(`${API_BASE_URL}/group`, {
     headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to fetch groups");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to fetch groups");
+  }
   return await response.json();
 };
 
+/**
+ * Fetches details for a specific group by its ID.
+ * @async
+ * @param {string|number} groupId - The unique identifier of the group.
+ * @returns {Promise<Object>} The group data.
+ */
 export const fetchGroupById = async (groupId) => {
   const response = await fetch(`${API_BASE_URL}/group/${groupId}`, {
     headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to fetch group");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to fetch group");
+  }
   return await response.json();
 };
 
+/**
+ * Creates a new group.
+ * @async
+ * @param {Object} groupData - The data for the new group (e.g., name, description).
+ * @returns {Promise<Object>} The created group object.
+ */
 export const createGroup = async (groupData) => {
   const response = await fetch(`${API_BASE_URL}/group`, {
     method: "POST",
     headers: getAuthHeader(),
+    headers: {
+      ...getAuthHeader(),
+      "Content-Type": "application/json",
+    },
     body: JSON.stringify(groupData),
   });
-  if (!response.ok) throw new Error("Failed to create group");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to create group");
+  }
   return await response.json();
 };
 
+/**
+ * Updates an existing group's information.
+ * @async
+ * @param {string|number} groupId - The ID of the group to update.
+ * @param {Object} groupData - The updated data fields.
+ * @returns {Promise<Object>} The updated group object.
+ */
 export const updateGroup = async (groupId, groupData) => {
   const response = await fetch(`${API_BASE_URL}/group/${groupId}`, {
     method: "PUT",
-    headers: getAuthHeader(),
+    headers: {
+      ...getAuthHeader(),
+      "Content-Type": "application/json",
+    },
     body: JSON.stringify(groupData),
   });
-  if (!response.ok) throw new Error("Failed to update group");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to update group");
+  }
   return await response.json();
 };
 
+/**
+ * Deletes a group.
+ * @async
+ * @param {string|number} groupId - The ID of the group to delete.
+ */
 export const deleteGroup = async (groupId) => {
   const response = await fetch(`${API_BASE_URL}/group/${groupId}`, {
     method: "DELETE",
     headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to delete group");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to delete group");
+  }
 };
 
+/**
+ * Adds a user as a member to a group.
+ * @async
+ * @param {string|number} groupId - The target group ID.
+ * @param {string|number} userId - The ID of the user to add.
+ * @returns {Promise<Object>} The updated membership/group data.
+ */
 export const addMember = async (groupId, userId) => {
   const response = await fetch(`${API_BASE_URL}/group/${groupId}/member`, {
     method: "POST",
-    headers: getAuthHeader(),
+    headers: {
+      ...getAuthHeader(),
+      "Content-Type": "application/json",
+    },
     body: JSON.stringify({ userId }),
   });
-  if (!response.ok) throw new Error("Failed to add member");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to add member");
+  }
   return await response.json();
 };
 
+/**
+ * Removes a member from a group.
+ * @async
+ * @param {string|number} groupId - The target group ID.
+ * @param {string|number} userId - The ID of the user to remove.
+ */
 export const removeMember = async (groupId, userId) => {
   const response = await fetch(
     `${API_BASE_URL}/group/${groupId}/member/${userId}`,
@@ -62,19 +132,41 @@ export const removeMember = async (groupId, userId) => {
       headers: getAuthHeader(),
     },
   );
-  if (!response.ok) throw new Error("Failed to remove member");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to remove member");
+  }
 };
 
+/**
+ * Promotes a member to an admin role within a group.
+ * @async
+ * @param {string|number} groupId - The target group ID.
+ * @param {string|number} userId - The ID of the user to promote.
+ * @returns {Promise<Object>} The updated group/admin data.
+ */
 export const addAdmin = async (groupId, userId) => {
   const response = await fetch(`${API_BASE_URL}/group/${groupId}/admin`, {
     method: "POST",
-    headers: getAuthHeader(),
+    headers: {
+      ...getAuthHeader(),
+      "Content-Type": "application/json",
+    },
     body: JSON.stringify({ userId }),
   });
-  if (!response.ok) throw new Error("Failed to add admin");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to add admin");
+  }
   return await response.json();
 };
 
+/**
+ * Removes admin privileges from a user in a group.
+ * @async
+ * @param {string|number} groupId - The target group ID.
+ * @param {string|number} userId - The ID of the user to demote.
+ */
 export const removeAdmin = async (groupId, userId) => {
   const response = await fetch(
     `${API_BASE_URL}/group/${groupId}/admin/${userId}`,
@@ -83,5 +175,8 @@ export const removeAdmin = async (groupId, userId) => {
       headers: getAuthHeader(),
     },
   );
-  if (!response.ok) throw new Error("Failed to remove admin");
+  if (!response.ok) {
+    const data = await response.json();
+    throw new Error(data.error || "Failed to remove admin");
+  }
 };

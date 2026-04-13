@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import {
   Container,
   Title,
@@ -9,51 +9,29 @@ import {
   Badge,
   Stack,
   SimpleGrid,
-  ActionIcon,
-  Tooltip,
 } from "@mantine/core";
-import { IconEdit, IconUsers, IconSettings } from "@tabler/icons-react";
+import { IconUsers, IconSettings } from "@tabler/icons-react";
 import { fetchGroups } from "../api";
 import { useNavigate } from "react-router-dom";
 
 export default function ListGroup() {
+  const [groups, setGroups] = useState([]);
+
   useEffect(() => {
-    fetchGroups();
+    const groupInfo = async () => {
+      try {
+        const fetchedGroups = await fetchGroups();
+        if (fetchedGroups) {
+          setGroups(fetchedGroups);
+        }
+      } catch (error) {
+        console.error("Error fetching groups:", error);
+      }
+    };
+    groupInfo();
   }, []);
 
   const navigate = useNavigate();
-
-  // Mock data for groups
-  const [groups] = useState([
-    {
-      id: 1,
-      name: "Study Group Alpha",
-      description: "Mastering React and Mantine components.",
-      role: "admin",
-      memberCount: 12,
-    },
-    {
-      id: 2,
-      name: "Javascript Wizards",
-      description: "Deep dive into ES6+ and Node.js.",
-      role: "member",
-      memberCount: 45,
-    },
-    {
-      id: 3,
-      name: "UI/UX Designers",
-      description: "Sharing Figma tips and design systems.",
-      role: "member",
-      memberCount: 8,
-    },
-    {
-      id: 4,
-      name: "Project Management",
-      description: "Agile workflows and sprint planning.",
-      role: "admin",
-      memberCount: 5,
-    },
-  ]);
 
   // Sort groups: Admins first, then Members
   const sortedGroups = [...groups].sort((a, b) => {
@@ -80,7 +58,7 @@ export default function ListGroup() {
                   color={group.role === "admin" ? "blue" : "gray"}
                   variant="light"
                 >
-                  {group.role.toUpperCase()}
+                  {/* {group.role.toUpperCase()} */}
                 </Badge>
                 <Group gap={5}>
                   <IconUsers size={16} color="gray" />
