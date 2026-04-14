@@ -18,11 +18,13 @@ const QuizSchema = new Schema(
       default: "draft",
     },
     instant_result: { type: Boolean, default: false },
-    questions: [{ type: Schema.Types.ObjectId, ref: "Question" }],
     length: { type: Number, default: 0 },
   },
   { timestamps: { createdAt: "created_at", updatedAt: "updated_at" } },
 );
+
+QuizSchema.set("toJSON", { virtuals: true });
+QuizSchema.set("toObject", { virtuals: true });
 
 // Virtual for 1:N relationship with Questions
 QuizSchema.virtual("questions", {
