@@ -2,11 +2,12 @@ import express from "express";
 import * as controller from "../controllers/group.js";
 import authoriseGroupAccess from "../middleware/authoriseGroupAccess.js";
 import validateMongoId from "../middleware/validateMongoId.js";
+import validatePaginateQueryParams from "../middleware/validatePaginateQueryParams.js";
 
 const router = express.Router();
 
 // --- Public or General Routes ---
-router.get("/", controller.listGroups);
+router.get("/", validatePaginateQueryParams, controller.listGroups);
 router.post("/", controller.createGroup); // No authoriseGroupAccess here (group doesn't exist yet)
 
 // --- Group-Specific Routes (Require Middleware) ---
