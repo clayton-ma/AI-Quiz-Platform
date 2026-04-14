@@ -1,5 +1,6 @@
 import asyncHandler from "express-async-handler";
-import Quiz from "../models/quiz";
+import Quiz from "../models/quiz.js";
+import Group from "../models/group.js";
 
 const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
   const { id } = req.params;
@@ -9,14 +10,20 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
 
   let quizRight = "forbidden";
 
-  if (group.isAdmin(req.user.user_id)) {
-    groupRight = "admin";
-  } else if (group.isMember(req.user.user_id)) {
-    groupRight = "member";
+  const groups = await Group.find({ quizzes: id });
+  if (groups.length === 0) {
+    return res.status(403).json({ error: "Forbidden" });
+  }
+
+  if (groups.some((group) => group.isAdmin(req.user.user_id))) {
+    quizRight = "admin";
+  } else if (groups.some((group) => group.isMember(req.user.user_id))) {
+    quizRight = "member";
   } else {
     return res.status(403).json({ error: "Forbidden" });
   }
-  req.group = { groupRight };
+
+  req.quiz_access = quizRight;
 
   next();
 });
