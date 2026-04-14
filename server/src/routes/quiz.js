@@ -1,6 +1,7 @@
 import express from "express";
 import * as controller from "../controllers/quiz.js";
 import validateMongoId from "../middleware/validateMongoId.js";
+import authoriseQuizAccess from "../middleware/authoriseQuizAccess.js";
 
 const router = express.Router();
 
@@ -9,13 +10,38 @@ const router = express.Router();
  * @description Routes for managing quizzes
  */
 
-router.route("/").get(controller.getQuizzes).post(controller.createQuiz);
+router.route("/").get(controller.listQuizzes).post(controller.createQuiz);
 
 router
   .route("/:id")
-  .all(validateMongoId("id"))
+  .all(validateMongoId("id"), authoriseQuizAccess)
   .get(controller.getQuiz)
   .put(controller.updateQuiz)
   .delete(controller.deleteQuiz);
+
+router.get(
+  "/:id/edit",
+  validateMongoId("id"),
+  authoriseQuizAccess,
+  controller.getQuizForEdit,
+);
+router.post(
+  "/:id/publish",
+  validateMongoId("id"),
+  authoriseQuizAccess,
+  controller.publishQuiz,
+);
+router.post(
+  "/:id/submit",
+  validateMongoId("id"),
+  authoriseQuizAccess,
+  controller.submitQuiz,
+);
+router.get(
+  "/:id/results",
+  validateMongoId("id"),
+  authoriseQuizAccess,
+  controller.getResults,
+);
 
 export default router;

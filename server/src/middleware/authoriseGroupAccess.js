@@ -2,7 +2,7 @@ import asyncHandler from "express-async-handler";
 import Group from "../models/group.js";
 
 const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
-  const { groupId } = req.params;
+  const { id } = req.params;
 
   const group = await Group.findById(groupId);
   if (!group) return res.status(404).json({ error: "Group not found" });

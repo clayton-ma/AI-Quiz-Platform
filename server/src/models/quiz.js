@@ -8,19 +8,21 @@ const { Schema } = mongoose;
  * @property
  */
 
-const QuizSchema = new Schema({
-  title: { type: String, required: true },
-  description: String,
-  status: {
-    type: String,
-    enum: ["draft", "published", "archived"],
-    default: "draft",
+const QuizSchema = new Schema(
+  {
+    name: { type: String, required: true },
+    description: String,
+    status: {
+      type: String,
+      enum: ["draft", "published", "archived"],
+      default: "draft",
+    },
+    instant_result: { type: Boolean, default: false },
+    questions: [{ type: Schema.Types.ObjectId, ref: "Question" }],
+    length: { type: Number, default: 0 },
   },
-  created_at: { type: Date, default: Date.now },
-  updated_at: { type: Date, default: Date.now },
-  instant_result: { type: Boolean, default: false },
-  length: { type: Number, default: 0 },
-});
+  { timestamps: { createdAt: "created_at", updatedAt: "updated_at" } },
+);
 
 // Virtual for 1:N relationship with Questions
 QuizSchema.virtual("questions", {

@@ -1,5 +1,6 @@
 import Question from "../models/question.js";
 import Option from "../models/option.js";
+import Quiz from "../models/quiz.js";
 import asyncHandler from "express-async-handler";
 
 /**
@@ -8,7 +9,7 @@ import asyncHandler from "express-async-handler";
  * @access Authenticated
  */
 export const getQuestions = asyncHandler(async (req, res) => {
-  const { quizId } = req.query;
+  const { quizId } = req.params.quizId;
   const filter = quizId ? { quiz_id: quizId } : {};
 
   const questions = await Question.find(filter).populate("options");
@@ -36,10 +37,14 @@ export const getQuestion = asyncHandler(async (req, res) => {
 export const createQuestion = asyncHandler(async (req, res) => {
   const { content, type, quiz_id, options } = req.body;
 
+  const quiz = await Quiz.findById(quiz_id);
+  if (!quiz) {
+    return res.status(404).json({ error: "Quiz not found" });
+  }
+
   const question = new Question({
     content,
     type,
-    quiz_id,
   });
 
   // If options are provided in the initial creation
@@ -49,6 +54,10 @@ export const createQuestion = asyncHandler(async (req, res) => {
   }
 
   await question.save();
+
+  quiz.questions.push(question._id);
+  await quiz.save();
+
   res.status(201).json(question);
 });
 
@@ -82,6 +91,12 @@ export const deleteQuestion = asyncHandler(async (req, res) => {
   if (!question) {
     return res.status(404).json({ error: "Question not found" });
   }
+
+  // Remove the question reference from any Quiz that contains it
+  await Quiz.updateMany(
+    { questions: req.params.id },
+    { $pull: { questions: req.params.id } },
+  );
 
   await question.deleteOne(); // Triggers the pre('deleteOne') cleanup in model
   res.status(204).send();

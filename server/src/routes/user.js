@@ -5,6 +5,6 @@ const router = express.Router();
 
 router.get("/", controller.getUser);
 router.put("/", controller.updateUser);
-router.delete("/", controller.deleteUser);
+// router.delete("/", controller.deleteUser);
 
 export default router;

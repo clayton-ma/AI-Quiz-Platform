@@ -21,14 +21,14 @@ export const getGroup = asyncHandler(async (req, res) => {
 
   // admins can see both admin and member lists
   if (req.group.groupRight === "admin") {
-    group = await Group.findById(req.params.groupId)
+    group = await Group.findById(req.params.id)
       .populate("admins", "firstname lastname email -_id")
       .populate("members", "firstname lastname email -_id");
   }
 
   // Members can only see the admin list (privacy: members cannot see other members)
   if (req.group.groupRight === "member") {
-    group = await Group.findById(req.params.groupId).populate(
+    group = await Group.findById(req.params.id).populate(
       "admins",
       "firstname lastname -_id",
     );
@@ -73,7 +73,7 @@ export const updateGroup = asyncHandler(async (req, res) => {
   }
 
   const { name, admins, members } = req.body;
-  const group = await Group.findById(req.params.groupId);
+  const group = await Group.findById(req.params.id);
 
   if (!group) return res.status(404).json({ error: "Group not found" });
 
@@ -123,7 +123,7 @@ export const deleteGroup = asyncHandler(async (req, res) => {
     return res.status(403).json({ error: "admin rights required" });
   }
 
-  const group = await Group.findByIdAndDelete(req.params.groupId);
+  const group = await Group.findByIdAndDelete(req.params.id);
   if (!group) return res.status(404).json({ error: "Group not found" });
 
   res.json({ message: "Group deleted successfully" });
@@ -153,7 +153,7 @@ export const addMemberToGroup = asyncHandler(async (req, res) => {
   }
 
   const { userId } = req.body;
-  const group = await Group.findById(req.params.groupId);
+  const group = await Group.findById(req.params.id);
 
   if (group.members.includes(userId))
     return res.status(400).json({ error: "User already a member" });
@@ -173,8 +173,8 @@ export const removeMemberFromGroup = asyncHandler(async (req, res) => {
     return res.status(403).json({ error: "Admin rights required" });
   }
 
-  const { groupId, userId } = req.params;
-  const group = await Group.findById(groupId);
+  const { id, userId } = req.params;
+  const group = await Group.findById(id);
   if (!group.members.includes(userId)) {
     return res.status(400).json({ error: "User is not a member" });
   }
@@ -193,7 +193,7 @@ export const addAdminToGroup = asyncHandler(async (req, res) => {
   }
 
   const { userId } = req.body;
-  const group = await Group.findById(req.params.groupId);
+  const group = await Group.findById(req.params.id);
 
   if (group.admins.includes(userId))
     return res.status(400).json({ error: "User already an admin" });
@@ -214,7 +214,7 @@ export const removeAdminFromGroup = asyncHandler(async (req, res) => {
   }
 
   const { userId } = req.params;
-  const group = await Group.findById(req.params.groupId);
+  const group = await Group.findById(req.params.id);
 
   if (!group.admins.includes(userId)) {
     return res.status(400).json({ error: "User is not an admin" });
