@@ -4,7 +4,7 @@ import Group from "../models/group.js";
 const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
   const { id } = req.params;
 
-  const group = await Group.findById(groupId);
+  const group = await Group.findById(id);
   if (!group) return res.status(404).json({ error: "Group not found" });
 
   let groupRight = "forbidden";
