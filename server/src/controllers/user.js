@@ -1,5 +1,21 @@
 import User from "../models/user.js";
 import asyncHandler from "express-async-handler";
+import { body, validationResult } from "express-validator";
+
+const userValidator = () => {
+  return [
+    body("lastname")
+      .notEmpty()
+      .withMessage("Last name is required")
+      .isString()
+      .withMessage("Last name must be a string"),
+    body("firstname")
+      .notEmpty()
+      .withMessage("First name is required")
+      .isString()
+      .withMessage("First name must be a string"),
+  ];
+};
 
 /**
  * Retrieves a specific user by ID.
@@ -9,10 +25,6 @@ import asyncHandler from "express-async-handler";
  * @returns {Promise<void>} 200 (User object), 403 (Forbidden), or 404 (Not Found).
  */
 export const getUser = asyncHandler(async (req, res) => {
-  // if (req.params.id !== req.user.user_id) {
-  //   return res.status(403).json({ error: "Forbidden" });
-  // }
-
   const user = await User.findById(req.user.user_id).select("-password");
   if (!user) {
     return res.status(404).json({ error: "User not found" });
@@ -28,59 +40,53 @@ export const getUser = asyncHandler(async (req, res) => {
  * @param {import('express').Response} res - Express response object.
  * @returns {Promise<void>} 200 (Updated user), 403 (Forbidden), or 404 (Not Found).
  */
-export const updateUser = asyncHandler(async (req, res) => {
-  // if (!req.user.is_admin && req.params.id !== req.user.user_id) {
-  //   return res.status(403).json({ error: "Forbidden" });
-  // }
+export const updateUser = [
+  userValidator(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  const { email, lastname, firstname, role } = req.body;
+    const user = await User.findById(req.user.user_id);
+    if (user == null) {
+      return res.status(404).json({ error: "User not found" });
+    }
 
-  const user = await User.findById(req.user.user_id);
-  if (!user) {
-    return res.status(404).json({ error: "User not found" });
-  }
+    const updatedUser = await User.findByIdAndUpdate(
+      { _id: req.user.user_id },
+      {
+        $set: {
+          lastname: req.body.lastname,
+          firstname: req.body.firstname,
+        },
+      },
+      { new: true, runValidators: true },
+    );
 
-  if (email !== undefined) user.email = email;
-  if (lastname !== undefined) user.lastname = lastname;
-  if (firstname !== undefined) user.firstname = firstname;
-  if (role !== undefined) user.role = role;
+    res.status(200).json(updatedUser);
+  }),
+];
 
-  // only admins can change admin status
-  if (req.user.is_admin && is_admin !== undefined) {
-    user.is_admin = is_admin;
-  }
+// /**
+//  * Deletes a user from the database.
+//  * Restricted to Admins or the account owner.
+//  * * @param {import('express').Request} req - Express request object containing `params.id`.
+//  * @param {import('express').Response} res - Express response object.
+//  * @returns {Promise<void>} 204 (No Content), 403 (Forbidden), or 404 (Not Found).
+//  */
+// export const deleteUser = asyncHandler(async (req, res) => {
+//   // if (!req.user.is_admin && req.params.id !== req.user.user_id) {
+//   //   return res.status(403).json({ error: "Forbidden" });
+//   // }
 
-  await user.save("-password");
+//   const user = await User.findByIdAndDelete(req.user.user_id);
+//   if (!user) {
+//     return res.status(404).json({ error: "User not found" });
+//   }
 
-  res.json({
-    _id: user._id,
-    lastname: user.lastname,
-    firstname: user.firstname,
-    email: user.email,
-    role: user.role,
-    uploaded_bytes: user.uploaded_bytes,
-  });
-});
-
-/**
- * Deletes a user from the database.
- * Restricted to Admins or the account owner.
- * * @param {import('express').Request} req - Express request object containing `params.id`.
- * @param {import('express').Response} res - Express response object.
- * @returns {Promise<void>} 204 (No Content), 403 (Forbidden), or 404 (Not Found).
- */
-export const deleteUser = asyncHandler(async (req, res) => {
-  // if (!req.user.is_admin && req.params.id !== req.user.user_id) {
-  //   return res.status(403).json({ error: "Forbidden" });
-  // }
-
-  const user = await User.findByIdAndDelete(req.user.user_id);
-  if (!user) {
-    return res.status(404).json({ error: "User not found" });
-  }
-
-  res.status(204).send();
-});
+//   res.status(204).send();
+// });
 
 // // MAY NOT NEED
 // /**
