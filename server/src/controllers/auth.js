@@ -1,10 +1,48 @@
 import dotenv from "dotenv";
-dotenv.config();
-
 import jwt from "jsonwebtoken";
 import asyncHandler from "express-async-handler";
 import User from "../models/user.js";
-import { isEmailFormat } from "../utils/dataValidation.js";
+import { body, validationResult } from "express-validator";
+
+dotenv.config();
+
+const newuserValidator = () => {
+  return [
+    body("email")
+      .notEmpty()
+      .withMessage("Email is required")
+      .isEmail()
+      .withMessage("Invalid email format"),
+    body("password")
+      .notEmpty()
+      .withMessage("Password is required")
+      .isStrongPassword({
+        minLength: 8,
+        minLowercase: 1,
+        minUppercase: 1,
+        minNumbers: 1,
+        minSymbols: 0,
+      })
+      .withMessage(
+        "Password must be at least 8 characters long and contain both upper and lower case letters and numbers",
+      ),
+    body("firstname")
+      .notEmpty()
+      .withMessage("First name is required")
+      .isString()
+      .withMessage("First name must be a string"),
+    body("lastname")
+      .notEmpty()
+      .withMessage("Last name is required")
+      .isString()
+      .withMessage("Last name must be a string"),
+    body("role")
+      .notEmpty()
+      .withMessage("Role is required")
+      .isIn(["student", "teacher"])
+      .withMessage("Role must be either student or teacher"),
+  ];
+};
 
 /**
  * @desc    Register a new user account
@@ -21,25 +59,31 @@ import { isEmailFormat } from "../utils/dataValidation.js";
  * @returns {Object} 400 - Error if email exists
  * @returns {Object} 400 - Error if invalid email format
  */
-export const register = asyncHandler(async (req, res) => {
-  const { email, password, firstname, lastname, role } = req.body;
-  if (!email || !password || !firstname || !lastname || !role) {
-    return res.status(400).json({ error: "All fields are required" });
-  }
-  if (!isEmailFormat(email)) {
-    return res.status(400).json({ error: "Invalid email format" });
-  }
+export const register = [
+  newuserValidator(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  // Verify uniqueness of the email address
-  const existingUser = await User.findOne().byEmail(email);
-  if (existingUser) {
-    return res.status(400).json({ error: "Email is already taken" });
-  }
+    // Verify uniqueness of the email address
+    const existingUser = await User.findOne().byEmail(req.body.email);
+    if (existingUser) {
+      return res.status(400).json({ error: "Email is already taken" });
+    }
 
-  const user = new User({ email, password, firstname, lastname, role });
-  await user.save();
-  res.status(201).json({ message: "User registered successfully" });
-});
+    const user = new User({
+      email: req.body.email,
+      password: req.body.password,
+      firstname: req.body.firstname,
+      lastname: req.body.lastname,
+      role: req.body.role,
+    });
+    await user.save();
+    res.status(201).json({ message: "User registered successfully" });
+  }),
+];
 
 /**
  * @desc    Authenticate user and return JWT token
@@ -53,26 +97,33 @@ export const register = asyncHandler(async (req, res) => {
  * @returns {Object} 401 - Error for invalid email or password
  * @returns {Object} 400 - Error for invalid email format
  */
-export const login = asyncHandler(async (req, res) => {
-  const { email, password } = req.body;
+export const login = [
+  body("email")
+    .notEmpty()
+    .withMessage("Email is required")
+    .isEmail()
+    .withMessage("Invalid email format"),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  if (!isEmailFormat(email)) {
-    return res.status(400).json({ error: "Invalid email format" });
-  }
+    const { email, password } = req.body;
 
-  // Locate user by email
-  const user = await User.findOne().byEmail(email);
+    // Locate user by email
+    const user = await User.findOne().byEmail(email);
 
-  // Validate existence and password match
-  if (!user || !(await user.comparePassword(password))) {
-    return res.status(401).json({ error: "Invalid credentials" });
-  }
-
-  // Generate JWT with user ID and admin status
-  const token = jwt.sign(
-    { user_id: user._id, role: user.role },
-    process.env.JWT_SECRET,
-    { expiresIn: "2h" },
-  );
-  res.json({ token });
-});
+    // Validate existence and password match
+    if (!user || !(await user.comparePassword(password))) {
+      return res.status(401).json({ error: "Invalid credentials" });
+    }
+    // Generate JWT with user ID and admin status
+    const token = jwt.sign(
+      { user_id: user._id, role: user.role },
+      process.env.JWT_SECRET,
+      { expiresIn: "2h" },
+    );
+    res.json({ token });
+  }),
+];

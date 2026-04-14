@@ -8,7 +8,7 @@ import asyncHandler from "express-async-handler";
  * @query {string} groupId - Optional filter by specific group
  * @access Authenticated
  */
-export const getQuizzes = asyncHandler(async (req, res) => {
+export const listQuizzes = asyncHandler(async (req, res) => {
   const userId = req.user.user_id;
   const { groupId } = req.query;
 
@@ -96,3 +96,8 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
 
   res.status(204).send();
 });
+
+export const getQuizForEdit = asyncHandler(async (req, res) => {});
+export const publishQuiz = asyncHandler(async (req, res) => {});
+export const submitQuiz = asyncHandler(async (req, res) => {});
+export const getResults = asyncHandler(async (req, res) => {});
