@@ -1,10 +1,19 @@
 import asyncHandler from "express-async-handler";
 import Group from "../models/group.js";
-import { query, validationResult } from "express-validator";
+import { body, query, validationResult } from "express-validator";
 import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
 
 // Helper to handle "either array or none" logic
 const toArray = (val) => (Array.isArray(val) ? val : []);
+
+const groupValidator = () => {
+  return [
+    body("name").notEmpty().withMessage("Group name is required"),
+    body("adminIds").notEmpty().withMessage("Admin IDs are required"),
+    body("memberIds").optional(),
+    body("quizIds").notEmpty().withMessage("Quiz IDs are required"),
+  ];
+};
 
 /**
  * @desc List all groups user is involved in
