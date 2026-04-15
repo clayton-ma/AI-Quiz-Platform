@@ -27,14 +27,5 @@ const OptionSchema = new Schema(
   { timestamps: true },
 );
 
-/**
- * Static method to find options by a specific question ID
- * @param {string} questionId
- * @returns {Promise<Option[]>}
- */
-OptionSchema.statics.findByQuestion = function (questionId) {
-  return this.find({ question_id: questionId }).sort({ order: 1 });
-};
-
 const Option = mongoose.model("Option", OptionSchema);
 export default Option;

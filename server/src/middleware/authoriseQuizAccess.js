@@ -10,20 +10,22 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
 
   let quizRight = "forbidden";
 
-  const groups = await Group.find({ quizzes: id });
-  if (groups.length === 0) {
-    return res.status(403).json({ error: "Forbidden" });
-  }
-
-  if (groups.some((group) => group.isAdmin(req.user.user_id))) {
+  const adminGroups = await Group.findByUserAndRole(req.user.user_id, "admin");
+  if (adminGroups.length > 0) {
     quizRight = "admin";
-  } else if (groups.some((group) => group.isMember(req.user.user_id))) {
+  }
+  const memberGroups = await Group.findByUserAndRole(
+    req.user.user_id,
+    "member",
+  );
+  if (memberGroups.length > 0) {
     quizRight = "member";
-  } else {
-    return res.status(403).json({ error: "Forbidden" });
   }
 
-  req.quiz_access = quizRight;
+  if (quizRight === "forbidden")
+    return res.status(403).json({ error: "Forbidden" });
+
+  req.quiz = { id, quizRight };
 
   next();
 });

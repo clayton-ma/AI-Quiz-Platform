@@ -2,6 +2,7 @@ import express from "express";
 import * as controller from "../controllers/quiz.js";
 import validateMongoId from "../middleware/validateMongoId.js";
 import authoriseQuizAccess from "../middleware/authoriseQuizAccess.js";
+import validatePaginateQueryParams from "../middleware/validatePaginateQueryParams.js";
 
 const router = express.Router();
 
@@ -10,7 +11,10 @@ const router = express.Router();
  * @description Routes for managing quizzes
  */
 
-router.route("/").get(controller.listQuizzes).post(controller.createQuiz);
+router
+  .route("/")
+  .get(validatePaginateQueryParams, controller.listQuizzes)
+  .post(controller.createQuiz);
 
 router
   .route("/:id")

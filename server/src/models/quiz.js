@@ -1,4 +1,6 @@
 import mongoose from "mongoose";
+import paginate from "mongoose-paginate-v2";
+
 const { Schema } = mongoose;
 
 /**
@@ -32,6 +34,8 @@ QuizSchema.virtual("questions", {
   localField: "_id",
   foreignField: "quiz_id",
 });
+
+QuizSchema.plugin(paginate);
 
 const Quiz = mongoose.model("Quiz", QuizSchema);
 export default Quiz;

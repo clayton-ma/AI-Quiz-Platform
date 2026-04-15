@@ -15,11 +15,6 @@ const QuestionSchema = new Schema(
       required: [true, "Question content is required"],
       trim: true,
     },
-    type: {
-      type: String,
-      enum: ["multiple-choice", "true-false"],
-      default: "multiple-choice",
-    },
     options: [
       {
         type: Schema.Types.ObjectId,
@@ -66,6 +61,8 @@ QuestionSchema.virtual("correct_options").get(function () {
   if (!this.populated("options")) return [];
   return this.options.filter((opt) => opt.is_correct);
 });
+
+QuestionSchema.plugin(paginate);
 
 const Question = mongoose.model("Question", QuestionSchema);
 export default Question;

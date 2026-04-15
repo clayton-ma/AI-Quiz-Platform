@@ -96,6 +96,17 @@ GroupSchema.methods.upsertMember = function (userId, role) {
   }
 };
 
+GroupSchema.statics.findByUserAndRole = function (userId, role) {
+  return this.find({
+    members: {
+      $elemMatch: {
+        user: userId,
+        role: role,
+      },
+    },
+  });
+};
+
 GroupSchema.pre("save", async function () {
   if (!this.isModified("name")) return;
 
