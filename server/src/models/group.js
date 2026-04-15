@@ -21,13 +21,13 @@ const GroupSchema = new Schema({
   quizzes: [{ type: Schema.Types.ObjectId, ref: "Quiz" }],
 });
 
-GroupSchema.methods.addMember = async function (userId, role = "member") {
-  if (!this.members.some((m) => m.user.toString() === userId.toString())) {
-    this.members.push({ user: userId, role });
-    await this.save();
-  }
-  return this;
-};
+// GroupSchema.methods.addMember = async function (userId, role = "member") {
+//   if (!this.members.some((m) => m.user.toString() === userId.toString())) {
+//     this.members.push({ user: userId, role });
+//     await this.save();
+//   }
+//   return this;
+// };
 
 // GroupSchema.methods.removeMember = async function (userId) {
 //   this.members = this.members.filter(
@@ -70,18 +70,18 @@ GroupSchema.methods.addMember = async function (userId, role = "member") {
 //   return this;
 // };
 
-GroupSchema.methods.isMember = function (userId) {
-  return this.members.some(
-    (m) => m.user && m.user.toString() === userId.toString(),
-  );
-};
+// GroupSchema.methods.isMember = function (userId) {
+//   return this.members.some(
+//     (m) => m.user && m.user.toString() === userId.toString(),
+//   );
+// };
 
-GroupSchema.methods.isAdmin = function (userId) {
-  return this.members.some(
-    (m) =>
-      m.user && m.user.toString() === userId.toString() && m.role === "admin",
-  );
-};
+// GroupSchema.methods.isAdmin = function (userId) {
+//   return this.members.some(
+//     (m) =>
+//       m.user && m.user.toString() === userId.toString() && m.role === "admin",
+//   );
+// };
 
 GroupSchema.pre("save", async function () {
   if (!this.isModified("name")) return;

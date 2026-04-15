@@ -9,13 +9,15 @@ const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
 
   let groupRight = "forbidden";
 
-  if (group.isAdmin(req.user.user_id)) {
-    groupRight = "admin";
-  } else if (group.isMember(req.user.user_id)) {
-    groupRight = "member";
-  } else {
+  const member = group.members.find(
+    (m) => m.user && m.user.toString() === req.user.user_id,
+  );
+  if (!member) {
     return res.status(403).json({ error: "Forbidden" });
   }
+
+  groupRight = member.role;
+
   req.group = { groupRight };
 
   next();

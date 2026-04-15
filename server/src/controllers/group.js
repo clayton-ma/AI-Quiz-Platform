@@ -84,10 +84,6 @@ export const listGroups = [
 export const getGroup = asyncHandler(async (req, res) => {
   const isAdmin = req.group.groupRight === "admin";
   const isMember = req.group.groupRight === "member";
-  // Check if the user has at least member access (set by authoriseGroupAccess middleware)
-  if (!isAdmin && !isMember) {
-    return res.status(403).json({ error: "Access Denied" });
-  }
 
   let group;
 
@@ -95,15 +91,17 @@ export const getGroup = asyncHandler(async (req, res) => {
   if (isAdmin) {
     group = await Group.findById(req.params.id)
       .select("-quizzes")
-      .populate("admins", "firstname lastname email")
-      .populate("members", "firstname lastname email");
+      .populate("members.user", "firstname lastname email");
   }
 
   // Members can only see the admin list (privacy: members cannot see other members)
   if (isMember) {
     group = await Group.findById(req.params.id)
       .select("-quizzes")
-      .populate("admins", "firstname lastname");
+      .populate("members.user", "firstname lastname email");
+
+    // Filter to only show admins to regular members
+    group.members = group.members.filter((m) => m.role === "admin");
   }
 
   // Final check to ensure the group exists in the database
