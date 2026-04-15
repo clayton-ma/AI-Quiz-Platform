@@ -100,7 +100,15 @@ export const listQuizzes = [
 
     const quizPage = await Quiz.find(quizFilter)
       .sort(sort || "-created_at")
-      .paginate({ ...req.paginate });
+      .paginate({
+        ...req.paginate,
+        select: "-questions",
+        populate: {
+          path: "groups",
+          match: { _id: { $in: userGroupIds } },
+          select: "name",
+        },
+      });
 
     res
       .status(200)

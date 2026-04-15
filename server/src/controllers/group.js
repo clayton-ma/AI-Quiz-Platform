@@ -115,7 +115,7 @@ export const getGroup = asyncHandler(async (req, res) => {
   if (isAdmin) {
     group = await Group.findById(id).populate(
       "members.user",
-      "firstname lastname email",
+      "firstname lastname email status",
     );
   }
 

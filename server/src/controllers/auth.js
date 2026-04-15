@@ -120,7 +120,7 @@ export const login = [
     const { email, password } = req.body;
 
     // Locate user by email
-    const user = await User.findOne().byEmail(email);
+    const user = await User.findOne().byEmail(email).select("+password");
 
     // Validate existence and password match
     if (!user || !(await user.comparePassword(password))) {
