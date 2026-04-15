@@ -17,8 +17,8 @@ export const fetchQuestions = async (quizId) => {
   });
 
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.error || "Failed to fetch questions");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to fetch questions");
   }
   return await response.json();
 };
@@ -35,8 +35,8 @@ export const fetchQuestionById = async (questionId) => {
   });
 
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.error || "Failed to fetch question");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to fetch question");
   }
   return await response.json();
 };

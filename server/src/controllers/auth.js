@@ -70,7 +70,7 @@ export const register = [
     // Verify uniqueness of the email address
     const existingUser = await User.findOne().byEmail(req.body.email);
     if (existingUser && existingUser.status !== "pending") {
-      return res.status(400).json({ error: "Email is already taken" });
+      return res.status(400).json({ errors: "Email is already taken" });
     }
     if (existingUser && existingUser.status === "pending") {
       existingUser.firstname = req.body.firstname;
@@ -124,10 +124,10 @@ export const login = [
 
     // Validate existence and password match
     if (!user || !(await user.comparePassword(password))) {
-      return res.status(401).json({ error: "Invalid credentials" });
+      return res.status(401).json({ errors: "Invalid credentials" });
     }
     if (user.status !== "active") {
-      return res.status(401).json({ error: "User is not active" });
+      return res.status(401).json({ errors: "User is not active" });
     }
 
     // Generate JWT with user ID and admin status

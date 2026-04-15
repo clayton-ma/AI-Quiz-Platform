@@ -11,7 +11,7 @@ export const fetchGroups = async () => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to fetch groups");
+    throw new Error(data.errors || "Failed to fetch groups");
   }
   return await response.json();
 };
@@ -28,7 +28,7 @@ export const fetchGroupById = async (groupId) => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to fetch group");
+    throw new Error(data.errors || "Failed to fetch group");
   }
   return await response.json();
 };
@@ -51,7 +51,7 @@ export const createGroup = async (groupData) => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to create group");
+    throw new Error(data.errors || "Failed to create group");
   }
   return await response.json();
 };
@@ -74,7 +74,7 @@ export const updateGroup = async (groupId, groupData) => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to update group");
+    throw new Error(data.errors || "Failed to update group");
   }
 
   return await response.json();
@@ -92,7 +92,7 @@ export const deleteGroup = async (groupId) => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to delete group");
+    throw new Error(data.errors || "Failed to delete group");
   }
 };
 
@@ -114,7 +114,7 @@ export const addMember = async (groupId, userId) => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to add member");
+    throw new Error(data.errors || "Failed to add member");
   }
   return await response.json();
 };
@@ -135,7 +135,7 @@ export const removeMember = async (groupId, userId) => {
   );
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to remove member");
+    throw new Error(data.errors || "Failed to remove member");
   }
 };
 
@@ -157,7 +157,7 @@ export const addAdmin = async (groupId, userId) => {
   });
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to add admin");
+    throw new Error(data.errors || "Failed to add admin");
   }
   return await response.json();
 };
@@ -178,6 +178,6 @@ export const removeAdmin = async (groupId, userId) => {
   );
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to remove admin");
+    throw new Error(data.errors || "Failed to remove admin");
   }
 };
