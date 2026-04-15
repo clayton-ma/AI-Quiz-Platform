@@ -40,11 +40,6 @@ const AttemptSchema = new Schema(
       type: Number,
       default: 0,
     },
-    started_at: {
-      type: Date,
-      default: Date.now,
-    },
-    completed_at: Date,
     answers: [
       {
         question_id: {
@@ -57,7 +52,6 @@ const AttemptSchema = new Schema(
           ref: "Option",
           required: true,
         },
-        is_correct: { type: Boolean, default: false },
       },
     ],
     status: {
@@ -67,57 +61,49 @@ const AttemptSchema = new Schema(
     },
   },
   {
-    timestamps: { createdAt: "started_at", updatedAt: "last_updated" },
+    timestamps: true,
   },
 );
 
-/**
- * Middleware: Update the last_updated timestamp
- */
-AttemptSchema.pre("save", function (next) {
-  this.last_updated = Date.now();
-  next();
-});
+// /**
+//  * Instance Method: Calculate score and finalize the attempt
+//  * This fetches the options to verify correctness and updates the score.
+//  * @returns {Promise<Attempt>}
+//  */
+// AttemptSchema.methods.calculateAndSubmit = async function () {
+//   if (this.status === "submitted") {
+//     throw new Error("This attempt has already been submitted.");
+//   }
 
-/**
- * Instance Method: Calculate score and finalize the attempt
- * This fetches the options to verify correctness and updates the score.
- * @returns {Promise<Attempt>}
- */
-AttemptSchema.methods.calculateAndSubmit = async function () {
-  if (this.status === "submitted") {
-    throw new Error("This attempt has already been submitted.");
-  }
+//   const Option = mongoose.model("Option");
+//   let correctCount = 0;
 
-  const Option = mongoose.model("Option");
-  let correctCount = 0;
+//   // Validate each answer against the Option model
+//   for (let answer of this.answers) {
+//     const option = await Option.findById(answer.selected_option_id);
+//     if (option && option.is_correct) {
+//       answer.is_correct = true;
+//       correctCount++;
+//     } else {
+//       answer.is_correct = false;
+//     }
+//   }
 
-  // Validate each answer against the Option model
-  for (let answer of this.answers) {
-    const option = await Option.findById(answer.selected_option_id);
-    if (option && option.is_correct) {
-      answer.is_correct = true;
-      correctCount++;
-    } else {
-      answer.is_correct = false;
-    }
-  }
+//   this.score = correctCount;
+//   this.grade_percentage = (correctCount / this.answers.length) * 100;
+//   this.status = "submitted";
+//   this.completed_at = Date.now();
 
-  this.score = correctCount;
-  this.grade_percentage = (correctCount / this.answers.length) * 100;
-  this.status = "submitted";
-  this.completed_at = Date.now();
+//   return this.save();
+// };
 
-  return this.save();
-};
-
-/**
- * Static Method: Get all attempts for a specific user
- * @param {string} userId
- */
-AttemptSchema.statics.findByUser = function (userId) {
-  return this.find({ user_id: userId }).sort({ completed_at: -1 });
-};
+// /**
+//  * Static Method: Get all attempts for a specific user
+//  * @param {string} userId
+//  */
+// AttemptSchema.statics.findByUser = function (userId) {
+//   return this.find({ user_id: userId }).sort({ completed_at: -1 });
+// };
 
 const Attempt = mongoose.model("Attempt", AttemptSchema);
 export default Attempt;

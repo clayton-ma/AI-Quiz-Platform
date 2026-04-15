@@ -25,6 +25,7 @@ const userSchema = new mongoose.Schema({
   password: {
     type: String,
     required: true,
+    select: false,
   },
   firstname: {
     type: String,
@@ -34,11 +35,11 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true,
   },
-  role: {
+  status: {
     type: String,
-    enum: ["teacher", "student"],
+    enum: ["pending", "active", "inactive"],
     required: true,
-    default: "student",
+    default: "pending",
   },
 });
 

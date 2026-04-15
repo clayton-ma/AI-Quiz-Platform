@@ -16,7 +16,7 @@ import { isValidEmail, isValidPassword } from "@/utils/validationFunction";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { loginUser } from "../api";
-import showNotification from "../../../components/ui/showNotification";
+import ShowNotification from "../../../components/ui/ShowNotification";
 import { useAuth } from "../../../app/providers/AuthContext";
 
 export default function Login() {
@@ -40,7 +40,7 @@ export default function Login() {
     if (form.validate()) {
       try {
         await loginUser(values);
-        showNotification({
+        ShowNotification({
           id: "login-success",
           title: "Welcome back",
           message: "You have successfully logged in.",
@@ -52,7 +52,7 @@ export default function Login() {
         console.log("Refreshed user");
         navigate("/");
       } catch (err) {
-        showNotification({
+        ShowNotification({
           id: "login-error",
           title: "Login Failed",
           message: err.message || "An error occurred during login",

@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import paginate from "mongoose-paginate-v2";
 const { Schema } = mongoose;
 
 /**
@@ -8,31 +9,18 @@ const { Schema } = mongoose;
  * @property {mongoose.Types.ObjectId[]} options - Array of Option references.
  */
 
-const QuestionSchema = new Schema(
-  {
-    content: {
-      type: String,
-      required: [true, "Question content is required"],
-      trim: true,
-    },
-    type: {
-      type: String,
-      enum: ["multiple-choice", "true-false"],
-      default: "multiple-choice",
-    },
-    options: [
-      {
-        type: Schema.Types.ObjectId,
-        ref: "Option",
-      },
-    ],
+const QuestionSchema = new Schema({
+  content: {
+    type: String,
+    required: [true, "Question content is required"],
   },
-  { timestamps: true },
-);
-
-// Ensure virtuals are included
-QuestionSchema.set("toObject", { virtuals: true });
-QuestionSchema.set("toJSON", { virtuals: true });
+  options: [
+    {
+      type: Schema.Types.ObjectId,
+      ref: "Option",
+    },
+  ],
+});
 
 /**
  * Middleware: Cleanup
@@ -43,29 +31,11 @@ QuestionSchema.pre(
   { document: true, query: false },
   async function (next) {
     await mongoose.model("Option").deleteMany({ _id: { $in: this.options } });
-    next();
+    next;
   },
 );
 
-/**
- * Instance Method: Add an option to this question
- * @param {Object} optionData
- * @returns {Promise<Question>}
- */
-QuestionSchema.methods.addOption = async function (optionData) {
-  const Option = mongoose.model("Option");
-  const newOption = await Option.create(optionData);
-  this.options.push(newOption._id);
-  return this.save();
-};
-
-/**
- * Virtual: Get only the correct options for this question
- */
-QuestionSchema.virtual("correct_options").get(function () {
-  if (!this.populated("options")) return [];
-  return this.options.filter((opt) => opt.is_correct);
-});
+QuestionSchema.plugin(paginate);
 
 const Question = mongoose.model("Question", QuestionSchema);
 export default Question;

@@ -1,8 +1,100 @@
 import asyncHandler from "express-async-handler";
 import Group from "../models/group.js";
+import User from "../models/user.js";
+import { body, query, validationResult } from "express-validator";
+import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
 
 // Helper to handle "either array or none" logic
 const toArray = (val) => (Array.isArray(val) ? val : []);
+
+const groupValidator = () => {
+  return [
+    body("name").notEmpty().withMessage("Group name is required"),
+    body("members")
+      .notEmpty()
+      .isArray()
+      .withMessage("Members must be an array"),
+    body("members.*.email").notEmpty().withMessage("Member email is required"),
+    body("members.*.role")
+      .notEmpty()
+      .withMessage("Member role is required")
+      .isIn(["admin", "member"])
+      .withMessage("Role must be either admin or member"),
+  ];
+};
+
+const updateGroupValidator = () => {
+  return [
+    body("name").notEmpty().withMessage("Group name is required"),
+    body("memberToMerge")
+      .optional()
+      .isArray()
+      .withMessage("Members must be an array"),
+    body("memberToMerge.*.email")
+      .notEmpty()
+      .withMessage("Member email is required"),
+    body("memberToMerge.*.role")
+      .notEmpty()
+      .withMessage("Member role is required")
+      .isIn(["admin", "member"])
+      .withMessage("Role must be either admin or member"),
+    body("memberToDelete")
+      .optional()
+      .isArray()
+      .withMessage("Members must be an array"),
+  ];
+};
+
+/**
+ * @desc List all groups user is involved in
+ * @access Authenticated
+ */
+export const listGroups = [
+  query("search").optional().trim(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
+
+    const search = req.query.search || "";
+    const userId = req.user.user_id;
+
+    let filter = {
+      "members.user": userId,
+      name: new RegExp(search, "i"),
+    };
+
+    const groupPage = await Group.find(filter)
+      .select("name admins members")
+      .sort({ name: 1 })
+      .paginate({ ...req.paginate });
+
+    const data = groupPage.docs.map((group) => ({
+      _id: group._id,
+      name: group.name,
+      isAdmin: group.members.some(
+        (m) =>
+          m.user &&
+          m.user.toString() === userId.toString() &&
+          m.role === "admin",
+      ),
+      memberCount: group.members.length,
+    }));
+
+    res
+      .status(200)
+      .links(
+        generatePaginationLinks(
+          req.originalUrl,
+          req.paginate.page,
+          groupPage.totalPages,
+          req.paginate.limit,
+        ),
+      )
+      .json(data);
+  }),
+];
 
 /**
  * @desc Get Group Details
@@ -12,30 +104,34 @@ const toArray = (val) => (Array.isArray(val) ? val : []);
  * @param {Object} res - Express response object
  */
 export const getGroup = asyncHandler(async (req, res) => {
-  // Check if the user has at least member access (set by authoriseGroupAccess middleware)
-  if (req.group.groupRight !== "admin" && req.group.groupRight !== "member") {
-    return res.status(403).json({ error: "Access Denied" });
-  }
+  const { id, right } = req.group;
+
+  const isAdmin = right === "admin";
+  const isMember = right === "member";
 
   let group;
 
   // admins can see both admin and member lists
-  if (req.group.groupRight === "admin") {
-    group = await Group.findById(req.params.groupId)
-      .populate("admins", "firstname lastname email -_id")
-      .populate("members", "firstname lastname email -_id");
-  }
-
-  // Members can only see the admin list (privacy: members cannot see other members)
-  if (req.group.groupRight === "member") {
-    group = await Group.findById(req.params.groupId).populate(
-      "admins",
-      "firstname lastname -_id",
+  if (isAdmin) {
+    group = await Group.findById(id).populate(
+      "members.user",
+      "firstname lastname email status",
     );
   }
 
+  // Members can only see the admin list (privacy: members cannot see other members)
+  if (isMember) {
+    group = await Group.findById(id).populate(
+      "members.user",
+      "firstname lastname email",
+    );
+
+    // Filter to only show admins to regular members
+    group.members = group.members.filter((m) => m.role === "admin");
+  }
+
   // Final check to ensure the group exists in the database
-  if (!group) return res.status(404).json({ error: "Group not found" });
+  if (!group) return res.status(404).json({ errors: "Group not found" });
 
   res.json(group);
 });
@@ -44,231 +140,210 @@ export const getGroup = asyncHandler(async (req, res) => {
  * @desc Create a new group
  * @access Authenticated
  */
-export const createGroup = asyncHandler(async (req, res) => {
-  const { name, adminIds, memberIds, quizIds } = req.body;
-  const creatorId = req.user.user_id;
+export const createGroup = [
+  groupValidator(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  let admins = toArray(adminIds);
-  const members = toArray(memberIds);
-  const quizzes = toArray(quizIds);
+    const { name, members } = req.body;
+    const creatorId = req.user.user_id;
 
-  // Add creator if not present
-  if (!admins.some((id) => id.toString() === creatorId.toString())) {
-    admins.push(creatorId);
-  }
+    const memberList = [];
+    for (const m of toArray(members)) {
+      let user = await User.findOne({ email: m.email });
+      if (!user) {
+        // Create a placeholder user if they don't exist yet
+        user = await User.create({
+          email: m.email,
+          firstname: "Pending",
+          lastname: "User",
+          password: Math.random().toString(36).slice(-10),
+          status: "pending", // Random temp password
+        });
+      }
+      memberList.push({ user: user._id, role: m.role });
+    }
 
-  const group = new Group({ name, admins, members, quizzes });
-  await group.save();
+    // Ensure creator is an admin in the list
+    const creatorIndex = memberList.findIndex(
+      (m) => m.user.toString() === creatorId,
+    );
+    if (creatorIndex === -1) {
+      memberList.push({ user: creatorId, role: "admin" });
+    } else {
+      memberList[creatorIndex].role = "admin";
+    }
 
-  res.status(201).json({ message: "Group created", groupId: group._id });
-});
+    const group = new Group({
+      name,
+      members: memberList,
+    });
+
+    await group.save();
+
+    res.status(201).json({
+      message: "Group created",
+      groupId: group._id,
+    });
+  }),
+];
 
 /**
  * @desc Update group metadata/arrays
  * @access admin
  */
-export const updateGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "Admin rights required" });
-  }
+export const updateGroup = [
+  updateGroupValidator(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  const { name, admins, members } = req.body;
-  const group = await Group.findById(req.params.groupId);
+    const { id, right } = req.group;
+    if (right !== "admin") {
+      return res.status(403).json({ errors: "Admin rights required" });
+    }
 
-  if (!group) return res.status(404).json({ error: "Group not found" });
+    const group = await Group.findById(id);
+    if (!group) return res.status(404).json({ errors: "Group not found" });
 
-  if (name) group.name = name;
+    const { name, membersToMerge, membersToDelete } = req.body;
+    group.name = name;
 
-  const notFoundEmails = [];
+    if (membersToMerge && Array.isArray(membersToMerge)) {
+      for (const m of membersToMerge) {
+        let user = await User.findOne({ email: m.email });
 
-  if (admins && Array.isArray(admins)) {
-    const User = Group.db.model("User");
-    const currentAdmins = await User.find({ _id: { $in: group.admins } });
-    const currentAdminEmails = currentAdmins.map((u) => u.email);
-
-    // Add new admins
-    for (const email of admins) {
-      if (!currentAdminEmails.includes(email)) {
-        try {
-          await group.addAdminByEmail(email);
-        } catch (e) {
-          notFoundEmails.push(email);
+        if (!user) {
+          user = await User.create({
+            email: m.email,
+            firstname: "Pending",
+            lastname: "User",
+            password: Math.random().toString(36).slice(-10),
+            status: "pending",
+          });
         }
+
+        await group.upsertMember(user._id, m.role);
       }
     }
-    // Remove admins not in the new list (preventing last admin removal)
-    for (const email of currentAdminEmails) {
-      if (!admins.includes(email) && group.admins.length > 1) {
-        await group.removeAdminByEmail(email);
-      }
+
+    if (membersToDelete && Array.isArray(membersToDelete)) {
+      const usersToDelete = await User.find({
+        email: { $in: membersToDelete },
+      }).select("_id");
+      const idsToDelete = usersToDelete.map((u) => u._id.toString());
+      group.members = group.members.filter(
+        (m) => !idsToDelete.includes(m.user.toString()),
+      );
     }
-  }
+    await group.save();
 
-  if (members && Array.isArray(members)) {
-    const User = Group.db.model("User");
-    const currentMembers = await User.find({ _id: { $in: group.members } });
-    const currentMemberEmails = currentMembers.map((u) => u.email);
-
-    // Add new members
-    for (const email of members) {
-      if (!currentMemberEmails.includes(email)) {
-        try {
-          await group.addMemberByEmail(email);
-        } catch (e) {
-          notFoundEmails.push(email);
-        }
-      }
-    }
-    // Remove members not in the new list
-    for (const email of currentMemberEmails) {
-      if (!members.includes(email)) {
-        await group.removeMemberByEmail(email);
-      }
-    }
-  }
-
-  if (notFoundEmails.length > 0) {
-    return res.status(400).json({
-      message: "Group updated with some errors",
-      error: `Users not found for emails: ${notFoundEmails.join(", ")}`,
-    });
-  }
-
-  await group.save();
-
-  res.status(200).json({ message: "Group updated successfully", group });
-});
+    res.status(200).json({ message: "Group updated successfully", group });
+  }),
+];
 
 /**
  * @desc Delete a group
  * @access admin
  */
 export const deleteGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "admin rights required" });
+  if (req.group.right !== "admin") {
+    return res.status(403).json({ errors: "admin rights required" });
   }
 
-  const group = await Group.findByIdAndDelete(req.params.groupId);
-  if (!group) return res.status(404).json({ error: "Group not found" });
+  const group = await Group.findByIdAndDelete(req.params.id);
+  if (!group) return res.status(404).json({ errors: "Group not found" });
 
   res.json({ message: "Group deleted successfully" });
 });
 
-/**
- * @desc List all groups where the user is either a member or an admin
- * @route GET /api/group
- * @access Authenticated
- * @returns {Promise<void>} JSON array of group objects with user-specific roles
- */
-export const listGroups = asyncHandler(async (req, res) => {
-  const userId = req.user.user_id;
+// /**
+//  * @desc Add a specific member
+//  * @access admin
+//  */
+// export const addMemberToGroup = asyncHandler(async (req, res) => {
+//   if (req.group.right !== "admin") {
+//     return res.status(403).json({ errors: "admin rights required" });
+//   }
 
-  // Find groups where user exists in either the members or admins array
-  const groups = await Group.find({
-    $or: [{ members: userId }, { admins: userId }],
-  }).select("name admins members");
+//   const { userId } = req.body;
+//   const group = await Group.findById(req.params.id);
 
-  // Transform the database documents into a simplified list for the UI
-  const groupList = groups.map((group) => {
-    // Determine the user's highest level of access in this specific group
-    const isAdmin = group.admins.some(
-      (id) => id.toString() === userId.toString(),
-    );
+//   if (group.members.includes(userId))
+//     return res.status(400).json({ errors: "User already a member" });
+//   if (group.admins.includes(userId))
+//     return res.status(400).json({ errors: "User is an admin" });
 
-    return {
-      _id: group._id,
-      name: group.name,
-      role: isAdmin ? "admin" : "member",
-      // Total count of all participants for display purposes
-      memberCount: group.members.length,
-    };
-  });
+//   await group.addMember(userId);
+//   res.json({ message: "Member added successfully" });
+// });
 
-  res.json(groupList);
-});
+// /**
+//  * @desc Remove a specific member
+//  * @access admin
+//  */
+// export const removeMemberFromGroup = asyncHandler(async (req, res) => {
+//   if (req.group.right !== "admin") {
+//     return res.status(403).json({ errors: "Admin rights required" });
+//   }
 
-/**
- * @desc Add a specific member
- * @access admin
- */
-export const addMemberToGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "admin rights required" });
-  }
+//   const { id, userId } = req.params;
+//   const group = await Group.findById(id);
+//   if (!group.members.includes(userId)) {
+//     return res.status(400).json({ errors: "User is not a member" });
+//   }
 
-  const { userId } = req.body;
-  const group = await Group.findById(req.params.groupId);
+//   await group.removeMember(userId);
+//   res.json({ message: "Member removed successfully" });
+// });
 
-  if (group.members.includes(userId))
-    return res.status(400).json({ error: "User already a member" });
-  if (group.admins.includes(userId))
-    return res.status(400).json({ error: "User is an admin" });
+// /**
+//  * @desc Promote a user to admin
+//  * @access admin
+//  */
+// export const addAdminToGroup = asyncHandler(async (req, res) => {
+//   if (req.group.right !== "admin") {
+//     return res.status(403).json({ errors: "Admin rights required" });
+//   }
 
-  await group.addMember(userId);
-  res.json({ message: "Member added successfully" });
-});
+//   const { userId } = req.body;
+//   const group = await Group.findById(req.params.id);
 
-/**
- * @desc Remove a specific member
- * @access admin
- */
-export const removeMemberFromGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "Admin rights required" });
-  }
+//   if (group.admins.includes(userId))
+//     return res.status(400).json({ errors: "User already an admin" });
 
-  const { groupId, userId } = req.params;
-  const group = await Group.findById(groupId);
-  if (!group.members.includes(userId)) {
-    return res.status(400).json({ error: "User is not a member" });
-  }
+//   if (group.members.includes(userId)) await group.removeMember(userId);
 
-  await group.removeMember(userId);
-  res.json({ message: "Member removed successfully" });
-});
+//   await group.addAdmin(userId);
+//   res.json({ message: "Admin promoted successfully" });
+// });
 
-/**
- * @desc Promote a user to admin
- * @access admin
- */
-export const addAdminToGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "Admin rights required" });
-  }
+// /**
+//  * @desc Demote/Remove an admin
+//  * @access admin
+//  */
+// export const removeAdminFromGroup = asyncHandler(async (req, res) => {
+//   if (req.group.right !== "admin") {
+//     return res.status(403).json({ errors: "Admin rights required" });
+//   }
 
-  const { userId } = req.body;
-  const group = await Group.findById(req.params.groupId);
+//   const { userId } = req.params;
+//   const group = await Group.findById(req.params.id);
 
-  if (group.admins.includes(userId))
-    return res.status(400).json({ error: "User already an admin" });
+//   if (!group.admins.includes(userId)) {
+//     return res.status(400).json({ errors: "User is not an admin" });
+//   }
 
-  if (group.members.includes(userId)) await group.removeMember(userId);
+//   // Prevent removing the last admin (soft-lock prevention)
+//   if (group.admins.length <= 1 && group.admins.includes(userId)) {
+//     return res.status(400).json({ errors: "Cannot remove the last admin" });
+//   }
 
-  await group.addAdmin(userId);
-  res.json({ message: "Admin promoted successfully" });
-});
-
-/**
- * @desc Demote/Remove an admin
- * @access admin
- */
-export const removeAdminFromGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "Admin rights required" });
-  }
-
-  const { userId } = req.params;
-  const group = await Group.findById(req.params.groupId);
-
-  if (!group.admins.includes(userId)) {
-    return res.status(400).json({ error: "User is not an admin" });
-  }
-
-  // Prevent removing the last admin (soft-lock prevention)
-  if (group.admins.length <= 1 && group.admins.includes(userId)) {
-    return res.status(400).json({ error: "Cannot remove the last admin" });
-  }
-
-  await group.removeAdmin(userId);
-  res.json({ message: "Admin removed successfully" });
-});
+//   await group.removeAdmin(userId);
+//   res.json({ message: "Admin removed successfully" });
+// });

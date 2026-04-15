@@ -2,21 +2,25 @@ import asyncHandler from "express-async-handler";
 import Group from "../models/group.js";
 
 const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
-  const { groupId } = req.params;
+  const { id } = req.params;
 
-  const group = await Group.findById(groupId);
-  if (!group) return res.status(404).json({ error: "Group not found" });
+  const group = await Group.findById(id);
+  if (!group) return res.status(404).json({ errors: "Group not found" });
 
-  let groupRight = "forbidden";
+  let right = "forbidden";
 
-  if (group.isAdmin(req.user.user_id)) {
-    groupRight = "admin";
-  } else if (group.isMember(req.user.user_id)) {
-    groupRight = "member";
-  } else {
-    return res.status(403).json({ error: "Forbidden" });
+  const member = group.members.find(
+    (m) => m.user && m.user.toString() === req.user.user_id,
+  );
+  if (!member) {
+    return res.status(403).json({ errors: "Forbidden" });
   }
-  req.group = { groupRight };
+
+  right = member.role;
+  if (right === "forbidden")
+    return res.status(403).json({ errors: "Forbidden" });
+
+  req.group = { id, right };
 
   next();
 });

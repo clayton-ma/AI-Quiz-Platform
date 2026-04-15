@@ -28,13 +28,13 @@ export async function getFile(req, res) {
     stream.pipe(res);
   } catch (err) {
     console.error(err);
-    res.status(500).json({ error: "Failed to fetch file" });
+    res.status(500).json({ errors: "Failed to fetch file" });
   }
 }
 
 export async function uploadFile(req, res) {
   try {
-    if (!req.file) return res.status(400).json({ error: "No file uploaded" });
+    if (!req.file) return res.status(400).json({ errors: "No file uploaded" });
 
     const objectName = `${Date.now()}-${req.file.originalname}`;
 
@@ -64,7 +64,7 @@ export async function uploadFile(req, res) {
     res.json({ message: "Upload successful", name: fileDoc.name });
   } catch (err) {
     console.error(err);
-    res.status(500).json({ error: "Upload failed", message: err });
+    res.status(500).json({ errors: "Upload failed", message: err });
   }
 }
 
@@ -77,15 +77,15 @@ export async function listFiles(req, res) {
 
     res.json(files);
   } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: "Failed to list files" });
+    console.errors(err);
+    res.status(500).json({ errors: "Failed to list files" });
   }
 }
 
 export async function deleteFile(req, res) {
   try {
     const fileDoc = req.fileDoc;
-    if (!fileDoc) return res.status(404).json({ error: "File not found" });
+    if (!fileDoc) return res.status(404).json({ errors: "File not found" });
 
     // Remove from MinIO
     await deleteObject(fileDoc.name);
@@ -101,6 +101,6 @@ export async function deleteFile(req, res) {
     res.json({ message: "File deleted", name: fileDoc.originalName });
   } catch (err) {
     console.error(err);
-    res.status(500).json({ error: "Failed to delete file" });
+    res.status(500).json({ errors: "Failed to delete file" });
   }
 }

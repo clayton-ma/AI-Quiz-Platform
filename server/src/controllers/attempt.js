@@ -1,99 +1,168 @@
 import Attempt from "../models/attempt.js";
 import Quiz from "../models/quiz.js";
 import asyncHandler from "express-async-handler";
+import Option from "../models/option.js";
 
-/**
- * @desc Start a new quiz attempt
- * @route POST /api/attempt
- * @access Authenticated
- */
-export const startAttempt = asyncHandler(async (req, res) => {
-  const { quiz_id } = req.body;
+export const submitAttempt = asyncHandler(async (req, res) => {
+  const { answers } = req.body;
   const userId = req.user.user_id;
+  const quizId = req.params.id;
 
-  const quiz = await Quiz.findById(quiz_id);
-  if (!quiz) {
-    return res.status(404).json({ error: "Quiz not found" });
+  const quiz = await Quiz.findById(quizId);
+  if (!quiz || quiz.status !== "published") {
+    return res
+      .status(400)
+      .json({ errors: "Cannot submit to a non-published or missing quiz" });
+  }
+
+  let correctCount = 0;
+  for (let answer of answers) {
+    const option = await Option.findById(answer.selected_option_id);
+    if (option && option.is_correct) {
+      answer.is_correct = true;
+      correctCount++;
+    } else {
+      answer.is_correct = false;
+    }
   }
 
   const attempt = new Attempt({
     user_id: userId,
-    quiz_id: quiz_id,
-    status: "saved",
+    quiz_id: quizId,
+    answers: answers,
+    status: "submitted",
+    score: correctCount,
+    grade_percentage:
+      answers.length > 0 ? (correctCount / answers.length) * 100 : 0,
   });
 
   await attempt.save();
-  res.status(201).json(attempt);
+
+  res.status(201).json({
+    message: "Quiz submitted successfully",
+    score: attempt.score,
+    grade_percentage: attempt.grade_percentage,
+    attemptId: attempt._id,
+  });
 });
 
-/**
- * @desc Save progress of a quiz attempt without submitting
- * @route PUT /api/attempt/:id
- * @access Authenticated
- */
-export const saveAttempt = asyncHandler(async (req, res) => {
-  const { answers } = req.body;
-  const attempt = await Attempt.findById(req.params.id);
+export const getAttemptResults = asyncHandler(async (req, res) => {
+  const userId = req.user.user_id;
+  const quizId = req.params.id;
 
-  if (!attempt) {
-    return res.status(404).json({ error: "Attempt not found" });
-  }
+  const attempts = await Attempt.find({
+    user_id: userId,
+    quiz_id: quizId,
+    status: "submitted",
+  })
+    .sort({ completed_at: -1 })
+    .populate("quiz_id", "name")
+    .populate({
+      path: "answers.question_id",
+      model: "Question",
+      select: "content type",
+    })
+    .populate({
+      path: "answers.selected_option_id",
+      model: "Option",
+      select: "content is_correct",
+    });
 
-  if (attempt.user_id.toString() !== req.user.user_id) {
-    return res.status(403).json({ error: "Forbidden" });
-  }
-
-  if (attempt.status === "submitted") {
-    return res.status(400).json({ error: "Cannot update a submitted attempt" });
-  }
-
-  if (answers) attempt.answers = answers;
-  await attempt.save();
-  res.json(attempt);
+  res.json(attempts);
 });
 
-/**
- * @desc Submit a quiz attempt and calculate score
- * @route POST /api/attempt/:id/submit
- * @access Authenticated
- */
-export const submitAttempt = asyncHandler(async (req, res) => {
-  const { answers } = req.body;
-  const attempt = await Attempt.findById(req.params.id);
+// /**
+//  * @desc Start a new quiz attempt
+//  * @route POST /api/attempt
+//  * @access Authenticated
+//  */
+// export const startAttempt = asyncHandler(async (req, res) => {
+//   const { quiz_id } = req.body;
+//   const userId = req.user.user_id;
 
-  if (!attempt) {
-    return res.status(404).json({ error: "Attempt not found" });
-  }
+//   const quiz = await Quiz.findById(quiz_id);
+//   if (!quiz) {
+//     return res.status(404).json({ errors: "Quiz not found" });
+//   }
 
-  if (attempt.user_id.toString() !== req.user.user_id) {
-    return res.status(403).json({ error: "Forbidden" });
-  }
+//   const attempt = new Attempt({
+//     user_id: userId,
+//     quiz_id: quiz_id,
+//     status: "saved",
+//   });
 
-  if (answers) {
-    attempt.answers = answers;
-  }
+//   await attempt.save();
+//   res.status(201).json(attempt);
+// });
 
-  await attempt.calculateAndSubmit();
-  res.json(attempt);
-});
+// /**
+//  * @desc Save progress of a quiz attempt without submitting
+//  * @route PUT /api/attempt/:id
+//  * @access Authenticated
+//  */
+// export const saveAttempt = asyncHandler(async (req, res) => {
+//   const { answers } = req.body;
+//   const attempt = await Attempt.findById(req.params.id);
 
-/**
- * @desc Get a specific attempt by ID
- * @route GET /api/attempt/:id
- * @access Authenticated
- */
-export const getAttempt = asyncHandler(async (req, res) => {
-  const attempt = await Attempt.findById(req.params.id)
-    .populate("quiz_id", "title")
-    .populate("answers.question_id", "content");
+//   if (!attempt) {
+//     return res.status(404).json({ errors: "Attempt not found" });
+//   }
 
-  if (!attempt) {
-    return res.status(404).json({ error: "Attempt not found" });
-  }
+//   if (attempt.user_id.toString() !== req.user.user_id) {
+//     return res.status(403).json({ errors: "Forbidden" });
+//   }
 
-  if (attempt.user_id.toString() !== req.user.user_id) {
-    return res.status(403).json({ error: "Forbidden" });
-  }
+//   if (attempt.status === "submitted") {
+//     return res.status(400).json({ errors: "Cannot update a submitted attempt" });
+//   }
 
-  res.json(attempt);
-});
+//   if (answers) attempt.answers = answers;
+//   await attempt.save();
+//   res.json(attempt);
+// });
+
+// /**
+//  * @desc Submit a quiz attempt and calculate score
+//  * @route POST /api/attempt/:id/submit
+//  * @access Authenticated
+//  */
+// export const submitAttempt = asyncHandler(async (req, res) => {
+//   const { answers } = req.body;
+//   const attempt = await Attempt.findById(req.params.id);
+
+//   if (!attempt) {
+//     return res.status(404).json({ errors: "Attempt not found" });
+//   }
+
+//   if (attempt.user_id.toString() !== req.user.user_id) {
+//     return res.status(403).json({ errors: "Forbidden" });
+//   }
+
+//   if (answers) {
+//     attempt.answers = answers;
+//   }
+
+//   await attempt.calculateAndSubmit();
+//   res.json(attempt);
+// });
+
+// /**
+//  * @desc Get a specific attempt by ID
+//  * @route GET /api/attempt/:id
+//  * @access Authenticated
+//  */
+// export const getAttempt = asyncHandler(async (req, res) => {
+//   const attempt = await Attempt.findById(req.params.id)
+//     .populate("quiz_id", "title")
+//     .populate("answers.question_id", "content");
+
+//   if (!attempt) {
+//     return res.status(404).json({ errors: "Attempt not found" });
+//   }
+
+//   if (attempt.user_id.toString() !== req.user.user_id) {
+//     return res.status(403).json({ errors: "Forbidden" });
+//   }
+
+//   res.json(attempt);
+// });

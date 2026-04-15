@@ -23,7 +23,7 @@ export const registerUser = async (userInfo) => {
   // Handle server-side validation or connection errors
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Registration failed");
+    throw new Error(data.errors || "Registration failed");
   }
 };
 
@@ -46,7 +46,7 @@ export const loginUser = async (loginInfo) => {
   // Check if the response status is in the 200-299 range
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Login failed");
+    throw new Error(data.errors || "Login failed");
   }
 
   // Assuming the response contains the JWT token

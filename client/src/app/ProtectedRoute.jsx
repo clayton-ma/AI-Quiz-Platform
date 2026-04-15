@@ -1,5 +1,5 @@
 import { Navigate, Outlet, useLocation } from "react-router-dom";
-import showNotification from "../components/ui/showNotification";
+import ShowNotification from "../components/ui/ShowNotification";
 import { useAuth } from "./providers/AuthContext";
 import LoadingState from "../components/ui/LoadingState";
 
@@ -28,7 +28,7 @@ export default function ProtectedRoute() {
   // redirect the user back to their intended destination after successful login.
   if (!isLoggedIn) {
     // Trigger a global notification to inform the user why they were redirected
-    showNotification({
+    ShowNotification({
       id: "auth-required",
       title: "Authentication Required",
       message: "Please login before accessing this page",

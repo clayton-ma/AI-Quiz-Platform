@@ -15,7 +15,7 @@ export const fetchUser = async () => {
 
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to fetch user");
+    throw new Error(data.errors || "Failed to fetch user");
   }
 
   return await response.json();
@@ -38,9 +38,9 @@ export const updateUser = async (userData) => {
   });
 
   if (!response.ok) {
-    // Attempt to extract specific error message from server response
+    // Attempt to extract specific errors message from server response
     const data = await response.json();
-    throw new Error(data.error || "Failed to update user");
+    throw new Error(data.errors || "Failed to update user");
   }
 
   return await response.json();
@@ -59,6 +59,6 @@ export const deleteUser = async () => {
 
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Failed to delete user");
+    throw new Error(data.errors || "Failed to delete user");
   }
 };
