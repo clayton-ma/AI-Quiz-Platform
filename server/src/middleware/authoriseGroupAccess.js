@@ -18,7 +18,7 @@ const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
 
   groupRight = member.role;
 
-  req.group = { groupRight };
+  req.group = { id, groupRight };
 
   next();
 });

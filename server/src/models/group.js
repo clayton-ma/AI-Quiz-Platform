@@ -82,6 +82,19 @@ const GroupSchema = new Schema({
 //       m.user && m.user.toString() === userId.toString() && m.role === "admin",
 //   );
 // };
+GroupSchema.methods.upsertMember = function (userId, role) {
+  const existing = this.members.find(
+    (m) => m.user.toString() === userId.toString(),
+  );
+
+  if (existing) {
+    // 🔁 role update
+    existing.role = role;
+  } else {
+    // ➕ new member
+    this.members.push({ user: userId, role });
+  }
+};
 
 GroupSchema.pre("save", async function () {
   if (!this.isModified("name")) return;

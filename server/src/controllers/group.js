@@ -23,6 +23,28 @@ const groupValidator = () => {
   ];
 };
 
+const updateGroupValidator = () => {
+  return [
+    body("name").notEmpty().withMessage("Group name is required"),
+    body("memberToMerge")
+      .optional()
+      .isArray()
+      .withMessage("Members must be an array"),
+    body("memberToMerge.*.email")
+      .notEmpty()
+      .withMessage("Member email is required"),
+    body("memberToMerge.*.role")
+      .notEmpty()
+      .withMessage("Member role is required")
+      .isIn(["admin", "member"])
+      .withMessage("Role must be either admin or member"),
+    body("memberToDelete")
+      .optional()
+      .isArray()
+      .withMessage("Members must be an array"),
+  ];
+};
+
 /**
  * @desc List all groups user is involved in
  * @access Authenticated
@@ -82,21 +104,23 @@ export const listGroups = [
  * @param {Object} res - Express response object
  */
 export const getGroup = asyncHandler(async (req, res) => {
-  const isAdmin = req.group.groupRight === "admin";
-  const isMember = req.group.groupRight === "member";
+  const { id, groupRight } = req.group;
+
+  const isAdmin = groupRight === "admin";
+  const isMember = groupRight === "member";
 
   let group;
 
   // admins can see both admin and member lists
   if (isAdmin) {
-    group = await Group.findById(req.params.id)
+    group = await Group.findById(id)
       .select("-quizzes")
       .populate("members.user", "firstname lastname email");
   }
 
   // Members can only see the admin list (privacy: members cannot see other members)
   if (isMember) {
-    group = await Group.findById(req.params.id)
+    group = await Group.findById(id)
       .select("-quizzes")
       .populate("members.user", "firstname lastname email");
 
@@ -169,52 +193,57 @@ export const createGroup = [
  * @desc Update group metadata/arrays
  * @access admin
  */
-export const updateGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
-    return res.status(403).json({ error: "Admin rights required" });
-  }
+export const updateGroup = [
+  updateGroupValidator(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  const { name, admins, members } = req.body;
-  const group = await Group.findById(req.params.id);
+    const { id, groupRight } = req.group;
+    if (groupRight !== "admin") {
+      return res.status(403).json({ error: "Admin rights required" });
+    }
 
-  if (!group) return res.status(404).json({ error: "Group not found" });
+    const group = await Group.findById(id);
+    if (!group) return res.status(404).json({ error: "Group not found" });
 
-  if (name) group.name = name;
+    const { name, membersToMerge, membersToDelete } = req.body;
+    group.name = name;
 
-  const notFoundEmails = [];
+    if (membersToMerge && Array.isArray(membersToMerge)) {
+      for (const m of membersToMerge) {
+        let user = await User.findOne({ email: m.email });
 
-  if (admins && Array.isArray(admins)) {
-    for (const email of admins) {
-      try {
-        await group.addAdminByEmail(email);
-      } catch (e) {
-        notFoundEmails.push(email);
+        if (!user) {
+          user = await User.create({
+            email: m.email,
+            firstname: "Pending",
+            lastname: "User",
+            password: Math.random().toString(36).slice(-10),
+            status: "pending",
+          });
+        }
+
+        await group.upsertMember(user._id, m.role);
       }
     }
-  }
 
-  if (members && Array.isArray(members)) {
-    for (const email of members) {
-      try {
-        console.log(email);
-        await group.addMemberByEmail(email);
-      } catch (e) {
-        notFoundEmails.push(email);
-      }
+    if (membersToDelete && Array.isArray(membersToDelete)) {
+      const usersToDelete = await User.find({
+        email: { $in: membersToDelete },
+      }).select("_id");
+      const idsToDelete = usersToDelete.map((u) => u._id.toString());
+      group.members = group.members.filter(
+        (m) => !idsToDelete.includes(m.user.toString()),
+      );
     }
-  }
+    await group.save();
 
-  if (notFoundEmails.length > 0) {
-    return res.status(400).json({
-      message: "Group updated with some errors",
-      error: `Users not found for emails: ${notFoundEmails.join(", ")}`,
-    });
-  }
-
-  await group.save();
-
-  res.status(200).json({ message: "Group updated successfully", group });
-});
+    res.status(200).json({ message: "Group updated successfully", group });
+  }),
+];
 
 /**
  * @desc Delete a group
