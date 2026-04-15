@@ -40,11 +40,6 @@ const AttemptSchema = new Schema(
       type: Number,
       default: 0,
     },
-    started_at: {
-      type: Date,
-      default: Date.now,
-    },
-    completed_at: Date,
     answers: [
       {
         question_id: {
@@ -57,7 +52,6 @@ const AttemptSchema = new Schema(
           ref: "Option",
           required: true,
         },
-        is_correct: { type: Boolean, default: false },
       },
     ],
     status: {
@@ -67,17 +61,9 @@ const AttemptSchema = new Schema(
     },
   },
   {
-    timestamps: { createdAt: "started_at", updatedAt: "last_updated" },
+    timestamps: true,
   },
 );
-
-/**
- * Middleware: Update the last_updated timestamp
- */
-AttemptSchema.pre("save", function (next) {
-  this.last_updated = Date.now();
-  next();
-});
 
 // /**
 //  * Instance Method: Calculate score and finalize the attempt

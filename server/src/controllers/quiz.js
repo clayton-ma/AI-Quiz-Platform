@@ -334,71 +334,71 @@ export const publishQuiz = asyncHandler(async (req, res) => {
   res.json({ message: "Quiz published successfully", quiz });
 });
 
-export const submitQuiz = asyncHandler(async (req, res) => {
-  const { answers } = req.body;
-  const userId = req.user.user_id;
-  const quizId = req.params.id;
+// export const submitQuiz = asyncHandler(async (req, res) => {
+//   const { answers } = req.body;
+//   const userId = req.user.user_id;
+//   const quizId = req.params.id;
 
-  const quiz = await Quiz.findById(quizId);
-  if (!quiz || quiz.status !== "published") {
-    return res
-      .status(400)
-      .json({ error: "Cannot submit to a non-published or missing quiz" });
-  }
+//   const quiz = await Quiz.findById(quizId);
+//   if (!quiz || quiz.status !== "published") {
+//     return res
+//       .status(400)
+//       .json({ error: "Cannot submit to a non-published or missing quiz" });
+//   }
 
-  let correctCount = 0;
-  for (let answer of answers) {
-    const option = await Option.findById(answer.selected_option_id);
-    if (option && option.is_correct) {
-      answer.is_correct = true;
-      correctCount++;
-    } else {
-      answer.is_correct = false;
-    }
-  }
+//   let correctCount = 0;
+//   for (let answer of answers) {
+//     const option = await Option.findById(answer.selected_option_id);
+//     if (option && option.is_correct) {
+//       answer.is_correct = true;
+//       correctCount++;
+//     } else {
+//       answer.is_correct = false;
+//     }
+//   }
 
-  const attempt = new Attempt({
-    user_id: userId,
-    quiz_id: quizId,
-    answers: answers,
-    status: "submitted",
-    score: correctCount,
-    grade_percentage:
-      answers.length > 0 ? (correctCount / answers.length) * 100 : 0,
-    completed_at: Date.now(),
-  });
+//   const attempt = new Attempt({
+//     user_id: userId,
+//     quiz_id: quizId,
+//     answers: answers,
+//     status: "submitted",
+//     score: correctCount,
+//     grade_percentage:
+//       answers.length > 0 ? (correctCount / answers.length) * 100 : 0,
+//     completed_at: Date.now(),
+//   });
 
-  await attempt.save();
+//   await attempt.save();
 
-  res.status(201).json({
-    message: "Quiz submitted successfully",
-    score: attempt.score,
-    grade_percentage: attempt.grade_percentage,
-    attemptId: attempt._id,
-  });
-});
+//   res.status(201).json({
+//     message: "Quiz submitted successfully",
+//     score: attempt.score,
+//     grade_percentage: attempt.grade_percentage,
+//     attemptId: attempt._id,
+//   });
+// });
 
-export const getResults = asyncHandler(async (req, res) => {
-  const userId = req.user.user_id;
-  const quizId = req.params.id;
+// export const getResults = asyncHandler(async (req, res) => {
+//   const userId = req.user.user_id;
+//   const quizId = req.params.id;
 
-  const attempts = await Attempt.find({
-    user_id: userId,
-    quiz_id: quizId,
-    status: "submitted",
-  })
-    .sort({ completed_at: -1 })
-    .populate("quiz_id", "name")
-    .populate({
-      path: "answers.question_id",
-      model: "Question",
-      select: "content type",
-    })
-    .populate({
-      path: "answers.selected_option_id",
-      model: "Option",
-      select: "content is_correct",
-    });
+//   const attempts = await Attempt.find({
+//     user_id: userId,
+//     quiz_id: quizId,
+//     status: "submitted",
+//   })
+//     .sort({ completed_at: -1 })
+//     .populate("quiz_id", "name")
+//     .populate({
+//       path: "answers.question_id",
+//       model: "Question",
+//       select: "content type",
+//     })
+//     .populate({
+//       path: "answers.selected_option_id",
+//       model: "Option",
+//       select: "content is_correct",
+//     });
 
-  res.json(attempts);
-});
+//   res.json(attempts);
+// });

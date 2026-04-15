@@ -1,5 +1,6 @@
 import express from "express";
 import * as controller from "../controllers/quiz.js";
+import * as attemptController from "../controllers/attempt.js";
 import validateMongoId from "../middleware/validateMongoId.js";
 import authoriseQuizAccess from "../middleware/authoriseQuizAccess.js";
 import validatePaginateQueryParams from "../middleware/validatePaginateQueryParams.js";
@@ -39,13 +40,13 @@ router.post(
   "/:id/submit",
   validateMongoId("id"),
   authoriseQuizAccess,
-  controller.submitQuiz,
+  attemptController.submitAttempt,
 );
 router.get(
   "/:id/results",
   validateMongoId("id"),
   authoriseQuizAccess,
-  controller.getResults,
+  attemptController.getAttemptResults,
 );
 
 export default router;
