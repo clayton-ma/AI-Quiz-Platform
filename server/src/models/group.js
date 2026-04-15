@@ -18,7 +18,7 @@ const GroupSchema = new Schema({
       role: { type: String, enum: ["admin", "member"], default: "member" },
     },
   ],
-  quizzes: [{ type: Schema.Types.ObjectId, ref: "Quiz" }],
+  // quizzes: [{ type: Schema.Types.ObjectId, ref: "Quiz" }],
 });
 
 // GroupSchema.methods.addMember = async function (userId, role = "member") {

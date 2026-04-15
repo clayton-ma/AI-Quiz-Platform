@@ -13,27 +13,28 @@ const { Schema } = mongoose;
 const QuizSchema = new Schema(
   {
     name: { type: String, required: true },
-    description: String,
+    description: { type: String, required: false },
     status: {
       type: String,
       enum: ["draft", "published", "archived"],
       default: "draft",
     },
     instant_result: { type: Boolean, default: false },
-    length: { type: Number, default: 0 },
+    groups: [
+      {
+        type: Schema.Types.ObjectId,
+        ref: "Group",
+      },
+    ],
+    questions: [
+      {
+        type: Schema.Types.ObjectId,
+        ref: "Question",
+      },
+    ],
   },
   { timestamps: { createdAt: "created_at", updatedAt: "updated_at" } },
 );
-
-QuizSchema.set("toJSON", { virtuals: true });
-QuizSchema.set("toObject", { virtuals: true });
-
-// Virtual for 1:N relationship with Questions
-QuizSchema.virtual("questions", {
-  ref: "Question",
-  localField: "_id",
-  foreignField: "quiz_id",
-});
 
 QuizSchema.plugin(paginate);
 

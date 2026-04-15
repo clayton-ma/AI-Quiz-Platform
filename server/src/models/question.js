@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import paginate from "mongoose-paginate-v2";
 const { Schema } = mongoose;
 
 /**
@@ -13,7 +14,6 @@ const QuestionSchema = new Schema(
     content: {
       type: String,
       required: [true, "Question content is required"],
-      trim: true,
     },
     options: [
       {
@@ -24,10 +24,6 @@ const QuestionSchema = new Schema(
   },
   { timestamps: true },
 );
-
-// Ensure virtuals are included
-QuestionSchema.set("toObject", { virtuals: true });
-QuestionSchema.set("toJSON", { virtuals: true });
 
 /**
  * Middleware: Cleanup
@@ -41,26 +37,6 @@ QuestionSchema.pre(
     next();
   },
 );
-
-/**
- * Instance Method: Add an option to this question
- * @param {Object} optionData
- * @returns {Promise<Question>}
- */
-QuestionSchema.methods.addOption = async function (optionData) {
-  const Option = mongoose.model("Option");
-  const newOption = await Option.create(optionData);
-  this.options.push(newOption._id);
-  return this.save();
-};
-
-/**
- * Virtual: Get only the correct options for this question
- */
-QuestionSchema.virtual("correct_options").get(function () {
-  if (!this.populated("options")) return [];
-  return this.options.filter((opt) => opt.is_correct);
-});
 
 QuestionSchema.plugin(paginate);
 

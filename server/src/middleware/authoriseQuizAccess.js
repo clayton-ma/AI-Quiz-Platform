@@ -8,24 +8,29 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
   const quiz = await Quiz.findById(id);
   if (!quiz) return res.status(404).json({ error: "Quiz not found" });
 
-  let quizRight = "forbidden";
+  let right = "forbidden";
 
-  const adminGroups = await Group.findByUserAndRole(req.user.user_id, "admin");
-  if (adminGroups.length > 0) {
-    quizRight = "admin";
-  }
-  const memberGroups = await Group.findByUserAndRole(
-    req.user.user_id,
-    "member",
-  );
-  if (memberGroups.length > 0) {
-    quizRight = "member";
+  const quizGroupIds = quiz.groups;
+
+  const adminGroup = await Group.findOne({
+    _id: { $in: quizGroupIds },
+    members: { $elemMatch: { user: req.user.user_id, role: "admin" } },
+  });
+
+  if (adminGroup) {
+    right = "admin";
+  } else {
+    const memberGroup = await Group.findOne({
+      _id: { $in: quizGroupIds },
+      "members.user": req.user.user_id,
+    });
+    if (memberGroup) right = "member";
   }
 
-  if (quizRight === "forbidden")
+  if (right === "forbidden")
     return res.status(403).json({ error: "Forbidden" });
 
-  req.quiz = { id, quizRight };
+  req.quiz = { id, right };
 
   next();
 });

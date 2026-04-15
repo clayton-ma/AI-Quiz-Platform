@@ -104,25 +104,27 @@ export const listGroups = [
  * @param {Object} res - Express response object
  */
 export const getGroup = asyncHandler(async (req, res) => {
-  const { id, groupRight } = req.group;
+  const { id, right } = req.group;
 
-  const isAdmin = groupRight === "admin";
-  const isMember = groupRight === "member";
+  const isAdmin = right === "admin";
+  const isMember = right === "member";
 
   let group;
 
   // admins can see both admin and member lists
   if (isAdmin) {
-    group = await Group.findById(id)
-      .select("-quizzes")
-      .populate("members.user", "firstname lastname email");
+    group = await Group.findById(id).populate(
+      "members.user",
+      "firstname lastname email",
+    );
   }
 
   // Members can only see the admin list (privacy: members cannot see other members)
   if (isMember) {
-    group = await Group.findById(id)
-      .select("-quizzes")
-      .populate("members.user", "firstname lastname email");
+    group = await Group.findById(id).populate(
+      "members.user",
+      "firstname lastname email",
+    );
 
     // Filter to only show admins to regular members
     group.members = group.members.filter((m) => m.role === "admin");
@@ -201,8 +203,8 @@ export const updateGroup = [
       return res.status(400).json({ errors: errors.array() });
     }
 
-    const { id, groupRight } = req.group;
-    if (groupRight !== "admin") {
+    const { id, right } = req.group;
+    if (right !== "admin") {
       return res.status(403).json({ error: "Admin rights required" });
     }
 
@@ -250,7 +252,7 @@ export const updateGroup = [
  * @access admin
  */
 export const deleteGroup = asyncHandler(async (req, res) => {
-  if (req.group.groupRight !== "admin") {
+  if (req.group.right !== "admin") {
     return res.status(403).json({ error: "admin rights required" });
   }
 
@@ -265,7 +267,7 @@ export const deleteGroup = asyncHandler(async (req, res) => {
 //  * @access admin
 //  */
 // export const addMemberToGroup = asyncHandler(async (req, res) => {
-//   if (req.group.groupRight !== "admin") {
+//   if (req.group.right !== "admin") {
 //     return res.status(403).json({ error: "admin rights required" });
 //   }
 
@@ -286,7 +288,7 @@ export const deleteGroup = asyncHandler(async (req, res) => {
 //  * @access admin
 //  */
 // export const removeMemberFromGroup = asyncHandler(async (req, res) => {
-//   if (req.group.groupRight !== "admin") {
+//   if (req.group.right !== "admin") {
 //     return res.status(403).json({ error: "Admin rights required" });
 //   }
 
@@ -305,7 +307,7 @@ export const deleteGroup = asyncHandler(async (req, res) => {
 //  * @access admin
 //  */
 // export const addAdminToGroup = asyncHandler(async (req, res) => {
-//   if (req.group.groupRight !== "admin") {
+//   if (req.group.right !== "admin") {
 //     return res.status(403).json({ error: "Admin rights required" });
 //   }
 
@@ -326,7 +328,7 @@ export const deleteGroup = asyncHandler(async (req, res) => {
 //  * @access admin
 //  */
 // export const removeAdminFromGroup = asyncHandler(async (req, res) => {
-//   if (req.group.groupRight !== "admin") {
+//   if (req.group.right !== "admin") {
 //     return res.status(403).json({ error: "Admin rights required" });
 //   }
 

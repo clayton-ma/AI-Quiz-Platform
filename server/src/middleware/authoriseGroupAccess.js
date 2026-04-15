@@ -7,7 +7,7 @@ const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
   const group = await Group.findById(id);
   if (!group) return res.status(404).json({ error: "Group not found" });
 
-  let groupRight = "forbidden";
+  let right = "forbidden";
 
   const member = group.members.find(
     (m) => m.user && m.user.toString() === req.user.user_id,
@@ -16,11 +16,11 @@ const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
     return res.status(403).json({ error: "Forbidden" });
   }
 
-  groupRight = member.role;
-  if (groupRight === "forbidden")
+  right = member.role;
+  if (right === "forbidden")
     return res.status(403).json({ error: "Forbidden" });
 
-  req.group = { id, groupRight };
+  req.group = { id, right };
 
   next();
 });

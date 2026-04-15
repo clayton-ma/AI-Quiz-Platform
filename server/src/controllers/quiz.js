@@ -1,5 +1,7 @@
 import Quiz from "../models/quiz.js";
 import Group from "../models/group.js";
+import User from "../models/user.js";
+import Question from "../models/question.js";
 import asyncHandler from "express-async-handler";
 import Attempt from "../models/attempt.js";
 import { body, query, validationResult } from "express-validator";
@@ -20,7 +22,8 @@ const quizValidator = () => {
       .isBoolean()
       .withMessage("instant_result must be a boolean"),
     body("groupIds")
-      .optional()
+      .notEmpty()
+      .withMessage("groupIds is required")
       .isArray()
       .withMessage("groupIds must be an array")
       .isMongoId()
@@ -51,13 +54,15 @@ export const listQuizzes = [
     const userId = req.user.user_id;
     const { groupId, name, status, sort } = req.query;
 
-    let groupFilter = { "members.user": userId };
-    if (groupId) groupFilter._id = groupId;
+    const userGroups = await Group.find({ "members.user": userId }).select(
+      "_id",
+    );
+    const userGroupIds = userGroups.map((g) => g._id);
 
-    const groups = await Group.find(groupFilter).select("quizzes");
-    const quizIds = [...new Set(groups.flatMap((g) => g.quizzes))];
-
-    let quizFilter = { _id: { $in: quizIds } };
+    let quizFilter = { groups: { $in: userGroupIds } };
+    if (groupId) {
+      quizFilter.groups = groupId;
+    }
     if (name) quizFilter.name = new RegExp(name, "i");
     if (status) quizFilter.status = status;
 
@@ -65,9 +70,6 @@ export const listQuizzes = [
     // ensure that members can only see "published" quizzes unless they are an admin of a group containing that quiz.
     const adminGroups = await Group.findByUserAndRole(userId, "admin");
     const adminGroupIds = adminGroups.map((g) => g._id.toString());
-
-    const memberGroups = await Group.findByUserAndRole(userId, "member");
-    const memberGroupIds = memberGroups.map((g) => g._id.toString());
 
     const isFilteringForMember =
       !groupId || !adminGroupIds.includes(groupId.toString());
@@ -77,17 +79,7 @@ export const listQuizzes = [
       // restrict non-published quizzes unless the user is an admin in at least one group holding that quiz.
       quizFilter.$or = [
         { status: "published" },
-        {
-          _id: {
-            $in: [
-              ...new Set(
-                groups
-                  .filter((g) => adminGroupIds.includes(g._id.toString()))
-                  .flatMap((g) => g.quizzes),
-              ),
-            ],
-          },
-        },
+        { groups: { $in: adminGroupIds } },
       ];
     }
 
@@ -115,7 +107,7 @@ export const listQuizzes = [
  * @access Authenticated
  */
 export const getQuiz = asyncHandler(async (req, res) => {
-  if (req.quiz_access !== "member" || req.quiz_access !== "admin") {
+  if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
     return res.status(403).json({ error: "Member rights required" });
   }
 
@@ -142,17 +134,31 @@ export const createQuiz = [
       return res.status(400).json({ errors: errors.array() });
     }
 
-    const { name, description, status, instant_result } = req.body;
+    // validate all groups first (fail fast)
+    let groupIds = req.body.groupIds;
+    const userId = req.user.user_id;
 
-    const quiz = new Quiz({
-      name,
-      description,
-      status,
-      instant_result,
+    const groups = await Group.find({
+      _id: { $in: groupIds },
+      members: { $elemMatch: { user: userId, role: "admin" } },
     });
 
+    if (groups.length !== groupIds.length) {
+      return res.status(403).json({
+        error: "One or more groups not found or you lack admin rights",
+      });
+    }
+
+    const quiz = new Quiz({
+      name: req.body.name,
+      description: req.body.description,
+      status: req.body.status,
+      instant_result: req.body.instant_result,
+      groups: groupIds,
+    });
     await quiz.save();
-    res.status(201).json(quiz);
+
+    return res.status(201).json(quiz);
   }),
 ];
 
