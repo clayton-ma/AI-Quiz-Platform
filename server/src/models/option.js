@@ -8,20 +8,17 @@ const { Schema } = mongoose;
  * @property {number} [order] - Optional field for manual sorting/ordering.
  */
 
-const OptionSchema = new Schema(
-  {
-    content: {
-      type: String,
-      required: [true, "Option content is required"],
-      trim: true,
-    },
-    is_correct: {
-      type: Boolean,
-      default: false,
-    },
+const OptionSchema = new Schema({
+  content: {
+    type: String,
+    required: [true, "Option content is required"],
+    trim: true,
   },
-  { timestamps: true },
-);
+  is_correct: {
+    type: Boolean,
+    default: false,
+  },
+});
 
 const Option = mongoose.model("Option", OptionSchema);
 export default Option;

@@ -1,7 +1,7 @@
 import Quiz from "../models/quiz.js";
 import Group from "../models/group.js";
-import User from "../models/user.js";
 import Question from "../models/question.js";
+import Option from "../models/option.js";
 import asyncHandler from "express-async-handler";
 import Attempt from "../models/attempt.js";
 import { body, query, validationResult } from "express-validator";
@@ -25,9 +25,24 @@ const quizValidator = () => {
       .notEmpty()
       .withMessage("groupIds is required")
       .isArray()
-      .withMessage("groupIds must be an array")
-      .isMongoId()
-      .withMessage("Invalid Group ID"),
+      .withMessage("groupIds must be an array"),
+    body("groupIds.*").isMongoId().withMessage("Invalid Group ID"),
+    body("questions")
+      .optional()
+      .isArray()
+      .withMessage("Questions must be an array"),
+    body("questions.*.content")
+      .notEmpty()
+      .withMessage("Question content is required"),
+    body("questions.*.options")
+      .isArray({ min: 2 })
+      .withMessage("Each question must have at least 2 options"),
+    body("questions.*.options.*.content")
+      .notEmpty()
+      .withMessage("Option content is required"),
+    body("questions.*.options.*.is_correct")
+      .isBoolean()
+      .withMessage("is_correct must be a boolean"),
   ];
 };
 
@@ -111,10 +126,16 @@ export const getQuiz = asyncHandler(async (req, res) => {
     return res.status(403).json({ error: "Member rights required" });
   }
 
-  const quiz = await Quiz.findById(req.params.id).populate({
-    path: "questions",
-    populate: { path: "options", select: "-is_correct" },
-  });
+  const quiz = await Quiz.findById(req.params.id)
+    .select("-createdAt -updatedAt")
+    .populate({
+      path: "questions",
+      populate: {
+        path: "options",
+        select: "-is_correct -createdAt -updatedAt",
+      },
+      select: "-createdAt -updatedAt",
+    });
   if (!quiz) {
     return res.status(404).json({ error: "Quiz not found" });
   }
@@ -175,17 +196,57 @@ export const updateQuiz = [
       return res.status(400).json({ errors: errors.array() });
     }
 
-    const { name, description, status, instant_result } = req.body;
+    const { name, description, status, instant_result, questions, groupIds } =
+      req.body;
 
     const quiz = await Quiz.findById(req.params.id);
     if (!quiz) {
       return res.status(404).json({ error: "Quiz not found" });
     }
 
+    if (groupIds && Array.isArray(groupIds)) {
+      const userId = req.user.user_id;
+      const groups = await Group.find({
+        _id: { $in: groupIds },
+        members: { $elemMatch: { user: userId, role: "admin" } },
+      });
+
+      if (groups.length !== groupIds.length) {
+        return res.status(403).json({
+          error: "One or more groups not found or you lack admin rights",
+        });
+      }
+      quiz.groups = groupIds;
+    }
+
     if (name !== undefined) quiz.name = name;
     if (description !== undefined) quiz.description = description;
     if (status !== undefined) quiz.status = status;
     if (instant_result !== undefined) quiz.instant_result = instant_result;
+
+    if (questions && Array.isArray(questions)) {
+      // Clear out old questions
+      for (const questionId of quiz.questions) {
+        const question = await Question.findById(questionId);
+        if (question) await question.deleteOne();
+      }
+      quiz.questions = [];
+
+      // Create new questions and options
+      for (const q of questions) {
+        const question = new Question({
+          content: q.content,
+        });
+
+        if (q.options && Array.isArray(q.options)) {
+          const createdOptions = await Option.insertMany(q.options);
+          question.options = createdOptions.map((opt) => opt._id);
+        }
+
+        await question.save();
+        quiz.questions.push(question._id);
+      }
+    }
 
     quiz.updated_at = Date.now();
 
@@ -200,11 +261,21 @@ export const updateQuiz = [
  * @access Authenticated (Teacher/Admin)
  */
 export const deleteQuiz = asyncHandler(async (req, res) => {
-  const quiz = await Quiz.findByIdAndDelete(req.params.id);
+  const quiz = await Quiz.findById(req.params.id);
   if (!quiz) {
     return res.status(404).json({ error: "Quiz not found" });
   }
 
+  // Cascading deletion of questions
+  // (Question's deleteOne hook will handle deleting the options)
+  for (const questionId of quiz.questions) {
+    const question = await Question.findById(questionId);
+    if (question) {
+      await question.deleteOne();
+    }
+  }
+
+  await quiz.deleteOne();
   res.status(204).send();
 });
 
@@ -218,15 +289,45 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
     populate: { path: "options" },
   });
 
+  if (!quiz) {
+    return res.status(404).json({ error: "Quiz not found" });
+  }
+
   res.json(quiz);
 });
 
 export const publishQuiz = asyncHandler(async (req, res) => {
-  if (req.quiz_access !== "admin") {
+  if (req.quiz.right !== "admin") {
     return res.status(403).json({ error: "Admin rights required to publish" });
   }
 
-  const quiz = await Quiz.findById(req.params.id);
+  const quiz = await Quiz.findById(req.params.id).populate({
+    path: "questions",
+    populate: { path: "options" },
+  });
+
+  if (!quiz) {
+    return res.status(404).json({ error: "Quiz not found" });
+  }
+
+  if (quiz.questions.length === 0) {
+    return res
+      .status(400)
+      .json({ error: "Cannot publish a quiz with no questions" });
+  }
+
+  for (const q of quiz.questions) {
+    if (!q.options || q.options.length === 0) {
+      return res.status(400).json({ error: "All questions must have options" });
+    }
+    const hasCorrect = q.options.some((o) => o.is_correct);
+    if (!hasCorrect) {
+      return res
+        .status(400)
+        .json({ error: "All questions must have at least one correct option" });
+    }
+  }
+
   quiz.status = "published";
   await quiz.save();
 
@@ -239,20 +340,35 @@ export const submitQuiz = asyncHandler(async (req, res) => {
   const quizId = req.params.id;
 
   const quiz = await Quiz.findById(quizId);
-  if (quiz.status !== "published") {
+  if (!quiz || quiz.status !== "published") {
     return res
       .status(400)
-      .json({ error: "Cannot submit to a non-published quiz" });
+      .json({ error: "Cannot submit to a non-published or missing quiz" });
+  }
+
+  let correctCount = 0;
+  for (let answer of answers) {
+    const option = await Option.findById(answer.selected_option_id);
+    if (option && option.is_correct) {
+      answer.is_correct = true;
+      correctCount++;
+    } else {
+      answer.is_correct = false;
+    }
   }
 
   const attempt = new Attempt({
     user_id: userId,
     quiz_id: quizId,
     answers: answers,
-    status: "saved",
+    status: "submitted",
+    score: correctCount,
+    grade_percentage:
+      answers.length > 0 ? (correctCount / answers.length) * 100 : 0,
+    completed_at: Date.now(),
   });
 
-  await attempt.calculateAndSubmit();
+  await attempt.save();
 
   res.status(201).json({
     message: "Quiz submitted successfully",
@@ -272,7 +388,17 @@ export const getResults = asyncHandler(async (req, res) => {
     status: "submitted",
   })
     .sort({ completed_at: -1 })
-    .populate("quiz_id", "name");
+    .populate("quiz_id", "name")
+    .populate({
+      path: "answers.question_id",
+      model: "Question",
+      select: "content type",
+    })
+    .populate({
+      path: "answers.selected_option_id",
+      model: "Option",
+      select: "content is_correct",
+    });
 
   res.json(attempts);
 });

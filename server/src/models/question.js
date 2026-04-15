@@ -9,21 +9,18 @@ const { Schema } = mongoose;
  * @property {mongoose.Types.ObjectId[]} options - Array of Option references.
  */
 
-const QuestionSchema = new Schema(
-  {
-    content: {
-      type: String,
-      required: [true, "Question content is required"],
-    },
-    options: [
-      {
-        type: Schema.Types.ObjectId,
-        ref: "Option",
-      },
-    ],
+const QuestionSchema = new Schema({
+  content: {
+    type: String,
+    required: [true, "Question content is required"],
   },
-  { timestamps: true },
-);
+  options: [
+    {
+      type: Schema.Types.ObjectId,
+      ref: "Option",
+    },
+  ],
+});
 
 /**
  * Middleware: Cleanup
@@ -34,7 +31,7 @@ QuestionSchema.pre(
   { document: true, query: false },
   async function (next) {
     await mongoose.model("Option").deleteMany({ _id: { $in: this.options } });
-    next();
+    next;
   },
 );
 
