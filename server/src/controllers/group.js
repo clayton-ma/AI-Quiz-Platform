@@ -1,5 +1,6 @@
 import asyncHandler from "express-async-handler";
 import Group from "../models/group.js";
+import User from "../models/user.js";
 import { body, query, validationResult } from "express-validator";
 import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
 
@@ -9,9 +10,16 @@ const toArray = (val) => (Array.isArray(val) ? val : []);
 const groupValidator = () => {
   return [
     body("name").notEmpty().withMessage("Group name is required"),
-    body("adminIds").notEmpty().withMessage("Admin IDs are required"),
-    body("memberIds").optional(),
-    body("quizIds").notEmpty().withMessage("Quiz IDs are required"),
+    body("members")
+      .notEmpty()
+      .isArray()
+      .withMessage("Members must be an array"),
+    body("members.*.email").notEmpty().withMessage("Member email is required"),
+    body("members.*.role")
+      .notEmpty()
+      .withMessage("Member role is required")
+      .isIn(["admin", "member"])
+      .withMessage("Role must be either admin or member"),
   ];
 };
 
@@ -31,7 +39,7 @@ export const listGroups = [
     const userId = req.user.user_id;
 
     let filter = {
-      $or: [{ members: userId }, { admins: userId }],
+      "members.user": userId,
       name: new RegExp(search, "i"),
     };
 
@@ -43,7 +51,12 @@ export const listGroups = [
     const data = groupPage.docs.map((group) => ({
       _id: group._id,
       name: group.name,
-      isAdmin: group.admins.some((id) => id.toString() === userId.toString()),
+      isAdmin: group.members.some(
+        (m) =>
+          m.user &&
+          m.user.toString() === userId.toString() &&
+          m.role === "admin",
+      ),
       memberCount: group.members.length,
     }));
 
@@ -103,24 +116,51 @@ export const getGroup = asyncHandler(async (req, res) => {
  * @desc Create a new group
  * @access Authenticated
  */
-export const createGroup = asyncHandler(async (req, res) => {
-  const { name, adminIds, memberIds, quizIds } = req.body;
-  const creatorId = req.user.user_id;
+export const createGroup = [
+  groupValidator(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
 
-  let admins = toArray(adminIds);
-  const members = toArray(memberIds);
-  const quizzes = toArray(quizIds);
+    const { name, members } = req.body;
+    const creatorId = req.user.user_id;
 
-  // Add creator if not present
-  if (!admins.some((id) => id.toString() === creatorId.toString())) {
-    admins.push(creatorId);
-  }
+    const memberList = [];
+    for (const m of toArray(members)) {
+      let user = await User.findOne({ email: m.email });
+      if (!user) {
+        // Create a placeholder user if they don't exist yet
+        user = await User.create({
+          email: m.email,
+          firstname: "Pending",
+          lastname: "User",
+          password: Math.random().toString(36).slice(-10),
+          status: "pending", // Random temp password
+        });
+      }
+      memberList.push({ user: user._id, role: m.role });
+    }
 
-  const group = new Group({ name, admins, members, quizzes });
-  await group.save();
+    // Ensure creator is an admin if not already in the list
+    if (!memberList.some((m) => m.user.toString() === creatorId)) {
+      memberList.push({ user: creatorId, role: "admin" });
+    }
 
-  res.status(201).json({ message: "Group created", groupId: group._id });
-});
+    const group = new Group({
+      name,
+      members: memberList,
+    });
+
+    await group.save();
+
+    res.status(201).json({
+      message: "Group created",
+      groupId: group._id,
+    });
+  }),
+];
 
 /**
  * @desc Update group metadata/arrays

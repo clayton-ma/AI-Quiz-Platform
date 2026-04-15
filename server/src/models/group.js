@@ -12,20 +12,22 @@ const { Schema } = mongoose;
 
 const GroupSchema = new Schema({
   name: { type: String, required: true },
-  members: [{ type: Schema.Types.ObjectId, ref: "User" }],
-  admins: [{ type: Schema.Types.ObjectId, ref: "User" }],
+  members: [
+    {
+      user: { type: Schema.Types.ObjectId, ref: "User" },
+      role: { type: String, enum: ["admin", "member"], default: "member" },
+    },
+  ],
   quizzes: [{ type: Schema.Types.ObjectId, ref: "Quiz" }],
 });
 
-GroupSchema.methods.addMember = async function (userId) {
-  if (!this.members.includes(userId)) {
-    this.members.push(userId);
+GroupSchema.methods.addMember = async function (userId, role = "member") {
+  if (!this.members.some((m) => m.user.toString() === userId.toString())) {
+    this.members.push({ user: userId, role });
     await this.save();
   }
   return this;
 };
-
-GroupSchema.plugin(paginate);
 
 // GroupSchema.methods.removeMember = async function (userId) {
 //   this.members = this.members.filter(
@@ -69,11 +71,16 @@ GroupSchema.plugin(paginate);
 // };
 
 GroupSchema.methods.isMember = function (userId) {
-  return this.members.some((id) => id.toString() === userId.toString());
+  return this.members.some(
+    (m) => m.user && m.user.toString() === userId.toString(),
+  );
 };
 
 GroupSchema.methods.isAdmin = function (userId) {
-  return this.admins.some((id) => id.toString() === userId.toString());
+  return this.members.some(
+    (m) =>
+      m.user && m.user.toString() === userId.toString() && m.role === "admin",
+  );
 };
 
 GroupSchema.pre("save", async function () {
@@ -81,6 +88,8 @@ GroupSchema.pre("save", async function () {
 
   this.name = this.name.trim();
 });
+
+GroupSchema.plugin(paginate);
 
 const Group = mongoose.model("Group", GroupSchema);
 export default Group;
