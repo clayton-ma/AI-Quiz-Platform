@@ -12,7 +12,7 @@ export const submitAttempt = asyncHandler(async (req, res) => {
   if (!quiz || quiz.status !== "published") {
     return res
       .status(400)
-      .json({ error: "Cannot submit to a non-published or missing quiz" });
+      .json({ errors: "Cannot submit to a non-published or missing quiz" });
   }
 
   let correctCount = 0;
@@ -82,7 +82,7 @@ export const getAttemptResults = asyncHandler(async (req, res) => {
 
 //   const quiz = await Quiz.findById(quiz_id);
 //   if (!quiz) {
-//     return res.status(404).json({ error: "Quiz not found" });
+//     return res.status(404).json({ errors: "Quiz not found" });
 //   }
 
 //   const attempt = new Attempt({
@@ -105,15 +105,15 @@ export const getAttemptResults = asyncHandler(async (req, res) => {
 //   const attempt = await Attempt.findById(req.params.id);
 
 //   if (!attempt) {
-//     return res.status(404).json({ error: "Attempt not found" });
+//     return res.status(404).json({ errors: "Attempt not found" });
 //   }
 
 //   if (attempt.user_id.toString() !== req.user.user_id) {
-//     return res.status(403).json({ error: "Forbidden" });
+//     return res.status(403).json({ errors: "Forbidden" });
 //   }
 
 //   if (attempt.status === "submitted") {
-//     return res.status(400).json({ error: "Cannot update a submitted attempt" });
+//     return res.status(400).json({ errors: "Cannot update a submitted attempt" });
 //   }
 
 //   if (answers) attempt.answers = answers;
@@ -131,11 +131,11 @@ export const getAttemptResults = asyncHandler(async (req, res) => {
 //   const attempt = await Attempt.findById(req.params.id);
 
 //   if (!attempt) {
-//     return res.status(404).json({ error: "Attempt not found" });
+//     return res.status(404).json({ errors: "Attempt not found" });
 //   }
 
 //   if (attempt.user_id.toString() !== req.user.user_id) {
-//     return res.status(403).json({ error: "Forbidden" });
+//     return res.status(403).json({ errors: "Forbidden" });
 //   }
 
 //   if (answers) {
@@ -157,11 +157,11 @@ export const getAttemptResults = asyncHandler(async (req, res) => {
 //     .populate("answers.question_id", "content");
 
 //   if (!attempt) {
-//     return res.status(404).json({ error: "Attempt not found" });
+//     return res.status(404).json({ errors: "Attempt not found" });
 //   }
 
 //   if (attempt.user_id.toString() !== req.user.user_id) {
-//     return res.status(403).json({ error: "Forbidden" });
+//     return res.status(403).json({ errors: "Forbidden" });
 //   }
 
 //   res.json(attempt);

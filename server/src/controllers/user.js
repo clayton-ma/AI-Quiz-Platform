@@ -27,10 +27,10 @@ const userValidator = () => {
 export const getUser = asyncHandler(async (req, res) => {
   const user = await User.findById(req.user.user_id).select("-password");
   if (!user) {
-    return res.status(404).json({ error: "User not found" });
+    return res.status(404).json({ errors: "User not found" });
   }
   if (user.status !== "active") {
-    return res.status(403).json({ error: "Forbidden" });
+    return res.status(403).json({ errors: "Forbidden" });
   }
 
   res.json(user);
@@ -53,7 +53,7 @@ export const updateUser = [
 
     const user = await User.findById(req.user.user_id);
     if (user == null) {
-      return res.status(404).json({ error: "User not found" });
+      return res.status(404).json({ errors: "User not found" });
     }
 
     const updatedUser = await User.findByIdAndUpdate(
@@ -80,12 +80,12 @@ export const updateUser = [
 //  */
 // export const deleteUser = asyncHandler(async (req, res) => {
 //   // if (!req.user.is_admin && req.params.id !== req.user.user_id) {
-//   //   return res.status(403).json({ error: "Forbidden" });
+//   //   return res.status(403).json({ errors: "Forbidden" });
 //   // }
 
 //   const user = await User.findByIdAndDelete(req.user.user_id);
 //   if (!user) {
-//     return res.status(404).json({ error: "User not found" });
+//     return res.status(404).json({ errors: "User not found" });
 //   }
 
 //   res.status(204).send();
@@ -110,7 +110,7 @@ export const updateUser = [
 //     const user = await User.findById(req.user.user_id).select("-password");
 //     res.json(user);
 //   } catch (err) {
-//     res.status(500).json({ error: err.message });
+//     res.status(500).json({ errors: err.message });
 //   }
 // }
 
@@ -124,14 +124,14 @@ export const updateUser = [
 // export async function createUser(req, res) {
 //   try {
 //     if (!req.user.is_admin) {
-//       return res.status(403).json({ error: "Admin only" });
+//       return res.status(403).json({ errors: "Admin only" });
 //     }
 
 //     const { username, password, is_admin } = req.body;
 
 //     const existing = await User.findOne({ username });
 //     if (existing) {
-//       return res.status(400).json({ error: "Username already exists" });
+//       return res.status(400).json({ errors: "Username already exists" });
 //     }
 
 //     const user = new User({ username, password, is_admin });
@@ -144,6 +144,6 @@ export const updateUser = [
 //       uploaded_bytes: user.uploaded_bytes,
 //     });
 //   } catch (err) {
-//     res.status(500).json({ error: err.message });
+//     res.status(500).json({ errors: err.message });
 //   }
 // }

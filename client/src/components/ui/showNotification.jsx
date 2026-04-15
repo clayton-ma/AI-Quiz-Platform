@@ -9,7 +9,7 @@ import { notifications } from "@mantine/notifications";
  * @param {string} params.message - The body text of the notification.
  * @param {"error" | "success" | "info"} params.type - The type of notification which determines the color.
  */
-export default function showNotification({ id, title, message, type }) {
+export default function ShowNotification({ id, title, message, type }) {
   notifications.show({
     id: id,
     title: title,

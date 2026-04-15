@@ -27,7 +27,7 @@ import { fetchGroupById, updateGroup } from "../api";
 import { useParams } from "react-router";
 import GroupUserCard from "../components/GroupUserCard";
 import { isValidEmail } from "../../../utils/validationFunction";
-import showNotification from "../../../components/ui/showNotification";
+import ShowNotification from "../../../components/ui/ShowNotification";
 
 export default function EditGroup() {
   const { groupId } = useParams();
@@ -75,7 +75,7 @@ export default function EditGroup() {
     form.validate();
     const validation = form.validateField("newEmail");
     if (validation.hasError) {
-      showNotification({
+      ShowNotification({
         id: "invalid-email",
         title: "Invalid Email",
         message: "Please enter a valid email address.",
@@ -90,7 +90,7 @@ export default function EditGroup() {
       form.insertListItem("members", { email });
       form.setFieldValue("newEmail", "");
     } else {
-      showNotification({
+      ShowNotification({
         id: "duplicate-email",
         title: "Email already exists",
         message: "This user is already a member or admin of this group.",
@@ -111,7 +111,7 @@ export default function EditGroup() {
   const removeUser = (email, isAdmin) => {
     if (isAdmin) {
       if (form.values.admins.length === 1) {
-        showNotification({
+        ShowNotification({
           id: "last-admin",
           title: "Last Admin",
           message: "You must have at least one admin.",
@@ -136,7 +136,7 @@ export default function EditGroup() {
         members: values.members.map((m) => m.email),
       };
       await updateGroup(groupId, payload);
-      showNotification({
+      ShowNotification({
         id: "group-updated",
         title: "Group Updated",
         message: "The group has been updated successfully.",
@@ -144,7 +144,7 @@ export default function EditGroup() {
       });
       setLoading(false);
     } catch (error) {
-      showNotification({
+      ShowNotification({
         id: "group-update-failed",
         title: "Group Update Failed",
         message: `An error occurred while updating the group. ${error}`,

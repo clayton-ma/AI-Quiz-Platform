@@ -24,7 +24,7 @@ export const getQuestions = asyncHandler(async (req, res) => {
 export const getQuestion = asyncHandler(async (req, res) => {
   const question = await Question.findById(req.params.id).populate("options");
   if (!question) {
-    return res.status(404).json({ error: "Question not found" });
+    return res.status(404).json({ errors: "Question not found" });
   }
   res.json(question);
 });
@@ -39,7 +39,7 @@ export const createQuestion = asyncHandler(async (req, res) => {
 
   const quiz = await Quiz.findById(quiz_id);
   if (!quiz) {
-    return res.status(404).json({ error: "Quiz not found" });
+    return res.status(404).json({ errors: "Quiz not found" });
   }
 
   const question = new Question({
@@ -71,7 +71,7 @@ export const updateQuestion = asyncHandler(async (req, res) => {
 
   const question = await Question.findById(req.params.id);
   if (!question) {
-    return res.status(404).json({ error: "Question not found" });
+    return res.status(404).json({ errors: "Question not found" });
   }
 
   if (content !== undefined) question.content = content;
@@ -89,7 +89,7 @@ export const updateQuestion = asyncHandler(async (req, res) => {
 export const deleteQuestion = asyncHandler(async (req, res) => {
   const question = await Question.findById(req.params.id);
   if (!question) {
-    return res.status(404).json({ error: "Question not found" });
+    return res.status(404).json({ errors: "Question not found" });
   }
 
   // Remove the question reference from any Quiz that contains it
@@ -110,7 +110,7 @@ export const deleteQuestion = asyncHandler(async (req, res) => {
 export const addOptionToQuestion = asyncHandler(async (req, res) => {
   const question = await Question.findById(req.params.id);
   if (!question) {
-    return res.status(404).json({ error: "Question not found" });
+    return res.status(404).json({ errors: "Question not found" });
   }
 
   await question.addOption(req.body);

@@ -77,8 +77,8 @@ export async function generateAndSaveQuiz(topic, numQuestions = 5) {
     }
 
     return quiz;
-  } catch (error) {
-    console.error("AI Generation Error:", error);
+  } catch (errors) {
+    console.error("AI Generation Error:", errors);
     throw new Error("Failed to generate quiz via AI");
   }
 }

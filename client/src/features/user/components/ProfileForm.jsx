@@ -16,7 +16,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../../app/providers/AuthContext";
 import { updateUser } from "../api";
-import showNotification from "../../../components/ui/showNotification";
+import ShowNotification from "../../../components/ui/ShowNotification";
 
 export default function ProfileForm() {
   const { user, refreshUser } = useAuth();
@@ -36,7 +36,7 @@ export default function ProfileForm() {
         const { firstname, lastname } = value;
         await updateUser({ firstname: firstname, lastname: lastname });
 
-        showNotification({
+        ShowNotification({
           id: "update-success",
           title: "Success",
           message: "Account updated successfully.",
@@ -47,7 +47,7 @@ export default function ProfileForm() {
         // Redirect to login so user can authenticate with new credentials
         navigate("/");
       } catch (err) {
-        showNotification({
+        ShowNotification({
           id: "update-error",
           title: "Update Failed",
           message: err.message || "An error occurred during update",

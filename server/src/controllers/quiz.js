@@ -123,7 +123,7 @@ export const listQuizzes = [
  */
 export const getQuiz = asyncHandler(async (req, res) => {
   if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
-    return res.status(403).json({ error: "Member rights required" });
+    return res.status(403).json({ errors: "Member rights required" });
   }
 
   const quiz = await Quiz.findById(req.params.id)
@@ -137,7 +137,7 @@ export const getQuiz = asyncHandler(async (req, res) => {
       select: "-createdAt -updatedAt",
     });
   if (!quiz) {
-    return res.status(404).json({ error: "Quiz not found" });
+    return res.status(404).json({ errors: "Quiz not found" });
   }
   res.json(quiz);
 });
@@ -166,7 +166,7 @@ export const createQuiz = [
 
     if (groups.length !== groupIds.length) {
       return res.status(403).json({
-        error: "One or more groups not found or you lack admin rights",
+        errors: "One or more groups not found or you lack admin rights",
       });
     }
 
@@ -201,7 +201,7 @@ export const updateQuiz = [
 
     const quiz = await Quiz.findById(req.params.id);
     if (!quiz) {
-      return res.status(404).json({ error: "Quiz not found" });
+      return res.status(404).json({ errors: "Quiz not found" });
     }
 
     if (groupIds && Array.isArray(groupIds)) {
@@ -213,7 +213,7 @@ export const updateQuiz = [
 
       if (groups.length !== groupIds.length) {
         return res.status(403).json({
-          error: "One or more groups not found or you lack admin rights",
+          errors: "One or more groups not found or you lack admin rights",
         });
       }
       quiz.groups = groupIds;
@@ -263,7 +263,7 @@ export const updateQuiz = [
 export const deleteQuiz = asyncHandler(async (req, res) => {
   const quiz = await Quiz.findById(req.params.id);
   if (!quiz) {
-    return res.status(404).json({ error: "Quiz not found" });
+    return res.status(404).json({ errors: "Quiz not found" });
   }
 
   // Cascading deletion of questions
@@ -281,7 +281,7 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
 
 export const getQuizForEdit = asyncHandler(async (req, res) => {
   if (req.quiz_access !== "admin") {
-    return res.status(403).json({ error: "Admin rights required to edit" });
+    return res.status(403).json({ errors: "Admin rights required to edit" });
   }
 
   const quiz = await Quiz.findById(req.params.id).populate({
@@ -290,7 +290,7 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
   });
 
   if (!quiz) {
-    return res.status(404).json({ error: "Quiz not found" });
+    return res.status(404).json({ errors: "Quiz not found" });
   }
 
   res.json(quiz);
@@ -298,7 +298,7 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
 
 export const publishQuiz = asyncHandler(async (req, res) => {
   if (req.quiz.right !== "admin") {
-    return res.status(403).json({ error: "Admin rights required to publish" });
+    return res.status(403).json({ errors: "Admin rights required to publish" });
   }
 
   const quiz = await Quiz.findById(req.params.id).populate({
@@ -307,24 +307,26 @@ export const publishQuiz = asyncHandler(async (req, res) => {
   });
 
   if (!quiz) {
-    return res.status(404).json({ error: "Quiz not found" });
+    return res.status(404).json({ errors: "Quiz not found" });
   }
 
   if (quiz.questions.length === 0) {
     return res
       .status(400)
-      .json({ error: "Cannot publish a quiz with no questions" });
+      .json({ errors: "Cannot publish a quiz with no questions" });
   }
 
   for (const q of quiz.questions) {
     if (!q.options || q.options.length === 0) {
-      return res.status(400).json({ error: "All questions must have options" });
+      return res
+        .status(400)
+        .json({ errors: "All questions must have options" });
     }
     const hasCorrect = q.options.some((o) => o.is_correct);
     if (!hasCorrect) {
-      return res
-        .status(400)
-        .json({ error: "All questions must have at least one correct option" });
+      return res.status(400).json({
+        errors: "All questions must have at least one correct option",
+      });
     }
   }
 
@@ -343,7 +345,7 @@ export const publishQuiz = asyncHandler(async (req, res) => {
 //   if (!quiz || quiz.status !== "published") {
 //     return res
 //       .status(400)
-//       .json({ error: "Cannot submit to a non-published or missing quiz" });
+//       .json({ errors: "Cannot submit to a non-published or missing quiz" });
 //   }
 
 //   let correctCount = 0;

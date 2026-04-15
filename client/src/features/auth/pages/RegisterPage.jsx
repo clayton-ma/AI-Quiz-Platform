@@ -13,6 +13,7 @@ import {
   Stack,
   Select,
 } from "@mantine/core";
+import classes from "./RegisterPage.module.css";
 import { useNavigate } from "react-router-dom";
 import { useForm } from "@mantine/form";
 import {
@@ -21,7 +22,8 @@ import {
   isValidName,
 } from "@/utils/validationFunction";
 import { registerUser } from "../api";
-import showNotification from "../../../components/ui/showNotification";
+import ShowNotification from "../../../components/ui/ShowNotification";
+import ValidationError from "../../../components/ui/ValidationError";
 
 /**
  * Register component provides a form for new users to create an account.
@@ -90,7 +92,7 @@ export default function Register() {
           values;
         await registerUser(apiData);
 
-        showNotification({
+        ShowNotification({
           id: "register-success",
           title: "Success",
           message: "Account created successfully. Please login.",
@@ -100,12 +102,14 @@ export default function Register() {
         // Redirect to login so user can authenticate with new credentials
         navigate("/auth/login");
       } catch (err) {
-        showNotification({
+        console.log(err);
+        ShowNotification({
           id: "register-error",
           title: "Registration Failed",
           message: err.message || "An error occurred during registration",
           type: "error",
         });
+        ValidationError(err);
       } finally {
         setLoading(false);
       }

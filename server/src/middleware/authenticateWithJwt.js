@@ -10,7 +10,7 @@ const authenticateWithJwt = (req, res, next) => {
   const token = authHeader && authHeader.split(" ")[1];
 
   if (!token) {
-    return res.status(401).json({ error: "Unauthorized" });
+    return res.status(401).json({ errors: "Unauthorized" });
   }
 
   // Check that the token is valid
@@ -27,7 +27,7 @@ const authenticateWithJwt = (req, res, next) => {
       err.name,
       err.message,
     );
-    return res.status(401).json({ error: "Invalid token" });
+    return res.status(401).json({ errors: "Invalid token" });
   }
 };
 

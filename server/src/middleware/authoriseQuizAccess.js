@@ -6,7 +6,7 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
   const { id } = req.params;
 
   const quiz = await Quiz.findById(id);
-  if (!quiz) return res.status(404).json({ error: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
 
   let right = "forbidden";
 
@@ -28,7 +28,7 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
   }
 
   if (right === "forbidden")
-    return res.status(403).json({ error: "Forbidden" });
+    return res.status(403).json({ errors: "Forbidden" });
 
   req.quiz = { id, right };
 

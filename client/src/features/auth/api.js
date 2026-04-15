@@ -23,7 +23,7 @@ export const registerUser = async (userInfo) => {
   // Handle server-side validation or connection errors
   if (!response.ok) {
     const data = await response.json();
-    throw new Error(data.error || "Registration failed");
+    throw new Error(data.errors || "Registration failed");
   }
 };
 
