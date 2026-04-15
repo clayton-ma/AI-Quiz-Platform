@@ -69,18 +69,26 @@ export const register = [
 
     // Verify uniqueness of the email address
     const existingUser = await User.findOne().byEmail(req.body.email);
-    if (existingUser) {
+    if (existingUser && existingUser.status !== "pending") {
       return res.status(400).json({ error: "Email is already taken" });
     }
+    if (existingUser && existingUser.status === "pending") {
+      existingUser.firstname = req.body.firstname;
+      existingUser.lastname = req.body.lastname;
+      existingUser.password = req.body.password;
+      existingUser.status = "active";
+      await existingUser.save();
+    } else if (!existingUser) {
+      const user = new User({
+        email: req.body.email,
+        password: req.body.password,
+        firstname: req.body.firstname,
+        lastname: req.body.lastname,
+        status: "active",
+      });
+      await user.save();
+    }
 
-    const user = new User({
-      email: req.body.email,
-      password: req.body.password,
-      firstname: req.body.firstname,
-      lastname: req.body.lastname,
-      role: req.body.role,
-    });
-    await user.save();
     res.status(201).json({ message: "User registered successfully" });
   }),
 ];
@@ -118,6 +126,10 @@ export const login = [
     if (!user || !(await user.comparePassword(password))) {
       return res.status(401).json({ error: "Invalid credentials" });
     }
+    if (user.status !== "active") {
+      return res.status(401).json({ error: "User is not active" });
+    }
+
     // Generate JWT with user ID and admin status
     const token = jwt.sign(
       { user_id: user._id, role: user.role },

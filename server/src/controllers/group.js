@@ -143,9 +143,14 @@ export const createGroup = [
       memberList.push({ user: user._id, role: m.role });
     }
 
-    // Ensure creator is an admin if not already in the list
-    if (!memberList.some((m) => m.user.toString() === creatorId)) {
+    // Ensure creator is an admin in the list
+    const creatorIndex = memberList.findIndex(
+      (m) => m.user.toString() === creatorId,
+    );
+    if (creatorIndex === -1) {
       memberList.push({ user: creatorId, role: "admin" });
+    } else {
+      memberList[creatorIndex].role = "admin";
     }
 
     const group = new Group({

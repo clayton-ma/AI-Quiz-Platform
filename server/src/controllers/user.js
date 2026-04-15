@@ -29,6 +29,9 @@ export const getUser = asyncHandler(async (req, res) => {
   if (!user) {
     return res.status(404).json({ error: "User not found" });
   }
+  if (user.status !== "active") {
+    return res.status(403).json({ error: "Forbidden" });
+  }
 
   res.json(user);
 });
