@@ -54,7 +54,7 @@ export const listGroups = [
     };
 
     const groupPage = await Group.find(filter)
-      .select("name admins members")
+      .select("name")
       .sort({ name: 1 })
       .paginate({ ...req.paginate });
 

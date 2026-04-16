@@ -23,17 +23,19 @@ import {
   IconShieldCheck,
 } from "@tabler/icons-react";
 import { useForm } from "@mantine/form";
-import { fetchGroupById, updateGroup } from "../api";
+import { fetchGroupById, updateGroup, deleteGroup } from "../api";
 import { useNavigate, useParams } from "react-router";
 import GroupUserCard from "../components/GroupUserCard";
 import { isValidEmail } from "../../../utils/validationFunction";
 import ShowNotification from "../../../components/ui/ShowNotification";
+import ConfirmDialog from "../../../components/ui/ConfirmDialog";
 
 export default function EditGroup() {
   const { groupId } = useParams();
   const [loading, setLoading] = useState(true);
   const [membersToMerge, setMembersToMerge] = useState([]);
   const [membersToDelete, setMembersToDelete] = useState([]);
+  const [deleteModalOpened, setDeleteModalOpened] = useState(false);
   const navigate = useNavigate();
 
   const form = useForm({
@@ -183,8 +185,39 @@ export default function EditGroup() {
     }
   };
 
+  const handleDeleteGroup = async () => {
+    setLoading(true);
+    try {
+      await deleteGroup(groupId);
+      ShowNotification({
+        id: "group-deleted",
+        title: "Group Deleted",
+        message: "The group has been successfully removed.",
+        type: "success",
+      });
+      navigate("/group");
+    } catch (error) {
+      ShowNotification({
+        id: "group-delete-failed",
+        title: "Delete Failed",
+        message: `Could not delete group. ${error}`,
+        type: "error",
+      });
+      setLoading(false);
+    }
+  };
+
   return (
     <Container size="md" py="xl">
+      <ConfirmDialog
+        opened={deleteModalOpened}
+        onClose={() => setDeleteModalOpened(false)}
+        onConfirm={handleDeleteGroup}
+        title="Delete Group"
+        message="Are you sure you want to delete this group? This action cannot be undone and all group data will be lost."
+        confirmLabel="Delete Group"
+        loading={loading}
+      />
       <form onSubmit={form.onSubmit(handleSave)}>
         <Stack gap="xl">
           <Group justify="space-between">
@@ -269,6 +302,39 @@ export default function EditGroup() {
             ))}
           </Stack>
         </Stack>
+
+        <Divider
+          my="xl"
+          color="red"
+          label="Danger Zone"
+          labelPosition="center"
+        />
+
+        <Paper
+          withBorder
+          p="md"
+          radius="md"
+          style={{ borderColor: "var(--mantine-color-red-outline)" }}
+        >
+          <Group justify="space-between">
+            <div>
+              <Text fw={500}>Delete Group</Text>
+              <Text size="xs" c="dimmed">
+                Once you delete a group, there is no going back. Please be
+                certain.
+              </Text>
+            </div>
+            <Button
+              color="red"
+              variant="light"
+              leftSection={<IconTrash size={18} />}
+              onClick={() => setDeleteModalOpened(true)}
+              loading={loading}
+            >
+              Delete Group
+            </Button>
+          </Group>
+        </Paper>
       </form>
     </Container>
   );

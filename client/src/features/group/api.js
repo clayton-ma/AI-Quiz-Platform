@@ -5,15 +5,23 @@ import { getAuthHeader, API_BASE_URL } from "../../services/authHeader";
  * @async
  * @returns {Promise<Array>} A promise that resolves to the list of groups.
  */
-export const fetchGroups = async () => {
-  const response = await fetch(`${API_BASE_URL}/group`, {
+export const fetchGroups = async (params = {}) => {
+  const query = new URLSearchParams();
+  if (params.page) query.append("page", params.page);
+  if (params.limit) query.append("limit", params.limit);
+  if (params.search) query.append("search", params.search);
+  if (params.sort) query.append("sort", params.sort);
+
+  const response = await fetch(`${API_BASE_URL}/group?${query.toString()}`, {
     headers: getAuthHeader(),
   });
   if (!response.ok) {
     const data = await response.json();
     throw new Error(data.errors || "Failed to fetch groups");
   }
-  return await response.json();
+  const groups = await response.json();
+  const linkHeader = response.headers.get("Link") || "";
+  return { groups, linkHeader };
 };
 
 /**
