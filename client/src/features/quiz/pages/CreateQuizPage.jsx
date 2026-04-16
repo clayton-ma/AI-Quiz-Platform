@@ -2,7 +2,7 @@ import {
   TextInput,
   Textarea,
   Switch,
-  Select,
+  MultiSelect,
   Button,
   Stack,
   Group,
@@ -10,6 +10,7 @@ import {
   Paper,
   Title,
   ActionIcon,
+  Select,
 } from "@mantine/core";
 import { useForm } from "@mantine/form";
 import { useState } from "react";
@@ -31,13 +32,13 @@ export default function CreateQuiz() {
     const loadGroups = async () => {
       try {
         setLoading(true);
-        const fetchedGroups = await fetchGroups();
-        if (fetchedGroups) {
+        const { groups: adminGroups } = await fetchGroups({ role: "admin" });
+        console.log(adminGroups);
+        if (adminGroups) {
           setGroupsData(
-            fetchedGroups.map((g) => ({
+            adminGroups.map((g) => ({
               value: g._id,
               name: g.name,
-              role: g.role,
             })),
           );
         }
@@ -50,9 +51,10 @@ export default function CreateQuiz() {
     loadGroups();
   }, []);
 
-  const adminGroups = groupsData
-    .filter((g) => g.role === "admin")
-    .map((g) => ({ value: g.value, label: g.name }));
+  const adminGroups = groupsData.map((g) => ({
+    value: g.value,
+    label: g.name,
+  }));
 
   const form = useForm({
     initialValues: {
@@ -60,12 +62,13 @@ export default function CreateQuiz() {
       description: "",
       status: "draft",
       instant_result: true,
-      groupId: "",
+      groupIds: [],
     },
     validate: {
       name: (value) =>
         value.length < 3 ? "Title must be at least 3 characters" : null,
-      groupId: (value) => (!value ? "Please select a group" : null),
+      groupIds: (value) =>
+        value.length === 0 ? "Please select at least one group" : null,
     },
   });
 
@@ -111,9 +114,9 @@ export default function CreateQuiz() {
                 {...form.getInputProps("description")}
               />
 
-              <Select
-                label="Assign to Group"
-                placeholder="Select a group"
+              <MultiSelect
+                label="Assign to Groups"
+                placeholder="Select one or more groups"
                 data={adminGroups}
                 required
                 disabled={loading}
@@ -131,7 +134,7 @@ export default function CreateQuiz() {
                     ? "You need to be an admin of a group to create a quiz."
                     : null
                 }
-                {...form.getInputProps("groupId")}
+                {...form.getInputProps("groupIds")}
               />
 
               <Select

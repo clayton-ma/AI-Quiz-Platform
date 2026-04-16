@@ -26,7 +26,7 @@ export const fetchQuizById = async (quizId) => {
 };
 
 export const createQuiz = async (quizData) => {
-  if (!quizData.name || !quizData.groupId) {
+  if (!quizData.name || !quizData.groupIds) {
     throw new Error("Quiz name and Group ID are required");
   }
 
