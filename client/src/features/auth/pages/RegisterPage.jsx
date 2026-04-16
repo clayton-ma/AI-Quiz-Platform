@@ -102,7 +102,6 @@ export default function Register() {
         // Redirect to login so user can authenticate with new credentials
         navigate("/auth/login");
       } catch (err) {
-        console.log(err);
         ShowNotification({
           id: "register-error",
           title: "Registration Failed",

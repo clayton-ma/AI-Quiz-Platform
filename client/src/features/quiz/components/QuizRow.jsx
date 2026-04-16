@@ -16,6 +16,8 @@ import { Edit, Eye, CircleCheck, Clock, AlertCircle } from "tabler-icons-react";
 export default function QuizRow(quiz) {
   const navigate = useNavigate();
 
+  const groupNames = quiz.groups?.map((g) => g.name).join(", ") || "No Group";
+
   // Configuration for status badges to ensure visual consistency across the UI
   const statusConfig = {
     published: { color: "green", icon: <CircleCheck size={14} /> },
@@ -50,27 +52,20 @@ export default function QuizRow(quiz) {
       {/* Group Name with Tooltip for long names */}
       <Table.Td>
         <Tooltip
-          label={quiz.groupName}
+          label={groupNames}
+          multiline
+          w={220}
           withArrow
-          position="top-start"
-          disabled={quiz.groups.length <= 20}
+          transitionProps={{ transition: "fade", duration: 200 }}
         >
-          <Text
-            size="sm"
-            style={{
-              maxWidth: 150,
-              overflow: "hidden",
-              textOverflow: "ellipsis",
-              whiteSpace: "nowrap",
-            }}
-          >
-            {quiz.groupName}
+          <Text size="sm" truncate="end" style={{ maxWidth: 150 }}>
+            {groupNames}
           </Text>
         </Tooltip>
       </Table.Td>
 
       {/* Formatted Last Updated Date */}
-      <Table.Td>{new Date(quiz.updated_at).toLocaleString()}</Table.Td>
+      <Table.Td>{new Date(quiz.updatedAt).toLocaleString()}</Table.Td>
 
       {/* Action Buttons */}
       <Table.Td>
@@ -86,7 +81,7 @@ export default function QuizRow(quiz) {
           </ActionIcon>
 
           {/* Edit Quiz: Only visible if the user has admin privileges for this quiz/group */}
-          {quiz.role === "admin" && (
+          {quiz.isAdmin && (
             <ActionIcon
               variant="subtle"
               color="orange"

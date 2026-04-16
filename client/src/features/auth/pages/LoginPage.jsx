@@ -46,10 +46,7 @@ export default function Login() {
           message: "You have successfully logged in.",
           type: "success",
         });
-        console.log("Logged in successfully");
-        console.log(localStorage.getItem("jwt"));
         refreshUser();
-        console.log("Refreshed user");
         navigate("/");
       } catch (err) {
         ShowNotification({

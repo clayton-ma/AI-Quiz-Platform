@@ -33,7 +33,6 @@ export default function CreateQuiz() {
       try {
         setLoading(true);
         const { groups: adminGroups } = await fetchGroups({ role: "admin" });
-        console.log(adminGroups);
         if (adminGroups) {
           setGroupsData(
             adminGroups.map((g) => ({

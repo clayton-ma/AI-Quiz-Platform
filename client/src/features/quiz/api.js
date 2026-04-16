@@ -25,6 +25,14 @@ export const fetchQuizById = async (quizId) => {
   return await response.json();
 };
 
+export const fetchQuizByIdForEdit = async (quizId) => {
+  const response = await fetch(`${API_BASE_URL}/quiz/${quizId}/edit`, {
+    headers: getAuthHeader(),
+  });
+  if (!response.ok) throw new Error("Failed to fetch quiz");
+  return await response.json();
+};
+
 export const createQuiz = async (quizData) => {
   if (!quizData.name || !quizData.groupIds) {
     throw new Error("Quiz name and Group ID are required");

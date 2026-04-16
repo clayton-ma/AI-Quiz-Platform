@@ -102,13 +102,21 @@ export const listQuizzes = [
       .sort(sort || "-created_at")
       .paginate({
         ...req.paginate,
-        select: "-questions",
+        select: "-questions -createdAt -description -instant_result",
         populate: {
           path: "groups",
           match: { _id: { $in: userGroupIds } },
           select: "name",
         },
       });
+
+    const data = quizPage.docs.map((quiz) => {
+      const quizObj = quiz.toObject();
+      quizObj.isAdmin = quiz.groups.some((g) =>
+        adminGroupIds.includes(g._id.toString()),
+      );
+      return quizObj;
+    });
 
     res
       .status(200)
@@ -120,7 +128,7 @@ export const listQuizzes = [
           req.paginate.limit,
         ),
       )
-      .json(quizPage.docs);
+      .json(data);
   }),
 ];
 
@@ -288,7 +296,7 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
 });
 
 export const getQuizForEdit = asyncHandler(async (req, res) => {
-  if (req.quiz_access !== "admin") {
+  if (req.quiz.right !== "admin") {
     return res.status(403).json({ errors: "Admin rights required to edit" });
   }
 
