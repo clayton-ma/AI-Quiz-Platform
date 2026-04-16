@@ -20,36 +20,35 @@ import {
   IconTrash,
 } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
+import { useForm } from "@mantine/form";
+import { createGroup } from "../api";
 
 export default function CreateGroup() {
   const navigate = useNavigate();
-  const [groupData, setGroupData] = useState({
-    name: "",
-    description: "",
+  const [loading, setLoading] = useState(false);
+
+  const form = useForm({
+    initialValues: {
+      name: "",
+      description: "",
+    },
+    validate: {
+      name: (value) =>
+        value.length < 3 ? "Group name must be at least 3 characters" : null,
+    },
   });
-  const [inviteEmails, setInviteEmails] = useState([""]);
 
-  const handleAddEmailField = () => {
-    setInviteEmails([...inviteEmails, ""]);
-  };
-
-  const handleEmailChange = (index, value) => {
-    const newEmails = [...inviteEmails];
-    newEmails[index] = value;
-    setInviteEmails(newEmails);
-  };
-
-  const handleRemoveEmail = (index) => {
-    setInviteEmails(inviteEmails.filter((_, i) => i !== index));
-  };
-
-  const handleCreate = () => {
-    console.log("Creating Group:", {
-      ...groupData,
-      invites: inviteEmails.filter((e) => e !== ""),
-    });
-    // Logic for API call would go here
-    navigate("/group");
+  const handleCreate = async (values) => {
+    setLoading(true);
+    try {
+      const { _id: groupId } = await createGroup(values);
+      form.reset();
+      navigate(`/group/edit-group/${groupId}`);
+    } catch (error) {
+      console.error("Failed to create quiz:", error);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -63,71 +62,35 @@ export default function CreateGroup() {
         </Group>
 
         <Paper withBorder p="xl" radius="md" shadow="sm">
-          <Stack gap="md">
-            <TextInput
-              label="Group Name"
-              placeholder="e.g. Advanced React Study Group"
-              required
-              value={groupData.name}
-              onChange={(e) =>
-                setGroupData({ ...groupData, name: e.target.value })
-              }
-            />
-            <Textarea
-              label="Description"
-              placeholder="What is the purpose of this group?"
-              minRows={3}
-              value={groupData.description}
-              onChange={(e) =>
-                setGroupData({ ...groupData, description: e.target.value })
-              }
-            />
+          <form onSubmit={form.onSubmit(handleCreate)}>
+            <Stack gap="md">
+              <TextInput
+                label="Group Name"
+                placeholder="e.g. Advanced React Study Group"
+                required
+                disabled={loading}
+                {...form.getInputProps("name")}
+              />
+              <Textarea
+                label="Description"
+                placeholder="What is the purpose of this group?"
+                minRows={3}
+                disabled={loading}
+                {...form.getInputProps("description")}
+              />
 
-            <Divider my="sm" label="Invite Members" labelPosition="center" />
-
-            <Text size="sm" fw={500} mb={-10}>
-              Initial Members (Optional)
-            </Text>
-            {inviteEmails.map((email, index) => (
-              <Group key={index} gap="xs">
-                <TextInput
-                  placeholder="colleague@example.com"
-                  style={{ flex: 1 }}
-                  value={email}
-                  onChange={(e) => handleEmailChange(index, e.target.value)}
-                />
-                {inviteEmails.length > 1 && (
-                  <ActionIcon
-                    color="red"
-                    variant="light"
-                    onClick={() => handleRemoveEmail(index)}
-                  >
-                    <IconTrash size={16} />
-                  </ActionIcon>
-                )}
-              </Group>
-            ))}
-
-            <Button
-              variant="subtle"
-              leftSection={<IconPlus size={16} />}
-              onClick={handleAddEmailField}
-              size="xs"
-              compact
-            >
-              Add another invite
-            </Button>
-
-            <Button
-              fullWidth
-              mt="md"
-              size="md"
-              leftSection={<IconUsersPlus size={20} />}
-              onClick={handleCreate}
-            >
-              Create Group
-            </Button>
-          </Stack>
+              <Button
+                fullWidth
+                mt="md"
+                size="md"
+                type="submit"
+                leftSection={<IconUsersPlus size={20} />}
+                loading={loading}
+              >
+                Create Group
+              </Button>
+            </Stack>
+          </form>
         </Paper>
       </Stack>
     </Container>

@@ -42,7 +42,6 @@ export const fetchGroupById = async (groupId) => {
 export const createGroup = async (groupData) => {
   const response = await fetch(`${API_BASE_URL}/group`, {
     method: "POST",
-    headers: getAuthHeader(),
     headers: {
       ...getAuthHeader(),
       "Content-Type": "application/json",

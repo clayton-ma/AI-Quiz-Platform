@@ -8,19 +8,7 @@ import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
 const toArray = (val) => (Array.isArray(val) ? val : []);
 
 const groupValidator = () => {
-  return [
-    body("name").notEmpty().withMessage("Group name is required"),
-    body("members")
-      .notEmpty()
-      .isArray()
-      .withMessage("Members must be an array"),
-    body("members.*.email").notEmpty().withMessage("Member email is required"),
-    body("members.*.role")
-      .notEmpty()
-      .withMessage("Member role is required")
-      .isIn(["admin", "member"])
-      .withMessage("Role must be either admin or member"),
-  ];
+  return [body("name").notEmpty().withMessage("Group name is required")];
 };
 
 const updateGroupValidator = () => {
@@ -185,7 +173,6 @@ export const createGroup = [
     await group.save();
 
     res.status(201).json({
-      message: "Group created",
       groupId: group._id,
     });
   }),

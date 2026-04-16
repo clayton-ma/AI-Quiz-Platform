@@ -12,11 +12,13 @@ import { useNavigate } from "react-router-dom";
 import { useAuth } from "@/app/providers/AuthContext";
 import GroupCards from "../components/GroupCard";
 import LoadingState from "../../../components/ui/LoadingState";
+import CreateGroupModal from "../components/CreateGroupModal";
 
 export default function ListGroup() {
   const { user } = useAuth();
   const [groups, setGroups] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [modalOpened, setModalOpened] = useState(false);
 
   useEffect(() => {
     setLoading(true);
@@ -48,12 +50,14 @@ export default function ListGroup() {
 
   return (
     <Container size="lg" py="xl">
+      <CreateGroupModal
+        opened={modalOpened}
+        onClose={() => setModalOpened(false)}
+      />
       <Stack gap="xl">
         <Group justify="space-between">
           <Title order={2}>My Groups</Title>
-          <Button onClick={() => navigate("/group/create-group")}>
-            Create New Group
-          </Button>
+          <Button onClick={() => setModalOpened(true)}>Create New Group</Button>
         </Group>
 
         <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="lg">
