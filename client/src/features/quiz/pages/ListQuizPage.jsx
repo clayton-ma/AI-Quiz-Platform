@@ -15,38 +15,42 @@ import {
   Button,
   useMantineTheme,
 } from "@mantine/core";
+import Pagination from "../../../components/ui/Pagination";
 import { Search, Edit, Eye, Filter, Plus } from "tabler-icons-react";
 import QuizTable from "../components/QuizTable";
 import { fetchQuizzes, createQuiz } from "../api";
 import LoadingState from "../../../components/ui/LoadingState";
 import CreateQuizModal from "../components/CreateQuizModal";
 import { fetchGroups } from "../../group/api";
+import parseLinkHeader from "../../../utils/parseLinkHeader";
 
 export default function QuizList() {
   const [quizzes, setQuizzes] = useState([]);
-  const [groupsData, setGroupsData] = useState([]);
   const [modalOpened, setModalOpened] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [search, setSearch] = useState("");
+  const [filterGroup, setFilterGroup] = useState("All");
+
+  const [page, setPage] = useState(1);
+  const [paginationLinks, setPaginationLinks] = useState({});
 
   const initQuizzes = async () => {
     setLoading(true);
     try {
-      const fetchedQuizzes = await fetchQuizzes();
-      if (fetchedQuizzes) {
-        setQuizzes(fetchedQuizzes);
-      }
-      const fetchedGroups = await fetchGroups();
-      if (fetchedGroups) {
-        setGroupsData(
-          fetchedGroups.map((g) => ({
-            value: g._id,
-            name: g.name,
-            role: g.role,
-          })),
-        );
+      const params = {
+        page: page,
+        limit: 10,
+        search: search || undefined,
+      };
+
+      const response = await fetchQuizzes(params);
+      if (response) {
+        setQuizzes(response.quizzes || []);
+        const linkHeader = response.linkHeader || "";
+        const links = parseLinkHeader(linkHeader);
+        setPaginationLinks(links);
       }
     } catch (error) {
-      console.error("Error fetching quizzes:", error);
     } finally {
       setLoading(false);
     }
@@ -54,28 +58,13 @@ export default function QuizList() {
 
   useEffect(() => {
     initQuizzes();
-  }, []);
-
-  const [search, setSearch] = useState("");
-  const [filterGroup, setFilterGroup] = useState("All");
-
-  const groups = ["All", ...new Set(groupsData.map((g) => g.name))];
-
-  const filteredQuizzes = quizzes.filter((quiz) => {
-    const matchesSearch = quiz.name
-      .toLowerCase()
-      .includes(search.toLowerCase());
-    const matchesGroup =
-      filterGroup === "All" || quiz.groupName === filterGroup;
-    return matchesSearch && matchesGroup;
-  });
+  }, [page, search, filterGroup]);
 
   return (
     <Container size="lg" py="xl">
       <CreateQuizModal
         opened={modalOpened}
         onClose={() => setModalOpened(false)}
-        groupsData={groupsData}
       />
       <Stack spacing="md">
         <Group justify="space-between">
@@ -96,13 +85,6 @@ export default function QuizList() {
               value={search}
               onChange={(e) => setSearch(e.currentTarget.value)}
             />
-            <Select
-              placeholder="Filter by Group"
-              leftSection={<Filter size={16} />}
-              data={groups}
-              value={filterGroup}
-              onChange={setFilterGroup}
-            />
           </Group>
         </Paper>
 
@@ -111,10 +93,18 @@ export default function QuizList() {
             {loading ? (
               <LoadingState py="xl" size="lg" />
             ) : (
-              <QuizTable filteredQuizzes={filteredQuizzes} />
+              <QuizTable filteredQuizzes={quizzes} />
             )}
           </ScrollArea>
         </Paper>
+
+        <Group justify="center" mt="md">
+          <Pagination
+            paginationLinks={paginationLinks}
+            page={page}
+            setPage={setPage}
+          />
+        </Group>
       </Stack>
     </Container>
   );

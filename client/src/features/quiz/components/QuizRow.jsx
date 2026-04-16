@@ -53,7 +53,7 @@ export default function QuizRow(quiz) {
           label={quiz.groupName}
           withArrow
           position="top-start"
-          disabled={quiz.groupName.length <= 20}
+          disabled={quiz.groups.length <= 20}
         >
           <Text
             size="sm"

@@ -1,14 +1,20 @@
 import { API_BASE_URL, getAuthHeader } from "../../services/authHeader";
 
-export const fetchQuizzes = async () => {
-  const response = await fetch(`${API_BASE_URL}/quiz`, {
+export const fetchQuizzes = async (params = {}) => {
+  const query = new URLSearchParams();
+  if (params.page) query.append("page", params.page);
+  if (params.limit) query.append("limit", params.limit);
+  if (params.name) query.append("name", params.name);
+  if (params.groupId) query.append("groupId", params.groupId);
+
+  const response = await fetch(`${API_BASE_URL}/quiz?${query.toString()}`, {
     headers: getAuthHeader(),
   });
-  if (!response.ok) {
-    error = await response.json();
-    throw new Error(error.error || "Failed to fetch quizzes");
-  }
-  return await response.json();
+  if (!response.ok) throw new Error("Failed to fetch quizzes");
+
+  const quizzes = await response.json();
+  const linkHeader = response.headers.get("Link") || "";
+  return { quizzes, linkHeader };
 };
 
 export const fetchQuizById = async (quizId) => {

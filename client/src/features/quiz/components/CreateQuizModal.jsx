@@ -13,6 +13,8 @@ import { useState } from "react";
 import { IconPlus } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import { createQuiz } from "../api";
+import { fetchGroups } from "../../group/api";
+import { useEffect } from "react";
 
 /**
  * CreateQuizModal component provides a dialog for users to initialize a new quiz.
@@ -22,9 +24,33 @@ import { createQuiz } from "../api";
  * @param {Array} groups - List of groups the user can assign the quiz to [{ value: id, label: name }]
  * @param {Function} onSubmit - Callback function that receives the form values
  */
-export default function CreateQuizModal({ opened, onClose, groupsData }) {
+export default function CreateQuizModal({ opened, onClose }) {
   const [loading, setLoading] = useState(false);
+  const [groupsData, setGroupsData] = useState([]);
   const navigate = useNavigate();
+
+  useEffect(() => {
+    const loadGroups = async () => {
+      try {
+        setLoading(true);
+        const fetchedGroups = await fetchGroups();
+        if (fetchedGroups) {
+          setGroupsData(
+            fetchedGroups.map((g) => ({
+              value: g._id,
+              name: g.name,
+              role: g.role,
+            })),
+          );
+        }
+      } catch (error) {
+        console.error("Failed to fetch groups:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+    if (opened) loadGroups();
+  }, [opened]);
 
   const adminGroups = groupsData
     .filter((g) => g.role === "admin")

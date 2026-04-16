@@ -56,8 +56,7 @@ const quizValidator = () => {
  * @access Authenticated
  */
 export const listQuizzes = [
-  query("groupId").optional().isMongoId().withMessage("Invalid Group ID"),
-  query("name").optional().trim(),
+  query("search").optional().trim(),
   query("status").optional().isIn(["draft", "published", "archived"]),
   query("sort").optional().isString(),
   asyncHandler(async (req, res) => {
@@ -67,36 +66,37 @@ export const listQuizzes = [
     }
 
     const userId = req.user.user_id;
-    const { groupId, name, status, sort } = req.query;
+    const { search, status, sort } = req.query || {};
 
     const userGroups = await Group.find({ "members.user": userId }).select(
-      "_id",
+      "_id name",
     );
     const userGroupIds = userGroups.map((g) => g._id);
 
     let quizFilter = { groups: { $in: userGroupIds } };
-    if (groupId) {
-      quizFilter.groups = groupId;
+
+    if (search) {
+      // Find groups that match the search term to include their quizzes
+      const matchingGroupIds = userGroups
+        .filter((g) => new RegExp(search, "i").test(g.name))
+        .map((g) => g._id);
+
+      quizFilter.$or = [
+        { name: new RegExp(search, "i") },
+        { groups: { $in: matchingGroupIds } },
+      ];
     }
-    if (name) quizFilter.name = new RegExp(name, "i");
+
     if (status) quizFilter.status = status;
 
-    // If the user is not a global admin (or if we want to enforce group-level privacy),
-    // ensure that members can only see "published" quizzes unless they are an admin of a group containing that quiz.
     const adminGroups = await Group.findByUserAndRole(userId, "admin");
     const adminGroupIds = adminGroups.map((g) => g._id.toString());
 
-    const isFilteringForMember =
-      !groupId || !adminGroupIds.includes(groupId.toString());
-
-    if (isFilteringForMember) {
-      // If not specifically an admin of the requested group, or listing all,
-      // restrict non-published quizzes unless the user is an admin in at least one group holding that quiz.
-      quizFilter.$or = [
-        { status: "published" },
-        { groups: { $in: adminGroupIds } },
-      ];
-    }
+    // Restrict non-published quizzes unless the user is an admin in at least one group holding that quiz.
+    quizFilter.$and = quizFilter.$and || [];
+    quizFilter.$and.push({
+      $or: [{ status: "published" }, { groups: { $in: adminGroupIds } }],
+    });
 
     const quizPage = await Quiz.find(quizFilter)
       .sort(sort || "-created_at")
