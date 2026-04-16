@@ -11,12 +11,15 @@ import { fetchGroups } from "../api";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "@/app/providers/AuthContext";
 import GroupCards from "../components/GroupCard";
+import LoadingState from "../../../components/ui/LoadingState";
 
 export default function ListGroup() {
   const { user } = useAuth();
   const [groups, setGroups] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    setLoading(true);
     const groupInfo = async () => {
       try {
         const fetchedGroups = await fetchGroups();
@@ -25,6 +28,8 @@ export default function ListGroup() {
         }
       } catch (error) {
         console.error("Error fetching groups:", error);
+      } finally {
+        setLoading(false);
       }
     };
     groupInfo();
@@ -44,7 +49,7 @@ export default function ListGroup() {
   return (
     <Container size="lg" py="xl">
       <Stack gap="xl">
-        <Group justify="apart">
+        <Group justify="space-between">
           <Title order={2}>My Groups</Title>
           <Button onClick={() => navigate("/group/create-group")}>
             Create New Group
@@ -52,9 +57,13 @@ export default function ListGroup() {
         </Group>
 
         <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="lg">
-          {sortedGroups.map((group) => (
-            <GroupCards key={group._id} group={group} />
-          ))}
+          {loading ? (
+            <LoadingState py="xl" size="lg" />
+          ) : (
+            sortedGroups.map((group) => (
+              <GroupCards key={group._id} group={group} />
+            ))
+          )}
         </SimpleGrid>
       </Stack>
     </Container>

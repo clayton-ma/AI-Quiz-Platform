@@ -119,65 +119,65 @@ export const addMember = async (groupId, userId) => {
   return await response.json();
 };
 
-/**
- * Removes a member from a group.
- * @async
- * @param {string|number} groupId - The target group ID.
- * @param {string|number} userId - The ID of the user to remove.
- */
-export const removeMember = async (groupId, userId) => {
-  const response = await fetch(
-    `${API_BASE_URL}/group/${groupId}/member/${userId}`,
-    {
-      method: "DELETE",
-      headers: getAuthHeader(),
-    },
-  );
-  if (!response.ok) {
-    const data = await response.json();
-    throw new Error(data.errors || "Failed to remove member");
-  }
-};
+// /**
+//  * Removes a member from a group.
+//  * @async
+//  * @param {string|number} groupId - The target group ID.
+//  * @param {string|number} userId - The ID of the user to remove.
+//  */
+// export const removeMember = async (groupId, userId) => {
+//   const response = await fetch(
+//     `${API_BASE_URL}/group/${groupId}/member/${userId}`,
+//     {
+//       method: "DELETE",
+//       headers: getAuthHeader(),
+//     },
+//   );
+//   if (!response.ok) {
+//     const data = await response.json();
+//     throw new Error(data.errors || "Failed to remove member");
+//   }
+// };
 
-/**
- * Promotes a member to an admin role within a group.
- * @async
- * @param {string|number} groupId - The target group ID.
- * @param {string|number} userId - The ID of the user to promote.
- * @returns {Promise<Object>} The updated group/admin data.
- */
-export const addAdmin = async (groupId, userId) => {
-  const response = await fetch(`${API_BASE_URL}/group/${groupId}/admin`, {
-    method: "POST",
-    headers: {
-      ...getAuthHeader(),
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ userId }),
-  });
-  if (!response.ok) {
-    const data = await response.json();
-    throw new Error(data.errors || "Failed to add admin");
-  }
-  return await response.json();
-};
+// /**
+//  * Promotes a member to an admin role within a group.
+//  * @async
+//  * @param {string|number} groupId - The target group ID.
+//  * @param {string|number} userId - The ID of the user to promote.
+//  * @returns {Promise<Object>} The updated group/admin data.
+//  */
+// export const addAdmin = async (groupId, userId) => {
+//   const response = await fetch(`${API_BASE_URL}/group/${groupId}/admin`, {
+//     method: "POST",
+//     headers: {
+//       ...getAuthHeader(),
+//       "Content-Type": "application/json",
+//     },
+//     body: JSON.stringify({ userId }),
+//   });
+//   if (!response.ok) {
+//     const data = await response.json();
+//     throw new Error(data.errors || "Failed to add admin");
+//   }
+//   return await response.json();
+// };
 
-/**
- * Removes admin privileges from a user in a group.
- * @async
- * @param {string|number} groupId - The target group ID.
- * @param {string|number} userId - The ID of the user to demote.
- */
-export const removeAdmin = async (groupId, userId) => {
-  const response = await fetch(
-    `${API_BASE_URL}/group/${groupId}/admin/${userId}`,
-    {
-      method: "DELETE",
-      headers: getAuthHeader(),
-    },
-  );
-  if (!response.ok) {
-    const data = await response.json();
-    throw new Error(data.errors || "Failed to remove admin");
-  }
-};
+// /**
+//  * Removes admin privileges from a user in a group.
+//  * @async
+//  * @param {string|number} groupId - The target group ID.
+//  * @param {string|number} userId - The ID of the user to demote.
+//  */
+// export const removeAdmin = async (groupId, userId) => {
+//   const response = await fetch(
+//     `${API_BASE_URL}/group/${groupId}/admin/${userId}`,
+//     {
+//       method: "DELETE",
+//       headers: getAuthHeader(),
+//     },
+//   );
+//   if (!response.ok) {
+//     const data = await response.json();
+//     throw new Error(data.errors || "Failed to remove admin");
+//   }
+// };

@@ -4,8 +4,8 @@ export const fetchQuizzes = async (params = {}) => {
   const query = new URLSearchParams();
   if (params.page) query.append("page", params.page);
   if (params.limit) query.append("limit", params.limit);
-  if (params.name) query.append("name", params.name);
-  if (params.groupId) query.append("groupId", params.groupId);
+  if (params.search) query.append("search", params.search);
+  if (params.sort) query.append("sort", params.sort);
 
   const response = await fetch(`${API_BASE_URL}/quiz?${query.toString()}`, {
     headers: getAuthHeader(),

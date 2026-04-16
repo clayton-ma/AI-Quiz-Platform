@@ -32,6 +32,8 @@ import ShowNotification from "../../../components/ui/ShowNotification";
 export default function EditGroup() {
   const { groupId } = useParams();
   const [loading, setLoading] = useState(true);
+  const [membersToMerge, setMembersToMerge] = useState([]);
+  const [membersToDelete, setMembersToDelete] = useState([]);
   const navigate = useNavigate();
 
   const form = useForm({
@@ -50,35 +52,41 @@ export default function EditGroup() {
   useEffect(() => {
     const initGroupDetails = async () => {
       try {
-        const {
-          name: fetchedName,
-          members: fetchedMembers,
-          admins: fetchedAdmins,
-        } = await fetchGroupById(groupId);
-        if (fetchedName && fetchedMembers && fetchedAdmins) {
-          form.setValues({
-            name: fetchedName,
-            members: fetchedMembers,
-            admins: fetchedAdmins,
-          });
-        }
+        setLoading(true);
+        const response = await fetchGroupById(groupId);
+
+        const admins = response.members
+          .filter((m) => m.role === "admin")
+          .map((m) => ({ ...m.user }));
+
+        const members = response.members
+          .filter((m) => m.role === "member")
+          .map((m) => ({ ...m.user }));
+
+        form.setValues({
+          name: response.name,
+          members: members,
+          admins: admins,
+        });
       } catch (error) {
         navigate("/group");
-        showNotification({
+        ShowNotification({
           id: "group-fetch-failed",
           title: "Group Fetch Failed",
           message: `An error occurred while fetching the group. ${error}`,
           type: "error",
         });
+      } finally {
+        setLoading(false);
       }
     };
     initGroupDetails();
-    setLoading(false);
   }, []);
 
   const handleAddMember = () => {
-    const email = form.values.newEmail;
-    form.validate();
+    const email = form.values.newEmail?.trim();
+    if (!email) return;
+
     const validation = form.validateField("newEmail");
     if (validation.hasError) {
       ShowNotification({
@@ -88,21 +96,29 @@ export default function EditGroup() {
         type: "error",
       });
       return;
-    } else if (
-      email &&
-      !form.values.members.some((m) => m.email === email) &&
-      !form.values.admins.some((a) => a.email === email)
-    ) {
-      form.insertListItem("members", { email });
-      form.setFieldValue("newEmail", "");
-    } else {
+    }
+
+    const isDuplicate =
+      form.values.members.some(
+        (m) => m.email.toLowerCase() === email.toLowerCase(),
+      ) ||
+      form.values.admins.some(
+        (a) => a.email.toLowerCase() === email.toLowerCase(),
+      );
+
+    if (isDuplicate) {
       ShowNotification({
         id: "duplicate-email",
         title: "Email already exists",
         message: "This user is already a member or admin of this group.",
         type: "error",
       });
+      return;
     }
+
+    setMembersToMerge([...membersToMerge, { email: email, role: "member" }]);
+    form.insertListItem("members", { email, firstname: "", lastname: "" });
+    form.setFieldValue("newEmail", "");
   };
 
   const promoteToAdmin = (email) => {

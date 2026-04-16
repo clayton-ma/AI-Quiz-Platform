@@ -14,7 +14,7 @@ import { useNavigate } from "react-router-dom";
 export default function GroupCards({ group }) {
   const { user } = useAuth();
   const navigate = useNavigate();
-  const isAdmin = group.role === "admin";
+  const isAdmin = !!group.isAdmin;
 
   return (
     <Card withBorder shadow="sm" radius="md" p="lg">
