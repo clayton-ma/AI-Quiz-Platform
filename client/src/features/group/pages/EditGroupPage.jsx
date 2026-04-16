@@ -126,6 +126,10 @@ export default function EditGroup() {
     if (!memberToPromote) return;
 
     const newMembers = form.values.members.filter((m) => m.email !== email);
+    const filteredMerge = membersToMerge.filter(
+      (m) => m.email.toLowerCase() !== email.toLowerCase(),
+    );
+    setMembersToMerge([...filteredMerge, { email: email, role: "admin" }]);
     form.setFieldValue("members", newMembers);
     form.insertListItem("admins", memberToPromote);
   };
@@ -141,6 +145,7 @@ export default function EditGroup() {
         });
         return;
       }
+      setMembersToDelete([...membersToDelete, email]);
       const newAdmins = form.values.admins.filter((a) => a.email !== email);
       form.setFieldValue("admins", newAdmins);
     } else {
@@ -152,19 +157,20 @@ export default function EditGroup() {
   const handleSave = async (values) => {
     setLoading(true);
     try {
-      const payload = {
+      const groupDetails = {
         name: values.name,
-        admins: values.admins.map((a) => a.email),
-        members: values.members.map((m) => m.email),
+        membersToMerge: membersToMerge,
+        membersToDelete: membersToDelete,
       };
-      await updateGroup(groupId, payload);
+      await updateGroup(groupId, groupDetails);
       ShowNotification({
         id: "group-updated",
         title: "Group Updated",
         message: "The group has been updated successfully.",
         type: "success",
       });
-      setLoading(false);
+      setMembersToDelete([]);
+      setMembersToMerge([]);
     } catch (error) {
       ShowNotification({
         id: "group-update-failed",
@@ -172,6 +178,7 @@ export default function EditGroup() {
         message: `An error occurred while updating the group. ${error}`,
         type: "error",
       });
+    } finally {
       setLoading(false);
     }
   };
