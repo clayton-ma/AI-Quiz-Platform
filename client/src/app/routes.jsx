@@ -14,6 +14,7 @@ import ForgotPassword from "../features/auth/pages/ForgotPasswordPage";
 import Login from "../features/auth/pages/LoginPage";
 import ProtectedRoute from "./ProtectedRoute";
 import NoPage from "./pages/NoPage";
+import CreateQuiz from "../features/quiz/pages/CreateQuizPage";
 
 export default function MainRoutes() {
   return (
@@ -29,6 +30,7 @@ export default function MainRoutes() {
               <Route path="" element={<ListQuiz />} />
               <Route path="edit-quiz/:quizId" element={<EditQuiz />} />
               <Route path="view-quiz/:quizId" element={<ViewQuiz />} />
+              <Route path="create-quiz" element={<CreateQuiz />} />
             </Route>
             <Route path="group">
               <Route path="" element={<ListGroup />} />

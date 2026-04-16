@@ -39,6 +39,7 @@ const updateGroupValidator = () => {
  */
 export const listGroups = [
   query("search").optional().trim(),
+  query("role").optional().isIn(["admin", "member"]),
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
@@ -46,10 +47,16 @@ export const listGroups = [
     }
 
     const search = req.query.search || "";
+    const role = req.query.role;
     const userId = req.user.user_id;
 
     let filter = {
-      "members.user": userId,
+      members: {
+        $elemMatch: {
+          user: userId,
+          ...(role && { role }),
+        },
+      },
       name: new RegExp(search, "i"),
     };
 

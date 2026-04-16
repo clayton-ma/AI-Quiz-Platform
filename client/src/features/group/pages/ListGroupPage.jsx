@@ -8,6 +8,7 @@ import {
   SimpleGrid,
   TextInput,
   Paper,
+  Select,
 } from "@mantine/core";
 import { fetchGroups } from "../api";
 import GroupCards from "../components/GroupCard";
@@ -22,6 +23,7 @@ export default function ListGroup() {
   const [loading, setLoading] = useState(true);
   const [modalOpened, setModalOpened] = useState(false);
   const [search, setSearch] = useState("");
+  const [filterRole, setFilterRole] = useState("All");
   const [page, setPage] = useState(1);
   const [paginationLinks, setPaginationLinks] = useState({});
 
@@ -32,6 +34,7 @@ export default function ListGroup() {
         page: page,
         limit: 12,
         search: search || undefined,
+        role: filterRole !== "All" ? filterRole.toLowerCase() : undefined,
       };
 
       const response = await fetchGroups(params);
@@ -51,7 +54,7 @@ export default function ListGroup() {
 
   useEffect(() => {
     groupInfo();
-  }, [page, search]);
+  }, [page, search, filterRole]);
 
   // Sort groups: Admins first, then Members (if role is present in the response)
   const sortedGroups = [...groups].sort((a, b) => {
@@ -80,12 +83,23 @@ export default function ListGroup() {
         </Group>
 
         <Paper withBorder p="md" radius="md">
-          <Group grow wrap="wrap">
+          <Group wrap="nowrap" justify="space-between">
             <TextInput
               placeholder="Search groups..."
               leftSection={<Search size={16} />}
               value={search}
               onChange={(e) => setSearch(e.currentTarget.value)}
+              style={{ flex: 1 }}
+            />
+            <Select
+              data={["All", "Admin", "Member"]}
+              value={filterRole}
+              onChange={(val) => {
+                setFilterRole(val);
+                setPage(1);
+              }}
+              style={{ width: 150 }}
+              labelProps={{ style: { display: "none" } }}
             />
           </Group>
         </Paper>

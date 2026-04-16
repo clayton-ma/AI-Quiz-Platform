@@ -23,16 +23,19 @@ import LoadingState from "../../../components/ui/LoadingState";
 import CreateQuizModal from "../components/CreateQuizModal";
 import { fetchGroups } from "../../group/api";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
+import { useNavigate } from "react-router-dom";
 
 export default function QuizList() {
   const [quizzes, setQuizzes] = useState([]);
-  const [modalOpened, setModalOpened] = useState(false);
+  // const [modalOpened, setModalOpened] = useState(false);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [filterGroup, setFilterGroup] = useState("All");
 
   const [page, setPage] = useState(1);
   const [paginationLinks, setPaginationLinks] = useState({});
+
+  const navigate = useNavigate();
 
   const initQuizzes = async () => {
     setLoading(true);
@@ -56,23 +59,24 @@ export default function QuizList() {
     }
   };
 
+  const handleCreateQuiz = () => {
+    navigate("/quiz/create-quiz");
+  };
+
   useEffect(() => {
     initQuizzes();
   }, [page, search, filterGroup]);
 
   return (
     <Container size="lg" py="xl">
-      <CreateQuizModal
+      {/* <CreateQuizModal
         opened={modalOpened}
         onClose={() => setModalOpened(false)}
-      />
+      /> */}
       <Stack spacing="md">
         <Group justify="space-between">
           <Title order={2}>Available Quizzes</Title>
-          <Button
-            leftSection={<Plus size={18} />}
-            onClick={() => setModalOpened(true)}
-          >
+          <Button leftSection={<Plus size={18} />} onClick={handleCreateQuiz}>
             Create Quiz
           </Button>
         </Group>

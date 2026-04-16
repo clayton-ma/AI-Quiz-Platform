@@ -10,6 +10,7 @@ export const fetchGroups = async (params = {}) => {
   if (params.page) query.append("page", params.page);
   if (params.limit) query.append("limit", params.limit);
   if (params.search) query.append("search", params.search);
+  if (params.role) query.append("role", params.role);
   if (params.sort) query.append("sort", params.sort);
 
   const response = await fetch(`${API_BASE_URL}/group?${query.toString()}`, {
@@ -103,28 +104,28 @@ export const deleteGroup = async (groupId) => {
   }
 };
 
-/**
- * Adds a user as a member to a group.
- * @async
- * @param {string|number} groupId - The target group ID.
- * @param {string|number} userId - The ID of the user to add.
- * @returns {Promise<Object>} The updated membership/group data.
- */
-export const addMember = async (groupId, userId) => {
-  const response = await fetch(`${API_BASE_URL}/group/${groupId}/member`, {
-    method: "POST",
-    headers: {
-      ...getAuthHeader(),
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ userId }),
-  });
-  if (!response.ok) {
-    const data = await response.json();
-    throw new Error(data.errors || "Failed to add member");
-  }
-  return await response.json();
-};
+// /**
+//  * Adds a user as a member to a group.
+//  * @async
+//  * @param {string|number} groupId - The target group ID.
+//  * @param {string|number} userId - The ID of the user to add.
+//  * @returns {Promise<Object>} The updated membership/group data.
+//  */
+// export const addMember = async (groupId, userId) => {
+//   const response = await fetch(`${API_BASE_URL}/group/${groupId}/member`, {
+//     method: "POST",
+//     headers: {
+//       ...getAuthHeader(),
+//       "Content-Type": "application/json",
+//     },
+//     body: JSON.stringify({ userId }),
+//   });
+//   if (!response.ok) {
+//     const data = await response.json();
+//     throw new Error(data.errors || "Failed to add member");
+//   }
+//   return await response.json();
+// };
 
 // /**
 //  * Removes a member from a group.
