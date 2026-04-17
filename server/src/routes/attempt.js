@@ -7,43 +7,22 @@ import validatePaginateQueryParams from "../middleware/validatePaginateQueryPara
 
 const router = express.Router();
 
-/**
- * @module routes/quiz
- * @description Routes for managing quizzes
- */
-
+// @route   GET /api/attempt/quiz/:id - List attempts for a specific quiz with pagination
+// @route   POST /api/attempt/quiz/:id - Create a new attempt for a specific quiz
 router
   .route("/quiz/:id")
-  //  id is quizId
   .all(validateMongoId("id"), authoriseQuizAccess)
   .get(validatePaginateQueryParams, controller.listAttempts)
   .post(controller.createAttempt);
 
+// @route   GET /api/attempt/:attemptId - Get a specific attempt
+// @route   PUT /api/attempt/:attemptId - Update a specific attempt
+// @route   DELETE /api/attempt/:attemptId - Delete a specific attempt
 router
   .route("/:attemptId")
   .all(validateMongoId("attemptId"), authoriseAttemptAccess)
   .get(controller.getAttempt)
   .put(controller.updateAttempt)
   .delete(controller.deleteAttempt);
-
-// router.get(
-//   "/:id/save",
-//   validateMongoId("id"),
-//   authoriseAttemptAccess,
-//   controller.saveAttempt,
-// );
-
-// router.post(
-//   "/:id/submit",
-//   validateMongoId("id"),
-//   authoriseAttemptAccess,
-//   attemptController.submitAttempt,
-// );
-// router.get(
-//   "/:id/results",
-//   validateMongoId("id"),
-//   authoriseAttemptAccess,
-//   attemptController.getAttemptResults,
-// );
 
 export default router;

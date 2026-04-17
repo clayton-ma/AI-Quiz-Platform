@@ -8,7 +8,6 @@ import { config } from "dotenv";
 import { response } from "express";
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const genAI = new GoogleGenAI(process.env.GEMINI_API_KEY);
-// Initialize the Gemini 1.5 Flash model with JSON response constraints
 
 /**
  * Generates quiz questions based on a topic.
@@ -17,14 +16,15 @@ const genAI = new GoogleGenAI(process.env.GEMINI_API_KEY);
  * @returns {Promise<Object>} The generated quiz data including questions and options.
  */
 export async function generateQuizQuestions(topic, numQuestions = 10) {
-  // Cap the number of questions to ensure API stability and response quality
+  // Fail Safe Mechanisms: Cap the number of questions to 10 to avoid excessively long prompts and responses
   const limit = Math.min(numQuestions, 10);
 
-  // Fail Safe Mechanisms: to avoid too long topic and prompt
+  // Fail Safe Mechanisms: Cap the topic length to 500 characters to avoid too long topic and prompt
   if (topic.length > 500) {
     throw new Error("Topic is too long");
   }
 
+  // Prompt Engineering: Clear instructions to the AI with strict constraints to ensure independent questions and a specific output format
   const prompt = `Role: You are a quiz generator. Your goal is to create ${limit} independent multiple-choice questions.
 
     Task: 1. Generate ${limit} multiple-choice questions based on the "Knowledge Content" provided.
@@ -50,7 +50,9 @@ export async function generateQuizQuestions(topic, numQuestions = 10) {
 
     Knowledge Content:
     ${topic}`;
-  const quizSchema = {
+
+  // Fail Safe Mechanisms: Strict JSON schema validation of the AI response to ensure it meets the expected structure and content requirements, with error handling for any discrepancies or parsing issues.
+  const questionSchema = {
     type: "object",
     properties: {
       questions: {
@@ -84,20 +86,20 @@ export async function generateQuizQuestions(topic, numQuestions = 10) {
     },
     required: ["questions"],
   };
+
   try {
+    // AI Interaction: Call the Gemini API with the constructed prompt and strict response configuration to generate quiz questions based on the provided topic, ensuring the response adheres to the defined JSON schema for validation.
     const response = await genAI.models.generateContent({
       model: "gemini-3-flash-preview",
-
       contents: prompt,
       config: {
-        responseJsonSchema: quizSchema,
+        responseJsonSchema: questionSchema,
         responseMimeType: "application/json",
       },
     });
 
-    const text = response.text;
-
     // Parse the JSON string returned by the AI
+    const text = response.text;
     const aiData = JSON.parse(text);
 
     // Fail Safe Mechanisms: Basic validation of the expected schema and content structure

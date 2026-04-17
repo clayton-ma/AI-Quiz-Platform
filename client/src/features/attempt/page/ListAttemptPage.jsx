@@ -26,6 +26,7 @@ import { fetchAttemptsByQuizId, createAttempt } from "../api";
 import { use } from "react";
 import { fetchQuizById } from "../../quiz/api";
 import QuizDetails from "../components/QuizDetails";
+import ShowNotification from "../../../components/ui/ShowNotification";
 
 export default function ListAttemptPage() {
   const [attempts, setAttempts] = useState([]);
@@ -72,7 +73,11 @@ export default function ListAttemptPage() {
       const newAttempt = await createAttempt(quizId);
       navigate(`/attempt/take/${quizId}/${newAttempt._id}`);
     } catch (error) {
-      console.error("Failed to start attempt:", error);
+      ShowNotification({
+        title: "Error",
+        message: error.message || "Failed to start new attempt",
+        type: "error",
+      });
     } finally {
       setActionLoading(false);
     }

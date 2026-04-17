@@ -45,6 +45,11 @@ export default function CreateGroup() {
       form.reset();
       navigate(`/group/edit-group/${groupId}`);
     } catch (error) {
+      ShowNotification({
+        title: "Error",
+        message: error.message || "Failed to create quiz",
+        type: "error",
+      });
       console.error("Failed to create quiz:", error);
     } finally {
       setLoading(false);

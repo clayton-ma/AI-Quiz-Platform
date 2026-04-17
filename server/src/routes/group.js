@@ -6,27 +6,20 @@ import validatePaginateQueryParams from "../middleware/validatePaginateQueryPara
 
 const router = express.Router();
 
-// --- Public or General Routes ---
+// @route   GET /api/group - List groups with pagination
 router.get("/", validatePaginateQueryParams, controller.listGroups);
-router.post("/", controller.createGroup); // No authoriseGroupAccess here (group doesn't exist yet)
 
-// --- Group-Specific Routes (Require Middleware) ---
-// We apply the middleware to all routes below this line
+// @route   POST /api/group - Create a new group
+router.post("/", controller.createGroup);
 
+// @route   GET /api/group/:id - Get a specific group
+// @route   PUT /api/group/:id - Update a specific group
+// @route   DELETE /api/group/:id - Delete a specific group
 router
   .route("/:id")
   .all(validateMongoId("id"), authoriseGroupAccess)
   .get(controller.getGroup)
   .put(controller.updateGroup)
   .delete(controller.deleteGroup);
-
-// // --- Sub-resource Routes ---
-// // POST /groups/123/members  (User ID in body)
-// router.post("/:groupId/members", controller.addMemberToGroup);
-// // DELETE /groups/123/members/456 (User ID in URL)
-// router.delete("/:groupId/members/:userId", controller.removeMemberFromGroup);
-
-// router.post("/:groupId/admins", controller.addAdminToGroup);
-// router.delete("/:groupId/admins/:userId", controller.removeAdminFromGroup);
 
 export default router;

@@ -66,7 +66,6 @@ export default function ProfileForm() {
       firstname: user?.firstname || "",
       lastname: user?.lastname || "",
       email: user?.email || "",
-      role: user?.role || "",
     },
     validate: {
       firstname: (value) => (isValidName(value) ? null : "Invalid first name"),
@@ -116,18 +115,6 @@ export default function ProfileForm() {
           leftSection={<IconMail size={16} />}
           {...form.getInputProps("email")}
         />
-
-        <Stack gap={4}>
-          <Text size="sm" fw={500}>
-            Role
-          </Text>
-          <Group gap="xs">
-            <IconId size={16} color="gray" />
-            <Text size="sm" c="dimmed" style={{ textTransform: "capitalize" }}>
-              {form.values.role || "N/A"}
-            </Text>
-          </Group>
-        </Stack>
 
         <Divider w="100%" />
 

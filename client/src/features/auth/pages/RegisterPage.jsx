@@ -40,7 +40,6 @@ export default function Register() {
       firstname: "",
       lastname: "",
       email: "",
-      role: "student",
       password: "",
       confirm_email: "",
       confirm_password: "",
@@ -69,7 +68,6 @@ export default function Register() {
             ? null
             : "Password must be at least 8 characters long and contain at least one letter and one number"
           : "Passwords do not match",
-      role: (value) => (value ? null : "Please select a role"),
       agreeToTerms: (value) =>
         value ? null : "You must agree to the terms and conditions",
     },
@@ -146,17 +144,6 @@ export default function Register() {
               {...form.getInputProps("lastname")}
             />
           </Group>
-
-          {/* Role Selection: Determines user permissions in the system */}
-          <Select
-            label="I am a..."
-            placeholder="Pick one"
-            data={[
-              { value: "student", label: "Student" },
-              { value: "teacher", label: "Teacher" },
-            ]}
-            {...form.getInputProps("role")}
-          />
 
           <TextInput
             label="Email"

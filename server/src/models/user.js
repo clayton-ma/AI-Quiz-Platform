@@ -1,6 +1,5 @@
 import mongoose from "mongoose";
 import bcrypt from "bcrypt";
-import { isEmailFormat } from "../utils/dataValidation.js";
 
 /**
  * @typedef {Object} User
@@ -45,9 +44,6 @@ const userSchema = new mongoose.Schema({
 
 /** query helper to find user by email, verify email before looking up */
 userSchema.query.byEmail = function (email) {
-  if (!isEmailFormat(email)) {
-    throw new Error("Invalid email format");
-  }
   return this.where({ email });
 };
 

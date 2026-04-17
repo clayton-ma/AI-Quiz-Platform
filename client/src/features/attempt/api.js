@@ -12,8 +12,10 @@ export const fetchAttemptsByQuizId = async (quizId, params = {}) => {
       headers: getAuthHeader(),
     },
   );
-  if (!response.ok) throw new Error("Failed to fetch attempts");
-
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.errors || "Failed to fetch attempts");
+  }
   const attempts = await response.json();
   const linkHeader = response.headers.get("Link") || "";
   return { attempts, linkHeader };
@@ -24,7 +26,10 @@ export const createAttempt = async (quizId) => {
     method: "POST",
     headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to create attempt");
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.errors || "Failed to create attempt");
+  }
   return await response.json();
 };
 
@@ -32,7 +37,10 @@ export const fetchAttemptById = async (attemptId) => {
   const response = await fetch(`${API_BASE_URL}/attempt/${attemptId}`, {
     headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to fetch attempt");
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.errors || "Failed to fetch attempt");
+  }
   return await response.json();
 };
 
@@ -58,5 +66,8 @@ export const deleteAttempt = async (attemptId) => {
     method: "DELETE",
     headers: getAuthHeader(),
   });
-  if (!response.ok) throw new Error("Failed to delete attempt");
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.errors || "Failed to delete attempt");
+  }
 };
