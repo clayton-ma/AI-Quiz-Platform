@@ -99,10 +99,13 @@ export const getAttempt = asyncHandler(async (req, res) => {
     return res.status(404).json({ errors: "Attempt not found" });
   }
   const quiz = await Quiz.findById(attempt.quiz_id);
-  if (attempt.status === "submitted" && !quiz.instant_result) {
-    return res.status(403).json({ errors: "Quiz results not available now" });
+  if (attempt.status === "saved" || !quiz.instant_result) {
+    const attemptInfo = attempt.toObject();
+    delete attemptInfo.score;
+    delete attemptInfo.answers;
+    return res.status(200).json(attemptInfo);
   }
-  res.json(attempt);
+  res.status(200).json(attempt);
 });
 
 export const updateAttempt = [

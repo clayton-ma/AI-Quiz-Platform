@@ -25,6 +25,13 @@ router
   .delete(controller.deleteQuiz);
 
 router.get(
+  "/metadata/:id",
+  validateMongoId("id"),
+  authoriseQuizAccess,
+  controller.getQuizMetadata,
+);
+
+router.get(
   "/:id/edit",
   validateMongoId("id"),
   authoriseQuizAccess,

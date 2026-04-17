@@ -17,12 +17,12 @@ import {
   Divider,
 } from "@mantine/core";
 import Pagination from "../../../components/ui/Pagination";
-import { Search, Eye } from "tabler-icons-react";
+import { Search, Eye, ArrowLeft, PlayerPlay } from "tabler-icons-react";
 import LoadingState from "../../../components/ui/LoadingState";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
 import { useNavigate, useParams } from "react-router-dom";
 import AttemptTable from "../components/AttemptTable";
-import { fetchAttemptsByQuizId } from "../api";
+import { fetchAttemptsByQuizId, createAttempt } from "../api";
 import { use } from "react";
 import { fetchQuizById } from "../../quiz/api";
 import QuizDetails from "../components/QuizDetails";
@@ -30,6 +30,7 @@ import QuizDetails from "../components/QuizDetails";
 export default function ListAttemptPage() {
   const [attempts, setAttempts] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [actionLoading, setActionLoading] = useState(false);
   const [search, setSearch] = useState("");
   const [quiz, setQuiz] = useState(null);
 
@@ -65,6 +66,18 @@ export default function ListAttemptPage() {
     }
   };
 
+  const handleStartNewAttempt = async () => {
+    setActionLoading(true);
+    try {
+      const newAttempt = await createAttempt(quizId);
+      navigate(`/attempt/take/${quizId}/${newAttempt._id}`);
+    } catch (error) {
+      console.error("Failed to start attempt:", error);
+    } finally {
+      setActionLoading(false);
+    }
+  };
+
   useEffect(() => {
     initAttempts();
   }, [page, search]);
@@ -72,6 +85,25 @@ export default function ListAttemptPage() {
   return (
     <Container size="lg" py="xl">
       <Stack spacing="md">
+        <Group justify="space-between">
+          <Button
+            variant="subtle"
+            leftSection={<ArrowLeft size={16} />}
+            onClick={() => navigate("/quiz")}
+          >
+            Back to Quizzes
+          </Button>
+          <Button
+            color="blue"
+            leftSection={<PlayerPlay size={16} />}
+            onClick={handleStartNewAttempt}
+            loading={actionLoading}
+            disabled={loading}
+          >
+            Start New Attempt
+          </Button>
+        </Group>
+
         <Stack gap={4}>
           <QuizDetails quiz={quiz} />
         </Stack>

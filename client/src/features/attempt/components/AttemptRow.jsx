@@ -44,7 +44,7 @@ export default function AttemptRow(attempt) {
 
       {/* Score */}
       <Table.Td>
-        {attempt.score != null ? `${attempt.score}%` : "Not Released"}
+        {attempt.score != null ? `${attempt.score}` : "Not Released"}
       </Table.Td>
       {/* Action Buttons */}
       <Table.Td>

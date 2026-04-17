@@ -159,6 +159,25 @@ export const getQuiz = asyncHandler(async (req, res) => {
 });
 
 /**
+ * @desc Get a single quiz by ID
+ * @route GET /api/quiz/:id
+ * @access Authenticated
+ */
+export const getQuizMetadata = asyncHandler(async (req, res) => {
+  if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
+    return res.status(403).json({ errors: "Member rights required" });
+  }
+
+  const quiz = await Quiz.findById(req.params.id).select(
+    "-createdAt -updatedAt -questions",
+  );
+  if (!quiz) {
+    return res.status(404).json({ errors: "Quiz not found" });
+  }
+  res.json(quiz);
+});
+
+/**
  * @desc Create a new quiz
  * @route POST /api/quiz
  * @access Authenticated (Teacher/Admin)

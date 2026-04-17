@@ -16,7 +16,7 @@ export default function AttemptTable({ attempts }) {
           {/* <Table.Th>Quiz Name</Table.Th> */}
           <Table.Th>Status</Table.Th>
           <Table.Th>Last Updated</Table.Th>
-          <Table.Th>Score</Table.Th>
+          <Table.Th>Correct Question</Table.Th>
           {/* <Table.Th>Group</Table.Th> */}
           <Table.Th>Actions</Table.Th>
         </Table.Tr>
