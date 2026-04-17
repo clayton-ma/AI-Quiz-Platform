@@ -14,14 +14,16 @@ import { IconPlus } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import LoadingState from "../../../components/ui/LoadingState";
 import { generateQuestions } from "../api";
+import ShowNotification from "../../../components/ui/ShowNotification";
 
 export default function GenerateQuestionModal({
   opened,
   onClose,
   questions,
   setQuestions,
+  loading,
+  setLoading,
 }) {
-  const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
 
   const form = useForm({
@@ -48,9 +50,19 @@ export default function GenerateQuestionModal({
       );
 
       setQuestions([...questions, ...generatedQuestions.questions]);
+      ShowNotification({
+        title: "Success",
+        message:
+          "Questions generated successfully! They have been added to the last of your quiz.",
+        type: "success",
+      });
       onClose();
     } catch (error) {
-      console.error("Failed to generate questions:", error);
+      ShowNotification({
+        title: "Error",
+        message: "Failed to generate questions",
+        type: "error",
+      });
     } finally {
       setLoading(false);
     }

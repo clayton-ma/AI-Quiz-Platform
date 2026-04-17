@@ -1,44 +1,54 @@
-import { Checkbox, Group, Radio, TextInput } from "@mantine/core";
-import { useState, useEffect } from "react";
+import { Checkbox, Group, TextInput } from "@mantine/core";
+import React, { useState, useEffect, useCallback } from "react";
 
-export default function OptionCard({
-  optIndex,
-  option: opt,
-  handleOptionChange,
-}) {
-  const [option, setOption] = useState(
-    opt || { content: "", is_correct: false },
-  );
+function OptionCard({ optIndex, option, handleOptionChange }) {
+  const safeOption = option || { content: "", is_correct: false };
 
+  // ✅ local state (for smooth typing)
+  const [localOption, setLocalOption] = useState(safeOption);
+
+  // ✅ sync when parent changes (important)
   useEffect(() => {
-    setOption(opt || { content: "", is_correct: false });
-  }, [opt]);
+    setLocalOption(safeOption);
+  }, [safeOption.content, safeOption.is_correct]);
+
+  // ✅ commit ONLY when needed (blur is best)
+  const commitChange = useCallback(() => {
+    handleOptionChange(optIndex, localOption);
+  }, [handleOptionChange, optIndex, localOption]);
 
   const handleContentChange = (e) => {
-    const updatedOption = { ...option, content: e.target.value };
-    setOption(updatedOption);
-    handleOptionChange(optIndex, updatedOption);
+    setLocalOption((prev) => ({
+      ...prev,
+      content: e.target.value,
+    }));
   };
 
-  const handleRadioChange = (e) => {
-    const updatedOption = { ...option, is_correct: e.target.checked };
-    setOption(updatedOption);
-    handleOptionChange(optIndex, updatedOption);
+  const handleCheckedChange = (e) => {
+    setLocalOption((prev) => ({
+      ...prev,
+      is_correct: e.target.checked,
+    }));
   };
 
   return (
     <Group wrap="nowrap" gap="sm">
       <Checkbox
-        checked={!!option.is_correct}
-        onChange={handleRadioChange}
-        disabled={!option.content}
+        checked={!!localOption.is_correct}
+        onChange={handleCheckedChange}
+        onBlur={commitChange}
+        disabled={!localOption.content}
       />
+
       <TextInput
         placeholder={`Option ${optIndex + 1}`}
-        value={option.content || ""}
+        value={localOption.content}
         onChange={handleContentChange}
+        onBlur={commitChange}
         style={{ flex: 1 }}
       />
     </Group>
   );
 }
+
+export default React.memo(OptionCard);

@@ -120,6 +120,8 @@ export default function EditQuiz() {
         onClose={() => setModalOpened(false)}
         questions={questions}
         setQuestions={setQuestions}
+        loading={loading}
+        setLoading={setLoading}
       />
       <Stack gap="xl">
         <Group justify="space-between">
@@ -139,12 +141,12 @@ export default function EditQuiz() {
           groupsData={groupsData}
         />
 
-        <Divider label="Questions" labelPosition="center" />
-
-        <EditQuizQuestions questions={questions} setQuestions={setQuestions} />
         <Button onClick={() => setModalOpened(true)} variant="outline">
           Generate Questions with AI
         </Button>
+        <Divider label="Questions" labelPosition="center" />
+
+        <EditQuizQuestions questions={questions} setQuestions={setQuestions} />
       </Stack>
     </Container>
   );

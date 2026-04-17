@@ -1,3 +1,4 @@
+import React, { useEffect, useState, useCallback } from "react";
 import {
   Card,
   Group,
@@ -5,72 +6,74 @@ import {
   ActionIcon,
   Stack,
   TextInput,
-  Radio,
 } from "@mantine/core";
 import { IconTrash } from "@tabler/icons-react";
-import React from "react";
 import OptionCard from "./OptionCard";
 
-export default function QuestionCard({
-  question,
-  index,
-  removeQuestion,
-  updateQuestion,
-}) {
+function QuestionCard({ question, index, removeQuestion, updateQuestion }) {
   const questionId = question.id || question._id;
 
-  const handleQuestionContentChange = (e) => {
-    updateQuestion(questionId, "content", e.target.value);
-  };
-  const handleOptionChange = (optIndex, change) => {
-    // console.log(optIndex);
-    // console.log(change);
-    const newOptions = [...question.options];
-    newOptions[optIndex] = change;
-    updateQuestion(questionId, "options", newOptions);
-  };
+  // ✅ Local state (prevents re-render on every keystroke upstream)
+  const [content, setContent] = useState(question.content || "");
+
+  // keep in sync if parent changes externally
+  useEffect(() => {
+    setContent(question.content || "");
+  }, [question.content]);
+
+  // ✅ commit only on blur (not every keystroke)
+  const commitContent = useCallback(() => {
+    updateQuestion(questionId, "content", content);
+  }, [updateQuestion, questionId, content]);
+
+  const handleRemove = useCallback(() => {
+    removeQuestion(questionId);
+  }, [removeQuestion, questionId]);
+
+  const handleOptionChange = useCallback(
+    (optIndex, change) => {
+      const newOptions = [...question.options];
+      newOptions[optIndex] = change;
+
+      updateQuestion(questionId, "options", newOptions);
+    },
+    [question.options, updateQuestion, questionId],
+  );
 
   return (
     <Card withBorder shadow="sm">
       <Group justify="space-between" mb="xs">
         <Title order={5}>Question {index + 1}</Title>
-        <ActionIcon
-          color="red"
-          variant="light"
-          onClick={() => removeQuestion(questionId)}
-        >
+
+        <ActionIcon color="red" variant="light" onClick={handleRemove}>
           <IconTrash size={16} />
         </ActionIcon>
       </Group>
 
       <Stack gap="sm">
+        {/* ✅ Local state input */}
         <TextInput
           placeholder="Enter the question text"
           label="Question"
-          value={question.content || ""}
-          onChange={(e) =>
-            updateQuestion(questionId, "content", e.target.value)
-          }
+          value={content}
+          onChange={(e) => setContent(e.target.value)}
+          onBlur={commitContent}
         />
 
-        {/* <Radio.Group
-          label="Options (Select the correct one)"
-          value={question.answer || ""}
-          onChange={(val) => updateQuestion(questionId, "answer", val)}
-          name={`question-${questionId}-answer`}
-        > */}
         <Stack gap="xs" mt="xs">
           {question.options.map((option, optIndex) => (
             <OptionCard
+              key={option.id || optIndex} // ⚠️ replace optIndex with stable id if possible
               optIndex={optIndex}
-              key={optIndex}
               option={option}
               handleOptionChange={handleOptionChange}
             />
           ))}
         </Stack>
-        {/* </Radio.Group> */}
       </Stack>
     </Card>
   );
 }
+
+// ✅ prevents unnecessary rerenders
+export default React.memo(QuestionCard);
