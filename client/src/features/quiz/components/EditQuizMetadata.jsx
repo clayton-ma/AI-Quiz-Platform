@@ -44,6 +44,9 @@ export default function EditQuizMetadata({
           value={quizDetails.groupIds}
           onChange={(val) => setQuizDetails({ ...quizDetails, groupIds: val })}
           required
+          searchable
+          nothingFoundMessage="Nothing found..."
+          hidePickedOptions
         />
         <Select
           label="Status"

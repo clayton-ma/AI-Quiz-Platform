@@ -36,10 +36,6 @@ const AttemptSchema = new Schema(
       type: Number,
       default: 0,
     },
-    grade_percentage: {
-      type: Number,
-      default: 0,
-    },
     answers: [
       {
         question_id: {

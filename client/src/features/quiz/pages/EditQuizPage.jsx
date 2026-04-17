@@ -20,26 +20,31 @@ export default function EditQuiz() {
   useEffect(() => {
     const getQuizData = async () => {
       try {
+        // Fetch groups for the MultiSelect
+        const { groups: adminGroups } = await fetchGroups({ role: "admin" });
+        let formattedGroups = [];
+        if (adminGroups) {
+          formattedGroups = adminGroups.map((g) => ({
+            value: g._id,
+            label: g.name,
+          }));
+        }
+        setGroupsData(formattedGroups);
+
         const data = await fetchQuizByIdForEdit(quizId);
+        const quizGroupIds =
+          formattedGroups
+            .filter((g) => data.groups?.includes(g.value))
+            .map((g) => g.value) || [];
+
         setQuizDetails({
           title: data.name || "",
           description: data.description || "",
           status: data.status || "draft",
           instant_result: data.instant_result ?? true,
-          groupIds: data.groups?.map((g) => g._id).filter(Boolean) || [],
+          groupIds: quizGroupIds,
         });
         setQuestions(data.questions || []);
-
-        // Fetch groups for the MultiSelect
-        const { groups: adminGroups } = await fetchGroups({ role: "admin" });
-        if (adminGroups) {
-          setGroupsData(
-            adminGroups.map((g) => ({
-              value: g._id,
-              label: g.name,
-            })),
-          );
-        }
       } catch (error) {
         ShowNotification({
           title: "Error",
@@ -71,9 +76,32 @@ export default function EditQuiz() {
         type: "success",
       });
     } catch (error) {
+      let errorMessage = errors.message || "An error occurred";
+      if (error.errors) {
+        errorMessage = error.response.data.errors
+          .map((err) => {
+            const path = err.path || "";
+            // Translate questions[i].content -> Question i+1
+            // Translate questions[i].options[j].content -> Question i+1, Option j+1
+            const translatedPath = path
+              .replace(
+                /questions\[(\d+)\]\.options\[(\d+)\]/,
+                (_, q, o) =>
+                  `Question ${parseInt(q) + 1}, Option ${parseInt(o) + 1}`,
+              )
+              .replace(
+                /questions\[(\d+)\]/,
+                (_, q) => `Question ${parseInt(q) + 1}`,
+              );
+
+            return `${translatedPath}: ${err.msg}`;
+          })
+          .join("\n");
+      }
+
       ShowNotification({
         title: "Update Failed",
-        message: error.message || "An error occurred",
+        message: errorMessage,
         type: "error",
       });
     } finally {

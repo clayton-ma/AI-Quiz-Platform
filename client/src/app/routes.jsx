@@ -37,6 +37,11 @@ export default function MainRoutes() {
               <Route path="edit-group/:groupId" element={<EditGroup />} />
               <Route path="create-group" element={<CreateGroup />} />
             </Route>
+            <Route path="attempt">
+              <Route path=":quizId" />
+              <Route path="view-attempt/:attemptId" />
+              <Route path="take/:quizId/:attemptId" />
+            </Route>
           </Route>
 
           <Route path="auth">

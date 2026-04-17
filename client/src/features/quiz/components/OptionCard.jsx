@@ -28,7 +28,11 @@ export default function OptionCard({
 
   return (
     <Group wrap="nowrap" gap="sm">
-      <Checkbox checked={!!option.is_correct} onChange={handleRadioChange} />
+      <Checkbox
+        checked={!!option.is_correct}
+        onChange={handleRadioChange}
+        disabled={!option.content}
+      />
       <TextInput
         placeholder={`Option ${optIndex + 1}`}
         value={option.content || ""}
