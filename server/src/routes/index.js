@@ -3,6 +3,7 @@ import usersRouter from "./user.js";
 import authRouter from "./auth.js";
 import groupRouter from "./group.js";
 import quizRouter from "./quiz.js";
+import attemptRouter from "./attempt.js";
 import authenticateWithJwt from "../middleware/authenticateWithJwt.js";
 
 /**
@@ -16,5 +17,6 @@ router.use(authenticateWithJwt);
 router.use("/user", usersRouter);
 router.use("/group", groupRouter);
 router.use("/quiz", quizRouter);
+router.use("/attempt", attemptRouter);
 
 export default router;

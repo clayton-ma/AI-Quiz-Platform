@@ -2,6 +2,72 @@ import Attempt from "../models/attempt.js";
 import Quiz from "../models/quiz.js";
 import asyncHandler from "express-async-handler";
 import Option from "../models/option.js";
+import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
+
+export const listAttempts = [
+  query("sort").optional().isString(),
+  asyncHandler(async (req, res) => {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({ errors: errors.array() });
+    }
+
+    const quizId = req.params.quizId;
+    const quiz = await Quiz.findById(quizId);
+    if (!quiz) {
+      return res.status(404).json({ errors: "Quiz not found" });
+    }
+    if (quiz.status !== "published") {
+      return res
+        .status(400)
+        .json({ errors: "Cannot view attempts for an unpublished quiz" });
+    }
+    const isShowInstantResult = quiz.instant_result;
+
+    const userId = req.user.user_id;
+    const { sort } = req.query || { updatedAt: "desc" };
+
+    const attemptPage = await Attempt.find({
+      quiz_id: quizId,
+      user_id: userId,
+    })
+      .sort({
+        [sort]: 1,
+      })
+      .paginate({
+        ...req.paginate,
+        select: isShowInstantResult ? "-answers " : "-answers -score",
+      });
+
+    res
+      .status(200)
+      .links(
+        generatePaginationLinks(
+          req.originalUrl,
+          req.paginate.page,
+          attemptPage.totalPages,
+          req.paginate.limit,
+        ),
+      )
+      .json(attemptPage.docs);
+  }),
+];
+
+export const createAttempt = asyncHandler(async (req, res) => {
+  const quizId = req.params.quizId;
+});
+
+export const getAttempt = asyncHandler(async (req, res) => {
+  const quizId = req.params.attemptId;
+});
+
+export const updateAttempt = asyncHandler(async (req, res) => {
+  const quizId = req.params.attemptId;
+});
+
+export const deleteAttempt = asyncHandler(async (req, res) => {
+  const quizId = req.params.attemptId;
+});
 
 export const submitAttempt = asyncHandler(async (req, res) => {
   const { answers } = req.body;
