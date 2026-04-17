@@ -83,3 +83,19 @@ export const deleteQuiz = async (quizId) => {
   });
   if (!response.ok) throw new Error("Failed to delete quiz");
 };
+
+export const generateQuestions = async (topic, numQuestions) => {
+  const response = await fetch(`${API_BASE_URL}/ai`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      ...getAuthHeader(),
+    },
+    body: JSON.stringify({ topic, question_count: numQuestions }),
+  });
+  if (!response.ok) {
+    const error = await response.json();
+    throw new Error(error.error || "Failed to generate questions");
+  }
+  return await response.json();
+};

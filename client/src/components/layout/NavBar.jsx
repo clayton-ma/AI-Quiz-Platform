@@ -36,42 +36,6 @@ import { Link, useNavigate } from "react-router-dom";
 import { logoutUser } from "../../features/auth/api";
 import { useAuth } from "../../app/providers/AuthContext";
 
-/* ---------------- MOCK DATA ---------------- */
-
-// Mock data for the "Features" dropdown menu items
-const mockdata = [
-  {
-    icon: IconCode,
-    title: "Open source",
-    description: "This Pokémon’s cry is very loud and distracting",
-  },
-  {
-    icon: IconCoin,
-    title: "Free for everyone",
-    description: "The fluid of Smeargle’s tail secretions changes",
-  },
-  {
-    icon: IconBook,
-    title: "Documentation",
-    description: "Yanma is capable of seeing 360 degrees without",
-  },
-  {
-    icon: IconFingerprint,
-    title: "Security",
-    description: "The shell’s rounded shape and the grooves on its.",
-  },
-  {
-    icon: IconChartPie3,
-    title: "Analytics",
-    description: "This Pokémon uses its flying ability to quickly chase",
-  },
-  {
-    icon: IconNotification,
-    title: "Notifications",
-    description: "Combusken battles with the intensely hot flames it spews",
-  },
-];
-
 /**
  * Navigation configuration array.
  * @property {string} label - Display text for the link
@@ -82,7 +46,6 @@ const mockdata = [
 const NAV_ITEMS = [
   { label: "Home", href: "/", dropdown: false },
   { label: "About", href: "/about", dropdown: false, auth: false },
-  { label: "Features", href: "#", dropdown: true, auth: false },
   { label: "Quiz", href: "/quiz", auth: true },
   { label: "Group", href: "/group", auth: true },
   { label: "Profile", href: "/profile", auth: true },
@@ -100,51 +63,42 @@ export default function NavBar() {
   const navigate = useNavigate();
   const theme = useMantineTheme();
 
+  // State management for mobile navigation drawer
   const [drawerOpened, { toggle: toggleDrawer, close: closeDrawer }] =
     useDisclosure(false);
 
+  // State management for mobile dropdown/collapse menus
   const [linksOpened, { toggle: toggleLinks }] = useDisclosure(false);
 
-  // Determine if user is authenticated based on context
+  /**
+   * Determine if user is authenticated based on context.
+   * Used to toggle visibility of protected routes and auth buttons.
+   */
   const isLoggedIn = user !== null;
 
-  // Navigation handlers
+  /**
+   * Redirects user to the login page.
+   */
   const handleLogin = () => {
     navigate("/auth/login");
   };
 
-  // Clears local storage and context state on logout
+  /**
+   * Handles user logout process.
+   * Clears authentication tokens from local storage and resets global auth state.
+   */
   const handleLogout = () => {
     logoutUser();
     clearUser();
     navigate("/");
   };
 
+  /**
+   * Redirects user to the registration page.
+   */
   const handleSignup = () => {
     navigate("/auth/register");
   };
-
-  /* ---------------- DROPDOWN LINKS ---------------- */
-
-  // Map mockdata to UnstyledButton components for the Features dropdown
-  const links = mockdata.map((item) => (
-    <UnstyledButton className={classes.subLink} key={item.title}>
-      <Group wrap="nowrap" align="flex-start">
-        <ThemeIcon size={34} variant="default" radius="md">
-          <item.icon size={22} color={theme.colors.blue[6]} />
-        </ThemeIcon>
-
-        <div>
-          <Text size="sm" fw={500}>
-            {item.title}
-          </Text>
-          <Text size="xs" c="dimmed">
-            {item.description}
-          </Text>
-        </div>
-      </Group>
-    </UnstyledButton>
-  ));
 
   /* ---------------- UI ---------------- */
 

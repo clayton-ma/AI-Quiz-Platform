@@ -20,7 +20,6 @@ import { Search, Edit, Eye, Filter, Plus } from "tabler-icons-react";
 import QuizTable from "../components/QuizTable";
 import { fetchQuizzes, createQuiz } from "../api";
 import LoadingState from "../../../components/ui/LoadingState";
-import CreateQuizModal from "../components/CreateQuizModal";
 import { fetchGroups } from "../../group/api";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
 import { useNavigate } from "react-router-dom";
@@ -69,10 +68,6 @@ export default function QuizList() {
 
   return (
     <Container size="lg" py="xl">
-      {/* <CreateQuizModal
-        opened={modalOpened}
-        onClose={() => setModalOpened(false)}
-      /> */}
       <Stack spacing="md">
         <Group justify="space-between">
           <Title order={2}>Available Quizzes</Title>

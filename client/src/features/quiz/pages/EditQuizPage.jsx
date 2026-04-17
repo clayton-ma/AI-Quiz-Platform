@@ -8,6 +8,7 @@ import ShowNotification from "../../../components/ui/ShowNotification";
 import LoadingState from "../../../components/ui/LoadingState";
 import EditQuizMetadata from "../components/EditQuizMetadata";
 import EditQuizQuestions from "../components/EditQuizQuestions";
+import GenerateQuestionModal from "../components/GenerateQuestionModal";
 
 export default function EditQuiz() {
   const { quizId } = useParams();
@@ -16,6 +17,7 @@ export default function EditQuiz() {
   const [groupsData, setGroupsData] = useState([]);
   const [quizDetails, setQuizDetails] = useState({});
   const [questions, setQuestions] = useState([]);
+  const [modalOpened, setModalOpened] = useState(false);
 
   useEffect(() => {
     const getQuizData = async () => {
@@ -113,6 +115,12 @@ export default function EditQuiz() {
 
   return (
     <Container size="md" py="xl">
+      <GenerateQuestionModal
+        opened={modalOpened}
+        onClose={() => setModalOpened(false)}
+        questions={questions}
+        setQuestions={setQuestions}
+      />
       <Stack gap="xl">
         <Group justify="space-between">
           <Title order={2}>Edit Quiz</Title>
@@ -134,6 +142,9 @@ export default function EditQuiz() {
         <Divider label="Questions" labelPosition="center" />
 
         <EditQuizQuestions questions={questions} setQuestions={setQuestions} />
+        <Button onClick={() => setModalOpened(true)} variant="outline">
+          Generate Questions with AI
+        </Button>
       </Stack>
     </Container>
   );
