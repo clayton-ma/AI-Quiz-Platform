@@ -1,5 +1,14 @@
 import { query, validationResult } from "express-validator";
 
+/**
+ * Middleware to validate, sanitize, and normalize pagination query parameters.
+ * @description
+ * 1. Validates 'page' and 'limit' as positive integers.
+ * 2. Sanitizes inputs to integers.
+ * 3. Enforces a maximum limit of 20.
+ * 4. Attaches a normalized `paginate` object to the Request.
+ * @type {Array<import('express').RequestHandler>}
+ */
 const validatePaginateQueryParams = [
   // Validate and sanitize page query parameter
   query("page")
@@ -21,11 +30,10 @@ const validatePaginateQueryParams = [
     if (!errors.isEmpty()) {
       return res.status(400).json({ errors: errors.array() });
     }
-
     if (!req.paginate) {
       req.paginate = {};
     }
-
+    // Set defaults: page 1, max limit 20
     req.paginate.page = parseInt(req.query.page, 10) || 1;
     req.paginate.limit = Math.min(parseInt(req.query.limit, 10) || 20, 20);
 
