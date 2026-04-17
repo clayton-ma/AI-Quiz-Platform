@@ -5,9 +5,9 @@ const { Schema } = mongoose;
  * @typedef {Object} Option
  * @property {string} content - The text or value of the option.
  * @property {boolean} is_correct - Flag indicating if this is the right answer.
- * @property {number} [order] - Optional field for manual sorting/ordering.
  */
 
+/** @type {Schema} */
 const OptionSchema = new Schema({
   content: {
     type: String,

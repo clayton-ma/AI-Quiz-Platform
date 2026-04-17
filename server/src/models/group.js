@@ -3,13 +3,18 @@ import paginate from "mongoose-paginate-v2";
 const { Schema } = mongoose;
 
 /**
- * @typedef {Object} Group
- * @property {string} name - Name of the group or cohort.
- * @property {Array<mongoose.Types.ObjectId>} members - List of User IDs in this group (Many-to-Many).
- * @property {Array<mongoose.Types.ObjectId>} admins - List of Admin User IDs in this group (Many-to-Many).
- * @property {Array<mongoose.Types.ObjectId>} quizzes - List of Quiz IDs assigned to this group (Many-to-Many).
+ * @typedef {Object} GroupMember
+ * @property {role} user - Reference to the User document (Many-to-Many).
+ * @property {'admin'|'member'} role - The user's permission level within the group.
  */
 
+/**
+ * @typedef {Object} Group
+ * @property {string} name - Name of the group or cohort.
+ * @property {GroupMember[]} members - List of members belonging to this group.
+ */
+
+/** @type {Schema} */
 const GroupSchema = new Schema({
   name: { type: String, required: true },
   members: [
@@ -18,84 +23,39 @@ const GroupSchema = new Schema({
       role: { type: String, enum: ["admin", "member"], default: "member" },
     },
   ],
-  // quizzes: [{ type: Schema.Types.ObjectId, ref: "Quiz" }],
 });
 
-// GroupSchema.methods.addMember = async function (userId, role = "member") {
-//   if (!this.members.some((m) => m.user.toString() === userId.toString())) {
-//     this.members.push({ user: userId, role });
-//     await this.save();
-//   }
-//   return this;
-// };
-
-// GroupSchema.methods.removeMember = async function (userId) {
-//   this.members = this.members.filter(
-//     (id) => id.toString() !== userId.toString(),
-//   );
-
-//   await this.save();
-//   return this;
-// };
-
-// GroupSchema.methods.addAdmin = async function (userId) {
-//   if (!this.admins.includes(userId)) {
-//     this.admins.push(userId);
-//     await this.save();
-//   }
-//   return this;
-// };
-
-// GroupSchema.methods.removeAdmin = async function (userId) {
-//   this.admins = this.admins.filter((id) => id.toString() !== userId.toString());
-
-//   await this.save();
-//   return this;
-// };
-
-// GroupSchema.methods.assignQuiz = async function (quizId) {
-//   if (!this.quizzes.includes(quizId)) {
-//     this.quizzes.push(quizId);
-//     await this.save();
-//   }
-//   return this;
-// };
-
-// GroupSchema.methods.unassignQuiz = async function (quizId) {
-//   this.quizzes = this.quizzes.filter(
-//     (id) => id.toString() !== quizId.toString(),
-//   );
-
-//   await this.save();
-//   return this;
-// };
-
-// GroupSchema.methods.isMember = function (userId) {
-//   return this.members.some(
-//     (m) => m.user && m.user.toString() === userId.toString(),
-//   );
-// };
-
-// GroupSchema.methods.isAdmin = function (userId) {
-//   return this.members.some(
-//     (m) =>
-//       m.user && m.user.toString() === userId.toString() && m.role === "admin",
-//   );
-// };
+/**
+ * Checks if a user is already a member of the group.
+ * If the user exists, their role is updated; otherwise, they are added as a new member.
+ * @function upsertMember
+ * @memberof GroupSchema
+ * @param {import('mongoose').Types.ObjectId | string} userId - The unique ID of the user to add or update.
+ * @param {'admin' | 'member'} role - The role to assign to the user.
+ * @returns {void}
+ */
 GroupSchema.methods.upsertMember = function (userId, role) {
   const existing = this.members.find(
     (m) => m.user.toString() === userId.toString(),
   );
 
   if (existing) {
-    // 🔁 role update
+    // role update
     existing.role = role;
   } else {
-    // ➕ new member
+    // new member
     this.members.push({ user: userId, role });
   }
 };
 
+/**
+ * Retrieves all groups where a specific user holds a specific role.
+ * @static
+ * @memberof GroupSchema
+ * @param {import('mongoose').Types.ObjectId | string} userId - The unique ID of the user to search for.
+ * @param {'admin' | 'member'} role - The specific role to filter by.
+ * @returns {import('mongoose').Query<Array<Group>, Group>} A Mongoose Query that resolves to an array of matching Group documents.
+ */
 GroupSchema.statics.findByUserAndRole = function (userId, role) {
   return this.find({
     members: {
@@ -107,12 +67,7 @@ GroupSchema.statics.findByUserAndRole = function (userId, role) {
   });
 };
 
-GroupSchema.pre("save", async function () {
-  if (!this.isModified("name")) return;
-
-  this.name = this.name.trim();
-});
-
+// Add pagination plugin to the Group schema
 GroupSchema.plugin(paginate);
 
 const Group = mongoose.model("Group", GroupSchema);

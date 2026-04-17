@@ -7,9 +7,13 @@ const { Schema } = mongoose;
  * @typedef {Object} Quiz
  * @property {string} name - The name of the quiz.
  * @property {string} [description] - Optional details about the quiz.
- * @property
+ * @property {string} status - The current state of the quiz (draft, published, archived).
+ * @property {boolean} instant_result - Whether to show results immediately after submission.
+ * @property {Array<ObjectId>} groups - References to Group documents that have access to this quiz (Many-to-Many).
+ * @property {Array<ObjectId>} questions - References to Question documents that belong to this quiz (One-to-Many).
  */
 
+/** @type {Schema} */
 const QuizSchema = new Schema(
   {
     name: { type: String, required: true },
@@ -36,6 +40,7 @@ const QuizSchema = new Schema(
   { timestamps: true },
 );
 
+// Add pagination plugin to the Quiz schema
 QuizSchema.plugin(paginate);
 
 const Quiz = mongoose.model("Quiz", QuizSchema);

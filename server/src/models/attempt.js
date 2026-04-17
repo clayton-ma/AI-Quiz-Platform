@@ -13,14 +13,12 @@ const { Schema } = mongoose;
  * @typedef {Object} Attempt
  * @property {mongoose.Types.ObjectId} user_id - The User who took the quiz.
  * @property {mongoose.Types.ObjectId} quiz_id - The Quiz template used.
- * @property {number} score - The final calculated score (points or count).
- * @property {number} grade_percentage - The percentage score (0-100).
- * @property {Date} started_at - Timestamp when the user began.
- * @property {Date} [completed_at] - Timestamp when the user submitted.
+ * @property {number} score - The number of correct questions.
  * @property {Array<AnswerRecord>} answers - The specific responses.
  * @property {string} status - Current state (saved or submitted).
  */
 
+/** @type {Schema} */
 const AttemptSchema = new Schema(
   {
     user_id: {
@@ -60,47 +58,8 @@ const AttemptSchema = new Schema(
   },
 );
 
+// Add pagination plugin to the Attempt schema
 AttemptSchema.plugin(paginate);
-
-// /**
-//  * Instance Method: Calculate score and finalize the attempt
-//  * This fetches the options to verify correctness and updates the score.
-//  * @returns {Promise<Attempt>}
-//  */
-// AttemptSchema.methods.calculateAndSubmit = async function () {
-//   if (this.status === "submitted") {
-//     throw new Error("This attempt has already been submitted.");
-//   }
-
-//   const Option = mongoose.model("Option");
-//   let correctCount = 0;
-
-//   // Validate each answer against the Option model
-//   for (let answer of this.answers) {
-//     const option = await Option.findById(answer.selected_option_id);
-//     if (option && option.is_correct) {
-//       answer.is_correct = true;
-//       correctCount++;
-//     } else {
-//       answer.is_correct = false;
-//     }
-//   }
-
-//   this.score = correctCount;
-//   this.grade_percentage = (correctCount / this.answers.length) * 100;
-//   this.status = "submitted";
-//   this.completed_at = Date.now();
-
-//   return this.save();
-// };
-
-// /**
-//  * Static Method: Get all attempts for a specific user
-//  * @param {string} userId
-//  */
-// AttemptSchema.statics.findByUser = function (userId) {
-//   return this.find({ user_id: userId }).sort({ completed_at: -1 });
-// };
 
 const Attempt = mongoose.model("Attempt", AttemptSchema);
 export default Attempt;

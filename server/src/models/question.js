@@ -5,10 +5,10 @@ const { Schema } = mongoose;
 /**
  * @typedef {Object} Question
  * @property {string} content - The actual question text.
- * @property {string} type - Type of question (multiple-choice or true-false).
- * @property {mongoose.Types.ObjectId[]} options - Array of Option references.
+ * @property {Array<ObjectId>} options - References to Option documents that belong to this question (One-to-Many).
  */
 
+/** @type {Schema} */
 const QuestionSchema = new Schema({
   content: {
     type: String,
@@ -23,18 +23,17 @@ const QuestionSchema = new Schema({
 });
 
 /**
- * Middleware: Cleanup
- * Cascade delete options when a question is removed
+ * Pre deleteOne middleware to cascade delete options when a question is removed
  */
 QuestionSchema.pre(
   "deleteOne",
   { document: true, query: false },
-  async function (next) {
+  async function () {
     await mongoose.model("Option").deleteMany({ _id: { $in: this.options } });
-    next;
   },
 );
 
+// Add pagination plugin to the Question schema
 QuestionSchema.plugin(paginate);
 
 const Question = mongoose.model("Question", QuestionSchema);

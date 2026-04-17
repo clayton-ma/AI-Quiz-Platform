@@ -5,15 +5,12 @@ import bcrypt from "bcrypt";
  * @typedef {Object} User
  * @property {string} email - Unique primary email for login.
  * @property {string} password - Hashed password string.
- * @property {string} first_name - User's given name.
- * @property {string} last_name - User's family name.
- * @property {boolean} is_admin - Flag for administrative privileges.
+ * @property {string} firstname - User's given name.
+ * @property {string} lastname - User's family name.
+ * @property {string} status - Account status (pending, active, inactive).
  */
 
-/**
- * Mongoose schema definition for the User model.
- * @type {mongoose.Schema<User>}
- */
+/** @type {Schema} */
 const userSchema = new mongoose.Schema({
   email: {
     type: String,
@@ -42,7 +39,7 @@ const userSchema = new mongoose.Schema({
   },
 });
 
-/** query helper to find user by email, verify email before looking up */
+/** Query helper to find user by email */
 userSchema.query.byEmail = function (email) {
   return this.where({ email });
 };
@@ -50,7 +47,6 @@ userSchema.query.byEmail = function (email) {
 /**
  * Pre-save middleware to hash the password.
  * Checks if the password was modified before running the hashing algorithm.
- * * @param {Function} next - Mongoose next middleware function.
  */
 userSchema.pre("save", { document: true, query: false }, async function () {
   if (!this.isModified("password")) return;
@@ -64,16 +60,12 @@ userSchema.pre("save", { document: true, query: false }, async function () {
 
 /**
  * Compares a plain text password with the stored hashed password.
- * * @param {string} candidatePassword - The plain text password to check.
+ * @param {string} candidatePassword - The plain text password to check.
  * @returns {Promise<boolean>} True if passwords match, false otherwise.
  */
 userSchema.methods.comparePassword = function (candidatePassword) {
   return bcrypt.compare(candidatePassword, this.password);
 };
 
-/**
- * User Model
- * @module User
- */
 const User = mongoose.model("User", userSchema);
 export default User;
