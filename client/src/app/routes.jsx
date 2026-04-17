@@ -15,6 +15,9 @@ import Login from "../features/auth/pages/LoginPage";
 import ProtectedRoute from "./ProtectedRoute";
 import NoPage from "./pages/NoPage";
 import CreateQuiz from "../features/quiz/pages/CreateQuizPage";
+import ListAttemptPage from "../features/attempt/page/ListAttemptPage";
+import ViewAttemptPage from "../features/attempt/page/ViewAttemptPage";
+import TakeAttemptPage from "../features/attempt/page/TakeAttemptPage";
 
 export default function MainRoutes() {
   return (
@@ -38,9 +41,15 @@ export default function MainRoutes() {
               <Route path="create-group" element={<CreateGroup />} />
             </Route>
             <Route path="attempt">
-              <Route path=":quizId" />
-              <Route path="view-attempt/:attemptId" />
-              <Route path="take/:quizId/:attemptId" />
+              <Route path="quiz/:quizId" element={<ListAttemptPage />} />
+              <Route
+                path="view-attempt/:attemptId"
+                element={<ViewAttemptPage />}
+              />
+              <Route
+                path="take/:quizId/:attemptId"
+                element={<TakeAttemptPage />}
+              />
             </Route>
           </Route>
 

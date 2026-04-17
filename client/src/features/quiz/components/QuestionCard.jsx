@@ -27,7 +27,6 @@ export default function QuestionCard({
     // console.log(change);
     const newOptions = [...question.options];
     newOptions[optIndex] = change;
-    console.log(newOptions);
     updateQuestion(questionId, "options", newOptions);
   };
 

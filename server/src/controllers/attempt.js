@@ -6,7 +6,7 @@ import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
 import { body, query, validationResult } from "express-validator";
 
 const attemptValidator = [
-  body("actions")
+  body("action")
     .notEmpty()
     .withMessage("Actions are required")
     .isIn(["save", "submit"])
@@ -112,7 +112,7 @@ export const updateAttempt = [
     if (!errors.isEmpty()) {
       return res.status(400).json({ errors: errors.array() });
     }
-    const { actions, answers } = req.body;
+    const { action, answers } = req.body;
 
     const attemptId = req.params.attemptId;
     const attempt = await Attempt.findById(attemptId);
@@ -124,7 +124,7 @@ export const updateAttempt = [
         .status(400)
         .json({ errors: "Cannot update a submitted attempt" });
     }
-    if (actions === "save") {
+    if (action === "save") {
       if (answers) attempt.answers = answers;
       attempt.status = "saved";
       await attempt.save();
@@ -134,7 +134,7 @@ export const updateAttempt = [
 
       return res.json(attemptObj);
     }
-    if (actions === "submit") {
+    if (action === "submit") {
       let correctCount = 0;
       for (let answer of answers) {
         const option = await Option.findById(answer.selected_option_id);

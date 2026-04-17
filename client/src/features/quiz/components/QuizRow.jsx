@@ -74,7 +74,7 @@ export default function QuizRow(quiz) {
           <ActionIcon
             variant="subtle"
             color="blue"
-            onClick={() => navigate(`/quiz/view-quiz/${quiz._id}`)}
+            onClick={() => navigate(`/attempt/quiz/${quiz._id}`)}
             title="View Quiz"
           >
             <Eye size={18} />
