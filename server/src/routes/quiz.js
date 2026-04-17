@@ -36,17 +36,17 @@ router.post(
   authoriseQuizAccess,
   controller.publishQuiz,
 );
-router.post(
-  "/:id/submit",
-  validateMongoId("id"),
-  authoriseQuizAccess,
-  attemptController.submitAttempt,
-);
-router.get(
-  "/:id/results",
-  validateMongoId("id"),
-  authoriseQuizAccess,
-  attemptController.getAttemptResults,
-);
+// router.post(
+//   "/:id/submit",
+//   validateMongoId("id"),
+//   authoriseQuizAccess,
+//   attemptController.submitAttempt,
+// );
+// router.get(
+//   "/:id/results",
+//   validateMongoId("id"),
+//   authoriseQuizAccess,
+//   attemptController.getAttemptResults,
+// );
 
 export default router;

@@ -2,6 +2,7 @@ import express from "express";
 import * as controller from "../controllers/attempt.js";
 import validateMongoId from "../middleware/validateMongoId.js";
 import authoriseAttemptAccess from "../middleware/authoriseAttemptAccess.js";
+import authoriseQuizAccess from "../middleware/authoriseQuizAccess.js";
 import validatePaginateQueryParams from "../middleware/validatePaginateQueryParams.js";
 
 const router = express.Router();
@@ -12,7 +13,7 @@ const router = express.Router();
  */
 
 router
-  .route("/:id")
+  .route("/quiz/:id")
   //  id is quizId
   .all(validateMongoId("id"), authoriseQuizAccess)
   .get(validatePaginateQueryParams, controller.listAttempts)
@@ -22,7 +23,7 @@ router
   .route("/:attemptId")
   .all(validateMongoId("attemptId"), authoriseAttemptAccess)
   .get(controller.getAttempt)
-  .update(controller.updateAttempt)
+  .put(controller.updateAttempt)
   .delete(controller.deleteAttempt);
 
 // router.get(

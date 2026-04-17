@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import paginate from "mongoose-paginate-v2";
 const { Schema } = mongoose;
 
 /**
@@ -41,12 +42,10 @@ const AttemptSchema = new Schema(
         question_id: {
           type: Schema.Types.ObjectId,
           ref: "Question",
-          required: true,
         },
         selected_option_id: {
           type: Schema.Types.ObjectId,
           ref: "Option",
-          required: true,
         },
       },
     ],
@@ -60,6 +59,8 @@ const AttemptSchema = new Schema(
     timestamps: true,
   },
 );
+
+AttemptSchema.plugin(paginate);
 
 // /**
 //  * Instance Method: Calculate score and finalize the attempt

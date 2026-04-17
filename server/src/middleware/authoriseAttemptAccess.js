@@ -1,5 +1,5 @@
 import asyncHandler from "express-async-handler";
-import Attempt from "../models/Attempt.js";
+import Attempt from "../models/attempt.js";
 
 const authoriseAttemptAccess = asyncHandler(async (req, res, next) => {
   const { attemptId } = req.params;
@@ -11,9 +11,9 @@ const authoriseAttemptAccess = asyncHandler(async (req, res, next) => {
     return res.status(403).json({ errors: "Forbidden" });
   }
 
-  req.quiz.id = attempt.quiz_id.toString();
+  req.quiz = { id: attempt.quiz_id.toString() };
 
   next();
 });
 
-export default authoriseGroupAccess;
+export default authoriseAttemptAccess;
