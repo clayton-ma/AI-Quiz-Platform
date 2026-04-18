@@ -1,4 +1,3 @@
-import { useAuth } from "@/app/providers/AuthContext";
 import { Card, Group, Badge, Text, Title, Button } from "@mantine/core";
 import { IconShieldCheck, IconUsers, IconSettings } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
@@ -12,14 +11,15 @@ import { useNavigate } from "react-router-dom";
  * @param {Object} props.group - The group data object
  */
 export default function GroupCards({ group }) {
-  const { user } = useAuth();
   const navigate = useNavigate();
+  // Check if the current user has admin privileges for this specific group
   const isAdmin = !!group.isAdmin;
 
   return (
     <Card withBorder shadow="sm" radius="md" p="lg">
       <Group justify="space-between" mb="xs">
         <Badge
+          // Visual distinction between Admin and Member roles
           color={isAdmin ? "blue" : "gray"}
           variant="light"
           leftSection={isAdmin && <IconShieldCheck size={12} />}
@@ -27,6 +27,7 @@ export default function GroupCards({ group }) {
           {isAdmin ? "ADMIN" : "MEMBER"}
         </Badge>
 
+        {/* Display total number of members in the group */}
         <Group gap={5}>
           <IconUsers size={16} color="gray" />
           <Text size="xs" c="dimmed">
@@ -40,6 +41,7 @@ export default function GroupCards({ group }) {
       </Title>
 
       <Group justify="flex-end" mt="auto">
+        {/* Admins can navigate to the edit page, members have read-only status */}
         {isAdmin ? (
           <Button
             variant="light"

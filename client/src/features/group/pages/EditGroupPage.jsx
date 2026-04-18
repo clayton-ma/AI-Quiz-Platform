@@ -3,25 +3,14 @@ import {
   TextInput,
   Button,
   Group,
-  ActionIcon,
   Stack,
   Title,
-  Card,
   Divider,
   Paper,
   Container,
-  Badge,
-  Avatar,
   Text,
-  ActionIcon as MantineActionIcon,
 } from "@mantine/core";
-import {
-  IconTrash,
-  IconPlus,
-  IconDeviceFloppy,
-  IconUserPlus,
-  IconShieldCheck,
-} from "@tabler/icons-react";
+import { IconTrash, IconDeviceFloppy, IconUserPlus } from "@tabler/icons-react";
 import { useForm } from "@mantine/form";
 import { fetchGroupById, updateGroup, deleteGroup } from "../api";
 import { useNavigate, useParams } from "react-router";
@@ -30,13 +19,20 @@ import { isValidEmail } from "../../../utils/validationFunction";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ConfirmDialog from "../../../components/ui/ConfirmDialog";
+import ManageGroupMembers from "../components/ManageGroupMembers";
+import DeleteGroup from "../components/DeleteGroup";
 
+/**
+ * EditGroup component provides an interface for group administrators to
+ * update group names, manage member roles (promote to admin), add new members by email,
+ * and delete the group entirely.
+ */
 export default function EditGroup() {
   const { groupId } = useParams();
   const [loading, setLoading] = useState(true);
-  const [membersToMerge, setMembersToMerge] = useState([]);
-  const [membersToDelete, setMembersToDelete] = useState([]);
-  const [deleteModalOpened, setDeleteModalOpened] = useState(false);
+  const [membersToMerge, setMembersToMerge] = useState([]); // Tracks additions/role changes for API
+  const [membersToDelete, setMembersToDelete] = useState([]); // Tracks removals for API
+  const [deleteModalOpened, setDeleteModalOpened] = useState(false); // Controls danger zone modal
   const navigate = useNavigate();
 
   // Initialize form
@@ -53,12 +49,14 @@ export default function EditGroup() {
     },
   });
 
+  // Load group data on component mount
   useEffect(() => {
     const initGroupDetails = async () => {
       try {
         setLoading(true);
         const response = await fetchGroupById(groupId);
 
+        // get admins and members from response and set form values
         const admins = response.members
           .filter((m) => m.role === "admin")
           .map((m) => ({ ...m.user }));
@@ -67,6 +65,7 @@ export default function EditGroup() {
           .filter((m) => m.role === "member")
           .map((m) => ({ ...m.user }));
 
+        // Set form values with group name, admins, and members
         form.setValues({
           name: response.name,
           members: members,
@@ -82,21 +81,21 @@ export default function EditGroup() {
     initGroupDetails();
   }, []);
 
+  /**
+   * Adds a new member to the local form state.
+   * Validates email format and checks for duplicates before adding.
+   */
   const handleAddMember = () => {
     const email = form.values.newEmail?.trim();
     if (!email) return;
 
+    // Validate email format
     const validation = form.validateField("newEmail");
     if (validation.hasError) {
-      ShowNotification({
-        id: "invalid-email",
-        title: "Invalid Email",
-        message: "Please enter a valid email address.",
-        type: "error",
-      });
       return;
     }
 
+    // Check for duplicates in both members and admins lists
     const isDuplicate =
       form.values.members.some(
         (m) => m.email.toLowerCase() === email.toLowerCase(),
@@ -105,6 +104,7 @@ export default function EditGroup() {
         (a) => a.email.toLowerCase() === email.toLowerCase(),
       );
 
+    // If duplicate, show error notification and do not add to form
     if (isDuplicate) {
       ShowNotification({
         id: "duplicate-email",
@@ -114,16 +114,24 @@ export default function EditGroup() {
       });
       return;
     }
-
+    // Add to membersToMerge for API
     setMembersToMerge([...membersToMerge, { email: email, role: "member" }]);
+    // insert into form's members list
     form.insertListItem("members", { email, firstname: "", lastname: "" });
     form.setFieldValue("newEmail", "");
   };
 
-  const promoteToAdmin = (email) => {
+  /**
+   * Moves a user from the members list to the admins list locally.
+   * @param {string} email - The email of the user to promote.
+   */
+  const handlePromoteToAdmin = (email) => {
+    // Find the member in the members list
     const memberToPromote = form.values.members.find((m) => m.email === email);
+    // If member not found (shouldn't happen), do nothing
     if (!memberToPromote) return;
 
+    // Change role in membersToMerge to admin if they were just added as a member, then add them as an admin in membersToMerge
     const newMembers = form.values.members.filter((m) => m.email !== email);
     const filteredMerge = membersToMerge.filter(
       (m) => m.email.toLowerCase() !== email.toLowerCase(),
@@ -133,8 +141,14 @@ export default function EditGroup() {
     form.insertListItem("admins", memberToPromote);
   };
 
-  const removeUser = (email, isAdmin) => {
+  /**
+   * Removes a user from the local lists and tracks them for deletion in the API call.
+   * @param {string} email - User email
+   * @param {boolean} isAdmin - Whether the user is currently in the admin list
+   */
+  const handleRemoveUser = (email, isAdmin) => {
     if (isAdmin) {
+      // Prevent removing the last admin
       if (form.values.admins.length === 1) {
         ShowNotification({
           id: "last-admin",
@@ -144,15 +158,27 @@ export default function EditGroup() {
         });
         return;
       }
-      setMembersToDelete([...membersToDelete, email]);
+
+      // Remove from admins
       const newAdmins = form.values.admins.filter((a) => a.email !== email);
       form.setFieldValue("admins", newAdmins);
     } else {
+      // Remove from members
       const newMembers = form.values.members.filter((m) => m.email !== email);
       form.setFieldValue("members", newMembers);
     }
+
+    // Track deletion (for BOTH admins and members)
+    setMembersToDelete((prev) => {
+      if (prev.includes(email)) return prev; // prevent duplicates
+      return [...prev, email];
+    });
   };
 
+  /**
+   * Submits the changes to the backend.
+   * @param {Object} values - Current form values.
+   */
   const handleSave = async (values) => {
     setLoading(true);
     try {
@@ -161,6 +187,7 @@ export default function EditGroup() {
         membersToMerge: membersToMerge,
         membersToDelete: membersToDelete,
       };
+      // Call API to update group with new name, added/updated members, and removed members
       await updateGroup(groupId, groupDetails);
       ShowNotification({
         id: "group-updated",
@@ -168,6 +195,7 @@ export default function EditGroup() {
         message: "The group has been updated successfully.",
         type: "success",
       });
+      // Reset form values
       setMembersToDelete([]);
       setMembersToMerge([]);
     } catch (errors) {
@@ -177,9 +205,13 @@ export default function EditGroup() {
     }
   };
 
+  /**
+   * Deletes the entire group after confirmation.
+   */
   const handleDeleteGroup = async () => {
     setLoading(true);
     try {
+      // Call API to delete group by ID, then navigate back to group list on success
       await deleteGroup(groupId);
       ShowNotification({
         id: "group-deleted",
@@ -190,7 +222,6 @@ export default function EditGroup() {
       navigate("/group");
     } catch (errors) {
       ShowErrorNotification(errors);
-
       setLoading(false);
     }
   };
@@ -206,6 +237,7 @@ export default function EditGroup() {
         confirmLabel="Delete Group"
         loading={loading}
       />
+
       <form onSubmit={form.onSubmit(handleSave)}>
         <Stack gap="xl">
           <Group justify="space-between">
@@ -220,7 +252,7 @@ export default function EditGroup() {
             </Button>
           </Group>
 
-          {/* Group Info Section */}
+          {/* General Settings */}
           <Paper withBorder p="md" radius="md">
             <Stack gap="sm">
               <Title order={4}>General Information</Title>
@@ -234,61 +266,14 @@ export default function EditGroup() {
           </Paper>
 
           <Divider label="Manage Members" labelPosition="center" />
-
-          {/* Add Member Input */}
-          <Paper withBorder p="md" radius="md">
-            <Group align="flex-end">
-              <TextInput
-                label="Add Member by Email"
-                placeholder="example@email.com"
-                style={{ flex: 1 }}
-                {...form.getInputProps("newEmail")}
-              />
-              <Button
-                leftSection={<IconUserPlus size={18} />}
-                onClick={handleAddMember}
-              >
-                Add
-              </Button>
-            </Group>
-          </Paper>
-
-          {/* User Lists */}
-          <Stack gap="md">
-            <Title order={5}>Admins ({form.values.admins.length})</Title>
-            {form.values.admins.map((admin) => (
-              <GroupUserCard
-                key={admin.email}
-                role="admin"
-                email={admin.email}
-                firstname={admin.firstname}
-                lastname={admin.lastname}
-                removeUser={removeUser}
-                canRemove={true}
-              />
-            ))}
-
-            <Title order={5} mt="md">
-              Members ({form.values.members.length})
-            </Title>
-            {form.values.members.length === 0 && (
-              <Text c="dimmed" size="sm">
-                No members yet.
-              </Text>
-            )}
-            {form.values.members.map((member) => (
-              <GroupUserCard
-                key={member.email}
-                role="member"
-                email={member.email}
-                firstname={member.firstname}
-                lastname={member.lastname}
-                removeUser={removeUser}
-                promoteToAdmin={promoteToAdmin}
-                canRemove={true}
-              />
-            ))}
-          </Stack>
+          <ManageGroupMembers
+            newEmailProps={form.getInputProps("newEmail")}
+            admins={form.values.admins}
+            members={form.values.members}
+            handleAddMember={handleAddMember}
+            removeUser={handleRemoveUser}
+            promoteToAdmin={handlePromoteToAdmin}
+          />
         </Stack>
 
         <Divider
@@ -298,31 +283,11 @@ export default function EditGroup() {
           labelPosition="center"
         />
 
-        <Paper
-          withBorder
-          p="md"
-          radius="md"
-          style={{ borderColor: "var(--mantine-color-red-outline)" }}
-        >
-          <Group justify="space-between">
-            <div>
-              <Text fw={500}>Delete Group</Text>
-              <Text size="xs" c="dimmed">
-                Once you delete a group, there is no going back. Please be
-                certain.
-              </Text>
-            </div>
-            <Button
-              color="red"
-              variant="light"
-              leftSection={<IconTrash size={18} />}
-              onClick={() => setDeleteModalOpened(true)}
-              loading={loading}
-            >
-              Delete Group
-            </Button>
-          </Group>
-        </Paper>
+        {/* Danger Zone */}
+        <DeleteGroup
+          setDeleteModalOpened={setDeleteModalOpened}
+          loading={loading}
+        />
       </form>
     </Container>
   );

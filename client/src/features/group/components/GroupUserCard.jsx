@@ -4,6 +4,7 @@ import {
   Avatar,
   Text,
   Badge,
+  Stack,
   ActionIcon as MantineActionIcon,
   Button,
 } from "@mantine/core";
@@ -35,20 +36,22 @@ export default function GroupUserCard({
   return (
     <Card key={email} withBorder padding="sm" radius="md">
       <Group justify="space-between">
-        {/* User Identity Section */}
+        {/* User Identity Section: Displays Avatar and Name/Email */}
         <Group>
           <Avatar color={isAdmin ? "blue" : "gray"} radius="xl">
-            {/* Show shield icon for admins, otherwise empty avatar */}
-            {isAdmin ? <IconShieldCheck size={20} /> : null}
+            {/* Show shield icon for admins to distinguish roles visually */}
+            {isAdmin && <IconShieldCheck size={20} />}
           </Avatar>
-          <div>
-            <Text size="sm" fw={500}>
-              {firstname} {lastname}
+          <Stack gap={0}>
+            <Text size="sm" fw={500} style={{ lineHeight: 1.2 }}>
+              {firstname || lastname
+                ? `${firstname} ${lastname}`
+                : "Pending User"}
             </Text>
             <Text size="xs" c="dimmed">
               {email}
             </Text>
-          </div>
+          </Stack>
         </Group>
 
         {/* Action Buttons Section */}
@@ -64,7 +67,7 @@ export default function GroupUserCard({
               Make Admin
             </Button>
           )}
-          {/* Trash icon for removal; disabled for admins if they are the last one */}
+          {/* Trash icon for removal; disabled based on canRemove prop (e.g., preventing 0 admins) */}
           <MantineActionIcon
             color="red"
             variant="subtle"

@@ -19,23 +19,34 @@ import parseLinkHeader from "../../../utils/parseLinkHeader";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { Search, Plus } from "tabler-icons-react";
 
+/**
+ * ListGroup component displays a paginated and searchable list of groups
+ * the user belongs to, with options to filter by role and create new groups.
+ */
 export default function ListGroup() {
-  const [groups, setGroups] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [groups, setGroups] = useState([]);
   const [modalOpened, setModalOpened] = useState(false);
   const [search, setSearch] = useState("");
   const [filterRole, setFilterRole] = useState("All");
   const [page, setPage] = useState(1);
   const [paginationLinks, setPaginationLinks] = useState({});
 
-  const groupInfo = async () => {
+  /**
+   * Fetches groups from the API based on current filters and pagination.
+   * Updates local state with group data and pagination links.
+   */
+  const fetchGroupData = async () => {
     setLoading(true);
     try {
       const params = {
         page: page,
         limit: 12,
         search: search || undefined,
-        role: filterRole !== "All" ? filterRole.toLowerCase() : undefined,
+        role:
+          filterRole && filterRole !== "All"
+            ? filterRole.toLowerCase()
+            : undefined,
       };
 
       const response = await fetchGroups(params);
@@ -53,11 +64,12 @@ export default function ListGroup() {
     }
   };
 
+  // Re-fetch data when page, search query, or role filter changes
   useEffect(() => {
-    groupInfo();
+    fetchGroupData();
   }, [page, search, filterRole]);
 
-  // Sort groups: Admins first, then Members (if role is present in the response)
+  // Client side sort groups: Admins first, then Members
   const sortedGroups = [...groups].sort((a, b) => {
     const aIsAdmin = a.role === "admin";
     const bIsAdmin = b.role === "admin";
@@ -68,13 +80,16 @@ export default function ListGroup() {
 
   return (
     <Container size="lg" py="xl">
+      {/* Modal for group creation */}
       <CreateGroupModal
         opened={modalOpened}
         onClose={() => setModalOpened(false)}
       />
-      <Stack gap="xl">
+
+      <Stack gap="lg">
         <Group justify="space-between">
           <Title order={2}>My Groups</Title>
+          {/* Create Group Button to open modal */}
           <Button
             leftSection={<Plus size={18} />}
             onClick={() => setModalOpened(true)}
@@ -83,6 +98,7 @@ export default function ListGroup() {
           </Button>
         </Group>
 
+        {/* Search and Filter Controls */}
         <Paper withBorder p="md" radius="md">
           <Group wrap="nowrap" justify="space-between">
             <TextInput
@@ -90,14 +106,16 @@ export default function ListGroup() {
               leftSection={<Search size={16} />}
               value={search}
               onChange={(e) => setSearch(e.currentTarget.value)}
+              onChangeCapture={() => setPage(1)}
               style={{ flex: 1 }}
             />
             <Select
+              placeholder="Filter by role"
               data={["All", "Admin", "Member"]}
               value={filterRole}
               onChange={(val) => {
                 setFilterRole(val);
-                setPage(1);
+                setPage(1); // Reset to first page on filter change
               }}
               style={{ width: 150 }}
               labelProps={{ style: { display: "none" } }}
@@ -105,6 +123,7 @@ export default function ListGroup() {
           </Group>
         </Paper>
 
+        {/* Group Grid Section */}
         {loading ? (
           <LoadingState py="xl" size="lg" />
         ) : (
@@ -115,6 +134,7 @@ export default function ListGroup() {
           </SimpleGrid>
         )}
 
+        {/* Pagination Controls */}
         <Group justify="center" mt="md">
           <Pagination
             paginationLinks={paginationLinks}

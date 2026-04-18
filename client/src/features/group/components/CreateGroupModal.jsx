@@ -42,6 +42,7 @@ export default function CreateGroupModal({ opened, onClose }) {
     },
   });
 
+  // Handle create group and navigate to edit page on success
   const handleCreate = async (values) => {
     setLoading(true);
 
@@ -51,7 +52,7 @@ export default function CreateGroupModal({ opened, onClose }) {
     }
 
     try {
-      const { groupId } = await createGroup(values);
+      const groupId = await createGroup(values);
       form.reset();
       navigate(`/group/edit-group/${groupId}`);
     } catch (errors) {

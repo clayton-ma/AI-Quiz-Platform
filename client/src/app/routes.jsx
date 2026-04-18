@@ -8,7 +8,6 @@ import EditQuiz from "../features/quiz/pages/EditQuizPage";
 import ViewQuiz from "../features/quiz/pages/ViewQuizPage";
 import ListGroup from "../features/group/pages/ListGroupPage";
 import EditGroup from "../features/group/pages/EditGroupPage";
-import CreateGroup from "../features/group/pages/CreateGroupPage";
 import Register from "../features/auth/pages/RegisterPage";
 import Login from "../features/auth/pages/LoginPage";
 import ProtectedRoute from "./ProtectedRoute";
@@ -37,7 +36,6 @@ export default function MainRoutes() {
             <Route path="group">
               <Route path="" element={<ListGroup />} />
               <Route path="edit-group/:groupId" element={<EditGroup />} />
-              <Route path="create-group" element={<CreateGroup />} />
             </Route>
             <Route path="attempt">
               <Route path="quiz/:quizId" element={<ListAttemptPage />} />
