@@ -27,20 +27,6 @@ export default function Login() {
   const { user, refreshUser } = useAuth();
   const [loading, setLoading] = useState(false);
 
-  // Initialize form
-  const form = useForm({
-    initialValues: {
-      email: "",
-      password: "",
-    },
-    validate: {
-      // Basic email format validation
-      email: (value) => (isValidEmail(value) ? null : "Invalid email address"),
-      // Ensure password is not empty before sending to API
-      password: (value) => (value ? null : "Password is required"),
-    },
-  });
-
   // Redirect user if they are already logged in
   // This handles both initial mount and successful login state changes
   useEffect(() => {
@@ -54,7 +40,21 @@ export default function Login() {
 
       navigate("/quiz");
     }
-  }, [user, navigate]);
+  }, [user]);
+
+  // Initialize form
+  const form = useForm({
+    initialValues: {
+      email: "",
+      password: "",
+    },
+    validate: {
+      // Basic email format validation
+      email: (value) => (isValidEmail(value) ? null : "Invalid email address"),
+      // Ensure password is not empty before sending to API
+      password: (value) => (value ? null : "Password is required"),
+    },
+  });
 
   /**
    * Handles the login form submission.
@@ -83,13 +83,14 @@ export default function Login() {
   return (
     <Container size={420} my={40}>
       <Title ta="center">Welcome back!</Title>
-      <Text>
+      <Text ta="center" mt={5}>
         Do not have an account yet?{" "}
         <Anchor onClick={() => navigate("/auth/register")}>
           Create account
         </Anchor>
       </Text>
 
+      {/* Enter email and password */}
       <Paper withBorder shadow="sm" p={22} mt={30} radius="md">
         <TextInput
           label="Email"
@@ -104,6 +105,7 @@ export default function Login() {
           {...form.getInputProps("password")}
         />
 
+        {/* Login button */}
         <Button
           fullWidth
           mt="xl"

@@ -72,7 +72,7 @@ export default function NavBar() {
    * Determine if user is authenticated based on context.
    * Used to toggle visibility of protected routes and auth buttons.
    */
-  const isLoggedIn = user !== null;
+  const isLoggedIn = !!user;
 
   /**
    * Redirects user to the login page.
@@ -87,7 +87,7 @@ export default function NavBar() {
    */
   const handleLogout = () => {
     clearUser();
-    navigate("/");
+    navigate("/about");
   };
 
   /**

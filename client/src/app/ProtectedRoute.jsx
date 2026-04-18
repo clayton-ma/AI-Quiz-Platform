@@ -7,7 +7,7 @@ import LoadingState from "../components/ui/LoadingState";
 export default function ProtectedRoute() {
   const { user, loading } = useAuth();
 
-  const isLoggedIn = user !== null;
+  const isLoggedIn = !!user;
 
   useEffect(() => {
     if (!loading && !isLoggedIn) {

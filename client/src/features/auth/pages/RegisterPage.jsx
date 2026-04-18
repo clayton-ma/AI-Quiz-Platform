@@ -11,7 +11,6 @@ import {
   TextInput,
   Title,
   Stack,
-  Select,
 } from "@mantine/core";
 import { useNavigate } from "react-router-dom";
 import { useForm } from "@mantine/form";
@@ -23,7 +22,6 @@ import {
 import { registerUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
-
 import { useAuth } from "../../../app/providers/AuthContext";
 import { useEffect } from "react";
 
@@ -34,12 +32,25 @@ import { useEffect } from "react";
  */
 export default function Register() {
   const navigate = useNavigate();
-  const [loading, setLoading] = useState(false);
-  // Customized hook to use the context
+  const [loading, setLoading] = useState(false); // Local state for submission loading
+
+  // Access authentication context to check if user is already logged in
   const { user } = useAuth();
 
-  // Initialize form with validation rules using Mantine's useForm hook
-  // Initialize form
+  useEffect(() => {
+    if (user !== null) {
+      ShowNotification({
+        id: "login-success",
+        title: "Welcome back",
+        message: "You have successfully logged in.",
+        type: "success",
+      });
+
+      navigate("/quiz");
+    }
+  }, [user]);
+
+  // Initialize form with validation rules
   const form = useForm({
     initialValues: {
       firstname: "",
@@ -78,19 +89,6 @@ export default function Register() {
     },
   });
 
-  useEffect(() => {
-    if (user !== null) {
-      ShowNotification({
-        id: "login-success",
-        title: "Welcome back",
-        message: "You have successfully logged in.",
-        type: "success",
-      });
-
-      navigate("/quiz");
-    }
-  }, [user, navigate]);
-
   /**
    * Handles the registration form submission.
    * Performs final validation, strips UI-only fields, and invokes the API service.
@@ -122,8 +120,7 @@ export default function Register() {
       // Redirect to login so user can authenticate with new credentials
       navigate("/auth/login");
     } catch (errors) {
-      // Handle error
-
+      // Display backend or network errors to the user
       ShowErrorNotification(errors);
     } finally {
       setLoading(false);
@@ -140,6 +137,7 @@ export default function Register() {
       </Text>
 
       <Paper withBorder shadow="sm" p={22} mt={30} radius="md">
+        {/* Form fields stacked vertically */}
         <Stack>
           {/* First and Last name side-by-side on larger screens */}
           <Group grow>
@@ -157,6 +155,7 @@ export default function Register() {
             />
           </Group>
 
+          {/* Email and Confirmation fields */}
           <TextInput
             label="Email"
             placeholder="you@example.com"
@@ -171,6 +170,7 @@ export default function Register() {
             {...form.getInputProps("confirm_email")}
           />
 
+          {/* Password and Confirmation fields */}
           <PasswordInput
             label="Password"
             placeholder="Your password"
