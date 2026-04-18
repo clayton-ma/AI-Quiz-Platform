@@ -113,7 +113,7 @@ export const listQuizzes = [
       .paginate({
         ...req.paginate,
         sort: sort || "-createAt",
-        select: "-questions -createdAt -description -instant_result",
+        select: "-questions -createdAt -description",
         populate: {
           path: "groups",
           match: { _id: { $in: userGroupIds } },
@@ -450,12 +450,44 @@ export const publishQuiz = asyncHandler(async (req, res) => {
   res.status(200).json({ message: "Quiz published successfully" });
 });
 
-export const releaseQuizResults = asyncHandler(async (req, res) => {
-  if (req.quiz.right !== "admin") {
-    return res.status(403).json({ message: "Admin rights required" });
-  }
-  const quiz = await Quiz.findById(req.quiz.id);
-  quiz.instant_result = true;
-  await quiz.save();
-  res.status(200).json({ message: "Quiz results released successfully" });
-});
+/**
+ * Toggles the visibility of instant results for a quiz.
+ * When enabled, students can see their scores and correct answers immediately after submission.
+ * @access Admin
+ */
+export const toggleInstantResult = [
+  // 1. Validation Middleware
+  body("instant_result")
+    .notEmpty()
+    .withMessage("instant_result is required")
+    .isBoolean()
+    .withMessage("instant_result must be a boolean"),
+  asyncHandler(async (req, res) => {
+    // 2. Process validation results
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
+    }
+
+    // 3. Authorization Check
+    if (req.quiz.right !== "admin") {
+      return res.status(403).json({ message: "Admin rights required" });
+    }
+
+    const { instant_result } = req.body;
+    const quiz = await Quiz.findById(req.quiz.id);
+
+    if (!quiz) return res.status(404).json({ message: "Quiz not found" });
+
+    // 4. Update and Save
+    quiz.instant_result = instant_result;
+    await quiz.save();
+
+    // 5. Response
+    res
+      .status(200)
+      .json({ message: `Quiz instant results toggled to ${instant_result}` });
+  }),
+];

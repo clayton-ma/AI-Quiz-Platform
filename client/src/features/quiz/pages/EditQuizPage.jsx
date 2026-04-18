@@ -1,190 +1,332 @@
-import React, { useEffect, useState } from "react";
-import { Button, Group, Stack, Title, Divider, Container } from "@mantine/core";
-import { IconDeviceFloppy, IconRocket } from "@tabler/icons-react";
+import { useEffect, useReducer, useCallback, useState } from "react";
+import {
+  Container,
+  Button,
+  Group,
+  Stack,
+  Title,
+  Divider,
+  Text,
+  ActionIcon,
+} from "@mantine/core";
+import {
+  IconPlus,
+  IconDeviceFloppy,
+  IconRocket,
+  IconArrowLeft,
+  IconSparkles,
+} from "@tabler/icons-react";
 import { useParams, useNavigate } from "react-router-dom";
-import { fetchQuizById, updateQuiz, fetchQuizByIdForEdit } from "../api";
-import { fetchGroups } from "../../group/api";
-import ShowNotification from "../../../components/ui/ShowNotification";
-import LoadingState from "../../../components/ui/LoadingState";
-import EditQuizMetadata from "../components/EditQuizMetadata";
-import EditQuizQuestions from "../components/EditQuizQuestions";
-import GenerateQuestionModal from "../components/GenerateQuestionModal";
-import ConfirmDialog from "../../../components/ui/ConfirmDialog";
-import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
 
-export default function EditQuiz() {
+import {
+  fetchQuizByIdForEdit,
+  generateQuestions,
+  updateQuiz,
+  publishQuiz,
+} from "../api";
+
+import { fetchGroups } from "../../group/api";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
+import ShowNotification from "@/components/ui/ShowNotification";
+
+import QuestionCard from "../components/QuestionCard";
+import EditQuizMetadata from "../components/EditQuizMetadata";
+import GenerateQuestionModal from "../components/GenerateQuestionModal";
+
+/* =========================
+   STATE
+========================= */
+const initialState = {
+  metadata: {
+    name: "",
+    description: "",
+    groupIds: [],
+    instant_result: true,
+    status: "draft",
+  },
+  questions: [],
+};
+
+/* =========================
+   REDUCER
+========================= */
+function reducer(state, action) {
+  switch (action.type) {
+    case "SET_QUIZ":
+      return {
+        ...state,
+        metadata: {
+          name: action.payload.name,
+          description: action.payload.description,
+          groupIds: action.payload.groupIds,
+          instant_result: action.payload.instant_result,
+          status: action.payload.status,
+        },
+        questions: action.payload.questions,
+      };
+
+    case "SET_METADATA":
+      return { ...state, metadata: { ...state.metadata, ...action.payload } };
+
+    case "ADD_QUESTION":
+      return {
+        ...state,
+        questions: [
+          ...state.questions,
+          {
+            _id: undefined, // Let MongoDB generate a valid ObjectId
+            content: "",
+            options: [
+              { _id: undefined, content: "", is_correct: true },
+              { _id: undefined, content: "", is_correct: false },
+            ],
+          },
+        ],
+      };
+
+    case "DELETE_QUESTION":
+      return {
+        ...state,
+        questions: state.questions.filter((q) => q._id !== action.payload),
+      };
+
+    case "SYNC_QUESTION":
+      return {
+        ...state,
+        questions: state.questions.map((q) =>
+          q._id === action.payload._id ? action.payload : q,
+        ),
+      };
+
+    case "SET_QUESTIONS":
+      return {
+        ...state,
+        questions: action.payload,
+      };
+
+    default:
+      return state;
+  }
+}
+
+/* =========================
+   MAIN PAGE
+========================= */
+export default function EditQuizPage() {
+  const [state, dispatch] = useReducer(reducer, initialState);
+  const [groupsData, setGroupsData] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  const [generateOpen, setGenerateOpen] = useState(false);
+  const [topics, setTopics] = useState("");
+  const [numQuestions, setNumQuestions] = useState(5);
+
   const { quizId } = useParams();
   const navigate = useNavigate();
-  const [loading, setLoading] = useState(true);
-  const [groupsData, setGroupsData] = useState([]);
-  const [quizDetails, setQuizDetails] = useState({});
-  const [questions, setQuestions] = useState([]);
-  const [modalOpened, setModalOpened] = useState(false);
-  const [publishModalOpened, setPublishModalOpened] = useState(false);
 
+  /* =========================
+     LOAD DATA
+  ========================= */
   useEffect(() => {
-    const getQuizData = async () => {
+    const load = async () => {
       try {
-        // Fetch groups for the MultiSelect
-        const { data: adminGroups } = await fetchGroups({ role: "admin" });
-        let formattedGroups = [];
-        if (adminGroups) {
-          formattedGroups = adminGroups.map((g) => ({
+        const quiz = await fetchQuizByIdForEdit(quizId);
+        const groups = await fetchGroups({ role: "admin" });
+
+        setGroupsData(
+          groups.data.map((g) => ({
             value: g._id,
             label: g.name,
-          }));
-        }
-        setGroupsData(formattedGroups);
+          })),
+        );
 
-        const data = await fetchQuizByIdForEdit(quizId);
-        const quizGroupIds =
-          formattedGroups
-            .filter((g) => data.groups?.includes(g.value))
-            .map((g) => g.value) || [];
-
-        setQuizDetails({
-          title: data.name || "",
-          description: data.description || "",
-          status: data.status || "draft",
-          instant_result: data.instant_result ?? true,
-          groupIds: quizGroupIds,
+        dispatch({
+          type: "SET_QUIZ",
+          payload: {
+            name: quiz.name || "",
+            description: quiz.description || "",
+            groupIds: quiz.groups || [],
+            instant_result: quiz.instant_result ?? true,
+            status: quiz.status || "draft",
+            questions: quiz.questions || [],
+          },
         });
-        setQuestions(data.questions || []);
-      } catch (errors) {
-        ShowErrorNotification(errors);
+      } catch (err) {
+        ShowErrorNotification(err);
       } finally {
         setLoading(false);
       }
     };
-    getQuizData();
+
+    load();
+  }, [quizId]);
+
+  /* =========================
+     ACTIONS
+  ========================= */
+  const addQuestion = useCallback(() => {
+    dispatch({ type: "ADD_QUESTION" });
   }, []);
 
-  const handleSave = async () => {
-    setLoading(true);
+  const handleGenerateQuestions = useCallback(async () => {
     try {
-      const payload = {
-        name: quizDetails.title,
-        description: quizDetails.description,
-        status: quizDetails.status,
-        instant_result: quizDetails.instant_result,
-        groupIds: quizDetails.groupIds,
-        questions: questions,
-      };
-      await updateQuiz(quizId, payload);
+      setLoading(true);
+
+      const res = await generateQuestions(topics, numQuestions);
+
+      const newQuestions = (res?.questions || []).map((q) => ({
+        ...q,
+        _id: undefined,
+        options: q.options.map((o) => ({ ...o, _id: undefined })),
+      }));
+
+      dispatch({
+        type: "SET_QUIZ",
+        payload: {
+          ...state.metadata,
+          questions: [...state.questions, ...newQuestions],
+        },
+      });
+
       ShowNotification({
         title: "Success",
-        message: "Quiz updated successfully",
+        message: "Questions generated successfully",
+        type: "success",
+      });
+      setGenerateOpen(false);
+    } catch (err) {
+      ShowErrorNotification(err);
+    } finally {
+      setLoading(false);
+    }
+  }, [topics, numQuestions, quizId, state.questions]);
+
+  const saveQuiz = useCallback(async () => {
+    try {
+      const payload = {
+        ...state.metadata,
+        questions: state.questions.map((q) => ({
+          ...q,
+          _id:
+            q._id && typeof q._id === "string" && q._id.length === 24
+              ? q._id
+              : undefined,
+          options: q.options.map((o) => ({
+            ...o,
+            _id:
+              o._id && typeof o._id === "string" && o._id.length === 24
+                ? o._id
+                : undefined,
+          })),
+        })),
+      };
+
+      await updateQuiz(quizId, payload);
+
+      ShowNotification({
+        title: "Success",
+        message: "Quiz saved successfully",
         type: "success",
       });
     } catch (errors) {
       ShowErrorNotification(errors);
-    } finally {
-      setLoading(false);
     }
-  };
+  }, [state, quizId]);
 
-  const handlePublish = async () => {
-    setLoading(true);
+  const handlePublish = useCallback(async () => {
     try {
-      const payload = {
-        name: quizDetails.title,
-        description: quizDetails.description,
-        status: quizDetails.status,
-        instant_result: quizDetails.instant_result,
-        groupIds: quizDetails.groupIds,
-        questions: questions,
-      };
-      await updateQuiz(quizId, payload);
-      ShowNotification({
-        title: "Success",
-        message: "Quiz updated successfully",
-        type: "success",
-      });
-    } catch (errors) {
-      let errorMessage = errors.message || "An error occurred";
-      if (error.errors) {
-        errorMessage = error.response.data.errors
-          .map((err) => {
-            const path = err.path || "";
-            // Translate questions[i].content -> Question i+1
-            // Translate questions[i].options[j].content -> Question i+1, Option j+1
-            const translatedPath = path
-              .replace(
-                /questions\[(\d+)\]\.options\[(\d+)\]/,
-                (_, q, o) =>
-                  `Question ${parseInt(q) + 1}, Option ${parseInt(o) + 1}`,
-              )
-              .replace(
-                /questions\[(\d+)\]/,
-                (_, q) => `Question ${parseInt(q) + 1}`,
-              );
-
-            return `${translatedPath}: ${err.msg}`;
-          })
-          .join("\n");
-      }
-
-      ShowErrorNotification(errors);
-    } finally {
-      setLoading(false);
+      await saveQuiz();
+      await publishQuiz(quizId);
+      navigate("/quiz");
+    } catch (err) {
+      ShowErrorNotification(err);
     }
-  };
+  }, [saveQuiz, quizId, navigate]);
 
-  if (loading) return <LoadingState />;
-
+  /* =========================
+     UI
+  ========================= */
   return (
     <Container size="md" py="xl">
-      <ConfirmDialog
-        opened={publishModalOpened}
-        onClose={() => setPublishModalOpened(false)}
-        onConfirm={handlePublish}
-        title="Publish Quiz"
-        message="You cannot edit the quiz after publishing. Are you sure you want to publish this quiz?"
-      />
       <GenerateQuestionModal
-        opened={modalOpened}
-        onClose={() => setModalOpened(false)}
-        questions={questions}
-        setQuestions={setQuestions}
-        loading={loading}
-        setLoading={setLoading}
+        opened={generateOpen}
+        onClose={() => setGenerateOpen(false)}
+        topics={topics}
+        setTopics={setTopics}
+        numQuestions={numQuestions}
+        setNumQuestions={setNumQuestions}
+        onGenerate={handleGenerateQuestions}
       />
-      <Stack gap="xl">
-        <Group justify="space-between">
+
+      <Group justify="space-between" mb="lg">
+        <Group>
+          <ActionIcon variant="subtle" onClick={() => navigate("/quiz")}>
+            <IconArrowLeft size={20} />
+          </ActionIcon>
           <Title order={2}>Edit Quiz</Title>
-          <Group>
-            <Button
-              leftSection={<IconRocket size={18} />}
-              onClick={() => {
-                setPublishModalOpened(true);
-              }}
-              variant="outline"
-              loading={loading}
-            >
-              Publish Quiz
-            </Button>{" "}
-            <Button
-              leftSection={<IconDeviceFloppy size={18} />}
-              onClick={handleSave}
-              loading={loading}
-            >
-              Save Changes
-            </Button>
-          </Group>
         </Group>
 
+        <Group>
+          <Button
+            variant="outline"
+            color="blue"
+            leftSection={<IconRocket size={18} />}
+            onClick={handlePublish}
+            loading={loading}
+          >
+            Publish
+          </Button>
+
+          <Button
+            leftSection={<IconDeviceFloppy size={18} />}
+            onClick={saveQuiz}
+            loading={loading}
+          >
+            Save Changes
+          </Button>
+        </Group>
+      </Group>
+
+      <Stack gap="xl">
         <EditQuizMetadata
-          quizDetails={quizDetails}
-          setQuizDetails={setQuizDetails}
+          metadata={state.metadata}
+          dispatch={dispatch}
           groupsData={groupsData}
         />
 
-        <Button onClick={() => setModalOpened(true)} variant="outline">
-          Generate Questions with AI
-        </Button>
         <Divider label="Questions" labelPosition="center" />
 
-        <EditQuizQuestions questions={questions} setQuestions={setQuestions} />
+        <Group justify="space-between">
+          <Title order={4}>Quiz Questions ({state.questions.length})</Title>
+          <Button
+            variant="light"
+            leftSection={<IconSparkles size={18} />}
+            onClick={() => setGenerateOpen(true)}
+          >
+            AI Generator
+          </Button>
+        </Group>
+
+        <Stack gap="md">
+          {state.questions.map((q, index) => (
+            <QuestionCard
+              key={q._id || index}
+              q={q}
+              index={index}
+              dispatch={dispatch}
+            />
+          ))}
+
+          <Button
+            variant="outline"
+            leftSection={<IconPlus size={18} />}
+            onClick={addQuestion}
+            fullWidth
+            mt="md"
+          >
+            Add Question Manually
+          </Button>
+        </Stack>
       </Stack>
     </Container>
   );

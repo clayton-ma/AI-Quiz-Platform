@@ -46,7 +46,7 @@ The API is organized into several key modules:
 - `GET /metadata/:id`: Retrieve quiz info (title, description) without question data.
 - `GET /:id/edit`: Retrieve quiz including answer keys (Owner/Admin only).
 - `POST /:id/publish`: Toggle the publication status of a quiz.
-- `POST /:id/release`: Toggle the show instant results status of a quiz. (for change after the quiz is published)
+- `POST /:id/toggle-release-results`: Toggle the show instant results status of a quiz. (for change after the quiz is published)
 
 ### Attempt Endpoints
 

@@ -47,10 +47,10 @@ router.post(
 );
 
 router.post(
-  "/:id/release",
+  "/:id/toggle-release-results",
   validateMongoId("id"),
   authoriseQuizAccess,
-  controller.releaseQuizResults,
+  controller.toggleInstantResult,
 );
 
 export default router;

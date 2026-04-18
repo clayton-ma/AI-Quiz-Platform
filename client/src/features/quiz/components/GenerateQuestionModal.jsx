@@ -20,60 +20,17 @@ import ShowNotification from "../../../components/ui/ShowNotification";
 export default function GenerateQuestionModal({
   opened,
   onClose,
-  questions,
-  setQuestions,
-  loading,
-  setLoading,
+  topics,
+  setTopics,
+  numQuestions,
+  setNumQuestions,
+  onGenerate,
 }) {
-  const navigate = useNavigate();
-
-  // Initialize form
-  const form = useForm({
-    initialValues: {
-      topic: "",
-      questionCount: 5,
-    },
-    validate: {
-      topic: (value) =>
-        !value || value.length > 500
-          ? "Topic is required and must be under 500 characters"
-          : null,
-      questionCount: (value) =>
-        value < 1 || value > 10 ? "Count must be between 1 and 10" : null,
-    },
-  });
-
-  const handleGenerateQuestions = async (values) => {
-    setLoading(true);
-    if (form.validate().hasErrors) {
-      setLoading(false);
-      return;
-    }
-
-    try {
-      const generatedQuestions = await generateQuestions(
-        values.topic,
-        values.questionCount,
-      );
-
-      setQuestions([...questions, ...generatedQuestions.questions]);
-      ShowNotification({
-        title: "Success",
-        message:
-          "Questions generated successfully! They have been added to the last of your quiz.",
-        type: "success",
-      });
-      onClose();
-    } catch (errors) {
-      ShowErrorNotification(errors);
-    } finally {
-      setLoading(false);
-    }
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (!topics.trim()) return;
+    onGenerate();
   };
-
-  if (loading) {
-    return <LoadingState message="Generating questions..." />;
-  }
 
   return (
     <Modal
@@ -83,14 +40,15 @@ export default function GenerateQuestionModal({
       centered
       radius="md"
     >
-      <form onSubmit={form.onSubmit(handleGenerateQuestions)}>
+      <form onSubmit={handleSubmit}>
         <Stack>
           <Textarea
             label="Topic"
             placeholder="e.g. Quantum Physics basics or React Hooks"
             required
             maxLength={500}
-            {...form.getInputProps("topic")}
+            value={topics}
+            onChange={(e) => setTopics(e.target.value)}
           />
 
           <NumberInput
@@ -99,18 +57,15 @@ export default function GenerateQuestionModal({
             max={10}
             min={1}
             required
-            {...form.getInputProps("questionCount")}
+            value={numQuestions}
+            onChange={setNumQuestions}
           />
 
           <Group justify="flex-end" mt="md">
             <Button variant="subtle" onClick={onClose}>
               Cancel
             </Button>
-            <Button
-              type="submit"
-              loading={loading}
-              leftSection={<IconPlus size={18} />}
-            >
+            <Button type="submit" leftSection={<IconPlus size={18} />}>
               Generate Quiz
             </Button>
           </Group>

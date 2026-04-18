@@ -1,79 +1,124 @@
-import React, { useEffect, useState, useCallback } from "react";
-import {
-  Card,
-  Group,
-  Title,
-  ActionIcon,
-  Stack,
-  TextInput,
-} from "@mantine/core";
+import { useState, useEffect } from "react";
+import { Group, TextInput, Button, Radio } from "@mantine/core";
 import { IconTrash } from "@tabler/icons-react";
 import OptionCard from "./OptionCard";
+import { Paper, Stack, Text } from "@mantine/core";
 
-function QuestionCard({ question, index, removeQuestion, updateQuestion }) {
-  const questionId = question.id || question._id;
+/* =========================
+   QUESTION CARD (LOCAL STATE)
+========================= */
+export default function QuestionCard({ q, index, dispatch }) {
+  const [local, setLocal] = useState(q);
 
-  // ✅ Local state (prevents re-render on every keystroke upstream)
-  const [content, setContent] = useState(question.content || "");
-
-  // keep in sync if parent changes externally
   useEffect(() => {
-    setContent(question.content || "");
-  }, [question.content]);
+    setLocal(q);
+  }, [q]);
 
-  // ✅ commit only on blur (not every keystroke)
-  const commitContent = useCallback(() => {
-    updateQuestion(questionId, "content", content);
-  }, [updateQuestion, questionId, content]);
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      dispatch({ type: "SYNC_QUESTION", payload: local });
+    }, 300);
 
-  const handleRemove = useCallback(() => {
-    removeQuestion(questionId);
-  }, [removeQuestion, questionId]);
+    return () => clearTimeout(timer);
+  }, [local]);
 
-  const handleOptionChange = useCallback(
-    (optIndex, change) => {
-      const newOptions = [...question.options];
-      newOptions[optIndex] = change;
+  const updateContent = (value) => {
+    setLocal((prev) => ({ ...prev, content: value }));
+  };
 
-      updateQuestion(questionId, "options", newOptions);
-    },
-    [question.options, updateQuestion, questionId],
-  );
+  const updateOption = (optId, value) => {
+    setLocal((prev) => ({
+      ...prev,
+      options: prev.options.map((o) =>
+        o._id === optId ? { ...o, content: value } : o,
+      ),
+    }));
+  };
+
+  const setCorrect = (optId) => {
+    setLocal((prev) => ({
+      ...prev,
+      options: prev.options.map((o) => ({
+        ...o,
+        is_correct: o._id === optId,
+      })),
+    }));
+  };
+
+  const addOption = () => {
+    if (local.options.length >= 4) return;
+
+    setLocal((prev) => ({
+      ...prev,
+      options: [
+        ...prev.options,
+        { _id: crypto.randomUUID(), content: "", is_correct: false },
+      ],
+    }));
+  };
+
+  const deleteOption = (optId) => {
+    setLocal((prev) => {
+      const updated = prev.options.filter((o) => o._id !== optId);
+
+      if (!updated.some((o) => o.is_correct) && updated.length) {
+        updated[0].is_correct = true;
+      }
+
+      return { ...prev, options: updated };
+    });
+  };
 
   return (
-    <Card withBorder shadow="sm">
-      <Group justify="space-between" mb="xs">
-        <Title order={5}>Question {index + 1}</Title>
+    <Paper withBorder p="md" radius="md">
+      <Group justify="space-between">
+        <Text fw={600}>Question {index + 1}</Text>
 
-        <ActionIcon color="red" variant="light" onClick={handleRemove}>
-          <IconTrash size={16} />
-        </ActionIcon>
+        <Button
+          size="xs"
+          color="red"
+          variant="light"
+          onClick={() => dispatch({ type: "DELETE_QUESTION", payload: q._id })}
+        >
+          <IconTrash size={14} />
+        </Button>
       </Group>
 
-      <Stack gap="sm">
-        {/* ✅ Local state input */}
-        <TextInput
-          placeholder="Enter the question text"
-          label="Question"
-          value={content}
-          onChange={(e) => setContent(e.target.value)}
-          onBlur={commitContent}
-        />
+      <TextInput
+        mt="sm"
+        value={local.content}
+        onChange={(e) => updateContent(e.target.value)}
+      />
 
-        <Stack gap="xs" mt="xs">
-          {question.options.map((option, optIndex) => (
+      <Text size="sm" mt="md" mb="xs">
+        Options
+      </Text>
+
+      <Radio.Group
+        value={local.options.find((o) => o.is_correct)?._id}
+        onChange={setCorrect}
+      >
+        <Stack gap="xs">
+          {local.options.map((opt) => (
             <OptionCard
-              key={option.id || optIndex} // ⚠️ replace optIndex with stable id if possible
-              optIndex={optIndex}
-              option={option}
-              handleOptionChange={handleOptionChange}
+              key={opt._id}
+              opt={opt}
+              onChange={(val) => updateOption(opt._id, val)}
+              onDelete={() => deleteOption(opt._id)}
+              onCorrect={() => setCorrect(opt._id)}
             />
           ))}
         </Stack>
-      </Stack>
-    </Card>
+      </Radio.Group>
+
+      <Button
+        mt="sm"
+        size="xs"
+        disabled={local.options.length >= 4}
+        onClick={addOption}
+      >
+        Add Option
+      </Button>
+    </Paper>
   );
 }
-
-// ✅ prevents unnecessary rerenders
-export default React.memo(QuestionCard);

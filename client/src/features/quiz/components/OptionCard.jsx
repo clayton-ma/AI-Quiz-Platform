@@ -1,54 +1,39 @@
-import { Checkbox, Group, TextInput } from "@mantine/core";
-import React, { useState, useEffect, useCallback } from "react";
+import { useState, useEffect } from "react";
+import { Group, TextInput, Button, Radio } from "@mantine/core";
+import { IconTrash } from "@tabler/icons-react";
+import { Paper, Stack, Text } from "@mantine/core";
 
-function OptionCard({ optIndex, option, handleOptionChange }) {
-  const safeOption = option || { content: "", is_correct: false };
+/* =========================
+   OPTION CARD (LOCAL STATE + DEBOUNCE)
+========================= */
+export default function OptionCard({ opt, onChange, onDelete, onCorrect }) {
+  const [text, setText] = useState(opt.content);
 
-  // ✅ local state (for smooth typing)
-  const [localOption, setLocalOption] = useState(safeOption);
-
-  // ✅ sync when parent changes (important)
   useEffect(() => {
-    setLocalOption(safeOption);
-  }, [safeOption.content, safeOption.is_correct]);
+    setText(opt.content);
+  }, [opt.content]);
 
-  // ✅ commit ONLY when needed (blur is best)
-  const commitChange = useCallback(() => {
-    handleOptionChange(optIndex, localOption);
-  }, [handleOptionChange, optIndex, localOption]);
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      onChange(text);
+    }, 250);
 
-  const handleContentChange = (e) => {
-    setLocalOption((prev) => ({
-      ...prev,
-      content: e.target.value,
-    }));
-  };
-
-  const handleCheckedChange = (e) => {
-    setLocalOption((prev) => ({
-      ...prev,
-      is_correct: e.target.checked,
-    }));
-  };
+    return () => clearTimeout(timer);
+  }, [text]);
 
   return (
-    <Group wrap="nowrap" gap="sm">
-      <Checkbox
-        checked={!!localOption.is_correct}
-        onChange={handleCheckedChange}
-        onBlur={commitChange}
-        disabled={!localOption.content}
-      />
+    <Group>
+      <Radio value={opt._id} onChange={onCorrect} />
 
       <TextInput
-        placeholder={`Option ${optIndex + 1}`}
-        value={localOption.content}
-        onChange={handleContentChange}
-        onBlur={commitChange}
         style={{ flex: 1 }}
+        value={text}
+        onChange={(e) => setText(e.target.value)}
       />
+
+      <Button size="xs" color="red" variant="subtle" onClick={onDelete}>
+        <IconTrash size={14} />
+      </Button>
     </Group>
   );
 }
-
-export default React.memo(OptionCard);
