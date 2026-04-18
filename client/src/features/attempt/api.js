@@ -17,6 +17,7 @@ export const fetchAttemptsByQuizId = async (quizId, params = {}) => {
   if (params.page) query.append("page", params.page);
   if (params.limit) query.append("limit", params.limit);
   if (params.sort) query.append("sort", params.sort);
+  if (params.status) query.append("status", params.status);
 
   // Call api
   const response = await fetch(

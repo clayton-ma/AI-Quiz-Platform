@@ -1,6 +1,11 @@
 import { useNavigate } from "react-router-dom";
 import { Table, Text, Group, ActionIcon, Badge } from "@mantine/core";
-import { Eye, CircleCheck, Clock, PlayerPlay } from "tabler-icons-react";
+import {
+  IconEye,
+  IconCircleCheck,
+  IconClock,
+  IconPlayerPlay,
+} from "@tabler/icons-react";
 
 /**
  * AttemptRow component renders a single row within the AttemptTable.
@@ -13,10 +18,10 @@ export default function AttemptRow(attempt) {
 
   // Configuration for status badges to ensure visual consistency across the UI
   const statusConfig = {
-    submitted: { color: "green", icon: <CircleCheck size={14} /> },
-    saved: { color: "blue", icon: <Clock size={14} /> },
-    completed: { color: "green", icon: <CircleCheck size={14} /> },
-    in_progress: { color: "blue", icon: <Clock size={14} /> },
+    submitted: { color: "green", icon: <IconCircleCheck size={14} /> },
+    saved: { color: "blue", icon: <IconClock size={14} /> },
+    completed: { color: "green", icon: <IconCircleCheck size={14} /> },
+    in_progress: { color: "blue", icon: <IconClock size={14} /> },
   };
 
   // Fallback to blue if status is undefined or doesn't match known keys
@@ -44,8 +49,11 @@ export default function AttemptRow(attempt) {
 
       {/* Score */}
       <Table.Td>
-        {attempt.score != null ? `${attempt.score}` : "Not Released"}
+        <Text size="sm" fw={500}>
+          {attempt.score != null ? `${attempt.score}` : "Not Released"}
+        </Text>
       </Table.Td>
+
       {/* Action Buttons */}
       <Table.Td>
         <Group gap="xs">
@@ -58,7 +66,7 @@ export default function AttemptRow(attempt) {
               }
               title="Continue Attempt"
             >
-              <PlayerPlay size={18} />
+              <IconPlayerPlay size={18} />
             </ActionIcon>
           ) : (
             <ActionIcon
@@ -67,7 +75,7 @@ export default function AttemptRow(attempt) {
               onClick={() => navigate(`/attempt/view-attempt/${attempt._id}`)}
               title="View Results"
             >
-              <Eye size={18} />
+              <IconEye size={18} />
             </ActionIcon>
           )}
         </Group>

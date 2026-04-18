@@ -10,26 +10,25 @@ import {
   Paper,
   Title,
   ActionIcon,
-  Select,
 } from "@mantine/core";
 import { useForm } from "@mantine/form";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { IconPlus, IconArrowLeft } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import { createQuiz } from "../api";
 import { fetchGroups } from "../../group/api";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
-import { useEffect } from "react";
 
 /**
- * CreateQuiz component provides a standalone page for users to initialize a new quiz.
+ * CreateQuiz component provides a form for users to initialize a new quiz.
+ * It requires the user to be an admin of at least one group to assign the quiz.
  */
 export default function CreateQuiz() {
   const [loading, setLoading] = useState(false);
-  const [groupsData, setGroupsData] = useState([]);
+  const [groupsData, setGroupsData] = useState([]); // Stores groups where user is admin
   const navigate = useNavigate();
 
-  // Initialize form
+  // Initialize form with validation
   const form = useForm({
     initialValues: {
       name: "",
@@ -45,16 +44,20 @@ export default function CreateQuiz() {
     },
   });
 
+  // Fetch groups where the current user has admin privileges on mount
   useEffect(() => {
     const loadGroups = async () => {
       try {
         setLoading(true);
         const { data: adminGroups } = await fetchGroups({ role: "admin" });
+
+        // If user is an admin of any groups, format them for the MultiSelect component
         if (adminGroups) {
+          // Format data for Mantine MultiSelect
           setGroupsData(
             adminGroups.map((g) => ({
               value: g._id,
-              name: g.name,
+              label: g.name,
             })),
           );
         }
@@ -67,11 +70,11 @@ export default function CreateQuiz() {
     loadGroups();
   }, []);
 
-  const adminGroups = groupsData.map((g) => ({
-    value: g.value,
-    label: g.name,
-  }));
-
+  /**
+   * Handles the quiz creation submission.
+   * On success, redirects the user to the quiz editor to add questions.
+   * @param {Object} values - Validated form values
+   */
   const handleSubmit = async (values) => {
     setLoading(true);
     if (form.validate().hasErrors) {
@@ -80,8 +83,8 @@ export default function CreateQuiz() {
     }
 
     try {
+      // Create quiz and navigate to edit page to add questions
       const { _id: quizId } = await createQuiz(values);
-      form.reset();
       navigate(`/quiz/edit-quiz/${quizId}`);
     } catch (errors) {
       ShowErrorNotification(errors);
@@ -93,6 +96,7 @@ export default function CreateQuiz() {
   return (
     <Container size="sm" py="xl">
       <Stack gap="lg">
+        {/* Header with back navigation */}
         <Group>
           <ActionIcon variant="subtle" onClick={() => navigate("/quiz")}>
             <IconArrowLeft size={20} />
@@ -119,10 +123,11 @@ export default function CreateQuiz() {
                 {...form.getInputProps("description")}
               />
 
+              {/* Group assignment is mandatory for quiz visibility */}
               <MultiSelect
                 label="Assign to Groups"
                 placeholder="Select one or more groups"
-                data={adminGroups}
+                data={groupsData}
                 required
                 disabled={loading}
                 nothingFoundMessage={
@@ -135,7 +140,7 @@ export default function CreateQuiz() {
                   </Button>
                 }
                 description={
-                  adminGroups.length === 0
+                  groupsData.length === 0
                     ? "You need to be an admin of a group to create a quiz."
                     : null
                 }

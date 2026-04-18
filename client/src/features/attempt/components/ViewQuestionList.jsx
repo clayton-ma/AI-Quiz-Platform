@@ -22,6 +22,7 @@ export default function ViewQuestionList({ questions, selectedAnswers }) {
     : selectedAnswers || {};
   return (
     <Stack gap="lg">
+      {/* Map through questions to display the result for each */}
       {questions.map((question, index) => (
         <ViewQuestion
           key={question._id}

@@ -10,11 +10,13 @@ import { IconCheck, IconX } from "@tabler/icons-react";
  * @param {string} selectedOptionId - The ID of the option selected by the user
  */
 export default function ViewQuestion({ question, index, selectedOptionId }) {
+  // Prevent rendering if question data is missing
   if (!question) return null;
 
   return (
     <Card withBorder shadow="sm" radius="md" p="lg">
       <Stack gap="md">
+        {/* Question Header with Status Badge */}
         <Group justify="space-between">
           <Text fw={700} size="lg">
             Question {index + 1}

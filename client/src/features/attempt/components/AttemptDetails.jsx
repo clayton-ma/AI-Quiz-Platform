@@ -27,10 +27,12 @@ export default function AttemptDetails({
   onSubmit,
   loading,
 }) {
+  // Return null if essential data is missing to prevent rendering errors
   if (!quiz || !attempt) return null;
 
   return (
     <Paper withBorder p="lg" radius="md" shadow="sm" mb="md">
+      {/* Header Section: Quiz Title and Start Time */}
       <Stack gap="xs">
         <Group justify="space-between" align="flex-start">
           <Stack gap={2}>
@@ -39,6 +41,7 @@ export default function AttemptDetails({
               Started on: {new Date(attempt.createdAt).toLocaleString()}
             </Text>
           </Stack>
+          {/* Visual indicator that the attempt is currently active */}
           <Badge size="lg" variant="dot" color="blue">
             In Progress
           </Badge>
@@ -46,6 +49,7 @@ export default function AttemptDetails({
 
         <Divider my="sm" />
 
+        {/* Action Buttons: Save for later or Submit for grading */}
         <Group justify="flex-end">
           <Button
             variant="light"

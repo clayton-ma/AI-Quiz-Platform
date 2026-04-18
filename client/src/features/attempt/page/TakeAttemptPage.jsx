@@ -9,6 +9,10 @@ import LoadingState from "../../../components/ui/LoadingState";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ShowNotification from "../../../components/ui/ShowNotification";
 
+/**
+ * TakeAttemptPage component allows users to answer questions in a quiz attempt.
+ * It handles real-time answer state, saving progress, and final submission.
+ */
 export default function TakeAttemptPage() {
   const { quizId, attemptId } = useParams();
   const navigate = useNavigate();
@@ -19,6 +23,9 @@ export default function TakeAttemptPage() {
   const [loading, setLoading] = useState(true);
   const [actionLoading, setActionLoading] = useState(false);
 
+  /**
+   * Loads quiz metadata and existing attempt data on mount.
+   */
   useEffect(() => {
     const loadData = async () => {
       try {
@@ -29,7 +36,7 @@ export default function TakeAttemptPage() {
         setQuiz(quizData);
         setAttempt(attemptData);
 
-        // Initialize answers from attempt data
+        // Initialize local answers state from attempt data if it exists
         const initialAnswers = {};
         attemptData.answers?.forEach((ans) => {
           initialAnswers[ans.question_id] = ans.selected_option_id;
@@ -44,16 +51,23 @@ export default function TakeAttemptPage() {
     loadData();
   }, [quizId, attemptId]);
 
+  /**
+   * Updates the local state when a user selects an option.
+   */
   const handleAnswerChange = (questionId, optionId) => {
     setAnswers((prev) => ({ ...prev, [questionId]: optionId }));
   };
 
+  // Formats the local answers object into the array format expected by the API
   const formatAnswers = () =>
     Object.entries(answers).map(([question_id, selected_option_id]) => ({
       question_id,
       selected_option_id,
     }));
 
+  /**
+   * Saves the current progress without finishing the attempt.
+   */
   const handleSave = async () => {
     setActionLoading(true);
     try {
@@ -71,6 +85,9 @@ export default function TakeAttemptPage() {
     }
   };
 
+  /**
+   * Submits the attempt for grading and redirects to the result view.
+   */
   const handleSubmit = async () => {
     setActionLoading(true);
     try {
@@ -78,6 +95,8 @@ export default function TakeAttemptPage() {
         action: "submit",
         answers: formatAnswers(),
       });
+
+      // Redirect to the view page to see results/score
       navigate(`/attempt/view-attempt/${attemptId}`);
     } finally {
       setActionLoading(false);
@@ -89,6 +108,7 @@ export default function TakeAttemptPage() {
   return (
     <Container size="md" py="xl">
       <Stack gap="lg">
+        {/* Header with Quiz info and Action buttons */}
         <AttemptDetails
           quiz={quiz}
           attempt={attempt}
@@ -96,6 +116,8 @@ export default function TakeAttemptPage() {
           onSubmit={handleSubmit}
           loading={actionLoading}
         />
+
+        {/* List of interactive questions */}
         <AttemptQuestionList
           questions={quiz?.questions}
           answers={answers}

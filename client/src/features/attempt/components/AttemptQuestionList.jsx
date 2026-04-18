@@ -15,10 +15,12 @@ export default function AttemptQuestionList({
   onAnswerChange,
   disabled,
 }) {
+  // Return null if there are no questions to display
   if (!questions || questions.length === 0) return null;
 
   return (
     <Stack gap="lg">
+      {/* Map through the questions array to render individual AttemptQuestion components */}
       {questions.map((question, index) => (
         <AttemptQuestion
           key={question._id}

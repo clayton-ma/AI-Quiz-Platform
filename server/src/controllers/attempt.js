@@ -34,6 +34,9 @@ const attemptValidator = [
 export const listAttempts = [
   // Validate the incoming query
   query("sort").optional().isString(),
+  query("status")
+    .optional()
+    .isIn(["saved", "submitted"] || ""),
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
@@ -57,13 +60,21 @@ export const listAttempts = [
 
     const isShowInstantResult = quiz.instant_result;
     const userId = req.user.user_id;
-    const { sort } = req.query || { updatedAt: "desc" };
+    const { sort } = req.query || "-updatedAt";
+    const { status } = req.query || "";
 
-    // Fetch paginated results; conditionally exclude sensitive fields
-    const attemptPage = await Attempt.find({
+    const filter = {
       quiz_id: quizId,
       user_id: userId,
-    }).paginate({
+    };
+
+    // conditionally filter by status
+    if (status) {
+      filter.status = status;
+    }
+
+    // Fetch paginated results; conditionally exclude sensitive fields
+    const attemptPage = await Attempt.find(filter).paginate({
       ...req.paginate,
       sort: sort || "-createdAt",
       select: isShowInstantResult ? "-answers" : "-answers -score",

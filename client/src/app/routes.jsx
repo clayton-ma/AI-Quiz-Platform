@@ -5,7 +5,6 @@ import About from "./pages/AboutPage";
 import Profile from "../features/user/pages/ProfilePage";
 import ListQuiz from "../features/quiz/pages/ListQuizPage";
 import EditQuiz from "../features/quiz/pages/EditQuizPage";
-import ViewQuiz from "../features/quiz/pages/ViewQuizPage";
 import ListGroup from "../features/group/pages/ListGroupPage";
 import EditGroup from "../features/group/pages/EditGroupPage";
 import Register from "../features/auth/pages/RegisterPage";
@@ -30,7 +29,6 @@ export default function MainRoutes() {
             <Route path="quiz">
               <Route path="" element={<ListQuiz />} />
               <Route path="edit-quiz/:quizId" element={<EditQuiz />} />
-              <Route path="view-quiz/:quizId" element={<ViewQuiz />} />
               <Route path="create-quiz" element={<CreateQuiz />} />
             </Route>
             <Route path="group">

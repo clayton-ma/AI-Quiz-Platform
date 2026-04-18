@@ -21,16 +21,19 @@ export default function AttemptQuestion({
   return (
     <Card withBorder shadow="sm" radius="md" p="lg">
       <Stack gap="md">
+        {/* Question Header */}
         <Group justify="space-between">
           <Text fw={700} size="lg">
             Question {index + 1}
           </Text>
         </Group>
 
+        {/* Question Content */}
         <Text size="md">{question.content}</Text>
 
+        {/* Interactive Radio Group for Options */}
         <Radio.Group
-          value={selectedOptionId || null}
+          value={selectedOptionId || ""}
           onChange={onSelect}
           description="Select one answer"
         >

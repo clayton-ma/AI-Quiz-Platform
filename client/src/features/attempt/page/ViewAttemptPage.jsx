@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { useParams, useNavigate } from "react-router-dom";
 import {
   Container,
@@ -12,24 +11,28 @@ import {
   Divider,
   Button,
 } from "@mantine/core";
+import { IconArrowLeft } from "@tabler/icons-react";
 import { fetchAttemptById } from "../api";
-import {
-  fetchQuizById,
-  fetchQuizByIdForEdit,
-  fetchQuizMetadata,
-} from "../../quiz/api";
+import { fetchQuizByIdForEdit, fetchQuizMetadata } from "../../quiz/api";
 import ViewQuestionList from "../components/ViewQuestionList";
 import LoadingState from "../../../components/ui/LoadingState";
-import ShowNotification from "../../../components/ui/ShowNotification";
-import { IconArrowLeft } from "@tabler/icons-react";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 
+/**
+ * ViewAttemptPage component displays the results and details of a specific quiz attempt.
+ * It shows the score, timestamps, and a detailed review of questions and answers.
+ */
 export default function ViewAttemptPage() {
   const { attemptId } = useParams();
+  const navigate = useNavigate();
+
   const [quiz, setQuiz] = useState(null);
   const [attempt, setAttempt] = useState(null);
   const [loading, setLoading] = useState(true);
-  const navigate = useNavigate();
 
+  /**
+   * Loads the attempt data and associated quiz metadata on component mount.
+   */
   useEffect(() => {
     const loadData = async () => {
       try {
@@ -51,6 +54,7 @@ export default function ViewAttemptPage() {
     loadData();
   }, [attemptId]);
 
+  // Show loading state while fetching data, and return null if attempt or quiz data is not available
   if (loading) return <LoadingState />;
   if (!attempt || !quiz) return null;
 
@@ -58,6 +62,7 @@ export default function ViewAttemptPage() {
     <Container size="md" py="xl">
       <Stack gap="lg">
         <Group>
+          {/* Navigation back to the list of attempts for this specific quiz */}
           <Button
             variant="subtle"
             leftSection={<IconArrowLeft size={16} />}
@@ -67,6 +72,7 @@ export default function ViewAttemptPage() {
           </Button>
         </Group>
 
+        {/* Attempt Summary Header */}
         <Paper withBorder p="lg" radius="md" shadow="sm">
           <Stack gap="xs">
             <Group justify="space-between" align="flex-start">
@@ -79,18 +85,23 @@ export default function ViewAttemptPage() {
                   Started on: {new Date(attempt.createdAt).toLocaleString()}
                 </Text>
               </Stack>
+
               <Stack align="flex-end" gap="xs">
                 <Badge size="xl" variant="filled" color="blue">
                   {attempt.status?.toUpperCase()}
                 </Badge>
-                {attempt.score !== null && (
+
+                {/* Display score if the attempt has been graded/submitted */}
+                {attempt.status === "submitted" && (
                   <Paper withBorder px="md" py="xs" radius="md" bg="gray.0">
                     <Group gap="xs">
                       <Text fw={700} size="xl">
                         Score:
                       </Text>
                       <Text fw={700} size="xl" c="blue">
-                        {attempt.score}
+                        {attempt.score !== null
+                          ? attempt.score
+                          : "Not Released"}
                       </Text>
                     </Group>
                   </Paper>
@@ -100,10 +111,10 @@ export default function ViewAttemptPage() {
           </Stack>
         </Paper>
 
+        {/* Detailed Question Review Section */}
         {quiz.questions && quiz.questions.length > 0 && (
           <>
             <Divider label="Question Review" labelPosition="center" />
-
             <ViewQuestionList
               questions={quiz.questions}
               selectedAnswers={attempt.answers}
