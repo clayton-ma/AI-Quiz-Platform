@@ -394,20 +394,31 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
 });
 
 /**
- * Retrieves quiz content including answer keys for Group Admins.
- * @access Admin
+ * Retrieves a quiz with full details for the editing interface.
+ * @description Unlike the standard fetch, this includes all sensitive fields
+ * (e.g., 'is_correct' for options) and the full questions/options hierarchy.
+ * @access Private (Requires Group Admin)
+ * @param {import('express').Request} req - Expects `params.id` and `req.quiz.right`.
+ * @param {import('express').Response} res - Returns 200 (Full Quiz object), 403, or 404.
  */
 export const getQuizForEdit = asyncHandler(async (req, res) => {
+  // 1. Authorization Check
+  // Editing is restricted to users with explicit 'admin' privileges.
   if (req.quiz.right !== "admin") {
     return res.status(403).json({ errors: "Admin rights required to edit" });
   }
-
+  // 2. Fetch Full Document Tree
+  // Deep populate both questions and options.
+  // No field exclusions here so the admin can see/edit everything.
   const quiz = await Quiz.findById(req.params.id).populate({
     path: "questions",
     populate: { path: "options" },
   });
 
+  // 3. Handle Not Found
   if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+
+  // 4. Return Full Data
   res.status(200).json(quiz);
 });
 
