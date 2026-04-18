@@ -1,102 +1,175 @@
-# AI-Driven Test Platform - Backend
+# AI-Driven Quiz Platform - Backend
 
-This is the backend server for the AI-Driven Test Platform, a RESTful API built with Node.js, Express, and MongoDB. It provides services for user authentication, group management, quiz generation via OpenAI, and performance tracking.
+This is the backend server for the AI-Driven Quiz Platform developed by Clayton Ma for IFN666, a RESTful API built with Node.js, Express, and MongoDB. It provides services for user authentication, group management, quiz generation via Gemini, and real-time grading.
 
 ## Purpose
 
-The purpose of this backend is to provide a robust, secure, and scalable API that powers the AI-Driven Test Platform. It handles the business logic for digitizing assessments, managing educational hierarchies (groups/classes), and interfacing with Large Language Models (LLMs) to automate the creation of educational content.
+The purpose of this backend is to provide a robust, secure, and scalable API that powers the AI-Driven Quiz Platform. It handles the business logic for digitizing assessments, managing group hierarchies, and interfacing with Large Language Models (LLMs) to automate the creation of educational content.
 
 ## Endpoints
 
 The API is organized into several key modules:
 
-### **Group Management**
+### Auth Endpoints
 
-- `GET /api/groups` - List all groups the authenticated user is involved in.
-- `GET /api/groups/:groupId` - Get detailed information about a specific group.
-- `POST /api/groups` - Create a new student/class group.
-- `PUT /api/groups/:groupId` - Update group metadata.
-- `DELETE /api/groups/:groupId` - Delete a group.
+**Base:** `/api/auth`
 
-### **Group Membership & Roles**
+- `POST /login`: User login and JWT issuance.
+- `POST /register`: New user registration.
 
-- `POST /api/groups/:groupId/members` - Add a member to a group.
-- `DELETE /api/groups/:groupId/members/:userId` - Remove a member from a group.
-- `POST /api/groups/:groupId/admins` - Promote a user to group admin.
+### User Endpoints
 
-### **AI & Quiz Services**
+**Base:** `/api/user` (Requires Auth)
 
-- `POST /api/quizzes/generate` - Trigger OpenAI to generate a quiz based on a topic.
-- `GET /api/quizzes` - Retrieve quizzes available to the user.
-- `POST /api/attempts` - Submit a student's quiz attempt for grading.
+- `GET /`: Retrieve current user profile details.
+- `PUT /`: Update user profile (first name and last name).
+
+### Group Endpoints
+
+**Base:** `/api/group` (Requires Auth)
+
+- `GET /`: List groups with pagination, search, and sorting.
+- `POST /`: Create a new organizational group.
+- `GET /:id`: Get specific group details and membership.
+- `PUT /:id`: Update group metadata.
+- `DELETE /:id`: Remove a group.
+
+### Quiz Endpoints
+
+**Base:** `/api/quiz` (Requires Auth)
+
+- `GET /`: List all available quizzes with pagination.
+- `POST /`: Create a new quiz.
+- `GET /:id`: Get a specific quiz (student view).
+- `PUT /:id`: Update quiz questions or settings.
+- `DELETE /:id`: Remove a quiz.
+- `GET /metadata/:id`: Retrieve quiz info (title, description) without question data.
+- `GET /:id/edit`: Retrieve quiz including answer keys (Owner/Admin only).
+- `POST /:id/publish`: Toggle the publication status of a quiz.
+- `POST /:id/release`: Toggle the show instant results status of a quiz. (for change after the quiz is published)
+
+### Attempt Endpoints
+
+**Base:** `/api/attempt` (Requires Auth)
+
+- `GET /quiz/:id`: List all attempts for a specific quiz of the current user.
+- `POST /quiz/:id`: Initialize a new quiz attempt.
+- `GET /:attemptId`: Get detailed results/status of a specific attempt.
+- `PUT /:attemptId`: Submit answers or update progress for an ongoing attempt.
+- `DELETE /:attemptId`: Remove an attempt record.
+
+### AI Endpoints
+
+**Base:** `/api/ai` (Requires Auth)
+
+- `POST /`: Generate structured quiz questions using the Gemini model.
+
+## Features
+
+- _Authentication & Security_
+  - JWT-based authentication
+  - Middleware-protected routes
+  - Role-based access control (where applicable)
+  - Secure password hashing using bcrypt
+- _Validation Layer_
+  - Input validation using `express-validator`
+  - Centralized validation error handling
+  - Request sanitization to prevent injection attacks
+- _Pagination, Search & Sorting_
+  - Implemented across:
+    - Groups
+    - Quizzes
+    - Attempts
+  - Supports:
+    - Page-based pagination
+    - Text search queries
+    - Sort by fields (e.g., date, name, status)
+- _AI Integration (Gemini)_
+  - Uses Google Gemini API for quiz generation
+  - Structured prompt engineering to ensure:
+  - Safe outputs
+  - Schema-compliant JSON responses
+  - Reduced hallucination risk
+  - Input constraints to prevent prompt injection
+  - Fail-safe validation for AI responses
+- _Middleware Architecture_
+  - Authentication middleware (JWT verification)
+  - Authorization middleware (resource-level access control)
+  - Async error handling using `express-async-handler`
+  - Early request rejection for invalid/unauthorized access
+- _Scalability Features_
+  - Layered architecture (Controller / Service / Model separation)
+  - Stateless API design
+  - Pagination-ready endpoints for large datasets
+  - Modular route structure for easy expansion
+
+## Dependencies
+
+- **express**: Core web framework.
+- **mongoose**: ODM for MongoDB interaction.
+- **@google/genai**: Google's SDK for Gemini AI integration.
+- **jsonwebtoken**: Secure token-based authentication.
+- **express-validator**: Schema-based request validation.
+- **mongoose-paginate-v2**: Pagination plugin for Mongoose.
+- **bcrypt**: Password encryption.
+- **express-async-handler**: Async error handling wrapper.
+- **morgan**: HTTP request logging.
+- **cors**: Cross-Origin Resource Sharing support.
+- **dotenv**: Environment variable management.
+
+## Installation & Setup
+
+1.  **Clone the repository**
+
+    ```bash
+    git clone <repository-url>
+    cd server
+    ```
+
+2.  **Install dependencies**
+
+    ```bash
+    npm install
+    ```
+
+3.  **Environment Variables**
+    Create a `.env` file in the root directory:
+
+    ```env
+    PORT=port_of_your_choice
+    MONGODB_URI=your_mongodb_connection_string
+    GEMINI_API_KEY=your_gemini_api_key
+    JWT_SECRET=your_secret_key
+    ```
+
+4.  **Run the server**
+
+    ```bash
+    npm start
+    ```
 
 ## Architecture
 
 The server follows a **Layered Architecture** pattern:
 
-1.  **Routes Layer**: Defines the API endpoints and maps them to specific controller functions.
-2.  **Controller Layer**: Handles the request/response logic, validates input, and calls the necessary services.
-3.  **Service Layer**: Contains the core business logic, including complex OpenAI prompt engineering and data processing.
-4.  **Data Access Layer (Models)**: Uses Mongoose schemas to interact with MongoDB, ensuring data integrity and structure.
+1.  **Routes Layer**: Defines API endpoints and attaches specific middleware and controller functions.
+2.  **Controller Layer**: Handles core business logic, request/response cycles, orchestrates data flow, and manages HTTP-specific logic .
+3.  **Service Layer**: Encapsulates external integrations (e.g., Gemini API, grading logic).
+4.  **Data Access Layer (Models)**: Mongoose schemas that define the data structure and enforce integrity within MongoDB.
 
-## Dependencies
+## How to Contribute
 
-- **express**: Core web framework.
-- **mongoose**: ODM for MongoDB interaction.- **openai**: SDK for AI quiz generation.
-- **express-async-handler**: Utility for cleaner async error catching.
-- **morgan**: HTTP request logging for development.
-- **jsonwebtoken**: For secure user authentication.
-- **dotenv**: For environment variable management.
+To maintain code quality, please adhere to the following:
 
-## Installation & Setup
-
-1. **Clone the repository**
-
-   ```bash
-   git clone <repository-url>
-   cd server-claytonma-a02
-   ```
-
-2. **Install dependencies**
-
-   ```bash
-   npm install
-   ```
-
-3. **Environment Variables**
-   Create a `.env` file in the root directory:
-
-   ```env
-   PORT=5000
-   MONGODB_URI=your_mongodb_connection_string
-   OPENAI_API_KEY=your_openai_api_key
-   JWT_SECRET=your_secret_key
-   ```
-
-4. **Run the server**
-
-   ```bash
-   # Development mode (with nodemon)
-   npm run dev
-
-   # Production mode
-   npm start
-   ```
-
-## Features
-
-- **Automated Quiz Generation**: Leverages OpenAI to create assessments from text or topics.
-- **Role-Based Access Control**: Secure management of students, teachers, and admins.
-- **Group Hierarchy**: Organize users into classes or study groups with specific permissions.
-- **Real-time Grading**: Instant feedback on quiz attempts and performance tracking.
-- **Scalable Architecture**: Decoupled layers for easy maintenance and testing.
-
-## Contribution Guidelines
-
-1. **JSDoc**: All controllers and services must be documented using JSDoc.
-2. **Error Handling**: Use the `express-async-handler` wrapper for all async route handlers.
-3. **Branching**: Create a feature branch (`feature/feature-name`) before submitting a Pull Request.
+1.  **JSDoc**: All controllers, services, and middleware functions must be documented using JSDoc syntax.
+2.  **Error Handling**: Do not use manual try-catch blocks in controllers; wrap async handlers in `express-async-handler`.
+3.  **Branching**: Submit all changes via Pull Request from a `feature/feature-name` or `bugfix/issue-name` branch.
+4.  **Validation**: Ensure any new endpoints include an `express-validator` schema.
 
 ## Issue Reporting
 
-Please use the GitHub Issue Tracker to report bugs. Include the endpoint, the request body used, and the error message received.
+Please use the [GitHub Issue Tracker](link-to-your-repo/issues) to report bugs. To ensure a fast resolution, please include:
+
+- The affected endpoint.
+- The request body/payload used.
+- The specific error message or status code received.

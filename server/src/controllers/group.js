@@ -24,22 +24,25 @@ const groupValidator = [
  */
 const updateGroupValidator = [
   body("name").notEmpty().withMessage("Group name is required"),
-  body("memberToMerge")
+  body("membersToMerge")
     .optional()
     .isArray()
     .withMessage("Members must be an array"),
-  body("memberToMerge.*.email")
+  body("memberdToMerge.*.email")
     .notEmpty()
     .withMessage("Member email is required"),
-  body("memberToMerge.*.role")
+  body("membersToMerge.*.role")
     .notEmpty()
     .withMessage("Member role is required")
     .isIn(["admin", "member"])
     .withMessage("Role must be either admin or member"),
-  body("memberToDelete")
+  body("membersToDelete")
     .optional()
     .isArray()
-    .withMessage("Members must be an array"),
+    .withMessage("memberToDelete must be an array"),
+  body("membersToDelete.*")
+    .isEmail()
+    .withMessage("Each member to delete must be a valid email"),
 ];
 
 /**
@@ -251,7 +254,7 @@ export const updateGroup = [
       }
     }
 
-    // Delete logic: Remove members by email list
+    // Delete member logic: Remove members by email list
     if (membersToDelete && Array.isArray(membersToDelete)) {
       const usersToDelete = await User.find({
         email: { $in: membersToDelete },

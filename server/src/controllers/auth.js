@@ -41,11 +41,6 @@ const newuserValidator = [
     .withMessage("Last name is required")
     .isString()
     .withMessage("Last name must be a string"),
-  body("role")
-    .notEmpty()
-    .withMessage("Role is required")
-    .isIn(["student", "teacher"])
-    .withMessage("Role must be either student or teacher"),
 ];
 
 /**

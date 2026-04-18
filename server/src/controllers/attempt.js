@@ -126,7 +126,7 @@ export const createAttempt = asyncHandler(async (req, res) => {
  * @returns {Promise<void>} 200 (Attempt object) or 404 (Not Found).
  */
 export const getAttempt = asyncHandler(async (req, res) => {
-  const attemptId = req.params.attemptId;
+  const attemptId = req.attempt.id;
   const attempt = await Attempt.findById(attemptId);
 
   if (!attempt) {
@@ -139,7 +139,6 @@ export const getAttempt = asyncHandler(async (req, res) => {
   if (attempt.status === "saved" || !quiz.instant_result) {
     const attemptInfo = attempt.toObject();
     delete attemptInfo.score;
-    delete attemptInfo.answers;
     return res.status(200).json(attemptInfo);
   }
 
@@ -178,6 +177,20 @@ export const updateAttempt = [
         .json({ errors: "Cannot update a submitted attempt" });
     }
 
+    const quiz = await Quiz.findById(attempt.quiz_id).populate("questions");
+    if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+
+    // Validate that all provided questions belong to the quiz
+    for (const answer of answers) {
+      if (
+        !quiz.questions.some((q) => q._id.toString() === answer.question_id)
+      ) {
+        return res.status(400).json({
+          errors: `Question ${answer.question_id} does not belong to this quiz`,
+        });
+      }
+    }
+
     // 3. Action: SAVE (Partial Progress)
     if (action === "save") {
       if (answers) attempt.answers = answers;
@@ -195,7 +208,22 @@ export const updateAttempt = [
 
       // Grading logic: Validate each answer against the Option model
       for (let answer of answers) {
+        const question = quiz.questions.find(
+          (q) => q._id.toString() === answer.question_id,
+        );
         const option = await Option.findById(answer.selected_option_id);
+
+        if (
+          option &&
+          !question.options.some(
+            (oId) => oId.toString() === option._id.toString(),
+          )
+        ) {
+          return res.status(400).json({
+            errors: "Option does not belong to the specified question",
+          });
+        }
+
         if (option && option.is_correct) {
           answer.is_correct = true;
           correctCount++;
@@ -212,7 +240,6 @@ export const updateAttempt = [
 
       // 5. Result Visibility Logic
       // Check quiz settings to determine what to return to the user
-      const quiz = await Quiz.findById(attempt.quiz_id);
       if (!quiz.instant_result) {
         return res.status(201).json({
           message:

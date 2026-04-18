@@ -45,7 +45,7 @@ app.use((req, res, next) => {
 
 app.use("/api", indexRouter);
 
-const PORT = 1989;
+const PORT = process.env.PORT || 1989;
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });

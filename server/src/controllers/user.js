@@ -76,8 +76,8 @@ export const updateUser = [
           firstname: req.body.firstname,
         },
       },
-      // 'after: true' returns the updated document; 'runValidators: true' ensures schema compliance
-      { after: true, runValidators: true },
+      // 'new: true' returns the updated document; 'runValidators: true' ensures schema compliance
+      { new: true, runValidators: true },
     );
 
     // Return the updated user object with a 200 Success status

@@ -272,102 +272,71 @@ export const updateQuiz = [
       return res.status(400).json({ errors: errors.array() });
     }
 
-    const session = await mongoose.startSession();
+    const { name, description, instant_result, questions, groupIds } = req.body;
 
-    try {
-      // Use mongoose session to prevent partial deletion
-      await session.withTransaction(async () => {
-        const { name, description, instant_result, questions, groupIds } =
-          req.body;
+    // 2. Fetch and Check Quiz
+    const quiz = await Quiz.findById(req.params.id);
+    if (!quiz) {
+      return res.status(404).json({ errors: "Quiz not found" });
+    }
+    if (quiz.status == "published") {
+      return res.status(403).json({ errors: "Cannot update a published quiz" });
+    }
 
-        // 2. Fetch and Check Quiz
-        const quiz = await Quiz.findById(req.params.id).session(session);
-        if (!quiz) {
-          throw new Error("Quiz not found");
-        }
-        if (quiz.status == "published") {
-          throw new Error("Cannot update a published quiz");
-        }
+    // 3. Permission & Group Validation
+    if (groupIds && Array.isArray(groupIds)) {
+      const userId = req.user.user_id;
 
-        // 3. Permission & Group Validation
-        if (groupIds && Array.isArray(groupIds)) {
-          const userId = req.user.user_id;
-
-          const groups = await Group.find({
-            _id: { $in: groupIds },
-            members: { $elemMatch: { user: userId, role: "admin" } },
-          }).session(session);
-
-          if (groups.length !== groupIds.length) {
-            const err = new Error(
-              "One or more groups not found or you lack admin rights",
-            );
-            err.statusCode = 403;
-            throw err;
-          }
-
-          quiz.groups = groupIds;
-        }
-
-        // 4. Update Metadata
-        if (name !== undefined) quiz.name = name;
-        if (description !== undefined) quiz.description = description;
-        if (instant_result !== undefined) quiz.instant_result = instant_result;
-
-        // 5. Atomic Questions/Options Rebuild
-        if (questions && Array.isArray(questions)) {
-          // Delete old questions (cascade will handle options)
-          await Question.deleteMany(
-            { _id: { $in: quiz.questions } },
-            { session },
-          );
-
-          const questionDocs = [];
-
-          for (const q of questions) {
-            let optionIds = [];
-
-            if (q.options?.length) {
-              const createdOptions = await Option.insertMany(q.options, {
-                session,
-              });
-              optionIds = createdOptions.map((opt) => opt._id);
-            }
-
-            questionDocs.push({
-              content: q.content,
-              options: optionIds,
-            });
-          }
-
-          const createdQuestions = await Question.insertMany(questionDocs, {
-            session,
-          });
-
-          quiz.questions = createdQuestions.map((q) => q._id);
-        }
-
-        await quiz.save({ session });
-        res.locals.quiz = quiz;
+      const groups = await Group.find({
+        _id: { $in: groupIds },
+        members: { $elemMatch: { user: userId, role: "admin" } },
       });
 
-      // Successful Transaction
-      // Only runs if transaction commits successfully
-      res.status(200).json(res.locals.quiz);
-    } catch (err) {
-      // 6. Transaction Error Handling
-      if (err.message === "Quiz not found") {
-        return res.status(404).json({ errors: err.message });
+      if (groups.length !== groupIds.length) {
+        const err = new Error(
+          "One or more groups not found or you lack admin rights",
+        );
+        return res.status(403).json({ errors: err.message });
       }
 
-      if (err.statusCode) {
-        return res.status(err.statusCode).json({ errors: err.message });
-      }
-
-      throw err;
-    } finally {
-      session.endSession();
+      quiz.groups = groupIds;
     }
+
+    // 4. Update Metadata
+    if (name !== undefined) quiz.name = name;
+    if (description !== undefined) quiz.description = description;
+    if (instant_result !== undefined) quiz.instant_result = instant_result;
+
+    // 5. Questions/Options Rebuild
+    if (questions && Array.isArray(questions)) {
+      // Delete old questions (cascade will handle options)
+      await Question.deleteMany({ _id: { $in: quiz.questions } });
+
+      const questionDocs = [];
+
+      for (const q of questions) {
+        let optionIds = [];
+
+        if (q.options?.length) {
+          const createdOptions = await Option.insertMany(q.options);
+          optionIds = createdOptions.map((opt) => opt._id);
+        }
+
+        questionDocs.push({
+          content: q.content,
+          options: optionIds,
+        });
+      }
+
+      const createdQuestions = await Question.insertMany(questionDocs);
+
+      quiz.questions = createdQuestions.map((q) => q._id);
+    }
+
+    await quiz.save();
+
+    // Successful Transaction
+    res.status(200).json(quiz);
   }),
 ];
 
@@ -466,5 +435,15 @@ export const publishQuiz = asyncHandler(async (req, res) => {
 
   quiz.status = "published";
   await quiz.save();
-  res.status(200).json({ message: "Quiz published successfully", quiz });
+  res.status(200).json({ message: "Quiz published successfully" });
+});
+
+export const releaseQuizResults = asyncHandler(async (req, res) => {
+  if (req.quiz.right !== "admin") {
+    return res.status(403).json({ errors: "Admin rights required" });
+  }
+  const quiz = await Quiz.findById(req.quiz.id);
+  quiz.instant_result = true;
+  await quiz.save();
+  res.status(200).json({ message: "Quiz results released successfully" });
 });

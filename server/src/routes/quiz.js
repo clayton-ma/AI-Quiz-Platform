@@ -39,11 +39,18 @@ router.get(
   controller.getQuizForEdit,
 );
 
-router.get(
+router.post(
   "/:id/publish",
   validateMongoId("id"),
   authoriseQuizAccess,
   controller.publishQuiz,
+);
+
+router.post(
+  "/:id/release",
+  validateMongoId("id"),
+  authoriseQuizAccess,
+  controller.releaseQuizResults,
 );
 
 export default router;
