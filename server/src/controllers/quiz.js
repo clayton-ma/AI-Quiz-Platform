@@ -285,6 +285,9 @@ export const updateQuiz = [
         if (!quiz) {
           throw new Error("Quiz not found");
         }
+        if (quiz.status == "published") {
+          throw new Error("Cannot update a published quiz");
+        }
 
         // 3. Permission & Group Validation
         if (groupIds && Array.isArray(groupIds)) {
