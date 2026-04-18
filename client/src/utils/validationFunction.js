@@ -1,3 +1,5 @@
+// helper function for data validation
+
 /**
  * Validates if a string is a properly formatted email address.
  * @param {string} email - The email string to validate.
@@ -17,25 +19,6 @@ export function isValidEmail(email) {
 export function isValidPassword(password) {
   const passwordPattern = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
   return passwordPattern.test(password);
-}
-
-/**
- * Validates if a string is not empty or just whitespace.
- * @param {string} value - The string to check.
- * @returns {boolean} True if the string has content, false if empty.
- */
-export function isRequired(value) {
-  return value !== null && value !== undefined && value.trim().length > 0;
-}
-
-/**
- * Validates if a value is a positive integer.
- * @param {any} value - The value to check.
- * @returns {boolean} True if it is a positive integer.
- */
-export function isPositiveInteger(value) {
-  const num = Number(value);
-  return Number.isInteger(num) && num > 0;
 }
 
 /**

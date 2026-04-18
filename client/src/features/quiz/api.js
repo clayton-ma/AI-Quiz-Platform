@@ -227,3 +227,23 @@ export const publishQuiz = async (quizId) => {
     throw new Error(errors.message || "Failed to publish quiz");
   }
 };
+
+/**
+ * Releases the results for a specific quiz, making scores visible to students.
+ * @async
+ * @param {string} quizId - The ID of the quiz to release results for.
+ * @returns {Promise<string>} Success message.
+ */
+export const releaseQuizResults = async (quizId) => {
+  // Call api
+  const response = await fetch(`${API_BASE_URL}/quiz/${quizId}/release`, {
+    method: "POST",
+    headers: getAuthHeader(),
+  });
+
+  // Error handling
+  if (!response.ok) {
+    const errors = await response.json();
+    throw new Error(errors.message || "Failed to release quiz results");
+  }
+};

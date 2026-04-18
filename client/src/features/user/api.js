@@ -49,22 +49,3 @@ export const updateUser = async (userData) => {
   const { data } = await response.json();
   return data;
 };
-
-/**
- * Deletes the currently authenticated user's account.
- * @returns {Promise<void>}
- * @throws {Error} If the deletion fails.
- */
-export const deleteUser = async () => {
-  // Call api - DELETE /api/user
-  const response = await fetch(`${API_BASE_URL}/user`, {
-    method: "DELETE",
-    headers: getAuthHeader(),
-  });
-
-  // Error handling
-  if (!response.ok) {
-    const errors = await response.json();
-    throw new Error(errors.message || "Failed to delete user");
-  }
-};
