@@ -5,6 +5,10 @@ import Option from "../models/option.js";
 import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
 import { body, query, validationResult } from "express-validator";
 
+/**
+ * Validation rules for creating or updating a quiz attempt.
+ * Validates the action type and the structure of the answers array.
+ */
 const attemptValidator = [
   body("action")
     .notEmpty()
@@ -20,6 +24,13 @@ const attemptValidator = [
     .withMessage("Invalid selected option ID"),
 ];
 
+/**
+ * Lists all attempts for a specific quiz belonging to the authenticated user.
+ * Supports pagination and sorting. Hides scores/answers if instant results are disabled.
+ * @param {import('express').Request} req - Includes `quiz.id`, `user.user_id`, and `query` params.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 200 (List of attempts), 400 (Validation/Status error), or 404 (Not Found).
+ */
 export const listAttempts = [
   query("sort").optional().isString(),
   asyncHandler(async (req, res) => {
@@ -30,6 +41,8 @@ export const listAttempts = [
 
     const quizId = req.quiz.id;
     const quiz = await Quiz.findById(quizId);
+
+    // Ensure the quiz exists and is live before showing attempts
     if (!quiz) {
       return res.status(404).json({ errors: "Quiz not found" });
     }
@@ -38,21 +51,20 @@ export const listAttempts = [
         .status(400)
         .json({ errors: "Cannot view attempts for an unpublished quiz" });
     }
-    const isShowInstantResult = quiz.instant_result;
 
+    const isShowInstantResult = quiz.instant_result;
     const userId = req.user.user_id;
     const { sort } = req.query || { updatedAt: "desc" };
 
+    // Fetch paginated results; conditionally exclude sensitive fields
     const attemptPage = await Attempt.find({
       quiz_id: quizId,
       user_id: userId,
     })
-      .sort({
-        [sort]: 1,
-      })
+      .sort({ [sort]: 1 })
       .paginate({
         ...req.paginate,
-        select: isShowInstantResult ? "-answers " : "-answers -score",
+        select: isShowInstantResult ? "-answers" : "-answers -score",
       });
 
     res
@@ -69,9 +81,16 @@ export const listAttempts = [
   }),
 ];
 
+/**
+ * Initializes a new attempt for a specific quiz.
+ * @param {import('express').Request} req - Includes `quiz.id` and `user.user_id`.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 201 (Created attempt), 400 (Status error), or 404 (Not Found).
+ */
 export const createAttempt = asyncHandler(async (req, res) => {
   const quizId = req.quiz.id;
   const quiz = await Quiz.findById(quizId);
+
   if (!quiz) {
     return res.status(404).json({ errors: "Quiz not found" });
   }
@@ -80,6 +99,7 @@ export const createAttempt = asyncHandler(async (req, res) => {
       .status(400)
       .json({ errors: "Cannot start an attempt for an unpublished quiz" });
   }
+
   const userId = req.user.user_id;
 
   const attempt = new Attempt({
@@ -92,22 +112,41 @@ export const createAttempt = asyncHandler(async (req, res) => {
   res.status(201).json(attempt);
 });
 
+/**
+ * Retrieves a single attempt by ID.
+ * Hides score and answers if the quiz is set to hide instant results or if the attempt is still in progress.
+ * @param {import('express').Request} req - Includes `params.attemptId`.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 200 (Attempt object) or 404 (Not Found).
+ */
 export const getAttempt = asyncHandler(async (req, res) => {
   const attemptId = req.params.attemptId;
   const attempt = await Attempt.findById(attemptId);
+
   if (!attempt) {
     return res.status(404).json({ errors: "Attempt not found" });
   }
+
   const quiz = await Quiz.findById(attempt.quiz_id);
+
+  // Privacy Logic: Hide results if attempt is only 'saved' or if the quiz forbids instant feedback
   if (attempt.status === "saved" || !quiz.instant_result) {
     const attemptInfo = attempt.toObject();
     delete attemptInfo.score;
     delete attemptInfo.answers;
     return res.status(200).json(attemptInfo);
   }
+
   res.status(200).json(attempt);
 });
 
+/**
+ * Updates an attempt (Save progress or Submit for grading).
+ * Grading logic is executed only on 'submit'.
+ * @param {import('express').Request} req - Includes `params.attemptId` and `body.action`.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 200/201 (Updated attempt), 400 (Validation/State error), or 404 (Not Found).
+ */
 export const updateAttempt = [
   attemptValidator,
   asyncHandler(async (req, res) => {
@@ -115,30 +154,38 @@ export const updateAttempt = [
     if (!errors.isEmpty()) {
       return res.status(400).json({ errors: errors.array() });
     }
-    const { action, answers } = req.body;
 
+    const { action, answers } = req.body;
     const attemptId = req.params.attemptId;
     const attempt = await Attempt.findById(attemptId);
+
     if (!attempt) {
       return res.status(404).json({ errors: "Attempt not found" });
     }
+
+    // Prevent modification of finalized attempts
     if (attempt.status === "submitted") {
       return res
         .status(400)
         .json({ errors: "Cannot update a submitted attempt" });
     }
+
+    // Logic for "Save" - Just store the current answers
     if (action === "save") {
       if (answers) attempt.answers = answers;
       attempt.status = "saved";
       await attempt.save();
 
       const attemptObj = attempt.toObject();
-      delete attemptObj.score;
-
-      return res.json(attemptObj);
+      delete attemptObj.score; // Score is irrelevant for saved state
+      return res.status(200).json(attemptObj);
     }
+
+    // Logic for "Submit" - Grade the attempt
     if (action === "submit") {
       let correctCount = 0;
+
+      // Calculate score based on correct options
       for (let answer of answers) {
         const option = await Option.findById(answer.selected_option_id);
         if (option && option.is_correct) {
@@ -148,14 +195,16 @@ export const updateAttempt = [
           answer.is_correct = false;
         }
       }
+
       attempt.answers = answers;
       attempt.status = "submitted";
       attempt.score = correctCount;
 
       await attempt.save();
-      const isShowInstantResult = (await Quiz.findById(attempt.quiz_id))
-        .instant_result;
-      if (!isShowInstantResult) {
+
+      // Check quiz settings to determine what to return to the user
+      const quiz = await Quiz.findById(attempt.quiz_id);
+      if (!quiz.instant_result) {
         return res.status(201).json({
           message:
             "Attempt submitted successfully, results will be available soon",
@@ -166,12 +215,20 @@ export const updateAttempt = [
   }),
 ];
 
+/**
+ * Deletes a specific quiz attempt.
+ * @param {import('express').Request} req - Includes `params.attemptId`.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 204 (No Content) or 404 (Not Found).
+ */
 export const deleteAttempt = asyncHandler(async (req, res) => {
   const attemptId = req.params.attemptId;
   const attempt = await Attempt.findById(attemptId);
+
   if (!attempt) {
     return res.status(404).json({ errors: "Attempt not found" });
   }
+
   await attempt.deleteOne();
   res.status(204).send();
 });

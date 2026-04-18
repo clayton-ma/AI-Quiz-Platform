@@ -6,59 +6,58 @@ import asyncHandler from "express-async-handler";
 import Attempt from "../models/attempt.js";
 import { body, query, validationResult } from "express-validator";
 import { generatePaginationLinks } from "../utils/generatePaginationLinks.js";
-
-const quizValidator = () => {
-  return [
-    body("name").notEmpty().withMessage("Quiz name is required"),
-    body("description").optional().isString(),
-    body("status")
-      .notEmpty()
-      .withMessage("Status is required")
-      .isIn(["draft", "published", "archived"])
-      .withMessage("Invalid status"),
-    body("instant_result")
-      .notEmpty()
-      .withMessage("instant_result is required")
-      .isBoolean()
-      .withMessage("instant_result must be a boolean"),
-    body("groupIds")
-      .notEmpty()
-      .withMessage("groupIds is required")
-      .isArray()
-      .withMessage("groupIds must be an array"),
-    body("groupIds.*").isMongoId().withMessage("Invalid Group ID"),
-    body("questions")
-      .optional()
-      .isArray()
-      .withMessage("Questions must be an array"),
-    body("questions.*.content")
-      .notEmpty()
-      .withMessage("Question content is required"),
-    body("questions.*.options")
-      .isArray({ min: 2 })
-      .withMessage("Each question must have at least 2 options"),
-    body("questions.*.options.*.content")
-      .notEmpty()
-      .withMessage("Option content is required"),
-    body("questions.*.options.*.is_correct")
-      .isBoolean()
-      .withMessage("is_correct must be a boolean"),
-  ];
-};
+import mongoose from "mongoose";
 
 /**
- * @desc Get all quizzes available to the user (via group membership or admin)
- * @route GET /api/quiz
- * @query {string} groupId - Optional filter by specific group ID
- * @query {string} name - Optional search by quiz name
- * @query {string} status - Optional filter by status
- * @query {string} sort - Optional sort field (e.g. name or -created_at)
- * @access Authenticated
+ * Validation rules for Quiz creation and updates.
+ * Ensures quiz structure, status, and nested question/option integrity.
+ * @returns {Array} Array of express-validator middlewares.
+ */
+const quizValidator = [
+  body("name").notEmpty().withMessage("Quiz name is required"),
+  body("description").optional().isString(),
+  body("instant_result")
+    .notEmpty()
+    .withMessage("instant_result is required")
+    .isBoolean()
+    .withMessage("instant_result must be a boolean"),
+  body("groupIds")
+    .notEmpty()
+    .withMessage("groupIds is required")
+    .isArray()
+    .withMessage("groupIds must be an array"),
+  body("groupIds.*").isMongoId().withMessage("Invalid Group ID"),
+  body("questions")
+    .optional()
+    .isArray()
+    .withMessage("Questions must be an array"),
+  body("questions.*.content")
+    .notEmpty()
+    .withMessage("Question content is required"),
+  body("questions.*.options")
+    .isArray({ min: 2 })
+    .withMessage("Each question must have at least 2 options"),
+  body("questions.*.options.*.content")
+    .notEmpty()
+    .withMessage("Option content is required"),
+  body("questions.*.options.*.is_correct")
+    .isBoolean()
+    .withMessage("is_correct must be a boolean"),
+];
+
+/**
+ * Lists all quizzes available to the authenticated user based on group visibility.
+ * Logic: Users see 'published' quizzes in their groups. Group Admins see quizzes of all statuses.
+ * @param {import('express').Request} req - Includes query params for search, status, and sort.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 200 (Paginated quiz list).
  */
 export const listQuizzes = [
+  // 1. Validation Middleware
   query("search").optional().trim(),
   query("status").optional().isIn(["draft", "published", "archived"]),
   query("sort").optional().isString(),
+
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
@@ -68,36 +67,46 @@ export const listQuizzes = [
     const userId = req.user.user_id;
     const { search, status, sort } = req.query || {};
 
+    // 2. Fetch User's Group Context
+    // Identify all groups where the user is a member to scope the initial search
     const userGroups = await Group.find({ "members.user": userId }).select(
       "_id name",
     );
     const userGroupIds = userGroups.map((g) => g._id);
 
+    // Identify groups where the user has 'admin' privileges for permission checks
+    const adminGroups = await Group.findByUserAndRole(userId, "admin");
+    const adminGroupIds = adminGroups.map((g) => g._id.toString());
+
+    // 3. Construct Filter Object
+    // Base filter: User must belong to at least one group associated with the quiz
     let quizFilter = { groups: { $in: userGroupIds } };
 
+    // Search: Match search string against Quiz name OR Group name
     if (search) {
-      // Find groups that match the search term to include their quizzes
+      const searchRegex = new RegExp(search, "i");
       const matchingGroupIds = userGroups
-        .filter((g) => new RegExp(search, "i").test(g.name))
+        .filter((g) => searchRegex.test(g.name))
         .map((g) => g._id);
-
       quizFilter.$or = [
-        { name: new RegExp(search, "i") },
+        { name: searchRegex },
         { groups: { $in: matchingGroupIds } },
       ];
     }
 
-    if (status) quizFilter.status = status;
+    // Filter by specific quiz status if provided
+    if (status) {
+      quizFilter.status = status;
+    }
 
-    const adminGroups = await Group.findByUserAndRole(userId, "admin");
-    const adminGroupIds = adminGroups.map((g) => g._id.toString());
-
-    // Restrict non-published quizzes unless the user is an admin in at least one group holding that quiz.
+    // 4. Security & Visibility Logic
+    // Logic: Users see 'published' quizzes OR any quiz status within groups they admin
     quizFilter.$and = quizFilter.$and || [];
     quizFilter.$and.push({
       $or: [{ status: "published" }, { groups: { $in: adminGroupIds } }],
     });
 
+    // 5. Database Query & Pagination
     const quizPage = await Quiz.find(quizFilter)
       .sort(sort || "-created_at")
       .paginate({
@@ -110,6 +119,8 @@ export const listQuizzes = [
         },
       });
 
+    // 6. Response Transformation
+    // Attach 'isAdmin' flag to help the UI determine if edit/delete buttons should show
     const data = quizPage.docs.map((quiz) => {
       const quizObj = quiz.toObject();
       quizObj.isAdmin = quiz.groups.some((g) =>
@@ -118,6 +129,7 @@ export const listQuizzes = [
       return quizObj;
     });
 
+    // 7. Send Response with Pagination Headers
     res
       .status(200)
       .links(
@@ -133,78 +145,101 @@ export const listQuizzes = [
 ];
 
 /**
- * @desc Get a single quiz by ID
- * @route GET /api/quiz/:id
- * @access Authenticated
+ * Retrieves a single quiz with full question and option details.
+ * Excludes correct answer flags to prevent student exploitation.
+ * @param {import('express').Request} req - Includes `params.id`.
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} 200 (Quiz object) or 403 (Forbidden).
  */
 export const getQuiz = asyncHandler(async (req, res) => {
+  // 1. Authorization Check
+  // Only users with 'member' or 'admin' rights can access the quiz content
   if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
     return res.status(403).json({ errors: "Member rights required" });
   }
 
+  // 2. Database Query - answer and timestamps are excluded
   const quiz = await Quiz.findById(req.params.id)
     .select("-createdAt -updatedAt")
     .populate({
       path: "questions",
       populate: {
         path: "options",
-        select: "-is_correct -createdAt -updatedAt",
+        select: "-is_correct -createdAt -updatedAt", // Hide correct answers
       },
       select: "-createdAt -updatedAt",
     });
-  if (!quiz) {
-    return res.status(404).json({ errors: "Quiz not found" });
-  }
-  res.json(quiz);
+
+  // 3. Handle Not Found
+  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+
+  // 4. Return Data
+  res.status(200).json(quiz);
 });
 
 /**
- * @desc Get a single quiz by ID
- * @route GET /api/quiz/:id
- * @access Authenticated
+ * Retrieves only quiz metadata (excluding the questions array).
+ * Useful for displaying quiz titles, descriptions, and settings in a dashboard view.
+ * * @param {import('express').Request} req - Expects `params.id` and `req.quiz` context.
+ * @param {import('express').Response} res - Returns 200 (Metadata object), 403 (Forbidden), or 404 (Not Found).
  */
 export const getQuizMetadata = asyncHandler(async (req, res) => {
+  // 1. Authorization Check
+  // Ensure the user has at least member-level access via the quiz middleware context
   if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
     return res.status(403).json({ errors: "Member rights required" });
   }
 
+  // 2. Database Query
+  // Exclude heavy fields like 'questions' and internal timestamps for a lean response
   const quiz = await Quiz.findById(req.params.id).select(
     "-createdAt -updatedAt -questions",
   );
-  if (!quiz) {
-    return res.status(404).json({ errors: "Quiz not found" });
-  }
-  res.json(quiz);
+
+  // 3. Handle Not Found
+  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+
+  // 4. Return Metadata
+  res.status(200).json(quiz);
 });
 
 /**
- * @desc Create a new quiz
- * @route POST /api/quiz
- * @access Authenticated (Teacher/Admin)
+ * Creates a new quiz and assigns it to specific groups.
+ * This controller performs a security check to ensure the authenticated
+ * user has 'admin' privileges in every group provided in the request body.
+ * @route POST /api/quizzes
+ * @access Private (Requires Group Admin)
+ * @param {import('express').Request<{}, {}, CreateQuizBody>} req
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} Returns 201 on success, 400 for validation errors, or 403 for unauthorized group access.
  */
 export const createQuiz = [
-  quizValidator(),
+  // 1. Validation Middleware
+  quizValidator,
   asyncHandler(async (req, res) => {
+    // Check for schema validation errors (e.g., missing name, invalid status)
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
       return res.status(400).json({ errors: errors.array() });
     }
 
-    // validate all groups first (fail fast)
     let groupIds = req.body.groupIds;
     const userId = req.user.user_id;
 
+    // 2. Permission Validation
+    // Verify that the user is an admin for EVERY group specified.
+    // Logic: The number of groups found where user is 'admin' must match the number of IDs requested.
     const groups = await Group.find({
       _id: { $in: groupIds },
       members: { $elemMatch: { user: userId, role: "admin" } },
     });
-
     if (groups.length !== groupIds.length) {
       return res.status(403).json({
         errors: "One or more groups not found or you lack admin rights",
       });
     }
 
+    // 3. Document Creation
     const quiz = new Quiz({
       name: req.body.name,
       description: req.body.description,
@@ -214,106 +249,154 @@ export const createQuiz = [
     });
     await quiz.save();
 
+    // 4. Response
     return res.status(201).json(quiz);
   }),
 ];
 
 /**
- * @desc Update an existing quiz
- * @route PUT /api/quiz/:id
- * @access Authenticated (Teacher/Admin)
+ * Updates a quiz and its nested structures using an atomic transaction.
+ * Replaces basic metadata and performs a full "delete-and-rebuild"
+ * for questions/options. If any part of the process fails, the database rolls back.
+ * @route PUT /api/quizzes/:id
+ * @access Private (Requires Group Admin)
+ * @param {import('express').Request<{id: string}, {}, UpdateQuizBody>} req
+ * @param {import('express').Response} res
  */
 export const updateQuiz = [
-  quizValidator(),
+  quizValidator,
   asyncHandler(async (req, res) => {
+    // 1. Initial Validation
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
       return res.status(400).json({ errors: errors.array() });
     }
 
-    const { name, description, status, instant_result, questions, groupIds } =
-      req.body;
+    const session = await mongoose.startSession();
 
-    const quiz = await Quiz.findById(req.params.id);
-    if (!quiz) {
-      return res.status(404).json({ errors: "Quiz not found" });
-    }
+    try {
+      // Use mongoose session to prevent partial deletion
+      await session.withTransaction(async () => {
+        const { name, description, instant_result, questions, groupIds } =
+          req.body;
 
-    if (groupIds && Array.isArray(groupIds)) {
-      const userId = req.user.user_id;
-      const groups = await Group.find({
-        _id: { $in: groupIds },
-        members: { $elemMatch: { user: userId, role: "admin" } },
-      });
-
-      if (groups.length !== groupIds.length) {
-        return res.status(403).json({
-          errors: "One or more groups not found or you lack admin rights",
-        });
-      }
-      quiz.groups = groupIds;
-    }
-
-    if (name !== undefined) quiz.name = name;
-    if (description !== undefined) quiz.description = description;
-    if (status !== undefined) quiz.status = status;
-    if (instant_result !== undefined) quiz.instant_result = instant_result;
-
-    if (questions && Array.isArray(questions)) {
-      // Clear out old questions
-      for (const questionId of quiz.questions) {
-        const question = await Question.findById(questionId);
-        if (question) await question.deleteOne();
-      }
-      quiz.questions = [];
-
-      // Create new questions and options
-      for (const q of questions) {
-        const question = new Question({
-          content: q.content,
-        });
-
-        if (q.options && Array.isArray(q.options)) {
-          const createdOptions = await Option.insertMany(q.options);
-          question.options = createdOptions.map((opt) => opt._id);
+        // 2. Fetch and Check Quiz
+        const quiz = await Quiz.findById(req.params.id).session(session);
+        if (!quiz) {
+          throw new Error("Quiz not found");
         }
 
-        await question.save();
-        quiz.questions.push(question._id);
+        // 3. Permission & Group Validation
+        if (groupIds && Array.isArray(groupIds)) {
+          const userId = req.user.user_id;
+
+          const groups = await Group.find({
+            _id: { $in: groupIds },
+            members: { $elemMatch: { user: userId, role: "admin" } },
+          }).session(session);
+
+          if (groups.length !== groupIds.length) {
+            const err = new Error(
+              "One or more groups not found or you lack admin rights",
+            );
+            err.statusCode = 403;
+            throw err;
+          }
+
+          quiz.groups = groupIds;
+        }
+
+        // 4. Update Metadata
+        if (name !== undefined) quiz.name = name;
+        if (description !== undefined) quiz.description = description;
+        if (instant_result !== undefined) quiz.instant_result = instant_result;
+
+        // 5. Atomic Questions/Options Rebuild
+        if (questions && Array.isArray(questions)) {
+          // Delete old questions (cascade will handle options)
+          await Question.deleteMany(
+            { _id: { $in: quiz.questions } },
+            { session },
+          );
+
+          const questionDocs = [];
+
+          for (const q of questions) {
+            let optionIds = [];
+
+            if (q.options?.length) {
+              const createdOptions = await Option.insertMany(q.options, {
+                session,
+              });
+              optionIds = createdOptions.map((opt) => opt._id);
+            }
+
+            questionDocs.push({
+              content: q.content,
+              options: optionIds,
+            });
+          }
+
+          const createdQuestions = await Question.insertMany(questionDocs, {
+            session,
+          });
+
+          quiz.questions = createdQuestions.map((q) => q._id);
+        }
+
+        await quiz.save({ session });
+        res.locals.quiz = quiz;
+      });
+
+      // Successful Transaction
+      // Only runs if transaction commits successfully
+      res.status(200).json(res.locals.quiz);
+    } catch (err) {
+      // 6. Transaction Error Handling
+      if (err.message === "Quiz not found") {
+        return res.status(404).json({ errors: err.message });
       }
+
+      if (err.statusCode) {
+        return res.status(err.statusCode).json({ errors: err.message });
+      }
+
+      throw err;
+    } finally {
+      session.endSession();
     }
-
-    quiz.updated_at = Date.now();
-
-    await quiz.save();
-    res.json(quiz);
   }),
 ];
 
 /**
- * @desc Delete a quiz
- * @route DELETE /api/quiz/:id
- * @access Authenticated (Teacher/Admin)
+ * Deletes a quiz and all associated questions.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
+ * @returns {Promise<void>} Return 204 (No Content), 403 (Forbidden), or 404 (Not Found).
  */
 export const deleteQuiz = asyncHandler(async (req, res) => {
+  // 1. Permission Check
+  // Only users with 'admin' rights in the quiz context are authorized to delete.
+  if (req.quiz.right !== "admin") {
+    return res.status(403).json({ errors: "Admin rights required to delete" });
+  }
+  // 2. Fetch Document
   const quiz = await Quiz.findById(req.params.id);
-  if (!quiz) {
-    return res.status(404).json({ errors: "Quiz not found" });
-  }
+  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
 
-  // Cascading deletion of questions
-  // (Question's deleteOne hook will handle deleting the options)
-  for (const questionId of quiz.questions) {
-    const question = await Question.findById(questionId);
-    if (question) {
-      await question.deleteOne();
-    }
-  }
-
+  // 3. Execution
+  // .deleteOne() on the instance level ensures Mongoose middleware hooks trigger
+  // to clean up associated questions and options automatically.
   await quiz.deleteOne();
+
+  // 4. Success Response
   res.status(204).send();
 });
 
+/**
+ * Retrieves quiz content including answer keys for Group Admins.
+ * @access Admin
+ */
 export const getQuizForEdit = asyncHandler(async (req, res) => {
   if (req.quiz.right !== "admin") {
     return res.status(403).json({ errors: "Admin rights required to edit" });
@@ -324,13 +407,15 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
     populate: { path: "options" },
   });
 
-  if (!quiz) {
-    return res.status(404).json({ errors: "Quiz not found" });
-  }
-
-  res.json(quiz);
+  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  res.status(200).json(quiz);
 });
 
+/**
+ * Transitions a quiz from 'draft' to 'published' after validating content integrity.
+ * Checks for existence of questions and presence of at least one correct option per question.
+ * @access Admin
+ */
 export const publishQuiz = asyncHandler(async (req, res) => {
   if (req.quiz.right !== "admin") {
     return res.status(403).json({ errors: "Admin rights required to publish" });
@@ -341,16 +426,16 @@ export const publishQuiz = asyncHandler(async (req, res) => {
     populate: { path: "options" },
   });
 
-  if (!quiz) {
-    return res.status(404).json({ errors: "Quiz not found" });
-  }
+  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
 
+  // Quiz must contain questions to be published
   if (quiz.questions.length === 0) {
     return res
       .status(400)
       .json({ errors: "Cannot publish a quiz with no questions" });
   }
 
+  // Integrity Check: Every question must be solvable (have at least one correct option)
   for (const q of quiz.questions) {
     if (!q.options || q.options.length === 0) {
       return res
@@ -367,75 +452,5 @@ export const publishQuiz = asyncHandler(async (req, res) => {
 
   quiz.status = "published";
   await quiz.save();
-
-  res.json({ message: "Quiz published successfully", quiz });
+  res.status(200).json({ message: "Quiz published successfully", quiz });
 });
-
-// export const submitQuiz = asyncHandler(async (req, res) => {
-//   const { answers } = req.body;
-//   const userId = req.user.user_id;
-//   const quizId = req.params.id;
-
-//   const quiz = await Quiz.findById(quizId);
-//   if (!quiz || quiz.status !== "published") {
-//     return res
-//       .status(400)
-//       .json({ errors: "Cannot submit to a non-published or missing quiz" });
-//   }
-
-//   let correctCount = 0;
-//   for (let answer of answers) {
-//     const option = await Option.findById(answer.selected_option_id);
-//     if (option && option.is_correct) {
-//       answer.is_correct = true;
-//       correctCount++;
-//     } else {
-//       answer.is_correct = false;
-//     }
-//   }
-
-//   const attempt = new Attempt({
-//     user_id: userId,
-//     quiz_id: quizId,
-//     answers: answers,
-//     status: "submitted",
-//     score: correctCount,
-//     grade_percentage:
-//       answers.length > 0 ? (correctCount / answers.length) * 100 : 0,
-//     completed_at: Date.now(),
-//   });
-
-//   await attempt.save();
-
-//   res.status(201).json({
-//     message: "Quiz submitted successfully",
-//     score: attempt.score,
-//     grade_percentage: attempt.grade_percentage,
-//     attemptId: attempt._id,
-//   });
-// });
-
-// export const getResults = asyncHandler(async (req, res) => {
-//   const userId = req.user.user_id;
-//   const quizId = req.params.id;
-
-//   const attempts = await Attempt.find({
-//     user_id: userId,
-//     quiz_id: quizId,
-//     status: "submitted",
-//   })
-//     .sort({ completed_at: -1 })
-//     .populate("quiz_id", "name")
-//     .populate({
-//       path: "answers.question_id",
-//       model: "Question",
-//       select: "content type",
-//     })
-//     .populate({
-//       path: "answers.selected_option_id",
-//       model: "Option",
-//       select: "content is_correct",
-//     });
-
-//   res.json(attempts);
-// });

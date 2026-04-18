@@ -33,6 +33,18 @@ QuestionSchema.pre(
   },
 );
 
+/**
+ * Pre deleteMany middleware to cascade delete options when a question is removed
+ */
+QuestionSchema.pre("deleteMany", async function () {
+  const filter = this.getFilter();
+  const questions = await this.model.find(filter).select("options");
+  const optionIds = questions.flatMap((q) => q.options);
+  await mongoose.model("Option").deleteMany({
+    _id: { $in: optionIds },
+  });
+});
+
 // Add pagination plugin to the Question schema
 QuestionSchema.plugin(paginate);
 

@@ -40,6 +40,19 @@ const QuizSchema = new Schema(
   { timestamps: true },
 );
 
+/**
+ * Pre deleteOne middleware to cascade delete questions when a quiz is removed
+ */
+QuizSchema.pre(
+  "deleteOne",
+  { document: true, query: false },
+  async function () {
+    await mongoose
+      .model("Question")
+      .deleteMany({ _id: { $in: this.questions } });
+  },
+);
+
 // Add pagination plugin to the Quiz schema
 QuizSchema.plugin(paginate);
 
