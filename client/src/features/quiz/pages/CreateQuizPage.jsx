@@ -58,7 +58,7 @@ export default function CreateQuiz() {
           );
         }
       } catch (errors) {
-        console.error("Failed to fetch groups:", error);
+        ShowErrorNotification(errors);
       } finally {
         setLoading(false);
       }
@@ -83,7 +83,7 @@ export default function CreateQuiz() {
       form.reset();
       navigate(`/quiz/edit-quiz/${quizId}`);
     } catch (errors) {
-      console.error("Failed to create quiz:", error);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

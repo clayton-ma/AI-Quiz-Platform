@@ -62,6 +62,7 @@ export default function ListAttemptPage() {
         setPaginationLinks(links);
       }
     } catch (errors) {
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }
@@ -73,7 +74,7 @@ export default function ListAttemptPage() {
       const newAttempt = await createAttempt(quizId);
       navigate(`/attempt/take/${quizId}/${newAttempt._id}`);
     } catch (errors) {
-      ShowValidationError(errors);
+      ShowErrorNotification(errors);
     } finally {
       setActionLoading(false);
     }

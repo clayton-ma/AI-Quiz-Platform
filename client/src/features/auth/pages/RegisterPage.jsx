@@ -13,7 +13,6 @@ import {
   Stack,
   Select,
 } from "@mantine/core";
-import classes from "./RegisterPage.module.css";
 import { useNavigate } from "react-router-dom";
 import { useForm } from "@mantine/form";
 import {
@@ -23,7 +22,7 @@ import {
 } from "@/utils/validationFunction";
 import { registerUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
-import ShowValidationError from "../../../components/ui/ShowValidationError";
+import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
 import { useAuth } from "../../../app/providers/AuthContext";
 import { useEffect } from "react";
 
@@ -124,7 +123,7 @@ export default function Register() {
     } catch (errors) {
       // Handle error
 
-      ShowValidationError(errors);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }
@@ -132,11 +131,9 @@ export default function Register() {
 
   return (
     <Container size={420} my={40}>
-      <Title ta="center" className={classes.title}>
-        Create an account
-      </Title>
+      <Title ta="center">Create an account</Title>
 
-      <Text className={classes.subtitle} ta="center" mt={5}>
+      <Text ta="center" mt={5}>
         Already have an account?{" "}
         <Anchor onClick={() => navigate("/auth/login")}>Login</Anchor>
       </Text>

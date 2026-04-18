@@ -54,12 +54,7 @@ export default function CreateGroupModal({ opened, onClose }) {
       form.reset();
       navigate(`/group/edit-group/${groupId}`);
     } catch (errors) {
-      ShowNotification({
-        title: "Error",
-        message: error.message || "Failed to create group",
-        type: "error",
-      });
-      console.error("Failed to create group:", error);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

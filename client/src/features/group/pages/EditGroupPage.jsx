@@ -73,12 +73,7 @@ export default function EditGroup() {
         });
       } catch (errors) {
         navigate("/group");
-        ShowNotification({
-          id: "group-fetch-failed",
-          title: "Group Fetch Failed",
-          message: `An error occurred while fetching the group. ${error}`,
-          type: "error",
-        });
+        ShowErrorNotification(errors);
       } finally {
         setLoading(false);
       }
@@ -175,12 +170,7 @@ export default function EditGroup() {
       setMembersToDelete([]);
       setMembersToMerge([]);
     } catch (errors) {
-      ShowNotification({
-        id: "group-update-failed",
-        title: "Group Update Failed",
-        message: `An error occurred while updating the group. ${error}`,
-        type: "error",
-      });
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }
@@ -198,12 +188,8 @@ export default function EditGroup() {
       });
       navigate("/group");
     } catch (errors) {
-      ShowNotification({
-        id: "group-delete-failed",
-        title: "Delete Failed",
-        message: `Could not delete group. ${error}`,
-        type: "error",
-      });
+      ShowErrorNotification(errors);
+
       setLoading(false);
     }
   };

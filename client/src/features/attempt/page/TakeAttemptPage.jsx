@@ -35,11 +35,7 @@ export default function TakeAttemptPage() {
         });
         setAnswers(initialAnswers);
       } catch (errors) {
-        ShowNotification({
-          title: "Error",
-          message: "Failed to load attempt data",
-          type: "error",
-        });
+        ShowErrorNotification(errors);
       } finally {
         setLoading(false);
       }

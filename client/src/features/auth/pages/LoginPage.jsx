@@ -1,28 +1,29 @@
 import {
   Anchor,
   Button,
-  Checkbox,
   Container,
-  Group,
   Paper,
   PasswordInput,
   Text,
   TextInput,
   Title,
 } from "@mantine/core";
-import classes from "./LoginPage.module.css";
 import { useForm } from "@mantine/form";
 import { isValidEmail, isValidPassword } from "@/utils/validationFunction";
 import { useNavigate } from "react-router-dom";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { loginUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import { useAuth } from "../../../app/providers/AuthContext";
-import ShowValidationError from "../../../components/ui/ShowValidationError";
-import { useEffect } from "react";
+import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
 
+/**
+ * Login component provides a form for existing users to authenticate.
+ * It handles validation, API interaction, and redirects authenticated users.
+ */
 export default function Login() {
-  let navigate = useNavigate();
+  const navigate = useNavigate();
+  // Access authentication context to check user status and refresh data
   const { user, refreshUser } = useAuth();
   const [loading, setLoading] = useState(false);
 
@@ -33,10 +34,15 @@ export default function Login() {
       password: "",
     },
     validate: {
+      // Basic email format validation
       email: (value) => (isValidEmail(value) ? null : "Invalid email address"),
+      // Ensure password is not empty before sending to API
+      password: (value) => (value ? null : "Password is required"),
     },
   });
 
+  // Redirect user if they are already logged in
+  // This handles both initial mount and successful login state changes
   useEffect(() => {
     if (user !== null) {
       ShowNotification({
@@ -50,36 +56,34 @@ export default function Login() {
     }
   }, [user, navigate]);
 
+  /**
+   * Handles the login form submission.
+   * @param {Object} values - The form values (email, password).
+   */
   const handleLogin = async (values) => {
     setLoading(true);
-    if (form.validate()) {
-      try {
-        await loginUser(values);
-        ShowNotification({
-          id: "login-success",
-          title: "Welcome back",
-          message: "You have successfully logged in.",
-          type: "success",
-        });
-        refreshUser();
-        navigate("/quiz");
-      } catch (errors) {
-        ShowValidationError(errors);
-      } finally {
-        setLoading(false);
-      }
-    } else {
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+    try {
+      // Attempt to authenticate with the backend
+      await loginUser(values);
+
+      // Update the global AuthContext with the new user data
+      await refreshUser();
+    } catch (errors) {
+      // Display backend or network errors to the user
+      ShowErrorNotification(errors);
+    } finally {
       setLoading(false);
     }
   };
 
   return (
     <Container size={420} my={40}>
-      <Title ta="center" className={classes.title}>
-        Welcome back!
-      </Title>
-
-      <Text className={classes.subtitle}>
+      <Title ta="center">Welcome back!</Title>
+      <Text>
         Do not have an account yet?{" "}
         <Anchor onClick={() => navigate("/auth/register")}>
           Create account
@@ -90,11 +94,13 @@ export default function Login() {
         <TextInput
           label="Email"
           placeholder="clayton@te.dev"
+          required
           {...form.getInputProps("email")}
         />
         <PasswordInput
           label="Password"
           placeholder="Your password"
+          required
           {...form.getInputProps("password")}
         />
 
@@ -102,7 +108,7 @@ export default function Login() {
           fullWidth
           mt="xl"
           radius="md"
-          onClick={form.onSubmit((value) => handleLogin(value))}
+          onClick={form.onSubmit(handleLogin)}
           loading={loading}
           disabled={loading}
         >

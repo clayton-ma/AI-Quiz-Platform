@@ -75,12 +75,7 @@ export default function ProfileForm() {
 
       navigate("/quiz");
     } catch (errors) {
-      ShowNotification({
-        id: "update-error",
-        title: "Update Failed",
-        message: errors.message || "An error occurred during update",
-        type: "error",
-      });
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

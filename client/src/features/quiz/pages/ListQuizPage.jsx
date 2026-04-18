@@ -50,7 +50,7 @@ export default function QuizList() {
         setPaginationLinks(links);
       }
     } catch (errors) {
-      console.error("Failed to fetch quizzes:", errors);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

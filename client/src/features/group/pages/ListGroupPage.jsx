@@ -46,7 +46,7 @@ export default function ListGroup() {
         setPaginationLinks(links);
       }
     } catch (errors) {
-      console.error("Error fetching groups:", error);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

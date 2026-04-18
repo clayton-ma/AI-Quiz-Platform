@@ -42,11 +42,7 @@ export default function ViewAttemptPage() {
         }
         setQuiz(quizData);
       } catch (errors) {
-        ShowNotification({
-          title: "Error",
-          message: "Failed to load attempt results",
-          type: "error",
-        });
+        ShowErrorNotification(errors);
       } finally {
         setLoading(false);
       }

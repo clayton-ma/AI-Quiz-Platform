@@ -10,7 +10,7 @@ import EditQuizMetadata from "../components/EditQuizMetadata";
 import EditQuizQuestions from "../components/EditQuizQuestions";
 import GenerateQuestionModal from "../components/GenerateQuestionModal";
 import ConfirmDialog from "../../../components/ui/ConfirmDialog";
-import ShowValidationError from "../../../components/ui/ShowValidationError";
+import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
 
 export default function EditQuiz() {
   const { quizId } = useParams();
@@ -51,11 +51,7 @@ export default function EditQuiz() {
         });
         setQuestions(data.questions || []);
       } catch (errors) {
-        ShowNotification({
-          title: "Error",
-          message: "Failed to fetch quiz data",
-          type: "error",
-        });
+        ShowErrorNotification(errors);
       } finally {
         setLoading(false);
       }
@@ -81,7 +77,7 @@ export default function EditQuiz() {
         type: "success",
       });
     } catch (errors) {
-      ShowValidationError(errors);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }
@@ -128,11 +124,7 @@ export default function EditQuiz() {
           .join("\n");
       }
 
-      ShowNotification({
-        title: "Update Failed",
-        message: errorMessage,
-        type: "error",
-      });
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

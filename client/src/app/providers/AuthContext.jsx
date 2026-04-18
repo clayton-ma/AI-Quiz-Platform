@@ -44,7 +44,7 @@ export const AuthProvider = ({ children }) => {
         if (freshUser) setUser(freshUser);
       }
     } catch (errors) {
-      console.error(errors);
+      ShowErrorNotification(errors);
     } finally {
       setLoading(false);
     }

@@ -52,7 +52,7 @@ export const loginUser = async (loginInfo) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Login failed");
+    throw new Error(errors.message || "Login failed", { cause: errors.errors });
   }
 
   // Store the token in localStorage
