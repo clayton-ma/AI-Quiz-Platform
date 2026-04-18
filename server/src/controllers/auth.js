@@ -56,7 +56,9 @@ export const register = [
     // Check validation results from newuserValidator
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     // Verify uniqueness of the email address
@@ -64,7 +66,7 @@ export const register = [
 
     // If account exists and is already active/inactive (not pending), block registration
     if (existingUser && existingUser.status !== "pending") {
-      return res.status(400).json({ errors: "Email is already taken" });
+      return res.status(400).json({ message: "Email is already taken" });
     }
 
     // If account is "pending", update details and activate it
@@ -108,7 +110,9 @@ export const login = [
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const { email, password } = req.body;
@@ -118,12 +122,12 @@ export const login = [
 
     // Check if user exists and password is valid
     if (!user || !(await user.comparePassword(password))) {
-      return res.status(401).json({ errors: "Invalid credentials" });
+      return res.status(401).json({ message: "Invalid credentials" });
     }
 
     // Ensure the account has been activated
     if (user.status !== "active") {
-      return res.status(401).json({ errors: "User is not active" });
+      return res.status(401).json({ message: "User is not active" });
     }
 
     // Generate JWT payload with identification and authorization (role)

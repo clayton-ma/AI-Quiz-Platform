@@ -19,7 +19,7 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
 
   // Verify quiz existence
   const quiz = await Quiz.findById(id);
-  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
   let right = "forbidden";
 
@@ -45,7 +45,7 @@ const authoriseQuizAccess = asyncHandler(async (req, res, next) => {
 
   // Rejects the request with a 403 Forbidden status if the user does not possess 'admin' or 'member' privileges in any of the groups associated with this quiz.
   if (right === "forbidden")
-    return res.status(403).json({ errors: "Forbidden" });
+    return res.status(403).json({ message: "Forbidden" });
 
   // Attach authorization results to the request object for downstream controllers.
   req.quiz = { id, right };

@@ -32,12 +32,12 @@ export const getUser = asyncHandler(async (req, res) => {
 
   // Reject request with 404 status code if the account is not found
   if (!user) {
-    return res.status(404).json({ errors: "User not found" });
+    return res.status(404).json({ message: "User not found" });
   }
 
   // Reject request with 403 status code if the account is not active
   if (user.status !== "active") {
-    return res.status(403).json({ errors: "Forbidden" });
+    return res.status(403).json({ message: "Forbidden" });
   }
 
   // Return the email, firstname and lastname of user
@@ -58,13 +58,15 @@ export const updateUser = [
     // Check for validation errors from userValidator
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     // Verify the user exists in the database using the ID from the JWT middleware
     const user = await User.findById(req.user.user_id);
     if (user == null) {
-      return res.status(404).json({ errors: "User not found" });
+      return res.status(404).json({ message: "User not found" });
     }
 
     // Update user details and return the modified document

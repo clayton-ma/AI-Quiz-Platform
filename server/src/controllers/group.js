@@ -59,7 +59,9 @@ export const listGroups = [
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const search = req.query.search || "";
@@ -134,7 +136,7 @@ export const getGroup = asyncHandler(async (req, res) => {
 
   const group = await Group.findById(id).populate("members.user", userFields);
 
-  if (!group) return res.status(404).json({ errors: "Group not found" });
+  if (!group) return res.status(404).json({ message: "Group not found" });
 
   // 2. Apply Privacy Filter for standard Members
   // Members are restricted from seeing the full roster; they only see the admins.
@@ -160,7 +162,9 @@ export const createGroup = [
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const { name, members } = req.body;
@@ -222,18 +226,20 @@ export const updateGroup = [
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     // Reject with 403 status code for not having group admin right
     const { id, right } = req.group;
     if (right !== "admin") {
-      return res.status(403).json({ errors: "Admin rights required" });
+      return res.status(403).json({ message: "Admin rights required" });
     }
 
     // Reject with 404 status code for group not dound.
     const group = await Group.findById(id);
-    if (!group) return res.status(404).json({ errors: "Group not found" });
+    if (!group) return res.status(404).json({ message: "Group not found" });
 
     const { name, membersToMerge, membersToDelete } = req.body;
     group.name = name;
@@ -287,14 +293,14 @@ export const deleteGroup = asyncHandler(async (req, res) => {
   // 1. Authorization Check
   // Editing is restricted to users with explicit 'admin' privileges.
   if (req.group.right !== "admin") {
-    return res.status(403).json({ errors: "admin rights required" });
+    return res.status(403).json({ message: "admin rights required" });
   }
 
   // 2. Fetch Full Document Tree
   const group = await Group.findByIdAndDelete(req.params.id);
 
   // 3. Handle Not Found
-  if (!group) return res.status(404).json({ errors: "Group not found" });
+  if (!group) return res.status(404).json({ message: "Group not found" });
 
   // 4. Return Full Data
   res.status(200).json({ message: "Group deleted successfully" });

@@ -15,7 +15,7 @@ const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
 
   // 1. Verify that the group exists in the database
   const group = await Group.findById(id);
-  if (!group) return res.status(404).json({ errors: "Group not found" });
+  if (!group) return res.status(404).json({ message: "Group not found" });
 
   let right = "forbidden";
 
@@ -26,7 +26,7 @@ const authoriseGroupAccess = asyncHandler(async (req, res, next) => {
 
   // 3. Rejects the request with a 403 Forbidden status if user is not a member of the group
   if (!member) {
-    return res.status(403).json({ errors: "Forbidden" });
+    return res.status(403).json({ message: "Forbidden" });
   }
 
   // 4. Extract assigned role ('admin' or 'member')

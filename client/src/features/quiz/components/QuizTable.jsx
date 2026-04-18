@@ -12,9 +12,8 @@ export default function QuizTable({ filteredQuizzes }) {
     <Table verticalSpacing="sm" highlightOnHover>
       <Table.Thead>
         <Table.Tr>
-          {/* Table Headers: Define the structure of the quiz list */}
+          {/* Define the structure of the quiz list */}
           <Table.Th>Quiz Name</Table.Th>
-          {/* <Table.Th>Your Score</Table.Th> */}
           <Table.Th>Status</Table.Th>
           <Table.Th>Group</Table.Th>
           <Table.Th>Last Updated</Table.Th>
@@ -27,7 +26,7 @@ export default function QuizTable({ filteredQuizzes }) {
           filteredQuizzes.map((quiz) => <QuizRow key={quiz._id} {...quiz} />)
         ) : (
           <Table.Tr style={{ textAlign: "center" }}>
-            {/* colSpan matches the number of Th elements above */}
+            {/* colSpan matches the number of the elements above */}
             <Table.Td colSpan={5}>
               <Text ta="center" c="dimmed" py="xl">
                 No quizzes found matching your criteria.

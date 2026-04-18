@@ -21,7 +21,7 @@ const authenticateWithJwt = (req, res, next) => {
 
   // Rejects the request with a 401 Unauthorized status if no token or incorrect format of token attached in the header
   if (!token) {
-    return res.status(401).json({ errors: "Unauthorized" });
+    return res.status(401).json({ message: "Unauthorized" });
   }
 
   // Check that the token is valid
@@ -41,7 +41,7 @@ const authenticateWithJwt = (req, res, next) => {
 
     next();
   } catch (err) {
-    return res.status(401).json({ errors: "Invalid token" });
+    return res.status(401).json({ message: "Invalid token" });
   }
 };
 

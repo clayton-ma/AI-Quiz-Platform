@@ -61,7 +61,9 @@ export const listQuizzes = [
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const userId = req.user.user_id;
@@ -155,7 +157,7 @@ export const getQuiz = asyncHandler(async (req, res) => {
   // 1. Authorization Check
   // Only users with 'member' or 'admin' rights can access the quiz content
   if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
-    return res.status(403).json({ errors: "Member rights required" });
+    return res.status(403).json({ message: "Member rights required" });
   }
 
   // 2. Database Query - answer and timestamps are excluded
@@ -171,7 +173,7 @@ export const getQuiz = asyncHandler(async (req, res) => {
     });
 
   // 3. Handle Not Found
-  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
   // 4. Return Data
   res.status(200).json({ message: "Quiz found", data: quiz });
@@ -187,7 +189,7 @@ export const getQuizMetadata = asyncHandler(async (req, res) => {
   // 1. Authorization Check
   // Ensure the user has at least member-level access via the quiz middleware context
   if (req.quiz.right !== "member" && req.quiz.right !== "admin") {
-    return res.status(403).json({ errors: "Member rights required" });
+    return res.status(403).json({ message: "Member rights required" });
   }
 
   // 2. Database Query
@@ -197,7 +199,7 @@ export const getQuizMetadata = asyncHandler(async (req, res) => {
   );
 
   // 3. Handle Not Found
-  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
   // 4. Return Metadata
   res.status(200).json({ message: "Quiz found", data: quiz });
@@ -220,7 +222,9 @@ export const createQuiz = [
     // Check for schema validation errors (e.g., missing name, invalid status)
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     let groupIds = req.body.groupIds;
@@ -271,7 +275,9 @@ export const updateQuiz = [
     // 1. Initial Validation
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const { name, description, instant_result, questions, groupIds } = req.body;
@@ -279,10 +285,12 @@ export const updateQuiz = [
     // 2. Fetch and Check Quiz
     const quiz = await Quiz.findById(req.params.id);
     if (!quiz) {
-      return res.status(404).json({ errors: "Quiz not found" });
+      return res.status(404).json({ message: "Quiz not found" });
     }
     if (quiz.status == "published") {
-      return res.status(403).json({ errors: "Cannot update a published quiz" });
+      return res
+        .status(403)
+        .json({ message: "Cannot update a published quiz" });
     }
 
     // 3. Permission & Group Validation
@@ -298,7 +306,7 @@ export const updateQuiz = [
         const err = new Error(
           "One or more groups not found or you lack admin rights",
         );
-        return res.status(403).json({ errors: err.message });
+        return res.status(403).json({ message: err.message });
       }
 
       quiz.groups = groupIds;
@@ -352,11 +360,11 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
   // 1. Permission Check
   // Only users with 'admin' rights in the quiz context are authorized to delete.
   if (req.quiz.right !== "admin") {
-    return res.status(403).json({ errors: "Admin rights required to delete" });
+    return res.status(403).json({ message: "Admin rights required to delete" });
   }
   // 2. Fetch Document
   const quiz = await Quiz.findById(req.params.id);
-  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
   // 3. Execution
   // .deleteOne() on the instance level ensures Mongoose middleware hooks trigger
@@ -379,7 +387,7 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
   // 1. Authorization Check
   // Editing is restricted to users with explicit 'admin' privileges.
   if (req.quiz.right !== "admin") {
-    return res.status(403).json({ errors: "Admin rights required to edit" });
+    return res.status(403).json({ message: "Admin rights required to edit" });
   }
   // 2. Fetch Full Document Tree
   // Deep populate both questions and options.
@@ -390,7 +398,7 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
   });
 
   // 3. Handle Not Found
-  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
   // 4. Return Full Data
   res.status(200).json({ message: "Quiz found", data: quiz });
@@ -403,7 +411,9 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
  */
 export const publishQuiz = asyncHandler(async (req, res) => {
   if (req.quiz.right !== "admin") {
-    return res.status(403).json({ errors: "Admin rights required to publish" });
+    return res
+      .status(403)
+      .json({ message: "Admin rights required to publish" });
   }
 
   const quiz = await Quiz.findById(req.params.id).populate({
@@ -411,13 +421,13 @@ export const publishQuiz = asyncHandler(async (req, res) => {
     populate: { path: "options" },
   });
 
-  if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+  if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
   // Quiz must contain questions to be published
   if (quiz.questions.length === 0) {
     return res
       .status(400)
-      .json({ errors: "Cannot publish a quiz with no questions" });
+      .json({ message: "Cannot publish a quiz with no questions" });
   }
 
   // Integrity Check: Every question must be solvable (have at least one correct option)
@@ -425,7 +435,7 @@ export const publishQuiz = asyncHandler(async (req, res) => {
     if (!q.options || q.options.length === 0) {
       return res
         .status(400)
-        .json({ errors: "All questions must have options" });
+        .json({ message: "All questions must have options" });
     }
     const hasCorrect = q.options.some((o) => o.is_correct);
     if (!hasCorrect) {
@@ -442,7 +452,7 @@ export const publishQuiz = asyncHandler(async (req, res) => {
 
 export const releaseQuizResults = asyncHandler(async (req, res) => {
   if (req.quiz.right !== "admin") {
-    return res.status(403).json({ errors: "Admin rights required" });
+    return res.status(403).json({ message: "Admin rights required" });
   }
   const quiz = await Quiz.findById(req.quiz.id);
   quiz.instant_result = true;

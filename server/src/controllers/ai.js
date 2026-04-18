@@ -42,7 +42,9 @@ export const generateQuestions = [
     // 1. Process validation results
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     // 2. Interface with the AI service logic

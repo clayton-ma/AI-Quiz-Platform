@@ -37,7 +37,9 @@ export const listAttempts = [
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const quizId = req.quiz.id;
@@ -45,12 +47,12 @@ export const listAttempts = [
 
     // Ensure the quiz exists and is live before showing attempts
     if (!quiz) {
-      return res.status(404).json({ errors: "Quiz not found" });
+      return res.status(404).json({ message: "Quiz not found" });
     }
     if (quiz.status !== "published") {
       return res
         .status(400)
-        .json({ errors: "Cannot view attempts for an unpublished quiz" });
+        .json({ message: "Cannot view attempts for an unpublished quiz" });
     }
 
     const isShowInstantResult = quiz.instant_result;
@@ -94,12 +96,12 @@ export const createAttempt = asyncHandler(async (req, res) => {
 
   // 1. Fetch Quiz and Validate Status
   if (!quiz) {
-    return res.status(404).json({ errors: "Quiz not found" });
+    return res.status(404).json({ message: "Quiz not found" });
   }
   if (quiz.status !== "published") {
     return res
       .status(400)
-      .json({ errors: "Cannot start an attempt for an unpublished quiz" });
+      .json({ message: "Cannot start an attempt for an unpublished quiz" });
   }
 
   const userId = req.user.user_id;
@@ -131,7 +133,7 @@ export const getAttempt = asyncHandler(async (req, res) => {
   const attempt = await Attempt.findById(attemptId);
 
   if (!attempt) {
-    return res.status(404).json({ errors: "Attempt not found" });
+    return res.status(404).json({ message: "Attempt not found" });
   }
 
   const quiz = await Quiz.findById(attempt.quiz_id);
@@ -161,7 +163,9 @@ export const updateAttempt = [
     // 1. Validation Check
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
-      return res.status(400).json({ errors: errors.array() });
+      return res
+        .status(400)
+        .json({ message: "Validation error", errors: errors.array() });
     }
 
     const { action, answers } = req.body;
@@ -169,7 +173,7 @@ export const updateAttempt = [
     const attempt = await Attempt.findById(attemptId);
 
     if (!attempt) {
-      return res.status(404).json({ errors: "Attempt not found" });
+      return res.status(404).json({ message: "Attempt not found" });
     }
 
     // 2. State Guard
@@ -177,11 +181,11 @@ export const updateAttempt = [
     if (attempt.status === "submitted") {
       return res
         .status(400)
-        .json({ errors: "Cannot update a submitted attempt" });
+        .json({ message: "Cannot update a submitted attempt" });
     }
 
     const quiz = await Quiz.findById(attempt.quiz_id).populate("questions");
-    if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
+    if (!quiz) return res.status(404).json({ message: "Quiz not found" });
 
     // Validate that all provided questions belong to the quiz
     for (const answer of answers) {
@@ -189,7 +193,7 @@ export const updateAttempt = [
         !quiz.questions.some((q) => q._id.toString() === answer.question_id)
       ) {
         return res.status(400).json({
-          errors: `Question ${answer.question_id} does not belong to this quiz`,
+          message: `Question ${answer.question_id} does not belong to this quiz`,
         });
       }
     }
@@ -225,7 +229,7 @@ export const updateAttempt = [
           )
         ) {
           return res.status(400).json({
-            errors: "Option does not belong to the specified question",
+            message: "Option does not belong to the specified question",
           });
         }
 
@@ -269,7 +273,7 @@ export const deleteAttempt = asyncHandler(async (req, res) => {
   const attempt = await Attempt.findById(attemptId);
 
   if (!attempt) {
-    return res.status(404).json({ errors: "Attempt not found" });
+    return res.status(404).json({ message: "Attempt not found" });
   }
 
   await attempt.deleteOne();

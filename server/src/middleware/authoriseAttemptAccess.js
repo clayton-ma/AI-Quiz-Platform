@@ -17,12 +17,12 @@ const authoriseAttemptAccess = asyncHandler(async (req, res, next) => {
 
   // 1. Retrieve the attempt and verify existence
   const attempt = await Attempt.findById(attemptId);
-  if (!attempt) return res.status(404).json({ errors: "Attempt not found" });
+  if (!attempt) return res.status(404).json({ message: "Attempt not found" });
 
   // 2. Validate ownership: Only the user who created the attempt can access it
   const userId = req.user.user_id;
   if (attempt.user_id.toString() !== userId) {
-    return res.status(403).json({ errors: "Forbidden" });
+    return res.status(403).json({ message: "Forbidden" });
   }
 
   req.attempt = { id: attemptId };

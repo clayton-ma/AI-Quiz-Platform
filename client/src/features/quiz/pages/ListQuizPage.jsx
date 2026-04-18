@@ -1,37 +1,32 @@
 import { useEffect, useState } from "react";
 import {
   Container,
-  Table,
   Title,
   TextInput,
   Select,
   Group,
-  Badge,
-  ActionIcon,
   Paper,
-  Text,
   Stack,
   ScrollArea,
   Button,
-  useMantineTheme,
 } from "@mantine/core";
 import Pagination from "../../../components/ui/Pagination";
-import { Search, Filter, Plus, ArrowsSort } from "tabler-icons-react";
+import { Search, Plus, ArrowsSort } from "tabler-icons-react";
 import QuizTable from "../components/QuizTable";
-import { fetchQuizzes, createQuiz } from "../api";
+import { fetchQuizzes } from "../api";
 import LoadingState from "../../../components/ui/LoadingState";
-import { fetchGroups } from "../../group/api";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
 import { useNavigate } from "react-router-dom";
 
+/**
+ * QuizList component displays a paginated, searchable, and sortable list of quizzes.
+ * It allows users to navigate to quiz attempts or the quiz creation page.
+ */
 export default function QuizList() {
   const [quizzes, setQuizzes] = useState([]);
-  // const [modalOpened, setModalOpened] = useState(false);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
-  const [filterGroup, setFilterGroup] = useState("All");
-  const [sortBy, setSortBy] = useState("newest");
-
+  const [sortBy, setSortBy] = useState("-updatedAt");
   const [page, setPage] = useState(1);
   const [paginationLinks, setPaginationLinks] = useState({});
 
@@ -55,21 +50,23 @@ export default function QuizList() {
         setPaginationLinks(links);
       }
     } catch (errors) {
+      console.error("Failed to fetch quizzes:", errors);
     } finally {
       setLoading(false);
     }
   };
 
+  // Re-fetch data when filters or pagination change
+  useEffect(() => {
+    initQuizzes();
+  }, [page, search, sortBy]);
+
   const handleCreateQuiz = () => {
     navigate("/quiz/create-quiz");
   };
 
-  useEffect(() => {
-    initQuizzes();
-  }, [page, search, filterGroup, sortBy]);
-
   return (
-    <Container size="lg" py="xl">
+    <Container size="lg" py="md">
       <Stack spacing="md">
         <Group justify="space-between">
           <Title order={2}>Available Quizzes</Title>
@@ -78,14 +75,18 @@ export default function QuizList() {
           </Button>
         </Group>
 
+        {/* Filters Section */}
         <Paper withBorder p="md" radius="md">
           <Group wrap="nowrap">
             <TextInput
-              placeholder="Search by name..."
+              placeholder="Search by quiz name or group name..."
               leftSection={<Search size={16} />}
               value={search}
               onChange={(e) => setSearch(e.currentTarget.value)}
-              style={{ flex: 1 }}
+              flex={1}
+              onChangeCapture={() => {
+                setPage(1); // Reset to first page on search
+              }}
             />
             <Select
               placeholder="Sort by"
@@ -105,6 +106,7 @@ export default function QuizList() {
           </Group>
         </Paper>
 
+        {/* Data Table Section */}
         <Paper withBorder radius="md">
           <ScrollArea>
             {loading ? (
@@ -115,6 +117,7 @@ export default function QuizList() {
           </ScrollArea>
         </Paper>
 
+        {/* Pagination Section */}
         <Group justify="center" mt="md">
           <Pagination
             paginationLinks={paginationLinks}
