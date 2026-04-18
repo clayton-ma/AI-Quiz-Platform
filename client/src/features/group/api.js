@@ -1,4 +1,4 @@
-import { getAuthHeader, API_BASE_URL } from "../../services/authHeader";
+import { API_BASE_URL, getAuthHeader } from "../../services/authHeader";
 
 /**
  * Fetches all groups available to the current user.
@@ -6,6 +6,7 @@ import { getAuthHeader, API_BASE_URL } from "../../services/authHeader";
  * @returns {Promise<Array>} A promise that resolves to the list of groups.
  */
 export const fetchGroups = async (params = {}) => {
+  // Build query string
   const query = new URLSearchParams();
   if (params.page) query.append("page", params.page);
   if (params.limit) query.append("limit", params.limit);
@@ -13,13 +14,18 @@ export const fetchGroups = async (params = {}) => {
   if (params.role) query.append("role", params.role);
   if (params.sort) query.append("sort", params.sort);
 
+  // Call api
   const response = await fetch(`${API_BASE_URL}/group?${query.toString()}`, {
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch groups");
+    throw new Error(errors.message || "Failed to fetch groups");
   }
+
+  // Return the data
   const { data } = await response.json();
   const linkHeader = response.headers.get("Link") || "";
   return { data, linkHeader };
@@ -32,13 +38,18 @@ export const fetchGroups = async (params = {}) => {
  * @returns {Promise<Object>} The group data.
  */
 export const fetchGroupById = async (groupId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/group/${groupId}`, {
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch group");
+    throw new Error(errors.message || "Failed to fetch group");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
@@ -50,6 +61,7 @@ export const fetchGroupById = async (groupId) => {
  * @returns {Promise<Object>} The created group object.
  */
 export const createGroup = async (groupData) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/group`, {
     method: "POST",
     headers: {
@@ -58,10 +70,14 @@ export const createGroup = async (groupData) => {
     },
     body: JSON.stringify(groupData),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to create group");
+    throw new Error(errors.message || "Failed to create group");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
@@ -74,6 +90,7 @@ export const createGroup = async (groupData) => {
  * @returns {Promise<Object>} The updated group object.
  */
 export const updateGroup = async (groupId, groupData) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/group/${groupId}`, {
     method: "PUT",
     headers: {
@@ -82,11 +99,14 @@ export const updateGroup = async (groupId, groupData) => {
     },
     body: JSON.stringify(groupData),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to update group");
+    throw new Error(errors.message || "Failed to update group");
   }
 
+  // Return the data
   const { data } = await response.json();
   return data;
 };
@@ -97,12 +117,15 @@ export const updateGroup = async (groupId, groupData) => {
  * @param {string|number} groupId - The ID of the group to delete.
  */
 export const deleteGroup = async (groupId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/group/${groupId}`, {
     method: "DELETE",
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to delete group");
+    throw new Error(errors.message || "Failed to delete group");
   }
 };

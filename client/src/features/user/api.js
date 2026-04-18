@@ -6,15 +6,18 @@ import { API_BASE_URL, getAuthHeader } from "../../services/authHeader";
  * @throws {Error} If the request fails.
  */
 export const fetchUser = async () => {
+  // Call api - GET /api/user
   const response = await fetch(`${API_BASE_URL}/user`, {
     headers: getAuthHeader(),
   });
 
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch user");
+    throw new Error(errors.message || "Failed to fetch user");
   }
 
+  // Return the data
   const { data } = await response.json();
   return data;
 };
@@ -26,6 +29,7 @@ export const fetchUser = async () => {
  * @throws {Error} If the update fails.
  */
 export const updateUser = async (userData) => {
+  // Call api - PUT /api/user
   const response = await fetch(`${API_BASE_URL}/user`, {
     method: "PUT",
     headers: {
@@ -35,11 +39,13 @@ export const updateUser = async (userData) => {
     body: JSON.stringify(userData),
   });
 
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to update user");
+    throw new Error(errors.message || "Failed to update user");
   }
 
+  // Return the data
   const { data } = await response.json();
   return data;
 };
@@ -50,13 +56,15 @@ export const updateUser = async (userData) => {
  * @throws {Error} If the deletion fails.
  */
 export const deleteUser = async () => {
+  // Call api - DELETE /api/user
   const response = await fetch(`${API_BASE_URL}/user`, {
     method: "DELETE",
     headers: getAuthHeader(),
   });
 
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to delete user");
+    throw new Error(errors.message || "Failed to delete user");
   }
 };

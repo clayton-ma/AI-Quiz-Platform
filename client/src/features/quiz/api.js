@@ -1,65 +1,117 @@
+/**
+ * @file quiz/api.js
+ * @description Service layer for quiz-related API interactions, including CRUD operations, AI generation, and publishing.
+ */
 import { API_BASE_URL, getAuthHeader } from "../../services/authHeader";
 
+/**
+ * Fetches a paginated list of quizzes based on user visibility and filters.
+ * @async
+ * @param {Object} params - Query parameters (page, limit, search, sort).
+ * @returns {Promise<Object>} Object containing quiz data and pagination Link header.
+ */
 export const fetchQuizzes = async (params = {}) => {
+  // Build query string
   const query = new URLSearchParams();
   if (params.page) query.append("page", params.page);
   if (params.limit) query.append("limit", params.limit);
   if (params.search) query.append("search", params.search);
   if (params.sort) query.append("sort", params.sort);
 
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz?${query.toString()}`, {
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch quizzes");
+    throw new Error(errors.message || "Failed to fetch quizzes");
   }
+
+  // Return the data
   const { data } = await response.json();
   const linkHeader = response.headers.get("Link") || "";
   return { data, linkHeader };
 };
 
+/**
+ * Fetches full quiz details (questions and options) by ID.
+ * @async
+ * @param {string} quizId - The unique identifier of the quiz.
+ * @returns {Promise<Object>} The quiz data.
+ */
 export const fetchQuizById = async (quizId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/${quizId}`, {
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch quiz");
+    throw new Error(errors.message || "Failed to fetch quiz");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
 
+/**
+ * Fetches lean quiz metadata (excluding questions) by ID.
+ * @async
+ * @param {string} quizId - The unique identifier of the quiz.
+ * @returns {Promise<Object>} The quiz metadata.
+ */
 export const fetchQuizMetadata = async (quizId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/metadata/${quizId}`, {
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch quiz");
+    throw new Error(errors.message || "Failed to fetch quiz");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
 
+/**
+ * Fetches full quiz details including sensitive fields (is_correct) for editing.
+ * @async
+ * @param {string} quizId - The unique identifier of the quiz.
+ * @returns {Promise<Object>} The full quiz data for admin use.
+ */
 export const fetchQuizByIdForEdit = async (quizId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/${quizId}/edit`, {
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to fetch quiz");
+    throw new Error(errors.message || "Failed to fetch quiz");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
 
+/**
+ * Creates a new quiz.
+ * @async
+ * @param {Object} quizData - The quiz configuration (name, groupIds, etc.).
+ * @returns {Promise<Object>} The created quiz object.
+ */
 export const createQuiz = async (quizData) => {
-  if (!quizData.name || !quizData.groupIds) {
-    throw new Error("Quiz name and Group ID are required");
-  }
-
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz`, {
     method: "POST",
     headers: {
@@ -69,15 +121,26 @@ export const createQuiz = async (quizData) => {
     body: JSON.stringify(quizData),
   });
 
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.error || "Failed to create quiz");
+    throw new Error(errors.message || "Failed to create quiz");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
 
+/**
+ * Updates an existing quiz's metadata or question structure.
+ * @async
+ * @param {string} quizId - The ID of the quiz to update.
+ * @param {Object} quizData - The updated data fields.
+ * @returns {Promise<Object>} The updated quiz object.
+ */
 export const updateQuiz = async (quizId, quizData) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/${quizId}`, {
     method: "PUT",
     headers: {
@@ -87,26 +150,44 @@ export const updateQuiz = async (quizId, quizData) => {
     body: JSON.stringify(quizData),
   });
 
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw errors.errors || "Failed to update quiz";
+    throw new Error(errors.message || "Failed to update quiz");
   }
+  // Return the data
   const { data } = await response.json();
   return data;
 };
 
+/**
+ * Deletes a quiz and its associated questions/options.
+ * @async
+ * @param {string} quizId - The ID of the quiz to delete.
+ */
 export const deleteQuiz = async (quizId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/${quizId}`, {
     method: "DELETE",
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to delete quiz");
+    throw new Error(errors.message || "Failed to delete quiz");
   }
 };
 
+/**
+ * Generates quiz questions using AI based on a specific topic.
+ * @async
+ * @param {string} topic - The subject for the quiz.
+ * @param {number} numQuestions - Number of questions to generate.
+ * @returns {Promise<Array>} Array of generated question objects.
+ */
 export const generateQuestions = async (topic, numQuestions) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/ai`, {
     method: "POST",
     headers: {
@@ -115,23 +196,34 @@ export const generateQuestions = async (topic, numQuestions) => {
     },
     body: JSON.stringify({ topic, question_count: numQuestions }),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.error || "Failed to generate questions");
+    throw new Error(errors.message || "Failed to generate questions");
   }
+
+  // Return the data
   const { data } = await response.json();
   return data;
 };
 
+/**
+ * Transitions a quiz from 'draft' to 'published' status.
+ * @async
+ * @param {string} quizId - The ID of the quiz to publish.
+ * @returns {Promise<string>} Success message.
+ */
 export const publishQuiz = async (quizId) => {
+  // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/${quizId}/publish`, {
     method: "POST",
     headers: getAuthHeader(),
   });
+
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to publish quiz");
+    throw new Error(errors.message || "Failed to publish quiz");
   }
-  const { message } = await response.json();
-  return message;
 };

@@ -32,7 +32,6 @@ import { useDisclosure } from "@mantine/hooks";
 import classes from "./NavBar.module.css";
 
 import { Link, useNavigate } from "react-router-dom";
-import { logoutUser } from "../../features/auth/api";
 import { useAuth } from "../../app/providers/AuthContext";
 
 /**
@@ -87,7 +86,6 @@ export default function NavBar() {
    * Clears authentication tokens from local storage and resets global auth state.
    */
   const handleLogout = () => {
-    logoutUser();
     clearUser();
     navigate("/");
   };

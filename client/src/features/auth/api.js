@@ -1,5 +1,5 @@
 /**
- * @file auth.js
+ * @file auth/api.js
  * @description Service layer for handling user authentication including registration, login, and logout.
  */
 import { API_BASE_URL } from "../../services/authHeader";
@@ -15,7 +15,7 @@ import { API_BASE_URL } from "../../services/authHeader";
  * @throws {Error} If the registration request fails or server returns an error.
  */
 export const registerUser = async (userInfo) => {
-  // Send POST request to the registration endpoint
+  // Call api
   const response = await fetch(`${API_BASE_URL}/auth/register`, {
     method: "POST",
     headers: {
@@ -24,10 +24,10 @@ export const registerUser = async (userInfo) => {
     body: JSON.stringify(userInfo),
   });
 
-  // Handle server-side validation or connection errors
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Registration failed");
+    throw new Error(errors.message || "Registration failed");
   }
 };
 
@@ -40,7 +40,7 @@ export const registerUser = async (userInfo) => {
  * @throws {Error} If authentication fails or server returns an error.
  */
 export const loginUser = async (loginInfo) => {
-  // Send credentials to the login endpoint
+  // Call api
   const response = await fetch(`${API_BASE_URL}/auth/login`, {
     method: "POST",
     headers: {
@@ -49,24 +49,13 @@ export const loginUser = async (loginInfo) => {
     body: JSON.stringify(loginInfo),
   });
 
-  // Check if the response status is in the 200-299 range
+  // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Login failed");
+    throw new Error(errors.message || "Login failed");
   }
 
-  // Assuming the response contains the JWT token
-  const { data } = await response.json();
-
   // Store the token in localStorage
+  const { data } = await response.json();
   localStorage.setItem("jwt", data);
-};
-
-/**
- * Logs the user out by removing the JWT token from local storage.
- * * @returns {void}
- */
-export const logoutUser = () => {
-  // Clear the token to invalidate the client-side session
-  localStorage.removeItem("jwt");
 };
