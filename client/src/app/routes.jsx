@@ -10,7 +10,6 @@ import ListGroup from "../features/group/pages/ListGroupPage";
 import EditGroup from "../features/group/pages/EditGroupPage";
 import CreateGroup from "../features/group/pages/CreateGroupPage";
 import Register from "../features/auth/pages/RegisterPage";
-import ForgotPassword from "../features/auth/pages/ForgotPasswordPage";
 import Login from "../features/auth/pages/LoginPage";
 import ProtectedRoute from "./ProtectedRoute";
 import NoPage from "./pages/NoPage";
@@ -55,7 +54,6 @@ export default function MainRoutes() {
 
           <Route path="auth">
             <Route path="register" element={<Register />} />
-            <Route path="forgot-password" element={<ForgotPassword />} />
             <Route path="login" element={<Login />} />
           </Route>
 

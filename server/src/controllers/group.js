@@ -139,10 +139,10 @@ export const getGroup = asyncHandler(async (req, res) => {
   if (!isAdmin) {
     const groupObj = group.toObject();
     groupObj.members = groupObj.members.filter((m) => m.role === "admin");
-    return res.status(200).json(groupObj);
+    return res.status(200).json({ message: "Group found", data: groupObj });
   }
 
-  res.status(200).json(group);
+  res.status(200).json({ message: "Group found", data: group });
 });
 
 /**
@@ -201,7 +201,9 @@ export const createGroup = [
     });
 
     await group.save();
-    res.status(201).json({ groupId: group._id });
+    res
+      .status(201)
+      .json({ message: "Group created successfully", data: group._id });
   }),
 ];
 
@@ -266,7 +268,9 @@ export const updateGroup = [
     }
 
     await group.save();
-    res.status(200).json({ message: "Group updated successfully", group });
+    res
+      .status(200)
+      .json({ message: "Group updated successfully", data: group });
   }),
 ];
 

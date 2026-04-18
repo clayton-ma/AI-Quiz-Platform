@@ -7,7 +7,6 @@ import {
   IconCoin,
   IconFingerprint,
   IconNotification,
-  IconFavicon,
 } from "@tabler/icons-react";
 
 import {
@@ -106,7 +105,7 @@ export default function NavBar() {
     <Box>
       <header className={classes.header}>
         <Group justify="space-between" h="100%">
-          <IconFavicon size={30} />
+          <img src="/logo.png" alt="Logo" style={{ width: 40, height: 40 }} />
 
           {/* -------- DESKTOP NAV -------- */}
           <Group h="100%" gap={0} visibleFrom="sm">

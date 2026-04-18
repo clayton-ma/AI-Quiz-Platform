@@ -18,17 +18,28 @@ import { useState } from "react";
 import { loginUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import { useAuth } from "../../../app/providers/AuthContext";
+import ValidationError from "../../../components/ui/ValidationError";
 
 export default function Login() {
   let navigate = useNavigate();
-  const { refreshUser } = useAuth();
+  const { user, refreshUser } = useAuth();
+
+  if (user !== null) {
+    navigate("/quiz");
+    ShowNotification({
+      id: "login-success",
+      title: "Welcome back",
+      message: "You have successfully logged in.",
+      type: "success",
+    });
+  }
+
   const [loading, setLoading] = useState(false);
 
   const form = useForm({
     initialValues: {
       email: "",
       password: "",
-      remember: false,
     },
     validate: {
       email: (value) => (isValidEmail(value) ? null : "Invalid email address"),
@@ -47,14 +58,15 @@ export default function Login() {
           type: "success",
         });
         refreshUser();
-        navigate("/");
-      } catch (err) {
+        navigate("/quiz");
+      } catch (errors) {
         ShowNotification({
           id: "login-error",
           title: "Login Failed",
-          message: err.message || "An error occurred during login",
+          message: errors.message || "An error occurred during login",
           type: "error",
         });
+        // ValidationError(errors);
       } finally {
         setLoading(false);
       }
@@ -79,7 +91,7 @@ export default function Login() {
       <Paper withBorder shadow="sm" p={22} mt={30} radius="md">
         <TextInput
           label="Email"
-          placeholder="you@mantine.dev"
+          placeholder="clayton@te.dev"
           {...form.getInputProps("email")}
         />
         <PasswordInput
@@ -87,12 +99,6 @@ export default function Login() {
           placeholder="Your password"
           {...form.getInputProps("password")}
         />
-        <Group justify="space-between" mt="lg">
-          <Checkbox label="Remember me" {...form.getInputProps("remember")} />
-          <Anchor component="button" size="sm">
-            Forgot password?
-          </Anchor>
-        </Group>
 
         <Button
           fullWidth

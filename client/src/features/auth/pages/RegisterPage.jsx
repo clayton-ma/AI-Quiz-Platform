@@ -24,6 +24,7 @@ import {
 import { registerUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import ValidationError from "../../../components/ui/ValidationError";
+import { useAuth } from "../../../app/providers/AuthContext";
 
 /**
  * Register component provides a form for new users to create an account.
@@ -33,8 +34,21 @@ import ValidationError from "../../../components/ui/ValidationError";
 export default function Register() {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
+  // Customized hook to use the context
+  const { user } = useAuth();
 
-  // Initialize form with validation rules
+  // Redirect authenticated users away from the registration page
+  if (user !== null) {
+    navigate("/quiz");
+    ShowNotification({
+      id: "login-success",
+      title: "Welcome back",
+      message: "You have successfully logged in.",
+      type: "success",
+    });
+  }
+
+  // Initialize form with validation rules using Mantine's useForm hook
   const form = useForm({
     initialValues: {
       firstname: "",
@@ -54,14 +68,14 @@ export default function Register() {
         isValidPassword(value)
           ? null
           : "Password must be at least 8 characters long and contain at least one letter and one number",
-      // Ensure email confirmation matches the primary email field
+      // Validate that confirmation email matches primary email
       confirm_email: (value) =>
         value === form.values.email
           ? isValidEmail(value)
             ? null
             : "Invalid email address"
           : "Email addresses do not match",
-      // Ensure password confirmation matches the primary password field
+      // Validate that confirmation password matches primary password
       confirm_password: (value) =>
         value === form.values.password
           ? isValidPassword(value)
@@ -75,42 +89,44 @@ export default function Register() {
 
   /**
    * Handles the registration form submission.
-   * Validates the form, strips UI-only fields, and calls the registration service.
-   *
+   * Performs final validation, strips UI-only fields, and invokes the API service.
    * @param {Object} values - The form values collected by Mantine useForm.
+   * @returns {Promise<void>}
    */
   const handleRegister = async (values) => {
     setLoading(true);
 
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+
     // Final validation check before API call
-    if (form.validate()) {
-      try {
-        // Destructure to remove fields not required by the backend API
-        const { confirm_email, confirm_password, agreeToTerms, ...apiData } =
-          values;
-        await registerUser(apiData);
+    try {
+      // Destructure to remove fields not required by the backend API
+      const { confirm_email, confirm_password, agreeToTerms, ...apiData } =
+        values;
+      await registerUser(apiData);
 
-        ShowNotification({
-          id: "register-success",
-          title: "Success",
-          message: "Account created successfully. Please login.",
-          type: "success",
-        });
+      ShowNotification({
+        id: "register-success",
+        title: "Success",
+        message: "Account created successfully. Please login.",
+        type: "success",
+      });
 
-        // Redirect to login so user can authenticate with new credentials
-        navigate("/auth/login");
-      } catch (err) {
-        ShowNotification({
-          id: "register-error",
-          title: "Registration Failed",
-          message: err.message || "An error occurred during registration",
-          type: "error",
-        });
-        ValidationError(err);
-      } finally {
-        setLoading(false);
-      }
-    } else {
+      // Redirect to login so user can authenticate with new credentials
+      navigate("/auth/login");
+    } catch (errors) {
+      // Handle error
+      ShowNotification({
+        id: "register-error",
+        title: "Registration Failed",
+        message: errors.message || "An error occurred during registration",
+        type: "error",
+      });
+      // ValidationError(errors);
+    } finally {
       setLoading(false);
     }
   };
@@ -128,8 +144,7 @@ export default function Register() {
 
       <Paper withBorder shadow="sm" p={22} mt={30} radius="md">
         <Stack>
-          {/* Name Group: First and Last name side-by-side on larger screens */}
-          <></>
+          {/* First and Last name side-by-side on larger screens */}
           <Group grow>
             <TextInput
               label="First Name"

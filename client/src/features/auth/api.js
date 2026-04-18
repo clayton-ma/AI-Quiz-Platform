@@ -6,9 +6,13 @@ import { API_BASE_URL } from "../../services/authHeader";
 
 /**
  * Registers a new user with the provided information.
- * @param {Object} userInfo - The user registration data (email, password, firstname, lastname, role).
- * @returns {Promise<void>}
- * @throws {Error} If the registration request fails.
+ * @param {Object} userInfo - The user registration data.
+ * @param {string} userInfo.email - User's email address.
+ * @param {string} userInfo.password - User's password.
+ * @param {string} userInfo.firstname - User's first name.
+ * @param {string} userInfo.lastname - User's last name.
+ * @returns {Promise<void>} Resolves when registration is successful.
+ * @throws {Error} If the registration request fails or server returns an error.
  */
 export const registerUser = async (userInfo) => {
   // Send POST request to the registration endpoint
@@ -22,16 +26,18 @@ export const registerUser = async (userInfo) => {
 
   // Handle server-side validation or connection errors
   if (!response.ok) {
-    const data = await response.json();
-    throw new Error(data.errors || "Registration failed");
+    const error = await response.json();
+    throw new Error(error.errors || "Registration failed");
   }
 };
 
 /**
  * Authenticates a user and stores the JWT token in localStorage.
  * @param {Object} loginInfo - The user login credentials.
- * @returns {Promise<void>}
- * @throws {Error} If authentication fails.
+ * @param {string} loginInfo.email - User's email address.
+ * @param {string} loginInfo.password - User's password.
+ * @returns {Promise<void>} Resolves upon successful login and token storage.
+ * @throws {Error} If authentication fails or server returns an error.
  */
 export const loginUser = async (loginInfo) => {
   // Send credentials to the login endpoint
@@ -58,6 +64,7 @@ export const loginUser = async (loginInfo) => {
 
 /**
  * Logs the user out by removing the JWT token from local storage.
+ * * @returns {void}
  */
 export const logoutUser = () => {
   // Clear the token to invalidate the client-side session

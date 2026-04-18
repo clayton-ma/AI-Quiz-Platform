@@ -41,7 +41,7 @@ export const getUser = asyncHandler(async (req, res) => {
   }
 
   // Return the email, firstname and lastname of user
-  res.status(200).json(user);
+  res.status(200).json({ message: "User found", data: ser });
 });
 
 /**
@@ -81,6 +81,6 @@ export const updateUser = [
     );
 
     // Return the updated user object with a 200 Success status
-    res.status(200).json(updatedUser);
+    res.status(200).json({ message: "User updated successfully", data: User });
   }),
 ];

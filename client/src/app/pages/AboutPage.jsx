@@ -7,8 +7,9 @@ export default function About() {
         <Stack gap="md">
           <Title order={1}>About This Project</Title>
           <Text size="lg">
-            Welcome to the QuizApp platform. This application is developed as
-            part of my <strong>IFN666 assignment project</strong>.
+            Welcome to the AI Quiz platform. This application is developed by
+            Clayton Ma as part of my{" "}
+            <strong>IFN666 assignment 2 project</strong>.
           </Text>
           <Text>
             The goal of this project is to demonstrate a full-stack web

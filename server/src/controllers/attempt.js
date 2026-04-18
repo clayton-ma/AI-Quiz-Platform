@@ -115,7 +115,9 @@ export const createAttempt = asyncHandler(async (req, res) => {
   await attempt.save();
 
   // 3. Return Created Attempt
-  res.status(201).json(attempt);
+  res
+    .status(201)
+    .json({ message: "Attempt created successfully", data: attempt });
 });
 
 /**
@@ -139,10 +141,12 @@ export const getAttempt = asyncHandler(async (req, res) => {
   if (attempt.status === "saved" || !quiz.instant_result) {
     const attemptInfo = attempt.toObject();
     delete attemptInfo.score;
-    return res.status(200).json(attemptInfo);
+    return res
+      .status(200)
+      .json({ message: "Attempt found", data: attemptInfo });
   }
 
-  res.status(200).json(attempt);
+  res.status(200).json({ message: "Attempt found", data: attempt });
 });
 
 /**
@@ -199,7 +203,9 @@ export const updateAttempt = [
 
       const attemptObj = attempt.toObject();
       delete attemptObj.score; // Score is irrelevant for saved state
-      return res.status(200).json(attemptObj);
+      return res
+        .status(200)
+        .json({ message: "Attempt updated successfully", data: temptObj });
     }
 
     // 4. Action: SUBMIT (Final Grading)
@@ -246,7 +252,9 @@ export const updateAttempt = [
             "Attempt submitted successfully, results will be available soon",
         });
       }
-      return res.status(201).json(attempt);
+      return res
+        .status(201)
+        .json({ message: "Attempt submitted successfully", data: attempt });
     }
   }),
 ];
@@ -266,5 +274,5 @@ export const deleteAttempt = asyncHandler(async (req, res) => {
   }
 
   await attempt.deleteOne();
-  res.status(204).send();
+  res.status(204).json({ message: "Attempt deleted successfully" });
 });

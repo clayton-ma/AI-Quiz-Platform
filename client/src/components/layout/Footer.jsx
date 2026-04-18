@@ -6,7 +6,6 @@ import {
   SimpleGrid,
   Stack,
 } from "@mantine/core";
-import { IconFavicon } from "@tabler/icons-react";
 import { Link } from "react-router-dom";
 import classes from "./Footer.module.css";
 
@@ -50,7 +49,7 @@ export default function Footer() {
         display={{ base: "block", md: "flex" }}
       >
         <Stack className={classes.logo} gap="sm">
-          <IconFavicon size={40} color="var(--mantine-color-blue-6)" />
+          <img src="/logo.png" alt="Logo" style={{ width: 40, height: 40 }} />
           <Text size="xs" c="dimmed" className={classes.description}>
             AI-powered quiz platform for students and teachers.
           </Text>

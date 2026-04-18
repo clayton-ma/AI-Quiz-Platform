@@ -174,7 +174,7 @@ export const getQuiz = asyncHandler(async (req, res) => {
   if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
 
   // 4. Return Data
-  res.status(200).json(quiz);
+  res.status(200).json({ message: "Quiz found", data: quiz });
 });
 
 /**
@@ -200,7 +200,7 @@ export const getQuizMetadata = asyncHandler(async (req, res) => {
   if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
 
   // 4. Return Metadata
-  res.status(200).json(quiz);
+  res.status(200).json({ message: "Quiz found", data: quiz });
 });
 
 /**
@@ -250,7 +250,9 @@ export const createQuiz = [
     await quiz.save();
 
     // 4. Response
-    return res.status(201).json(quiz);
+    return res
+      .status(201)
+      .json({ message: "Quiz created successfully", data: quiz });
   }),
 ];
 
@@ -336,7 +338,7 @@ export const updateQuiz = [
     await quiz.save();
 
     // Successful Transaction
-    res.status(200).json(quiz);
+    res.status(200).json({ message: "Quiz updated successfully", data: quiz });
   }),
 ];
 
@@ -362,7 +364,7 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
   await quiz.deleteOne();
 
   // 4. Success Response
-  res.status(204).send();
+  res.status(204).json({ message: "Quiz deleted successfully" });
 });
 
 /**
@@ -391,7 +393,7 @@ export const getQuizForEdit = asyncHandler(async (req, res) => {
   if (!quiz) return res.status(404).json({ errors: "Quiz not found" });
 
   // 4. Return Full Data
-  res.status(200).json(quiz);
+  res.status(200).json({ message: "Quiz found", data: quiz });
 });
 
 /**

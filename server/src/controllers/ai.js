@@ -53,6 +53,8 @@ export const generateQuestions = [
     );
 
     // 3. Return the AI-generated content to the client
-    res.status(200).json(generatedQuestions);
+    res
+      .status(200)
+      .json({ message: "Questions generated", data: generatedQuestions });
   }),
 ];
