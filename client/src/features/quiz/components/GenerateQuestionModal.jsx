@@ -26,6 +26,7 @@ export default function GenerateQuestionModal({
 }) {
   const navigate = useNavigate();
 
+  // Initialize form
   const form = useForm({
     initialValues: {
       topic: "",

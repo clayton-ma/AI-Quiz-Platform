@@ -38,6 +38,7 @@ export default function EditGroup() {
   const [deleteModalOpened, setDeleteModalOpened] = useState(false);
   const navigate = useNavigate();
 
+  // Initialize form
   const form = useForm({
     initialValues: {
       name: "",

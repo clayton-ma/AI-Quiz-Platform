@@ -39,6 +39,7 @@ export default function Register() {
   const { user } = useAuth();
 
   // Initialize form with validation rules using Mantine's useForm hook
+  // Initialize form
   const form = useForm({
     initialValues: {
       firstname: "",

@@ -27,6 +27,7 @@ export default function CreateGroup() {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
 
+  // Initialize form
   const form = useForm({
     initialValues: {
       name: "",

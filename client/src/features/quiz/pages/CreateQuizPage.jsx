@@ -28,6 +28,7 @@ export default function CreateQuiz() {
   const [groupsData, setGroupsData] = useState([]);
   const navigate = useNavigate();
 
+  // Initialize form
   const form = useForm({
     initialValues: {
       name: "",

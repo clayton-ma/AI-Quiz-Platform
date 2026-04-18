@@ -26,6 +26,7 @@ export default function Login() {
   const { user, refreshUser } = useAuth();
   const [loading, setLoading] = useState(false);
 
+  // Initialize form
   const form = useForm({
     initialValues: {
       email: "",

@@ -28,6 +28,7 @@ export default function CreateGroupModal({ opened, onClose }) {
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
 
+  // Initialize form
   const form = useForm({
     initialValues: {
       name: "",

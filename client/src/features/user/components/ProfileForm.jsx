@@ -1,13 +1,5 @@
-import { IconUser, IconMail } from "@tabler/icons-react";
-import {
-  Paper,
-  TextInput,
-  Stack,
-  Group,
-  Text,
-  Divider,
-  SimpleGrid,
-} from "@mantine/core";
+import { IconUser, IconMail, IconLock } from "@tabler/icons-react";
+import { Paper, TextInput, Stack, Group, SimpleGrid } from "@mantine/core";
 import { useForm } from "@mantine/form";
 import UserAvatar from "../../../components/ui/UserAvatar";
 import { isValidName } from "../../../utils/validationFunction";
@@ -24,54 +16,10 @@ import ShowNotification from "../../../components/ui/ShowNotification";
  */
 export default function ProfileForm() {
   const { user, refreshUser } = useAuth();
-  const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
 
-  /**
-   * Navigates user to the password change screen.
-   */
-  const handleChangePassword = () => {
-    navigate("/auth/change-password");
-  };
-
-  /**
-   * Handles the profile update submission.
-   */
-  const handleSave = async (value) => {
-    setLoading(true);
-
-    if (form.validate().hasErrors) {
-      setLoading(false);
-      return;
-    }
-
-    // Final validation check before API call
-    try {
-      const { firstname, lastname } = value;
-      await updateUser({ firstname: firstname, lastname: lastname });
-
-      ShowNotification({
-        id: "update-success",
-        title: "Success",
-        message: "Account updated successfully.",
-        type: "success",
-      });
-      refreshUser();
-
-      navigate("/quiz");
-    } catch (err) {
-      ShowNotification({
-        id: "update-error",
-        title: "Update Failed",
-        message: err.message || "An error occurred during update",
-        type: "error",
-      });
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  // Initialize form with validation for names
+  // Initialize form
   const form = useForm({
     initialValues: {
       firstname: user?.firstname || "",
@@ -91,19 +39,63 @@ export default function ProfileForm() {
         firstname: user.firstname || "",
         lastname: user.lastname || "",
         email: user.email || "",
-        role: user.role || "",
       });
     }
   }, [user]);
 
+  /**
+   * Handles the profile update submission.
+   * @param {Object} values - The validated form values.
+   */
+  const handleSave = async (values) => {
+    setLoading(true);
+
+    // Validate form values
+    const validation = form.validate();
+    if (validation.hasErrors) {
+      setLoading(false);
+      return;
+    }
+
+    try {
+      await updateUser({
+        firstname: values.firstname,
+        lastname: values.lastname,
+      });
+
+      ShowNotification({
+        id: "update-success",
+        title: "Success",
+        message: "Account updated successfully.",
+        type: "success",
+      });
+
+      // refresh the user in the context
+      await refreshUser();
+
+      navigate("/quiz");
+    } catch (errors) {
+      ShowNotification({
+        id: "update-error",
+        title: "Update Failed",
+        message: errors.message || "An error occurred during update",
+        type: "error",
+      });
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <Paper withBorder p="xl" radius="md" shadow="sm">
       <Stack gap="lg" align="stretch">
+        {/* Visual representation of the user */}
         <UserAvatar
           firstname={form.values.firstname}
           lastname={form.values.lastname}
         />
 
+        {/* Name fields */}
         <SimpleGrid cols={{ base: 1, xs: 2 }} spacing="md">
           <TextInput
             label="First Name"
@@ -119,23 +111,21 @@ export default function ProfileForm() {
           />
         </SimpleGrid>
 
+        {/* Read-only email field */}
         <TextInput
           label="Email Address"
+          description="Email address cannot be changed"
           disabled
           leftSection={<IconMail size={16} />}
           {...form.getInputProps("email")}
         />
-        <Text size="xs" c="dimmed" mt={-10}>
-          Email address cannot be changed.
-        </Text>
 
-        <Divider w="100%" />
-
-        <Group justify="end" w="100%">
+        <Group justify="flex-end" mt="md">
           <SaveButton
             loading={loading}
             disabled={loading}
-            onClick={form.onSubmit((values) => handleSave(values))}
+            type="submit"
+            onClick={form.onSubmit(handleSave)}
           />
         </Group>
       </Stack>
