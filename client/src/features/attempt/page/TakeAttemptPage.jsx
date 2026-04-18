@@ -6,6 +6,7 @@ import { fetchQuizById } from "../../quiz/api";
 import AttemptDetails from "../components/AttemptDetails";
 import AttemptQuestionList from "../components/AttemptQuestionList";
 import LoadingState from "../../../components/ui/LoadingState";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ShowNotification from "../../../components/ui/ShowNotification";
 
 export default function TakeAttemptPage() {

@@ -14,6 +14,7 @@ import Pagination from "../../../components/ui/Pagination";
 import { Search, Plus, ArrowsSort } from "tabler-icons-react";
 import QuizTable from "../components/QuizTable";
 import { fetchQuizzes } from "../api";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import LoadingState from "../../../components/ui/LoadingState";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
 import { useNavigate } from "react-router-dom";

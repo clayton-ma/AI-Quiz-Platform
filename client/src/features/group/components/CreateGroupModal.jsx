@@ -14,6 +14,7 @@ import { IconUsersPlus } from "@tabler/icons-react";
 
 import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { createGroup } from "../api";
 
 /**

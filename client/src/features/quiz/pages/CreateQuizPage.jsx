@@ -18,6 +18,7 @@ import { IconPlus, IconArrowLeft } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import { createQuiz } from "../api";
 import { fetchGroups } from "../../group/api";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { useEffect } from "react";
 
 /**

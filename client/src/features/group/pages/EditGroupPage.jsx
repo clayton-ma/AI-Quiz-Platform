@@ -28,6 +28,7 @@ import { useNavigate, useParams } from "react-router";
 import GroupUserCard from "../components/GroupUserCard";
 import { isValidEmail } from "../../../utils/validationFunction";
 import ShowNotification from "../../../components/ui/ShowNotification";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ConfirmDialog from "../../../components/ui/ConfirmDialog";
 
 export default function EditGroup() {

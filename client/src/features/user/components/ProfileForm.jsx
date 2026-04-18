@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../../app/providers/AuthContext";
 import { updateUser } from "../api";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ShowNotification from "../../../components/ui/ShowNotification";
 
 /**

@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, useEffect } from "react";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { fetchUser } from "../../features/user/api";
 
 const AuthContext = createContext();

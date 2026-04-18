@@ -14,6 +14,7 @@ import { IconPlus } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import LoadingState from "../../../components/ui/LoadingState";
 import { generateQuestions } from "../api";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ShowNotification from "../../../components/ui/ShowNotification";
 
 export default function GenerateQuestionModal({

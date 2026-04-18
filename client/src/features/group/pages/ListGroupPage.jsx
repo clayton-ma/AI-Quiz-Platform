@@ -16,6 +16,7 @@ import LoadingState from "../../../components/ui/LoadingState";
 import CreateGroupModal from "../components/CreateGroupModal";
 import Pagination from "../../../components/ui/Pagination";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { Search, Plus } from "tabler-icons-react";
 
 export default function ListGroup() {

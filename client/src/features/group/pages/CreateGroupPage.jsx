@@ -21,6 +21,7 @@ import {
 } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import { useForm } from "@mantine/form";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { createGroup } from "../api";
 
 export default function CreateGroup() {

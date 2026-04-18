@@ -15,7 +15,7 @@ import { useState, useEffect } from "react";
 import { loginUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import { useAuth } from "../../../app/providers/AuthContext";
-import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
+import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 
 /**
  * Login component provides a form for existing users to authenticate.
