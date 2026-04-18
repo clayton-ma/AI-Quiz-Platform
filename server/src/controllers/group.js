@@ -22,27 +22,25 @@ const groupValidator = [
  * Validation rules for updating a group.
  * Validates nested member objects (email and role).
  */
-const updateGroupValidator = () => {
-  return [
-    body("name").notEmpty().withMessage("Group name is required"),
-    body("memberToMerge")
-      .optional()
-      .isArray()
-      .withMessage("Members must be an array"),
-    body("memberToMerge.*.email")
-      .notEmpty()
-      .withMessage("Member email is required"),
-    body("memberToMerge.*.role")
-      .notEmpty()
-      .withMessage("Member role is required")
-      .isIn(["admin", "member"])
-      .withMessage("Role must be either admin or member"),
-    body("memberToDelete")
-      .optional()
-      .isArray()
-      .withMessage("Members must be an array"),
-  ];
-};
+const updateGroupValidator = [
+  body("name").notEmpty().withMessage("Group name is required"),
+  body("memberToMerge")
+    .optional()
+    .isArray()
+    .withMessage("Members must be an array"),
+  body("memberToMerge.*.email")
+    .notEmpty()
+    .withMessage("Member email is required"),
+  body("memberToMerge.*.role")
+    .notEmpty()
+    .withMessage("Member role is required")
+    .isIn(["admin", "member"])
+    .withMessage("Role must be either admin or member"),
+  body("memberToDelete")
+    .optional()
+    .isArray()
+    .withMessage("Members must be an array"),
+];
 
 /**
  * Lists all groups associated with the authenticated user.
@@ -52,6 +50,7 @@ const updateGroupValidator = () => {
  * @returns {Promise<void>} 200 (Paginated group list).
  */
 export const listGroups = [
+  // 1. Input Validation
   query("search").optional().trim(),
   query("role").optional().isIn(["admin", "member"]),
   asyncHandler(async (req, res) => {
@@ -64,23 +63,26 @@ export const listGroups = [
     const role = req.query.role;
     const userId = req.user.user_id;
 
-    // Filter for groups where the user is a member, matching optional role and name
+    // 2. Build Filter Logic
+    // Scopes groups to only those where the user is a member
     let filter = {
       members: {
         $elemMatch: {
           user: userId,
-          ...(role && { role }),
+          ...(role && { role }), // Conditionally include role filter
         },
       },
       name: new RegExp(search, "i"),
     };
 
+    // 3. Database Query
     const groupPage = await Group.find(filter)
       .select("name members")
       .sort({ name: 1 })
       .paginate({ ...req.paginate });
 
-    // Map response to include user-specific context (isAdmin) and group summary
+    // 4. Transform Data
+    // Prepare a UI-friendly object with the user's specific context
     const data = groupPage.docs.map((group) => ({
       _id: group._id,
       name: group.name,
@@ -93,6 +95,7 @@ export const listGroups = [
       memberCount: group.members.length,
     }));
 
+    // 5. Send Response
     res
       .status(200)
       .links(
@@ -109,7 +112,7 @@ export const listGroups = [
 
 /**
  * Retrieves full group details.
- * Privacy Logic: Admins see all members; Members only see the Admin list.
+ * Privacy Logic: Admins see all members (email and name); Members only see the Admin list.
  * @param {import('express').Request} req - Includes `req.group` from middleware.
  * @param {import('express').Response} res
  * @returns {Promise<void>} 200 (Group object) or 404 (Not Found).
@@ -117,40 +120,37 @@ export const listGroups = [
 export const getGroup = asyncHandler(async (req, res) => {
   const { id, right } = req.group;
   const isAdmin = right === "admin";
-  const isMember = right === "member";
 
-  let group;
+  // 1. Define Selection and Population based on Role
+  // Admins see 'status', standard members do not.
+  const userFields = isAdmin
+    ? "firstname lastname email status"
+    : "firstname lastname email";
 
-  // Admins get full member visibility including account status
-  if (isAdmin) {
-    group = await Group.findById(id).populate(
-      "members.user",
-      "firstname lastname email status",
-    );
-  }
-
-  // Members get restricted visibility (privacy: cannot see other non-admin members)
-  if (isMember) {
-    group = await Group.findById(id).populate(
-      "members.user",
-      "firstname lastname email",
-    );
-    group.members = group.members.filter((m) => m.role === "admin");
-  }
+  const group = await Group.findById(id).populate("members.user", userFields);
 
   if (!group) return res.status(404).json({ errors: "Group not found" });
+
+  // 2. Apply Privacy Filter for standard Members
+  // Members are restricted from seeing the full roster; they only see the admins.
+  if (!isAdmin) {
+    const groupObj = group.toObject();
+    groupObj.members = groupObj.members.filter((m) => m.role === "admin");
+    return res.status(200).json(groupObj);
+  }
 
   res.status(200).json(group);
 });
 
 /**
  * Creates a new group and invites members.
- * If an invited email doesn't exist, a "pending" placeholder user is created.
+ * If an invited email doesn't exist in user model, a "pending" placeholder user is created.
  * @param {import('express').Request} req - Includes `body.name` and `body.members`.
  * @param {import('express').Response} res
  * @returns {Promise<void>} 201 (Group created).
  */
 export const createGroup = [
+  // Validate incoming request
   groupValidator,
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
@@ -162,12 +162,14 @@ export const createGroup = [
     const creatorId = req.user.user_id;
 
     const memberList = [];
+    // 1. Process Member Emails
+    // If email not exists in the database, a user will be created with pending status and random password
     for (const m of toArray(members)) {
-      let user = await User.findOne({ email: m.email });
+      let user = await User.findOne({ email: m.email.toLowerCase() });
       if (!user) {
         // Create placeholder user to allow group invites for unregistered emails
         user = await User.create({
-          email: m.email,
+          email: m.email.toLowerCase(),
           firstname: "Pending",
           lastname: "User",
           password: Math.random().toString(36).slice(-10),
@@ -177,16 +179,19 @@ export const createGroup = [
       memberList.push({ user: user._id, role: m.role });
     }
 
-    // Ensure the creator is always added to the group with Admin rights
+    // 2. Enforce Creator Admin Rights
+    // Find if creator was already in the input list; otherwise, add them.
     const creatorIndex = memberList.findIndex(
       (m) => m.user.toString() === creatorId,
     );
+
     if (creatorIndex === -1) {
       memberList.push({ user: creatorId, role: "admin" });
     } else {
       memberList[creatorIndex].role = "admin";
     }
 
+    // 3. Save Group
     const group = new Group({
       name,
       members: memberList,
@@ -205,6 +210,7 @@ export const createGroup = [
  * @returns {Promise<void>} 200 (Success) or 403 (Forbidden).
  */
 export const updateGroup = [
+  // Validate incoming request
   updateGroupValidator,
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
@@ -212,11 +218,13 @@ export const updateGroup = [
       return res.status(400).json({ errors: errors.array() });
     }
 
+    // Reject with 403 status code for not having group admin right
     const { id, right } = req.group;
     if (right !== "admin") {
       return res.status(403).json({ errors: "Admin rights required" });
     }
 
+    // Reject with 404 status code for group not dound.
     const group = await Group.findById(id);
     if (!group) return res.status(404).json({ errors: "Group not found" });
 
@@ -224,13 +232,13 @@ export const updateGroup = [
     group.name = name;
 
     // Merge logic: Add new members or update roles of existing ones
+    // If email not exists in the database, a user will be created with pending status and random password
     if (membersToMerge && Array.isArray(membersToMerge)) {
       for (const m of membersToMerge) {
-        let user = await User.findOne({ email: m.email });
-
+        let user = await User.findOne({ email: m.email.toLowerCase() });
         if (!user) {
           user = await User.create({
-            email: m.email,
+            email: m.email.toLowerCase(),
             firstname: "Pending",
             lastname: "User",
             password: Math.random().toString(36).slice(-10),
@@ -267,12 +275,18 @@ export const updateGroup = [
  * @returns {Promise<void>} 200 (Deleted) or 403/404.
  */
 export const deleteGroup = asyncHandler(async (req, res) => {
+  // 1. Authorization Check
+  // Editing is restricted to users with explicit 'admin' privileges.
   if (req.group.right !== "admin") {
     return res.status(403).json({ errors: "admin rights required" });
   }
 
+  // 2. Fetch Full Document Tree
   const group = await Group.findByIdAndDelete(req.params.id);
+
+  // 3. Handle Not Found
   if (!group) return res.status(404).json({ errors: "Group not found" });
 
+  // 4. Return Full Data
   res.status(200).json({ message: "Group deleted successfully" });
 });

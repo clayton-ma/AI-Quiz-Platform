@@ -32,6 +32,7 @@ const attemptValidator = [
  * @returns {Promise<void>} 200 (List of attempts), 400 (Validation/Status error), or 404 (Not Found).
  */
 export const listAttempts = [
+  // Validate the incoming query
   query("sort").optional().isString(),
   asyncHandler(async (req, res) => {
     const errors = validationResult(req);
@@ -67,6 +68,7 @@ export const listAttempts = [
         select: isShowInstantResult ? "-answers" : "-answers -score",
       });
 
+    // return
     res
       .status(200)
       .links(
@@ -91,6 +93,7 @@ export const createAttempt = asyncHandler(async (req, res) => {
   const quizId = req.quiz.id;
   const quiz = await Quiz.findById(quizId);
 
+  // 1. Fetch Quiz and Validate Status
   if (!quiz) {
     return res.status(404).json({ errors: "Quiz not found" });
   }
@@ -102,6 +105,7 @@ export const createAttempt = asyncHandler(async (req, res) => {
 
   const userId = req.user.user_id;
 
+  // 2. Initialize New Attempt
   const attempt = new Attempt({
     user_id: userId,
     quiz_id: quizId,
@@ -109,6 +113,8 @@ export const createAttempt = asyncHandler(async (req, res) => {
   });
 
   await attempt.save();
+
+  // 3. Return Created Attempt
   res.status(201).json(attempt);
 });
 
@@ -150,6 +156,7 @@ export const getAttempt = asyncHandler(async (req, res) => {
 export const updateAttempt = [
   attemptValidator,
   asyncHandler(async (req, res) => {
+    // 1. Validation Check
     const errors = validationResult(req);
     if (!errors.isEmpty()) {
       return res.status(400).json({ errors: errors.array() });
@@ -163,14 +170,15 @@ export const updateAttempt = [
       return res.status(404).json({ errors: "Attempt not found" });
     }
 
-    // Prevent modification of finalized attempts
+    // 2. State Guard
+    // Prevent modification of submitted work
     if (attempt.status === "submitted") {
       return res
         .status(400)
         .json({ errors: "Cannot update a submitted attempt" });
     }
 
-    // Logic for "Save" - Just store the current answers
+    // 3. Action: SAVE (Partial Progress)
     if (action === "save") {
       if (answers) attempt.answers = answers;
       attempt.status = "saved";
@@ -181,11 +189,11 @@ export const updateAttempt = [
       return res.status(200).json(attemptObj);
     }
 
-    // Logic for "Submit" - Grade the attempt
+    // 4. Action: SUBMIT (Final Grading)
     if (action === "submit") {
       let correctCount = 0;
 
-      // Calculate score based on correct options
+      // Grading logic: Validate each answer against the Option model
       for (let answer of answers) {
         const option = await Option.findById(answer.selected_option_id);
         if (option && option.is_correct) {
@@ -202,6 +210,7 @@ export const updateAttempt = [
 
       await attempt.save();
 
+      // 5. Result Visibility Logic
       // Check quiz settings to determine what to return to the user
       const quiz = await Quiz.findById(attempt.quiz_id);
       if (!quiz.instant_result) {
