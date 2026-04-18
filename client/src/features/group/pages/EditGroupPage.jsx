@@ -70,7 +70,7 @@ export default function EditGroup() {
           members: members,
           admins: admins,
         });
-      } catch (error) {
+      } catch (errors) {
         navigate("/group");
         ShowNotification({
           id: "group-fetch-failed",
@@ -173,7 +173,7 @@ export default function EditGroup() {
       });
       setMembersToDelete([]);
       setMembersToMerge([]);
-    } catch (error) {
+    } catch (errors) {
       ShowNotification({
         id: "group-update-failed",
         title: "Group Update Failed",
@@ -196,7 +196,7 @@ export default function EditGroup() {
         type: "success",
       });
       navigate("/group");
-    } catch (error) {
+    } catch (errors) {
       ShowNotification({
         id: "group-delete-failed",
         title: "Delete Failed",

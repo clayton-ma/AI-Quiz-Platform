@@ -18,23 +18,27 @@ import { useState } from "react";
 import { loginUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 import { useAuth } from "../../../app/providers/AuthContext";
-import ValidationError from "../../../components/ui/ValidationError";
+import ShowValidationError from "../../../components/ui/ShowValidationError";
+import { useEffect } from "react";
 
 export default function Login() {
   let navigate = useNavigate();
   const { user, refreshUser } = useAuth();
 
-  if (user !== null) {
-    navigate("/quiz");
-    ShowNotification({
-      id: "login-success",
-      title: "Welcome back",
-      message: "You have successfully logged in.",
-      type: "success",
-    });
-  }
-
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    if (user !== null) {
+      ShowNotification({
+        id: "login-success",
+        title: "Welcome back",
+        message: "You have successfully logged in.",
+        type: "success",
+      });
+
+      navigate("/quiz");
+    }
+  }, [user, navigate]);
 
   const form = useForm({
     initialValues: {
@@ -60,13 +64,7 @@ export default function Login() {
         refreshUser();
         navigate("/quiz");
       } catch (errors) {
-        ShowNotification({
-          id: "login-error",
-          title: "Login Failed",
-          message: errors.message || "An error occurred during login",
-          type: "error",
-        });
-        // ValidationError(errors);
+        ShowValidationError(errors);
       } finally {
         setLoading(false);
       }

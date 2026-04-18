@@ -23,7 +23,7 @@ export const AuthProvider = ({ children }) => {
           const loginedUser = await fetchUser();
           if (loginedUser) setUser(loginedUser);
         }
-      } catch (error) {
+      } catch (errors) {
         localStorage.removeItem("jwt");
       } finally {
         setLoading(false);
@@ -37,13 +37,16 @@ export const AuthProvider = ({ children }) => {
    * Called after a successful login API call has stored the JWT.
    */
   const refreshUser = async () => {
+    setLoading(true);
     try {
       if (localStorage.getItem("jwt")) {
         const freshUser = await fetchUser();
         if (freshUser) setUser(freshUser);
       }
-    } catch (error) {
-      console.error(error);
+    } catch (errors) {
+      console.error(errors);
+    } finally {
+      setLoading(false);
     }
   };
 

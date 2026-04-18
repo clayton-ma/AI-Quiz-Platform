@@ -32,7 +32,7 @@ export default function CreateQuiz() {
     const loadGroups = async () => {
       try {
         setLoading(true);
-        const { groups: adminGroups } = await fetchGroups({ role: "admin" });
+        const { data: adminGroups } = await fetchGroups({ role: "admin" });
         if (adminGroups) {
           setGroupsData(
             adminGroups.map((g) => ({
@@ -41,7 +41,7 @@ export default function CreateQuiz() {
             })),
           );
         }
-      } catch (error) {
+      } catch (errors) {
         console.error("Failed to fetch groups:", error);
       } finally {
         setLoading(false);
@@ -59,7 +59,6 @@ export default function CreateQuiz() {
     initialValues: {
       name: "",
       description: "",
-      status: "draft",
       instant_result: true,
       groupIds: [],
     },
@@ -77,7 +76,7 @@ export default function CreateQuiz() {
       const { _id: quizId } = await createQuiz(values);
       form.reset();
       navigate(`/quiz/edit-quiz/${quizId}`);
-    } catch (error) {
+    } catch (errors) {
       console.error("Failed to create quiz:", error);
     } finally {
       setLoading(false);
@@ -134,16 +133,6 @@ export default function CreateQuiz() {
                     : null
                 }
                 {...form.getInputProps("groupIds")}
-              />
-
-              <Select
-                label="Status"
-                data={[
-                  { value: "draft", label: "Draft" },
-                  { value: "published", label: "Published" },
-                ]}
-                disabled={loading}
-                {...form.getInputProps("status")}
               />
 
               <Switch

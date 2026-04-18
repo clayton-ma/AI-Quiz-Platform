@@ -23,8 +23,9 @@ import {
 } from "@/utils/validationFunction";
 import { registerUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
-import ValidationError from "../../../components/ui/ValidationError";
+import ShowValidationError from "../../../components/ui/ShowValidationError";
 import { useAuth } from "../../../app/providers/AuthContext";
+import { useEffect } from "react";
 
 /**
  * Register component provides a form for new users to create an account.
@@ -37,16 +38,18 @@ export default function Register() {
   // Customized hook to use the context
   const { user } = useAuth();
 
-  // Redirect authenticated users away from the registration page
-  if (user !== null) {
-    navigate("/quiz");
-    ShowNotification({
-      id: "login-success",
-      title: "Welcome back",
-      message: "You have successfully logged in.",
-      type: "success",
-    });
-  }
+  useEffect(() => {
+    if (user !== null) {
+      ShowNotification({
+        id: "login-success",
+        title: "Welcome back",
+        message: "You have successfully logged in.",
+        type: "success",
+      });
+
+      navigate("/quiz");
+    }
+  }, [user, navigate]);
 
   // Initialize form with validation rules using Mantine's useForm hook
   const form = useForm({
@@ -119,13 +122,8 @@ export default function Register() {
       navigate("/auth/login");
     } catch (errors) {
       // Handle error
-      ShowNotification({
-        id: "register-error",
-        title: "Registration Failed",
-        message: errors.message || "An error occurred during registration",
-        type: "error",
-      });
-      // ValidationError(errors);
+
+      ShowValidationError(errors);
     } finally {
       setLoading(false);
     }

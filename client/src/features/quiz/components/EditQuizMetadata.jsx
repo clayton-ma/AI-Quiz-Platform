@@ -50,6 +50,7 @@ export default function EditQuizMetadata({
         />
         <Select
           label="Status"
+          disabled={true}
           data={[
             { value: "draft", label: "Draft" },
             { value: "published", label: "Published" },

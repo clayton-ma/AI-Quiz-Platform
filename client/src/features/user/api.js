@@ -18,7 +18,8 @@ export const fetchUser = async () => {
     throw new Error(errors.errors || "Failed to fetch user");
   }
 
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 /**
@@ -43,7 +44,8 @@ export const updateUser = async (userData) => {
     throw new Error(errors.errors || "Failed to update user");
   }
 
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 /**

@@ -56,10 +56,10 @@ export const loginUser = async (loginInfo) => {
   }
 
   // Assuming the response contains the JWT token
-  const { token } = await response.json();
+  const { data } = await response.json();
 
   // Store the token in localStorage
-  localStorage.setItem("jwt", token);
+  localStorage.setItem("jwt", data);
 };
 
 /**

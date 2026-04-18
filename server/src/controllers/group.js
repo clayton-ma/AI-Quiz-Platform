@@ -81,8 +81,10 @@ export const listGroups = [
     // 3. Database Query
     const groupPage = await Group.find(filter)
       .select("name members")
-      .sort({ name: 1 })
-      .paginate({ ...req.paginate });
+      .paginate({
+        ...req.paginate,
+        sort: sort || "name",
+      });
 
     // 4. Transform Data
     // Prepare a UI-friendly object with the user's specific context

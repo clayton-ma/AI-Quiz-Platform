@@ -34,7 +34,7 @@ export default function TakeAttemptPage() {
           initialAnswers[ans.question_id] = ans.selected_option_id;
         });
         setAnswers(initialAnswers);
-      } catch (error) {
+      } catch (errors) {
         ShowNotification({
           title: "Error",
           message: "Failed to load attempt data",

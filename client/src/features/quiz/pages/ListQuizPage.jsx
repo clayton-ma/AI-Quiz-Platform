@@ -16,7 +16,7 @@ import {
   useMantineTheme,
 } from "@mantine/core";
 import Pagination from "../../../components/ui/Pagination";
-import { Search, Edit, Eye, Filter, Plus } from "tabler-icons-react";
+import { Search, Filter, Plus, ArrowsSort } from "tabler-icons-react";
 import QuizTable from "../components/QuizTable";
 import { fetchQuizzes, createQuiz } from "../api";
 import LoadingState from "../../../components/ui/LoadingState";
@@ -30,6 +30,7 @@ export default function QuizList() {
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [filterGroup, setFilterGroup] = useState("All");
+  const [sortBy, setSortBy] = useState("newest");
 
   const [page, setPage] = useState(1);
   const [paginationLinks, setPaginationLinks] = useState({});
@@ -43,16 +44,17 @@ export default function QuizList() {
         page: page,
         limit: 10,
         search: search || undefined,
+        sort: sortBy,
       };
 
       const response = await fetchQuizzes(params);
       if (response) {
-        setQuizzes(response.quizzes || []);
+        setQuizzes(response.data || []);
         const linkHeader = response.linkHeader || "";
         const links = parseLinkHeader(linkHeader);
         setPaginationLinks(links);
       }
-    } catch (error) {
+    } catch (errors) {
     } finally {
       setLoading(false);
     }
@@ -64,7 +66,7 @@ export default function QuizList() {
 
   useEffect(() => {
     initQuizzes();
-  }, [page, search, filterGroup]);
+  }, [page, search, filterGroup, sortBy]);
 
   return (
     <Container size="lg" py="xl">
@@ -77,12 +79,28 @@ export default function QuizList() {
         </Group>
 
         <Paper withBorder p="md" radius="md">
-          <Group grow wrap="wrap">
+          <Group wrap="nowrap">
             <TextInput
               placeholder="Search by name..."
               leftSection={<Search size={16} />}
               value={search}
               onChange={(e) => setSearch(e.currentTarget.value)}
+              style={{ flex: 1 }}
+            />
+            <Select
+              placeholder="Sort by"
+              leftSection={<ArrowsSort size={16} />}
+              value={sortBy}
+              onChange={(val) => {
+                setSortBy(val);
+                setPage(1);
+              }}
+              data={[
+                { value: "-updatedAt", label: "Newest First" },
+                { value: "-status", label: "Status" },
+                { value: "-name", label: "Name (A-Z)" },
+              ]}
+              style={{ width: 180 }}
             />
           </Group>
         </Paper>

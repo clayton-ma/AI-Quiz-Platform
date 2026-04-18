@@ -57,7 +57,7 @@ export default function GenerateQuestionModal({
         type: "success",
       });
       onClose();
-    } catch (error) {
+    } catch (errors) {
       ShowNotification({
         title: "Error",
         message: "Failed to generate questions",

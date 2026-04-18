@@ -20,9 +20,9 @@ export const fetchGroups = async (params = {}) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to fetch groups");
   }
-  const groups = await response.json();
+  const { data } = await response.json();
   const linkHeader = response.headers.get("Link") || "";
-  return { groups, linkHeader };
+  return { data, linkHeader };
 };
 
 /**
@@ -39,7 +39,8 @@ export const fetchGroupById = async (groupId) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to fetch group");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 /**
@@ -61,7 +62,8 @@ export const createGroup = async (groupData) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to create group");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 /**
@@ -85,7 +87,8 @@ export const updateGroup = async (groupId, groupData) => {
     throw new Error(errors.errors || "Failed to update group");
   }
 
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 /**

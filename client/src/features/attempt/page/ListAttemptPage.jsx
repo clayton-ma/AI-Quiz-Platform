@@ -53,7 +53,7 @@ export default function ListAttemptPage() {
 
       const response = await fetchAttemptsByQuizId(quizId, params);
       if (response) {
-        setAttempts(response.attempts || []);
+        setAttempts(response.data || []);
         const quiz = await fetchQuizById(quizId);
         setQuiz(quiz);
 
@@ -72,12 +72,8 @@ export default function ListAttemptPage() {
     try {
       const newAttempt = await createAttempt(quizId);
       navigate(`/attempt/take/${quizId}/${newAttempt._id}`);
-    } catch (error) {
-      ShowNotification({
-        title: "Error",
-        message: error.message || "Failed to start new attempt",
-        type: "error",
-      });
+    } catch (errors) {
+      ShowValidationError(errors);
     } finally {
       setActionLoading(false);
     }

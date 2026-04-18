@@ -105,12 +105,12 @@ export const listQuizzes = [
     quizFilter.$and.push({
       $or: [{ status: "published" }, { groups: { $in: adminGroupIds } }],
     });
-
     // 5. Database Query & Pagination
     const quizPage = await Quiz.find(quizFilter)
-      .sort(sort || "-created_at")
+      .sort("name")
       .paginate({
         ...req.paginate,
+        sort: sort || "-createAt",
         select: "-questions -createdAt -description -instant_result",
         populate: {
           path: "groups",

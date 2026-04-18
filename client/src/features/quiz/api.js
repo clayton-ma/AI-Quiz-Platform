@@ -14,9 +14,9 @@ export const fetchQuizzes = async (params = {}) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to fetch quizzes");
   }
-  const quizzes = await response.json();
+  const { data } = await response.json();
   const linkHeader = response.headers.get("Link") || "";
-  return { quizzes, linkHeader };
+  return { data, linkHeader };
 };
 
 export const fetchQuizById = async (quizId) => {
@@ -27,7 +27,8 @@ export const fetchQuizById = async (quizId) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to fetch quiz");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 export const fetchQuizMetadata = async (quizId) => {
@@ -38,7 +39,8 @@ export const fetchQuizMetadata = async (quizId) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to fetch quiz");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 export const fetchQuizByIdForEdit = async (quizId) => {
@@ -49,7 +51,8 @@ export const fetchQuizByIdForEdit = async (quizId) => {
     const errors = await response.json();
     throw new Error(errors.errors || "Failed to fetch quiz");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 export const createQuiz = async (quizData) => {
@@ -70,7 +73,8 @@ export const createQuiz = async (quizData) => {
     const errors = await response.json();
     throw new Error(errors.error || "Failed to create quiz");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 export const updateQuiz = async (quizId, quizData) => {
@@ -85,9 +89,10 @@ export const updateQuiz = async (quizId, quizData) => {
 
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.errors || "Failed to update quiz");
+    throw errors.errors || "Failed to update quiz";
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
 };
 
 export const deleteQuiz = async (quizId) => {
@@ -114,5 +119,19 @@ export const generateQuestions = async (topic, numQuestions) => {
     const errors = await response.json();
     throw new Error(errors.error || "Failed to generate questions");
   }
-  return await response.json();
+  const { data } = await response.json();
+  return data;
+};
+
+export const publishQuiz = async (quizId) => {
+  const response = await fetch(`${API_BASE_URL}/quiz/${quizId}/publish`, {
+    method: "POST",
+    headers: getAuthHeader(),
+  });
+  if (!response.ok) {
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to publish quiz");
+  }
+  const { message } = await response.json();
+  return message;
 };

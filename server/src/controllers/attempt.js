@@ -61,12 +61,11 @@ export const listAttempts = [
     const attemptPage = await Attempt.find({
       quiz_id: quizId,
       user_id: userId,
-    })
-      .sort({ [sort]: 1 })
-      .paginate({
-        ...req.paginate,
-        select: isShowInstantResult ? "-answers" : "-answers -score",
-      });
+    }).paginate({
+      ...req.paginate,
+      sort: sort || "-createdAt",
+      select: isShowInstantResult ? "-answers" : "-answers -score",
+    });
 
     // return
     res

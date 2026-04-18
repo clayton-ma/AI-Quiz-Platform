@@ -39,13 +39,13 @@ export default function ListGroup() {
 
       const response = await fetchGroups(params);
       if (response) {
-        // Assuming response structure matches the quiz list pattern
-        setGroups(response.groups || response);
+        const fetchedGroups = response.data;
+        setGroups(fetchedGroups);
         const linkHeader = response.linkHeader || "";
         const links = parseLinkHeader(linkHeader);
         setPaginationLinks(links);
       }
-    } catch (error) {
+    } catch (errors) {
       console.error("Error fetching groups:", error);
     } finally {
       setLoading(false);

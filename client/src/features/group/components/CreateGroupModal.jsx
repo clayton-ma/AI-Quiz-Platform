@@ -46,7 +46,7 @@ export default function CreateGroupModal({ opened, onClose }) {
       const { groupId } = await createGroup(values);
       form.reset();
       navigate(`/group/edit-group/${groupId}`);
-    } catch (error) {
+    } catch (errors) {
       ShowNotification({
         title: "Error",
         message: error.message || "Failed to create group",

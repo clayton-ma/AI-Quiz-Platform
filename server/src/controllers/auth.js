@@ -8,7 +8,7 @@ dotenv.config();
 
 /**
  * Validation rules for new user registration.
- * Ensures email format, password strength, and valid roles (student/teacher).
+ * Ensures email format, password strength.
  * Password must be ≥ 8 chars with upper, lower, and numbers.
  * @returns {Array} Array of express-validator middlewares.
  */
@@ -127,11 +127,9 @@ export const login = [
     }
 
     // Generate JWT payload with identification and authorization (role)
-    const token = jwt.sign(
-      { user_id: user._id, role: user.role },
-      process.env.JWT_SECRET,
-      { expiresIn: "2h" },
-    );
+    const token = jwt.sign({ user_id: user._id }, process.env.JWT_SECRET, {
+      expiresIn: "2h",
+    });
 
     // Return the bearer token
     res.status(200).json({ message: "Login successful", data: token });

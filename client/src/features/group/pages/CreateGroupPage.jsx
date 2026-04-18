@@ -44,7 +44,7 @@ export default function CreateGroup() {
       const { _id: groupId } = await createGroup(values);
       form.reset();
       navigate(`/group/edit-group/${groupId}`);
-    } catch (error) {
+    } catch (errors) {
       ShowNotification({
         title: "Error",
         message: error.message || "Failed to create quiz",

@@ -41,7 +41,7 @@ export default function ViewAttemptPage() {
           quizData = await fetchQuizMetadata(attemptData.quiz_id);
         }
         setQuiz(quizData);
-      } catch (error) {
+      } catch (errors) {
         ShowNotification({
           title: "Error",
           message: "Failed to load attempt results",

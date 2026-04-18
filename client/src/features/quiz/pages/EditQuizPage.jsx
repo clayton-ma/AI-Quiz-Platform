@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Button, Group, Stack, Title, Divider, Container } from "@mantine/core";
-import { IconDeviceFloppy } from "@tabler/icons-react";
+import { IconDeviceFloppy, IconRocket } from "@tabler/icons-react";
 import { useParams, useNavigate } from "react-router-dom";
 import { fetchQuizById, updateQuiz, fetchQuizByIdForEdit } from "../api";
 import { fetchGroups } from "../../group/api";
@@ -9,6 +9,8 @@ import LoadingState from "../../../components/ui/LoadingState";
 import EditQuizMetadata from "../components/EditQuizMetadata";
 import EditQuizQuestions from "../components/EditQuizQuestions";
 import GenerateQuestionModal from "../components/GenerateQuestionModal";
+import ConfirmDialog from "../../../components/ui/ConfirmDialog";
+import ShowValidationError from "../../../components/ui/ShowValidationError";
 
 export default function EditQuiz() {
   const { quizId } = useParams();
@@ -18,12 +20,13 @@ export default function EditQuiz() {
   const [quizDetails, setQuizDetails] = useState({});
   const [questions, setQuestions] = useState([]);
   const [modalOpened, setModalOpened] = useState(false);
+  const [publishModalOpened, setPublishModalOpened] = useState(false);
 
   useEffect(() => {
     const getQuizData = async () => {
       try {
         // Fetch groups for the MultiSelect
-        const { groups: adminGroups } = await fetchGroups({ role: "admin" });
+        const { data: adminGroups } = await fetchGroups({ role: "admin" });
         let formattedGroups = [];
         if (adminGroups) {
           formattedGroups = adminGroups.map((g) => ({
@@ -47,7 +50,7 @@ export default function EditQuiz() {
           groupIds: quizGroupIds,
         });
         setQuestions(data.questions || []);
-      } catch (error) {
+      } catch (errors) {
         ShowNotification({
           title: "Error",
           message: "Failed to fetch quiz data",
@@ -77,7 +80,31 @@ export default function EditQuiz() {
         message: "Quiz updated successfully",
         type: "success",
       });
-    } catch (error) {
+    } catch (errors) {
+      ShowValidationError(errors);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handlePublish = async () => {
+    setLoading(true);
+    try {
+      const payload = {
+        name: quizDetails.title,
+        description: quizDetails.description,
+        status: quizDetails.status,
+        instant_result: quizDetails.instant_result,
+        groupIds: quizDetails.groupIds,
+        questions: questions,
+      };
+      await updateQuiz(quizId, payload);
+      ShowNotification({
+        title: "Success",
+        message: "Quiz updated successfully",
+        type: "success",
+      });
+    } catch (errors) {
       let errorMessage = errors.message || "An error occurred";
       if (error.errors) {
         errorMessage = error.response.data.errors
@@ -115,6 +142,13 @@ export default function EditQuiz() {
 
   return (
     <Container size="md" py="xl">
+      <ConfirmDialog
+        opened={publishModalOpened}
+        onClose={() => setPublishModalOpened(false)}
+        onConfirm={handlePublish}
+        title="Publish Quiz"
+        message="You cannot edit the quiz after publishing. Are you sure you want to publish this quiz?"
+      />
       <GenerateQuestionModal
         opened={modalOpened}
         onClose={() => setModalOpened(false)}
@@ -126,13 +160,25 @@ export default function EditQuiz() {
       <Stack gap="xl">
         <Group justify="space-between">
           <Title order={2}>Edit Quiz</Title>
-          <Button
-            leftSection={<IconDeviceFloppy size={18} />}
-            onClick={handleSave}
-            loading={loading}
-          >
-            Save Changes
-          </Button>
+          <Group>
+            <Button
+              leftSection={<IconRocket size={18} />}
+              onClick={() => {
+                setPublishModalOpened(true);
+              }}
+              variant="outline"
+              loading={loading}
+            >
+              Publish Quiz
+            </Button>{" "}
+            <Button
+              leftSection={<IconDeviceFloppy size={18} />}
+              onClick={handleSave}
+              loading={loading}
+            >
+              Save Changes
+            </Button>
+          </Group>
         </Group>
 
         <EditQuizMetadata

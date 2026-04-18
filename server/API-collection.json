@@ -31,7 +31,7 @@
           },
           "body": {
             "contentType": "application/json",
-            "body": "{\n  \"firstname\": \"firstname_test\",\n  \"lastname\": \"lastname_test\",\n  \"row\": \"student\",\n  \"email\": \"test@example.com\",\n  \"password\": \"123456\"\n}"
+            "body": "{\n  \"firstname\": \"firstname_test\",\n  \"lastname\": \"lastname_test\",\n  \"email\": \"test@example.com\",\n  \"password\": \"123456\"\n}"
           },
           "requestVariables": [],
           "responses": {},
