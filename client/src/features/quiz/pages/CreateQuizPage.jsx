@@ -28,6 +28,21 @@ export default function CreateQuiz() {
   const [groupsData, setGroupsData] = useState([]);
   const navigate = useNavigate();
 
+  const form = useForm({
+    initialValues: {
+      name: "",
+      description: "",
+      instant_result: true,
+      groupIds: [],
+    },
+    validate: {
+      name: (value) =>
+        value.length < 3 ? "Title must be at least 3 characters" : null,
+      groupIds: (value) =>
+        value.length === 0 ? "Please select at least one group" : null,
+    },
+  });
+
   useEffect(() => {
     const loadGroups = async () => {
       try {
@@ -55,23 +70,13 @@ export default function CreateQuiz() {
     label: g.name,
   }));
 
-  const form = useForm({
-    initialValues: {
-      name: "",
-      description: "",
-      instant_result: true,
-      groupIds: [],
-    },
-    validate: {
-      name: (value) =>
-        value.length < 3 ? "Title must be at least 3 characters" : null,
-      groupIds: (value) =>
-        value.length === 0 ? "Please select at least one group" : null,
-    },
-  });
-
   const handleSubmit = async (values) => {
     setLoading(true);
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+
     try {
       const { _id: quizId } = await createQuiz(values);
       form.reset();

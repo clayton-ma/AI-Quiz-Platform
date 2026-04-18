@@ -42,6 +42,12 @@ export default function CreateGroupModal({ opened, onClose }) {
 
   const handleCreate = async (values) => {
     setLoading(true);
+
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+
     try {
       const { groupId } = await createGroup(values);
       form.reset();

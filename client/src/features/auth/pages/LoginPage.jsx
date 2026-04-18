@@ -24,8 +24,17 @@ import { useEffect } from "react";
 export default function Login() {
   let navigate = useNavigate();
   const { user, refreshUser } = useAuth();
-
   const [loading, setLoading] = useState(false);
+
+  const form = useForm({
+    initialValues: {
+      email: "",
+      password: "",
+    },
+    validate: {
+      email: (value) => (isValidEmail(value) ? null : "Invalid email address"),
+    },
+  });
 
   useEffect(() => {
     if (user !== null) {
@@ -39,16 +48,6 @@ export default function Login() {
       navigate("/quiz");
     }
   }, [user, navigate]);
-
-  const form = useForm({
-    initialValues: {
-      email: "",
-      password: "",
-    },
-    validate: {
-      email: (value) => (isValidEmail(value) ? null : "Invalid email address"),
-    },
-  });
 
   const handleLogin = async (values) => {
     setLoading(true);

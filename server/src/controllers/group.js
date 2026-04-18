@@ -66,6 +66,7 @@ export const listGroups = [
 
     const search = req.query.search || "";
     const role = req.query.role;
+    const sort = req.query.sort;
     const userId = req.user.user_id;
 
     // 2. Build Filter Logic

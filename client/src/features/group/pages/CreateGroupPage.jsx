@@ -40,6 +40,11 @@ export default function CreateGroup() {
 
   const handleCreate = async (values) => {
     setLoading(true);
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+
     try {
       const { _id: groupId } = await createGroup(values);
       form.reset();

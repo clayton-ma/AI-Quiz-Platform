@@ -1,4 +1,4 @@
-import { IconUser, IconMail, IconId } from "@tabler/icons-react";
+import { IconUser, IconMail } from "@tabler/icons-react";
 import {
   Paper,
   TextInput,
@@ -18,49 +18,60 @@ import { useAuth } from "../../../app/providers/AuthContext";
 import { updateUser } from "../api";
 import ShowNotification from "../../../components/ui/ShowNotification";
 
+/**
+ * ProfileForm component allows users to view and update their personal information.
+ * It handles name updates and provides a link to the password change page.
+ */
 export default function ProfileForm() {
   const { user, refreshUser } = useAuth();
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
 
+  /**
+   * Navigates user to the password change screen.
+   */
   const handleChangePassword = () => {
     navigate("/auth/change-password");
   };
 
+  /**
+   * Handles the profile update submission.
+   */
   const handleSave = async (value) => {
     setLoading(true);
 
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+
     // Final validation check before API call
-    if (form.validate()) {
-      try {
-        const { firstname, lastname } = value;
-        await updateUser({ firstname: firstname, lastname: lastname });
+    try {
+      const { firstname, lastname } = value;
+      await updateUser({ firstname: firstname, lastname: lastname });
 
-        ShowNotification({
-          id: "update-success",
-          title: "Success",
-          message: "Account updated successfully.",
-          type: "success",
-        });
-        refreshUser();
+      ShowNotification({
+        id: "update-success",
+        title: "Success",
+        message: "Account updated successfully.",
+        type: "success",
+      });
+      refreshUser();
 
-        // Redirect to login so user can authenticate with new credentials
-        navigate("/");
-      } catch (err) {
-        ShowNotification({
-          id: "update-error",
-          title: "Update Failed",
-          message: err.message || "An error occurred during update",
-          type: "error",
-        });
-      } finally {
-        setLoading(false);
-      }
-    } else {
+      navigate("/quiz");
+    } catch (err) {
+      ShowNotification({
+        id: "update-error",
+        title: "Update Failed",
+        message: err.message || "An error occurred during update",
+        type: "error",
+      });
+    } finally {
       setLoading(false);
     }
   };
 
+  // Initialize form with validation for names
   const form = useForm({
     initialValues: {
       firstname: user?.firstname || "",
@@ -110,19 +121,17 @@ export default function ProfileForm() {
 
         <TextInput
           label="Email Address"
-          placeholder="your@email.com"
-          disabled="True"
+          disabled
           leftSection={<IconMail size={16} />}
           {...form.getInputProps("email")}
         />
+        <Text size="xs" c="dimmed" mt={-10}>
+          Email address cannot be changed.
+        </Text>
 
         <Divider w="100%" />
 
         <Group justify="end" w="100%">
-          <PasswordButton
-            label="Change Password"
-            onClick={handleChangePassword}
-          />
           <SaveButton
             loading={loading}
             disabled={loading}

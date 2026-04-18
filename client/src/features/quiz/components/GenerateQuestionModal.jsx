@@ -43,6 +43,11 @@ export default function GenerateQuestionModal({
 
   const handleGenerateQuestions = async (values) => {
     setLoading(true);
+    if (form.validate().hasErrors) {
+      setLoading(false);
+      return;
+    }
+
     try {
       const generatedQuestions = await generateQuestions(
         values.topic,

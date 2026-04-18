@@ -38,19 +38,6 @@ export default function Register() {
   // Customized hook to use the context
   const { user } = useAuth();
 
-  useEffect(() => {
-    if (user !== null) {
-      ShowNotification({
-        id: "login-success",
-        title: "Welcome back",
-        message: "You have successfully logged in.",
-        type: "success",
-      });
-
-      navigate("/quiz");
-    }
-  }, [user, navigate]);
-
   // Initialize form with validation rules using Mantine's useForm hook
   const form = useForm({
     initialValues: {
@@ -89,6 +76,19 @@ export default function Register() {
         value ? null : "You must agree to the terms and conditions",
     },
   });
+
+  useEffect(() => {
+    if (user !== null) {
+      ShowNotification({
+        id: "login-success",
+        title: "Welcome back",
+        message: "You have successfully logged in.",
+        type: "success",
+      });
+
+      navigate("/quiz");
+    }
+  }, [user, navigate]);
 
   /**
    * Handles the registration form submission.
