@@ -79,7 +79,7 @@ export const listAttempts = [
           req.paginate.limit,
         ),
       )
-      .json(attemptPage.docs);
+      .json({ message: "Groups found", data: attemptPage.docs });
   }),
 ];
 
@@ -205,7 +205,7 @@ export const updateAttempt = [
       delete attemptObj.score; // Score is irrelevant for saved state
       return res
         .status(200)
-        .json({ message: "Attempt updated successfully", data: temptObj });
+        .json({ message: "Attempt updated successfully", data: attemptObj });
     }
 
     // 4. Action: SUBMIT (Final Grading)
@@ -274,5 +274,5 @@ export const deleteAttempt = asyncHandler(async (req, res) => {
   }
 
   await attempt.deleteOne();
-  res.status(204).json({ message: "Attempt deleted successfully" });
+  res.status(204).json();
 });

@@ -134,6 +134,6 @@ export const login = [
     );
 
     // Return the bearer token
-    res.status(200).json({ message: "Login successful", data: oken });
+    res.status(200).json({ message: "Login successful", data: token });
   }),
 ];

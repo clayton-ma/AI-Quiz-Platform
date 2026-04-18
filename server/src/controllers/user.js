@@ -41,7 +41,7 @@ export const getUser = asyncHandler(async (req, res) => {
   }
 
   // Return the email, firstname and lastname of user
-  res.status(200).json({ message: "User found", data: ser });
+  res.status(200).json({ message: "User found", data: user });
 });
 
 /**

@@ -11,8 +11,8 @@ export const fetchQuizzes = async (params = {}) => {
     headers: getAuthHeader(),
   });
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.errors || "Failed to fetch quizzes");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to fetch quizzes");
   }
   const quizzes = await response.json();
   const linkHeader = response.headers.get("Link") || "";
@@ -24,8 +24,8 @@ export const fetchQuizById = async (quizId) => {
     headers: getAuthHeader(),
   });
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.errors || "Failed to fetch quiz");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to fetch quiz");
   }
   return await response.json();
 };
@@ -35,8 +35,8 @@ export const fetchQuizMetadata = async (quizId) => {
     headers: getAuthHeader(),
   });
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.errors || "Failed to fetch quiz");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to fetch quiz");
   }
   return await response.json();
 };
@@ -46,8 +46,8 @@ export const fetchQuizByIdForEdit = async (quizId) => {
     headers: getAuthHeader(),
   });
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.errors || "Failed to fetch quiz");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to fetch quiz");
   }
   return await response.json();
 };
@@ -67,8 +67,8 @@ export const createQuiz = async (quizData) => {
   });
 
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.error || "Failed to create quiz");
+    const errors = await response.json();
+    throw new Error(errors.error || "Failed to create quiz");
   }
   return await response.json();
 };
@@ -84,8 +84,8 @@ export const updateQuiz = async (quizId, quizData) => {
   });
 
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.errors || "Failed to update quiz");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to update quiz");
   }
   return await response.json();
 };
@@ -96,8 +96,8 @@ export const deleteQuiz = async (quizId) => {
     headers: getAuthHeader(),
   });
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.errors || "Failed to delete quiz");
+    const errors = await response.json();
+    throw new Error(errors.errors || "Failed to delete quiz");
   }
 };
 
@@ -111,8 +111,8 @@ export const generateQuestions = async (topic, numQuestions) => {
     body: JSON.stringify({ topic, question_count: numQuestions }),
   });
   if (!response.ok) {
-    const error = await response.json();
-    throw new Error(error.error || "Failed to generate questions");
+    const errors = await response.json();
+    throw new Error(errors.error || "Failed to generate questions");
   }
   return await response.json();
 };

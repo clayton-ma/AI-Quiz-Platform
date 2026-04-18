@@ -109,7 +109,7 @@ export const listGroups = [
           req.paginate.limit,
         ),
       )
-      .json(data);
+      .json({ message: "Groups found", data: data });
   }),
 ];
 

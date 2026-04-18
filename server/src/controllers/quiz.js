@@ -140,7 +140,7 @@ export const listQuizzes = [
           req.paginate.limit,
         ),
       )
-      .json(data);
+      .json({ message: "Quizzes found", data: data });
   }),
 ];
 
@@ -364,7 +364,7 @@ export const deleteQuiz = asyncHandler(async (req, res) => {
   await quiz.deleteOne();
 
   // 4. Success Response
-  res.status(204).json({ message: "Quiz deleted successfully" });
+  res.status(204).json();
 });
 
 /**

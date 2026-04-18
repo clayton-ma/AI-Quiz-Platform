@@ -61,7 +61,7 @@ export default function ListAttemptPage() {
         const links = parseLinkHeader(linkHeader);
         setPaginationLinks(links);
       }
-    } catch (error) {
+    } catch (errors) {
     } finally {
       setLoading(false);
     }
