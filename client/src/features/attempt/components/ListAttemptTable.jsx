@@ -1,14 +1,14 @@
 import { Table, Text, Select, Group } from "@mantine/core";
 import { ArrowsSort, Filter } from "tabler-icons-react";
-import AttemptRow from "./AttemptRow";
+import ListAttemptRow from "./ListAttemptRow";
 
 /**
- * AttemptTable component renders a Mantine Table containing a list of quiz attempts.
+ * ListAttemptTable component renders a Mantine Table containing a list of quiz attempts.
  * It handles the layout of the attempt list and displays a fallback message if no data is available.
  *
  * @param {Object[]} attempts - Array of attempt objects to be displayed in the table.
  */
-export default function AttemptTable({
+export default function ListAttemptTable({
   attempts,
   filterStatus,
   setFilterStatus,
@@ -74,7 +74,7 @@ export default function AttemptTable({
           {/* Conditional rendering: Map through attempts if they exist, otherwise show empty state */}
           {attempts && attempts.length > 0 ? (
             attempts.map((attempt) => (
-              <AttemptRow key={attempt._id} {...attempt} />
+              <ListAttemptRow key={attempt._id} {...attempt} />
             ))
           ) : (
             <Table.Tr style={{ textAlign: "center" }}>

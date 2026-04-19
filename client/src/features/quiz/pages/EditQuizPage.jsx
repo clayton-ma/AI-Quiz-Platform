@@ -18,12 +18,16 @@ import {
 } from "@tabler/icons-react";
 import { useParams, useNavigate } from "react-router-dom";
 
+import PageTitle from "../../../components/ui/PageTitle";
+
 import {
   fetchQuizByIdForEdit,
   generateQuestions,
   updateQuiz,
   publishQuiz,
 } from "../api";
+
+import ConfirmDialog from "@/components/ui/ConfirmDialog";
 
 import { fetchGroups } from "../../group/api";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
@@ -158,6 +162,7 @@ export default function EditQuizPage() {
   const [generateOpen, setGenerateOpen] = useState(false);
   const [topics, setTopics] = useState("");
   const [numQuestions, setNumQuestions] = useState(5);
+  const [confirmPublishOpen, setConfirmPublishOpen] = useState(false);
   const { quizId } = useParams();
   const navigate = useNavigate();
 
@@ -298,22 +303,30 @@ export default function EditQuizPage() {
         numQuestions={numQuestions}
         setNumQuestions={setNumQuestions}
         onGenerate={handleGenerateQuestions}
+        loading={loading}
       />
 
-      <Group justify="space-between" mb="lg">
-        <Group>
-          <ActionIcon variant="subtle" onClick={() => navigate("/quiz")}>
-            <IconArrowLeft size={20} />
-          </ActionIcon>
-          <Title order={2}>Edit Quiz</Title>
-        </Group>
+      <ConfirmDialog
+        opened={confirmPublishOpen}
+        onClose={() => setConfirmPublishOpen(false)}
+        onConfirm={() => {
+          setConfirmPublishOpen(false);
+          handlePublish();
+        }}
+        title="Confirm Action"
+        message="Do you want to save and publish the quiz? Once published, the quiz cannot be edited."
+        confirmLabel="Confirm"
+        confirmColor="red"
+        loading={loading}
+      />
 
+      <PageTitle title="Edit Quiz" backLink="/quiz">
         <Group>
           <Button
             variant="outline"
             color="blue"
             leftSection={<IconRocket size={18} />}
-            onClick={handlePublish}
+            onClick={() => setConfirmPublishOpen(true)}
             loading={loading}
           >
             Publish
@@ -327,7 +340,7 @@ export default function EditQuizPage() {
             Save Changes
           </Button>
         </Group>
-      </Group>
+      </PageTitle>
 
       <Stack gap="xl">
         <EditQuizMetadata

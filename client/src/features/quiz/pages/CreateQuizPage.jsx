@@ -13,11 +13,17 @@ import {
 } from "@mantine/core";
 import { useForm } from "@mantine/form";
 import { useState, useEffect } from "react";
-import { IconPlus, IconArrowLeft } from "@tabler/icons-react";
+import {
+  IconPlus,
+  IconArrowLeft,
+  IconUsers,
+  IconInfoCircle,
+} from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 import { createQuiz } from "../api";
 import { fetchGroups } from "../../group/api";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
+import PageTitle from "../../../components/ui/PageTitle";
 
 /**
  * CreateQuiz component provides a form for users to initialize a new quiz.
@@ -97,12 +103,8 @@ export default function CreateQuiz() {
     <Container size="sm" py="xl">
       <Stack gap="lg">
         {/* Header with back navigation */}
-        <Group>
-          <ActionIcon variant="subtle" onClick={() => navigate("/quiz")}>
-            <IconArrowLeft size={20} />
-          </ActionIcon>
-          <Title order={2}>Create New Quiz</Title>
-        </Group>
+
+        <PageTitle title="Create New Quiz" backLink="/quiz" />
 
         <Paper withBorder p="xl" radius="md" shadow="sm">
           <form onSubmit={form.onSubmit(handleSubmit)}>
@@ -112,6 +114,7 @@ export default function CreateQuiz() {
                 placeholder="Initial Quiz Title"
                 required
                 disabled={loading}
+                leftSection={<IconInfoCircle size={16} />}
                 {...form.getInputProps("name")}
               />
 
@@ -127,6 +130,7 @@ export default function CreateQuiz() {
               <MultiSelect
                 label="Assign to Groups"
                 placeholder="Select one or more groups"
+                leftSection={<IconUsers size={16} />}
                 data={groupsData}
                 required
                 disabled={loading}
@@ -149,6 +153,7 @@ export default function CreateQuiz() {
 
               <Switch
                 label="Show instant results to students"
+                description="Students will see their score immediately after submission"
                 disabled={loading}
                 {...form.getInputProps("instant_result", { type: "checkbox" })}
               />

@@ -10,14 +10,15 @@ import {
   Divider,
 } from "@mantine/core";
 import Pagination from "../../../components/ui/Pagination";
-import { ArrowLeft, PlayerPlay } from "tabler-icons-react";
+import { IconArrowLeft, IconPlayerPlay } from "@tabler/icons-react";
 import LoadingState from "../../../components/ui/LoadingState";
 import parseLinkHeader from "../../../utils/parseLinkHeader";
 import { useNavigate, useParams } from "react-router-dom";
-import AttemptTable from "../components/AttemptTable";
+import ListAttemptTable from "../components/ListAttemptTable";
 import { fetchAttemptsByQuizId, createAttempt } from "../api";
 import { fetchQuizById } from "../../quiz/api";
 import QuizDetails from "../components/QuizDetails";
+import PageTitle from "../../../components/ui/PageTitle";
 
 /**
  * ListAttemptPage component displays all attempts made by the user for a specific quiz.
@@ -93,25 +94,17 @@ export default function ListAttemptPage() {
   return (
     <Container size="lg" py="xl">
       <Stack gap="md">
-        <Group justify="space-between">
-          {/* Navigation and Action Header */}
-          <Button
-            variant="subtle"
-            leftSection={<ArrowLeft size={16} />}
-            onClick={() => navigate("/quiz")}
-          >
-            Back to Quizzes
-          </Button>
+        <PageTitle title="Attempts of this Quiz" backLink="/quiz">
           <Button
             color="blue"
-            leftSection={<PlayerPlay size={16} />}
+            leftSection={<IconPlayerPlay size={16} />}
             onClick={handleStartNewAttempt}
             loading={actionLoading}
             disabled={loading}
           >
             Start New Attempt
           </Button>
-        </Group>
+        </PageTitle>
 
         {/* Quiz Metadata Section */}
         <Stack gap={4}>
@@ -126,7 +119,7 @@ export default function ListAttemptPage() {
             {loading ? (
               <LoadingState py="xl" size="lg" />
             ) : (
-              <AttemptTable
+              <ListAttemptTable
                 attempts={attempts}
                 filterStatus={filterStatus}
                 setFilterStatus={setFilterStatus}

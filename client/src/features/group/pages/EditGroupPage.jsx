@@ -21,6 +21,7 @@ import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import ConfirmDialog from "../../../components/ui/ConfirmDialog";
 import ManageGroupMembers from "../components/ManageGroupMembers";
 import DeleteGroup from "../components/DeleteGroup";
+import PageTitle from "../../../components/ui/PageTitle";
 
 /**
  * EditGroup component provides an interface for group administrators to
@@ -240,8 +241,7 @@ export default function EditGroup() {
 
       <form onSubmit={form.onSubmit(handleSave)}>
         <Stack gap="xl">
-          <Group justify="space-between">
-            <Title order={2}>Edit Group Settings</Title>
+          <PageTitle title="Edit Group Settings" backLink="/group">
             <Button
               leftSection={<IconDeviceFloppy size={18} />}
               type="submit"
@@ -250,7 +250,7 @@ export default function EditGroup() {
             >
               Save Changes
             </Button>
-          </Group>
+          </PageTitle>
 
           {/* General Settings */}
           <Paper withBorder p="md" radius="md">

@@ -25,6 +25,7 @@ export default function GenerateQuestionModal({
   numQuestions,
   setNumQuestions,
   onGenerate,
+  loading,
 }) {
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -40,37 +41,41 @@ export default function GenerateQuestionModal({
       centered
       radius="md"
     >
-      <form onSubmit={handleSubmit}>
-        <Stack>
-          <Textarea
-            label="Topic"
-            placeholder="e.g. Quantum Physics basics or React Hooks"
-            required
-            maxLength={500}
-            value={topics}
-            onChange={(e) => setTopics(e.target.value)}
-          />
+      {loading ? (
+        <LoadingState py="xl" message="AI is generating your questions..." />
+      ) : (
+        <form onSubmit={handleSubmit}>
+          <Stack>
+            <Textarea
+              label="Topic"
+              placeholder="e.g. Quantum Physics basics or React Hooks"
+              required
+              maxLength={500}
+              value={topics}
+              onChange={(e) => setTopics(e.target.value)}
+            />
 
-          <NumberInput
-            label="Number of Questions"
-            placeholder="Max 10"
-            max={10}
-            min={1}
-            required
-            value={numQuestions}
-            onChange={setNumQuestions}
-          />
+            <NumberInput
+              label="Number of Questions"
+              placeholder="Max 10"
+              max={10}
+              min={1}
+              required
+              value={numQuestions}
+              onChange={setNumQuestions}
+            />
 
-          <Group justify="flex-end" mt="md">
-            <Button variant="subtle" onClick={onClose}>
-              Cancel
-            </Button>
-            <Button type="submit" leftSection={<IconPlus size={18} />}>
-              Generate Quiz
-            </Button>
-          </Group>
-        </Stack>
-      </form>
+            <Group justify="flex-end" mt="md">
+              <Button variant="subtle" onClick={onClose}>
+                Cancel
+              </Button>
+              <Button type="submit" leftSection={<IconPlus size={18} />}>
+                Generate Questions
+              </Button>
+            </Group>
+          </Stack>
+        </form>
+      )}
     </Modal>
   );
 }

@@ -11,12 +11,13 @@ import {
   Divider,
   Button,
 } from "@mantine/core";
-import { IconArrowLeft } from "@tabler/icons-react";
+import { IconArrowLeft, IconCheck, IconLock } from "@tabler/icons-react";
 import { fetchAttemptById } from "../api";
 import { fetchQuizByIdForEdit, fetchQuizMetadata } from "../../quiz/api";
 import ViewQuestionList from "../components/ViewQuestionList";
 import LoadingState from "../../../components/ui/LoadingState";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
+import PageTitle from "../../../components/ui/PageTitle";
 
 /**
  * ViewAttemptPage component displays the results and details of a specific quiz attempt.
@@ -38,11 +39,10 @@ export default function ViewAttemptPage() {
       try {
         const attemptData = await fetchAttemptById(attemptId);
         setAttempt(attemptData);
-        let quizData = {};
-        if (!attemptData.questions) {
+        let quizData = await fetchQuizMetadata(attemptData.quiz_id);
+
+        if (quizData.instant_result) {
           quizData = await fetchQuizByIdForEdit(attemptData.quiz_id);
-        } else {
-          quizData = await fetchQuizMetadata(attemptData.quiz_id);
         }
         setQuiz(quizData);
       } catch (errors) {
@@ -61,16 +61,10 @@ export default function ViewAttemptPage() {
   return (
     <Container size="md" py="xl">
       <Stack gap="lg">
-        <Group>
-          {/* Navigation back to the list of attempts for this specific quiz */}
-          <Button
-            variant="subtle"
-            leftSection={<IconArrowLeft size={16} />}
-            onClick={() => navigate(`/attempt/quiz/${quiz._id}`)}
-          >
-            Back to Quiz Attempts
-          </Button>
-        </Group>
+        <PageTitle
+          title="Attempt Details"
+          backLink={`/attempt/quiz/${quiz._id}`}
+        />
 
         {/* Attempt Summary Header */}
         <Paper withBorder p="lg" radius="md" shadow="sm">
@@ -90,19 +84,38 @@ export default function ViewAttemptPage() {
                 <Badge size="xl" variant="filled" color="blue">
                   {attempt.status?.toUpperCase()}
                 </Badge>
-
+                <Badge
+                  variant="light"
+                  color={quiz.instant_result ? "green" : "orange"}
+                  size="lg"
+                  leftSection={
+                    quiz.instant_result ? (
+                      <IconCheck size={14} />
+                    ) : (
+                      <IconLock size={14} />
+                    )
+                  }
+                >
+                  {quiz.instant_result
+                    ? "Results Released Instantly"
+                    : "Results Hidden"}
+                </Badge>
                 {/* Display score if the attempt has been graded/submitted */}
                 {attempt.status === "submitted" && (
                   <Paper withBorder px="md" py="xs" radius="md" bg="gray.0">
                     <Group gap="xs">
-                      <Text fw={700} size="xl">
-                        Score:
-                      </Text>
-                      <Text fw={700} size="xl" c="blue">
-                        {attempt.score !== null
-                          ? attempt.score
-                          : "Not Released"}
-                      </Text>
+                      {quiz.instant_result ? (
+                        <>
+                          <Title order={4}>Score:</Title>
+                          <Text fw={700} size="xl" c="blue">
+                            {attempt.score !== null
+                              ? attempt.score
+                              : "Not Released"}
+                          </Text>
+                        </>
+                      ) : (
+                        <Text fw={500}>Score Hidden by Instructor</Text>
+                      )}
                     </Group>
                   </Paper>
                 )}
@@ -112,7 +125,7 @@ export default function ViewAttemptPage() {
         </Paper>
 
         {/* Detailed Question Review Section */}
-        {quiz.questions && quiz.questions.length > 0 && (
+        {quiz.instant_result && quiz.questions && quiz.questions.length > 0 && (
           <>
             <Divider label="Question Review" labelPosition="center" />
             <ViewQuestionList

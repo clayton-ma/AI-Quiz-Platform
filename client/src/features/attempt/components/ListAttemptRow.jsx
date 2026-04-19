@@ -8,12 +8,12 @@ import {
 } from "@tabler/icons-react";
 
 /**
- * AttemptRow component renders a single row within the AttemptTable.
+ * ListAttemptRow component renders a single row within the ListAttemptTable.
  * It displays attempt metadata and provides navigation actions.
  *
  * @param {Object} attempt - The attempt data object
  */
-export default function AttemptRow(attempt) {
+export default function ListAttemptRow(attempt) {
   const navigate = useNavigate();
 
   // Configuration for status badges to ensure visual consistency across the UI
