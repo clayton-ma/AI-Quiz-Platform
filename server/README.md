@@ -1,6 +1,6 @@
 # AI-Driven Quiz Platform - Backend
 
-This is the backend server for the AI-Driven Quiz Platform developed by Clayton Ma for IFN666, a RESTful API built with Node.js, Express, and MongoDB. It provides services for user authentication, group management, quiz generation via Gemini, and real-time grading.
+This is the backend server for the AI-Driven Quiz Platform developed by Clayton Ma for IFN666, a RESTful API built with Node.js, Express, and MongoDB. It provides services for user authentication, group management, question generation via Gemini, and real-time grading.
 
 ## Purpose
 

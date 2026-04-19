@@ -9,7 +9,6 @@ import { Paper, Stack, Text } from "@mantine/core";
 ========================= */
 export default function EditQuestionCard({ q, index, dispatch }) {
   const [local, setLocal] = useState(q);
-  console.log(q);
 
   useEffect(() => {
     setLocal(q);

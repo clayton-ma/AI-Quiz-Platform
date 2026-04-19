@@ -27,8 +27,6 @@ export default function EditOptionCard({
     return () => clearTimeout(timer);
   }, [text]);
 
-  console.log(key);
-
   return (
     <Group>
       <Radio value={opt.temId} onChange={onCorrect} />
