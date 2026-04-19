@@ -1,7 +1,7 @@
 {
   "v": 11,
   "id": "cmn1h2a936lnvf21m4nr6cj3t",
-  "name": "Clayton Ma - AI Quiz Platform",
+  "name": "AI Learning Platform",
   "folders": [
     {
       "v": 11,
@@ -31,7 +31,7 @@
           },
           "body": {
             "contentType": "application/json",
-            "body": "{\n  \"firstname\": \"firstname_test\",\n  \"lastname\": \"lastname_test\",\n  \"email\": \"test@example.com\",\n  \"password\": \"123456\"\n}"
+            "body": "{\n  \"firstname\": \"firstname_test\",\n  \"lastname\": \"lastname_test\",\n  \"row\": \"student\",\n  \"email\": \"test@example.com\",\n  \"password\": \"123456\"\n}"
           },
           "requestVariables": [],
           "responses": {},
@@ -52,14 +52,14 @@
             }
           ],
           "preRequestScript": "",
-          "testScript": "// This assumes your API returns { \"token\": \"abc...\" } or { \"accessToken\": \"abc...\" }\r\npw.test(\"Login successful and token saved\", () => {\r\n    pw.expect(pw.response.status).toBe(200);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    // Adjust 'data.token' based on your actual response key\r\n    if (data.token) {\r\n        pw.env.set(\"token\", data.token);\r\n        console.log(\"Token has been set to environment!\");\r\n    }\r\n});",
+          "testScript": "// This assumes your API returns { \"token\": \"abc...\" } or { \"accessToken\": \"abc...\" }\r\npw.test(\"Login successful and token saved\", () => {\r\n    pw.expect(pw.response.status).toBe(200);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    // Adjust 'data.token' based on your actual response key\r\n    if (data.data) {\r\n        pw.env.set(\"token\", data.data);\r\n        console.log(\"Token has been set to environment!\");\r\n    }\r\n});",
           "auth": {
             "authType": "none",
             "authActive": false
           },
           "body": {
             "contentType": "application/json",
-            "body": "{\n  \"email\": \"tes1t@example.com\",\n  \"password\": \"1234561111aB\"\n}"
+            "body": "{\n  \"email\": \"clayton.ma@example.com\",\n  \"password\": \"StrongPassword123!\"\n}"
           },
           "requestVariables": [],
           "responses": {},
@@ -234,14 +234,14 @@
             }
           ],
           "preRequestScript": "",
-          "testScript": "pw.test(\"Group Create successful and group ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(201);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    if (data.groupId) {\r\n        pw.env.set(\"group_id\", data.groupId);\r\n        console.log(\"Group Id has been set to environment!\");\r\n    }\r\n});",
+          "testScript": "pw.test(\"Group Create successful and group ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(201);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    if (data.data) {\r\n        pw.env.set(\"group_id\", data.data);\r\n        console.log(\"Group Id has been set to environment!\");\r\n    }\r\n});",
           "auth": {
             "authType": "none",
             "authActive": false
           },
           "body": {
             "contentType": "application/json",
-            "body": "{\n  \"name\": \"Clayton Ma Study Group1\",\n  \"members\": [\n    {\n      \"email\": \"clayton.ma@example.com\",\n      \"role\": \"admin\"\n    },\n    {\n      \"email\": \"student1@example.com\",\n      \"role\": \"member\"\n    }\n  ]\n}"
+            "body": "{\n  \"name\": \"Clayton Ma Study Group\",\n  \"members\": [\n    {\n      \"email\": \"clayton.ma@example.com\",\n      \"role\": \"admin\"\n    },\n    {\n      \"email\": \"student1@example.com\",\n      \"role\": \"member\"\n    }\n  ]\n}"
           },
           "requestVariables": [],
           "responses": {},
@@ -380,14 +380,14 @@
             }
           ],
           "preRequestScript": "",
-          "testScript": "pw.test(\"Quiz Create successful and quiz ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(201);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    if (data._id) {\r\n        pw.env.set(\"quiz_id\", data._id);\r\n        console.log(\"Quiz Id has been set to environment!\");\r\n    }\r\n});",
+          "testScript": "pw.test(\"Quiz Create successful and quiz ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(201);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    if (data.data._id) {\r\n        pw.env.set(\"quiz_id\", data.data._id);\r\n        console.log(\"Quiz Id has been set to environment!\");\r\n    }\r\n});",
           "auth": {
             "authType": "none",
             "authActive": false
           },
           "body": {
             "contentType": "application/json",
-            "body": "{\n  \"name\": \"Machine Learning Basics - Clayton Ma\",\n  \"description\": \"Quiz created by Clayton Ma for ML fundamentals\",\n  \"status\": \"draft\",\n  \"instant_result\": true,\n  \"groupIds\":[<<group_id>>]\n}"
+            "body": "{\n  \"name\": \"Machine Learning Basics - Clayton Ma\",\n  \"description\": \"Quiz created by Clayton Ma for ML fundamentals\",\n  \"status\": \"draft\",\n  \"instant_result\": true,\n  \"groupIds\": [\"<<group_id>>\"]\n}"
           },
           "requestVariables": [],
           "responses": {},
@@ -408,7 +408,7 @@
             }
           ],
           "preRequestScript": "",
-          "testScript": "pw.test(\"Quiz Updated successful and question and option ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(200);\r\n    \r\n    const data = pw.response.body;\r\n    if (data.questions) {\r\n        const questions = data.questions\r\n        if (questions.length > 0) {\r\n            pw.env.set(\"question_id\", questions[0]._id);\r\n            pw.env.set(\"option_id\", questions[0].options[0]._id);            \r\n        console.log(\"Quiz Id has been set to environment!\");\r\n        }\r\n    }\r\n});",
+          "testScript": "pw.test(\"Quiz Updated successful and question and option ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(200);\r\n    \r\n    const data = pw.response.body;\r\n    if (data.data.questions) {\r\n        const questions = data.data.questions\r\n        if (questions.length > 0) {\r\n            pw.env.set(\"question_id\", questions[0]._id);\r\n            pw.env.set(\"option_id\", questions[0].options[0]._id);            \r\n        console.log(\"Quiz Id has been set to environment!\");\r\n        }\r\n    }\r\n});",
           "auth": {
             "authType": "none",
             "authActive": false
@@ -571,12 +571,18 @@
           "v": "17",
           "name": "Release Quiz Results by ID",
           "method": "POST",
-          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>/release",
+          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>/toggle-release-results",
           "params": [],
           "headers": [
             {
               "key": "Authorization",
               "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json",
               "active": true,
               "description": ""
             }
@@ -588,8 +594,8 @@
             "authActive": false
           },
           "body": {
-            "contentType": null,
-            "body": null
+            "contentType": "application/json",
+            "body": "{\n  \"instant_result\":true\n}"
           },
           "requestVariables": [],
           "responses": {},
