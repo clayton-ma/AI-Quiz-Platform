@@ -6,7 +6,13 @@ import { Paper, Stack, Text } from "@mantine/core";
 /* =========================
    OPTION CARD (LOCAL STATE + DEBOUNCE)
 ========================= */
-export default function OptionCard({ opt, onChange, onDelete, onCorrect }) {
+export default function EditOptionCard({
+  key,
+  opt,
+  onChange,
+  onDelete,
+  onCorrect,
+}) {
   const [text, setText] = useState(opt.content);
 
   useEffect(() => {
@@ -21,9 +27,11 @@ export default function OptionCard({ opt, onChange, onDelete, onCorrect }) {
     return () => clearTimeout(timer);
   }, [text]);
 
+  console.log(key);
+
   return (
     <Group>
-      <Radio value={opt._id} onChange={onCorrect} />
+      <Radio value={opt.temId} onChange={onCorrect} />
 
       <TextInput
         style={{ flex: 1 }}

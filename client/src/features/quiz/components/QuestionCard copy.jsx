@@ -8,9 +8,14 @@ import {
   TextInput,
 } from "@mantine/core";
 import { IconTrash } from "@tabler/icons-react";
-import OptionCard from "./OptionCard";
+import EditOptionCard from "./EditOptionCard";
 
-function QuestionCard1({ question, index, removeQuestion, updateQuestion }) {
+function EditQuestionCard1({
+  question,
+  index,
+  removeQuestion,
+  updateQuestion,
+}) {
   const questionId = question.id || question._id;
 
   // ✅ Local state (prevents re-render on every keystroke upstream)
@@ -62,7 +67,7 @@ function QuestionCard1({ question, index, removeQuestion, updateQuestion }) {
 
         <Stack gap="xs" mt="xs">
           {question.options.map((option, optIndex) => (
-            <OptionCard
+            <EditOptionCard
               key={option.id || optIndex} // ⚠️ replace optIndex with stable id if possible
               optIndex={optIndex}
               option={option}
@@ -76,4 +81,4 @@ function QuestionCard1({ question, index, removeQuestion, updateQuestion }) {
 }
 
 // ✅ prevents unnecessary rerenders
-export default React.memo(QuestionCard);
+export default React.memo(EditQuestionCard);

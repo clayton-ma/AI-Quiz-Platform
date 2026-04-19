@@ -1,7 +1,7 @@
 import { Checkbox, Group, TextInput } from "@mantine/core";
 import React, { useState, useEffect, useCallback } from "react";
 
-function OptionCard1({ optIndex, option, handleOptionChange }) {
+function EditOptionCard1({ optIndex, option, handleOptionChange }) {
   const safeOption = option || { content: "", is_correct: false };
 
   // ✅ local state (for smooth typing)
@@ -51,4 +51,4 @@ function OptionCard1({ optIndex, option, handleOptionChange }) {
   );
 }
 
-export default React.memo(OptionCard);
+export default React.memo(EditOptionCard);

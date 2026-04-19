@@ -1,14 +1,15 @@
 import { useState, useEffect } from "react";
 import { Group, TextInput, Button, Radio } from "@mantine/core";
 import { IconTrash } from "@tabler/icons-react";
-import OptionCard from "./OptionCard";
+import EditOptionCard from "./EditOptionCard";
 import { Paper, Stack, Text } from "@mantine/core";
 
 /* =========================
    QUESTION CARD (LOCAL STATE)
 ========================= */
-export default function QuestionCard({ q, index, dispatch }) {
+export default function EditQuestionCard({ q, index, dispatch }) {
   const [local, setLocal] = useState(q);
+  console.log(q);
 
   useEffect(() => {
     setLocal(q);
@@ -30,7 +31,7 @@ export default function QuestionCard({ q, index, dispatch }) {
     setLocal((prev) => ({
       ...prev,
       options: prev.options.map((o) =>
-        o._id === optId ? { ...o, content: value } : o,
+        o.temId === optId ? { ...o, content: value } : o,
       ),
     }));
   };
@@ -40,7 +41,7 @@ export default function QuestionCard({ q, index, dispatch }) {
       ...prev,
       options: prev.options.map((o) => ({
         ...o,
-        is_correct: o._id === optId,
+        is_correct: o.temId === optId,
       })),
     }));
   };
@@ -52,14 +53,14 @@ export default function QuestionCard({ q, index, dispatch }) {
       ...prev,
       options: [
         ...prev.options,
-        { _id: crypto.randomUUID(), content: "", is_correct: false },
+        { temId: crypto.randomUUID(), content: "", is_correct: false },
       ],
     }));
   };
 
   const deleteOption = (optId) => {
     setLocal((prev) => {
-      const updated = prev.options.filter((o) => o._id !== optId);
+      const updated = prev.options.filter((o) => o.temId !== optId);
 
       if (!updated.some((o) => o.is_correct) && updated.length) {
         updated[0].is_correct = true;
@@ -78,7 +79,9 @@ export default function QuestionCard({ q, index, dispatch }) {
           size="xs"
           color="red"
           variant="light"
-          onClick={() => dispatch({ type: "DELETE_QUESTION", payload: q._id })}
+          onClick={() =>
+            dispatch({ type: "DELETE_QUESTION", payload: q.temId })
+          }
         >
           <IconTrash size={14} />
         </Button>
@@ -95,17 +98,17 @@ export default function QuestionCard({ q, index, dispatch }) {
       </Text>
 
       <Radio.Group
-        value={local.options.find((o) => o.is_correct)?._id}
+        value={local.options.find((o) => o.is_correct)?.temId}
         onChange={setCorrect}
       >
         <Stack gap="xs">
           {local.options.map((opt) => (
-            <OptionCard
-              key={opt._id}
+            <EditOptionCard
+              key={opt.temId}
               opt={opt}
-              onChange={(val) => updateOption(opt._id, val)}
-              onDelete={() => deleteOption(opt._id)}
-              onCorrect={() => setCorrect(opt._id)}
+              onChange={(val) => updateOption(opt.temId, val)}
+              onDelete={() => deleteOption(opt.temId)}
+              onCorrect={() => setCorrect(opt.temId)}
             />
           ))}
         </Stack>

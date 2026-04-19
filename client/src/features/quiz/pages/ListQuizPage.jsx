@@ -12,7 +12,7 @@ import {
 } from "@mantine/core";
 import Pagination from "../../../components/ui/Pagination";
 import { Search, Plus, ArrowsSort } from "tabler-icons-react";
-import QuizTable from "../components/QuizTable";
+import ListQuizTable from "../components/ListQuizTable";
 import { fetchQuizzes } from "../api";
 import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import LoadingState from "../../../components/ui/LoadingState";
@@ -113,7 +113,7 @@ export default function QuizList() {
             {loading ? (
               <LoadingState py="xl" size="lg" />
             ) : (
-              <QuizTable filteredQuizzes={quizzes} />
+              <ListQuizTable filteredQuizzes={quizzes} />
             )}
           </ScrollArea>
         </Paper>

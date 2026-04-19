@@ -10,7 +10,7 @@ import {
 } from "@mantine/core";
 import { IconTrash, IconPlus } from "@tabler/icons-react";
 import React from "react";
-import QuestionCard from "./QuestionCard";
+import EditQuestionCard from "./EditQuestionCard";
 
 export default function EditQuizQuestions({ questions, setQuestions }) {
   const addQuestion = () => {
@@ -25,13 +25,13 @@ export default function EditQuizQuestions({ questions, setQuestions }) {
   };
 
   const removeQuestion = (id) => {
-    setQuestions(questions.filter((q) => (q.id || q._id) !== id));
+    setQuestions(questions.filter((q) => (q.id || q.temId) !== id));
   };
 
   const updateQuestion = (id, field, value) => {
     setQuestions(
       questions.map((q) =>
-        (q.id || q._id) === id ? { ...q, [field]: value } : q,
+        (q.id || q.temId) === id ? { ...q, [field]: value } : q,
       ),
     );
   };
@@ -39,7 +39,7 @@ export default function EditQuizQuestions({ questions, setQuestions }) {
   //   const updateOption = (questionId,value) => {
   //     setQuestions(
   //       questions.map((q) => {
-  //         if ((q.id || q._id) !== questionId) return q;
+  //         if ((q.id || q.temId) !== questionId) return q;
   //         const newOptions = [...q.options];
   //         newOptions[optionIndex] = value;
   //         return {
@@ -55,8 +55,8 @@ export default function EditQuizQuestions({ questions, setQuestions }) {
     <>
       <Stack gap="md">
         {questions.map((question, index) => (
-          <QuestionCard
-            key={question.id || question._id}
+          <EditQuestionCard
+            key={question.id || question.temId}
             question={question}
             index={index}
             removeQuestion={removeQuestion}

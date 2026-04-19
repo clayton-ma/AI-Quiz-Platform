@@ -1,13 +1,13 @@
 import { Table, Text } from "@mantine/core";
-import QuizRow from "./QuizRow";
+import ListQuizRow from "./ListQuizRow";
 
 /**
- * QuizTable component renders a Mantine Table containing a list of quizzes.
+ * ListQuizTable component renders a Mantine Table containing a list of quizzes.
  * It handles the layout of the quiz list and displays a fallback message if no data is available.
  *
  * @param {Object[]} filteredQuizzes - Array of quiz objects to be displayed in the table.
  */
-export default function QuizTable({ filteredQuizzes }) {
+export default function ListQuizTable({ filteredQuizzes }) {
   return (
     <Table verticalSpacing="sm" highlightOnHover>
       <Table.Thead>
@@ -23,7 +23,9 @@ export default function QuizTable({ filteredQuizzes }) {
       <Table.Tbody>
         {/* Conditional rendering: Map through quizzes if they exist, otherwise show empty state */}
         {filteredQuizzes && filteredQuizzes.length > 0 ? (
-          filteredQuizzes.map((quiz) => <QuizRow key={quiz._id} {...quiz} />)
+          filteredQuizzes.map((quiz) => (
+            <ListQuizRow key={quiz._id} {...quiz} />
+          ))
         ) : (
           <Table.Tr style={{ textAlign: "center" }}>
             {/* colSpan matches the number of the elements above */}

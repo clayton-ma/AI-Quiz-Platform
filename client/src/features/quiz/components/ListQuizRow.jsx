@@ -23,9 +23,9 @@ import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { toggleInstantResult } from "../api";
 
 /**
- * QuizRow renders a single quiz row inside the quiz table.
+ * ListQuizRow renders a single quiz row inside the quiz table.
  */
-export default function QuizRow(quiz) {
+export default function ListQuizRow(quiz) {
   const navigate = useNavigate();
   const [instantResult, setInstantResult] = useState(quiz.instant_result);
 
