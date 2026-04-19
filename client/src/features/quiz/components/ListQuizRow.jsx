@@ -23,16 +23,21 @@ import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
 import { toggleInstantResult } from "../api";
 
 /**
- * ListQuizRow renders a single quiz row inside the quiz table.
+ * ListQuizRow component renders a single row within the ListQuizTable.
+ * It displays quiz metadata and provides context-aware actions based on quiz status and user permissions.
+ *
+ * @param {Object} quiz - The quiz data object including status, groups, and permissions.
  */
 export default function ListQuizRow(quiz) {
   const navigate = useNavigate();
+  // Local state for instant_result to provide immediate UI feedback when toggled
   const [instantResult, setInstantResult] = useState(quiz.instant_result);
 
   if (!quiz) return null;
 
   const groupNames = quiz.groups?.map((g) => g.name).join(", ") || "No Group";
 
+  // Configuration for status badges to ensure visual consistency
   const STATUS_CONFIG = {
     published: { color: "green", icon: <IconCircleCheck size={14} /> },
     draft: { color: "gray", icon: <IconClock size={14} /> },
@@ -44,12 +49,14 @@ export default function ListQuizRow(quiz) {
     icon: null,
   };
 
-  // ✅ TOGGLE LOGIC
+  /**
+   * Toggles the instant_result setting for a published quiz.
+   * This allows instructors to hide or reveal scores after a quiz is live.
+   */
   const handleToggleReleaseResults = async () => {
     try {
       const newValue = !instantResult;
-
-      await toggleInstantResult(quiz._id, newValue);
+      await toggleInstantResult(quiz._id, newValue); // API call
       setInstantResult(newValue);
     } catch (err) {
       ShowErrorNotification(err);
@@ -58,17 +65,19 @@ export default function ListQuizRow(quiz) {
 
   return (
     <Table.Tr>
-      {/* Title */}
+      {/* Quiz Title and Description */}
       <Table.Td>
         <Stack gap={0}>
           <Text fw={500}>{quiz.name}</Text>
 
+          {/* Truncated description for layout consistency */}
           {quiz.description && (
             <Text size="xs" c="dimmed" truncate="end" style={{ maxWidth: 250 }}>
               {quiz.description}
             </Text>
           )}
 
+          {/* Indicator for result release status */}
           <Badge
             size="xs"
             variant="dot"
@@ -79,7 +88,7 @@ export default function ListQuizRow(quiz) {
         </Stack>
       </Table.Td>
 
-      {/* Status */}
+      {/* Quiz Status Badge */}
       <Table.Td>
         <Badge
           color={config.color}
@@ -91,7 +100,7 @@ export default function ListQuizRow(quiz) {
         </Badge>
       </Table.Td>
 
-      {/* Groups */}
+      {/* Assigned Groups with Tooltip for overflow */}
       <Table.Td>
         <Tooltip label={groupNames} multiline w={220} withArrow>
           <Text size="sm" truncate="end" style={{ maxWidth: 150 }}>
@@ -100,7 +109,7 @@ export default function ListQuizRow(quiz) {
         </Tooltip>
       </Table.Td>
 
-      {/* Updated */}
+      {/* Formatted Last Updated Date */}
       <Table.Td>
         <Text size="sm">
           {new Date(quiz.updatedAt).toLocaleString([], {
@@ -110,10 +119,10 @@ export default function ListQuizRow(quiz) {
         </Text>
       </Table.Td>
 
-      {/* Actions */}
+      {/* Contextual Action Buttons */}
       <Table.Td>
         <Group gap="xs" wrap="nowrap">
-          {/* Attempt */}
+          {/* View/Attempt: Available for all users on published quizzes */}
           {quiz.status === "published" && (
             <ActionIcon
               variant="subtle"
@@ -125,7 +134,7 @@ export default function ListQuizRow(quiz) {
             </ActionIcon>
           )}
 
-          {/* Edit */}
+          {/* Edit: Only for admins and only if quiz is still in draft */}
           {quiz.isAdmin && quiz.status === "draft" && (
             <ActionIcon
               variant="subtle"
@@ -137,7 +146,7 @@ export default function ListQuizRow(quiz) {
             </ActionIcon>
           )}
 
-          {/* ✅ TOGGLE BUTTON */}
+          {/* Toggle Results: Admin-only control for published quizzes */}
           {quiz.isAdmin && quiz.status === "published" && (
             <ActionIcon
               variant="subtle"

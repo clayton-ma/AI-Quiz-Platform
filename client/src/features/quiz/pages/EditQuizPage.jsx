@@ -13,7 +13,6 @@ import {
   IconPlus,
   IconDeviceFloppy,
   IconRocket,
-  IconArrowLeft,
   IconSparkles,
 } from "@tabler/icons-react";
 import { useParams, useNavigate } from "react-router-dom";
@@ -37,14 +36,12 @@ import EditQuestionCard from "../components/EditQuestionCard";
 import EditQuizMetadata from "../components/EditQuizMetadata";
 import GenerateQuestionModal from "../components/GenerateQuestionModal";
 
-// Since this page has complex state management with nested structures (quiz metadata + list of questions with options), we will use useReducer for better state handling and immutability.
-// We tried to use simple useState with nested objects but it became cumbersome to update deeply nested state (like updating a specific question's content or options) without mutating state directly, which can lead to bugs. The reducer pattern allows us to centralize all state updates in one place and makes it easier to reason about how state changes in response to different actions (like adding a question, updating metadata, etc.). It also improves code readability and maintainability as the logic for state updates is organized and predictable.
-
-// Initial state structure for the quiz being edited
+/**
+ * Initial state structure for the quiz being edited.
+ */
 const initialState = {
   metadata: {
     name: "",
-    temId: undefined, //id for client only
     description: "",
     groupIds: [],
     instant_result: false,
@@ -53,12 +50,14 @@ const initialState = {
   questions: [],
 };
 
-// Reducer function to manage quiz state updates based on dispatched actions
+/**
+ * Reducer function to manage quiz state updates.
+ * Handles complex nested structures for metadata and questions.
+ */
 function reducer(state, action) {
   switch (action.type) {
-    // Replace the entire quiz state (metadata + questions) when loading from server or after generating questions to ensure consistency. This is especially important after generating questions, as we want to replace the old questions with the newly generated ones while keeping the metadata intact.+
-    // When we load the quiz data from the server, we set both metadata and questions in one action to ensure state consistency.
     case "SET_QUIZ":
+      // Replace entire state when loading from server
       return {
         ...state,
         metadata: {
@@ -73,12 +72,12 @@ function reducer(state, action) {
         questions: action.payload.questions,
       };
 
-    // Replace only the metadata fields when they are updated in the EditQuizMetadata component. This allows us to keep the questions intact while updating quiz-level information like name, description, groups, etc.
     case "SET_METADATA":
+      // Update quiz-level settings
       return { ...state, metadata: { ...state.metadata, ...action.payload } };
 
-    // Add a new question with default empty content and options. We set temId to undefined for new questions so that when we send the data to the server, it knows to create a new question instead of trying to update an existing one. The server will generate a valid ObjectId for the new question when it is saved.
     case "ADD_QUESTION":
+      // Append a single blank question
       return {
         ...state,
         questions: [
@@ -94,8 +93,8 @@ function reducer(state, action) {
         ],
       };
 
-    // Add multiple new questions with default empty content and options. We set temId to undefined for new questions so that when we send the data to the server, it knows to create a new question instead of trying to update an existing one. The server will generate a valid ObjectId for the new question when it is saved.
     case "ADD_QUESTIONS":
+      // Bulk add questions (usually from AI generator)
       return {
         ...state,
         questions: [
@@ -125,15 +124,15 @@ function reducer(state, action) {
         ],
       };
 
-    // Delete a question by filtering it out of the questions array based on its temId. This ensures immutability by creating a new array without the deleted question instead of mutating the existing state directly.
     case "DELETE_QUESTION":
+      // Remove question by temporary ID
       return {
         ...state,
         questions: state.questions.filter((q) => q.temId !== action.payload),
       };
 
-    // Sync updates to a specific question by mapping over the questions array and replacing the question that matches the temId with the updated question data. This allows us to update a specific question's content or options without affecting other questions in the state. We rely on temId to identify which question to update, and we ensure that the updated question data is correctly merged into the state while keeping the rest of the questions unchanged.
     case "SYNC_QUESTION":
+      // Update a specific question's content/options
       return {
         ...state,
         questions: state.questions.map((q) =>
@@ -141,8 +140,8 @@ function reducer(state, action) {
         ),
       };
 
-    // Replace the entire questions array when we want to set a new list of questions, such as after generating questions from the AI generator. This allows us to easily replace all existing questions with the newly generated ones while keeping the quiz metadata intact. We use this action to ensure that the state is updated in an immutable way by creating a new array of questions instead of mutating the existing state directly.
     case "SET_QUESTIONS":
+      // Overwrite all questions
       return {
         ...state,
         questions: action.payload,
@@ -153,10 +152,12 @@ function reducer(state, action) {
   }
 }
 
-// The EditQuizPage component is responsible for loading the quiz data for editing, managing the quiz state using a reducer, and providing UI for editing quiz metadata and questions. It also handles actions like adding questions, generating questions using AI, saving changes, and publishing the quiz. The component uses various hooks for state management, side effects, and navigation, and it interacts with the API to fetch and update quiz data.
+/**
+ * EditQuizPage component provides a comprehensive interface for instructors to
+ * modify quiz settings, manage questions manually, or generate them using AI.
+ */
 export default function EditQuizPage() {
   const [state, dispatch] = useReducer(reducer, initialState);
-  // As groupp data is a list of available list, it will not be changed after initial definition and not be uploaded to server. It will use a separate state.
   const [groupsData, setGroupsData] = useState([]);
   const [loading, setLoading] = useState(true);
   const [generateOpen, setGenerateOpen] = useState(false);
@@ -166,13 +167,13 @@ export default function EditQuizPage() {
   const { quizId } = useParams();
   const navigate = useNavigate();
 
-  // Load quiz and group data from server
+  // Load quiz and group data on component mount
   useEffect(() => {
     const load = async () => {
       try {
         const quiz = await fetchQuizByIdForEdit(quizId);
 
-        // if the quiz is already published, show error and redirect to quiz attempt page, as published quizzes cannot be edited
+        // Prevent editing published quizzes
         if (quiz.status === "published") {
           ShowNotification({
             title: "Access Denied",
@@ -182,7 +183,7 @@ export default function EditQuizPage() {
           return navigate(`/quiz/attempt/${quizId}`);
         }
 
-        // fetch groups that the user is admin of.
+        // Fetch groups where user has admin privileges
         const groups = await fetchGroups({ role: "admin" });
         setGroupsData(
           groups.data.map((g) => ({
@@ -191,7 +192,7 @@ export default function EditQuizPage() {
           })),
         );
 
-        // Set all quiz data with data from server
+        // Initialize reducer state with server data
         dispatch({
           type: "SET_QUIZ",
           payload: {
@@ -222,12 +223,16 @@ export default function EditQuizPage() {
     load();
   }, [quizId]);
 
-  // Add a new question with blank content and default options
+  /**
+   * Dispatches action to add a blank question.
+   */
   const addQuestion = useCallback(() => {
     dispatch({ type: "ADD_QUESTION" });
   }, []);
 
-  // Generate questions using AI
+  /**
+   * Calls AI API to generate questions based on user-provided topics.
+   */
   const handleGenerateQuestions = useCallback(async () => {
     try {
       setLoading(true);
@@ -256,9 +261,11 @@ export default function EditQuizPage() {
     }
   }, [topics, numQuestions, quizId]);
 
+  /**
+   * Saves current quiz state (metadata and questions) to the backend.
+   */
   const saveQuiz = useCallback(async () => {
     try {
-      // the temId is only for client side. the server will replace and generate a new valid ObjectId for each question when saving to database. So we don't need to assign _id for each question here.
       const payload = {
         ...state.metadata,
         questions: state.questions,
@@ -276,9 +283,11 @@ export default function EditQuizPage() {
     }
   }, [state, quizId]);
 
+  /**
+   * Saves and then publishes the quiz, making it live for students.
+   */
   const handlePublish = useCallback(async () => {
     try {
-      // Before publishing, the quiz will be saved first.
       await saveQuiz();
       await publishQuiz(quizId);
       navigate(`/quiz/${quizId}/attempts`);
@@ -292,9 +301,9 @@ export default function EditQuizPage() {
     }
   }, [saveQuiz, quizId, navigate]);
 
-  // UI
   return (
     <Container size="md" py="xl">
+      {/* AI Generation Interface */}
       <GenerateQuestionModal
         opened={generateOpen}
         onClose={() => setGenerateOpen(false)}
@@ -306,6 +315,7 @@ export default function EditQuizPage() {
         loading={loading}
       />
 
+      {/* Final Publication Confirmation */}
       <ConfirmDialog
         opened={confirmPublishOpen}
         onClose={() => setConfirmPublishOpen(false)}
@@ -320,6 +330,7 @@ export default function EditQuizPage() {
         loading={loading}
       />
 
+      {/* Header Actions */}
       <PageTitle title="Edit Quiz" backLink="/quiz">
         <Group>
           <Button
@@ -343,6 +354,7 @@ export default function EditQuizPage() {
       </PageTitle>
 
       <Stack gap="xl">
+        {/* Quiz Settings Section */}
         <EditQuizMetadata
           metadata={state.metadata}
           dispatch={dispatch}
@@ -351,6 +363,7 @@ export default function EditQuizPage() {
 
         <Divider label="Questions" labelPosition="center" />
 
+        {/* Questions Management Section */}
         <Group justify="space-between">
           <Title order={4}>Quiz Questions ({state.questions.length})</Title>
           <Button
@@ -362,6 +375,7 @@ export default function EditQuizPage() {
           </Button>
         </Group>
 
+        {/* List of Question Cards */}
         <Stack gap="md">
           {state.questions.map((q, index) => (
             <EditQuestionCard
@@ -372,6 +386,7 @@ export default function EditQuizPage() {
             />
           ))}
 
+          {/* Manual Addition Trigger */}
           <Button
             variant="outline"
             leftSection={<IconPlus size={18} />}

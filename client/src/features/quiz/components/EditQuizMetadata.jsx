@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useMemo } from "react";
 import {
   TextInput,
   Textarea,
@@ -20,16 +20,21 @@ import { IconSettings, IconInfoCircle, IconUsers } from "@tabler/icons-react";
  * EditQuizMetadata component handles the quiz settings.
  * Optimized with local state and debounced dispatch to prevent parent re-renders on every keystroke.
  */
-function EditQuizMetadata({ metadata, dispatch, groupsData }) {
+export default function EditQuizMetadata({ metadata, dispatch, groupsData }) {
   const [local, setLocal] = useState(metadata);
+  const [isSyncing, setIsSyncing] = useState(false);
 
   // Configuration for status badges
-  const STATUS_CONFIG = {
-    published: { color: "green" },
-    draft: { color: "gray" },
-    archived: { color: "red" },
-  };
+  const STATUS_CONFIG = useMemo(
+    () => ({
+      published: { color: "green" },
+      draft: { color: "gray" },
+      archived: { color: "red" },
+    }),
+    [],
+  );
 
+  // Keep local state in sync when parent metadata changes (e.g. after a save or initial load)
   useEffect(() => {
     setLocal(metadata);
   }, [
@@ -40,11 +45,14 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
     metadata.instant_result,
   ]);
 
+  // Debounce effect: Sync local changes to the parent reducer after 300ms of inactivity
   useEffect(() => {
     const timer = setTimeout(() => {
       // Only dispatch if local state actually differs from metadata to avoid loops
       if (JSON.stringify(local) !== JSON.stringify(metadata)) {
+        setIsSyncing(true);
         dispatch({ type: "SET_METADATA", payload: local });
+        setIsSyncing(false);
       }
     }, 300);
 
@@ -55,11 +63,14 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
     setLocal((prev) => ({ ...prev, [field]: value }));
   }, []);
 
+  // Helper handlers for different input types
   const handleTextInput = (field) => (e) => handleChange(field, e.target.value);
   const handleSwitch = (field) => (e) =>
     handleChange(field, e.currentTarget.checked);
 
+  // UI for quiz metadata editing, including title, description, group assignment, and instant result toggle
   return (
+    // Main container for quiz settings
     <Paper withBorder p="xl" radius="md" shadow="sm">
       <Stack gap="lg">
         <Group justify="space-between" align="center">
@@ -70,6 +81,7 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
             <Title order={4}>Quiz Configuration</Title>
           </Group>
           <Group gap="xs">
+            {/* Status indicator */}
             <Badge
               color={STATUS_CONFIG[local.status]?.color || "blue"}
               variant="light"
@@ -82,6 +94,7 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
 
         <Divider label="General Information" labelPosition="left" />
 
+        {/* Quiz Title Input */}
         <TextInput
           label="Quiz Title"
           placeholder="Enter quiz title"
@@ -91,6 +104,7 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
           leftSection={<IconInfoCircle size={16} />}
         />
 
+        {/* Quiz Description Input */}
         <Textarea
           label="Description"
           placeholder="Enter quiz description"
@@ -103,6 +117,7 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
         <Divider label="Access & Results" labelPosition="left" />
 
         <SimpleGrid cols={{ base: 1, sm: 2 }} spacing="md">
+          {/* Group Assignment MultiSelect */}
           <MultiSelect
             label="Assign to Groups"
             leftSection={<IconUsers size={16} />}
@@ -115,6 +130,7 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
             nothingFoundMessage="Nothing found..."
           />
 
+          {/* Instant Results Toggle */}
           <Stack justify="flex-end" pb={5}>
             <Switch
               label="Show instant results to students"
@@ -128,5 +144,3 @@ function EditQuizMetadata({ metadata, dispatch, groupsData }) {
     </Paper>
   );
 }
-
-export default React.memo(EditQuizMetadata);

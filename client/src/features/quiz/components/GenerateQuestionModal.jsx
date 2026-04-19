@@ -1,22 +1,18 @@
 import {
   Modal,
   NumberInput,
-  Switch,
-  Select,
   Button,
   Textarea,
   Stack,
   Group,
 } from "@mantine/core";
-import { useForm } from "@mantine/form";
-import { useState } from "react";
 import { IconPlus } from "@tabler/icons-react";
-import { useNavigate } from "react-router-dom";
 import LoadingState from "../../../components/ui/LoadingState";
-import { generateQuestions } from "../api";
-import ShowErrorNotification from "@/components/ui/ShowErrorNotification";
-import ShowNotification from "../../../components/ui/ShowNotification";
 
+/**
+ * GenerateQuestionModal provides an interface for users to input topics
+ * and specify the number of questions they want the AI to generate for a quiz.
+ */
 export default function GenerateQuestionModal({
   opened,
   onClose,
@@ -27,6 +23,7 @@ export default function GenerateQuestionModal({
   onGenerate,
   loading,
 }) {
+  // Handle form submission and trigger the generation callback
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!topics.trim()) return;
@@ -42,10 +39,12 @@ export default function GenerateQuestionModal({
       radius="md"
     >
       {loading ? (
+        /* Show loading state while AI is processing the request */
         <LoadingState py="xl" message="AI is generating your questions..." />
       ) : (
         <form onSubmit={handleSubmit}>
           <Stack>
+            {/* Input for the subject matter of the quiz */}
             <Textarea
               label="Topic"
               placeholder="e.g. Quantum Physics basics or React Hooks"
@@ -55,6 +54,7 @@ export default function GenerateQuestionModal({
               onChange={(e) => setTopics(e.target.value)}
             />
 
+            {/* Limit the number of questions to prevent API timeouts or excessive costs */}
             <NumberInput
               label="Number of Questions"
               placeholder="Max 10"

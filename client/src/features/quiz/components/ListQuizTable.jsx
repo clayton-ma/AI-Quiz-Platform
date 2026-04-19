@@ -2,17 +2,17 @@ import { Table, Text } from "@mantine/core";
 import ListQuizRow from "./ListQuizRow";
 
 /**
- * ListQuizTable component renders a Mantine Table containing a list of quizzes.
- * It handles the layout of the quiz list and displays a fallback message if no data is available.
+ * ListQuizTable component renders a structured Mantine Table for quiz data.
+ * It serves as a container for ListQuizRow components and handles empty states.
  *
- * @param {Object[]} filteredQuizzes - Array of quiz objects to be displayed in the table.
+ * @param {Object[]} props.filteredQuizzes - Array of quiz objects to be displayed.
  */
 export default function ListQuizTable({ filteredQuizzes }) {
   return (
     <Table verticalSpacing="sm" highlightOnHover>
       <Table.Thead>
         <Table.Tr>
-          {/* Define the structure of the quiz list */}
+          {/* Table Headers: Define the metadata columns for the quiz list */}
           <Table.Th>Quiz Name</Table.Th>
           <Table.Th>Status</Table.Th>
           <Table.Th>Group</Table.Th>
@@ -20,15 +20,16 @@ export default function ListQuizTable({ filteredQuizzes }) {
           <Table.Th>Actions</Table.Th>
         </Table.Tr>
       </Table.Thead>
+
       <Table.Tbody>
-        {/* Conditional rendering: Map through quizzes if they exist, otherwise show empty state */}
+        {/* Conditional rendering: Map through quizzes if data exists, otherwise show a fallback message */}
         {filteredQuizzes && filteredQuizzes.length > 0 ? (
           filteredQuizzes.map((quiz) => (
             <ListQuizRow key={quiz._id} {...quiz} />
           ))
         ) : (
-          <Table.Tr style={{ textAlign: "center" }}>
-            {/* colSpan matches the number of the elements above */}
+          <Table.Tr>
+            {/* colSpan matches the number of Th elements above to center the text */}
             <Table.Td colSpan={5}>
               <Text ta="center" c="dimmed" py="xl">
                 No quizzes found matching your criteria.

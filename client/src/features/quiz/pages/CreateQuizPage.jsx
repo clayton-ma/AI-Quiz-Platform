@@ -9,7 +9,6 @@ import {
   Container,
   Paper,
   Title,
-  ActionIcon,
 } from "@mantine/core";
 import { useForm } from "@mantine/form";
 import { useState, useEffect } from "react";
@@ -30,8 +29,8 @@ import PageTitle from "../../../components/ui/PageTitle";
  * It requires the user to be an admin of at least one group to assign the quiz.
  */
 export default function CreateQuiz() {
-  const [loading, setLoading] = useState(false);
-  const [groupsData, setGroupsData] = useState([]); // Stores groups where user is admin
+  const [loading, setLoading] = useState(false); // Controls loading state for API calls
+  const [groupsData, setGroupsData] = useState([]); // Stores formatted groups where user is admin
   const navigate = useNavigate();
 
   // Initialize form with validation
@@ -50,14 +49,13 @@ export default function CreateQuiz() {
     },
   });
 
-  // Fetch groups where the current user has admin privileges on mount
+  // Fetch groups where the current user has admin privileges on component mount
   useEffect(() => {
     const loadGroups = async () => {
       try {
         setLoading(true);
         const { data: adminGroups } = await fetchGroups({ role: "admin" });
 
-        // If user is an admin of any groups, format them for the MultiSelect component
         if (adminGroups) {
           // Format data for Mantine MultiSelect
           setGroupsData(
@@ -102,8 +100,7 @@ export default function CreateQuiz() {
   return (
     <Container size="sm" py="xl">
       <Stack gap="lg">
-        {/* Header with back navigation */}
-
+        {/* Reusable page header with back navigation to quiz list */}
         <PageTitle title="Create New Quiz" backLink="/quiz" />
 
         <Paper withBorder p="xl" radius="md" shadow="sm">
@@ -118,6 +115,7 @@ export default function CreateQuiz() {
                 {...form.getInputProps("name")}
               />
 
+              {/* Optional description for the quiz context */}
               <Textarea
                 label="Description"
                 placeholder="Description of the quiz"
@@ -151,6 +149,7 @@ export default function CreateQuiz() {
                 {...form.getInputProps("groupIds")}
               />
 
+              {/* Toggle for immediate feedback after student submission */}
               <Switch
                 label="Show instant results to students"
                 description="Students will see their score immediately after submission"
@@ -158,6 +157,7 @@ export default function CreateQuiz() {
                 {...form.getInputProps("instant_result", { type: "checkbox" })}
               />
 
+              {/* Submission button triggers form validation and API call */}
               <Group justify="flex-end" mt="md">
                 <Button
                   fullWidth

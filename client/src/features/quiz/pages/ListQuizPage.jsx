@@ -33,6 +33,9 @@ export default function QuizList() {
 
   const navigate = useNavigate();
 
+  /**
+   * Fetches the list of quizzes from the API based on current filters, sorting, and pagination.
+   */
   const initQuizzes = async () => {
     setLoading(true);
     try {
@@ -62,13 +65,17 @@ export default function QuizList() {
     initQuizzes();
   }, [page, search, sortBy]);
 
+  /**
+   * Navigates to the quiz creation form.
+   */
   const handleCreateQuiz = () => {
     navigate("/quiz/create-quiz");
   };
 
   return (
     <Container size="lg" py="md">
-      <Stack spacing="md">
+      <Stack gap="md">
+        {/* Page Header */}
         <Group justify="space-between">
           <Title order={2}>Available Quizzes</Title>
           <Button leftSection={<Plus size={18} />} onClick={handleCreateQuiz}>
@@ -76,7 +83,7 @@ export default function QuizList() {
           </Button>
         </Group>
 
-        {/* Filters Section */}
+        {/* Search and Sort Filters */}
         <Paper withBorder p="md" radius="md">
           <Group wrap="nowrap">
             <TextInput
@@ -85,9 +92,7 @@ export default function QuizList() {
               value={search}
               onChange={(e) => setSearch(e.currentTarget.value)}
               flex={1}
-              onChangeCapture={() => {
-                setPage(1); // Reset to first page on search
-              }}
+              onChangeCapture={() => setPage(1)}
             />
             <Select
               placeholder="Sort by"
@@ -107,7 +112,7 @@ export default function QuizList() {
           </Group>
         </Paper>
 
-        {/* Data Table Section */}
+        {/* Quiz Data Table */}
         <Paper withBorder radius="md">
           <ScrollArea>
             {loading ? (
@@ -118,7 +123,7 @@ export default function QuizList() {
           </ScrollArea>
         </Paper>
 
-        {/* Pagination Section */}
+        {/* Pagination Controls */}
         <Group justify="center" mt="md">
           <Pagination
             paginationLinks={paginationLinks}
