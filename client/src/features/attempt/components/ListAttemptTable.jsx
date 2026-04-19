@@ -46,24 +46,16 @@ export default function ListAttemptTable({
           <Table.Tr>
             {/* Table Headers: Define the structure of the attempt list */}
             <Table.Th
-              style={{ cursor: "pointer" }}
-              onClick={() =>
-                setSortBy(sortBy === "status" ? "-status" : "status")
-              }
+
             >
               Status
             </Table.Th>
             <Table.Th
-              style={{ cursor: "pointer" }}
-              onClick={() =>
-                setSortBy(sortBy === "updatedAt" ? "-updatedAt" : "updatedAt")
-              }
+
             >
               Last Updated
             </Table.Th>
             <Table.Th
-              style={{ cursor: "pointer" }}
-              onClick={() => setSortBy(sortBy === "score" ? "-score" : "score")}
             >
               # Correct
             </Table.Th>

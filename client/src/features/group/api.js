@@ -22,7 +22,7 @@ export const fetchGroups = async (params = {}) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch groups");
+    throw new Error(errors.message || "Failed to fetch groups",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -46,7 +46,7 @@ export const fetchGroupById = async (groupId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch group");
+    throw new Error(errors.message || "Failed to fetch group",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -74,7 +74,7 @@ export const createGroup = async (groupData) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to create group");
+    throw new Error(errors.message || "Failed to create group",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -103,7 +103,7 @@ export const updateGroup = async (groupId, groupData) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to update group");
+    throw new Error(errors.message || "Failed to update group",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -126,6 +126,6 @@ export const deleteGroup = async (groupId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to delete group");
+    throw new Error(errors.message || "Failed to delete group",{ cause: errors.errors||undefined });
   }
 };

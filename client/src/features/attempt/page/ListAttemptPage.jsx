@@ -59,7 +59,7 @@ export default function ListAttemptPage() {
         const quiz = await fetchQuizById(quizId);
         setQuiz(quiz);
 
-        const linkHeader = response.headers?.link || "";
+        const linkHeader = response.linkHeader || "";
         const links = parseLinkHeader(linkHeader);
         setPaginationLinks(links);
       }

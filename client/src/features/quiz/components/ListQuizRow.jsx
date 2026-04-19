@@ -129,6 +129,7 @@ export default function ListQuizRow(quiz) {
               color="blue"
               onClick={() => navigate(`/attempt/quiz/${quiz._id}`)}
               title="Attempt Quiz"
+              aria-label="Attempt Quiz"
             >
               <IconEye size={18} />
             </ActionIcon>
@@ -141,6 +142,7 @@ export default function ListQuizRow(quiz) {
               color="orange"
               onClick={() => navigate(`/quiz/edit-quiz/${quiz._id}`)}
               title="Edit Quiz"
+              aria-label="Edit Quiz"
             >
               <IconEdit size={18} />
             </ActionIcon>
@@ -153,6 +155,7 @@ export default function ListQuizRow(quiz) {
               color={instantResult ? "red" : "green"}
               onClick={handleToggleReleaseResults}
               title={instantResult ? "Disable Results" : "Enable Results"}
+              aria-label={instantResult ? "Disable Results" : "Enable Results"}
             >
               {instantResult ? (
                 <IconSendOff size={18} />

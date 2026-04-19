@@ -14,7 +14,7 @@ export const fetchUser = async () => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch user");
+    throw new Error(errors.message || "Failed to fetch user",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -42,7 +42,7 @@ export const updateUser = async (userData) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to update user");
+    throw new Error(errors.message || "Failed to update user",{ cause: errors.errors||undefined });
   }
 
   // Return the data

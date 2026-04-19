@@ -12,7 +12,7 @@
 .logo {
   max-width: 200px;
 
-  @media (max-width: $mantine-breakpoint-sm) {
+  @media (max-width: 48em) {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -22,7 +22,7 @@
 .description {
   margin-top: 5px;
 
-  @media (max-width: $mantine-breakpoint-sm) {
+  @media (max-width: 48em) {
     margin-top: var(--mantine-spacing-xs);
     text-align: center;
   }
@@ -32,7 +32,7 @@
   display: flex;
   justify-content: space-between;
 
-  @media (max-width: $mantine-breakpoint-sm) {
+  @media (max-width: 48em) {
     flex-direction: column;
     align-items: center;
   }
@@ -42,7 +42,7 @@
   display: flex;
   flex-wrap: wrap;
 
-  @media (max-width: $mantine-breakpoint-sm) {
+  @media (max-width: 48em) {
     display: none;
   }
 }
@@ -81,13 +81,13 @@
   border-top: 1px solid
     light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-4));
 
-  @media (max-width: $mantine-breakpoint-sm) {
+  @media (max-width: 48em) {
     flex-direction: column;
   }
 }
 
 .social {
-  @media (max-width: $mantine-breakpoint-sm) {
+  @media (max-width: 48em) {
     margin-top: var(--mantine-spacing-xs);
   }
 }

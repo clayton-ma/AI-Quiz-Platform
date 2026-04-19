@@ -50,7 +50,8 @@ export default function ListAttemptRow(attempt) {
       {/* Score */}
       <Table.Td>
         <Text size="sm" fw={500}>
-          {attempt.score != null ? `${attempt.score}` : "Not Released"}
+          {attempt.score ==undefined? "Not Released":attempt.status != "submitted" ?  "Not Submitted":`${attempt.score}` }
+
         </Text>
       </Table.Td>
 
@@ -65,6 +66,7 @@ export default function ListAttemptRow(attempt) {
                 navigate(`/attempt/take/${attempt.quiz_id}/${attempt._id}`)
               }
               title="Continue Attempt"
+              aria-label="Continue Attempt"
             >
               <IconPlayerPlay size={18} />
             </ActionIcon>
@@ -74,6 +76,7 @@ export default function ListAttemptRow(attempt) {
               color="blue"
               onClick={() => navigate(`/attempt/view-attempt/${attempt._id}`)}
               title="View Results"
+              aria-label="View Results"
             >
               <IconEye size={18} />
             </ActionIcon>

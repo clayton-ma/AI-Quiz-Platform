@@ -10,6 +10,7 @@ export default function PageTitle({ title, backLink, children }) {
         <Group gap="sm" align="center">
           <Tooltip label="Go back" withArrow position="bottom">
             <ActionIcon
+              aria-label="Go back"
               variant="light"
               size="lg"
               radius="md"

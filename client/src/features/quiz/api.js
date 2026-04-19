@@ -26,7 +26,7 @@ export const fetchQuizzes = async (params = {}) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch quizzes");
+    throw new Error(errors.message || "Failed to fetch quizzes",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -50,7 +50,7 @@ export const fetchQuizById = async (quizId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch quiz");
+    throw new Error(errors.message || "Failed to fetch quiz",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -73,7 +73,7 @@ export const fetchQuizMetadata = async (quizId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch quiz");
+    throw new Error(errors.message || "Failed to fetch quiz",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -96,7 +96,7 @@ export const fetchQuizByIdForEdit = async (quizId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch quiz");
+    throw new Error(errors.message || "Failed to fetch quiz",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -124,7 +124,7 @@ export const createQuiz = async (quizData) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to create quiz");
+    throw new Error(errors.message || "Failed to create quiz",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -153,7 +153,7 @@ export const updateQuiz = async (quizId, quizData) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to update quiz");
+    throw new Error(errors.message || "Failed to update quiz",{ cause: errors.errors||undefined });
   }
   // Return the data
   const { data } = await response.json();
@@ -175,7 +175,7 @@ export const deleteQuiz = async (quizId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to delete quiz");
+    throw new Error(errors.message || "Failed to delete quiz",{ cause: errors.errors||undefined });
   }
 };
 
@@ -200,7 +200,7 @@ export const generateQuestions = async (topic, numQuestions) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to generate questions");
+    throw new Error(errors.message || "Failed to generate questions",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -217,14 +217,14 @@ export const generateQuestions = async (topic, numQuestions) => {
 export const publishQuiz = async (quizId) => {
   // Call api
   const response = await fetch(`${API_BASE_URL}/quiz/${quizId}/publish`, {
-    method: "POST",
+    method: "PUT",
     headers: getAuthHeader(),
   });
 
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to publish quiz");
+    throw new Error(errors.message || "Failed to publish quiz",{ cause: errors.errors||undefined });
   }
 };
 
@@ -239,7 +239,7 @@ export const toggleInstantResult = async (quizId, instant_result) => {
   const response = await fetch(
     `${API_BASE_URL}/quiz/${quizId}/toggle-release-results`,
     {
-      method: "POST",
+      method: "PUT",
       headers: {
         "Content-Type": "application/json",
         ...getAuthHeader(),
@@ -251,6 +251,6 @@ export const toggleInstantResult = async (quizId, instant_result) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to release quiz results");
+    throw new Error(errors.message || "Failed to release quiz results",{ cause: errors.errors||undefined });
   }
 };

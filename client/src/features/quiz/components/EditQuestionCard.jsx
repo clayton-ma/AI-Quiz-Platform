@@ -7,7 +7,6 @@ import {
   Paper,
   Stack,
   Text,
-  ActionIcon,
   Tooltip,
 } from "@mantine/core";
 import { IconTrash, IconPlus } from "@tabler/icons-react";

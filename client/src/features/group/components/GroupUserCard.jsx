@@ -73,6 +73,7 @@ export default function GroupUserCard({
             variant="subtle"
             onClick={() => removeUser(email, isAdmin)}
             disabled={isAdmin && !canRemove}
+            aria-label="Remove user"
           >
             <IconTrash size={16} />
           </MantineActionIcon>

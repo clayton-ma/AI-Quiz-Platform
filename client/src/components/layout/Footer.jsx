@@ -7,6 +7,7 @@ import {
   Stack,
 } from "@mantine/core";
 import { Link } from "react-router-dom";
+import { IconBrain } from '@tabler/icons-react';
 import classes from "./Footer.module.css";
 
 const data = [
@@ -49,7 +50,12 @@ export default function Footer() {
         display={{ base: "block", md: "flex" }}
       >
         <Stack className={classes.logo} gap="sm">
-          <img src="/logo.png" alt="Logo" style={{ width: 40, height: 40 }} />
+                      <Group gap={8} align="center">
+              <IconBrain size={28} stroke={1.8} />
+              <Text fw={700} size="lg" variant="gradient" gradient={{ from: "blue", to: "cyan" }}>
+                QuizAI
+              </Text>
+            </Group>
           <Text size="xs" c="dimmed" className={classes.description}>
             AI-powered quiz platform for students and teachers.
           </Text>

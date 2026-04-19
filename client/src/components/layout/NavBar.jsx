@@ -7,6 +7,7 @@ import {
   IconCoin,
   IconFingerprint,
   IconNotification,
+  IconBrain
 } from "@tabler/icons-react";
 
 import {
@@ -103,7 +104,12 @@ export default function NavBar() {
     <Box>
       <header className={classes.header}>
         <Group justify="space-between" h="100%">
-          <img src="/logo.png" alt="Logo" style={{ width: 40, height: 40 }} />
+            <Group gap={8} align="center">
+    <IconBrain size={28} stroke={1.8} />
+    <Text fw={700} size="lg" variant="gradient" gradient={{ from: "blue", to: "cyan" }}>
+      QuizAI
+    </Text>
+  </Group>
 
           {/* -------- DESKTOP NAV -------- */}
           <Group h="100%" gap={0} visibleFrom="sm">

@@ -12,8 +12,8 @@ import {
 import {
   IconBook,
   IconUsers,
-  IconChartBar,
-  IconShieldCheck,
+  IconBrain,
+  IconRepeat,
 } from "@tabler/icons-react";
 import { useNavigate } from "react-router-dom";
 
@@ -30,18 +30,18 @@ const features = [
     description:
       "Join study groups, manage members, and collaborate with peers to achieve collective learning goals.",
   },
-  {
-    icon: IconChartBar,
-    title: "Progress Tracking",
-    description:
-      "Monitor your performance with detailed scoring and history for every quiz you complete.",
-  },
-  {
-    icon: IconShieldCheck,
-    title: "Role Management",
-    description:
-      "Built-in administrative tools allow group leaders to manage content and member permissions effectively.",
-  },
+{
+  icon: IconBrain, // or IconSparkles if you prefer more “AI” feel
+  title: "AI Question Generation",
+  description:
+    "Generate high-quality quiz questions instantly using AI tailored to your topics and difficulty levels.",
+},
+{
+  icon: IconRepeat, // or IconRotateClockwise
+  title: "Multiple Attempts",
+  description:
+    "Allow users to retake quizzes and improve their scores through repeated practice and learning.",
+},
 ];
 
 export default function Home() {

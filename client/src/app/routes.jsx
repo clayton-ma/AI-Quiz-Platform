@@ -18,7 +18,7 @@ import TakeAttemptPage from "../features/attempt/page/TakeAttemptPage";
 
 export default function MainRoutes() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/assignment2">
       <Routes>
         <Route element={<App />}>
           <Route index element={<Home />} />

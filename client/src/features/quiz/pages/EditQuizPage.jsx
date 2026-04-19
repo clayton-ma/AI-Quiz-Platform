@@ -7,7 +7,6 @@ import {
   Title,
   Divider,
   Text,
-  ActionIcon,
 } from "@mantine/core";
 import {
   IconPlus,
@@ -290,7 +289,7 @@ export default function EditQuizPage() {
     try {
       await saveQuiz();
       await publishQuiz(quizId);
-      navigate(`/quiz/${quizId}/attempts`);
+      navigate(`/attempt/quiz/${quizId}`);
       ShowNotification({
         title: "Success",
         message: "Quiz published successfully",

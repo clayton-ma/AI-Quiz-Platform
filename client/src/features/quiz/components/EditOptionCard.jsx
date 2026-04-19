@@ -46,6 +46,7 @@ export default function EditOptionCard({ opt, onChange, onDelete, onCorrect }) {
         variant="subtle"
         onClick={onDelete}
         title="Delete Option"
+        aria-label="Delete Option"
       >
         <IconTrash size={14} />
       </ActionIcon>

@@ -115,6 +115,11 @@ export default function EditGroup() {
       });
       return;
     }
+    if (membersToDelete.includes(email)) {
+      // If the email was previously marked for deletion, unmark it and do not add to form (since they are still in the group until saved)
+      setMembersToDelete(membersToDelete.filter((e) => e !== email));
+    }
+
     // Add to membersToMerge for API
     setMembersToMerge([...membersToMerge, { email: email, role: "member" }]);
     // insert into form's members list

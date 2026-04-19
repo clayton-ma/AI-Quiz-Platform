@@ -29,7 +29,7 @@ export const fetchAttemptsByQuizId = async (quizId, params = {}) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch attempts");
+    throw new Error(errors.message || "Failed to fetch attempts", { cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -54,7 +54,7 @@ export const createAttempt = async (quizId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to create attempt");
+    throw new Error(errors.message || "Failed to create attempt",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -77,7 +77,7 @@ export const fetchAttemptById = async (attemptId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to fetch attempt");
+    throw new Error(errors.message || "Failed to fetch attempt",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -106,7 +106,7 @@ export const updateAttempt = async (attemptId, attemptData) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to update attempt");
+    throw new Error(errors.message || "Failed to update attempt",{ cause: errors.errors||undefined });
   }
 
   // Return the data
@@ -129,6 +129,6 @@ export const deleteAttempt = async (attemptId) => {
   // Error handling
   if (!response.ok) {
     const errors = await response.json();
-    throw new Error(errors.message || "Failed to delete attempt");
+    throw new Error(errors.message || "Failed to delete attempt",{ cause: errors.errors||undefined });
   }
 };
