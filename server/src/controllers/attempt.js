@@ -91,7 +91,7 @@ export const listAttempts = [
           req.paginate.limit,
         ),
       )
-      .json({ message: "Groups found", data: attemptPage.docs });
+      .json({ message: "Attempts found", data: attemptPage.docs });
   }),
 ];
 

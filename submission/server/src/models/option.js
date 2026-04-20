@@ -1,0 +1,24 @@
+import mongoose from "mongoose";
+const { Schema } = mongoose;
+
+/**
+ * @typedef {Object} Option
+ * @property {string} content - The text or value of the option.
+ * @property {boolean} is_correct - Flag indicating if this is the right answer.
+ */
+
+/** @type {Schema} */
+const OptionSchema = new Schema({
+  content: {
+    type: String,
+    required: [true, "Option content is required"],
+    trim: true,
+  },
+  is_correct: {
+    type: Boolean,
+    default: false,
+  },
+});
+
+const Option = mongoose.model("Option", OptionSchema);
+export default Option;

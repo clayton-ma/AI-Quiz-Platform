@@ -1,0 +1,812 @@
+{
+  "v": 11,
+  "id": "cmn1h2a936lnvf21m4nr6cj3t",
+  "name": "AI Learning Platform",
+  "folders": [
+    {
+      "v": 11,
+      "id": "cmn1h2a9d6lnwf21mrz78dj6g",
+      "name": "Auth",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "Register",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/auth/register",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"firstname\": \"firstname_test\",\n  \"lastname\": \"lastname_test\",\n  \"row\": \"student\",\n  \"email\": \"test@example.com\",\n  \"password\": \"123456\"\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "Login",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/auth/login",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "// This assumes your API returns { \"token\": \"abc...\" } or { \"accessToken\": \"abc...\" }\r\npw.test(\"Login successful and token saved\", () => {\r\n    pw.expect(pw.response.status).toBe(200);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    // Adjust 'data.token' based on your actual response key\r\n    if (data.data) {\r\n        pw.env.set(\"token\", data.data);\r\n        console.log(\"Token has been set to environment!\");\r\n    }\r\n});",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"email\": \"clayton.ma@example.com\",\n  \"password\": \"StrongPassword123!\"\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": null
+    },
+    {
+      "v": 11,
+      "id": "cmn1h2a9y6lo1f21mzglrp2fb",
+      "name": "User",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "Get User",
+          "method": "GET",
+          "endpoint": "<<base_url>>/user/<<user_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "Update User",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/user",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"firstname\": \"Clayton New\",\n  \"lastname\": \"Ma New\",\n  \"email\": \"clayton.ma@example.com\"\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": null
+    },
+    {
+      "v": 11,
+      "id": "cmn1nxhcz7lwzgy1mqee7xtqt",
+      "name": "Group",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "Get All Groups",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/group?page=2",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "List all groups of authenticated user"
+        },
+        {
+          "v": "17",
+          "name": "Get Group",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/group/<<group_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get group details"
+        },
+        {
+          "v": "17",
+          "name": "Create Group",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/group",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "pw.test(\"Group Create successful and group ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(201);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    if (data.data) {\r\n        pw.env.set(\"group_id\", data.data);\r\n        console.log(\"Group Id has been set to environment!\");\r\n    }\r\n});",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"name\": \"Clayton Ma Study Group\",\n  \"members\": [\n    {\n      \"email\": \"clayton.ma@example.com\",\n      \"role\": \"admin\"\n    },\n    {\n      \"email\": \"student1@example.com\",\n      \"role\": \"member\"\n    }\n  ]\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Create a new group"
+        },
+        {
+          "v": "17",
+          "name": "Update Group",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/group/<<group_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"name\": \"Clayton Ma Updated Group\",\n  \"description\": \"Updated group for advanced quizzes\",\n  \"membersToMerge\": [\n    {\n      \"email\": \"newstudent@example.com\",\n      \"role\": \"member\"\n    }\n  ],\n  \"membersToDelete\": [\n      \"student1@example.com\"\n  ]\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Update group metadata"
+        },
+        {
+          "v": "17",
+          "name": "Delete Group",
+          "method": "DELETE",
+          "endpoint": "<<baseUrl>>/group/<<group_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": "Group API endpoints"
+    },
+    {
+      "v": 11,
+      "id": "cmnwn9h1h29ukgb1l8achgp4d",
+      "name": "Quiz",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "Get All Quizzes",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/quiz?page=1&limit=10&search=Updated Group Name111&sort=createdAt",
+          "params": [
+            {
+              "key": "groupId",
+              "value": "<<group_id>>",
+              "active": false,
+              "description": "Optional filter by specific group"
+            }
+          ],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get all quizzes available to the user (via group membership or admin)"
+        },
+        {
+          "v": "17",
+          "name": "Create Quiz",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/quiz",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "pw.test(\"Quiz Create successful and quiz ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(201);\r\n    \r\n    const data = pw.response.body;\r\n    \r\n    if (data.data._id) {\r\n        pw.env.set(\"quiz_id\", data.data._id);\r\n        console.log(\"Quiz Id has been set to environment!\");\r\n    }\r\n});",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"name\": \"Machine Learning Basics - Clayton Ma\",\n  \"description\": \"Quiz created by Clayton Ma for ML fundamentals\",\n  \"status\": \"draft\",\n  \"instant_result\": true,\n  \"groupIds\": [\"<<group_id>>\"]\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Create a new quiz (Teacher/Admin access)"
+        },
+        {
+          "v": "17",
+          "name": "Get Quiz by ID",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "pw.test(\"Quiz Updated successful and question and option ID saved\", () => {\r\n    pw.expect(pw.response.status).toBe(200);\r\n    \r\n    const data = pw.response.body;\r\n    if (data.data.questions) {\r\n        const questions = data.data.questions\r\n        if (questions.length > 0) {\r\n            pw.env.set(\"question_id\", questions[0]._id);\r\n            pw.env.set(\"option_id\", questions[0].options[0]._id);            \r\n        console.log(\"Quiz Id has been set to environment!\");\r\n        }\r\n    }\r\n});",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get a single quiz by ID with populated questions"
+        },
+        {
+          "v": "17",
+          "name": "Update Quiz",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"name\": \"ML Basics Updated - Clayton Ma\",\n  \"description\": \"Updated quiz by Clayton Ma\",\n  \"instant_result\": false,\n  \"groupIds\": [\n    \"<<group_id>>\"\n  ],\n  \"questions\": [\n    {\n      \"content\": \"What is JavaScript?\",\n      \"options\": [\n        {\n          \"content\": \"A programming language\",\n          \"is_correct\": true\n        },\n        {\n          \"content\": \"A database\",\n          \"is_correct\": false\n        }\n      ]\n    },\n    {\n      \"content\": \"Which keyword declares a variable?\",\n      \"options\": [\n        {\n          \"content\": \"let\",\n          \"is_correct\": true\n        },\n        {\n          \"content\": \"define\",\n          \"is_correct\": false\n        },\n        {\n          \"content\": \"variable\",\n          \"is_correct\": false\n        }\n      ]\n    }\n  ]\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Update an existing quiz's details"
+        },
+        {
+          "v": "17",
+          "name": "Delete Quiz",
+          "method": "DELETE",
+          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Permanently delete a quiz"
+        },
+        {
+          "v": "17",
+          "name": "Get Quiz metadata by ID",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/quiz/metadata/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get a single quiz by ID with populated questions"
+        },
+        {
+          "v": "17",
+          "name": "Get Quiz by ID with answers",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/quiz/metadata/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get a single quiz by ID with populated questions"
+        },
+        {
+          "v": "17",
+          "name": "Publish Quiz by ID",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>/publish",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get a single quiz by ID with populated questions"
+        },
+        {
+          "v": "17",
+          "name": "Release Quiz Results by ID",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>/toggle-release-results",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "none",
+            "authActive": false
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"instant_result\":false\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": "Get a single quiz by ID with populated questions"
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": "Quizzes management endpoints"
+    },
+    {
+      "v": 11,
+      "id": "cmo159saz0mrcgb1laqadwd8n",
+      "name": "Attempt",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "Get All Attempts by Quiz Id",
+          "method": "GET",
+          "endpoint": "<<baseUrl>>/attempt/quiz/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "Create Attempt",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/attempt/<<quiz_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "Get Attempt by Id",
+          "method": "GET",
+          "endpoint": "https://echo.hoppscotch.io",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "Update Attempt",
+          "method": "PUT",
+          "endpoint": "<<baseUrl>>/attempt/<<attempt_id>>",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"action\": \"save\",\n  \"answers\": [\n    {\n      \"question_id\": \"<<quetion_id>>\",\n      \"selected_option_id\": \"<<option_id>>\"\n    }\n  ]\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "Delete Attempt",
+          "method": "DELETE",
+          "endpoint": "<<baseUrl>>/attempt/<<attempt_id>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": null
+    },
+    {
+      "v": 11,
+      "id": "cmo2txe4z0928gb1mz21eweln",
+      "name": "AI",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "Generate AI Questions",
+          "method": "POST",
+          "endpoint": "<<baseUrl>>/ai",
+          "params": [],
+          "headers": [
+            {
+              "key": "Authorization",
+              "value": "Bearer <<token>>",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "Content-Type",
+              "value": "",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n\"topic\":\"Hello World\",\n  \"question_count\":3\n}"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": null
+    }
+  ],
+  "requests": [],
+  "auth": {
+    "authType": "inherit",
+    "authActive": true
+  },
+  "headers": [],
+  "variables": [],
+  "description": null
+}

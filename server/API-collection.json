@@ -542,7 +542,7 @@
         {
           "v": "17",
           "name": "Publish Quiz by ID",
-          "method": "POST",
+          "method": "PUT",
           "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>/publish",
           "params": [],
           "headers": [
@@ -570,7 +570,7 @@
         {
           "v": "17",
           "name": "Release Quiz Results by ID",
-          "method": "POST",
+          "method": "PUT",
           "endpoint": "<<baseUrl>>/quiz/<<quiz_id>>/toggle-release-results",
           "params": [],
           "headers": [
@@ -595,7 +595,7 @@
           },
           "body": {
             "contentType": "application/json",
-            "body": "{\n  \"instant_result\":true\n}"
+            "body": "{\n  \"instant_result\":false\n}"
           },
           "requestVariables": [],
           "responses": {},
@@ -620,7 +620,7 @@
           "v": "17",
           "name": "Get All Attempts by Quiz Id",
           "method": "GET",
-          "endpoint": "<<baseUrl>>/attempt/<<quiz_id>>",
+          "endpoint": "<<baseUrl>>/attempt/quiz/<<quiz_id>>",
           "params": [],
           "headers": [
             {

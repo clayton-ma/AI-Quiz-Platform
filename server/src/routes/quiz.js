@@ -39,14 +39,14 @@ router.get(
   controller.getQuizForEdit,
 );
 
-router.post(
+router.put(
   "/:id/publish",
   validateMongoId("id"),
   authoriseQuizAccess,
   controller.publishQuiz,
 );
 
-router.post(
+router.put(
   "/:id/toggle-release-results",
   validateMongoId("id"),
   authoriseQuizAccess,
