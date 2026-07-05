@@ -1,6 +1,6 @@
 # AI-Driven Quiz Platform - Frontend
 
-This is the frontend client for the AI-Driven Quiz Platform developed by Clayton Ma for IFN666. It is built with **React**, **Vite**, and **Mantine**. The platform provides user authentication, group management, quiz creation and editing, and AI-powered question generation using Gemini.
+This is the frontend client for the AI-Driven Quiz Platform developed by Clayton Ma. It is built with **React**, **Vite**, and **Mantine**. The platform provides user authentication, group management, quiz creation and editing, and AI-powered question generation using Gemini.
 
 ## Purpose
 
