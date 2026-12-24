@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 5,
+   "c": 3,
+   "d": 2
+  },
+  "stem": "Simplify $\\dfrac{(x^{ {{a}} }y^{ {{-b}} })^{ {{c}} }}{xy^{ {{d}} }}$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{x^{ {{a*c-1}} }}{y^{ {{b*c+d}} }}$",
+  "steps": [
+   "$(x^{ {{a}} }y^{ {{-b}} })^{ {{c}} }=x^{ {{a*c}} }y^{ {{-b*c}} }$",
+   "$\\dfrac{x^{ {{a*c}} }y^{ {{-b*c}} }}{xy^{ {{d}} }}=x^{ {{a*c}}-1}y^{ {{-b*c}}-{{d}} }=x^{ {{a*c-1}} }y^{ {{-b*c-d}} }$",
+   "$=\\dfrac{x^{ {{a*c-1}} }}{y^{ {{b*c+d}} }}$"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "PS": {
+    "int": [
+     15,
+     60
+    ]
+   },
+   "RS": {
+    "int": [
+     20,
+     80
+    ]
+   },
+   "PQ": {
+    "expr": "RS + 2*PS"
+   },
+   "og": {
+    "expr": "PS == 41 and RS == 53"
+   },
+   "d2": {
+    "expr": "og ? 100 : RS + PS"
+   }
+  },
+  "original": {
+   "PS": 41,
+   "RS": 53
+  },
+  "constraints": [
+   "2*PS != 2*RS",
+   "2*PS != d2",
+   "2*RS != d2",
+   "2*RS != PQ"
+  ],
+  "stem": "It is given that $PQRS$ is a trapezium with $PQ\\parallel SR$. If $PS={{PS}}$ cm, $RS={{RS}}$ cm, $\\angle PSR=120^\\circ$ and $\\angle QRS=150^\\circ$, then $PQ=$",
+  "choices": [
+   {
+    "text": "${{2*PS}}$ cm",
+    "value": "2*PS"
+   },
+   {
+    "text": "${{d2}}$ cm",
+    "value": "d2"
+   },
+   {
+    "text": "${{2*RS}}$ cm",
+    "value": "2*RS"
+   },
+   {
+    "text": "${{PQ}}$ cm",
+    "value": "PQ"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Drop perpendiculars from $P$ and $Q$ to $SR$ produced. The height is $h={{PS}}\\sin 60^\\circ=\\dfrac{ {{PS}}\\sqrt3}{2}$ cm.",
+   "At $S$: the overhang is ${{PS}}\\cos 60^\\circ={{PS/2|num}}$ cm. At $R$: the overhang is $\\dfrac{h}{\\tan 30^\\circ}=\\dfrac{ {{PS}}\\sqrt3}{2}\\cdot\\sqrt3={{3*PS/2|num}}$ cm.",
+   "$PQ={{PS/2|num}}+{{RS}}+{{3*PS/2|num}}={{PQ}}$ cm"
+  ]
+ }
+}

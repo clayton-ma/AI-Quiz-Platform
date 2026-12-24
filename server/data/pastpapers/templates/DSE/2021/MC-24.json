@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $\\dfrac{ {{ti == 1 ? \"AB\" : \"BC\"}} }{CD}=$",
+  "figure": {
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "A": [
+     3,
+     2.8
+    ],
+    "D": [
+     -1.57,
+     1.68
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "label": "φ"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$\\cos\\theta\\sin\\phi$",
+   "$\\sin\\theta\\cos\\phi$",
+   "$\\tan\\theta\\cos\\phi$",
+   "$\\tan\\theta\\sin\\phi$"
+  ],
+  "correct": "ti == 1 ? 3 : 2",
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ACD$: $AC=CD\\tan\\theta$.",
+   "In $\\triangle ABC$: ${{ti == 1 ? \"AB=AC\\\\sin\\\\phi\" : \"BC=AC\\\\cos\\\\phi\"}}=CD\\tan\\theta{{ti == 1 ? \"\\\\sin\\\\phi\" : \"\\\\cos\\\\phi\"}}$.",
+   "$\\dfrac{ {{ti == 1 ? \"AB\" : \"BC\"}} }{CD}=\\tan\\theta{{ti == 1 ? \"\\\\sin\\\\phi\" : \"\\\\cos\\\\phi\"}}$"
+  ]
+ }
+}

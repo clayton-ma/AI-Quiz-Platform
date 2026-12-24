@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d1": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d2": {
+    "int": [
+     0,
+     9
+    ]
+   },
+   "d3": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "N": {
+    "expr": "(100*d1 + 10*d2 + d3)/10000"
+   },
+   "lo": {
+    "expr": "N - 0.00003"
+   },
+   "hi": {
+    "expr": "N + 0.00004"
+   },
+   "T2": {
+    "expr": "(100*d1 + 10*d2)/10000"
+   }
+  },
+  "original": {
+   "d1": 6,
+   "d2": 5,
+   "d3": 6
+  },
+  "stem": "If ${{lo|dp(5)}}<x<{{hi|dp(5)}}$, which of the following is true?",
+  "choices": [
+   "$x={{T2|dp(3)}}$ (correct to 2 decimal places)",
+   "$x={{T2|dp(3)}}$ (correct to 2 significant figures)",
+   "$x={{N|dp(4)}}$ (correct to 3 decimal places)",
+   "$x={{N|dp(4)}}$ (correct to 3 significant figures)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Every $x$ in the interval rounds to ${{N|dp(4)}}$ when corrected to 3 significant figures.",
+   "Corrected to 2 decimal places it is ${{round(N*100)/100|dp(2)}}$; corrected to 2 significant figures it is ${{round(N*1000)/1000|dp(3)}}$, and corrected to 3 decimal places it is ${{round(N*1000)/1000|dp(3)}}$, so the other options are false."
+  ]
+ }
+}

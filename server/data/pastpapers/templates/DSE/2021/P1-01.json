@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "s": 4,
+   "n": 5
+  },
+  "stem": "Simplify $(\\alpha\\beta^{ {{p}} })(\\alpha^{-{{q}}}\\beta^{ {{s}} })^{ {{n}} }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{\\beta^{ {{p + s*n}} }}{\\alpha^{ {{q*n - 1}} }}$",
+  "steps": [
+   "$(\\alpha^{-{{q}}}\\beta^{ {{s}} })^{ {{n}} }=\\alpha^{-{{q*n}}}\\beta^{ {{s*n}} }$",
+   "$(\\alpha\\beta^{ {{p}} })(\\alpha^{-{{q*n}}}\\beta^{ {{s*n}} })=\\alpha^{1-{{q*n}}}\\beta^{ {{p}}+{{s*n}} }=\\alpha^{-{{q*n - 1}}}\\beta^{ {{p + s*n}} }=\\dfrac{\\beta^{ {{p + s*n}} }}{\\alpha^{ {{q*n - 1}} }}$"
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x0": {
+    "int": [
+     -5,
+     -1
+    ]
+   },
+   "y1": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "py": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "y2": {
+    "int": [
+     -4,
+     0
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "A1": {
+    "expr": "y1 - py"
+   },
+   "B1": {
+    "expr": "-x0"
+   },
+   "C1": {
+    "expr": "x0*py"
+   },
+   "g1": {
+    "expr": "gcd(gcd(abs(A1), B1), abs(C1))"
+   },
+   "A2": {
+    "expr": "py - y2"
+   },
+   "B2": {
+    "expr": "x0"
+   },
+   "C2": {
+    "expr": "-x0*py"
+   },
+   "g2": {
+    "expr": "gcd(gcd(A2, abs(B2)), abs(C2))"
+   },
+   "b1": {
+    "expr": "c*(y1 - py)/(-x0)"
+   },
+   "b2": {
+    "expr": "c*(y2 - py)/(-x0)"
+   }
+  },
+  "original": {
+   "x0": -3,
+   "y1": 6,
+   "py": 4,
+   "y2": -1,
+   "c": 6
+  },
+  "constraints": [
+   "py < y1",
+   "py > y2",
+   "abs(b1 - round(b1)) < 1e-9",
+   "abs(b2 - round(b2)) < 1e-9",
+   "b1 != 0",
+   "b1 != b2"
+  ],
+  "stem": "Consider the following system of inequalities:\n\n$\\begin{cases} x{{-x0|signed}}\\ge 0\\\\ {{A1/g1|coef}}x+{{B1/g1|coef}}y{{C1/g1|signed}}\\le 0\\\\ {{A2/g2|coef}}x{{B2/g2 < 0 ? \"-\" : \"+\"}}{{abs(B2/g2)|coef}}y{{C2/g2|signed}}\\le 0\\end{cases}$\n\nLet $D$ be the region which represents the solution of the above system of inequalities. Find the range of values of $\\beta$ such that the greatest value of $\\beta x+{{c}}y$ is ${{c*py}}$, where $(x,\\ y)$ is a point lying in $D$.",
+  "choices": [
+   "$\\beta\\le {{b2}}$",
+   "$\\beta\\ge {{b2}}$",
+   "$\\beta\\le {{b1}}$",
+   "$\\beta\\ge {{b1}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The vertices of $D$ are $({{x0}},\\ {{y1}})$, $({{x0}},\\ {{y2}})$ and $(0,\\ {{py}})$.",
+   "Values of $\\beta x+{{c}}y$ there: ${{c*y1}}{{x0|signed}}\\beta$, ${{c*y2}}{{x0|signed}}\\beta$ and ${{c*py}}$.",
+   "For the greatest value to be ${{c*py}}$: ${{c*y1}}{{x0|signed}}\\beta\\le{{c*py}}\\Rightarrow\\beta\\ge{{b1}}$ and ${{c*y2}}{{x0|signed}}\\beta\\le{{c*py}}\\Rightarrow\\beta\\ge{{b2}}$.",
+   "Hence $\\beta\\ge{{b1}}$."
+  ]
+ }
+}

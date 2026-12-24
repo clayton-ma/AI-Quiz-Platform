@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     -1.2,
+     -1,
+     -1.5,
+     -0.8,
+     -2
+    ]
+   },
+   "b": {
+    "choice": [
+     0.6,
+     0.5,
+     0.8,
+     1,
+     1.2
+    ]
+   },
+   "cv": {
+    "choice": [
+     1,
+     0.7,
+     1.4,
+     1.8,
+     0.4
+    ]
+   },
+   "c": {
+    "expr": "-cv"
+   },
+   "y1": {
+    "expr": "-b/a"
+   },
+   "f": {
+    "expr": "a*c > b ? 1 : 0"
+   }
+  },
+  "original": {
+   "a": -1.2,
+   "b": 0.6,
+   "cv": 1
+  },
+  "constraints": [
+   "abs(cv - y1) > 0.15",
+   "cv/b < 3.5"
+  ],
+  "stem": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $x+ay+b=0$ and $bx+y+c=0$ respectively. Which of the following are true?\n\nI. $c<0$\nII. $ab<1$\nIII. $ac<b$",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -1.6,
+    3,
+    -0.6,
+    2.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O"
+   },
+   "items": [
+    {
+     "type": "line",
+     "through": [
+      [
+       "-b",
+       0
+      ],
+      [
+       0,
+       "y1"
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "through": [
+      [
+       0,
+       "cv"
+      ],
+      [
+       "cv/b",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "min(2.7, -2.3*a - b) + 0.2",
+      "min(2.3, -(2.7 + b)/a) + 0.05"
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      "cv + 0.45*b + 0.2"
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "f == 1 ? 0 : 3",
+  "order": "fixed",
+  "steps": [
+   "$L_1$ has positive slope $-\\dfrac1a$, so $a<0$; its $y$-intercept $-\\dfrac ba>0$, so $b>0$.",
+   "$L_2$ has $y$-intercept $-c>0$, so $c<0$. I is true.",
+   "$ab<0<1$. II is true.",
+   "From the figure, the $y$-intercept of $L_2$ is {{f == 1 ? \"greater\" : \"less\"}} than that of $L_1$: $-c{{f == 1 ? \">\" : \"<\"}}-\\dfrac ba$. Multiplying by $a<0$: $ac{{f == 1 ? \">\" : \"<\"}}b$. III is {{f == 1 ? \"false\" : \"true\"}}."
+  ]
+ }
+}

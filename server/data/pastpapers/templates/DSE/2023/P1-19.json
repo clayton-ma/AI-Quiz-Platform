@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "n": {
+    "expr": "[4, 3, 4, 6, 8, 8, 9][ti]"
+   },
+   "kk": {
+    "expr": "[3, 4, 3, 8, 6, 6, 12][ti]"
+   },
+   "m": {
+    "expr": "[5, 5, 5, 10, 10, 10, 15][ti]"
+   },
+   "d": {
+    "expr": "[2, 3, 4, 3, 2, 3, 1][ti]"
+   },
+   "p": {
+    "expr": "d*m^2"
+   },
+   "q": {
+    "expr": "d*n^2"
+   },
+   "t": {
+    "expr": "d*n*kk"
+   },
+   "r1": {
+    "expr": "2*q - p"
+   },
+   "L": {
+    "expr": "2*d*m*kk"
+   },
+   "c1": {
+    "expr": "r1^2 - p*r1"
+   },
+   "hy": {
+    "expr": "(p - r1)*r1/2"
+   },
+   "yG": {
+    "expr": "(4*t^2 + c1)/(4*t)"
+   },
+   "yH": {
+    "expr": "hy/t"
+   },
+   "Ix": {
+    "expr": "p*(p + r1)/(L + 2*p)"
+   },
+   "Iy": {
+    "expr": "2*p*t/(L + 2*p)"
+   },
+   "AG": {
+    "expr": "abs(2*t - yH)*abs(p/2 - r1)/2"
+   },
+   "AI": {
+    "expr": "abs((q - p)*Iy - (Ix - p)*t)/2"
+   },
+   "A1": {
+    "expr": "round(8*AG)"
+   },
+   "A2": {
+    "expr": "round(8*AI)"
+   },
+   "gA": {
+    "expr": "gcd(A1, A2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "abs(8*AG - round(8*AG)) < 1e-9",
+   "abs(8*AI - round(8*AI)) < 1e-9",
+   "r1 != 0",
+   "AG > 0"
+  ],
+  "stem": "The coordinates of the points $P$ and $Q$ are $({{p}},\\ 0)$ and $({{q}},\\ t)$ respectively, where $t>0$. Denote the origin by $O$. Let $R$ be a point such that $OQ$ is a median of $\\triangle OPR$. Suppose that $G$ and $H$ are the circumcentre and the orthocentre of $\\triangle OPR$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Express the coordinates of $G$ and $H$ in terms of $t$.",
+    "answer": "$G=\\left({{p/2|frac}},\\ \\dfrac{t^2{{c1 < 0 ? \"-\" : \"+\"}}{{abs(c1/4)|frac}}}{t}\\right)$, $H=\\left({{r1}},\\ \\dfrac{ {{hy|frac}} }{t}\\right)$",
+    "steps": [
+     "$Q$ is the mid-point of $PR$, so $R=({{r1}},\\ 2t)$.",
+     "$G$ lies on the perpendicular bisector of $OP$: $x={{p/2|frac}}$. $GO=GR$: $\\left({{p/2|frac}}\\right)^2+y^2=\\left({{p/2 - r1|frac}}\\right)^2+(y-2t)^2\\Rightarrow y=\\dfrac{t^2{{c1 < 0 ? \"-\" : \"+\"}}{{abs(c1/4)|frac}}}{t}$.",
+     "The altitude from $R$ is $x={{r1}}$. Slope of $PR=\\dfrac{2t}{ {{r1 - p}} }$, so the altitude from $O$ is $y=\\dfrac{ {{p - r1}} }{2t}x$. Hence $H=\\left({{r1}},\\ \\dfrac{ {{hy|frac}} }{t}\\right)$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 7,
+    "text": "Let $S$ be a point lying on $OP$ such that $QS$ is perpendicular to $OP$. It is given that $\\angle PQS=\\angle POQ$.\n\n(i) By considering $\\tan\\angle PQS$, prove that $t={{t}}$.\n(ii) Are $O$, $G$ and $Q$ collinear? Explain your answer.\n(iii) Denote the in-centre of $\\triangle OPR$ by $I$. Find the ratio of the area of $\\triangle GHR$ to the area of $\\triangle IPQ$.",
+    "answer": "(ii) Yes  (iii) ${{A1/gA}}:{{A2/gA}}$",
+    "steps": [
+     "(i) $S=({{q}},\\ 0)$. $\\tan\\angle PQS=\\dfrac{PS}{QS}=\\dfrac{ {{p - q}} }{t}$ and $\\tan\\angle POQ=\\dfrac{t}{ {{q}} }$. So $t^2={{q*(p - q)}}$ and $t={{t}}$ ($t>0$).",
+     "(ii) $G=\\left({{p/2|frac}},\\ {{yG|frac}}\\right)$. Slope of $OG={{yG/(p/2)|frac}}$ and slope of $OQ=\\dfrac{ {{t}} }{ {{q}} }={{t/q|frac}}$, so $O$, $G$ and $Q$ are collinear.",
+     "(iii) $R=({{r1}},\\ {{2*t}})$, $H=({{r1}},\\ {{yH|frac}})$. Area of $\\triangle GHR=\\dfrac12\\left({{2*t - yH|frac}}\\right)\\left({{abs(p/2 - r1)|frac}}\\right)={{AG|frac}}$.",
+     "$OP=OR={{p}}$ and $PR={{L}}$, so $I=\\dfrac{ {{L}}O+{{p}}P+{{p}}R}{ {{L + 2*p}} }=\\left({{Ix|frac}},\\ {{Iy|frac}}\\right)$. Area of $\\triangle IPQ={{AI|frac}}$.",
+     "Required ratio $={{AG|frac}}:{{AI|frac}}={{A1/gA}}:{{A2/gA}}$"
+    ]
+   }
+  ]
+ }
+}

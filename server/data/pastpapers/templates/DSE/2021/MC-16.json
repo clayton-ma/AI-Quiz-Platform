@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "S": {
+    "expr": "3*(p^2 + q^2)*k^2"
+   },
+   "dv": {
+    "expr": "2*(q^3 - p^3)*k^3/3"
+   },
+   "sv": {
+    "expr": "2*(q^3 + p^3)*k^3/3"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3,
+   "k": 3
+  },
+  "constraints": [
+   "p < q",
+   "gcd(p, q) == 1",
+   "abs(dv - round(dv)) < 1e-9",
+   "abs(sv - round(sv)) < 1e-9"
+  ],
+  "stem": "The sum of the total surface areas of two solid hemispheres is ${{S|sep}}\\pi\\text{ cm}^2$. If the ratio of the radius of the smaller hemisphere to the radius of the larger hemisphere is ${{p}}:{{q}}$, then the difference of the volumes of the two hemispheres is",
+  "choices": [
+   {
+    "text": "${{dv|sep}}\\pi\\text{ cm}^3$",
+    "value": "dv"
+   },
+   {
+    "text": "${{sv|sep}}\\pi\\text{ cm}^3$",
+    "value": "sv"
+   },
+   {
+    "text": "${{2*dv|sep}}\\pi\\text{ cm}^3$",
+    "value": "2*dv"
+   },
+   {
+    "text": "${{2*sv|sep}}\\pi\\text{ cm}^3$",
+    "value": "2*sv"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the radii be ${{p}}r$ and ${{q}}r$. Total surface area of a hemisphere $=3\\pi r^2$: $3\\pi({{p^2}}+{{q^2}})r^2={{S}}\\pi\\Rightarrow r={{k}}$.",
+   "Difference $=\\dfrac23\\pi\\left[({{q*k}})^3-({{p*k}})^3\\right]={{dv|sep}}\\pi\\text{ cm}^3$"
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "p": {
+    "choice": [
+     10,
+     20,
+     25,
+     40,
+     50
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "z0": {
+    "int": [
+     -3,
+     -1
+    ]
+   },
+   "x1": {
+    "expr": "m*(1 + p/100)"
+   },
+   "x": {
+    "expr": "x1 + b"
+   },
+   "za": {
+    "expr": "z0 + 1"
+   }
+  },
+  "original": {
+   "m": 30,
+   "p": 50,
+   "b": 8,
+   "z0": -2
+  },
+  "constraints": [
+   "abs(m*p/100 - round(m*p/100)) < 1e-9"
+  ],
+  "stem": "In a test, the median of the test scores of a class of students is ${{m}}$ marks. All the students fail in the test, so the test score of each student is adjusted such that each score is increased by ${{p}}\\%$ and then extra ${{b}}$ marks are added. Let $x$ marks be the median of the test scores of the class of students after the score adjustment. In the test, the standard score of a student before the score adjustment is ${{z0}}$. Denote the standard score of this student after the score adjustment by $z$. Find $x$ and $z$.",
+  "choices": [
+   "$x={{x1}}$ and $z={{z0}}$",
+   "$x={{x1}}$ and $z={{za}}$",
+   "$x={{x}}$ and $z={{z0}}$",
+   "$x={{x}}$ and $z={{za}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "Each new score $={{1 + p/100}}\\times(\\text{old score})+{{b}}$, so the median becomes ${{1 + p/100}}\\times {{m}}+{{b}}={{x}}$.",
+   "Under $y=ax+b$ with $a>0$, the mean and standard deviation become $a\\mu+b$ and $a\\sigma$, so $z=\\dfrac{(ax+b)-(a\\mu+b)}{a\\sigma}=\\dfrac{x-\\mu}{\\sigma}$: the standard score is unchanged, $z={{z0}}$."
+  ]
+ }
+}

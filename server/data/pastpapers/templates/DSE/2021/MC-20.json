@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "Nn": {
+    "expr": "((k + 1)^2 - k)*(k + 1)"
+   },
+   "Dd": {
+    "expr": "(k + 1)^2 + k^2"
+   },
+   "g": {
+    "expr": "gcd(Nn, Dd)"
+   },
+   "Ad": {
+    "expr": "Dd/g*j"
+   },
+   "ans": {
+    "expr": "Nn/g*j"
+   },
+   "s2": {
+    "expr": "2*(k + 1)*Ad/Dd"
+   },
+   "ade": {
+    "expr": "(k + 1)*k*s2/2"
+   },
+   "S": {
+    "expr": "k + 1"
+   },
+   "BF": {
+    "expr": "k/(k + 1)"
+   }
+  },
+  "original": {
+   "k": 3,
+   "j": 1
+  },
+  "constraints": [
+   "abs(ade - round(ade)) < 1e-9",
+   "ade != 2*Ad",
+   "ade != ans",
+   "ans != 2*Ad",
+   "ans != 3*Ad",
+   "Ad <= 120"
+  ],
+  "stem": "In the figure, $ABCD$ is a square. Let $E$ and $F$ be points lying on $AB$ and $BC$ respectively such that $AE={{k}}BE$ and $\\angle DEF=90^\\circ$. If the area of $\\triangle DEF$ is ${{Ad}}\\text{ cm}^2$, then the area of $\\triangle CDF$ is",
+  "figure": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "S",
+     0
+    ],
+    "C": [
+     "S",
+     "S"
+    ],
+    "D": [
+     0,
+     "S"
+    ],
+    "E": [
+     "k",
+     0
+    ],
+    "F": [
+     "S",
+     "BF"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "D",
+      "E",
+      "F"
+     ]
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ade}}\\text{ cm}^2$",
+    "value": "ade"
+   },
+   {
+    "text": "${{2*Ad}}\\text{ cm}^2$",
+    "value": "2*Ad"
+   },
+   {
+    "text": "${{ans}}\\text{ cm}^2$",
+    "value": "ans"
+   },
+   {
+    "text": "${{3*Ad}}\\text{ cm}^2$",
+    "value": "3*Ad"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $BE=x$, so $AE={{k}}x$ and the side is ${{k + 1}}x$. $\\triangle DAE\\sim\\triangle EBF$ (AAA), so $BF=\\dfrac{AE\\cdot BE}{AD}={{k/(k + 1)|frac}}x$.",
+   "$DE=\\sqrt{ {{(k + 1)^2}}+{{k^2}} }\\,x$ and $EF=\\dfrac{DE}{ {{k + 1}} }$, so area of $\\triangle DEF=\\dfrac{ {{Dd}} }{ {{2*(k + 1)}} }x^2={{Ad}}\\Rightarrow x^2={{s2|frac}}$.",
+   "$CF={{k + 1}}x-{{k/(k + 1)|frac}}x$, so area of $\\triangle CDF=\\dfrac12({{k + 1}}x)(CF)=\\dfrac{ {{(k + 1)^2 - k}} }{2}x^2={{ans}}\\text{ cm}^2$"
+  ]
+ }
+}

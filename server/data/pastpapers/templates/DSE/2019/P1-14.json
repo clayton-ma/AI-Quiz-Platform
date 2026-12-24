@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In Figure 2, $ABCD$ is a square. It is given that $E$ is a point lying on $AD$. $BD$ and $CE$ intersect at the point $F$. Let $G$ be a point such that $BG\\parallel EC$ and $CG\\parallel DB$.",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     0,
+     0.414
+    ],
+    "F": [
+     0.293,
+     0.293
+    ],
+    "G": [
+     1.707,
+     0.707
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -0.2
+     ],
+     "text": "Figure 2"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Prove that\n(i) $\\triangle BCG\\cong\\triangle CBF$,\n(ii) $\\triangle BCF\\sim\\triangle DEF$.",
+    "answer": "",
+    "steps": [
+     "(i) $BG\\parallel FC$ and $CG\\parallel FB$, so $BFCG$ is a parallelogram: $BG=CF$ and $CG=BF$ (opp. sides of //gram).",
+     "$BC=CB$ (common side). So $\\triangle BCG\\cong\\triangle CBF$ (SSS).",
+     "(ii) $AD\\parallel BC$: $\\angle FBC=\\angle FDE$ (alt. $\\angle$s, $AD\\parallel BC$) and $\\angle FCB=\\angle FED$ (alt. $\\angle$s, $AD\\parallel BC$).",
+     "$\\angle BFC=\\angle DFE$ (vert. opp. $\\angle$s). So $\\triangle BCF\\sim\\triangle DEF$ (AAA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Suppose that $\\angle BCF=\\angle BGC$.\n(i) Let $BC=\\ell$. Express $DF$ in terms of $\\ell$.\n(ii) Someone claims that $AE>DF$. Do you agree? Explain your answer.",
+    "answer": "(i) $DF=(\\sqrt2-1)\\ell$; (ii) Yes",
+    "steps": [
+     "(i) By (a)(i), $\\angle BGC=\\angle CFB$ (corr. $\\angle$s, $\\cong\\triangle$s), so $\\angle BCF=\\angle BFC$ and $BF=BC=\\ell$ (sides opp. equal $\\angle$s).",
+     "$BD=\\sqrt{\\ell^2+\\ell^2}=\\sqrt2\\ell$ (Pythagoras' theorem), so $DF=BD-BF=(\\sqrt2-1)\\ell$.",
+     "(ii) By (a)(ii), $\\dfrac{DE}{BC}=\\dfrac{DF}{BF}$ (corr. sides, $\\sim\\triangle$s), so $DE=(\\sqrt2-1)\\ell$.",
+     "$AE=AD-DE=\\ell-(\\sqrt2-1)\\ell=(2-\\sqrt2)\\ell\\approx 0.586\\ell$ and $DF\\approx 0.414\\ell$.",
+     "So $AE>DF$; the claim is agreed."
+    ]
+   }
+  ]
+ }
+}

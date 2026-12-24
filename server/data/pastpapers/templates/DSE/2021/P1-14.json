@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     23
+    ]
+   },
+   "rr": {
+    "expr": "[10, 4, 4, 5, 6, 8, 8, 8, 8, 9, 10, 12, 12, 12, 12, 16, 16, 18, 18, 20, 20, 20, 20][ti]"
+   },
+   "hX": {
+    "expr": "[20, 7, 19, 28, 4, 14, 38, 11, 35, 28, 12, 21, 4, 8, 31, 28, 22, 12, 28, 7, 35, 5, 33][ti]"
+   },
+   "hY": {
+    "expr": "[24, 3, 3, 12, 8, 6, 6, 15, 15, 12, 24, 9, 16, 16, 35, 12, 30, 24, 24, 15, 15, 21, 21][ti]"
+   },
+   "VY": {
+    "expr": "rr^2*hY/3"
+   },
+   "VX": {
+    "expr": "rr^2*hX"
+   },
+   "hZ": {
+    "expr": "(3*hX + hY)/4"
+   },
+   "lY": {
+    "expr": "sqrt(rr^2 + hY^2)"
+   },
+   "lZ": {
+    "expr": "sqrt(4*rr^2 + hZ^2)"
+   },
+   "cX": {
+    "expr": "2*rr*hX"
+   },
+   "cY": {
+    "expr": "rr*lY"
+   },
+   "cZ": {
+    "expr": "2*rr*lZ"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "cX + cY != cZ"
+  ],
+  "stem": "The base radius of the solid right circular cylinder $X$ and the base radius of the solid right circular cone $Y$ are equal. The heights of $X$ and $Y$ are ${{hX}}\\text{ cm}$ and ${{hY}}\\text{ cm}$ respectively. The volume of the solid right circular cone $Z$ is equal to the sum of the volume of $X$ and the volume of $Y$. The base radius of $Z$ is equal to the base diameter of $X$. A craftsman finds that the volume of $Y$ is ${{VY}}\\pi\\text{ cm}^3$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the base radius of $Y$.",
+    "answer": "${{rr}}\\text{ cm}$",
+    "steps": [
+     "$\\dfrac13\\pi r^2({{hY}})={{VY}}\\pi\\Rightarrow r^2={{rr^2}}\\Rightarrow r={{rr}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Are $Y$ and $Z$ similar? Explain your answer.",
+    "answer": "{{abs(hZ - 2*hY) < 1e-9 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Volume of $Z={{VX}}\\pi+{{VY}}\\pi={{VX + VY}}\\pi\\text{ cm}^3$ and its base radius is ${{2*rr}}\\text{ cm}$.",
+     "$\\dfrac13\\pi({{2*rr}})^2h={{VX + VY}}\\pi\\Rightarrow h={{hZ}}$",
+     "$\\dfrac{\\text{radius of }Z}{\\text{radius of }Y}=\\dfrac{ {{2*rr}} }{ {{rr}} }=2$ and $\\dfrac{\\text{height of }Z}{\\text{height of }Y}=\\dfrac{ {{hZ}} }{ {{hY}} }$. {{abs(hZ - 2*hY) < 1e-9 ? \"The ratios are equal, so they are similar.\" : \"The ratios are not equal, so they are not similar.\"}}"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "The craftsman claims that the sum of the curved surface area of $X$ and the curved surface area of $Y$ is greater than the curved surface area of $Z$. Do you agree? Explain your answer.",
+    "answer": "{{cX + cY > cZ ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Curved surface area of $X=2\\pi({{rr}})({{hX}})={{cX}}\\pi$; slant height of $Y=\\sqrt{ {{rr}}^2+{{hY}}^2}={{lY}}$, so its curved surface area is $\\pi({{rr}})({{lY}})={{cY}}\\pi$.",
+     "Slant height of $Z=\\sqrt{ {{2*rr}}^2+{{hZ}}^2}={{lZ}}$, so its curved surface area is $\\pi({{2*rr}})({{lZ}})={{cZ}}\\pi$.",
+     "${{cX}}\\pi+{{cY}}\\pi={{cX + cY}}\\pi {{cX + cY > cZ ? \">\" : \"<\"}} {{cZ}}\\pi$. {{cX + cY > cZ ? \"I agree.\" : \"I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The equations of the circles $C_1$ and $C_2$ are $x^2+y^2+7x-4y+15=0$ and $2x^2+2y^2-2x-16y-17=0$ respectively. Let $G_1$ and $G_2$ be the centres of $C_1$ and $C_2$ respectively. Denote the origin by $O$. Which of the following are true?\n\nI. $\\triangle OG_1G_2$ is an equilateral triangle.\nII. The line segment $OG_1$ lies inside $C_2$.\nIII. $C_1$ and $C_2$ intersect at two distinct points.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$G_1=\\left(-\\dfrac72,\\ 2\\right)$, radius $r_1=\\sqrt{\\dfrac{49}{4}+4-15}=\\dfrac{\\sqrt5}{2}$. $C_2: x^2+y^2-x-8y-\\dfrac{17}{2}=0$, $G_2=\\left(\\dfrac12,\\ 4\\right)$, $r_2=\\sqrt{\\dfrac14+16+\\dfrac{17}{2}}=\\dfrac{3\\sqrt{11}}{2}$.",
+   "$OG_1=OG_2=\\dfrac{\\sqrt{65}}{2}$ but $G_1G_2=\\sqrt{20}\\neq\\dfrac{\\sqrt{65}}{2}$, so I is false.",
+   "Substituting $O$ and $G_1$ into $2x^2+2y^2-2x-16y-17$ gives $-17<0$ and $-9.5<0$, so both endpoints are inside $C_2$; a circle is convex, so $OG_1$ lies inside $C_2$. II is true.",
+   "$r_2-r_1\\approx3.86<G_1G_2\\approx4.47<r_1+r_2\\approx6.09$, so the circles intersect at two points. III is true."
+  ]
+ }
+}

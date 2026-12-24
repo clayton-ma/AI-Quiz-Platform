@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "a": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "c": {
+    "expr": "-(p - 1)*(b - a)"
+   },
+   "R": {
+    "expr": "-p*b"
+   },
+   "x3": {
+    "expr": "-b/a"
+   },
+   "ok": {
+    "expr": "abs(b/a - round(b/a)) < 1e-9 ? 1 : 0"
+   }
+  },
+  "original": {
+   "p": 3,
+   "a": -4,
+   "b": -8
+  },
+  "constraints": [
+   "a != 0",
+   "b != 0",
+   "c != 0",
+   "-b/a != 1",
+   "-b/a != -p"
+  ],
+  "stem": "The cubic polynomial $\\mathrm{f}(x)$ is divisible by $x-1$. When $\\mathrm{f}(x)$ is divided by $x^2-1$, the remainder is $kx{{c|signed}}$, where $k$ is a constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $k$.",
+    "answer": "$k={{-c}}$",
+    "steps": [
+     "Let $\\mathrm{f}(x)=(x^2-1)\\mathrm{Q}(x)+kx{{c|signed}}$.",
+     "$\\mathrm{f}(1)=0$ (factor theorem), so $k{{c|signed}}=0\\Rightarrow k={{-c}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "It is given that $x+{{p}}$ is a factor of $\\mathrm{f}(x)$. When $\\mathrm{f}(x)$ is divided by $x$, the remainder is ${{R}}$. Someone claims that all the roots of the equation $\\mathrm{f}(x)=0$ are integers. Is the claim correct? Explain your answer.",
+    "answer": "{{ok ? \"Yes\" : \"No\"}}: the roots are $1$, ${{-p}}$ and ${{x3|frac}}$",
+    "steps": [
+     "Let $\\mathrm{f}(x)=(x-1)(x+{{p}})(ax+b)$.",
+     "$\\mathrm{f}(0)={{R}}\\Rightarrow -{{p}}b={{R}}\\Rightarrow b={{b}}$",
+     "From (a), $\\mathrm{f}(-1)=-k{{c|signed}}={{2*c}}$, so $(-2)({{p - 1}})(-a{{b|signed}})={{2*c}}\\Rightarrow a={{a}}$",
+     "$\\mathrm{f}(x)=(x-1)(x+{{p}})({{a|coef}}x{{b|signed}})$, so the roots are $1$, ${{-p}}$ and ${{x3|frac}}$.",
+     "{{ok ? \"All the roots are integers, so the claim is correct.\" : \"Not all the roots are integers, so the claim is incorrect.\"}}"
+    ]
+   }
+  ]
+ }
+}

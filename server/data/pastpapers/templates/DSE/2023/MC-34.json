@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 2
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "If $k$ is a real number, then the real part of $\\dfrac{ {{a|coef}}i}{k-i}+\\dfrac{ {{b}} }{k+i}$ is",
+  "choices": [
+   "$\\dfrac{ {{b|coef}}k+{{a}} }{k^2-1}$",
+   "$\\dfrac{ {{b|coef}}k-{{a}} }{k^2+1}$",
+   "$\\dfrac{ {{a|coef}}k+{{b}} }{k^2-1}$",
+   "$\\dfrac{ {{a|coef}}k-{{b}} }{k^2+1}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{a|coef}}i}{k-i}=\\dfrac{ {{a|coef}}i(k+i)}{k^2+1}=\\dfrac{-{{a}}+{{a|coef}}ki}{k^2+1}$",
+   "$\\dfrac{ {{b}} }{k+i}=\\dfrac{ {{b}}(k-i)}{k^2+1}=\\dfrac{ {{b|coef}}k-{{b|coef}}i}{k^2+1}$",
+   "Real part $=\\dfrac{ {{b|coef}}k-{{a}} }{k^2+1}$"
+  ]
+ }
+}

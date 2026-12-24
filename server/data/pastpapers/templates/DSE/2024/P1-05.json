@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "s": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "z": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "B": {
+    "expr": "(s - k)/(k - rr)"
+   },
+   "ans": {
+    "expr": "(u*q/p + v*B)/(w*B + z)"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 6,
+   "rr": 2,
+   "k": 4,
+   "s": 7,
+   "u": 5,
+   "v": 8,
+   "w": 2,
+   "z": 3
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "rr < k",
+   "s > k"
+  ],
+  "stem": "Let $a$, $b$ and $c$ be non-zero numbers such that ${{p}}a={{q}}c$ and $\\dfrac{ {{rr|coef}}b+{{s}}c }{b+c}={{k}}$. Find $\\dfrac{ {{u|coef}}a+{{v|coef}}b }{ {{w|coef}}b+{{z|coef}}c }$.",
+  "answer": "${{ans|frac}}$",
+  "steps": [
+   "${{rr|coef}}b+{{s}}c={{k}}b+{{k}}c\\Rightarrow {{s - k|coef}}c={{k - rr|coef}}b\\Rightarrow b={{B|frac}}c$",
+   "$a={{q/p|frac}}c$",
+   "$\\dfrac{ {{u|coef}}a+{{v|coef}}b }{ {{w|coef}}b+{{z|coef}}c }=\\dfrac{ {{u|coef}}\\left({{q/p|frac}}c\\right)+{{v|coef}}\\left({{B|frac}}c\\right) }{ {{w|coef}}\\left({{B|frac}}c\\right)+{{z|coef}}c }=\\dfrac{ {{u*q/p + v*B|frac}}c }{ {{w*B + z|frac}}c }={{ans|frac}}$"
+  ]
+ }
+}

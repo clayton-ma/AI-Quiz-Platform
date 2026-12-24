@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  },
+  "original": {
+   "k": 7
+  },
+  "stem": "Suppose that $\\alpha,\\ {{k}},\\ \\beta$ is a geometric sequence, where $1<\\alpha<\\beta$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Express $\\log_{ {{k}} }\\alpha$ in terms of $\\log_{ {{k}} }\\beta$.",
+    "answer": "$\\log_{ {{k}} }\\alpha=2-\\log_{ {{k}} }\\beta$",
+    "steps": [
+     "$\\alpha\\beta={{k}}^2\\Rightarrow\\log_{ {{k}} }\\alpha+\\log_{ {{k}} }\\beta=2\\Rightarrow\\log_{ {{k}} }\\alpha=2-\\log_{ {{k}} }\\beta$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "If $\\log_\\beta\\alpha,\\ \\log_{ {{k}} }\\beta,\\ \\log_\\alpha\\beta$ is an arithmetic sequence, find the common difference of the arithmetic sequence.",
+    "answer": "$1$",
+    "steps": [
+     "Let $u=\\log_{ {{k}} }\\beta$. By (a), $\\log_\\beta\\alpha=\\dfrac{2-u}{u}$ and $\\log_\\alpha\\beta=\\dfrac{u}{2-u}$.",
+     "$2u=\\dfrac{2-u}{u}+\\dfrac{u}{2-u}\\Rightarrow 2u^2(2-u)=(2-u)^2+u^2\\Rightarrow u^3-u^2-2u+2=0\\Rightarrow (u-1)(u^2-2)=0$",
+     "Since $\\alpha<\\beta$, $\\beta>{{k}}$, so $u>1$. Hence $u=\\sqrt{2}$.",
+     "Common difference $=u-\\dfrac{2-u}{u}=\\sqrt2-\\dfrac{2-\\sqrt2}{\\sqrt2}=\\sqrt2-(\\sqrt2-1)=1$"
+    ]
+   }
+  ]
+ }
+}

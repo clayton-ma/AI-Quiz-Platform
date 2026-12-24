@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     5000,
+     2000,
+     2500,
+     4000,
+     8000,
+     10000,
+     20000
+    ]
+   },
+   "A": {
+    "choice": [
+     300,
+     120,
+     150,
+     200,
+     240,
+     250,
+     400,
+     450,
+     500,
+     600,
+     800
+    ]
+   },
+   "km": {
+    "expr": "A*n^2/10^10"
+   }
+  },
+  "original": {
+   "n": 5000,
+   "A": 300
+  },
+  "constraints": [
+   "km >= 0.01",
+   "km <= 50"
+  ],
+  "stem": "The actual area of a golf course is ${{km|num}}\\text{ km}^2$. If the area of the course on a map is ${{A}}\\text{ cm}^2$, then the scale of the map is",
+  "choices": [
+   "$1:{{n/20|sep}}$",
+   "$1:{{n|sep}}$",
+   "$1:{{(n/20)^2|sep}}$",
+   "$1:{{n^2|sep}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "${{km|num}}\\text{ km}^2={{km|num}}\\times 10^{10}\\text{ cm}^2$",
+   "Area ratio $={{A}}:{{km|num}}\\times 10^{10}=1:{{n^2|sep}}$",
+   "Scale $=1:\\sqrt{ {{n^2|sep}} }=1:{{n|sep}}$"
+  ]
+ }
+}

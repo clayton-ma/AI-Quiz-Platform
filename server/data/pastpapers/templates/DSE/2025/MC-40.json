@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     0,
+     1
+    ]
+   },
+   "li": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "P": {
+    "expr": "[\"P\", \"A\", \"W\"][li]"
+   },
+   "Q": {
+    "expr": "[\"Q\", \"B\", \"X\"][li]"
+   },
+   "R": {
+    "expr": "[\"R\", \"C\", \"Y\"][li]"
+   },
+   "S": {
+    "expr": "[\"S\", \"D\", \"Z\"][li]"
+   }
+  },
+  "original": {
+   "v": 0,
+   "li": 1
+  },
+  "stem": "${{P}}{{Q}}{{R}}{{S}}$ is a regular tetrahedron. Find the angle between ${{v == 0 ? \"\" : \"\\\\triangle \"}}{{P}}{{Q}}{{v == 0 ? \"\" : R}}$ and $\\triangle {{Q}}{{R}}{{S}}$ correct to the nearest degree.",
+  "choices": [
+   "$35^\\circ$",
+   "$55^\\circ$",
+   "$60^\\circ$",
+   "$71^\\circ$"
+  ],
+  "correct": "v == 0 ? 1 : 3",
+  "order": "fixed",
+  "steps": [
+   "Let each edge be $2$. Let $M$ be the mid-point of ${{R}}{{S}}$ and $G$ the centroid of $\\triangle {{Q}}{{R}}{{S}}$; ${{P}}G$ is perpendicular to $\\triangle {{Q}}{{R}}{{S}}$.",
+   "${{Q}}M=\\sqrt3$, ${{Q}}G=\\dfrac23\\sqrt3=\\dfrac{2}{\\sqrt3}$ and $GM=\\dfrac{1}{\\sqrt3}$.",
+   "The required angle is $\\angle {{P}}{{v == 0 ? Q : \"M\"}}G$, and $\\cos\\angle {{P}}{{v == 0 ? Q : \"M\"}}G={{v == 0 ? \"\\\\dfrac{2/\\\\sqrt3}{2}=\\\\dfrac{1}{\\\\sqrt3}\" : \"\\\\dfrac{1/\\\\sqrt3}{\\\\sqrt3}=\\\\dfrac13\"}}$, so the angle $\\approx {{v == 0 ? \"54.7\" : \"70.5\"}}^\\circ\\approx {{v == 0 ? 55 : 71}}^\\circ$."
+  ]
+ }
+}

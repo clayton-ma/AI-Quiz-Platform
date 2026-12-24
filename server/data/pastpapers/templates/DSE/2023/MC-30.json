@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "j0": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     20
+    ]
+   },
+   "m2": {
+    "int": [
+     15000,
+     25000
+    ]
+   },
+   "dd": {
+    "int": [
+     300,
+     3000
+    ]
+   },
+   "n1": {
+    "expr": "k*j0"
+   },
+   "n2": {
+    "expr": "k*(5 - j0)"
+   },
+   "m1": {
+    "expr": "m2 + 5*dd"
+   },
+   "ans": {
+    "expr": "m2 + j0*dd"
+   }
+  },
+  "original": {
+   "j0": 1,
+   "k": 14,
+   "m2": 21525,
+   "dd": 2001
+  },
+  "stem": "There are ${{n1}}$ full-time employees and ${{n2}}$ part-time employees in a company. The mean salary of the full-time employees is $\\${{m1|sep}}$ while the mean salary of the part-time employees is $\\${{m2|sep}}$. Find the mean salary of these employees of the company.",
+  "choices": [
+   "$\\${{m2 + dd|sep}}$",
+   "$\\${{m2 + 2*dd|sep}}$",
+   "$\\${{m2 + 3*dd|sep}}$",
+   "$\\${{m2 + 4*dd|sep}}$"
+  ],
+  "correct": "j0 - 1",
+  "order": "fixed",
+  "steps": [
+   "Mean $=\\dfrac{ {{n1}}({{m1}})+{{n2}}({{m2}}) }{ {{n1}}+{{n2}} }=\\dfrac{ {{n1*m1 + n2*m2}} }{ {{n1 + n2}} }$",
+   "$=\\${{ans|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "f": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "g": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "L": {
+    "expr": "-(b*e + d)/(a*e - c)"
+   },
+   "U": {
+    "expr": "(h + g)/f"
+   },
+   "cnt": {
+    "expr": "-floor(L) - 1"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 2,
+   "c": 4,
+   "d": 5,
+   "e": 2,
+   "f": 3,
+   "g": 2,
+   "h": 7
+  },
+  "constraints": [
+   "a*e > c",
+   "L > -12",
+   "cnt >= 1",
+   "U > 0"
+  ],
+  "stem": "Consider the compound inequality\n\n${{a}}x+{{b}}>\\dfrac{ {{c}}x-{{d}} }{ {{e}} }$ and ${{f}}x-{{g}}<{{h}}$ ............ (*).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Solve (*).",
+    "answer": "${{L|frac}}<x<{{U|frac}}$",
+    "steps": [
+     "${{a*e}}x+{{b*e}}>{{c}}x-{{d}}\\Rightarrow {{a*e - c|coef}}x>{{-(b*e + d)}}\\Rightarrow x>{{L|frac}}$",
+     "${{f}}x<{{h + g}}\\Rightarrow x<{{U|frac}}$",
+     "So ${{L|frac}}<x<{{U|frac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "How many negative integers satisfy (*)?",
+    "answer": "${{cnt}}$",
+    "steps": [
+     "The negative integers are ${{floor(L) + 1}},\\ \\ldots,\\ -1$, so there are ${{cnt}}$ of them."
+    ]
+   }
+  ]
+ }
+}

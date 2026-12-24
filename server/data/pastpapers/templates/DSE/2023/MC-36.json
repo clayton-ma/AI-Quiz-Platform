@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -20,
+     20
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "n1": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "n2": {
+    "int": [
+     20,
+     30
+    ]
+   },
+   "dn": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "M": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "e": {
+    "int": [
+     4,
+     5
+    ]
+   },
+   "n3": {
+    "expr": "n2 + dn"
+   },
+   "T1": {
+    "expr": "a + (n1 - 1)*d"
+   },
+   "S23": {
+    "expr": "2*a + (n2 + n3 - 2)*d"
+   },
+   "Bd": {
+    "expr": "M*10^e"
+   },
+   "rt": {
+    "expr": "(-(2*a - d) + sqrt((2*a - d)^2 + 8*d*Bd))/(2*d)"
+   },
+   "kk": {
+    "expr": "floor(rt) + 1"
+   },
+   "rt2": {
+    "expr": "(-(2*a - d) + sqrt((2*a - d)^2 + 80*d*Bd))/(2*d)"
+   },
+   "kk2": {
+    "expr": "floor(rt2) + 1"
+   }
+  },
+  "original": {
+   "a": -7,
+   "d": 9,
+   "n1": 11,
+   "n2": 25,
+   "dn": 5,
+   "M": 4,
+   "e": 5
+  },
+  "constraints": [
+   "T1 > 0",
+   "abs(rt - round(rt)) > 1e-6",
+   "abs(rt2 - round(rt2)) > 1e-6",
+   "kk2 - 1 > kk"
+  ],
+  "stem": "Let $\\mathrm{T}(n)$ be the $n$th term of an arithmetic sequence. If $\\mathrm{T}({{n1}})={{T1}}$ and $\\mathrm{T}({{n2}})+\\mathrm{T}({{n3}})={{S23}}$, find the least value of $k$ such that $\\mathrm{T}(1)+\\mathrm{T}(2)+\\mathrm{T}(3)+\\cdots+\\mathrm{T}(k)>{{M}}\\times10^{ {{e}} }$.",
+  "choices": [
+   {
+    "text": "${{kk - 1}}$",
+    "value": "kk - 1"
+   },
+   {
+    "text": "${{kk}}$",
+    "value": "kk"
+   },
+   {
+    "text": "${{kk2 - 1}}$",
+    "value": "kk2 - 1"
+   },
+   {
+    "text": "${{kk2}}$",
+    "value": "kk2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let the first term be $a$ and the common difference be $d$: $a+{{n1 - 1}}d={{T1}}$ and $2a+{{n2 + n3 - 2}}d={{S23}}$.",
+   "Solving: $d={{d}}$ and $a={{a}}$.",
+   "$\\dfrac{k}{2}[2({{a}})+(k-1)({{d}})]>{{M}}\\times10^{ {{e}} }\\Rightarrow {{d}}k^2{{2*a - d|signed}}k-{{2*Bd}}>0$",
+   "$k>{{rt|dp(2)}}$, so the least value of $k$ is ${{kk}}$."
+  ]
+ }
+}

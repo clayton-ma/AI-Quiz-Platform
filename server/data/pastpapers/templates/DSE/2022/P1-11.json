@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "Q1": {
+    "expr": "20 + a"
+   },
+   "med": {
+    "expr": "30 + b"
+   },
+   "iqr": {
+    "expr": "16 - a"
+   },
+   "s1": {
+    "expr": "sqrt((18^2 + 19^2 + 20^2 + (20+a)^2 + (20+a)^2 + 28^2 + 28^2 + 29^2 + (30+b)^2 + (30+b)^2 + 35^2 + 35^2 + 36^2 + 36^2 + 36^2 + 36^2 + 37^2 + 38^2 + 43^2)/19 - ((18 + 19 + 20 + (20+a) + (20+a) + 28 + 28 + 29 + (30+b) + (30+b) + 35 + 35 + 36 + 36 + 36 + 36 + 37 + 38 + 43)/19)^2)"
+   },
+   "s2": {
+    "expr": "sqrt((17^2 + 18^2 + 19^2 + 20^2 + (20+a)^2 + (20+a)^2 + 28^2 + 28^2 + 29^2 + (30+b)^2 + (30+b)^2 + 35^2 + 35^2 + 36^2 + 36^2 + 36^2 + 36^2 + 37^2 + 38^2)/19 - ((17 + 18 + 19 + 20 + (20+a) + (20+a) + 28 + 28 + 29 + (30+b) + (30+b) + 35 + 35 + 36 + 36 + 36 + 36 + 37 + 38)/19)^2)"
+   },
+   "smax": {
+    "expr": "max(s1, s2)"
+   },
+   "rem": {
+    "expr": "s1 >= s2 ? 17 : 43"
+   },
+   "oth": {
+    "expr": "s1 >= s2 ? 43 : 17"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 1
+  },
+  "stem": "The stem-and-leaf diagram below shows the distribution of the ages of the players of a football team.\n\nThe inter-quartile range and the median of the distribution are ${{iqr}}$ and ${{med}}$ respectively.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "1",
+     "7  8  9"
+    ],
+    [
+     "2",
+     "0  $a$  $a$  8  8  9"
+    ],
+    [
+     "3",
+     "$b$  $b$  5  5  6  6  6  6  7  8"
+    ],
+    [
+     "4",
+     "3"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "There are $20$ players. The median is the mean of the 10th and 11th data, i.e. $30+b={{med}}$, so $b={{b}}$.",
+     "$Q_1$ is the mean of the 5th and 6th data $=20+a$; $Q_3$ is the mean of the 15th and 16th data $=36$.",
+     "$36-(20+a)={{iqr}}\\Rightarrow a={{a}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "A player now leaves the football team.\n\n(i) Is there any change in the mode of the distribution due to the leaving of the player? Explain your answer.\n\n(ii) If the range of the distribution is decreased, find the greatest possible standard deviation of the distribution.",
+    "answer": "(i) No; (ii) ${{smax|dp(3)}}$ (cor. to 3 d.p.)",
+    "steps": [
+     "(i) The mode is $36$, which occurs $4$ times; every other age occurs at most $2$ times. After one player leaves, $36$ still occurs at least $3$ times, so the mode is still $36$. No change.",
+     "(ii) The range decreases only if the player aged $17$ or $43$ leaves.",
+     "If the $17$-year-old leaves, s.d. $\\approx {{s1|dp(3)}}$; if the $43$-year-old leaves, s.d. $\\approx {{s2|dp(3)}}$.",
+     "Greatest possible standard deviation $\\approx {{smax|dp(3)}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     20,
+     25,
+     40,
+     50,
+     60,
+     80
+    ]
+   },
+   "d": {
+    "choice": [
+     10,
+     20,
+     25,
+     30
+    ]
+   },
+   "C": {
+    "int": [
+     10,
+     80
+    ]
+   },
+   "Cst": {
+    "expr": "C*20"
+   },
+   "f": {
+    "expr": "(100 + m)*(100 - d)/10000"
+   },
+   "P": {
+    "expr": "Cst*(f - 1)"
+   },
+   "MP": {
+    "expr": "(1 + m/100)*Cst"
+   },
+   "SP": {
+    "expr": "f*Cst"
+   },
+   "w1": {
+    "expr": "P*100/d"
+   }
+  },
+  "original": {
+   "m": 60,
+   "d": 25,
+   "C": 26
+  },
+  "constraints": [
+   "f > 1",
+   "abs(P - round(P)) < 1e-9",
+   "abs(w1 - round(w1)) < 1e-9",
+   "abs(MP - round(MP)) < 1e-9",
+   "w1 != Cst",
+   "w1 != MP",
+   "SP + P != MP"
+  ],
+  "stem": "The marked price of a jacket is ${{m}}\\%$ above its cost. A profit of $\\${{P}}$ is made by selling the jacket at a discount of ${{d}}\\%$ on its marked price. Find the cost of the jacket.",
+  "choices": [
+   {
+    "text": "$\\${{w1}}$",
+    "value": "w1"
+   },
+   {
+    "text": "$\\${{Cst}}$",
+    "value": "Cst"
+   },
+   {
+    "text": "$\\${{SP + P}}$",
+    "value": "SP + P"
+   },
+   {
+    "text": "$\\${{MP}}$",
+    "value": "MP"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let the cost be $\\$x$. Marked price $=\\${{1 + m/100}}x$.",
+   "Selling price $={{1 + m/100}}x(1-{{d/100}})=\\${{f}}x$.",
+   "Profit: ${{f}}x-x={{P}}\\Rightarrow x={{Cst}}$."
+  ]
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "c": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "R": {
+    "expr": "(a + c)/2"
+   },
+   "ox": {
+    "expr": "(c - a)/2"
+   },
+   "dd": {
+    "expr": "(a - c)/2"
+   },
+   "rho": {
+    "expr": "sqrt(a*c)"
+   },
+   "th": {
+    "expr": "acos(dd/R)"
+   },
+   "phi": {
+    "expr": "atan2(rho, dd)*180/pi"
+   },
+   "seg": {
+    "expr": "R^2*(2*th - sin(2*th))/2"
+   },
+   "ans": {
+    "expr": "pi*R^2 - seg - pi*a*c/2"
+   },
+   "tri": {
+    "expr": "dd*rho"
+   },
+   "w1": {
+    "expr": "pi*R^2/2 - seg - tri"
+   },
+   "w2": {
+    "expr": "ans - tri"
+   },
+   "w3": {
+    "expr": "pi*R^2/2 - seg"
+   }
+  },
+  "original": {
+   "a": 30,
+   "c": 10
+  },
+  "constraints": [
+   "a >= c + 8",
+   "w1 > 0",
+   "abs(w2 - w3) >= 5",
+   "abs(ans - w2) >= 5",
+   "abs(w1 - w2) >= 5"
+  ],
+  "stem": "In the figure, $AC$ is a diameter of the circle $ABCD$ while $BD$ and $EF$ are diameters of the circle $BEDF$. It is given that $C$ and $E$ lie on $AF$. Let $G$ be the point of intersection of $AF$ and $BD$. If $AG={{a}}\\ \\text{cm}$ and $CG={{c}}\\ \\text{cm}$, find the area of the shaded region correct to the nearest $\\text{cm}^2$.",
+  "figure": {
+   "points": {
+    "G": [
+     "0",
+     "0"
+    ],
+    "A": [
+     "-a",
+     "0"
+    ],
+    "C": [
+     "c",
+     "0"
+    ],
+    "D": [
+     "0",
+     "rho"
+    ],
+    "B": [
+     "0",
+     "-rho"
+    ],
+    "E": [
+     "-rho",
+     "0"
+    ],
+    "F": [
+     "rho",
+     "0"
+    ],
+    "U0": [
+     "ox + R*cosd(phi + 0*(360 - 2*phi)/16)",
+     "R*sind(phi + 0*(360 - 2*phi)/16)"
+    ],
+    "U1": [
+     "ox + R*cosd(phi + 1*(360 - 2*phi)/16)",
+     "R*sind(phi + 1*(360 - 2*phi)/16)"
+    ],
+    "U2": [
+     "ox + R*cosd(phi + 2*(360 - 2*phi)/16)",
+     "R*sind(phi + 2*(360 - 2*phi)/16)"
+    ],
+    "U3": [
+     "ox + R*cosd(phi + 3*(360 - 2*phi)/16)",
+     "R*sind(phi + 3*(360 - 2*phi)/16)"
+    ],
+    "U4": [
+     "ox + R*cosd(phi + 4*(360 - 2*phi)/16)",
+     "R*sind(phi + 4*(360 - 2*phi)/16)"
+    ],
+    "U5": [
+     "ox + R*cosd(phi + 5*(360 - 2*phi)/16)",
+     "R*sind(phi + 5*(360 - 2*phi)/16)"
+    ],
+    "U6": [
+     "ox + R*cosd(phi + 6*(360 - 2*phi)/16)",
+     "R*sind(phi + 6*(360 - 2*phi)/16)"
+    ],
+    "U7": [
+     "ox + R*cosd(phi + 7*(360 - 2*phi)/16)",
+     "R*sind(phi + 7*(360 - 2*phi)/16)"
+    ],
+    "U8": [
+     "ox + R*cosd(phi + 8*(360 - 2*phi)/16)",
+     "R*sind(phi + 8*(360 - 2*phi)/16)"
+    ],
+    "U9": [
+     "ox + R*cosd(phi + 9*(360 - 2*phi)/16)",
+     "R*sind(phi + 9*(360 - 2*phi)/16)"
+    ],
+    "U10": [
+     "ox + R*cosd(phi + 10*(360 - 2*phi)/16)",
+     "R*sind(phi + 10*(360 - 2*phi)/16)"
+    ],
+    "U11": [
+     "ox + R*cosd(phi + 11*(360 - 2*phi)/16)",
+     "R*sind(phi + 11*(360 - 2*phi)/16)"
+    ],
+    "U12": [
+     "ox + R*cosd(phi + 12*(360 - 2*phi)/16)",
+     "R*sind(phi + 12*(360 - 2*phi)/16)"
+    ],
+    "U13": [
+     "ox + R*cosd(phi + 13*(360 - 2*phi)/16)",
+     "R*sind(phi + 13*(360 - 2*phi)/16)"
+    ],
+    "U14": [
+     "ox + R*cosd(phi + 14*(360 - 2*phi)/16)",
+     "R*sind(phi + 14*(360 - 2*phi)/16)"
+    ],
+    "U15": [
+     "ox + R*cosd(phi + 15*(360 - 2*phi)/16)",
+     "R*sind(phi + 15*(360 - 2*phi)/16)"
+    ],
+    "U16": [
+     "ox + R*cosd(phi + 16*(360 - 2*phi)/16)",
+     "R*sind(phi + 16*(360 - 2*phi)/16)"
+    ],
+    "V1": [
+     "rho*cosd(270 - 1*18)",
+     "rho*sind(270 - 1*18)"
+    ],
+    "V2": [
+     "rho*cosd(270 - 2*18)",
+     "rho*sind(270 - 2*18)"
+    ],
+    "V3": [
+     "rho*cosd(270 - 3*18)",
+     "rho*sind(270 - 3*18)"
+    ],
+    "V4": [
+     "rho*cosd(270 - 4*18)",
+     "rho*sind(270 - 4*18)"
+    ],
+    "V5": [
+     "rho*cosd(270 - 5*18)",
+     "rho*sind(270 - 5*18)"
+    ],
+    "V6": [
+     "rho*cosd(270 - 6*18)",
+     "rho*sind(270 - 6*18)"
+    ],
+    "V7": [
+     "rho*cosd(270 - 7*18)",
+     "rho*sind(270 - 7*18)"
+    ],
+    "V8": [
+     "rho*cosd(270 - 8*18)",
+     "rho*sind(270 - 8*18)"
+    ],
+    "V9": [
+     "rho*cosd(270 - 9*18)",
+     "rho*sind(270 - 9*18)"
+    ],
+    "O": [
+     "ox",
+     "0"
+    ]
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      "U0",
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": "O",
+     "r": "R"
+    },
+    {
+     "type": "circle",
+     "center": "G",
+     "r": "rho"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ]
+  },
+  "choices": [
+   "${{round(w1)}}\\ \\text{cm}^2$",
+   "${{round(w2)}}\\ \\text{cm}^2$",
+   "${{round(w3)}}\\ \\text{cm}^2$",
+   "${{round(ans)}}\\ \\text{cm}^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Radius of circle $ABCD$ $={{R}}\\ \\text{cm}$; its centre $O$ is ${{dd}}\\ \\text{cm}$ from $G$, and $BD\\perp AC$ ($G$ is the centre of circle $BEDF$ and $BD$ is a chord of circle $ABCD$ through $G$ bisected at $G$).",
+   "By intersecting chords, $GD^2=AG\\times GC={{a*c}}$, so the radius of circle $BEDF$ is $\\sqrt{ {{a*c}} }\\ \\text{cm}$.",
+   "$\\cos\\angle DOG=\\dfrac{ {{dd}} }{ {{R}} }$, so $\\angle DOB={{2*th*180/pi|dp(2)}}^\\circ$ and the minor segment $BCD$ has area ${{seg|dp(2)}}\\ \\text{cm}^2$.",
+   "Shaded area $=\\pi({{R}})^2-{{seg|dp(2)}}-\\dfrac{1}{2}\\pi({{a*c}})\\approx {{round(ans)}}\\ \\text{cm}^2$"
+  ]
+ }
+}

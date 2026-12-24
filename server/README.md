@@ -48,6 +48,18 @@ The API is organized into several key modules:
 - `PUT /:id/publish`: Toggle the publication status of a quiz.
 - `PUT /:id/toggle-release-results`: Toggle the show instant results status of a quiz. (for change after the quiz is published)
 
+### Past-paper Endpoints
+
+**Base:** `/api/pastpaper` (public; admin actions need an admin token). See `docs/PASTPAPERS.md`.
+
+- `GET /meta`: Topics and papers with question / practice-ready counts.
+- `GET /questions`: Filter by `exam`, `paper`, `type` (MC,SQ,LQ), `topic`, `yearFrom`, `yearTo`, `ready=1`.
+- `GET /questions/:id`: One question (template only when approved, unless admin).
+- `GET /practice`: Random practice set (`count`, same filters).
+- `GET|PUT /questions/:id/image`: Original scan (admin).
+- `PUT /questions/:id`: Save template / status / topics (admin).
+- `POST /questions/:id/draft`: AI-draft a template from the scan (admin).
+
 ### Attempt Endpoints
 
 **Base:** `/api/attempt` (Requires Auth)

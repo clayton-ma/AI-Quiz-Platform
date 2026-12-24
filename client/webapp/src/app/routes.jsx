@@ -15,6 +15,19 @@ import CreateQuiz from "../features/quiz/pages/CreateQuizPage";
 import ListAttemptPage from "../features/attempt/page/ListAttemptPage";
 import ViewAttemptPage from "../features/attempt/page/ViewAttemptPage";
 import TakeAttemptPage from "../features/attempt/page/TakeAttemptPage";
+import { lazy, Suspense } from "react";
+import LoadingState from "../components/ui/LoadingState";
+
+// Past-paper pages load math.js + KaTeX, so they are split into their own chunk
+const PastPaperBrowse = lazy(() => import("../features/pastpaper/pages/BrowsePage"));
+const PastPaperQuestion = lazy(() => import("../features/pastpaper/pages/QuestionPage"));
+const PastPaperPractice = lazy(() => import("../features/pastpaper/pages/PracticePage"));
+const PastPaperReview = lazy(() => import("../features/pastpaper/pages/ReviewPage"));
+const lazyPage = (Page) => (
+  <Suspense fallback={<LoadingState />}>
+    <Page />
+  </Suspense>
+);
 
 export default function MainRoutes() {
   return (
@@ -24,8 +37,17 @@ export default function MainRoutes() {
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
 
+          {/* Past-paper bank: public browsing and practice */}
+          <Route path="pastpaper">
+            <Route path="" element={lazyPage(PastPaperBrowse)} />
+            <Route path="q/:id" element={lazyPage(PastPaperQuestion)} />
+            <Route path="practice" element={lazyPage(PastPaperPractice)} />
+          </Route>
+
           <Route element={<ProtectedRoute />}>
             <Route path="profile" element={<Profile />} />
+            {/* Admin-only (checked in the page and on the server) */}
+            <Route path="pastpaper/review/:id" element={lazyPage(PastPaperReview)} />
             <Route path="quiz">
               <Route path="" element={<ListQuiz />} />
               <Route path="edit-quiz/:quizId" element={<EditQuiz />} />

@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "p": {
+    "expr": "[15, 8, 4, 3, 12, 5, 24][i]"
+   },
+   "q": {
+    "expr": "[8, 15, 3, 4, 5, 12, 7][i]"
+   },
+   "c": {
+    "expr": "[17, 17, 5, 5, 13, 13, 25][i]"
+   },
+   "H": {
+    "expr": "p*k"
+   },
+   "R": {
+    "expr": "q*k"
+   },
+   "h": {
+    "expr": "p*j"
+   },
+   "rr": {
+    "expr": "q*j"
+   },
+   "L": {
+    "expr": "c*k"
+   },
+   "l": {
+    "expr": "c*j"
+   },
+   "V": {
+    "expr": "(R^2*H - rr^2*h)/3"
+   },
+   "A": {
+    "expr": "R*L - rr*l + R^2 + rr^2"
+   },
+   "s": {
+    "expr": "cbrt(V*pi)"
+   },
+   "cube": {
+    "expr": "6*s^2"
+   },
+   "more": {
+    "expr": "cube > A*pi"
+   }
+  },
+  "original": {
+   "i": 1,
+   "k": 3,
+   "j": 1
+  },
+  "constraints": [
+   "j < k",
+   "H >= 20 and H <= 100",
+   "abs(cube - A*pi) > 0.01*A*pi"
+  ],
+  "stem": "The height and the base radius of a solid metal right circular cone are ${{H}}\\text{ cm}$ and ${{R}}\\text{ cm}$ respectively. The circular cone is divided into a circular cone and a frustum $X$ by a plane parallel to its base. It is given that the height of $X$ is ${{H - h}}\\text{ cm}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Express the volume of $X$ in terms of $\\pi$.",
+    "answer": "${{V|frac}}\\pi\\text{ cm}^3$",
+    "steps": [
+     "Height of the small cone $={{H}}-{{H - h}}={{h}}\\text{ cm}$. By similar figures, its base radius $=\\dfrac{ {{h}} }{ {{H}} }\\times {{R}}={{rr}}\\text{ cm}$.",
+     "Volume of $X=\\dfrac13\\pi({{R}})^2({{H}})-\\dfrac13\\pi({{rr}})^2({{h}})={{V|frac}}\\pi\\text{ cm}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Express the total surface area of $X$ in terms of $\\pi$.",
+    "answer": "${{A}}\\pi\\text{ cm}^2$",
+    "steps": [
+     "Slant height of the original cone $=\\sqrt{ {{H}}^2+{{R}}^2 }={{L}}\\text{ cm}$; slant height of the small cone $=\\sqrt{ {{h}}^2+{{rr}}^2 }={{l}}\\text{ cm}$.",
+     "Total surface area of $X=\\pi({{R}})({{L}})-\\pi({{rr}})({{l}})+\\pi({{R}})^2+\\pi({{rr}})^2={{A}}\\pi\\text{ cm}^2$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "$X$ is melted and recast into a solid cube. Does the total surface area of the cube exceed the total surface area of $X$? Explain your answer.",
+    "answer": "{{more ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Side of the cube $=\\sqrt[3]{ {{V|frac}}\\pi }\\approx {{s|dp(4)}}\\text{ cm}$.",
+     "Total surface area of the cube $=6({{s|dp(4)}})^2\\approx {{cube|dp(1)}}\\text{ cm}^2$, while that of $X={{A}}\\pi\\approx {{A*pi|dp(1)}}\\text{ cm}^2$.",
+     "{{more ? \"The total surface area of the cube exceeds that of $X$, so the answer is yes.\" : \"The total surface area of the cube does not exceed that of $X$, so the answer is no.\"}}"
+    ]
+   }
+  ]
+ }
+}

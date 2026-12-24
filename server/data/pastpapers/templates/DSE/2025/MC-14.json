@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "v": {
+    "choice": [
+     0,
+     1
+    ]
+   },
+   "s": {
+    "int": [
+     6,
+     9
+    ]
+   },
+   "t": {
+    "int": [
+     12,
+     16
+    ]
+   },
+   "X": {
+    "expr": "v == 0 ? s/10 : t/10"
+   },
+   "Y": {
+    "expr": "v == 0 ? t/10 : s/10"
+   }
+  },
+  "original": {
+   "c": 7,
+   "v": 0,
+   "s": 8,
+   "t": 13
+  },
+  "stem": "In the figure, the equation of the straight line $L$ is $px+qy={{c}}$. Which of the following is/are true?\n\nI. $p>{{c}}$\nII. $q>{{c}}$\nIII. $q>p$",
+  "figure": {
+   "width": 260,
+   "view": [
+    -0.3,
+    "max(X, 1) + 0.35",
+    -0.3,
+    "max(Y, 1) + 0.35"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 1
+   },
+   "items": [
+    {
+     "type": "line",
+     "through": [
+      [
+       "X",
+       0
+      ],
+      [
+       0,
+       "Y"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.18,
+      "Y + 0.12"
+     ],
+     "text": "L"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "v == 0 ? 0 : 3",
+  "order": "fixed",
+  "steps": [
+   "The $x$-intercept of $L$ is $\\dfrac{ {{c}} }{p}$ and the $y$-intercept is $\\dfrac{ {{c}} }{q}$; both are positive, so $p>0$ and $q>0$.",
+   "From the figure, the $x$-intercept is {{v == 0 ? \"less\" : \"greater\"}} than $1$: $\\dfrac{ {{c}} }{p}{{v == 0 ? \"<\" : \">\"}}1$, so $p{{v == 0 ? \">\" : \"<\"}}{{c}}$. I is {{v == 0 ? \"true\" : \"false\"}}.",
+   "The $y$-intercept is {{v == 0 ? \"greater\" : \"less\"}} than $1$: $\\dfrac{ {{c}} }{q}{{v == 0 ? \">\" : \"<\"}}1$, so $q{{v == 0 ? \"<\" : \">\"}}{{c}}$. II is {{v == 0 ? \"false\" : \"true\"}}.",
+   "Hence $q{{v == 0 ? \"<\" : \">\"}}p$. III is {{v == 0 ? \"false\" : \"true\"}}."
+  ]
+ }
+}

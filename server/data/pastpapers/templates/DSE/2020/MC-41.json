@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "mm": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "c1": {
+    "expr": "-t"
+   },
+   "c2": {
+    "expr": "4*(mm + h) + t"
+   },
+   "e": {
+    "expr": "(c1*c2 - 4*(mm - h)^2 + 8*mm^2)/8"
+   }
+  },
+  "original": {
+   "h": 3,
+   "mm": 9,
+   "t": 8
+  },
+  "constraints": [
+   "abs(e - round(e)) < 1e-9",
+   "e > 0",
+   "e <= 120"
+  ],
+  "stem": "Find the range of values of $c$ such that the circle $x^2+y^2-{{2*h}}x+cy-{{e}}=0$ and the straight line $x-y+{{mm}}=0$ intersect.",
+  "choices": [
+   "${{-c2}}\\le c\\le {{-c1}}$",
+   "${{c1}}\\le c\\le {{c2}}$",
+   "$c\\le {{-c2}}$ or $c\\ge {{-c1}}$",
+   "$c\\le {{c1}}$ or $c\\ge {{c2}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Substituting $y=x+{{mm}}$: $2x^2+({{2*mm - 2*h}}+c)x+{{mm^2}}+{{mm}}c-{{e}}=0$",
+   "Intersect $\\Rightarrow\\Delta\\ge 0$: $({{2*mm - 2*h}}+c)^2-8({{mm^2 - e}}+{{mm}}c)\\ge 0\\Rightarrow c^2-{{4*(mm + h)}}c{{4*(mm - h)^2 - 8*mm^2 + 8*e|signed}}\\ge 0$",
+   "$(c{{-c1|signed}})(c{{-c2|signed}})\\ge 0\\Rightarrow c\\le {{c1}}$ or $c\\ge {{c2}}$"
+  ]
+ }
+}

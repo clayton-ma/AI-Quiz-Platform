@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pt": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "Tn": {
+    "int": [
+     300,
+     999
+    ]
+   },
+   "p": {
+    "expr": "pt == 1 ? 2 : 1"
+   },
+   "a0": {
+    "expr": "k^p"
+   },
+   "b0": {
+    "expr": "k^(p + 1)"
+   },
+   "c": {
+    "expr": "b0 - m*a0"
+   },
+   "Bc": {
+    "expr": "m - 2*a0"
+   },
+   "Cc": {
+    "expr": "c + a0^2"
+   },
+   "rhs": {
+    "expr": "2*Tn/log10(k)"
+   },
+   "root": {
+    "expr": "(-(2*p - 1) + sqrt((2*p - 1)^2 + 4*rhs))/2"
+   },
+   "n": {
+    "expr": "floor(root) + 1"
+   }
+  },
+  "original": {
+   "pt": 1,
+   "k": 3,
+   "m": 5,
+   "Tn": 888
+  },
+  "constraints": [
+   "c != 0",
+   "Bc != 0",
+   "Cc != 0",
+   "root - floor(root) > 0.02",
+   "root - floor(root) < 0.98"
+  ],
+  "stem": "Let $\\alpha$ and $\\beta$ be real numbers such that $\\begin{cases}\\beta={{m}}\\alpha{{c|signed}}\\\\ \\beta=\\alpha^2{{Bc|sc}}\\alpha{{Cc|signed}}\\end{cases}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\alpha$ and $\\beta$.",
+    "answer": "$\\alpha={{a0}}, \\beta={{b0}}$",
+    "steps": [
+     "$\\alpha^2{{Bc|sc}}\\alpha{{Cc|signed}}={{m}}\\alpha{{c|signed}}\\Rightarrow \\alpha^2-{{2*a0}}\\alpha+{{a0^2}}=0$",
+     "$(\\alpha-{{a0}})^2=0\\Rightarrow \\alpha={{a0}}$, and $\\beta={{m}}({{a0}}){{c|signed}}={{b0}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The 1st term and the 2nd term of an arithmetic sequence are $\\log\\alpha$ and $\\log\\beta$ respectively. Find the least value of $n$ such that the sum of the first $n$ terms of the sequence is greater than ${{Tn}}$.",
+    "answer": "${{n}}$",
+    "steps": [
+     "First term $=\\log {{a0}}={{p|coef}}\\log {{k}}$, common difference $=\\log {{b0}}-\\log {{a0}}=\\log {{k}}$",
+     "$\\dfrac n2[2({{p|coef}}\\log {{k}})+(n-1)\\log {{k}}]>{{Tn}}\\Rightarrow n(n{{2*p - 1|signed}})\\log {{k}}>{{2*Tn}}$",
+     "$n^2{{2*p - 1|sc}}n-\\dfrac{ {{2*Tn}} }{\\log {{k}} }>0\\Rightarrow n>{{root|dp(4)}}$ (or a negative value)",
+     "The least value of $n$ is ${{n}}$."
+    ]
+   }
+  ]
+ }
+}

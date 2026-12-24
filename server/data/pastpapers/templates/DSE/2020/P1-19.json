@@ -1,0 +1,240 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "PQ": {
+    "choice": [
+     50,
+     60,
+     70,
+     80
+    ]
+   },
+   "PS": {
+    "choice": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ]
+   },
+   "a": {
+    "int": [
+     25,
+     40
+    ]
+   },
+   "b": {
+    "int": [
+     45,
+     65
+    ]
+   },
+   "dd": {
+    "int": [
+     15,
+     35
+    ]
+   },
+   "th": {
+    "int": [
+     25,
+     40
+    ]
+   },
+   "phi": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "dg": {
+    "expr": "pi/180"
+   },
+   "QPR": {
+    "expr": "180 - a - b"
+   },
+   "c": {
+    "expr": "QPR + dd"
+   },
+   "RPS": {
+    "expr": "dd"
+   },
+   "PR": {
+    "expr": "PQ*sin(a*dg)/sin(b*dg)"
+   },
+   "QR": {
+    "expr": "PQ*sin(QPR*dg)/sin(b*dg)"
+   },
+   "RS": {
+    "expr": "sqrt(PR^2 + PS^2 - 2*PR*PS*cos(RPS*dg))"
+   },
+   "A1": {
+    "expr": "PQ*PR*sin(QPR*dg)/2"
+   },
+   "A2": {
+    "expr": "PR*PS*sin(RPS*dg)/2"
+   },
+   "ar": {
+    "expr": "A1 + A2"
+   },
+   "hP": {
+    "expr": "PQ*sin(a*dg)"
+   },
+   "HP": {
+    "expr": "hP*sin(th*dg)"
+   },
+   "dS": {
+    "expr": "PQ*sin(a*dg) - PS*sin((a + c)*dg)"
+   },
+   "HS": {
+    "expr": "dS*sin(th*dg)"
+   },
+   "ang": {
+    "expr": "asin(HS/RS)/dg"
+   },
+   "Px": {
+    "expr": "PQ*cos(a*dg)"
+   },
+   "Sx": {
+    "expr": "Px + PS*cos((180 + a + c)*dg)"
+   },
+   "k1": {
+    "expr": "cos(th*dg)"
+   },
+   "k2": {
+    "expr": "sin(th*dg)"
+   }
+  },
+  "original": {
+   "PQ": 60,
+   "PS": 40,
+   "a": 30,
+   "b": 55,
+   "dd": 25,
+   "th": 32,
+   "phi": 20
+  },
+  "constraints": [
+   "c < 160",
+   "dS > 3",
+   "Sx > QR*0.6",
+   "abs(ang - phi) >= 1"
+  ],
+  "stem": "$PQRS$ is a quadrilateral paper card, where $PQ={{PQ}}\\text{ cm}$, $PS={{PS}}\\text{ cm}$, $\\angle PQR={{a}}^\\circ$, $\\angle PRQ={{b}}^\\circ$ and $\\angle QPS={{c}}^\\circ$. The paper card is held with $QR$ lying on the horizontal ground as shown in Figure 3.",
+  "figure": {
+   "equal": false,
+   "points": {
+    "Q": [
+     0,
+     0
+    ],
+    "R": [
+     "QR",
+     0
+    ],
+    "P": [
+     "Px + 0.45*hP*k1",
+     "hP*k2 + 0.35*hP*k1"
+    ],
+    "S": [
+     "Sx + 0.45*dS*k1",
+     "dS*k2 + 0.35*dS*k1"
+    ],
+    "G1": [
+     "-0.25*QR",
+     "-0.15*QR"
+    ],
+    "G2": [
+     "1.15*QR",
+     "-0.15*QR"
+    ],
+    "G3": [
+     "1.15*QR + 0.45*0.9*QR",
+     "-0.15*QR + 0.35*0.9*QR"
+    ],
+    "G4": [
+     "-0.25*QR + 0.45*0.9*QR",
+     "-0.15*QR + 0.35*0.9*QR"
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "G1",
+     "to": "G2",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "G2",
+     "to": "G3",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "G3",
+     "to": "G4",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "G4",
+     "to": "G1",
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the length of $RS$.",
+    "answer": "$RS\\approx {{RS|sf(3)}}\\text{ cm}$",
+    "steps": [
+     "In $\\triangle PQR$: $\\dfrac{PR}{\\sin {{a}}^\\circ}=\\dfrac{ {{PQ}} }{\\sin {{b}}^\\circ}\\Rightarrow PR\\approx {{PR|sf(6)}}\\text{ cm}$ (sine formula)",
+     "$\\angle QPR=180^\\circ-{{a}}^\\circ-{{b}}^\\circ={{QPR}}^\\circ$, so $\\angle RPS={{c}}^\\circ-{{QPR}}^\\circ={{RPS}}^\\circ$.",
+     "$RS^2=PR^2+{{PS}}^2-2(PR)({{PS}})\\cos {{RPS}}^\\circ\\Rightarrow RS\\approx {{RS|sf(3)}}\\text{ cm}$ (cosine formula)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the area of the paper card.",
+    "answer": "$\\approx {{ar|sf(3)}}\\text{ cm}^2$",
+    "steps": [
+     "Area $=\\dfrac12({{PQ}})(PR)\\sin {{QPR}}^\\circ+\\dfrac12(PR)({{PS}})\\sin {{RPS}}^\\circ\\approx {{A1|sf(5)}}+{{A2|sf(5)}}\\approx {{ar|sf(3)}}\\text{ cm}^2$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 7,
+    "text": "It is given that the angle between the paper card and the horizontal ground is ${{th}}^\\circ$.\n(i) Find the shortest distance from $P$ to the horizontal ground.\n(ii) A student claims that the angle between $RS$ and the horizontal ground is at most ${{phi}}^\\circ$. Is the claim correct? Explain your answer.",
+    "answer": "(i) $\\approx {{HP|sf(3)}}\\text{ cm}$; (ii) {{ang <= phi ? \"Yes\" : \"No\"}} (the angle $\\approx {{ang|dp(1)}}^\\circ$)",
+    "steps": [
+     "(i) Distance from $P$ to $QR$ on the card $={{PQ}}\\sin {{a}}^\\circ={{hP|sf(4)}}\\text{ cm}$.",
+     "Shortest distance from $P$ to the ground $={{hP|sf(4)}}\\sin {{th}}^\\circ\\approx {{HP|sf(3)}}\\text{ cm}$",
+     "(ii) Distance from $S$ to $QR$ on the card $={{PQ}}\\sin {{a}}^\\circ-{{PS}}\\sin({{a}}^\\circ+{{c}}^\\circ)\\approx {{dS|sf(4)}}\\text{ cm}$, so the height of $S$ above the ground $\\approx {{dS|sf(4)}}\\sin {{th}}^\\circ\\approx {{HS|sf(4)}}\\text{ cm}$.",
+     "Since $R$ is on the ground, $\\sin\\theta=\\dfrac{ {{HS|sf(4)}} }{RS}$, where $\\theta$ is the required angle: $\\theta\\approx {{ang|dp(1)}}^\\circ$.",
+     "{{ang <= phi ? \"Since it does not exceed\" : \"Since it exceeds\"}} ${{phi}}^\\circ$, the claim is {{ang <= phi ? \"correct\" : \"incorrect\"}}."
+    ]
+   }
+  ]
+ }
+}

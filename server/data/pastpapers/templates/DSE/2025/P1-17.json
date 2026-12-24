@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "u": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "m": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "q": {
+    "expr": "p + u"
+   },
+   "s": {
+    "expr": "q + m*u"
+   },
+   "X": {
+    "expr": "m*u*d/(m - 1)"
+   },
+   "a": {
+    "expr": "X - (q - 1)*d"
+   },
+   "rt": {
+    "expr": "(-(2*a - d) + sqrt((2*a - d)^2 + 8000000*d))/(2*d)"
+   },
+   "nr": {
+    "expr": "floor(rt) + 1"
+   }
+  },
+  "original": {
+   "p": 9,
+   "u": 38,
+   "m": 4,
+   "d": 9
+  },
+  "constraints": [
+   "abs(X - round(X)) < 1e-9",
+   "s <= 400",
+   "a != 0",
+   "rt - floor(rt) > 0.02 and rt - floor(rt) < 0.98"
+  ],
+  "stem": "Let $\\mathrm{T}(n)$ be the $n$th term of an arithmetic sequence such that $\\mathrm{T}(1)\\neq\\mathrm{T}(2)$ and $\\mathrm{T}({{q}})={{X}}$. It is given that $\\mathrm{T}({{p}}),\\ \\mathrm{T}({{q}}),\\ \\mathrm{T}({{s}})$ is a geometric sequence.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mathrm{T}(1)$.",
+    "answer": "${{a}}$",
+    "steps": [
+     "Let $d$ be the common difference ($d\\neq 0$ since $\\mathrm{T}(1)\\neq\\mathrm{T}(2)$). Then $\\mathrm{T}({{p}})={{X}}-{{u}}d$ and $\\mathrm{T}({{s}})={{X}}+{{m*u}}d$.",
+     "$({{X}})^2=({{X}}-{{u}}d)({{X}}+{{m*u}}d)\\Rightarrow {{m*u^2}}d^2={{(m-1)*u*X}}d\\Rightarrow d={{d}}$",
+     "$\\mathrm{T}(1)={{X}}-({{q - 1}})({{d}})={{a}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the least value of $n$ such that the sum of the first $n$ terms of the arithmetic sequence is greater than $10^6$.",
+    "answer": "${{nr}}$",
+    "steps": [
+     "$\\dfrac{n}{2}[2({{a}})+(n-1)({{d}})]>10^6\\Rightarrow {{poly('n', d, 2*a - d, -2000000)}}>0$",
+     "$n>\\dfrac{ {{d - 2*a}}+\\sqrt{({{2*a - d}})^2+4({{d}})(2\\,000\\,000)} }{2({{d}})}\\approx {{rt|dp(2)}}$ (or $n<$ a negative number, rejected).",
+     "The least value of $n$ is ${{nr}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dd": {
+    "int": [
+     2,
+     30
+    ]
+   },
+   "d": {
+    "expr": "10*dd"
+   },
+   "p": {
+    "choice": [
+     5,
+     10,
+     15,
+     20,
+     25
+    ]
+   },
+   "q": {
+    "choice": [
+     10,
+     20,
+     25,
+     30,
+     40,
+     50
+    ]
+   },
+   "C": {
+    "expr": "(100 - p)*d/(p + q)"
+   },
+   "M": {
+    "expr": "C + d"
+   }
+  },
+  "original": {
+   "dd": 8,
+   "p": 10,
+   "q": 30
+  },
+  "constraints": [
+   "abs(C - round(C)) < 1e-9"
+  ],
+  "stem": "The marked price of a shirt is higher than its cost by $\\${{d}}$. The shirt is sold at a discount of ${{p}}\\%$ on its marked price. After selling the shirt, the percentage profit is ${{q}}\\%$. Find the marked price of the shirt.",
+  "answer": "$\\${{M}}$",
+  "steps": [
+   "Let the cost be $\\$x$. Then the marked price is $\\$(x+{{d}})$.",
+   "$(1-{{p}}\\%)(x+{{d}})=(1+{{q}}\\%)x\\Rightarrow {{(100 - p)/100}}x+{{(100 - p)*d/100}}={{(100 + q)/100}}x\\Rightarrow {{(p + q)/100}}x={{(100 - p)*d/100}}\\Rightarrow x={{C}}$",
+   "Marked price $=\\${{C}}+\\${{d}}=\\${{M}}$"
+  ]
+ }
+}

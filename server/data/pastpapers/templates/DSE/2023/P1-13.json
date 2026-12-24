@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     -15,
+     -2
+    ]
+   },
+   "A": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "E": {
+    "expr": "p*k + A*q"
+   },
+   "a": {
+    "expr": "k + A*p"
+   },
+   "b": {
+    "expr": "q*k"
+   },
+   "D": {
+    "expr": "p^2 - 4*q"
+   },
+   "sq": {
+    "expr": "abs(sqrt(D) - round(sqrt(D))) < 1e-9"
+   },
+   "r1": {
+    "expr": "(-p + sqrt(D))/2"
+   },
+   "r2": {
+    "expr": "(-p - sqrt(D))/2"
+   },
+   "cnt": {
+    "expr": "sq ? 4 : 2"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": -12,
+   "A": 3,
+   "k": 4
+  },
+  "constraints": [
+   "k != 0",
+   "gcd(A, k) == 1",
+   "not sq or (abs(r1 + k/A) > 1e-9 and abs(r2 + k/A) > 1e-9)"
+  ],
+  "stem": "Define $\\mathrm{g}(x)=x^3+{{p}}x^2{{q|signed}}x-1$. Let $\\mathrm{h}(x)={{A}}x^4+ax^3{{E|signed}}x^2+bx+c$, where $a$, $b$ and $c$ are constants. When $\\mathrm{h}(x)$ is divided by $\\mathrm{g}(x)$, the quotient and the remainder are equal.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the quotient when $\\mathrm{h}(x)$ is divided by $\\mathrm{g}(x)$.",
+    "answer": "${{A}}x{{k|signed}}$",
+    "steps": [
+     "The quotient is linear: let it be ${{A}}x+k$. Then $\\mathrm{h}(x)=\\mathrm{g}(x)({{A}}x+k)+({{A}}x+k)=(x^3+{{p}}x^2{{q|signed}}x)({{A}}x+k)$.",
+     "Comparing the coefficients of $x^2$: ${{p}}k{{A*q|signed}}={{E}}\\Rightarrow k={{k}}$. The quotient is ${{A}}x{{k|signed}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "How many rational roots does the equation $\\mathrm{h}(x)=0$ have? Explain your answer.",
+    "answer": "${{cnt}}$",
+    "steps": [
+     "$\\mathrm{h}(x)=x(x^2+{{p}}x{{q|signed}})({{A}}x{{k|signed}})=0$, so $x=0$, $x={{texfrac(-k, A)}}$ or $x^2+{{p}}x{{q|signed}}=0$.",
+     "For $x^2+{{p}}x{{q|signed}}=0$: $\\Delta={{p}}^2-4({{q}})={{D}}$, {{sq ? \"a perfect square, so both roots are rational.\" : \"not a perfect square, so both roots are irrational.\"}}",
+     "So $\\mathrm{h}(x)=0$ has ${{cnt}}$ rational roots."
+    ]
+   }
+  ]
+ }
+}

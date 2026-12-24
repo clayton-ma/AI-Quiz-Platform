@@ -1,0 +1,149 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "bs": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "g": {
+    "expr": "gcd(p, q)"
+   },
+   "P": {
+    "expr": "p/g"
+   },
+   "Q": {
+    "expr": "q/g"
+   },
+   "R": {
+    "expr": "bs^(p*q/g)"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 2,
+   "bs": 5
+  },
+  "constraints": [
+   "P != Q",
+   "R <= 100000",
+   "R >= 10"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $\\log_{ {{bs}} } x$ and $\\log_{ {{bs}} } y$. Which of the following must be true?",
+  "figure": {
+   "width": 360,
+   "equal": false,
+   "view": [
+    "-p - 1.2",
+    1.8,
+    -0.9,
+    "q + 1"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "-p - 1",
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.3
+     ],
+     "to": [
+      0,
+      "q + 0.8"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-p - 0.6",
+      "-0.6*q/p"
+     ],
+     "to": [
+      0.6,
+      "q + 0.6*q/p"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-p",
+      -0.45
+     ],
+     "text": "{{-p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      "q + 0.15"
+     ],
+     "text": "{{q}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      -0.5
+     ],
+     "text": "log{{bs}} x"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      "q + 0.75"
+     ],
+     "text": "log{{bs}} y"
+    }
+   ]
+  },
+  "choices": [
+   "$x{{Q == 1 ? \"\" : \"^{\"}}{{Q == 1 ? \"\" : Q}}{{Q == 1 ? \"\" : \"}\"}}y{{P == 1 ? \"\" : \"^{\"}}{{P == 1 ? \"\" : P}}{{P == 1 ? \"\" : \"}\"}}={{R|sep}}$",
+   "$x{{P == 1 ? \"\" : \"^{\"}}{{P == 1 ? \"\" : P}}{{P == 1 ? \"\" : \"}\"}}y{{Q == 1 ? \"\" : \"^{\"}}{{Q == 1 ? \"\" : Q}}{{Q == 1 ? \"\" : \"}\"}}={{R|sep}}$",
+   "$\\dfrac{y{{P == 1 ? \"\" : \"^{\"}}{{P == 1 ? \"\" : P}}{{P == 1 ? \"\" : \"}\"}}}{x{{Q == 1 ? \"\" : \"^{\"}}{{Q == 1 ? \"\" : Q}}{{Q == 1 ? \"\" : \"}\"}}}={{R|sep}}$",
+   "$\\dfrac{y{{Q == 1 ? \"\" : \"^{\"}}{{Q == 1 ? \"\" : Q}}{{Q == 1 ? \"\" : \"}\"}}}{x{{P == 1 ? \"\" : \"^{\"}}{{P == 1 ? \"\" : P}}{{P == 1 ? \"\" : \"}\"}}}={{R|sep}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "The slope is $\\dfrac{ {{q}} }{ {{p}} }$ and the intercept on the vertical axis is ${{q}}$: $\\log_{ {{bs}} } y=\\dfrac{ {{q}} }{ {{p}} }\\log_{ {{bs}} } x+{{q}}$.",
+   "${{p}}\\log_{ {{bs}} } y-{{q}}\\log_{ {{bs}} } x={{p*q}}\\Rightarrow \\log_{ {{bs}} }\\dfrac{y^{ {{p}} }}{x^{ {{q}} }}={{p*q}}\\Rightarrow \\dfrac{y^{ {{p}} }}{x^{ {{q}} }}={{bs}}^{ {{p*q}} }$",
+   "Taking the ${{g}}$th root: $\\dfrac{y{{P == 1 ? \"\" : \"^{\"}}{{P == 1 ? \"\" : P}}{{P == 1 ? \"\" : \"}\"}}}{x{{Q == 1 ? \"\" : \"^{\"}}{{Q == 1 ? \"\" : Q}}{{Q == 1 ? \"\" : \"}\"}}}={{R|sep}}$"
+  ]
+ }
+}

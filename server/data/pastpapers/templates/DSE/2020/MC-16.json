@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "m": {
+    "int": [
+     5,
+     50
+    ]
+   },
+   "V": {
+    "expr": "3*p*m"
+   },
+   "ans": {
+    "expr": "q*m"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 7,
+   "m": 35
+  },
+  "constraints": [
+   "p != q",
+   "V <= 1500"
+  ],
+  "stem": "If the volume of a right circular cylinder of base radius ${{p}}a\\text{ cm}$ and height ${{q}}b\\text{ cm}$ is ${{V}}\\text{ cm}^3$, then the volume of a right circular cone of base radius ${{q}}a\\text{ cm}$ and height ${{p}}b\\text{ cm}$ is",
+  "choices": [
+   "${{p*m}}\\text{ cm}^3$",
+   "${{ans}}\\text{ cm}^3$",
+   "${{2*ans}}\\text{ cm}^3$",
+   "${{3*ans}}\\text{ cm}^3$"
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\pi({{p}}a)^2({{q}}b)={{V}}\\Rightarrow \\pi a^2b={{V/(p^2*q)|frac}}$",
+   "Volume of the cone $=\\dfrac13\\pi({{q}}a)^2({{p}}b)=\\dfrac{ {{q^2*p}} }{3}\\pi a^2b=\\dfrac{ {{q^2*p}} }{3}\\times {{V/(p^2*q)|frac}}={{ans}}\\text{ cm}^3$"
+  ]
+ }
+}

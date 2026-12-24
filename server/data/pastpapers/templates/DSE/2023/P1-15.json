@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "B": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "G": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "T": {
+    "expr": "R + B"
+   },
+   "p2": {
+    "expr": "combinations(R, 2)/combinations(T, 2)"
+   },
+   "p1": {
+    "expr": "R*B/combinations(T, 2)"
+   },
+   "p0": {
+    "expr": "combinations(B, 2)/combinations(T, 2)"
+   },
+   "n": {
+    "expr": "G + 2"
+   },
+   "c3": {
+    "expr": "combinations(n, 3)"
+   },
+   "s1": {
+    "expr": "combinations(G + 1, 3)/c3"
+   },
+   "s0": {
+    "expr": "combinations(G, 3)/c3"
+   },
+   "ans": {
+    "expr": "p2 + p1*s1 + p0*s0"
+   }
+  },
+  "original": {
+   "R": 5,
+   "B": 4,
+   "G": 8
+  },
+  "stem": "In a box, there are ${{R}}$ red balls and ${{B}}$ black balls. From the box, $2$ balls are randomly chosen at the same time.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the $2$ balls chosen are red.",
+    "answer": "${{p2|frac}}$",
+    "steps": [
+     "$\\dfrac{C^{ {{R}} }_2}{C^{ {{T}} }_2}={{p2|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "In a bag, there are ${{G}}$ red balls. The $2$ balls chosen from the box are put into the bag and then $3$ balls are randomly chosen at the same time from the bag. Find the probability that the $3$ balls chosen are of the same colour.",
+    "answer": "${{ans|frac}}$",
+    "steps": [
+     "There are never $3$ black balls in the bag, so the $3$ balls must all be red.",
+     "2 red put in: probability ${{p2|frac}}$, then all red surely. 1 red 1 black: ${{p1|frac}}\\times\\dfrac{C^{ {{G + 1}} }_3}{C^{ {{n}} }_3}$. 2 black: ${{p0|frac}}\\times\\dfrac{C^{ {{G}} }_3}{C^{ {{n}} }_3}$.",
+     "Required probability $={{p2|frac}}+{{p1|frac}}\\left({{s1|frac}}\\right)+{{p0|frac}}\\left({{s0|frac}}\\right)={{ans|frac}}$"
+    ]
+   }
+  ]
+ }
+}

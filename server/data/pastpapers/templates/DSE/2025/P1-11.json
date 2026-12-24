@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "a": {
+    "int": [
+     -60,
+     60
+    ],
+    "not": [
+     0
+    ]
+   },
+   "x1": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "x2": {
+    "int": [
+     "x1 + 1",
+     12
+    ]
+   },
+   "p1": {
+    "expr": "a*x1 + b*x1^2"
+   },
+   "p2": {
+    "expr": "a*x2 + b*x2^2"
+   },
+   "cm": {
+    "expr": "-a^2/(4*b)"
+   }
+  },
+  "original": {
+   "b": 8,
+   "a": -48,
+   "x1": 7,
+   "x2": 9
+  },
+  "constraints": [
+   "p1 != 0",
+   "p2 != 0",
+   "abs(p2) <= 1500"
+  ],
+  "stem": "It is given that $p(x)$ partly varies as $x$ and partly varies as $x^2$. Suppose that $p({{x1}})={{p1}}$ and $p({{x2}})={{p2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $p(x)$.",
+    "answer": "$p(x)={{poly(\"x\", b, a, 0)}}$",
+    "steps": [
+     "Let $p(x)=mx+nx^2$, where $m$ and $n$ are non-zero constants.",
+     "${{x1}}m+{{x1^2}}n={{p1}}$ and ${{x2}}m+{{x2^2}}n={{p2}}$.",
+     "Solving: $m={{a}}$ and $n={{b}}$, so $p(x)={{poly(\"x\", b, a, 0)}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Let $c$ be a real constant. Find the range of values of $c$ such that the equation $p(x)=c$ has two distinct real roots.",
+    "answer": "$c>{{cm|frac}}$",
+    "steps": [
+     "${{poly(\"x\", b, a, 0)}}=c$, i.e. ${{poly(\"x\", b, a, 0)}}-c=0$.",
+     "Two distinct real roots: $\\Delta>0$: $({{a}})^2-4({{b}})(-c)>0$, i.e. ${{a^2}}+{{4*b}}c>0$.",
+     "$c>{{cm|frac}}$"
+    ]
+   }
+  ]
+ }
+}

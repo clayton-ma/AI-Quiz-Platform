@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "a": {
+    "int": [
+     -15,
+     15
+    ]
+   },
+   "x1": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "x2": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "y1": {
+    "expr": "a + b*x1"
+   },
+   "y2": {
+    "expr": "a + b*x2"
+   },
+   "kk": {
+    "expr": "a^2/(4*b)"
+   }
+  },
+  "original": {
+   "b": 3,
+   "a": -12,
+   "x1": -3,
+   "x2": 7
+  },
+  "constraints": [
+   "a != 0",
+   "y1 != 0",
+   "y2 != 0"
+  ],
+  "stem": "It is given that $\\mathrm{g}(x)$ is partly constant and partly varies as $x$. Suppose that $\\mathrm{g}({{x1}})={{y1}}$ and $\\mathrm{g}({{x2}})={{y2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mathrm{g}(x)$.",
+    "answer": "$\\mathrm{g}(x)={{b}}x{{a|signed}}$",
+    "steps": [
+     "Let $\\mathrm{g}(x)=a+bx$, where $a$ and $b$ are non-zero constants. Then $a{{x1|signed}}b={{y1}}$ and $a+{{x2}}b={{y2}}$.",
+     "Solving, $a={{a}}$ and $b={{b}}$. So $\\mathrm{g}(x)={{b}}x{{a|signed}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Let $\\mathrm{h}(x)=x\\,\\mathrm{g}(x)+k$, where $k$ is a real constant. If all the roots of the equation $\\mathrm{h}(x)=0$ are real numbers, find the range of values of $k$.",
+    "answer": "$k\\leq {{kk|frac}}$",
+    "steps": [
+     "$\\mathrm{h}(x)=0\\Rightarrow {{b}}x^2{{a|signed}}x+k=0$",
+     "All roots are real: $({{a}})^2-4({{b}})(k)\\geq 0\\Rightarrow k\\leq {{kk|frac}}$"
+    ]
+   }
+  ]
+ }
+}

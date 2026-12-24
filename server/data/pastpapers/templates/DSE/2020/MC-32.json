@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     30
+    ]
+   },
+   "S": {
+    "expr": "p + rr"
+   }
+  },
+  "original": {
+   "p": 10,
+   "rr": 1,
+   "q": 24
+  },
+  "constraints": [
+   "S^2 > 4*q"
+  ],
+  "stem": "If the roots of the equation $(\\log_\\pi x)^2-{{p}}\\log_\\pi x+{{q}}={{rr|coef}}\\log_\\pi x$ are $\\alpha$ and $\\beta$, then $\\alpha\\beta=$",
+  "choices": [
+   "$\\pi^{ {{p}} }$",
+   "$\\pi^{ {{S}} }$",
+   "$\\log_\\pi {{p}}$",
+   "$\\log_\\pi {{S}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$(\\log_\\pi x)^2-{{S}}\\log_\\pi x+{{q}}=0$ is a quadratic equation in $\\log_\\pi x$ with roots $\\log_\\pi\\alpha$ and $\\log_\\pi\\beta$.",
+   "$\\log_\\pi\\alpha+\\log_\\pi\\beta={{S}}\\Rightarrow \\log_\\pi(\\alpha\\beta)={{S}}\\Rightarrow \\alpha\\beta=\\pi^{ {{S}} }$"
+  ]
+ }
+}

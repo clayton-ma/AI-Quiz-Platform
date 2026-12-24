@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "It is given that $PQRS$ is a rhombus. Let $T$ be the point of intersection of $PR$ and $QS$. If $\\angle QRT=\\theta$, then ${{ti == 1 ? \"\\\\dfrac{PQ}{ST}\" : (ti == 2 ? \"\\\\dfrac{PQ}{RT}\" : (ti == 3 ? \"\\\\dfrac{ST}{PQ}\" : \"\\\\dfrac{RT}{PQ}\"))}}=$",
+  "choices": [
+   "$\\sin\\theta$",
+   "$\\cos\\theta$",
+   "$\\dfrac{1}{\\sin\\theta}$",
+   "$\\dfrac{1}{\\cos\\theta}$"
+  ],
+  "correct": "[2, 3, 0, 1][ti]",
+  "order": "fixed",
+  "steps": [
+   "The diagonals of a rhombus bisect each other at right angles, so $\\angle QTR=90^\\circ$ and $ST=QT$, $PQ=QR$.",
+   "In $\\triangle QRT$: $QT=QR\\sin\\theta$ and $RT=QR\\cos\\theta$.",
+   "Hence ${{ti == 1 ? \"\\\\dfrac{PQ}{ST}=\\\\dfrac{QR}{QR\\\\sin\\\\theta}=\\\\dfrac1{\\\\sin\\\\theta}\" : (ti == 2 ? \"\\\\dfrac{PQ}{RT}=\\\\dfrac1{\\\\cos\\\\theta}\" : (ti == 3 ? \"\\\\dfrac{ST}{PQ}=\\\\sin\\\\theta\" : \"\\\\dfrac{RT}{PQ}=\\\\cos\\\\theta\"))}}$"
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "rr": 3,
+   "s": 2
+  },
+  "constraints": [
+   "rr != s"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "$\\alpha^2{{rr - s|sc}}\\alpha-{{rr*s}}$,",
+    "answer": "$(\\alpha+{{rr}})(\\alpha-{{s}})$",
+    "steps": [
+     "$\\alpha^2{{rr - s|sc}}\\alpha-{{rr*s}}=(\\alpha+{{rr}})(\\alpha-{{s}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "$\\alpha^4{{rr - s|sc}}\\alpha^3-{{rr*s}}\\alpha^2$.",
+    "answer": "$\\alpha^2(\\alpha+{{rr}})(\\alpha-{{s}})$",
+    "steps": [
+     "$\\alpha^4{{rr - s|sc}}\\alpha^3-{{rr*s}}\\alpha^2=\\alpha^2(\\alpha^2{{rr - s|sc}}\\alpha-{{rr*s}})=\\alpha^2(\\alpha+{{rr}})(\\alpha-{{s}})$ (by (a))"
+    ]
+   }
+  ]
+ }
+}

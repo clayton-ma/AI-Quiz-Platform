@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the straight line $mx+ny=3$. Which of the following are true?\n\nI. $m<0$\nII. $n>3$\nIII. $m+n=0$",
+  "figure": {
+   "points": {
+    "X0": [
+     -2.2,
+     0
+    ],
+    "X1": [
+     0.4,
+     0
+    ],
+    "Y0": [
+     0,
+     -0.15
+    ],
+    "Y1": [
+     0,
+     1.15
+    ],
+    "L0": [
+     -2,
+     -0.13
+    ],
+    "L1": [
+     0.25,
+     0.98
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "X0",
+     "to": "X1",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "Y0",
+     "to": "Y1",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "L0",
+     "to": "L1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.03
+     ],
+     "to": [
+      -1,
+      0.03
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.04,
+      1
+     ],
+     "to": [
+      0.04,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -0.12
+     ],
+     "text": "−1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.08,
+      -0.08
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      -0.06
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.07,
+      1.15
+     ],
+     "text": "y"
+    }
+   ],
+   "labels": [],
+   "equal": false
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y$-intercept $=\\dfrac3n$, which lies between $0$ and $1$, so $n>3$. II is true.",
+   "$x$-intercept $=\\dfrac3m<-1$, so $-3<m<0$. I is true.",
+   "Since $n>3$ and $m>-3$, $m+n>0$. III is false."
+  ]
+ }
+}

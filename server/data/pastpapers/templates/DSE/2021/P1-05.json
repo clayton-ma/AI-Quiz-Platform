@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "t": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "g": {
+    "expr": "t*(m + 1)/(k*m - 1)"
+   }
+  },
+  "original": {
+   "k": 3,
+   "m": 2,
+   "t": 20
+  },
+  "constraints": [
+   "abs(g - round(g)) < 1e-9",
+   "k*g > t"
+  ],
+  "stem": "The number of stickers owned by a boy is ${{k}}$ times that owned by a girl. If the boy gives ${{t}}$ of his stickers to the girl, then the number of stickers owned by the girl is ${{m}}$ times that owned by the boy. Find the total number of stickers owned by the boy and the girl.",
+  "answer": "${{(k + 1)*g}}$",
+  "steps": [
+   "Let the girl own $x$ stickers, so the boy owns ${{k}}x$.",
+   "$x+{{t}}={{m}}({{k}}x-{{t}})\\Rightarrow x+{{t}}={{k*m}}x-{{m*t}}\\Rightarrow {{k*m - 1}}x={{(m + 1)*t}}\\Rightarrow x={{g}}$",
+   "Total $={{k + 1}}x={{(k + 1)*g}}$"
+  ]
+ }
+}

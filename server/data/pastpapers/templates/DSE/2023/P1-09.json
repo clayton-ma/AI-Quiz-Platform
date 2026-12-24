@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "r2": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 6,
+    "sorted": true
+   },
+   "r3": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 8,
+    "sorted": true
+   },
+   "r4": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 9,
+    "sorted": true
+   },
+   "L": {
+    "expr": "concat([20 + a], 20 + r2, 30 + r3, 40 + r4)"
+   },
+   "R": {
+    "expr": "40 + r4[9] - 20 - a"
+   },
+   "me": {
+    "expr": "sum(L)/24"
+   },
+   "mo": {
+    "expr": "mode(L)[1]"
+   },
+   "pr": {
+    "expr": "sum(L > mo)/24"
+   }
+  },
+  "original": {
+   "a": 2,
+   "r2": [
+    5,
+    5,
+    6,
+    6,
+    8,
+    8
+   ],
+   "r3": [
+    3,
+    3,
+    3,
+    4,
+    5,
+    5,
+    9,
+    9
+   ],
+   "r4": [
+    0,
+    1,
+    4,
+    4,
+    5,
+    6,
+    7,
+    7,
+    9
+   ]
+  },
+  "constraints": [
+   "r2[1] >= a",
+   "size(mode(L))[1] == 1",
+   "abs(100*me - round(100*me)) < 1e-9"
+  ],
+  "stem": "The stem-and-leaf diagram below shows the distribution of the numbers of working hours of a group of workers in a week.\n\nThe range of the distribution is ${{R}}$.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "2",
+     "$a\\quad {{r2[1]}}\\quad {{r2[2]}}\\quad {{r2[3]}}\\quad {{r2[4]}}\\quad {{r2[5]}}\\quad {{r2[6]}}$"
+    ],
+    [
+     "3",
+     "${{r3[1]}}\\quad {{r3[2]}}\\quad {{r3[3]}}\\quad {{r3[4]}}\\quad {{r3[5]}}\\quad {{r3[6]}}\\quad {{r3[7]}}\\quad {{r3[8]}}$"
+    ],
+    [
+     "4",
+     "${{r4[1]}}\\quad {{r4[2]}}\\quad {{r4[3]}}\\quad {{r4[4]}}\\quad {{r4[5]}}\\quad {{r4[6]}}\\quad {{r4[7]}}\\quad {{r4[8]}}\\quad {{r4[9]}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the mean and the mode of the distribution.",
+    "answer": "Mean $={{me|num}}$, mode $={{mo}}$",
+    "steps": [
+     "$(40+{{r4[9]}})-(20+a)={{R}}\\Rightarrow a={{a}}$",
+     "There are $24$ data. Mean $=\\dfrac{ {{sum(L)}} }{24}={{me|num}}$; mode $={{mo}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If a worker is randomly selected from the group, find the probability that the number of working hours of the selected worker in the week exceeds the mode of the distribution.",
+    "answer": "${{pr|frac}}$",
+    "steps": [
+     "${{sum(L > mo)}}$ workers work more than ${{mo}}$ hours. Probability $=\\dfrac{ {{sum(L > mo)}} }{24}={{pr|frac}}$"
+    ]
+   }
+  ]
+ }
+}

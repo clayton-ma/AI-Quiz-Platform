@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "G": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "N": {
+    "expr": "combinations(B + G, k) - combinations(G, k)"
+   }
+  },
+  "original": {
+   "B": 21,
+   "G": 11,
+   "k": 5
+  },
+  "constraints": [
+   "G >= k"
+  ],
+  "stem": "There are ${{B}}$ boys and ${{G}}$ girls in a class. If ${{k}}$ students are selected from the class to form a committee consisting of at least $1$ boy, how many different committees can be formed?",
+  "answer": "${{N|sep}}$",
+  "steps": [
+   "Number of committees with no restriction $=C^{ {{B + G}} }_{ {{k}} }={{combinations(B + G, k)|sep}}$",
+   "Number of committees with no boys $=C^{ {{G}} }_{ {{k}} }={{combinations(G, k)|sep}}$",
+   "Required number $={{combinations(B + G, k)|sep}}-{{combinations(G, k)|sep}}={{N|sep}}$"
+  ]
+ }
+}

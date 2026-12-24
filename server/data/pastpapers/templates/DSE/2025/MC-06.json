@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     101,
+     999
+    ]
+   },
+   "v": {
+    "expr": "N/100"
+   }
+  },
+  "original": {
+   "N": 567
+  },
+  "constraints": [
+   "mod(N, 10) != 0"
+  ],
+  "stem": "If $x={{v|dp(2)}}$ (correct to 2 decimal places), find the range of values of $x$.",
+  "choices": [
+   "${{v-0.01|dp(2)}}<x\\le {{v+0.01|dp(2)}}$",
+   "${{v-0.01|dp(2)}}\\le x<{{v+0.01|dp(2)}}$",
+   "${{v-0.005|dp(3)}}<x\\le {{v+0.005|dp(3)}}$",
+   "${{v-0.005|dp(3)}}\\le x<{{v+0.005|dp(3)}}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "Correct to 2 decimal places, the maximum absolute error is $0.005$.",
+   "Lower limit $={{v|dp(2)}}-0.005={{v-0.005|dp(3)}}$ (included); upper limit $={{v|dp(2)}}+0.005={{v+0.005|dp(3)}}$ (excluded, it rounds up).",
+   "${{v-0.005|dp(3)}}\\le x<{{v+0.005|dp(3)}}$"
+  ]
+ }
+}

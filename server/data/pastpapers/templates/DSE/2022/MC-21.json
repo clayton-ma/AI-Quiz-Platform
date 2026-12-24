@@ -1,0 +1,140 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     100,
+     170
+    ]
+   },
+   "p": {
+    "int": [
+     15,
+     45
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "w/2 - p"
+   },
+   "o0": {
+    "expr": "[-5, 0, 6, 18][sh + 1]"
+   },
+   "bA": {
+    "expr": "-90 + w/2"
+   },
+   "cA": {
+    "expr": "-90 - w/2"
+   },
+   "aA": {
+    "expr": "bA + 180 - 2*p"
+   },
+   "Bx": {
+    "expr": "cosd(bA)"
+   },
+   "By": {
+    "expr": "sind(bA)"
+   },
+   "Cx": {
+    "expr": "cosd(cA)"
+   },
+   "Cy": {
+    "expr": "sind(cA)"
+   },
+   "Ax": {
+    "expr": "cosd(aA)"
+   },
+   "Ay": {
+    "expr": "sind(aA)"
+   }
+  },
+  "original": {
+   "w": 164,
+   "p": 36,
+   "sh": 1
+  },
+  "constraints": [
+   "mod(w, 2) == 0",
+   "ans >= 12"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABC$. If $\\angle ABO={{p}}^\\circ$ and $\\angle BOC={{w}}^\\circ$, then $\\angle ACO=$",
+  "figure": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "Ax",
+     "Ay"
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "C": [
+     "Cx",
+     "Cy"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "O"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "${{ans - 5 - o0}}^\\circ$",
+   "${{ans - o0}}^\\circ$",
+   "${{ans + 6 - o0}}^\\circ$",
+   "${{ans + 18 - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\angle BAC=\\dfrac12\\angle BOC={{w/2}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at $\\odot^{ce}$)",
+   "$OA=OB$ (radii), so $\\angle OAB=\\angle ABO={{p}}^\\circ$ (base $\\angle$s, isos. $\\triangle$).",
+   "$OA=OC$, so $\\angle ACO=\\angle OAC=\\angle BAC-\\angle OAB={{w/2}}^\\circ-{{p}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

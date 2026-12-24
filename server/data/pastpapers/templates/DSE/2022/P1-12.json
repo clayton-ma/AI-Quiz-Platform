@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "GH": {
+    "expr": "[20, 20, 20, 15, 15, 10, 13, 25, 17, 25, 10, 13][ti]"
+   },
+   "dx": {
+    "expr": "[12, 16, 12, 9, 12, 6, 5, 7, 8, 24, 8, 12][ti]"
+   },
+   "dy": {
+    "expr": "[16, 12, 16, 12, 9, 8, 12, 24, 15, 7, 6, 5][ti]"
+   },
+   "rr": {
+    "expr": "[99, 21, 48, 36, 20, 24, 84, 60, 144, 60, 24, 84][ti]"
+   },
+   "HP": {
+    "expr": "[101, 29, 52, 39, 25, 26, 85, 65, 145, 65, 26, 85][ti]"
+   },
+   "gx": {
+    "int": [
+     30,
+     90
+    ]
+   },
+   "gy": {
+    "int": [
+     30,
+     90
+    ]
+   },
+   "hx": {
+    "expr": "gx - dx"
+   },
+   "hy": {
+    "expr": "gy - dy"
+   },
+   "c": {
+    "expr": "gx^2 + gy^2 - rr^2"
+   },
+   "per": {
+    "expr": "GH + rr + HP"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "gx": 77,
+   "gy": 64
+  },
+  "constraints": [
+   "c != 0"
+  ],
+  "stem": "The equation of the circle $C$ is $x^2+y^2-{{2*gx}}x-{{2*gy}}y{{c|signed}}=0$. Denote the centre of $C$ by $G$. The coordinates of the point $H$ are $({{hx}},\\ {{hy}})$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the distance between $G$ and $H$.",
+    "answer": "${{GH}}$",
+    "steps": [
+     "$G=\\left(\\dfrac{ {{2*gx}} }{2},\\ \\dfrac{ {{2*gy}} }{2}\\right)=({{gx}},\\ {{gy}})$",
+     "$GH=\\sqrt{({{gx}}-{{hx}})^2+({{gy}}-{{hy}})^2}=\\sqrt{ {{dx^2 + dy^2}} }={{GH}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Let $P$ be a moving point on $C$. When the area of $\\triangle GHP$ is the greatest,\n\n(i) describe the geometric relationship between $GH$ and $GP$;\n\n(ii) find the perimeter of $\\triangle GHP$.",
+    "answer": "(i) $GH\\perp GP$; (ii) ${{per}}$",
+    "steps": [
+     "(i) Area $=\\dfrac12(GH)(GP)\\sin\\angle HGP$ with $GH$ and $GP$ fixed, so it is greatest when $\\angle HGP=90^\\circ$, i.e. $GH\\perp GP$.",
+     "(ii) Radius $GP=\\sqrt{ {{gx}}^2+{{gy}}^2-({{c}})}=\\sqrt{ {{rr^2}} }={{rr}}$",
+     "$HP=\\sqrt{ {{GH}}^2+{{rr}}^2}={{HP}}$ (Pyth. theorem)",
+     "Perimeter $={{GH}}+{{rr}}+{{HP}}={{per}}$"
+    ]
+   }
+  ]
+ }
+}

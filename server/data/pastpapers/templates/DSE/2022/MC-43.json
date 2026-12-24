@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "y": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "rd": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "T": {
+    "expr": "w + y + rd"
+   },
+   "D": {
+    "expr": "T^2 - rd^2"
+   },
+   "ans": {
+    "expr": "rd*w/D"
+   },
+   "gw": {
+    "expr": "rd*(w + y)/D"
+   },
+   "bw": {
+    "expr": "T*w/D"
+   }
+  },
+  "original": {
+   "w": 2,
+   "y": 2,
+   "rd": 3
+  },
+  "constraints": [
+   "abs(gw - ans) > 1e-9",
+   "abs(bw - ans) > 1e-9",
+   "abs(1 - ans - gw) > 1e-9",
+   "abs(1 - ans - bw) > 1e-9",
+   "abs(gw - bw) > 1e-9"
+  ],
+  "stem": "A box contains ${{w}}$ white ball{{w == 1 ? \"\" : \"s\"}}, ${{y}}$ yellow ball{{y == 1 ? \"\" : \"s\"}} and ${{rd}}$ red ball{{rd == 1 ? \"\" : \"s\"}}. A boy and a girl take turns to draw one ball randomly from the box with replacement until one of them draws a white ball or a yellow ball. The boy draws a ball first. Find the probability that the girl draws a white ball.",
+  "choices": [
+   {
+    "text": "${{gw|frac}}$",
+    "value": "gw"
+   },
+   {
+    "text": "${{ans|frac}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{bw|frac}}$",
+    "value": "bw"
+   },
+   {
+    "text": "${{1 - ans|frac}}$",
+    "value": "1 - ans"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "On each draw, $P(\\text{red})=\\dfrac{ {{rd}} }{ {{T}} }$ and $P(\\text{white})=\\dfrac{ {{w}} }{ {{T}} }$.",
+   "The girl draws a white ball on her $k$th turn if the first $2k-1$ draws are red: probability $\\left(\\dfrac{ {{rd}} }{ {{T}} }\\right)^{2k-1}\\dfrac{ {{w}} }{ {{T}} }$.",
+   "Summing the geometric series: $\\dfrac{\\frac{ {{rd}} }{ {{T}} }\\cdot\\frac{ {{w}} }{ {{T}} }}{1-\\left(\\frac{ {{rd}} }{ {{T}} }\\right)^2}=\\dfrac{ {{rd*w}} }{ {{D}} }={{ans|frac}}$"
+  ]
+ }
+}

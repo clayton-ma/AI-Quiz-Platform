@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n1": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n2": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "ga": {
+    "expr": "[\"1,3,5\", \"1,3,5,7\", \"1,3,5,7,9\", \"0,1,3,5,7,9\"][n1 - 2]"
+   },
+   "gb": {
+    "expr": "[\"2,8\", \"2,4,8\", \"2,4,6,8\"][n2 - 1]"
+   },
+   "f1": {
+    "expr": "factorial(n1)"
+   },
+   "f2": {
+    "expr": "factorial(n2)"
+   },
+   "ans": {
+    "expr": "f1*f2"
+   }
+  },
+  "original": {
+   "n1": 5,
+   "n2": 2
+  },
+  "stem": "If the first {{n1 == 3 ? \"three\" : (n1 == 4 ? \"four\" : (n1 == 5 ? \"five\" : \"six\"))}} digits and the last {{n2 == 2 ? \"two\" : (n2 == 3 ? \"three\" : \"four\")}} digits of {{n1 + n2 == 8 ? \"an\" : \"a\"}} {{n1 + n2 == 5 ? \"five\" : (n1 + n2 == 6 ? \"six\" : (n1 + n2 == 7 ? \"seven\" : (n1 + n2 == 8 ? \"eight\" : (n1 + n2 == 9 ? \"nine\" : \"ten\"))))}}-digit password are formed by a permutation of ${{ga}}$ and a permutation of ${{gb}}$ respectively, how many different passwords can be formed?",
+  "choices": [
+   {
+    "text": "${{n1*n2}}$",
+    "value": "n1*n2"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{2*ans|sep}}$",
+    "value": "2*ans"
+   },
+   {
+    "text": "${{factorial(n1 + n2)|sep}}$",
+    "value": "factorial(n1 + n2)"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The first ${{n1}}$ digits can be arranged in ${{n1}}!={{f1}}$ ways.",
+   "The last ${{n2}}$ digits can be arranged in ${{n2}}!={{f2}}$ ways.",
+   "Number of passwords $={{f1}}\\times {{f2}}={{ans|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "k": 4
+  },
+  "constraints": [
+   "a != b",
+   "a != k",
+   "b != k"
+  ],
+  "stem": "If $\\dfrac{ {{a}} }{u}+\\dfrac{ {{b}} }{v}={{k}}$, then $u=$",
+  "choices": [
+   "$\\dfrac{ {{a|coef}}v}{ {{k}}v-{{b}} }$",
+   "$\\dfrac{ {{a|coef}}v}{ {{b}}-{{k}}v}$",
+   "$\\dfrac{ {{b|coef}}v}{ {{k}}v-{{a}} }$",
+   "$\\dfrac{ {{b|coef}}v}{ {{a}}-{{k}}v}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "$\\dfrac{ {{a}} }{u}={{k}}-\\dfrac{ {{b}} }{v}=\\dfrac{ {{k}}v-{{b}} }{v}$",
+   "$u=\\dfrac{ {{a|coef}}v}{ {{k}}v-{{b}} }$"
+  ]
+ }
+}

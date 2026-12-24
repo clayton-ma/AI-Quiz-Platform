@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     14
+    ]
+   },
+   "f1": {
+    "expr": "[15, 16, 12, 16, 14, 14, 12, 8, 13, 12, 16, 18, 16, 18][ti]"
+   },
+   "f2": {
+    "expr": "[9, 11, 7, 6, 11, 6, 5, 6, 6, 4, 9, 6, 11, 4][ti]"
+   },
+   "f3": {
+    "expr": "[2, 4, 3, 2, 6, 1, 6, 6, 4, 1, 5, 6, 1, 6][ti]"
+   },
+   "f4": {
+    "expr": "[5, 5, 3, 7, 8, 5, 2, 3, 7, 6, 5, 8, 6, 6][ti]"
+   },
+   "f5": {
+    "expr": "[4, 6, 2, 6, 6, 3, 4, 3, 7, 4, 8, 2, 3, 4][ti]"
+   },
+   "f6": {
+    "expr": "[2, 6, 4, 1, 5, 5, 5, 3, 1, 2, 4, 2, 1, 2][ti]"
+   },
+   "f7": {
+    "expr": "[5, 2, 3, 4, 1, 2, 1, 1, 2, 2, 2, 6, 7, 5][ti]"
+   },
+   "t": {
+    "expr": "[5, 5, 5, 5, 5, 5, 5, 7, 5, 5, 5, 7, 7, 5][ti]"
+   },
+   "mean": {
+    "expr": "[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3][ti]"
+   },
+   "med": {
+    "expr": "[2, 2, 2, 2, 3, 2, 3, 3, 3, 2, 2, 2.5, 2, 3][ti]"
+   },
+   "mode": {
+    "expr": "[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1][ti]"
+   },
+   "n1": {
+    "expr": "[42, 50, 34, 42, 51, 36, 35, 10, 40, 31, 49, 16, 15, 45][ti]"
+   },
+   "n2": {
+    "expr": "[11, 13, 11, 7, 28, 7, 16, 17, 21, 4, 12, 28, 12, 24][ti]"
+   },
+   "n3": {
+    "expr": "[10, 9, 9, 9, 7, 10, 7, 6, 5, 7, 7, 11, 8, 13][ti]"
+   },
+   "N": {
+    "expr": "[42, 50, 34, 42, 51, 36, 35, 30, 40, 31, 49, 48, 45, 45][ti]"
+   },
+   "S": {
+    "expr": "[126, 150, 102, 126, 153, 108, 105, 90, 120, 93, 147, 144, 135, 135][ti]"
+   },
+   "ft": {
+    "expr": "[4, 6, 2, 6, 6, 3, 4, 1, 7, 4, 8, 6, 7, 4][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The table below shows the distribution of the numbers of tokens got by a group of children in a game.",
+  "table": {
+   "header": [
+    "Number of tokens got",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "rows": [
+    [
+     "Number of children",
+     "{{f1}}",
+     "{{f2}}",
+     "{{f3}}",
+     "{{f4}}",
+     "{{f5}}",
+     "{{f6}}",
+     "{{f7}}"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the mean of the distribution.",
+    "answer": "${{mean}}$",
+    "steps": [
+     "Mean $=\\dfrac{ {{S}} }{ {{N}} }={{mean}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Are the median and the mode of the distribution equal? Explain your answer.",
+    "answer": "{{med == mode ? \"Yes\" : \"No\"}}: median $={{med}}$, mode $={{mode}}$",
+    "steps": [
+     "There are ${{N}}$ children, so the median is the average of the ${{N/2}}$th and ${{N/2 + 1}}$th data{{mod(N, 2) == 1 ? \" (the middle datum)\" : \"\"}}: median $={{med}}$.",
+     "The mode is ${{mode}}$ (${{max(f1, f2, f3, f4, f5, f6, f7)}}$ children). {{med == mode ? \"They are equal.\" : \"They are not equal.\"}}"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "If $n$ more children play the game and each of them gets ${{t}}$ tokens, write down\n(i) the value of $n$ such that the mean of the distribution is increased by $1$;\n(ii) the least value of $n$ such that the median of the distribution is increased by $2$;\n(iii) the greatest value of $n$ such that the mode of the distribution remains unchanged.",
+    "answer": "(i) ${{n1}}$; (ii) ${{n2}}$; (iii) ${{n3}}$",
+    "steps": [
+     "(i) $\\dfrac{ {{S}}+{{t}}n}{ {{N}}+n}={{mean + 1}}\\Rightarrow n={{n1}}$",
+     "(ii) The new median must be ${{med + 2}}$; checking the position of the middle datum, the least $n$ is ${{n2}}$.",
+     "(iii) The mode stays ${{mode}}$ only if ${{ft}}+n<{{max(f1, f2, f3, f4, f5, f6, f7)}}$, so the greatest $n$ is ${{n3}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "rr": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "n": 4,
+   "rr": 5,
+   "s": 6
+  },
+  "stem": "Simplify $\\dfrac{(a^{ {{p}} }b^{-{{q}}})^{ {{n}} }}{a^{-{{rr}}}b^{ {{s}} }}$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{a^{ {{p*n + rr}} }}{b^{ {{q*n + s}} }}$",
+  "steps": [
+   "$(a^{ {{p}} }b^{-{{q}}})^{ {{n}} }=a^{ {{p*n}} }b^{-{{q*n}}}$",
+   "$\\dfrac{a^{ {{p*n}} }b^{-{{q*n}}}}{a^{-{{rr}}}b^{ {{s}} }}=a^{ {{p*n}}+{{rr}} }b^{-{{q*n}}-{{s}}}=\\dfrac{a^{ {{p*n + rr}} }}{b^{ {{q*n + s}} }}$"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ip": {
+    "int": [
+     101,
+     999
+    ]
+   },
+   "fp": {
+    "int": [
+     1001,
+     9999
+    ]
+   },
+   "N": {
+    "expr": "ip*10000 + fp"
+   },
+   "X": {
+    "expr": "N/10000"
+   },
+   "up": {
+    "expr": "ceil(ip/100)*100"
+   },
+   "dn": {
+    "expr": "floor(N/100)/100"
+   },
+   "sf2": {
+    "expr": "round(X/10)*10"
+   }
+  },
+  "original": {
+   "ip": 534,
+   "fp": 7698
+  },
+  "constraints": [
+   "mod(ip, 100) != 0",
+   "mod(fp, 10) != 0",
+   "mod(fp, 100) >= 10",
+   "abs(X/10 - floor(X/10) - 0.5) > 0.02"
+  ],
+  "stem": "Consider the number ${{X|dp(4)}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Round up ${{X|dp(4)}}$ to the nearest hundred.",
+    "answer": "${{up}}$",
+    "steps": [
+     "Rounding up to the nearest hundred: ${{X|dp(4)}}\\to {{up}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Round down ${{X|dp(4)}}$ to 2 decimal places.",
+    "answer": "${{dn|dp(2)}}$",
+    "steps": [
+     "Discard the digits after the 2nd decimal place: ${{dn|dp(2)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Round off ${{X|dp(4)}}$ to 2 significant figures.",
+    "answer": "${{sf2}}$",
+    "steps": [
+     "The 3rd significant figure decides: ${{X|dp(4)}}\\approx {{sf2}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "AB": {
+    "int": [
+     800,
+     1000
+    ]
+   },
+   "BC": {
+    "int": [
+     500,
+     700
+    ]
+   },
+   "AE": {
+    "int": [
+     450,
+     750
+    ]
+   },
+   "BF": {
+    "int": [
+     150,
+     400
+    ]
+   },
+   "CG": {
+    "int": [
+     300,
+     600
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "Ex": {
+    "expr": "AE"
+   },
+   "Fy": {
+    "expr": "BC - BF"
+   },
+   "Gx": {
+    "expr": "AB - CG"
+   },
+   "m1": {
+    "expr": "-BF/AB"
+   },
+   "kk": {
+    "expr": "(Ex - Gx)/BC"
+   },
+   "Hx": {
+    "expr": "(Gx + kk*BC)/(1 + kk*m1*(-1))"
+   },
+   "Hy": {
+    "expr": "BC + m1*Hx"
+   },
+   "DH": {
+    "expr": "sqrt(Hx^2 + Hy^2)"
+   },
+   "R": {
+    "expr": "round(DH)"
+   },
+   "o0": {
+    "expr": "[-1, 0, 12, 13][sh + 1]"
+   }
+  },
+  "original": {
+   "AB": 960,
+   "BC": 597,
+   "AE": 638,
+   "BF": 280,
+   "CG": 480,
+   "sh": 1
+  },
+  "constraints": [
+   "AE < AB - 100",
+   "CG < AB - 200",
+   "DH - floor(DH) > 0.1",
+   "DH - floor(DH) < 0.9"
+  ],
+  "stem": "The figure shows the rectangle $ABCD$, where $AB={{AB}}\\text{ cm}$ and $BC={{BC}}\\text{ cm}$. Let $E$, $F$ and $G$ be points lying on $AB$, $BC$ and $CD$ respectively such that $AE={{AE}}\\text{ cm}$, $BF={{BF}}\\text{ cm}$ and $CG={{CG}}\\text{ cm}$. Denote the point of intersection of $AF$ and $EG$ by $H$. Find $DH$ correct to the nearest $\\text{cm}$.",
+  "figure": {
+   "points": {
+    "D": [
+     0,
+     0
+    ],
+    "C": [
+     "AB/100",
+     0
+    ],
+    "B": [
+     "AB/100",
+     "BC/100"
+    ],
+    "A": [
+     0,
+     "BC/100"
+    ],
+    "E": [
+     "Ex/100",
+     "BC/100"
+    ],
+    "F": [
+     "AB/100",
+     "Fy/100"
+    ],
+    "G": [
+     "Gx/100",
+     0
+    ],
+    "H": [
+     "Hx/100",
+     "Hy/100"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "H"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ]
+  },
+  "choices": [
+   "${{R - 1 - o0}}\\text{ cm}$",
+   "${{R - o0}}\\text{ cm}$",
+   "${{R + 12 - o0}}\\text{ cm}$",
+   "${{R + 13 - o0}}\\text{ cm}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Put $D=(0,\\ 0)$, $C=({{AB}},\\ 0)$, $A=(0,\\ {{BC}})$. Then $E=({{AE}},\\ {{BC}})$, $F=({{AB}},\\ {{Fy}})$, $G=({{Gx}},\\ 0)$.",
+   "Solving the equations of $AF$ and $EG$ gives $H\\approx({{Hx|dp(2)}},\\ {{Hy|dp(2)}})$.",
+   "$DH=\\sqrt{ {{Hx|dp(2)}}^2+{{Hy|dp(2)}}^2}\\approx {{DH|dp(2)}}\\approx {{R}}\\text{ cm}$"
+  ]
+ }
+}

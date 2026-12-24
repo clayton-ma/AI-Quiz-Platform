@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sx": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "sy": {
+    "int": [
+     -12,
+     -2
+    ]
+   },
+   "tx": {
+    "int": [
+     -9,
+     -1
+    ]
+   },
+   "ty": {
+    "int": [
+     -9,
+     -2
+    ]
+   },
+   "num": {
+    "expr": "sx + ty"
+   },
+   "den": {
+    "expr": "-sy - tx"
+   },
+   "m": {
+    "expr": "num/den"
+   }
+  },
+  "original": {
+   "sx": 12,
+   "sy": -5,
+   "tx": -3,
+   "ty": -7
+  },
+  "constraints": [
+   "den != 0",
+   "num != 0"
+  ],
+  "stem": "The coordinates of the points $S$ and $T$ are $({{sx}},\\ {{sy}})$ and $({{tx}},\\ {{ty}})$ respectively. $S$ is rotated anticlockwise about $O$ through $90^\\circ$ to $S'$, where $O$ is the origin. $T'$ is the reflection image of $T$ with respect to the $x$-axis.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the coordinates of $S'$ and $T'$.",
+    "answer": "$S'=({{-sy}},\\ {{sx}})$, $T'=({{tx}},\\ {{-ty}})$",
+    "steps": [
+     "Rotating $(x,\\ y)$ anticlockwise through $90^\\circ$ about $O$ gives $(-y,\\ x)$, so $S'=({{-sy}},\\ {{sx}})$.",
+     "Reflecting $(x,\\ y)$ in the $x$-axis gives $(x,\\ -y)$, so $T'=({{tx}},\\ {{-ty}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the slope of $S'T'$.",
+    "answer": "${{m|frac}}$",
+    "steps": [
+     "Slope of $S'T'=\\dfrac{ {{sx}}-({{-ty}})}{ {{-sy}}-({{tx}})}=\\dfrac{ {{num}} }{ {{den}} }={{m|frac}}$"
+    ]
+   }
+  ]
+ }
+}

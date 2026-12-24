@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "R1": {
+    "int": [
+     -8,
+     -1
+    ]
+   },
+   "f": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "R2": {
+    "int": [
+     -8,
+     3
+    ]
+   },
+   "g": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "a": {
+    "expr": "c + k1"
+   },
+   "b": {
+    "expr": "-c*d - k1*R1"
+   },
+   "e": {
+    "expr": "g + f*R2"
+   }
+  },
+  "original": {
+   "c": 4,
+   "k1": 5,
+   "d": 3,
+   "R1": -4,
+   "f": 7,
+   "R2": -2,
+   "g": 20
+  },
+  "constraints": [
+   "R1 != R2",
+   "b != 0",
+   "e != 0"
+  ],
+  "stem": "The solution of ${{a}}x{{b|signed}}\\le {{c}}(x-{{d}})$ or ${{e}}-{{f}}x>{{g}}$ is",
+  "choices": [
+   "$x\\le {{R1}}$",
+   "$x\\ge {{R1}}$",
+   "$x<{{R2}}$",
+   "$x>{{R2}}$"
+  ],
+  "correct": "R1 < R2 ? 2 : 0",
+  "order": "fixed",
+  "steps": [
+   "${{a}}x{{b|signed}}\\le {{c}}x-{{c*d}}\\Rightarrow {{k1}}x\\le {{-c*d - b}}\\Rightarrow x\\le {{R1}}$",
+   "${{e}}-{{f}}x>{{g}}\\Rightarrow -{{f}}x>{{g - e}}\\Rightarrow x<{{R2}}$",
+   "\"Or\" means the union of the two solutions: $x{{R1 < R2 ? \"<\" : \"\\\\le \"}}{{R1 < R2 ? R2 : R1}}$."
+  ]
+ }
+}

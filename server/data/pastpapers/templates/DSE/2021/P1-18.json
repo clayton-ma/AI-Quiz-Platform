@@ -1,0 +1,201 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "AB": {
+    "int": [
+     35,
+     50
+    ]
+   },
+   "dA": {
+    "choice": [
+     60,
+     65,
+     70,
+     75,
+     80
+    ]
+   },
+   "bA": {
+    "int": [
+     40,
+     65
+    ]
+   },
+   "BC": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "sg": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "BE": {
+    "expr": "AB*sind(bA)"
+   },
+   "AE": {
+    "expr": "AB*cosd(bA)"
+   },
+   "CD": {
+    "expr": "BE/sind(dA)"
+   },
+   "FD": {
+    "expr": "BE/tand(dA)"
+   },
+   "ED": {
+    "expr": "BC + FD"
+   },
+   "AC": {
+    "expr": "sqrt(AE^2 + BE^2 + BC^2)"
+   },
+   "AD": {
+    "expr": "sqrt(AE^2 + ED^2)"
+   },
+   "cad": {
+    "expr": "acos((AC^2 + AD^2 - CD^2)/(2*AC*AD))*180/pi"
+   },
+   "dist": {
+    "expr": "ED*sind(dA)"
+   },
+   "th": {
+    "expr": "atan(AE/dist)*180/pi"
+   },
+   "cl": {
+    "expr": "sg == 1 ? floor(th/5)*5 : ceil(th/5)*5"
+   },
+   "Px": {
+    "expr": "-0.45*BE"
+   },
+   "Py": {
+    "expr": "-0.5*BE"
+   }
+  },
+  "original": {
+   "AB": 45,
+   "dA": 70,
+   "bA": 50,
+   "BC": 40,
+   "sg": 1
+  },
+  "constraints": [
+   "th - floor(th/5)*5 > 0.2",
+   "th - floor(th/5)*5 < 4.8",
+   "cl > 0"
+  ],
+  "stem": "A thin metal sheet $ABCD$ is in the shape of a trapezium, where $AD\\parallel BC$. It is given that $AB={{AB}}\\text{ cm}$, $\\angle ADC={{dA}}^\\circ$ and $\\angle BAD={{bA}}^\\circ$.",
+  "figure": {
+   "points": {
+    "E": [
+     0,
+     0
+    ],
+    "D": [
+     "ED",
+     0
+    ],
+    "A": [
+     0,
+     "AE"
+    ],
+    "B": [
+     "Px",
+     "Py"
+    ],
+    "C": [
+     "Px + BC",
+     "Py"
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "ED/2",
+      "Py - 8"
+     ],
+     "text": "Figure 2"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $CD$.",
+    "answer": "$CD\\approx {{CD|sf(3)}}\\text{ cm}$",
+    "steps": [
+     "Let $E$ be the foot of the perpendicular from $B$ to $AD$: $BE={{AB}}\\sin {{bA}}^\\circ\\approx {{BE|sf(4)}}\\text{ cm}$ (the height of the trapezium).",
+     "$CD=\\dfrac{BE}{\\sin {{dA}}^\\circ}\\approx {{CD|sf(3)}}\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "The metal sheet $ABCD$ described in (a) is now given. Let $E$ be a point lying on $AD$ such that $BE$ is perpendicular to $AD$. The metal sheet is folded along $BE$ such that $AE$ is perpendicular to the plane $BCDE$. Three thin triangular metal sheets are placed to this folded metal sheet to form a pyramid (see Figure 2). It is found that $BC={{BC}}\\text{ cm}$.\n(i) Find $\\angle CAD$.\n(ii) Does the angle between the plane $ACD$ and the plane $BCDE$ exceed ${{cl}}^\\circ$? Explain your answer.",
+    "answer": "(i) $\\angle CAD\\approx {{cad|dp(1)}}^\\circ$; (ii) {{th > cl ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "$AE={{AB}}\\cos {{bA}}^\\circ\\approx {{AE|sf(4)}}$, $ED={{BC}}+\\dfrac{BE}{\\tan {{dA}}^\\circ}\\approx {{ED|sf(4)}}$ (all in cm).",
+     "$AC=\\sqrt{AE^2+BE^2+BC^2}\\approx {{AC|sf(4)}}$, $AD=\\sqrt{AE^2+ED^2}\\approx {{AD|sf(4)}}$",
+     "(i) By the cosine formula, $\\cos\\angle CAD=\\dfrac{AC^2+AD^2-CD^2}{2(AC)(AD)}$, so $\\angle CAD\\approx {{cad|dp(1)}}^\\circ$.",
+     "(ii) Let $F$ be the foot of the perpendicular from $E$ to $CD$: $EF=ED\\sin {{dA}}^\\circ\\approx {{dist|sf(4)}}$. Since $AE\\perp$ plane $BCDE$, $AF\\perp CD$ and the required angle is $\\angle AFE$.",
+     "$\\tan\\angle AFE=\\dfrac{AE}{EF}\\Rightarrow \\angle AFE\\approx {{th|dp(2)}}^\\circ$, which {{th > cl ? \"exceeds\" : \"does not exceed\"}} ${{cl}}^\\circ$."
+    ]
+   }
+  ]
+ }
+}

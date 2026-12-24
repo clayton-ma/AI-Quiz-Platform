@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangle. Let $E$ be a point lying on $AC$ such that $BE$ is perpendicular to $AC$. $BE$ is produced to the point $F$ such that $CF=AD$. Denote the point of intersection of $BF$ and $CD$ by $G$. Which of the following are true?\nI. $\\angle DAE=\\angle DGF$\nII. $\\triangle BCE\\sim\\triangle CGE$\nIII. $\\triangle BCE\\cong\\triangle FCE$",
+  "figure": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.9,
+     0
+    ],
+    "C": [
+     3.9,
+     2.05
+    ],
+    "D": [
+     0,
+     2.05
+    ],
+    "E": [
+     3.056,
+     1.606
+    ],
+    "F": [
+     2.211,
+     3.212
+    ],
+    "G": [
+     2.822,
+     2.05
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "C"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I: $\\angle DGF=\\angle EGC$ (vert. opp. $\\angle$s) $=90^\\circ-\\angle GCE=90^\\circ-\\angle ACD$, and $\\angle DAE=90^\\circ-\\angle CAB=90^\\circ-\\angle ACD$ (alt. $\\angle$s). True.",
+   "II: $\\angle BEC=\\angle CEG=90^\\circ$ and $\\angle EBC=90^\\circ-\\angle BCE=\\angle ECG$, so $\\triangle BCE\\sim\\triangle CGE$ (AAA). True.",
+   "III: $CF=AD=BC$, $CE$ is common and $\\angle BEC=\\angle FEC=90^\\circ$, so $\\triangle BCE\\cong\\triangle FCE$ (RHS). True."
+  ]
+ }
+}

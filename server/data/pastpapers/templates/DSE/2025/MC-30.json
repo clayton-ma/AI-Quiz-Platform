@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -6,
+     -2
+    ]
+   },
+   "b": {
+    "int": [
+     "a+1",
+     -1
+    ]
+   },
+   "c": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "d": {
+    "int": [
+     "c+1",
+     6
+    ]
+   },
+   "A": {
+    "int": [
+     "d+1",
+     "d+5"
+    ]
+   },
+   "f": {
+    "choice": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "S": {
+    "expr": "a + b + 3*c + d"
+   },
+   "B": {
+    "expr": "-A - S"
+   },
+   "R": {
+    "expr": "A - B"
+   },
+   "sI": {
+    "expr": "f == 1 ? c + 1 : c"
+   },
+   "sII": {
+    "expr": "f == 2 ? c - 2 : c"
+   },
+   "sIII": {
+    "expr": "f == 3 ? 1 - S : -S"
+   }
+  },
+  "original": {
+   "a": -4,
+   "b": -3,
+   "c": 1,
+   "d": 4,
+   "A": 5,
+   "f": 2
+  },
+  "constraints": [
+   "B < a",
+   "not(-S - (a + R) >= a)",
+   "not(-S - (d - R) <= d)",
+   "R <= 20"
+  ],
+  "stem": "Consider the following data:\n\n$\\alpha\\quad \\beta\\quad {{a}}\\quad {{b}}\\quad {{c}}\\quad {{c}}\\quad {{c}}\\quad {{d}}$\n\nDenote the mode and the median of the above data by $s$ and $t$ respectively. If the mean and the range of the above data are $0$ and ${{R}}$ respectively, which of the following are true?\n\nI. $s={{sI}}$\nII. $t={{sII}}$\nIII. $\\alpha+\\beta={{sIII}}$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "f == 0 ? 3 : (f == 1 ? 2 : (f == 2 ? 1 : 0))",
+  "order": "fixed",
+  "steps": [
+   "Mean $=0$: $\\alpha+\\beta+({{S}})=0$, so $\\alpha+\\beta={{-S}}$. III is {{f == 3 ? \"false\" : \"true\"}}.",
+   "Range ${{R}}$: one of $\\alpha,\\beta$ is the largest datum and the other the smallest. Solving $\\alpha+\\beta={{-S}}$ and $\\alpha-\\beta={{R}}$ gives $\\alpha={{A}}, \\beta={{B}}$ (or the other way round); the other cases contradict the given data.",
+   "Data in order: ${{B}}, {{a}}, {{b}}, {{c}}, {{c}}, {{c}}, {{d}}, {{A}}$. Mode $s={{c}}$ (I is {{f == 1 ? \"false\" : \"true\"}}); median $t=\\dfrac{ {{c}}+{{c}} }{2}={{c}}$ (II is {{f == 2 ? \"false\" : \"true\"}})."
+  ]
+ }
+}

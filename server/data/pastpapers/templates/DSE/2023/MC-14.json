@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a2": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "a3": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "a4": {
+    "expr": "a2 + a3"
+   },
+   "a5": {
+    "expr": "a3 + a4"
+   },
+   "a6": {
+    "expr": "a4 + a5"
+   },
+   "a7": {
+    "expr": "a5 + a6"
+   },
+   "a8": {
+    "expr": "a6 + a7"
+   }
+  },
+  "original": {
+   "a2": 4,
+   "a3": 5
+  },
+  "constraints": [
+   "a2 < a3"
+  ],
+  "stem": "Let $a_n$ be the $n$th term of a sequence. If $a_6={{a6}}$, $a_8={{a8}}$ and $a_{n+2}=a_{n+1}+a_n$ for any positive integer $n$, then $a_3=$",
+  "choices": [
+   {
+    "text": "${{a2}}$",
+    "value": "a2"
+   },
+   {
+    "text": "${{a3}}$",
+    "value": "a3"
+   },
+   {
+    "text": "${{a4}}$",
+    "value": "a4"
+   },
+   {
+    "text": "${{a5}}$",
+    "value": "a5"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$a_8=a_7+a_6\\Rightarrow a_7={{a8}}-{{a6}}={{a7}}$",
+   "$a_7=a_6+a_5\\Rightarrow a_5={{a7}}-{{a6}}={{a5}}$",
+   "$a_6=a_5+a_4\\Rightarrow a_4={{a6}}-{{a5}}={{a4}}$",
+   "$a_5=a_4+a_3\\Rightarrow a_3={{a5}}-{{a4}}={{a3}}$"
+  ]
+ }
+}

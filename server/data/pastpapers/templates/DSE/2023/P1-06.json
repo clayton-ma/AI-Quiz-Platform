@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "z": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "A0": {
+    "expr": "q*(k - s)"
+   },
+   "B0": {
+    "expr": "p*(k - s)"
+   },
+   "C0": {
+    "expr": "k*t*p - rr*q"
+   },
+   "g": {
+    "expr": "gcd(gcd(A0, B0), C0)"
+   },
+   "a": {
+    "expr": "A0/g"
+   },
+   "b": {
+    "expr": "B0/g"
+   },
+   "c": {
+    "expr": "C0/g"
+   },
+   "ans": {
+    "expr": "(u*a + v*b)/(w*b + z*c)"
+   }
+  },
+  "original": {
+   "p": 7,
+   "q": 6,
+   "rr": 4,
+   "s": 3,
+   "t": 2,
+   "k": 9,
+   "u": 5,
+   "v": 8,
+   "w": 7,
+   "z": 3
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "k > s",
+   "C0 > 0",
+   "a <= 40 and b <= 40 and c <= 60",
+   "t*b != c"
+  ],
+  "stem": "Let $a$, $b$ and $c$ be non-zero numbers such that ${{p}}a={{q}}b$ and $\\dfrac{ {{rr|coef}}a-{{s|coef}}c}{ {{t|coef}}b-c}={{k}}$. Find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "$a:b:c$,",
+    "answer": "${{a}}:{{b}}:{{c}}$",
+    "steps": [
+     "$a:b={{q}}:{{p}}$. Let $a={{q}}m$ and $b={{p}}m$.",
+     "${{rr|coef}}({{q}}m)-{{s|coef}}c={{k}}({{t*p}}m-c)\\Rightarrow {{k - s|coef}}c={{k*t*p - rr*q}}m\\Rightarrow c={{texfrac(C0, k - s)}}m$",
+     "$a:b:c={{q}}:{{p}}:{{texfrac(C0, k - s)}}={{a}}:{{b}}:{{c}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "$\\dfrac{ {{u|coef}}a+{{v|coef}}b}{ {{w|coef}}b+{{z|coef}}c}$.",
+    "answer": "${{ans|frac}}$",
+    "steps": [
+     "Let $a={{a}}n$, $b={{b}}n$, $c={{c}}n$: $\\dfrac{ {{u*a}}n+{{v*b}}n}{ {{w*b}}n+{{z*c}}n}=\\dfrac{ {{u*a + v*b}} }{ {{w*b + z*c}} }={{ans|frac}}$"
+    ]
+   }
+  ]
+ }
+}

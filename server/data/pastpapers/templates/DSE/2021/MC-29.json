@@ -1,0 +1,377 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mn": {
+    "int": [
+     20,
+     26
+    ]
+   },
+   "d1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "d2": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "d3": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "d4": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "q1": {
+    "expr": "mn + d1"
+   },
+   "md": {
+    "expr": "q1 + d2"
+   },
+   "q3": {
+    "expr": "md + d3"
+   },
+   "mx": {
+    "expr": "q3 + d4"
+   },
+   "iqr": {
+    "expr": "q3 - q1"
+   }
+  },
+  "original": {
+   "mn": 23,
+   "d1": 4,
+   "d2": 8,
+   "d3": 2,
+   "d4": 6
+  },
+  "constraints": [
+   "mod(iqr, 2) == 0",
+   "mx <= 44",
+   "md - 1 != mx - mn",
+   "md - 1 != iqr",
+   "mx - mn != iqr/2"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the ages of a group of researchers. Find the inter-quartile range of the distribution.",
+  "figure": {
+   "width": 420,
+   "equal": false,
+   "view": [
+    17,
+    50,
+    -1.6,
+    4.2
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      18,
+      0
+     ],
+     "to": [
+      46,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      48.3,
+      0
+     ],
+     "text": "Age"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -0.9
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      -0.9
+     ],
+     "text": "24"
+    },
+    {
+     "type": "text",
+     "at": [
+      28,
+      -0.9
+     ],
+     "text": "28"
+    },
+    {
+     "type": "text",
+     "at": [
+      32,
+      -0.9
+     ],
+     "text": "32"
+    },
+    {
+     "type": "text",
+     "at": [
+      36,
+      -0.9
+     ],
+     "text": "36"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -0.9
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      44,
+      -0.9
+     ],
+     "text": "44"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      22,
+      0
+     ],
+     "to": [
+      22,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      24,
+      0
+     ],
+     "to": [
+      24,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      26,
+      0
+     ],
+     "to": [
+      26,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      0
+     ],
+     "to": [
+      28,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      0
+     ],
+     "to": [
+      30,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      32,
+      0
+     ],
+     "to": [
+      32,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      34,
+      0
+     ],
+     "to": [
+      34,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      36,
+      0
+     ],
+     "to": [
+      36,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      38,
+      0
+     ],
+     "to": [
+      38,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      0
+     ],
+     "to": [
+      40,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      42,
+      0
+     ],
+     "to": [
+      42,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      44,
+      0
+     ],
+     "to": [
+      44,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       1
+      ],
+      [
+       "q3",
+       1
+      ],
+      [
+       "q3",
+       2.6
+      ],
+      [
+       "q1",
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      1
+     ],
+     "to": [
+      "md",
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mn",
+      1.8
+     ],
+     "to": [
+      "q1",
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      1.8
+     ],
+     "to": [
+      "mx",
+      1.8
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "${{iqr/2}}$",
+   "${{iqr}}$",
+   "${{mx - mn}}$",
+   "${{md - 1}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "From the diagram, the lower quartile is ${{q1}}$ and the upper quartile is ${{q3}}$.",
+   "Inter-quartile range $={{q3}}-{{q1}}={{iqr}}$"
+  ]
+ }
+}

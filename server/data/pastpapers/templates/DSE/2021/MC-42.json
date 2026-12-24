@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "S": {
+    "int": [
+     12,
+     24
+    ]
+   },
+   "T": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "m": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "k": {
+    "expr": "m - 3"
+   },
+   "t0": {
+    "expr": "combinations(S, k)*combinations(T, 3)"
+   },
+   "t1": {
+    "expr": "combinations(S, k + 1)*combinations(T, 2)"
+   },
+   "t2": {
+    "expr": "combinations(S, k + 2)*T"
+   },
+   "t3": {
+    "expr": "combinations(S, m)"
+   },
+   "ans": {
+    "expr": "t0 + t1 + t2 + t3"
+   },
+   "bb": {
+    "expr": "round(ans/2) + 1020"
+   }
+  },
+  "original": {
+   "S": 20,
+   "T": 10,
+   "m": 7
+  },
+  "constraints": [
+   "S > m",
+   "bb != t0",
+   "bb != ans - t0"
+  ],
+  "stem": "A committee is formed by ${{S}}$ students and ${{T}}$ teachers. If ${{m}}$ members are selected from the committee to form a choir consisting of at least ${{k}}$ students, how many different choirs can be formed?",
+  "choices": [
+   {
+    "text": "${{t0|sep}}$",
+    "value": "t0"
+   },
+   {
+    "text": "${{bb|sep}}$",
+    "value": "bb"
+   },
+   {
+    "text": "${{ans - t0|sep}}$",
+    "value": "ans - t0"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "The choir has ${{k}}$, ${{k + 1}}$, ${{k + 2}}$ or ${{m}}$ students:",
+   "$C^{ {{S}} }_{ {{k}} }C^{ {{T}} }_{3}+C^{ {{S}} }_{ {{k + 1}} }C^{ {{T}} }_{2}+C^{ {{S}} }_{ {{k + 2}} }C^{ {{T}} }_{1}+C^{ {{S}} }_{ {{m}} }={{t0|sep}}+{{t1|sep}}+{{t2|sep}}+{{t3|sep}}={{ans|sep}}$"
+  ]
+ }
+}

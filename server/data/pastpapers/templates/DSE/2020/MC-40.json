@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "rr": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "p": {
+    "expr": "[4, 3, 12, 5, 8][ti]"
+   },
+   "q": {
+    "expr": "[3, 4, 5, 12, 15][ti]"
+   },
+   "h": {
+    "expr": "[5, 5, 13, 13, 17][ti]"
+   },
+   "X0": {
+    "expr": "rr + h*j"
+   },
+   "ans": {
+    "expr": "X0 + p*j"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "rr": 6,
+   "j": 5
+  },
+  "constraints": [
+   "ans <= 120"
+  ],
+  "stem": "The equations of the three sides of a triangle are ${{p}}x+{{q}}y={{p*rr}}$, ${{p}}x-{{q}}y={{p*rr}}$ and $x=a$, where $a$ is a constant. If the $x$-coordinate of the in-centre of the triangle is ${{X0}}$, then $a=$",
+  "choices": [
+   "${{X0 - p*j}}$",
+   "${{X0}}$",
+   "${{X0 + q*j}}$",
+   "${{ans}}$"
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "The two lines meet at $({{rr}},\\ 0)$ and are symmetric about the $x$-axis, so the in-centre is $I({{X0}},\\ 0)$, and $a>{{X0}}$.",
+   "Distance from $I$ to ${{p}}x+{{q}}y-{{p*rr}}=0$: $\\dfrac{|{{p}}({{X0}})-{{p*rr}}|}{\\sqrt{ {{p}}^2+{{q}}^2}}={{p*j}}$ (the in-radius).",
+   "The distance from $I$ to $x=a$ is also ${{p*j}}$: $a={{X0}}+{{p*j}}={{ans}}$"
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "int": [
+     40,
+     58
+    ]
+   },
+   "e": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "2*f - e"
+   },
+   "o0": {
+    "expr": "[0, 8, 10, 18][sh + 1]"
+   },
+   "tD": {
+    "expr": "180 - 2*f"
+   },
+   "tB": {
+    "expr": "-2*ans"
+   },
+   "Dx": {
+    "expr": "cosd(tD)"
+   },
+   "Dy": {
+    "expr": "sind(tD)"
+   },
+   "Bx": {
+    "expr": "cosd(tB)"
+   },
+   "By": {
+    "expr": "sind(tB)"
+   },
+   "Tx": {
+    "expr": "sind(tD)"
+   },
+   "Ty": {
+    "expr": "-cosd(tD)"
+   },
+   "Wx": {
+    "expr": "1 - Bx"
+   },
+   "Wy": {
+    "expr": "-By"
+   },
+   "sE": {
+    "expr": "((-1 - Dx)*Wy - (0 - Dy)*Wx)/(Tx*Wy - Ty*Wx)"
+   }
+  },
+  "original": {
+   "f": 49,
+   "e": 31,
+   "sh": 3
+  },
+  "constraints": [
+   "90 - 2*f + e > 6",
+   "f > e + 6",
+   "ans < 85",
+   "sE > 0.3",
+   "sE < 4"
+  ],
+  "stem": "In the figure, $AC$ is a diameter of the circle $ABCD$. $EF$ is the tangent to the circle at $D$ such that $AB\\parallel EC$. If $\\angle CDF={{f}}^\\circ$ and $\\angle CED={{e}}^\\circ$, then $\\angle ACB=$",
+  "figure": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "E": [
+     "Dx + sE*Tx",
+     "Dy + sE*Ty"
+    ],
+    "F": [
+     "Dx - 0.6*Tx",
+     "Dy - 0.6*Ty"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   "${{ans - o0}}^\\circ$",
+   "${{ans + 8 - o0}}^\\circ$",
+   "${{ans + 10 - o0}}^\\circ$",
+   "${{ans + 18 - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\angle CAD=\\angle CDF={{f}}^\\circ$ ($\\angle$ in alt. segment) and $\\angle ADC=90^\\circ$ ($\\angle$ in semicircle), so $\\angle ACD={{90 - f}}^\\circ$.",
+   "$\\angle CDE=180^\\circ-{{f}}^\\circ={{180 - f}}^\\circ$, so in $\\triangle CDE$: $\\angle DCE=180^\\circ-{{180 - f}}^\\circ-{{e}}^\\circ={{f - e}}^\\circ$ and $\\angle ACE={{90 - f}}^\\circ-{{f - e}}^\\circ={{90 - 2*f + e}}^\\circ$.",
+   "$\\angle BAC=\\angle ACE={{90 - 2*f + e}}^\\circ$ (alt. $\\angle$s, $AB\\parallel EC$) and $\\angle ABC=90^\\circ$, so $\\angle ACB={{ans}}^\\circ$."
+  ]
+ }
+}

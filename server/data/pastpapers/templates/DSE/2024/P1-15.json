@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "c": {
+    "int": [
+     -2,
+     3
+    ]
+   },
+   "v": {
+    "expr": "m*u + c"
+   },
+   "co": {
+    "expr": "b^(2*c)"
+   }
+  },
+  "original": {
+   "b": 3,
+   "m": 4,
+   "u": 5,
+   "c": 2
+  },
+  "constraints": [
+   "c != 0"
+  ],
+  "stem": "It is given that $\\log_{ {{b^2}} }y$ is a linear function of $\\log_{ {{b}} }x$. Denote the graph of the linear function by $L$. The slope of $L$ is ${{m}}$ and $L$ passes through the point $({{u}},\\ {{v}})$. Express $y$ in terms of $x$.",
+  "answer": "$y={{co|frac}}x^{ {{2*m}} }$",
+  "steps": [
+   "$\\log_{ {{b^2}} }y={{m}}\\log_{ {{b}} }x+c$ and ${{v}}={{m}}({{u}})+c$, so $c={{c}}$.",
+   "$\\dfrac{\\log_{ {{b}} }y}{2}={{m}}\\log_{ {{b}} }x{{c|signed}}\\Rightarrow \\log_{ {{b}} }y=\\log_{ {{b}} }x^{ {{2*m}} }{{2*c|signed}}$",
+   "$y={{b}}^{ {{2*c}} }x^{ {{2*m}} }={{co|frac}}x^{ {{2*m}} }$"
+  ]
+ }
+}

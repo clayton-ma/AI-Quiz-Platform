@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "expr": "[1, 2, 3, 3, 4, 2, 1][ti]"
+   },
+   "q": {
+    "expr": "[2, 3, 4, 5, 5, 5, 3][ti]"
+   },
+   "t": {
+    "expr": "p/q"
+   },
+   "Kr": {
+    "expr": "m*q^2"
+   },
+   "Ps": {
+    "expr": "m*p*q"
+   },
+   "Px": {
+    "expr": "m*p^2"
+   },
+   "Qd": {
+    "expr": "Kr + Ps - Px"
+   },
+   "Wx": {
+    "expr": "Ps + Px"
+   }
+  },
+  "original": {
+   "ti": 5,
+   "m": 2
+  },
+  "constraints": [
+   "Qd != Kr",
+   "Qd != Ps",
+   "Qd != Wx",
+   "Wx != Kr"
+  ],
+  "stem": "In the figure, $PQRS$ is a parallelogram. Let $X$ be a point lying on $PQ$. Denote the point of intersection of $PR$ and $SX$ by $Y$. If the area of $\\triangle PXY$ and the area of the quadrilateral $QRYX$ are ${{Px}}\\ \\text{cm}^2$ and ${{Qd}}\\ \\text{cm}^2$ respectively, then the area of $\\triangle RSY$ is",
+  "figure": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     9,
+     0
+    ],
+    "S": [
+     1.8,
+     5.5
+    ],
+    "R": [
+     10.8,
+     5.5
+    ],
+    "X": [
+     "9*t",
+     0
+    ],
+    "Y": [
+     "10.8*t/(1 + t)",
+     "5.5*t/(1 + t)"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "X"
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "X",
+    "Y"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{Ps}}\\ \\text{cm}^2$",
+    "value": "Ps"
+   },
+   {
+    "text": "${{Kr}}\\ \\text{cm}^2$",
+    "value": "Kr"
+   },
+   {
+    "text": "${{Qd}}\\ \\text{cm}^2$",
+    "value": "Qd"
+   },
+   {
+    "text": "${{Wx}}\\ \\text{cm}^2$",
+    "value": "Wx"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\triangle PXY\\sim\\triangle RSY$ ($PX\\parallel SR$). Let $k=\\dfrac{PX}{RS}=\\dfrac{XY}{SY}=\\dfrac{PY}{RY}$ and let the area of $\\triangle RSY$ be $A\\ \\text{cm}^2$.",
+   "Then area of $\\triangle PSY=kA$ and area of $\\triangle PXY=k^2A={{Px}}$.",
+   "Area of $\\triangle PQR=$ area of $\\triangle PSR$: ${{Px}}+{{Qd}}=kA+A$, i.e. ${{Px + Qd}}=kA+A$.",
+   "Solving with $k^2A={{Px}}$ gives $k={{t|frac}}$ and $A={{Kr}}$."
+  ]
+ }
+}

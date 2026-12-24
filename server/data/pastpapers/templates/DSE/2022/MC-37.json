@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "expr": "u^3"
+   },
+   "n": {
+    "expr": "w^3"
+   },
+   "p": {
+    "expr": "1/(u*w)"
+   },
+   "rt": {
+    "expr": "w^2/u"
+   },
+   "a4": {
+    "expr": "w^4/u^2"
+   }
+  },
+  "original": {
+   "u": 2,
+   "w": 3
+  },
+  "constraints": [
+   "u != w",
+   "gcd(u, w) == 1",
+   "abs(1/rt - p) > 1e-9",
+   "abs(rt - a4) > 1e-9"
+  ],
+  "stem": "Let $a_n$ be the $n$th term of a geometric sequence. It is given that $a_1={{m|coef}}p^2$, $a_2=1$ and $a_3={{n|coef}}p$, where $p$ is a real number. Find $a_4$.",
+  "choices": [
+   {
+    "text": "${{p|frac}}$",
+    "value": "p"
+   },
+   {
+    "text": "${{1/rt|frac}}$",
+    "value": "1/rt"
+   },
+   {
+    "text": "${{rt|frac}}$",
+    "value": "rt"
+   },
+   {
+    "text": "${{a4|frac}}$",
+    "value": "a4"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$a_2^2=a_1a_3\\Rightarrow 1=({{m|coef}}p^2)({{n|coef}}p)={{m*n}}p^3\\Rightarrow p={{p|frac}}$",
+   "Common ratio $=\\dfrac{a_2}{a_1}=\\dfrac{1}{ {{m}}p^2}={{rt|frac}}$",
+   "$a_4=a_3\\times {{rt|frac}}={{n*p|frac}}\\times {{rt|frac}}={{a4|frac}}$"
+  ]
+ }
+}

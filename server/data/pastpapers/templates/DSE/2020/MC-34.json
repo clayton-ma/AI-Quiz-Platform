@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "x0": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "s": {
+    "expr": "q*(x0^3 + p)/p"
+   },
+   "d4": {
+    "expr": "q*(p*x0^3 + 1)"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 1,
+   "x0": 2
+  },
+  "constraints": [
+   "abs(s - round(s)) < 1e-9",
+   "s != x0^3",
+   "s^2 != x0^3",
+   "d4 != s^2",
+   "d4 != s",
+   "s^2 <= 400"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $x^3$ and $\\sqrt y$. If $x={{x0}}$, then $y=$",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "view": [
+    "-1.3*p",
+    "1.3*p",
+    "-0.4*q",
+    "2.4*q"
+   ],
+   "axes": {
+    "x": "x³",
+    "y": "√y",
+    "origin": "O"
+   },
+   "items": [
+    {
+     "type": "line",
+     "through": [
+      [
+       "-p",
+       0
+      ],
+      [
+       0,
+       "q"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-p",
+      "-0.25*q"
+     ],
+     "text": "−{{p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.12*p",
+      "q + 0.15*q"
+     ],
+     "text": "{{q}}"
+    }
+   ]
+  },
+  "choices": [
+   "${{s}}$",
+   "${{x0^3}}$",
+   "${{s^2}}$",
+   "${{d4}}$"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The line passes through $(-{{p}},\\ 0)$ and $(0,\\ {{q}})$: $\\sqrt y={{q/p|frac}}x^3+{{q}}$.",
+   "When $x={{x0}}$: $\\sqrt y={{q/p|frac}}({{x0^3}})+{{q}}={{s}}$, so $y={{s^2}}$."
+  ]
+ }
+}

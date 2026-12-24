@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "g": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n": {
+    "int": [
+     "g + 1",
+     "g + 4"
+    ]
+   },
+   "N": {
+    "expr": "combinations(a + g, n)"
+   },
+   "Pall": {
+    "expr": "combinations(a, n - g)"
+   },
+   "Pm1": {
+    "expr": "combinations(g, g - 1)*combinations(a, n - g + 1)"
+   },
+   "og": {
+    "expr": "a == 9 and g == 4 and n == 6"
+   }
+  },
+  "original": {
+   "a": 9,
+   "g": 4,
+   "n": 6
+  },
+  "constraints": [
+   "n - g <= a",
+   "n - g + 1 <= a",
+   "Pall != Pm1"
+  ],
+  "stem": "There are ${{a}}$ cans of apple juice and ${{g}}$ cans of grape juice in a bag. If ${{n}}$ cans are randomly chosen from the bag at the same time, find the probability that at most ${{g-1}}$ cans of grape juice are chosen.",
+  "choices": [
+   {
+    "text": "${{texfrac(a, a + g)}}$",
+    "value": "a/(a+g)"
+   },
+   {
+    "text": "${{og ? texfrac(133, 143) : texfrac(N - Pm1, N)}}$",
+    "value": "og ? 133/143 : (N - Pm1)/N"
+   },
+   {
+    "text": "${{texfrac(N - Pall, N)}}$",
+    "value": "(N - Pall)/N"
+   },
+   {
+    "text": "${{texfrac(combinations(a + g, g) - 1, combinations(a + g, g))}}$",
+    "value": "1 - 1/combinations(a + g, g)"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "\"At most ${{g-1}}$ grape\" is the complement of \"all ${{g}}$ cans of grape juice are chosen\".",
+   "$P(\\text{all } {{g}} \\text{ grape})=\\dfrac{C^{ {{a}} }_{ {{n-g}} } }{C^{ {{a+g}} }_{ {{n}} } }=\\dfrac{ {{Pall}} }{ {{N}} }$",
+   "Required probability $=1-\\dfrac{ {{Pall}} }{ {{N}} }={{texfrac(N - Pall, N)}}$"
+  ]
+ }
+}

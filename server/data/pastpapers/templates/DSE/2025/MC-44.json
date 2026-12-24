@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "zb": {
+    "int": [
+     -3,
+     3
+    ],
+    "not": [
+     0
+    ]
+   },
+   "sd": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "D": {
+    "expr": "k*sd"
+   }
+  },
+  "original": {
+   "zb": -2,
+   "sd": 2,
+   "k": 3
+  },
+  "constraints": [
+   "abs(zb) != k"
+  ],
+  "stem": "The standard scores of a boy and a girl in a Mathematics test are ${{zb}}$ and $z$ respectively. The standard deviation of the scores of the Mathematics test is ${{sd}}$ marks. If the difference of the test score of the boy and the test score of the girl is ${{D}}$ marks, find $z$.",
+  "choices": [
+   "${{min(zb - k, zb + k)}}$ or ${{max(zb - k, zb + k)}}$",
+   "${{min(zb - k, k)}}$ or ${{max(zb - k, k)}}$",
+   "${{min(-k, zb + k)}}$ or ${{max(-k, zb + k)}}$",
+   "${{min(-k, k)}}$ or ${{max(-k, k)}}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "Let $\\mu$ be the mean. The boy's score is $\\mu+({{zb}})({{sd}})$ and the girl's score is $\\mu+{{sd}}z$.",
+   "The difference is ${{D}}$: $|{{sd}}z-({{zb*sd}})|={{D}}$, so $|z-({{zb}})|={{k}}$.",
+   "$z={{zb}}-{{k}}={{zb-k}}$ or $z={{zb}}+{{k}}={{zb+k}}$"
+  ]
+ }
+}

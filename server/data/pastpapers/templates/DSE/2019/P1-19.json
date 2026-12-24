@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "A": {
+    "expr": "[6, 4, 4, 4, 4, 4, 4, 4, 4, 6, 8, 8][ti]"
+   },
+   "B": {
+    "expr": "[-2, -4, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4][ti]"
+   },
+   "C": {
+    "expr": "[9, 23, 8, 13, 18, 23, 28, 33, 38, 6, 9, 26][ti]"
+   },
+   "D": {
+    "expr": "[25, 39, 9, 14, 19, 24, 29, 34, 39, 7, 13, 30][ti]"
+   },
+   "t": {
+    "expr": "[4, 1, 2, 2, 2, 2, 2, 2, 2, 8, 8, 8][ti]"
+   },
+   "p": {
+    "expr": "[4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2][ti]"
+   },
+   "q": {
+    "expr": "[33, 39, 12, 17, 22, 27, 32, 37, 42, 12, 25, 42][ti]"
+   },
+   "k0": {
+    "expr": "[3, 8, 2, 3, 4, 5, 6, 7, 8, 1, 1, 2][ti]"
+   },
+   "Vx": {
+    "expr": "[8, 14, 5, 7, 9, 11, 13, 15, 17, 5, 6, 10][ti]"
+   },
+   "Vy": {
+    "expr": "[1, 4, 2, 3, 4, 5, 6, 7, 8, 2, 1, 2][ti]"
+   },
+   "qa": {
+    "expr": "[2, 5, 2, 2, 2, 2, 2, 2, 2, 10, 2, 2][ti]"
+   },
+   "qb": {
+    "expr": "[-5, -37, -3, -5, -7, -9, -11, -13, -15, -9, -1, -3][ti]"
+   },
+   "qc": {
+    "expr": "[-3, -24, -2, -3, -4, -5, -6, -7, -8, -1, -1, -2][ti]"
+   },
+   "k1": {
+    "expr": "[-0.5, -0.6, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.5, -0.1, -0.5, -0.5][ti]"
+   },
+   "e0": {
+    "expr": "D - B^2/4 + t"
+   },
+   "Gy": {
+    "expr": "q + t"
+   },
+   "dot": {
+    "expr": "(-p)*(-2*p) + Gy*t"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Let $f(x)=\\dfrac{1}{1+k}\\left(x^2+({{A}}k{{B|signed}})x+({{C|coef}}k{{D|signed}})\\right)$, where $k$ is a positive constant. Denote the point $({{p}}, {{q}})$ by $F$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Prove that the graph of $y=f(x)$ passes through $F$.",
+    "answer": "",
+    "steps": [
+     "$f({{p}})=\\dfrac{1}{1+k}\\left({{p^2}}+({{A}}k{{B|signed}})({{p}})+{{C|coef}}k{{D|signed}}\\right)=\\dfrac{ {{q}}+{{q}}k}{1+k}={{q}}$",
+     "So the graph passes through $F$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 11,
+    "text": "The graph of $y=g(x)$ is obtained by reflecting the graph of $y=f(x)$ with respect to the $y$-axis and then translating the resulting graph upwards by ${{t}}$ units. Let $U$ be the vertex of the graph of $y=g(x)$. Denote the origin by $O$.\n(i) Using the method of completing the square, express the coordinates of $U$ in terms of $k$.\n(ii) Find $k$ such that the area of the circle passing through $F$, $O$ and $U$ is the least.\n(iii) For any positive constant $k$, the graph of $y=g(x)$ passes through the same point $G$. Let $V$ be the vertex of the graph of $y=g(x)$ such that the area of the circle passing through $F$, $O$ and $V$ is the least. Are $F$, $G$, $O$ and $V$ concyclic? Explain your answer.",
+    "answer": "(i) $U=({{A/2}}k{{B/2|signed}}, {{e0}}-{{A^2/4|coef}}k)$; (ii) $k={{k0}}$; (iii) {{dot == 0 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) $g(x)=f(-x)+{{t}}=\\dfrac{1}{1+k}\\left(x^2-({{A}}k{{B|signed}})x+{{C|coef}}k{{D|signed}}\\right)+{{t}}$",
+     "$=\\dfrac{1}{1+k}\\left[(x-({{A/2}}k{{B/2|signed}}))^2-({{A/2}}k{{B/2|signed}})^2+{{C|coef}}k{{D|signed}}\\right]+{{t}}$",
+     "$-({{A/2}}k{{B/2|signed}})^2+{{C|coef}}k{{D|signed}}=(1+k)({{D - B^2/4}}-{{A^2/4|coef}}k)$, so $g(x)=\\dfrac{(x-({{A/2}}k{{B/2|signed}}))^2}{1+k}+{{e0}}-{{A^2/4|coef}}k$.",
+     "$U=({{A/2}}k{{B/2|signed}}, {{e0}}-{{A^2/4|coef}}k)$",
+     "(ii) The circle through $F$, $O$, $U$ is the least when $OF$ is a diameter, i.e. $\\angle OUF=90^\\circ$: $\\overrightarrow{UO}\\cdot\\overrightarrow{UF}=0$.",
+     "$({{A/2}}k{{B/2|signed}})({{A/2}}k{{B/2 - p == 0 ? \"\" : (B/2 - p > 0 ? \"+\" : \"-\")}}{{B/2 - p == 0 ? \"\" : abs(B/2 - p)}})+({{e0}}-{{A^2/4|coef}}k)({{e0 - q}}-{{A^2/4|coef}}k)=0\\Rightarrow {{qa|coef}}k^2{{qb|sc}}k{{qc|signed}}=0$",
+     "$k={{k0}}$ or $k={{k1}}$ (rejected, since $k>0$). So $k={{k0}}$.",
+     "(iii) $f$ passes through $F({{p}}, {{q}})$ for all $k$, so $g$ passes through $G({{-p}}, {{Gy}})$ for all $k$. By (ii), $V=({{Vx}}, {{Vy}})$ and $F$, $O$, $V$ lie on the circle with diameter $OF$.",
+     "$\\overrightarrow{GO}\\cdot\\overrightarrow{GF}=({{p}})({{2*p}})+({{-Gy}})({{-t}})={{dot}}{{dot == 0 ? \"\" : \"\\\\ne 0\"}}$, so $\\angle OGF{{dot == 0 ? \"=\" : \"\\\\ne\"}}90^\\circ$.",
+     "{{dot == 0 ? \"So G lies on the circle: F, G, O and V are concyclic.\" : \"So G does not lie on the circle: F, G, O and V are not concyclic.\"}}"
+    ]
+   }
+  ]
+ }
+}

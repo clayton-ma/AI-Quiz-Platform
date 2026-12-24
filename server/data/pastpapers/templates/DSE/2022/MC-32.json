@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "ar": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "it": {
+    "expr": "c*(ar == 0 ? -1 : 1) < 0"
+   }
+  },
+  "original": {
+   "c": 6,
+   "k": 3,
+   "ar": 0
+  },
+  "constraints": [
+   "c != 0"
+  ],
+  "stem": "It is given that $\\log_a y$ is a linear function of $x$, where ${{ar == 0 ? \"0<a<1\" : \"a>1\"}}$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are ${{c}}$ and ${{k}}$ respectively. If $y=mn^x$, which of the following is/are true?\n\nI. $m<1$\nII. $n<1$\nIII. $mn^{ {{k}} }=1$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "it ? 2 : 3",
+  "order": "fixed",
+  "steps": [
+   "$\\log_a y={{c}}{{c < 0 ? \"+\" : \"-\"}}{{abs(c/k)|frac}}x$, so $y=a^{ {{c}} }\\left(a^{ {{-c/k|frac}} }\\right)^x$: $m=a^{ {{c}} }$ and $n=a^{ {{-c/k|frac}} }$.",
+   "Since ${{ar == 0 ? \"0<a<1\" : \"a>1\"}}$: $m=a^{ {{c}} }{{it ? \"<\" : \">\"}}1$ and $n{{it ? \">\" : \"<\"}}1$.",
+   "$mn^{ {{k}} }=a^{ {{c}} }\\cdot a^{ {{-c}} }=1$, so III is true."
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "Rr": {
+    "int": [
+     20,
+     100
+    ]
+   },
+   "F": {
+    "expr": "h^2 + v^2 - Rr"
+   }
+  },
+  "original": {
+   "k": 4,
+   "h": 9,
+   "v": 10,
+   "Rr": 85
+  },
+  "constraints": [
+   "abs(k) >= 2",
+   "F != 0",
+   "h != k*v",
+   "h != -k*v"
+  ],
+  "stem": "The slope of the straight line $L$ is ${{k}}$. It is given that $L$ and the circle $x^2+y^2-{{2*h}}x-{{2*v}}y{{F|signed}}=0$ intersect at the points $P$ and $Q$. If the coordinates of the mid-point of $PQ$ are $(s,\\ t)$, which of the following must be true?",
+  "choices": [
+   "$s{{-k|sc}}t{{-(h + k*v)|signed}}=0$",
+   "$s{{-k|sc}}t{{-(h - k*v)|signed}}=0$",
+   "$s{{k|sc}}t{{-(h + k*v)|signed}}=0$",
+   "$s{{k|sc}}t{{-(h - k*v)|signed}}=0$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "The centre of the circle is $G({{h}},\\ {{v}})$. The line from the centre to the mid-point of a chord is perpendicular to the chord, so the slope of $G$ to $(s,\\ t)$ is ${{-1/k|frac}}$.",
+   "$\\dfrac{t-{{v}}}{s-{{h}}}={{-1/k|frac}}\\Rightarrow {{k}}(t-{{v}})=-(s-{{h}})\\Rightarrow s{{k|sc}}t{{-(h + k*v)|signed}}=0$"
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "a": {
+    "expr": "[6, 12][ti]"
+   },
+   "H": {
+    "expr": "[8, 16][ti]"
+   },
+   "hy": {
+    "expr": "[10, 20][ti]"
+   },
+   "c": {
+    "int": [
+     1,
+     15
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "e": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "k0": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "sg": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "dv": {
+    "choice": [
+     -2,
+     -1,
+     1,
+     2
+    ]
+   },
+   "m": {
+    "expr": "H - c"
+   },
+   "rho": {
+    "expr": "a*H/(a + hy)"
+   },
+   "g": {
+    "expr": "gcd(gcd(H, a), gcd(abs(H*b - a*e), a*m))"
+   },
+   "al": {
+    "expr": "a*H*(H - rho)/hy^2"
+   },
+   "be": {
+    "expr": "c - rho - H^2*(H - rho)/hy^2"
+   },
+   "ty": {
+    "expr": "H^2*(H - rho)/hy^2 - m"
+   },
+   "Vx": {
+    "expr": "b - al*k0"
+   },
+   "Vy": {
+    "expr": "e + be*k0 + (sg == 1 ? 0 : dv)"
+   },
+   "kx": {
+    "expr": "(b - Vx)/al"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "c": 5,
+   "b": 7,
+   "e": 4,
+   "k0": 15,
+   "sg": 1,
+   "dv": 1
+  },
+  "constraints": [
+   "m > 0",
+   "c > rho",
+   "a*e != H*b",
+   "abs(al*k0 - round(al*k0)) < 1e-9",
+   "abs(be*k0 - round(be*k0)) < 1e-9",
+   "abs(Vx) <= 60",
+   "abs(Vy) <= 60"
+  ],
+  "stem": "Let $\\mathrm{f}(x)=x^2-{{2*a}}kx-{{2*b}}x+{{a^2}}k^2+{{2*a*b + c}}k+{{b^2 + e}}$, where $k$ is a positive constant. On the same rectangular coordinate system, denote the vertex of the graph of $y=\\mathrm{f}(x)$ and the vertex of the graph of $y=\\mathrm{f}({{2*b}}-x)$ by $Q$ and $R$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the method of completing the square, express, in terms of $k$, the coordinates of $Q$.",
+    "answer": "$Q=({{a}}k+{{b}},\\ {{c|coef}}k+{{e}})$",
+    "steps": [
+     "$\\mathrm{f}(x)=x^2-2({{a}}k+{{b}})x+({{a}}k+{{b}})^2-({{a}}k+{{b}})^2+{{a^2}}k^2+{{2*a*b + c}}k+{{b^2 + e}}$",
+     "$=[x-({{a}}k+{{b}})]^2+{{c|coef}}k+{{e}}$, so $Q=({{a}}k+{{b}},\\ {{c|coef}}k+{{e}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down, in terms of $k$, the coordinates of $R$.",
+    "answer": "$R=({{b}}-{{a}}k,\\ {{c|coef}}k+{{e}})$",
+    "steps": [
+     "The graph of $y=\\mathrm{f}({{2*b}}-x)$ is the reflection of $y=\\mathrm{f}(x)$ in the line $x={{b}}$, so $R=({{b}}-{{a}}k,\\ {{c|coef}}k+{{e}})$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 9,
+    "text": "The coordinates of the point $S$ are $({{b}},\\ {{e}}-{{m|coef}}k)$. Denote the inscribed circle of $\\triangle QRS$ by $C$.\n(i) Express, in terms of $k$, the equation of the straight line which passes through $Q$ and $S$.\n(ii) Express, in terms of $k$, the equation of $C$.\n(iii) Suppose that $QS$ is the tangent to $C$ at the point $T$. Let $U$ be the centre of $C$. It is given that the coordinates of the point $V$ are $({{Vx}},\\ {{Vy}})$. Is it possible that $STUV$ is a rectangle? Explain your answer.",
+    "answer": "(i) ${{H/g}}x-{{a/g}}y{{(a*e - H*b)/g|signed}}-{{a*m/g|coef}}k=0$; (ii) $(x-{{b}})^2+[y-({{c - rho|coef}}k+{{e}})]^2={{rho^2}}k^2$; (iii) {{sg == 1 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) Slope of $QS=\\dfrac{({{c|coef}}k+{{e}})-({{e}}-{{m|coef}}k)}{({{a}}k+{{b}})-{{b}} }={{H/a|frac}}$, so $QS$: ${{H/g}}x-{{a/g}}y{{(a*e - H*b)/g|signed}}-{{a*m/g|coef}}k=0$.",
+     "(ii) $QR={{2*a}}k$, $QS=RS=\\sqrt{({{a}}k)^2+({{H}}k)^2}={{hy}}k$ and the height from $S$ is ${{H}}k$. Inradius $=\\dfrac{\\text{area}}{\\text{semi-perimeter}}=\\dfrac{ {{a*H}}k^2}{ {{a + hy}}k}={{rho|coef}}k$.",
+     "By symmetry $U$ lies on $x={{b}}$, ${{rho|coef}}k$ below $QR$: $U=({{b}},\\ {{c - rho|coef}}k+{{e}})$. So $C$: $(x-{{b}})^2+[y-({{c - rho|coef}}k+{{e}})]^2={{rho^2}}k^2$.",
+     "(iii) $T$ is the foot of the perpendicular from $U$ to $QS$: $T=({{b}}+{{al|frac}}k,\\ {{e}}{{ty < 0 ? \"-\" : \"+\"}}{{abs(ty)|frac}}k)$ (projecting $\\overrightarrow{SU}$ onto $QS$). Since $UT\\perp ST$, $STUV$ is a rectangle if and only if $\\overrightarrow{TU}=\\overrightarrow{SV}$, i.e. $V=S+U-T=({{b}}-{{al|frac}}k,\\ {{e}}{{be < 0 ? \"-\" : \"+\"}}{{abs(be)|frac}}k)$.",
+     "From the $x$-coordinate: ${{b}}-{{al|frac}}k={{Vx}}\\Rightarrow k={{kx}}$. Then the $y$-coordinate is ${{e + be*kx}}$ {{sg == 1 ? \"which equals\" : \"but\"}} $V$ has $y$-coordinate ${{Vy}}$. {{sg == 1 ? \"So it is possible.\" : \"So it is not possible.\"}}"
+    ]
+   }
+  ]
+ }
+}

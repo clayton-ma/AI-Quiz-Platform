@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m1": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m2": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c1": {
+    "int": [
+     -90,
+     90
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c2": {
+    "int": [
+     -90,
+     90
+    ],
+    "not": [
+     0
+    ]
+   },
+   "a": {
+    "expr": "[3, 5, 1, 2][ti]"
+   },
+   "b": {
+    "expr": "[4, 12, 2, 3][ti]"
+   },
+   "e1": {
+    "expr": "c1/m1"
+   },
+   "e2": {
+    "expr": "c2/m2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "m1": 3,
+   "m2": 4,
+   "c1": -37,
+   "c2": 85
+  },
+  "constraints": [
+   "m1 != m2",
+   "abs(e1 - e2) > 1e-9",
+   "abs(b*e1/a + a*e2/b) > 1e-9",
+   "gcd(abs(c1), m1*a) == 1",
+   "gcd(abs(c2), m2*b) == 1"
+  ],
+  "stem": "The equations of the straight lines $\\ell$ and $L$ are ${{m1*a}}x+{{m1*b}}y{{c1|signed}}=0$ and ${{m2*a}}x+{{m2*b}}y{{c2|signed}}=0$ respectively. $\\ell$ cuts the $x$-axis at the point $A$ while $L$ cuts the $y$-axis at the point $B$. Let $P$ be a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $\\ell$ is equal to the perpendicular distance from $P$ to $L$. Denote the locus of $P$ by $\\Gamma$. Which of the following are true?\n\nI. $\\Gamma$ is parallel to $L$.\nII. $\\Gamma$ is perpendicular to $AB$.\nIII. $\\Gamma$ passes through the mid-point of $AB$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Both lines have slope $-\\dfrac{ {{a}} }{ {{b}} }$, so $\\ell\\parallel L$ and $\\Gamma$ is the line midway between them, parallel to both. I is true.",
+   "$A=\\left({{-e1/a|frac}},\\ 0\\right)$ lies on $\\ell$ and $B=\\left(0,\\ {{-e2/b|frac}}\\right)$ lies on $L$. The mid-point of $AB$ is equidistant from $\\ell$ and $L$, so it lies on $\\Gamma$. III is true.",
+   "Slope of $AB={{-(-e2/b)/(-e1/a)|frac}}\\neq\\dfrac{ {{b}} }{ {{a}} }$, so $\\Gamma$ is not perpendicular to $AB$. II is false."
+  ]
+ }
+}

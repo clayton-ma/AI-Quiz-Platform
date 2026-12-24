@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "rs": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "R": {
+    "expr": "m*rs"
+   },
+   "Vs": {
+    "expr": "4*rs^3*(1 + m^3)/3"
+   },
+   "VL": {
+    "expr": "4*R^3/3"
+   },
+   "SA": {
+    "expr": "4*(rs^2 + R^2)"
+   }
+  },
+  "original": {
+   "m": 2,
+   "rs": 3
+  },
+  "constraints": [
+   "abs(Vs - round(Vs)) < 1e-9"
+  ],
+  "stem": "The sum of the volumes of two spheres is ${{Vs}}\\pi\\text{ cm}^3$. The radius of the larger sphere is equal to {{m == 2 ? \"the diameter\" : (m == 3 ? \"three times the radius\" : \"four times the radius\")}} of the smaller sphere. Express, in terms of $\\pi$,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "the volume of the larger sphere;",
+    "answer": "${{VL|frac}}\\pi\\text{ cm}^3$",
+    "steps": [
+     "Let $r\\text{ cm}$ be the radius of the smaller sphere; the radius of the larger sphere is ${{m}}r\\text{ cm}$.",
+     "$\\dfrac43\\pi r^3+\\dfrac43\\pi({{m}}r)^3={{Vs}}\\pi\\Rightarrow \\dfrac{ {{4*(1 + m^3)}} }{3}r^3={{Vs}}\\Rightarrow r^3={{rs^3}}\\Rightarrow r={{rs}}$",
+     "Volume of the larger sphere $=\\dfrac43\\pi({{R}})^3={{VL|frac}}\\pi\\text{ cm}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "the sum of the surface areas of the two spheres.",
+    "answer": "${{SA}}\\pi\\text{ cm}^2$",
+    "steps": [
+     "Sum of surface areas $=4\\pi({{rs}})^2+4\\pi({{R}})^2={{SA}}\\pi\\text{ cm}^2$"
+    ]
+   }
+  ]
+ }
+}

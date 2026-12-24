@@ -1,0 +1,135 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following must be true?\n\nI. $a+b=90^\\circ$\nII. $c+d=180^\\circ$\nIII. $a+b+c=d$",
+  "figure": {
+   "points": {
+    "T": [
+     0,
+     0
+    ],
+    "L": [
+     -2.6997,
+     -3.2174
+    ],
+    "Lx": [
+     -4.1138,
+     -4.9027
+    ],
+    "R": [
+     4.7495,
+     -3.9853
+    ],
+    "Rx": [
+     6.4348,
+     -5.3994
+    ],
+    "C": [
+     -2.6997,
+     -10.2174
+    ],
+    "D": [
+     4.7495,
+     -7.1853
+    ],
+    "Lm": [
+     -2.6997,
+     -6.4174
+    ],
+    "Rm": [
+     4.7495,
+     -5.2853
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "Lx",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "Rx"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "L"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "Lm",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "Rm",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "L",
+     "to": "R",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "Lx",
+     "to": "C",
+     "label": "b"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "Rx",
+     "to": "D",
+     "label": "a"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "L",
+     "to": "D",
+     "label": "c"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "R",
+     "to": "C",
+     "label": "d"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Draw a line through the right-angled vertex parallel to the two arrowed lines. By alternate angles, the right angle is split into $a$ and $b$, so $a+b=90^\\circ$. I is true.",
+   "The two arrowed lines are parallel and $c$, $d$ are interior angles on the same side of the transversal, so $c+d=180^\\circ$. II is true.",
+   "If III were true, then $90^\\circ+c=d=180^\\circ-c$, so $c=45^\\circ$, which need not hold. III is not necessarily true."
+  ]
+ }
+}

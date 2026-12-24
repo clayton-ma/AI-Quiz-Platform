@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the following positive integers:\n\n$2\\qquad 5\\qquad 6\\qquad 6\\qquad x\\qquad x\\qquad x\\qquad y$\n\nIf both the mean and the median of the above positive integers are $6$, which of the following must be true?\n\nI. The mode of the above positive integers is $6$.\nII. The least possible range of the above positive integers is $6$.\nIII. The greatest possible variance of the above positive integers is $6$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Mean $=6\\Rightarrow 19+3x+y=48\\Rightarrow y=29-3x$.",
+   "Checking which positive integers $x$ give median $6$: $(x,\\ y)=(6,\\ 11)$, $(8,\\ 5)$ or $(9,\\ 2)$ (e.g. $x=7$ gives median $6.5$, $x\\le 5$ gives median $<6$).",
+   "I: for $(8,\\ 5)$ the mode is $8$. False.",
+   "II: the ranges are $9$, $6$ and $7$, so the least possible range is $6$. True.",
+   "III: the variances are $5.25$, $3.75$ and $7.5$, so the greatest possible variance is $7.5$. False."
+  ]
+ }
+}

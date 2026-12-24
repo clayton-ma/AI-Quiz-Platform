@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Kc": {
+    "expr": "q - s"
+   },
+   "M": {
+    "expr": "p*s - rr"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 7,
+   "rr": 2,
+   "s": 3
+  },
+  "constraints": [
+   "Kc >= 1",
+   "M >= 1"
+  ],
+  "stem": "If $\\dfrac{a+{{p}}b}{ {{q}}a+{{rr}}b }=\\dfrac{1}{b+{{s}}}$, then $a=$",
+  "choices": [
+   "$\\dfrac{ {{Kc}}-b }{ {{p}}b^2+{{M|coef}}b }$",
+   "$\\dfrac{ {{Kc}}+b }{ {{p}}b^2+{{M|coef}}b }$",
+   "$\\dfrac{ {{p}}b^2+{{M|coef}}b }{ {{Kc}}-b }$",
+   "$\\dfrac{ {{p}}b^2+{{M|coef}}b }{ {{Kc}}+b }$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Cross-multiply: $(a+{{p}}b)(b+{{s}})={{q}}a+{{rr}}b$",
+   "$ab+{{s}}a+{{p}}b^2+{{p*s}}b={{q}}a+{{rr}}b$",
+   "$a(b{{s - q|signed}})=-{{p}}b^2-{{M|coef}}b$, so $a=\\dfrac{ {{p}}b^2+{{M|coef}}b }{ {{Kc}}-b }$."
+  ]
+ }
+}

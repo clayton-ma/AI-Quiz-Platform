@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Z": {
+    "expr": "p*a + s*b"
+   },
+   "g1": {
+    "expr": "gcd(b*q, Z)"
+   },
+   "g2": {
+    "expr": "gcd(a*q, Z)"
+   }
+  },
+  "original": {
+   "a": 8,
+   "b": 5,
+   "p": 2,
+   "q": 4,
+   "s": 3
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1"
+  ],
+  "stem": "Let $x$, $y$ and $z$ be non-zero numbers. If $x:y={{a}}:{{b}}$ and ${{p|coef}}x={{q}}z-{{s|coef}}y$, then $y:z=$",
+  "choices": [
+   "${{a*q/g2}}:{{Z/g2}}$",
+   "${{Z/g2}}:{{a*q/g2}}$",
+   "${{b*q/g1}}:{{Z/g1}}$",
+   "${{Z/g1}}:{{b*q/g1}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "Let $x={{a}}k$ and $y={{b}}k$.",
+   "${{q}}z={{p|coef}}x+{{s|coef}}y={{p*a}}k+{{s*b}}k={{Z}}k\\Rightarrow z=\\dfrac{ {{Z}}k}{ {{q}} }$",
+   "$y:z={{b}}k:\\dfrac{ {{Z}}k}{ {{q}} }={{b*q}}:{{Z}}={{b*q/g1}}:{{Z/g1}}$"
+  ]
+ }
+}

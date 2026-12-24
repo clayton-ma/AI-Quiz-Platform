@@ -1,0 +1,155 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "sc": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "a": {
+    "expr": "sc*[4, 3, 12, 5, 8, 15][ti]"
+   },
+   "d": {
+    "expr": "sc*[3, 4, 5, 12, 6, 8][ti]"
+   },
+   "e": {
+    "expr": "sc*[5, 5, 13, 13, 10, 17][ti]"
+   },
+   "BD": {
+    "expr": "d + e"
+   },
+   "AB": {
+    "expr": "sqrt(a^2 + BD^2)"
+   },
+   "area": {
+    "expr": "(BD*a + a*d)/2"
+   },
+   "ca": {
+    "expr": "a/AB"
+   },
+   "sa": {
+    "expr": "BD/AB"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "sc": 3
+  },
+  "constraints": [
+   "a >= 5 and a <= 40",
+   "d < a + 6"
+  ],
+  "stem": "In Figure 1, $E$ is the point of intersection of $AC$ and $BD$. It is given that $\\angle ACB=\\angle ADB=90^\\circ$ and $AD=BC$.",
+  "figure": {
+   "width": 360,
+   "view": [
+    "-0.1*AB",
+    "1.1*AB",
+    "-0.1*AB",
+    "a*sa + 0.1*AB"
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "AB",
+     0
+    ],
+    "D": [
+     "a*ca*ca",
+     "a*ca*sa"
+    ],
+    "C": [
+     "AB - a*ca*ca",
+     "a*ca*sa"
+    ],
+    "E": [
+     "AB/2",
+     "AB/2*(a*ca*sa)/(AB - a*ca*ca)"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "point",
+     "at": "A",
+     "label": "A",
+     "pos": "sw"
+    },
+    {
+     "type": "point",
+     "at": "B",
+     "label": "B",
+     "pos": "se"
+    },
+    {
+     "type": "point",
+     "at": "C",
+     "label": "C",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": "D",
+     "label": "D",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": "E",
+     "label": "E",
+     "pos": "n"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ABC\\cong\\triangle BAD$.",
+    "answer": "RHS",
+    "steps": [
+     "In $\\triangle ABC$ and $\\triangle BAD$: $\\angle ACB=\\angle BDA=90^\\circ$ (given), $AB=BA$ (common side), $BC=AD$ (given). So $\\triangle ABC\\cong\\triangle BAD$ (RHS)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If $AD={{a}}\\text{ cm}$ and $DE={{d}}\\text{ cm}$, find the area of the pentagon $ABCED$.",
+    "answer": "${{area|num}}\\text{ cm}^2$",
+    "steps": [
+     "$AE=\\sqrt{ {{a}}^2+{{d}}^2 }={{e}}\\text{ cm}$. By (a), $\\angle ABD=\\angle BAC$, so $BE=AE={{e}}\\text{ cm}$ and $BD={{d}}+{{e}}={{BD}}\\text{ cm}$.",
+     "Area of $ABCED=$ area of $\\triangle ABD+$ area of $\\triangle BCE=\\dfrac12({{a}})({{BD}})+\\dfrac12({{a}})({{d}})={{area|num}}\\text{ cm}^2$",
+     "($\\triangle BCE\\cong\\triangle ADE$, so $CE=DE={{d}}\\text{ cm}$ and $BC=AD={{a}}\\text{ cm}$.)"
+    ]
+   }
+  ]
+ }
+}

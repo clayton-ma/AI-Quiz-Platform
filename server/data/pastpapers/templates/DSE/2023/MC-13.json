@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x1": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "x2": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "yi": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "yj": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "z1": {
+    "int": [
+     4,
+     60
+    ]
+   },
+   "y1": {
+    "expr": "[1, 64, 729][yi]"
+   },
+   "y2": {
+    "expr": "[1, 64, 729][yj]"
+   },
+   "rx": {
+    "expr": "x2/x1"
+   },
+   "ry3": {
+    "expr": "cbrt(y2/y1)"
+   },
+   "ry2": {
+    "expr": "sqrt(y2/y1)"
+   },
+   "zc": {
+    "expr": "z1*rx^2*ry3"
+   },
+   "w1": {
+    "expr": "z1*rx*ry3"
+   },
+   "w2": {
+    "expr": "z1*rx*ry2"
+   },
+   "w3": {
+    "expr": "z1*rx^2*ry2"
+   }
+  },
+  "original": {
+   "x1": 12,
+   "x2": 16,
+   "yi": 2,
+   "yj": 3,
+   "z1": 36
+  },
+  "constraints": [
+   "yi != yj",
+   "x1 != x2",
+   "abs(zc - round(zc)) < 1e-9",
+   "abs(w1 - round(w1)) < 1e-9",
+   "abs(w2 - round(w2)) < 1e-9",
+   "abs(w3 - round(w3)) < 1e-9",
+   "zc != w2",
+   "w1 != w3",
+   "zc <= 2000"
+  ],
+  "stem": "It is given that $z$ varies as the square of $x$ and the cube root of $y$. When $x={{x1}}$ and $y={{y1}}$, $z={{z1}}$. When $x={{x2}}$ and $y={{y2}}$, $z=$",
+  "choices": [
+   {
+    "text": "${{w1}}$",
+    "value": "w1"
+   },
+   {
+    "text": "${{zc}}$",
+    "value": "zc"
+   },
+   {
+    "text": "${{w2}}$",
+    "value": "w2"
+   },
+   {
+    "text": "${{w3}}$",
+    "value": "w3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $z=kx^2\\sqrt[3]{y}$, where $k\\neq 0$.",
+   "${{z1}}=k({{x1}})^2\\sqrt[3]{ {{y1}} }\\Rightarrow k={{z1/(x1^2*cbrt(y1))|frac}}$",
+   "$z={{z1/(x1^2*cbrt(y1))|frac}}({{x2}})^2\\sqrt[3]{ {{y2}} }={{zc}}$"
+  ]
+ }
+}

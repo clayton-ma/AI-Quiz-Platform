@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     16
+    ]
+   },
+   "s": {
+    "expr": "[4, 4, 5, 5, 2, 3, 6, 4, 6, 6, 4, 5, 2, 2, 6, 6][ti]"
+   },
+   "v": {
+    "expr": "[5, 5, 8, 6, 2, 4, 9, 4, 8, 9, 5, 5, 3, 5, 7, 9][ti]"
+   },
+   "N": {
+    "expr": "[40, 32, 40, 20, 44, 50, 28, 44, 40, 34, 28, 30, 30, 22, 36, 40][ti]"
+   },
+   "S": {
+    "expr": "[216, 176, 256, 129, 154, 223, 210, 242, 298, 255, 154, 192, 111, 77, 270, 298][ti]"
+   },
+   "mean": {
+    "expr": "[5.4, 5.5, 6.4, 6.45, 3.5, 4.46, 7.5, 5.5, 7.45, 7.5, 5.5, 6.4, 3.7, 3.5, 7.5, 7.45][ti]"
+   },
+   "sd": {
+    "expr": "[0.916515, 1.118034, 0.916515, 0.864581, 0.891883, 1.062262, 0.823754, 1.076611, 1.071214, 1.09141, 0.823754, 1.113553, 1.004988, 0.988571, 1.067187, 1.116915][ti]"
+   },
+   "med": {
+    "expr": "[5.5, 5.5, 6.5, 6.5, 3.5, 4.5, 7.5, 5.5, 7.5, 7.5, 5.5, 6.5, 3.5, 3.5, 7.5, 7.5][ti]"
+   },
+   "med2": {
+    "expr": "[5, 5, 7, 6, 3, 4, 8, 5, 8, 8, 5, 6, 3, 4, 7, 8][ti]"
+   },
+   "ch": {
+    "expr": "[-0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5][ti]"
+   },
+   "c1": {
+    "expr": "[8, 8, 8, 3, 6, 12, 3, 10, 10, 8, 3, 9, 3, 4, 8, 11][ti]"
+   },
+   "c2": {
+    "expr": "[20, 16, 20, 10, 22, 25, 14, 22, 20, 17, 14, 15, 15, 11, 18, 20][ti]"
+   },
+   "c3": {
+    "expr": "[36, 24, 36, 18, 38, 40, 25, 34, 32, 26, 25, 24, 21, 18, 28, 31][ti]"
+   },
+   "f1": {
+    "expr": "[8, 8, 8, 3, 6, 12, 3, 10, 10, 8, 3, 9, 3, 4, 8, 11][ti]"
+   },
+   "f2": {
+    "expr": "[12, 8, 12, 7, 16, 13, 11, 12, 10, 9, 11, 6, 12, 7, 10, 9][ti]"
+   },
+   "f3": {
+    "expr": "[16, 8, 16, 8, 16, 15, 11, 12, 12, 9, 11, 9, 6, 7, 10, 11][ti]"
+   },
+   "f4": {
+    "expr": "[4, 8, 4, 2, 6, 10, 3, 10, 8, 8, 3, 6, 9, 4, 8, 9][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The table below shows the distribution of the numbers of subjects taken by a class of students.",
+  "table": {
+   "header": [
+    "Number of subjects taken",
+    "{{s}}",
+    "{{s + 1}}",
+    "{{s + 2}}",
+    "{{s + 3}}"
+   ],
+   "rows": [
+    [
+     "Number of students",
+     "{{f1}}",
+     "{{f2}}",
+     "{{f3}}",
+     "{{f4}}"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Write down the mean, the median and the standard deviation of the above distribution.",
+    "answer": "Mean $={{mean}}$, median $={{med}}$, standard deviation $\\approx {{sd|sf(3)}}$",
+    "steps": [
+     "There are ${{N}}$ students. Mean $=\\dfrac{ {{S}} }{ {{N}} }={{mean}}$",
+     "Cumulative frequencies: ${{c1}},\\ {{c2}},\\ {{c3}},\\ {{N}}$. The median is the mean of the ${{N/2}}$th and ${{N/2 + 1}}$th data $={{med}}$.",
+     "Standard deviation $\\approx {{sd|sf(3)}}$ (by calculator)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "A new student now joins the class. The number of subjects taken by the new student is ${{v}}$. Find the change in the median of the distribution due to the joining of this student.",
+    "answer": "{{ch == 0 ? \"No change\" : (ch > 0 ? \"Increased by \" : \"Decreased by \")}}{{ch == 0 ? \"\" : abs(ch)}}",
+    "steps": [
+     "There are now ${{N + 1}}$ students, so the new median is the ${{N/2 + 1}}$th datum $={{med2}}$.",
+     "Change in median $={{med2}}-{{med}}={{ch}}$"
+    ]
+   }
+  ]
+ }
+}

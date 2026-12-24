@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "v": {
+    "expr": "a - b"
+   },
+   "m": {
+    "expr": "v + n*k"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 5,
+   "n": 4,
+   "k": 2
+  },
+  "constraints": [
+   "v != 0",
+   "m > 0",
+   "a != b"
+  ],
+  "stem": "The solution of $x-{{a}}<{{-b}}$ or $\\dfrac{ {{m}}-x }{ {{n}} }<{{k}}$ is",
+  "choices": [
+   "$x<{{v}}$",
+   "$x>{{v}}$",
+   "$x={{v}}$",
+   "$x\\neq {{v}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x-{{a}}<{{-b}}\\Rightarrow x<{{v}}$",
+   "$\\dfrac{ {{m}}-x }{ {{n}} }<{{k}}\\Rightarrow {{m}}-x<{{n*k}}\\Rightarrow x>{{v}}$",
+   "\"or\" combines both sets: every real number except $x={{v}}$, i.e. $x\\neq {{v}}$."
+  ]
+ }
+}

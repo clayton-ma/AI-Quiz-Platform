@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "S": {
+    "expr": "(2*a + 3*b)*k"
+   }
+  },
+  "original": {
+   "a": 8,
+   "b": 7,
+   "k": 27
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1",
+   "S <= 1500"
+  ],
+  "stem": "Let $m$ and $n$ be two numbers. The sum of $2m$ and $3n$ is ${{S}}$ while the ratio of $m$ to $n$ is ${{a}}:{{b}}$. Find $n$.",
+  "answer": "$n={{b*k}}$",
+  "steps": [
+   "$m:n={{a}}:{{b}}$, so $m=\\dfrac{ {{a}}n}{ {{b}} }$.",
+   "$2\\left(\\dfrac{ {{a}}n}{ {{b}} }\\right)+3n={{S}}$",
+   "$\\dfrac{ {{2*a+3*b}}n}{ {{b}} }={{S}}$, so $n=\\dfrac{ {{S}}\\times {{b}} }{ {{2*a+3*b}} }={{b*k}}$"
+  ]
+ }
+}

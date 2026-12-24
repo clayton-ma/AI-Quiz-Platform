@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "expr": "a + 1"
+   },
+   "s": {
+    "expr": "a + b"
+   }
+  },
+  "original": {
+   "a": 3
+  },
+  "stem": "The equations of the straight lines $L_1$ and $L_2$ are ${{a|coef}}x-{{b|coef}}y+k=0$ and ${{b|coef}}x+{{a|coef}}y-k=0$ respectively, where $k$ is a positive constant. It is given that $L_1$ cuts the $x$-axis at the point $P$. Denote the point of intersection of $L_1$ and $L_2$ by $Q$. If $R$ is a point lying on $L_2$ such that the in-centre of $\\triangle PQR$ lies on the $x$-axis, then the $x$-coordinate of $R$ is",
+  "choices": [
+   "$-{{s}}k$",
+   "$-k$",
+   "$k$",
+   "${{s}}k$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$P=\\left(-\\dfrac{k}{ {{a}} },\\ 0\\right)$. The in-centre lies on the bisector of $\\angle QPR$; since $P$ and the in-centre are both on the $x$-axis, the $x$-axis bisects $\\angle QPR$.",
+   "So $PR$ is the reflection of $L_1$ in the $x$-axis: slope $-\\dfrac{ {{a}} }{ {{b}} }$, i.e. ${{b|coef}}y=-{{a|coef}}x-k$.",
+   "Substituting into $L_2$: ${{b^2}}x-{{a^2}}x-{{a}}k={{b}}k\\Rightarrow x=k$."
+  ]
+ }
+}

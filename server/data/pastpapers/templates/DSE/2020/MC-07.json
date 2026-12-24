@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "h": {
+    "expr": "2*q - p"
+   },
+   "k": {
+    "expr": "h*p - q^2"
+   },
+   "k2": {
+    "expr": "-h*p - q^2"
+   },
+   "k3": {
+    "expr": "-q^2"
+   }
+  },
+  "original": {
+   "p": 6,
+   "q": 4
+  },
+  "constraints": [
+   "h != 0",
+   "h != p",
+   "k != k2",
+   "k != k3",
+   "k != h",
+   "k2 != h",
+   "k3 != h",
+   "k2 != k3"
+  ],
+  "stem": "If $h$ and $k$ are constants such that $(x+h)(x+{{p}})\\equiv (x+{{q}})^2+k$, then $k=$",
+  "choices": [
+   "${{k2}}$",
+   "${{k3}}$",
+   "${{k}}$",
+   "${{h}}$"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$x^2+(h+{{p}})x+{{p}}h\\equiv x^2+{{2*q}}x+{{q^2}}+k$",
+   "Comparing coefficients of $x$: $h+{{p}}={{2*q}}\\Rightarrow h={{h}}$",
+   "Comparing constant terms: ${{p}}h={{q^2}}+k\\Rightarrow k={{h*p}}-{{q^2}}={{k}}$"
+  ]
+ }
+}

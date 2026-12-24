@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "V": {
+    "int": [
+     100,
+     900
+    ]
+   },
+   "B": {
+    "expr": "3*sqrt(3)/2*s^2"
+   },
+   "h": {
+    "expr": "V/B"
+   },
+   "Lt": {
+    "expr": "6*s*h"
+   }
+  },
+  "original": {
+   "s": 8,
+   "V": 288
+  },
+  "constraints": [
+   "round(B) != round(B + Lt)",
+   "round(B + Lt) != round(2*B + Lt)",
+   "round(2*B + Lt) != round(2*B + 5*Lt)",
+   "round(B) != round(2*B + Lt)"
+  ],
+  "stem": "The base of a solid right prism is a regular 6-sided polygon of side ${{s}}\\text{ cm}$. If the volume of the prism is ${{V}}\\text{ cm}^3$, find the total surface area of the prism correct to the nearest $\\text{cm}^2$.",
+  "choices": [
+   {
+    "text": "${{round(B)|sep}}\\text{ cm}^2$",
+    "value": "B"
+   },
+   {
+    "text": "${{round(B + Lt)|sep}}\\text{ cm}^2$",
+    "value": "B + Lt"
+   },
+   {
+    "text": "${{round(2*B + Lt)|sep}}\\text{ cm}^2$",
+    "value": "2*B + Lt"
+   },
+   {
+    "text": "${{round(2*B + 5*Lt)|sep}}\\text{ cm}^2$",
+    "value": "2*B + 5*Lt"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Base area $=6\\times\\dfrac12({{s}})^2\\sin 60^\\circ\\approx {{B|sf(5)}}\\text{ cm}^2$",
+   "Height $=\\dfrac{ {{V}} }{\\text{base area}}\\approx {{h|sf(4)}}\\text{ cm}$, lateral area $=6\\times {{s}}\\times\\text{height}\\approx {{Lt|sf(5)}}\\text{ cm}^2$",
+   "Total surface area $\\approx 2({{B|sf(5)}})+{{Lt|sf(5)}}\\approx {{round(2*B + Lt)}}\\text{ cm}^2$"
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sh": {
+    "int": [
+     12,
+     30
+    ]
+   },
+   "q": {
+    "int": [
+     30,
+     60
+    ]
+   },
+   "s": {
+    "expr": "2*sh"
+   },
+   "t": {
+    "expr": "180 - 2*q"
+   },
+   "ans": {
+    "expr": "90 - sh - q"
+   },
+   "pa": {
+    "expr": "270"
+   },
+   "qa": {
+    "expr": "270 + 2*q"
+   },
+   "ra": {
+    "expr": "90 + s"
+   },
+   "Px": {
+    "expr": "0"
+   },
+   "Py": {
+    "expr": "-1"
+   },
+   "Qx": {
+    "expr": "cosd(qa)"
+   },
+   "Qy": {
+    "expr": "sind(qa)"
+   },
+   "Rx": {
+    "expr": "cosd(ra)"
+   },
+   "Ry": {
+    "expr": "sind(ra)"
+   },
+   "Sx": {
+    "expr": "cosd(270 - (180 - s)/2)/sind(s/2)"
+   },
+   "Sy": {
+    "expr": "sind(270 - (180 - s)/2)/sind(s/2)"
+   },
+   "Tx": {
+    "expr": "cosd(270 + q)/cosd(q)"
+   },
+   "Ty": {
+    "expr": "sind(270 + q)/cosd(q)"
+   },
+   "Ux": {
+    "expr": "cosd(qa + (s + t)/2)/cosd((s + t)/2)"
+   },
+   "Uy": {
+    "expr": "sind(qa + (s + t)/2)/cosd((s + t)/2)"
+   }
+  },
+  "original": {
+   "sh": 17,
+   "q": 46
+  },
+  "constraints": [
+   "s < 2*q",
+   "ans >= 18",
+   "s + t <= 150",
+   "2*s - q > 0",
+   "2*s - q != ans",
+   "2*s - q != sh",
+   "2*s - q != ans + 1",
+   "sh != ans + 1",
+   "sh != ans"
+  ],
+  "stem": "In the figure, $P$, $Q$ and $R$ are points lying on a circle. $ST$, $TU$ and $SU$ are the tangents to the circle at $P$, $Q$ and $R$ respectively. $RQ$ produced and $ST$ produced meet at the point $V$. If $\\angle PSR={{s}}^\\circ$ and $\\angle QPT={{q}}^\\circ$, then $\\angle PVQ=$",
+  "figure": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P": [
+     "Px",
+     "Py"
+    ],
+    "Q": [
+     "Qx",
+     "Qy"
+    ],
+    "R": [
+     "Rx",
+     "Ry"
+    ],
+    "S": [
+     "Sx",
+     "Sy"
+    ],
+    "T": [
+     "Tx",
+     "Ty"
+    ],
+    "U": [
+     "Ux",
+     "Uy"
+    ],
+    "V": [
+     "((Rx*Qy-Ry*Qx)*(Sx-Tx)-(Rx-Qx)*(Sx*Ty-Sy*Tx))/((Rx-Qx)*(Sy-Ty)-(Ry-Qy)*(Sx-Tx))",
+     "((Rx*Qy-Ry*Qx)*(Sy-Ty)-(Ry-Qy)*(Sx*Ty-Sy*Tx))/((Rx-Qx)*(Sy-Ty)-(Ry-Qy)*(Sx-Tx))"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "S",
+      "T",
+      "U"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "angle",
+     "at": "V",
+     "from": "S",
+     "to": "R",
+     "radius": 22
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{sh}}^\\circ$",
+    "value": "sh"
+   },
+   {
+    "text": "${{2*s - q}}^\\circ$",
+    "value": "2*s - q"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans + 1}}^\\circ$",
+    "value": "ans + 1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$SP=SR$ (tangent properties), so $\\angle SPR=\\dfrac{180^\\circ-{{s}}^\\circ}{2}={{90 - sh}}^\\circ$.",
+   "By the angle in the alternate segment, $\\angle PQR=\\angle SPR={{90 - sh}}^\\circ$, so $\\angle PQV=180^\\circ-{{90 - sh}}^\\circ={{90 + sh}}^\\circ$.",
+   "In $\\triangle PQV$: $\\angle PVQ=180^\\circ-\\angle QPV-\\angle PQV=180^\\circ-{{q}}^\\circ-{{90 + sh}}^\\circ={{ans}}^\\circ$."
+  ]
+ }
+}

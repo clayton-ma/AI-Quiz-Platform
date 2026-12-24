@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "S": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "P": {
+    "expr": "combinations(T + 1, S)/combinations(T + S, S)"
+   }
+  },
+  "original": {
+   "T": 7,
+   "S": 3
+  },
+  "stem": "A queue is randomly formed by ${{T}}$ teachers and ${{S}}$ students.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "How many different queues can be formed?",
+    "answer": "${{factorial(T + S)|sep}}$",
+    "steps": [
+     "${{T + S}}!={{factorial(T + S)|sep}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that no students are next to each other in the queue.",
+    "answer": "${{P|frac}}$",
+    "steps": [
+     "Arrange the teachers first: ${{T}}!$ ways. The students go into ${{S}}$ of the ${{T + 1}}$ gaps: $P^{ {{T + 1}} }_{ {{S}} }$ ways.",
+     "Probability $=\\dfrac{ {{T}}!\\times P^{ {{T + 1}} }_{ {{S}} } }{ {{T + S}}!}={{P|frac}}$"
+    ]
+   }
+  ]
+ }
+}

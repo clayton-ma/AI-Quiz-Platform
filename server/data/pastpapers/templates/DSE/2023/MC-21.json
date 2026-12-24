@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PQRS$ is a rectangle. Let $T$ be a point lying on $QR$ such that $\\angle PTS=90^\\circ$. $PQ$ produced and $ST$ produced meet at the point $U$. $PT$ is produced to the point $V$ such that $RT=RV$. Which of the following must be true?",
+  "figure": {
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     4,
+     0
+    ],
+    "R": [
+     4,
+     9
+    ],
+    "S": [
+     0,
+     9
+    ],
+    "T": [
+     4,
+     2.4384
+    ],
+    "U": [
+     5.4865,
+     0
+    ],
+    "V": [
+     9.8325,
+     5.994
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "U"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "U"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "V"
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V"
+   ]
+  },
+  "choices": [
+   "$RV\\parallel ST$",
+   "$\\angle PTQ=\\angle RTS$",
+   "$\\triangle PST\\sim\\triangle UTQ$",
+   "$\\triangle PQT\\cong\\triangle TRS$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle PST$ and $\\triangle UTQ$: $\\angle PTS=\\angle UQT=90^\\circ$.",
+   "$SR\\parallel PU$, so $\\angle TUQ=\\angle RST$ (alt. $\\angle$s). Also $\\angle RST=90^\\circ-\\angle PST=\\angle SPT$ (sum of $\\angle$s in $\\triangle PST$). Hence $\\angle TUQ=\\angle SPT$.",
+   "So $\\triangle PST\\sim\\triangle UTQ$ (AAA). The other statements need not hold."
+  ]
+ }
+}

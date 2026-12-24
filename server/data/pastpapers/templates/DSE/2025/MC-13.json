@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "x": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "a4": {
+    "expr": "2*x + A"
+   },
+   "a5": {
+    "expr": "5*x + 2*A"
+   },
+   "a6": {
+    "expr": "12*x + 5*A"
+   },
+   "a7": {
+    "expr": "2*a6 + a5"
+   }
+  },
+  "original": {
+   "A": 3,
+   "x": 7
+  },
+  "stem": "Let $a_n$ be the $n$th term of a sequence. If $a_2={{A}}$, $a_5={{a5}}$ and $a_{n+2}=2a_{n+1}+a_n$ for any positive integer $n$, then $a_6=$",
+  "choices": [
+   {
+    "text": "${{a6}}$",
+    "value": "a6"
+   },
+   {
+    "text": "${{a6+2}}$",
+    "value": "a6+2"
+   },
+   {
+    "text": "${{a7}}$",
+    "value": "a7"
+   },
+   {
+    "text": "${{a7+4}}$",
+    "value": "a7+4"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let $a_3=k$. Then $a_4=2a_3+a_2=2k+{{A}}$.",
+   "$a_5=2a_4+a_3=2(2k+{{A}})+k=5k+{{2*A}}={{a5}}$, so $k={{x}}$ and $a_4={{a4}}$.",
+   "$a_6=2a_5+a_4=2({{a5}})+{{a4}}={{a6}}$"
+  ]
+ }
+}

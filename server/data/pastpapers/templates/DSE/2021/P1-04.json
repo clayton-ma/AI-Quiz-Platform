@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "f": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "L": {
+    "expr": "d*e - a"
+   },
+   "Rn": {
+    "expr": "c*d - a*b + d*e*f"
+   },
+   "R": {
+    "expr": "Rn/L"
+   }
+  },
+  "original": {
+   "a": 7,
+   "b": 2,
+   "d": 5,
+   "c": 11,
+   "e": 3,
+   "f": 1,
+   "g": 4
+  },
+  "constraints": [
+   "gcd(a, d) == 1",
+   "L > 0",
+   "R > 2",
+   "R < 25"
+  ],
+  "stem": "Consider the inequalities $\\dfrac{ {{a}}(x-{{b}})}{ {{d}} }+{{c}}>{{e}}(x-{{f}})$ and $x+{{g}}\\ge 0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range of values of $x$ which satisfy both inequalities.",
+    "answer": "$-{{g}}\\le x<{{R|frac}}$",
+    "steps": [
+     "${{a}}(x-{{b}})+{{c*d}}>{{d*e}}(x-{{f}})\\Rightarrow {{a}}x-{{a*b}}+{{c*d}}>{{d*e}}x-{{d*e*f}}\\Rightarrow {{L}}x<{{Rn}}\\Rightarrow x<{{R|frac}}$",
+     "$x+{{g}}\\ge 0\\Rightarrow x\\ge -{{g}}$",
+     "Hence $-{{g}}\\le x<{{R|frac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "How many positive integers satisfy both inequalities in (a)?",
+    "answer": "${{ceil(R) - 1}}$",
+    "steps": [
+     "The positive integers are $1,\\ 2,\\ \\ldots,\\ {{ceil(R) - 1}}$, so there are ${{ceil(R) - 1}}$ of them."
+    ]
+   }
+  ]
+ }
+}

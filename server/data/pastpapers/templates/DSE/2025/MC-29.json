@@ -1,0 +1,248 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f3": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "f4": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "f5": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "f6": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "f7": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "N": {
+    "expr": "f3 + f4 + f5 + f6 + f7"
+   },
+   "L": {
+    "expr": "concat(3*ones(f3), 4*ones(f4), 5*ones(f5), 6*ones(f6), 7*ones(f7))"
+   },
+   "h": {
+    "expr": "floor(N/2)"
+   },
+   "o": {
+    "expr": "N - h"
+   },
+   "Q1": {
+    "expr": "(L[floor((h+1)/2)] + L[ceil((h+1)/2)])/2"
+   },
+   "Q3": {
+    "expr": "(L[o + floor((h+1)/2)] + L[o + ceil((h+1)/2)])/2"
+   },
+   "iqr": {
+    "expr": "Q3 - Q1"
+   }
+  },
+  "original": {
+   "f3": 4,
+   "f4": 8,
+   "f5": 6,
+   "f6": 2,
+   "f7": 2
+  },
+  "constraints": [
+   "abs(Q1 - round(Q1)) < 1e-9",
+   "abs(Q3 - round(Q3)) < 1e-9",
+   "iqr >= 1",
+   "iqr <= 4"
+  ],
+  "stem": "The bar chart below shows the distribution of the numbers of books read by some teachers in a certain month. Find the inter-quartile range of the distribution.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -0.6,
+    5.8,
+    -0.9,
+    9
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      5.6,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      5.6,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      6
+     ],
+     "to": [
+      5.6,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      8
+     ],
+     "to": [
+      5.6,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      8.6
+     ]
+    },
+    {
+     "type": "bars",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "heights": [
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7"
+     ],
+     "width": 0.4,
+     "labels": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -0.75
+     ],
+     "text": "Number of books read"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      8.7
+     ],
+     "text": "Number of teachers"
+    }
+   ]
+  },
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "correct": "iqr - 1",
+  "order": "fixed",
+  "steps": [
+   "There are ${{f3}}+{{f4}}+{{f5}}+{{f6}}+{{f7}}={{N}}$ teachers.",
+   "Lower quartile = median of the lowest ${{h}}$ data $={{Q1|num}}$; upper quartile = median of the highest ${{h}}$ data $={{Q3|num}}$.",
+   "Inter-quartile range $={{Q3|num}}-{{Q1|num}}={{iqr}}$"
+  ]
+ }
+}

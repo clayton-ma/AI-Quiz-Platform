@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 3
+  },
+  "stem": "Make $h$ the subject of the formula $\\dfrac{ {{p}} }{h+k}=\\dfrac{k}{h-{{q}}}$.",
+  "answer": "$h=\\dfrac{k^2+{{p*q}}}{ {{p}}-k}$",
+  "steps": [
+   "${{p}}(h-{{q}})=k(h+k)$",
+   "${{p}}h-{{p*q}}=kh+k^2\\Rightarrow {{p}}h-kh=k^2+{{p*q}}$",
+   "$h=\\dfrac{k^2+{{p*q}}}{ {{p}}-k}$"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "dM": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "db": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "dc": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "M": {
+    "expr": "a + dM"
+   },
+   "b": {
+    "expr": "M + db"
+   },
+   "c": {
+    "expr": "b + dc"
+   },
+   "R": {
+    "expr": "c - a"
+   }
+  },
+  "original": {
+   "a": 3,
+   "dM": 5,
+   "db": 2,
+   "dc": 2
+  },
+  "constraints": [
+   "4*a + b + c != 6*M"
+  ],
+  "stem": "Consider the following integers:\n${{a}}\\quad {{a}}\\quad {{M}}\\quad {{M}}\\quad {{M}}\\quad {{b}}\\quad {{c}}\\quad m\\quad n$\nLet $x$, $y$ and $z$ be the median, the mean and the mode of the above integers respectively. If the range of the above integers is ${{R}}$, which of the following must be true?\n\nI. $x={{M}}$\nII. $y={{M}}$\nIII. $z={{M}}$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The range is ${{c}}-{{a}}={{R}}$ already, so ${{a}}\\le m\\le {{c}}$ and ${{a}}\\le n\\le {{c}}$.",
+   "Wherever $m$ and $n$ lie, the 5th of the 9 ordered integers is ${{M}}$, so $x={{M}}$. I must be true.",
+   "If $m=n={{a}}$, the mode is ${{a}}$ and the mean is $\\dfrac{ {{4*a + 3*M + b + c}} }{9}\\ne {{M}}$. II and III need not be true."
+  ]
+ }
+}

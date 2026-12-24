@@ -1,0 +1,145 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ep": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "de": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "dl": {
+    "expr": "2*de"
+   },
+   "ACD": {
+    "expr": "180 - 2*ep"
+   },
+   "BCE": {
+    "expr": "120 + 2*ep - dl"
+   },
+   "ans": {
+    "expr": "30 - ep + de"
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "o0": {
+    "expr": "[-15, -10, -5, 0][sh + 1]"
+   },
+   "tA": {
+    "expr": "(170 - ep)*pi/180"
+   },
+   "tB": {
+    "expr": "(230 - ep)*pi/180"
+   },
+   "tD": {
+    "expr": "(170 - ep - ACD)*pi/180"
+   },
+   "tE": {
+    "expr": "(170 - ep - ACD - dl)*pi/180"
+   }
+  },
+  "original": {
+   "ep": 40,
+   "de": 39,
+   "sh": 3
+  },
+  "constraints": [
+   "BCE > 60",
+   "BCE < 170",
+   "ans >= 18"
+  ],
+  "stem": "In the figure, $ABC$ is an equilateral triangle and $CDE$ is an isosceles triangle with $CD=CE$. If $\\angle DCE={{dl}}^\\circ$ and $\\angle ADC=\\angle CAD={{ep}}^\\circ$, then $\\angle CBE=$",
+  "figure": {
+   "width": 260,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "A": [
+     "cos(tA)",
+     "sin(tA)"
+    ],
+    "B": [
+     "cos(tB)",
+     "sin(tB)"
+    ],
+    "D": [
+     "cos(tD)",
+     "sin(tD)"
+    ],
+    "E": [
+     "cos(tE)",
+     "sin(tE)"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "E",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "E",
+     "to": "C"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "${{ans - 15 - o0}}^\\circ$",
+   "${{ans - 10 - o0}}^\\circ$",
+   "${{ans - 5 - o0}}^\\circ$",
+   "${{ans - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ACD$, $\\angle CAD=\\angle ADC$, so $CA=CD$ and $\\angle ACD=180^\\circ-2({{ep}}^\\circ)={{ACD}}^\\circ$.",
+   "$CB=CA=CD=CE$. $\\angle BCE=360^\\circ-60^\\circ-{{ACD}}^\\circ-{{dl}}^\\circ={{BCE}}^\\circ$ ($\\angle$s at a pt.)",
+   "$CB=CE$, so $\\angle CBE=\\dfrac{180^\\circ-{{BCE}}^\\circ}{2}={{ans}}^\\circ$"
+  ]
+ }
+}

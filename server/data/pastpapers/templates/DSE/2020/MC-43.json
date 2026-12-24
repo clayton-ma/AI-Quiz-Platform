@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "e": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "N": {
+    "expr": "combinations(c + e, 5)"
+   },
+   "p5": {
+    "expr": "combinations(c, 5)"
+   },
+   "p4": {
+    "expr": "combinations(c, 4)*e"
+   },
+   "p3": {
+    "expr": "combinations(c, 3)*combinations(e, 2)"
+   },
+   "lo": {
+    "expr": "(combinations(e, 5) + c*combinations(e, 4) + combinations(c, 2)*combinations(e, 3))/N"
+   },
+   "ans": {
+    "expr": "1 - (p4 + p5)/N"
+   },
+   "ge3": {
+    "expr": "(p3 + p4 + p5)/N"
+   }
+  },
+  "original": {
+   "c": 8,
+   "e": 7
+  },
+  "constraints": [
+   "c != e"
+  ],
+  "stem": "There are ${{c}}$ Chinese books and ${{e}}$ English books in a box. If $5$ books are randomly chosen from the box at the same time, find the probability that at most $3$ Chinese books are chosen.",
+  "choices": [
+   "${{1 - ans|frac}}$",
+   "${{ans|frac}}$",
+   "${{lo|frac}}$",
+   "${{ge3|frac}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "P($4$ Chinese) $=\\dfrac{C^{ {{c}} }_4C^{ {{e}} }_1}{C^{ {{c + e}} }_5}=\\dfrac{ {{p4}} }{ {{N}} }$; P($5$ Chinese) $=\\dfrac{C^{ {{c}} }_5}{C^{ {{c + e}} }_5}=\\dfrac{ {{p5}} }{ {{N}} }$",
+   "P(at most $3$ Chinese) $=1-\\dfrac{ {{p4}}+{{p5}} }{ {{N}} }={{ans|frac}}$"
+  ]
+ }
+}

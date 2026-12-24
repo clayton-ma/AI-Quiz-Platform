@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Let $\\alpha$ be a real number. Define $u=w+\\dfrac1w$ and $v=w-\\dfrac1w$, where $w=\\dfrac{\\alpha+i}{\\alpha-i}$. Which of the following must be true?\nI. $u$ is a real number.\nII. The real part of $v$ is equal to $0$.\nIII. {{ti == 1 ? \"The imaginary part of\" : \"The modulus of\"}} $w$ is equal to {{ti == 1 ? \"the imaginary part of $2w$\" : \"$1$\"}}.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "ti == 1 ? 0 : 3",
+  "order": "fixed",
+  "steps": [
+   "$|w|=\\dfrac{|\\alpha+i|}{|\\alpha-i|}=1$, so $\\dfrac1w=\\overline{w}$.",
+   "I: $u=w+\\overline{w}=2\\,\\mathrm{Re}(w)$ is real. True. II: $v=w-\\overline{w}=2i\\,\\mathrm{Im}(w)$ has real part $0$. True.",
+   "{{ti == 1 ? \"III: w = (α² − 1 + 2αi)/(α² + 1), so Im(2w) = 2 Im(w), which differs from Im(w) unless α = 0. Not necessarily true.\" : \"III: |w| = 1 as shown. True.\"}}"
+  ]
+ }
+}

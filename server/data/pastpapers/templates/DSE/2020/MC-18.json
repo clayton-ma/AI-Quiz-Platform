@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     14
+    ]
+   },
+   "m": {
+    "expr": "[2, 1, 1, 2, 3, 1, 3, 2, 3, 3, 4, 1, 4, 5][ti]"
+   },
+   "n": {
+    "expr": "[5, 2, 3, 3, 2, 4, 4, 1, 1, 5, 3, 1, 5, 2][ti]"
+   },
+   "aeg": {
+    "expr": "[48, 10, 14, 32, 63, 18, 99, 16, 45, 117, 160, 12, 224, 225][ti]"
+   },
+   "ans": {
+    "expr": "[343, 54, 128, 125, 125, 250, 343, 27, 64, 512, 343, 32, 729, 343][ti]"
+   },
+   "dA": {
+    "expr": "[98, 18, 32, 50, 75, 50, 147, 18, 48, 192, 196, 16, 324, 245][ti]"
+   },
+   "dC": {
+    "expr": "[420, 60, 168, 120, 70, 360, 308, 12, 20, 520, 210, 24, 630, 126][ti]"
+   },
+   "dD": {
+    "expr": "[588, 90, 224, 200, 175, 450, 539, 36, 80, 832, 490, 48, 1134, 441][ti]"
+   },
+   "S": {
+    "expr": "[1176, 180, 448, 400, 350, 900, 1078, 72, 160, 1664, 980, 96, 2268, 882][ti]"
+   },
+   "t": {
+    "expr": "[0.4166666666666667, 0.4, 0.42857142857142855, 0.375, 0.2857142857142857, 0.4444444444444444, 0.36363636363636365, 0.25, 0.2, 0.38461538461538464, 0.3, 0.3333333333333333, 0.35714285714285715, 0.2222222222222222][ti]"
+   },
+   "f": {
+    "expr": "m/(m + n)"
+   },
+   "g": {
+    "expr": "n/(m + n)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $ABCD$ is a parallelogram. Let $E$ be a point lying on $AD$ such that $AE:ED={{m}}:{{n}}$. $CB$ is produced to the point $F$ such that $BF=DE$. Denote the point of intersection of $AB$ and $EF$ by $G$. It is given that $BD$ and $CG$ intersect at the point $H$. If the area of $\\triangle AEG$ is ${{aeg}}\\text{ cm}^2$, then the area of $\\triangle CDH$ is",
+  "figure": {
+   "width": 300,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "D": [
+     2.5,
+     4
+    ],
+    "A": [
+     8.5,
+     4
+    ],
+    "E": [
+     "8.5 - 6*f",
+     4
+    ],
+    "F": [
+     "6 + 6*g",
+     0
+    ],
+    "G": [
+     "8.5 - 2.5*f",
+     "4 - 4*f"
+    ],
+    "H": [
+     "6 - 3.5*t",
+     "4*t"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "G"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ]
+  },
+  "choices": [
+   "${{dA}}\\text{ cm}^2$",
+   "${{ans}}\\text{ cm}^2$",
+   "${{dC}}\\text{ cm}^2$",
+   "${{dD}}\\text{ cm}^2$"
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$AE\\parallel BF$, so $\\triangle AEG\\sim\\triangle BFG$ and $AG:GB=AE:BF=AE:ED={{m}}:{{n}}$.",
+   "$\\triangle AEG$ and $\\triangle ADB$ share $\\angle A$: $\\dfrac{\\text{area of }\\triangle AEG}{\\text{area of }\\triangle ADB}=\\dfrac{ {{m}} }{ {{m + n}} }\\times\\dfrac{ {{m}} }{ {{m + n}} }$, so area of $ABCD={{S}}\\text{ cm}^2$.",
+   "$CD\\parallel GB$, so $\\triangle CDH\\sim\\triangle GBH$ and $DH:HB=CD:GB={{m + n}}:{{n}}$.",
+   "Area of $\\triangle CDH=\\dfrac{ {{m + n}} }{ {{m + 2*n}} }\\times\\text{area of }\\triangle CDB=\\dfrac{ {{m + n}} }{ {{m + 2*n}} }\\times {{S/2}}={{ans}}\\text{ cm}^2$"
+  ]
+ }
+}

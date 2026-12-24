@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "c1": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "al": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "be": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "T": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "v1": {
+    "expr": "-be*c2"
+   },
+   "v2": {
+    "expr": "-be*c1"
+   },
+   "v3": {
+    "expr": "al*w - be*(w + c2)"
+   },
+   "v4": {
+    "expr": "al*w - be*(m*w + c1)"
+   },
+   "S": {
+    "expr": "sort([v1, v2, v3, v4])"
+   },
+   "vm": {
+    "expr": "S[1]"
+   },
+   "ans": {
+    "expr": "T - vm"
+   },
+   "d1": {
+    "expr": "T - S[3]"
+   },
+   "d2": {
+    "expr": "T - S[2]"
+   },
+   "d4": {
+    "expr": "2*ans - d2"
+   }
+  },
+  "original": {
+   "m": 2,
+   "c1": 3,
+   "c2": 1,
+   "w": 2,
+   "al": 4,
+   "be": 3,
+   "T": 24
+  },
+  "constraints": [
+   "c2 < c1",
+   "S[1] < S[2]",
+   "S[2] < S[3]"
+  ],
+  "stem": "Consider the following system of inequalities:\n$\\begin{cases}0\\le x\\le {{w}}\\\\ {{m}}x+y+{{c1}}\\ge 0\\\\ x+y+{{c2}}\\le 0\\end{cases}$\nLet $D$ be the region which represents the solution of the above system of inequalities. Find the constant $k$ such that the least value of ${{al|coef}}x+{{be}}y+k$ is ${{T}}$, where $(x,\\ y)$ is a point lying in $D$.",
+  "choices": [
+   "${{d1}}$",
+   "${{d2}}$",
+   "${{ans}}$",
+   "${{d4}}$"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The vertices of $D$ are $(0,\\ {{-c2}})$, $(0,\\ {{-c1}})$, $({{w}},\\ {{-w - c2}})$ and $({{w}},\\ {{-m*w - c1}})$.",
+   "Values of ${{al|coef}}x+{{be}}y$ at these vertices: ${{v1}},\\ {{v2}},\\ {{v3}},\\ {{v4}}$. The least is ${{vm}}$.",
+   "${{vm}}+k={{T}}\\Rightarrow k={{ans}}$"
+  ]
+ }
+}

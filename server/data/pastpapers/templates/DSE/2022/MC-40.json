@@ -1,0 +1,140 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a cube. Let $\\alpha$ be the angle between $\\triangle AFG$ and $\\triangle AFH$ while $\\beta$ be the angle between $\\triangle AFH$ and $\\triangle FGH$. Which of the following is true?",
+  "figure": {
+   "points": {
+    "F": [
+     20.65,
+     -2.87
+    ],
+    "E": [
+     15.72,
+     -4.77
+    ],
+    "A": [
+     24.4,
+     -4.83
+    ],
+    "D": [
+     19.65,
+     -6.72
+    ],
+    "G": [
+     20.65,
+     -8.62
+    ],
+    "H": [
+     15.72,
+     -10.52
+    ],
+    "B": [
+     24.53,
+     -10.52
+    ],
+    "C": [
+     19.75,
+     -12.4
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "E",
+      "F",
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "G",
+     "dashed": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ]
+  },
+  "choices": [
+   "$\\alpha<60^\\circ<\\beta$",
+   "$\\alpha<\\beta<60^\\circ$",
+   "$60^\\circ<\\alpha<\\beta$",
+   "$60^\\circ<\\beta<\\alpha$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle AFG$ lies in the face $ABGF$ and $\\triangle FGH$ lies in the face $EFGH$; these faces are perpendicular.",
+   "$AF\\perp$ face $EFGH$, so $AF\\perp FG$ and $AF\\perp FH$: $\\alpha=\\angle GFH=45^\\circ$ (diagonal of a square face).",
+   "$AF\\perp$ face $EFGH$ and $AF$ lies in plane $AFH$, so plane $AFH\\perp$ plane $FGH$: $\\beta=90^\\circ$.",
+   "Hence $\\alpha=45^\\circ<60^\\circ<90^\\circ=\\beta$."
+  ]
+ }
+}

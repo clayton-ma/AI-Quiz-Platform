@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "qi": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "p": {
+    "choice": [
+     1,
+     3,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "sg": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "c": {
+    "expr": "sg*k*qi^3"
+   },
+   "R": {
+    "expr": "-2*c*(p/qi)^3"
+   }
+  },
+  "original": {
+   "qi": 2,
+   "p": 3,
+   "k": 2,
+   "sg": 1
+  },
+  "constraints": [
+   "abs(R - round(R)) < 1e-9",
+   "abs(R) >= 4",
+   "gcd(p, qi) == 1"
+  ],
+  "stem": "Let $\\mathrm{h}(x)=ax^6{{c|signed}}x^3+b$, where $a$ and $b$ are constants. If $\\mathrm{h}(x)$ is divisible by ${{qi|coef}}x-{{p}}$, find the remainder when $\\mathrm{h}(x)$ is divided by ${{qi|coef}}x+{{p}}$.",
+  "choices": [
+   {
+    "text": "${{R}}$",
+    "value": "R"
+   },
+   {
+    "text": "${{R/2}}$",
+    "value": "R/2"
+   },
+   {
+    "text": "${{-R/2}}$",
+    "value": "-R/2"
+   },
+   {
+    "text": "${{-R}}$",
+    "value": "-R"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "By the factor theorem, $\\mathrm{h}\\left({{p/qi|frac}}\\right)=a\\left({{p/qi|frac}}\\right)^6{{c|signed}}\\left({{p/qi|frac}}\\right)^3+b=0$.",
+   "Remainder $=\\mathrm{h}\\left(-{{p/qi|frac}}\\right)=a\\left({{p/qi|frac}}\\right)^6-({{c}})\\left({{p/qi|frac}}\\right)^3+b$.",
+   "Subtracting: remainder $=0-2({{c}})\\left({{p/qi|frac}}\\right)^3={{R}}$."
+  ]
+ }
+}

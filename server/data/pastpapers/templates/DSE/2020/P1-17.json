@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "D": {
+    "expr": "s^2 - 4*t^2*c"
+   }
+  },
+  "original": {
+   "c": 4,
+   "s": 2,
+   "t": 3
+  },
+  "constraints": [
+   "D != 0"
+  ],
+  "stem": "Let $\\mathrm{g}(x)=x^2-2kx+2k^2+{{c}}$, where $k$ is a real constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the method of completing the square, express, in terms of $k$, the coordinates of the vertex of the graph of $y=\\mathrm{g}(x)$.",
+    "answer": "$(k,\\ k^2+{{c}})$",
+    "steps": [
+     "$\\mathrm{g}(x)=(x^2-2kx+k^2)+k^2+{{c}}=(x-k)^2+k^2+{{c}}$",
+     "The vertex is $(k,\\ k^2+{{c}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "On the same rectangular coordinate system, let $D$ and $E$ be the vertex of the graph of $y=\\mathrm{g}(x+{{s}})$ and the vertex of the graph of $y=-\\mathrm{g}(x-{{s}})$ respectively. Is there a point $F$ on this rectangular coordinate system such that the coordinates of the circumcentre of $\\triangle DEF$ are $(0,\\ {{t}})$? Explain your answer.",
+    "answer": "{{D < 0 ? \"No\" : \"Yes\"}}",
+    "steps": [
+     "$D=(k-{{s}},\\ k^2+{{c}})$ and $E=(k+{{s}},\\ -k^2-{{c}})$.",
+     "If the circumcentre is $(0,\\ {{t}})$, it is equidistant from $D$ and $E$:\n$(k-{{s}})^2+(k^2+{{c}}-{{t}})^2=(k+{{s}})^2+(k^2+{{c}}+{{t}})^2$",
+     "$-{{4*s}}k={{4*t}}(k^2+{{c}})\\Rightarrow {{t|coef}}k^2+{{s|coef}}k+{{t*c}}=0$",
+     "$\\Delta={{s}}^2-4({{t}})({{t*c}})={{D}}{{D < 0 ? \"<0\" : \">0\"}}${{D < 0 ? \", so there is no real $k$. There is no such point $F$.\" : \", so real values of $k$ exist; for such $k$, any point $F$ (other than $D$ and $E$) on the circle with centre $(0,\\\\ \" }}{{D < 0 ? \"\" : t}}{{D < 0 ? \"\" : \")$ through $D$ and $E$ works. Yes.\"}}"
+    ]
+   }
+  ]
+ }
+}

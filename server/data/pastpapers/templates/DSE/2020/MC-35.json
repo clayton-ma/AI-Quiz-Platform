@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -4,
+     -1
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "eI": {
+    "choice": [
+     0,
+     0,
+     1,
+     -2
+    ]
+   },
+   "eII": {
+    "choice": [
+     0,
+     0,
+     1
+    ]
+   },
+   "c": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "rr": {
+    "expr": "2*q - p + eI"
+   },
+   "ans": {
+    "expr": "eI != 0 ? 2 : (eII != 0 ? 1 : 3)"
+   }
+  },
+  "original": {
+   "p": -3,
+   "q": 1,
+   "eI": 0,
+   "eII": 0,
+   "c": 8,
+   "d": 4
+  },
+  "constraints": [
+   "eI == 0 or eII == 0",
+   "rr != 0",
+   "rr != 1"
+  ],
+  "stem": "If $a>0$, which of the following are arithmetic sequences?\n\nI. $\\log a^{ {{p}} },\\ \\log a{{q == 1 ? \"\" : \"^{\"}}{{q == 1 ? \"\" : q}}{{q == 1 ? \"\" : \"}\"}},\\ \\log a^{ {{rr}} }$\nII. ${{c}}-{{d}}a,\\ {{c + 1}}-{{d + 1}}a,\\ {{c + 2}}-{{d + 2 + eII}}a$\nIII. $\\cos(90-a)^\\circ,\\ \\cos 90^\\circ,\\ \\cos(90+a)^\\circ$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "ans",
+  "order": "fixed",
+  "steps": [
+   "I: the terms are ${{p}}\\log a,\\ {{q}}\\log a,\\ {{rr}}\\log a$; the differences are ${{q - p}}\\log a$ and ${{rr - q}}\\log a$. I is {{eI == 0 ? \"\" : \"not \"}}an arithmetic sequence{{eI == 0 ? \"\" : \" in general\"}}.",
+   "II: the differences are $1-a$ and $1-{{1 + eII == 1 ? \"\" : 1 + eII}}a$. II is {{eII == 0 ? \"\" : \"not \"}}an arithmetic sequence{{eII == 0 ? \"\" : \" in general\"}}.",
+   "III: the terms are $\\sin a^\\circ,\\ 0,\\ -\\sin a^\\circ$ with common difference $-\\sin a^\\circ$. III is an arithmetic sequence."
+  ]
+ }
+}

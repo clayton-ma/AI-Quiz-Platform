@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "sc": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "ns": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "r0": {
+    "expr": "sc*[7, 3, 5, 8, 9][ti]"
+   },
+   "h": {
+    "expr": "sc*[24, 4, 12, 15, 12][ti]"
+   },
+   "l": {
+    "expr": "sc*[25, 5, 13, 17, 15][ti]"
+   },
+   "V": {
+    "expr": "r0^2*h/3"
+   },
+   "VY": {
+    "expr": "V*(1 - 1/k^3)"
+   },
+   "R": {
+    "expr": "cbrt(3*VY/(4*ns))"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "sc": 2,
+   "k": 4,
+   "ns": 2
+  },
+  "constraints": [
+   "r0 <= 40",
+   "abs(VY - round(VY)) < 1e-9"
+  ],
+  "stem": "The base radius and the curved surface area of a solid metal right circular cone are ${{r0}}\\text{ cm}$ and ${{r0*l}}\\pi\\text{ cm}^2$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the height of the circular cone.",
+    "answer": "${{h}}\\text{ cm}$",
+    "steps": [
+     "$\\pi({{r0}})l={{r0*l}}\\pi\\Rightarrow l={{l}}\\text{ cm}$. Height $=\\sqrt{ {{l}}^2-{{r0}}^2}={{h}}\\text{ cm}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "The circular cone is divided into a right circular cone $X$ and a frustum $Y$ by a plane which is parallel to its base. The curved surface area of $Y$ is ${{k^2 - 1}}$ times the curved surface area of $X$.\n\n(i) Express the volume of $Y$ in terms of $\\pi$.\n(ii) If $Y$ is melted and recast into ${{ns}}$ identical solid {{ns == 1 ? \"sphere\" : \"spheres\"}}, find the diameter of each sphere.",
+    "answer": "(i) ${{VY|frac}}\\pi\\text{ cm}^3$  (ii) ${{2*R|sf}}\\text{ cm}$",
+    "steps": [
+     "(i) Curved surface area of the original cone : that of $X={{k^2}}:1$, so the ratio of their heights is ${{k}}:1$ and the ratio of volumes is ${{k^3}}:1$.",
+     "Volume of the original cone $=\\dfrac13\\pi({{r0}})^2({{h}})={{V|frac}}\\pi$. Volume of $Y={{V|frac}}\\pi\\left(1-\\dfrac{1}{ {{k^3}} }\\right)={{VY|frac}}\\pi\\text{ cm}^3$.",
+     "(ii) Let $R\\text{ cm}$ be the radius: ${{ns|coef}}\\cdot\\dfrac43\\pi R^3={{VY|frac}}\\pi\\Rightarrow R\\approx {{R|sf}}$. Diameter $\\approx {{2*R|sf}}\\text{ cm}$."
+    ]
+   }
+  ]
+ }
+}

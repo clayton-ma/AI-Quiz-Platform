@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 1,
+   "c": 4,
+   "m": 9
+  },
+  "constraints": [
+   "c - 3*k >= 1"
+  ],
+  "stem": "It is given that $n$ is an integer. Let $u$, $v$ and $w$ be the standard deviation, the median and the range of the group of numbers $\\{ {{c - 3*k}}-{{m}}n,\\ {{c - k}}-{{m}}n,\\ {{c}}-{{m}}n,\\ {{c + k}}-{{m}}n,\\ {{c + 3*k}}-{{m}}n\\}$ respectively. Which of the following must be true?\n\nI. $u={{2*k}}$\nII. $v<{{c}}$\nIII. $w>{{6*k}}$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Subtracting ${{m}}n$ from every datum does not change the spread: the deviations from the mean ${{c}}-{{m}}n$ are ${{-3*k}},\\ {{-k}},\\ 0,\\ {{k}},\\ {{3*k}}$.",
+   "$u=\\sqrt{\\dfrac{ {{9*k^2}}+{{k^2}}+0+{{k^2}}+{{9*k^2}} }{5}}={{2*k}}$, so I is true.",
+   "$v={{c}}-{{m}}n$, which is not less than ${{c}}$ when $n\\le 0$, so II need not be true.",
+   "$w=({{c + 3*k}}-{{m}}n)-({{c - 3*k}}-{{m}}n)={{6*k}}$, so III is false."
+  ]
+ }
+}

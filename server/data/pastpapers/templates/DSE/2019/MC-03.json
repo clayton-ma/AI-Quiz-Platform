@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "x0": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "y0": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "N": {
+    "expr": "a*x0 - b*y0"
+   },
+   "d": {
+    "expr": "(N - c*x0)/y0"
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 7,
+   "c": 2,
+   "x0": 9,
+   "y0": 2
+  },
+  "constraints": [
+   "abs(d - round(d)) < 1e-9",
+   "d > 0",
+   "N > 0",
+   "a != c",
+   "x0 != 2*y0",
+   "x0 != y0"
+  ],
+  "stem": "If ${{a}}x-{{b}}y={{N}}={{c|coef}}x+{{d|coef}}y$, then $y=$",
+  "choices": [
+   {
+    "text": "${{-2*y0}}$",
+    "value": "-2*y0"
+   },
+   {
+    "text": "${{y0}}$",
+    "value": "y0"
+   },
+   {
+    "text": "${{2*y0}}$",
+    "value": "2*y0"
+   },
+   {
+    "text": "${{x0}}$",
+    "value": "x0"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "${{a}}x-{{b}}y={{N}}$ and ${{c|coef}}x+{{d|coef}}y={{N}}$",
+   "Solving, $x={{x0}}$ and $y={{y0}}$."
+  ]
+ }
+}

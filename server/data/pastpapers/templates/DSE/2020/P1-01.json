@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "p": 5,
+   "b": 4
+  },
+  "stem": "Simplify $\\dfrac{(mn^{-{{a}}})^{ {{p}} }}{m^{-{{b}}}}$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{m^{ {{p + b}} }}{n^{ {{a*p}} }}$",
+  "steps": [
+   "$(mn^{-{{a}}})^{ {{p}} }=m^{ {{p}} }n^{-{{a*p}}}$",
+   "$\\dfrac{m^{ {{p}} }n^{-{{a*p}}}}{m^{-{{b}}}}=m^{ {{p}}+{{b}} }n^{-{{a*p}}}=\\dfrac{m^{ {{p + b}} }}{n^{ {{a*p}} }}$"
+  ]
+ }
+}

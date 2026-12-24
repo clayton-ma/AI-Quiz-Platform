@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "o": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "c": {
+    "int": [
+     6,
+     14
+    ]
+   },
+   "k": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "T": {
+    "expr": "m + o + c"
+   },
+   "tot": {
+    "expr": "combinations(T, k)"
+   },
+   "no": {
+    "expr": "combinations(T - m, k)"
+   },
+   "ans": {
+    "expr": "tot - no"
+   },
+   "d1": {
+    "expr": "m*combinations(T - m, k - 1)"
+   },
+   "d3": {
+    "expr": "m*no"
+   }
+  },
+  "original": {
+   "m": 2,
+   "o": 4,
+   "c": 12,
+   "k": 7
+  },
+  "constraints": [
+   "d1 != ans",
+   "d3 != ans",
+   "d1 != d3",
+   "d3 != tot",
+   "d1 != tot",
+   "tot <= 200000"
+  ],
+  "stem": "A committee is formed by ${{m}}$ managers, ${{o}}$ officers and ${{c}}$ clerks. If ${{k}}$ members are selected from the committee to form a working group consisting of at least $1$ manager, how many different working groups can be formed?",
+  "choices": [
+   {
+    "text": "${{d1|sep}}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{d3|sep}}$",
+    "value": "d3"
+   },
+   {
+    "text": "${{tot|sep}}$",
+    "value": "tot"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of ways without restriction $=C^{ {{T}} }_{ {{k}} }={{tot|sep}}$.",
+   "Number of ways with no manager $=C^{ {{T-m}} }_{ {{k}} }={{no|sep}}$.",
+   "Required number $={{tot|sep}}-{{no|sep}}={{ans|sep}}$"
+  ]
+ }
+}

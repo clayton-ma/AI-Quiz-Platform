@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f1": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "f2": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "f4": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "n": {
+    "expr": "f1 - 2*f4"
+   },
+   "N": {
+    "expr": "f1 + f2 + n + f4"
+   },
+   "L": {
+    "expr": "concat(ones(f1), 2*ones(f2), 3*ones(n), 4*ones(f4))"
+   },
+   "h": {
+    "expr": "floor(N/2)"
+   },
+   "md": {
+    "expr": "median(L)"
+   },
+   "Q1": {
+    "expr": "(L[floor((h + 1)/2)] + L[ceil((h + 1)/2)])/2"
+   },
+   "Q3": {
+    "expr": "(L[N - h + floor((h + 1)/2)] + L[N - h + ceil((h + 1)/2)])/2"
+   },
+   "va": {
+    "expr": "sum((L - 2).^2)/N"
+   }
+  },
+  "original": {
+   "f1": 8,
+   "f2": 5,
+   "f4": 1
+  },
+  "constraints": [
+   "n >= 1",
+   "abs(100*va - round(100*va)) < 1e-9"
+  ],
+  "stem": "The table below shows the distribution of the numbers of calculators owned by a class of students.\n\nThe mean of the distribution is $2$.",
+  "table": {
+   "header": [
+    "Number of calculators owned",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rows": [
+    [
+     "Number of students",
+     "{{f1}}",
+     "{{f2}}",
+     "$n$",
+     "{{f4}}"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Find the median, the inter-quartile range and the variance of the distribution.",
+    "answer": "Median $={{md|num}}$, IQR $={{Q3 - Q1|num}}$, variance $={{va|num}}$",
+    "steps": [
+     "$\\dfrac{1({{f1}})+2({{f2}})+3n+4({{f4}})}{ {{f1 + f2 + f4}}+n}=2\\Rightarrow n={{n}}$. There are ${{N}}$ students.",
+     "Median $={{md|num}}$; lower quartile $={{Q1|num}}$, upper quartile $={{Q3|num}}$, so the inter-quartile range $={{Q3 - Q1|num}}$.",
+     "Variance $=\\dfrac{ {{f1}}(1-2)^2+{{f2}}(2-2)^2+{{n}}(3-2)^2+{{f4}}(4-2)^2}{ {{N}} }={{va|num}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Two students now withdraw from the class. It is found that the mean of the distribution remains unchanged. Is there any change in the range of the distribution due to the withdrawal of the two students? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "The mean is unchanged, so the two students together own $2\\times 2=4$ calculators: they own $1$ and $3$, or $2$ and $2$.",
+     "At least ${{f1 - 1}}$ student(s) owning $1$ calculator remain and the {{f4 == 1 ? \"student\" : \"students\"}} owning $4$ calculators remain, so the range is still $4-1=3$. There is no change."
+    ]
+   }
+  ]
+ }
+}

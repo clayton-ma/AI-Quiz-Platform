@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x0": {
+    "int": [
+     -3,
+     3
+    ]
+   },
+   "y0": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "a2": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "b2": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "X": {
+    "int": [
+     "x0 + 4",
+     "x0 + 12"
+    ]
+   },
+   "c1": {
+    "expr": "a1*x0 + b1*y0"
+   },
+   "c2": {
+    "expr": "b2*y0 - a2*x0"
+   },
+   "A": {
+    "expr": "a2 + 1"
+   },
+   "y1": {
+    "expr": "(c1 - a1*X)/b1"
+   },
+   "Vb": {
+    "expr": "A*X - b2*y1 + c2"
+   },
+   "og": {
+    "expr": "x0 == 1 and y0 == 3 and a1 == 4 and b1 == 5 and a2 == 7 and b2 == 6 and X == 11"
+   },
+   "d3": {
+    "expr": "og ? 15 : X + a2"
+   }
+  },
+  "original": {
+   "x0": 1,
+   "y0": 3,
+   "a1": 4,
+   "b1": 5,
+   "a2": 7,
+   "b2": 6,
+   "X": 11
+  },
+  "constraints": [
+   "c1 > 0",
+   "c2 > 0",
+   "abs(y1 - round(y1)) < 1e-9",
+   "x0 != X",
+   "x0 != d3",
+   "X != d3",
+   "Vb != d3",
+   "Vb != X",
+   "x0 != 0"
+  ],
+  "stem": "Consider the following system of inequalities:\n\n$\\begin{cases} x\\le {{X}} \\\\ {{a1}}x+{{b1}}y-{{c1}}\\ge 0 \\\\ {{a2}}x-{{b2}}y+{{c2}}\\le 0 \\end{cases}$\n\nLet $D$ be the region which represents the solution of the above system of inequalities. If $(x, y)$ is a point lying in $D$, then the greatest value of ${{A}}x-{{b2}}y+{{c2}}$ is",
+  "choices": [
+   {
+    "text": "${{x0}}$",
+    "value": "x0"
+   },
+   {
+    "text": "${{X}}$",
+    "value": "X"
+   },
+   {
+    "text": "${{d3}}$",
+    "value": "d3"
+   },
+   {
+    "text": "${{Vb}}$",
+    "value": "Vb"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "${{A}}x-{{b2}}y+{{c2}}=({{a2}}x-{{b2}}y+{{c2}})+x$.",
+   "In $D$, ${{a2}}x-{{b2}}y+{{c2}}\\le 0$ and $x\\le {{X}}$, so ${{A}}x-{{b2}}y+{{c2}}\\le 0+{{X}}={{X}}$.",
+   "Equality holds at $\\left({{X}}, {{(a2*X+c2)/b2|frac}}\\right)$, which lies in $D$ (it is above ${{a1}}x+{{b1}}y={{c1}}$ since $x={{X}}>{{x0}}$, where the two lines meet at $({{x0}}, {{y0}})$).",
+   "The greatest value is ${{X}}$."
+  ]
+ }
+}

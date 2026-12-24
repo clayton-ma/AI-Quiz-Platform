@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rp": {
+    "int": [
+     10,
+     60
+    ]
+   },
+   "d": {
+    "int": [
+     20,
+     200
+    ]
+   },
+   "F": {
+    "expr": "100*d/rp"
+   },
+   "M": {
+    "expr": "F + d"
+   }
+  },
+  "original": {
+   "rp": 28,
+   "d": 91
+  },
+  "constraints": [
+   "abs(F - round(F)) < 1e-9"
+  ],
+  "stem": "In a recruitment exercise, the number of male applicants is ${{rp}}\\%$ more than the number of female applicants. The difference of the number of male applicants and the number of female applicants is ${{d}}$. Find the number of male applicants in the recruitment exercise.",
+  "answer": "${{M}}$",
+  "steps": [
+   "Let $x$ be the number of female applicants; the number of male applicants is $(1+{{rp}}\\%)x={{1 + rp/100}}x$.",
+   "${{1 + rp/100}}x-x={{d}}\\Rightarrow {{rp/100}}x={{d}}\\Rightarrow x={{F}}$",
+   "Number of male applicants $={{F}}+{{d}}={{M}}$"
+  ]
+ }
+}

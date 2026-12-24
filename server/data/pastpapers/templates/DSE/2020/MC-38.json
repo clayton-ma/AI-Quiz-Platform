@@ -1,0 +1,159 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "s": {
+    "expr": "[12, 12, 15, 15, 24, 24, 20, 20, 16, 12, 12, 16][ti]"
+   },
+   "u": {
+    "expr": "[9, 5, 8, 20, 10, 32, 15, 21, 12, 35, 9, 30][ti]"
+   },
+   "b1": {
+    "expr": "[15, 13, 17, 25, 26, 40, 25, 29, 20, 37, 15, 34][ti]"
+   },
+   "v": {
+    "expr": "[5, 9, 20, 8, 32, 10, 21, 15, 30, 9, 35, 12][ti]"
+   },
+   "b2": {
+    "expr": "[13, 15, 25, 17, 40, 26, 29, 25, 34, 15, 37, 20][ti]"
+   },
+   "m": {
+    "expr": "abs(b1 - b2)/2"
+   },
+   "M": {
+    "expr": "(b1 + b2)/2"
+   },
+   "H": {
+    "expr": "u + v"
+   },
+   "f": {
+    "expr": "u/(u + v)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $ABCDEF$ is a right triangular prism. $P$ is a point lying on $AE$. If $AB=AC={{s}}\\text{ cm}$, $AP={{u}}\\text{ cm}$, $EP={{v}}\\text{ cm}$ and $BD=2k\\text{ cm}$, find the area of $\\triangle BDP$.",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.05,
+     -1
+    ],
+    "C": [
+     3.1,
+     0
+    ],
+    "E": [
+     0,
+     2.45
+    ],
+    "F": [
+     2.05,
+     1.45
+    ],
+    "D": [
+     3.1,
+     2.45
+    ],
+    "P": [
+     0,
+     "2.45*f"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "E",
+      "F",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "P"
+   ]
+  },
+  "choices": [
+   "$\\sqrt{(k^2-{{m^2}})({{M^2}}-k^2)}\\text{ cm}^2$",
+   "$\\sqrt{(k^2-{{m^2}})({{M^2}}+k^2)}\\text{ cm}^2$",
+   "$\\sqrt{(k^2+{{m^2}})({{M^2}}-k^2)}\\text{ cm}^2$",
+   "$\\sqrt{(k^2+{{m^2}})({{M^2}}+k^2)}\\text{ cm}^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$PB=\\sqrt{ {{s}}^2+{{u}}^2}={{b1}}\\text{ cm}$ and $PD=\\sqrt{ {{s}}^2+{{v}}^2}={{b2}}\\text{ cm}$ ($AE\\perp$ the base, $DC=AE={{H}}\\text{ cm}$, $ED=AC$).",
+   "By Heron's formula with sides ${{b1}}$, ${{b2}}$ and $2k$: $s=\\dfrac{ {{b1 + b2}}+2k}{2}={{M}}+k$.",
+   "Area $=\\sqrt{({{M}}+k)({{M}}-k)(k+{{m}})(k-{{m}})}=\\sqrt{(k^2-{{m^2}})({{M^2}}-k^2)}\\text{ cm}^2$"
+  ]
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     16
+    ]
+   },
+   "r1": {
+    "expr": "[\"1\\\\quad 2\\\\quad 3\\\\quad 3\", \"4\\\\quad 7\\\\quad 9\\\\quad 9\", \"1\\\\quad 6\\\\quad 7\\\\quad 8\", \"2\\\\quad 6\\\\quad 9\\\\quad 9\", \"1\\\\quad 2\\\\quad 3\\\\quad 7\", \"1\\\\quad 5\\\\quad 5\\\\quad 8\", \"0\\\\quad 6\\\\quad 6\\\\quad 6\", \"1\\\\quad 2\\\\quad 2\\\\quad 5\", \"1\\\\quad 3\\\\quad 6\\\\quad 9\", \"2\\\\quad 4\\\\quad 5\\\\quad 8\", \"0\\\\quad 5\\\\quad 6\\\\quad 8\", \"0\\\\quad 1\\\\quad 4\\\\quad 9\", \"3\\\\quad 4\\\\quad 8\\\\quad 9\", \"1\\\\quad 2\\\\quad 7\\\\quad 8\", \"1\\\\quad 1\\\\quad 4\\\\quad 9\", \"4\\\\quad 5\\\\quad 8\\\\quad 9\"][ti]"
+   },
+   "r2": {
+    "expr": "[\"3\\\\quad 3\\\\quad 4\\\\quad 5\\\\quad 6\\\\quad 9\\\\quad 9\", \"4\\\\quad 5\\\\quad 5\\\\quad 7\\\\quad 7\\\\quad 7\\\\quad 9\", \"1\\\\quad 3\\\\quad 4\\\\quad 5\\\\quad 6\\\\quad 6\\\\quad 6\", \"1\\\\quad 3\\\\quad 3\\\\quad 4\\\\quad 4\\\\quad 5\\\\quad 7\", \"1\\\\quad 2\\\\quad 2\\\\quad 3\\\\quad 5\\\\quad 7\\\\quad 9\", \"0\\\\quad 1\\\\quad 4\\\\quad 5\\\\quad 7\\\\quad 8\\\\quad 9\", \"0\\\\quad 0\\\\quad 6\\\\quad 7\\\\quad 7\\\\quad 8\\\\quad 9\", \"1\\\\quad 3\\\\quad 3\\\\quad 3\\\\quad 3\\\\quad 5\\\\quad 8\", \"1\\\\quad 2\\\\quad 2\\\\quad 2\\\\quad 4\\\\quad 4\\\\quad 5\", \"0\\\\quad 0\\\\quad 2\\\\quad 6\\\\quad 6\\\\quad 7\\\\quad 7\", \"0\\\\quad 1\\\\quad 5\\\\quad 6\\\\quad 7\\\\quad 9\\\\quad 9\", \"0\\\\quad 2\\\\quad 2\\\\quad 2\\\\quad 3\\\\quad 6\\\\quad 9\", \"0\\\\quad 1\\\\quad 1\\\\quad 6\\\\quad 8\\\\quad 8\\\\quad 8\", \"0\\\\quad 0\\\\quad 1\\\\quad 3\\\\quad 5\\\\quad 9\\\\quad 9\", \"2\\\\quad 3\\\\quad 3\\\\quad 3\\\\quad 4\\\\quad 7\\\\quad 8\", \"0\\\\quad 2\\\\quad 2\\\\quad 2\\\\quad 3\\\\quad 4\\\\quad 5\"][ti]"
+   },
+   "r3": {
+    "expr": "[\"1\\\\quad 6\\\\quad 7\\\\quad 8\\\\quad 8\\\\quad 8\", \"3\\\\quad 4\\\\quad 5\\\\quad 6\\\\quad 7\\\\quad 7\", \"1\\\\quad 4\\\\quad 6\\\\quad 7\\\\quad 7\\\\quad 9\", \"2\\\\quad 2\\\\quad 2\\\\quad 3\\\\quad 7\\\\quad 7\", \"0\\\\quad 2\\\\quad 3\\\\quad 5\\\\quad 8\\\\quad 9\", \"0\\\\quad 1\\\\quad 3\\\\quad 4\\\\quad 5\\\\quad 8\", \"0\\\\quad 0\\\\quad 1\\\\quad 5\\\\quad 5\\\\quad 8\", \"1\\\\quad 3\\\\quad 6\\\\quad 7\\\\quad 7\\\\quad 9\", \"0\\\\quad 0\\\\quad 1\\\\quad 5\\\\quad 6\\\\quad 8\", \"4\\\\quad 4\\\\quad 5\\\\quad 5\\\\quad 5\\\\quad 8\", \"1\\\\quad 2\\\\quad 5\\\\quad 6\\\\quad 7\\\\quad 8\", \"0\\\\quad 1\\\\quad 6\\\\quad 6\\\\quad 8\\\\quad 9\", \"3\\\\quad 3\\\\quad 4\\\\quad 5\\\\quad 6\\\\quad 9\", \"3\\\\quad 5\\\\quad 5\\\\quad 5\\\\quad 7\\\\quad 9\", \"2\\\\quad 3\\\\quad 6\\\\quad 6\\\\quad 7\\\\quad 9\", \"0\\\\quad 1\\\\quad 2\\\\quad 3\\\\quad 3\\\\quad 4\"][ti]"
+   },
+   "r4": {
+    "expr": "[\"2\", \"7\", \"7\", \"2\", \"1\", \"7\", \"8\", \"8\", \"1\", \"9\", \"9\", \"5\", \"5\", \"7\", \"1\", \"6\"][ti]"
+   },
+   "w": {
+    "expr": "[6, 0, 6, 1, 6, 3, 5, 6, 3, 7, 8, 8, 8, 9, 3, 0][ti]"
+   },
+   "q1": {
+    "expr": "[23, 24.5, 22, 22, 21.5, 20.5, 20, 22, 21.5, 20, 20.5, 21, 20.5, 20, 22.5, 21][ti]"
+   },
+   "q3": {
+    "expr": "[38, 36.5, 37, 35, 36.5, 34.5, 35, 37, 35.5, 35, 36.5, 37, 35.5, 36, 36.5, 33][ti]"
+   },
+   "iqr": {
+    "expr": "[15, 12, 15, 13, 15, 14, 15, 15, 14, 15, 16, 16, 15, 16, 14, 12][ti]"
+   },
+   "mn": {
+    "expr": "[11, 14, 11, 12, 11, 11, 10, 11, 11, 12, 10, 10, 13, 11, 11, 14][ti]"
+   },
+   "mode": {
+    "expr": "[38, 27, 26, 32, 22, 15, 16, 23, 22, 35, 29, 22, 28, 35, 23, 22][ti]"
+   },
+   "F": {
+    "expr": "[3, 3, 3, 3, 2, 2, 3, 4, 3, 3, 2, 3, 3, 3, 3, 3][ti]"
+   },
+   "ge": {
+    "expr": "[6, 13, 12, 9, 15, 19, 19, 15, 15, 7, 11, 15, 12, 8, 15, 15][ti]"
+   },
+   "pn": {
+    "expr": "[3, 13, 3, 9, 3, 19, 19, 3, 3, 7, 11, 3, 3, 2, 3, 3][ti]"
+   },
+   "pd": {
+    "expr": "[10, 20, 5, 20, 4, 20, 20, 4, 4, 20, 20, 4, 5, 5, 4, 4][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The stem-and-leaf diagram below shows the distribution of the weights (in grams) of the letters in a bag.\nIt is given that the range of the above distribution is the triple of its inter-quartile range.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "1",
+     "${{r1}}$"
+    ],
+    [
+     "2",
+     "${{r2}}$"
+    ],
+    [
+     "3",
+     "${{r3}}$"
+    ],
+    [
+     "4",
+     "${{r4}}$"
+    ],
+    [
+     "5",
+     "$0\\quad w$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $w$.",
+    "answer": "$w={{w}}$",
+    "steps": [
+     "There are $20$ letters. $Q_1$ is the mean of the 5th and 6th data $={{q1}}\\text{ g}$; $Q_3$ is the mean of the 15th and 16th data $={{q3}}\\text{ g}$.",
+     "Inter-quartile range $={{q3}}-{{q1}}={{iqr}}\\text{ g}$",
+     "Range $=(50+w)-{{mn}}=3({{iqr}})\\Rightarrow w={{w}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If a letter is randomly chosen from the bag, find the probability that the weight of the chosen letter is not less than the mode of the distribution.",
+    "answer": "${{ge/20|frac}}$",
+    "steps": [
+     "The mode is ${{mode}}\\text{ g}$ (it occurs ${{F}}$ times).",
+     "${{ge}}$ letters weigh at least ${{mode}}\\text{ g}$.",
+     "Required probability $=\\dfrac{ {{ge}} }{20}={{ge/20|frac}}$"
+    ]
+   }
+  ]
+ }
+}

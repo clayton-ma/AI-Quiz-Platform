@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sg": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "dz": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "D": {
+    "expr": "sg*dz"
+   }
+  },
+  "original": {
+   "sg": 5,
+   "dz": 6
+  },
+  "constraints": [
+   "sg^2 != D - dz",
+   "sg^2 != D + dz",
+   "sg != D - dz"
+  ],
+  "stem": "In a test, the difference of the test scores and the difference of the standard scores of two students are ${{D}}$ marks and ${{dz}}$ respectively. In the test, the standard deviation of the test scores is",
+  "choices": [
+   "${{sg}}$ marks.",
+   "${{D - dz}}$ marks.",
+   "${{sg^2}}$ marks.",
+   "${{D + dz}}$ marks."
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$z=\\dfrac{x-\\mu}{\\sigma}$, so $z_1-z_2=\\dfrac{x_1-x_2}{\\sigma}$.",
+   "${{dz}}=\\dfrac{ {{D}} }{\\sigma}\\Rightarrow \\sigma={{sg}}$ marks"
+  ]
+ }
+}

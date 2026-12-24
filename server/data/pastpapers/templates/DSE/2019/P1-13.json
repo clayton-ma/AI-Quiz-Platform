@@ -1,0 +1,178 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "int": [
+     100,
+     130
+    ]
+   },
+   "R": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "dir": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "x": {
+    "expr": "e - 90"
+   },
+   "th": {
+    "expr": "180 - 4*x"
+   },
+   "P": {
+    "expr": "2*R + pi*R*th/180"
+   },
+   "T": {
+    "expr": "dir == 1 ? ceil(P) + 1 : floor(P) - 1"
+   },
+   "tB": {
+    "expr": "360 - 4*x"
+   },
+   "tD": {
+    "expr": "180 - 2*x"
+   },
+   "tE": {
+    "expr": "0.55*(180 - 2*x)"
+   },
+   "ft": {
+    "expr": "sind(tB)/(sind(tB) - sind(tD))"
+   }
+  },
+  "original": {
+   "e": 115,
+   "R": 18,
+   "dir": 0
+  },
+  "constraints": [
+   "P - floor(P) > 0.05",
+   "ceil(P) - P > 0.05"
+  ],
+  "stem": "In Figure 1, $O$ is the centre of circle $ABCDE$. $AC$ is a diameter of the circle. $BD$ and $OC$ intersect at the point $F$. It is given that $\\angle AED={{e}}^\\circ$.",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ],
+    "E": [
+     "cosd(tE)",
+     "sind(tE)"
+    ],
+    "F": [
+     "cosd(tB) + ft*(cosd(tD) - cosd(tB))",
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.25
+     ],
+     "text": "Figure 1"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\angle CBF$.",
+    "answer": "${{x}}^\\circ$",
+    "steps": [
+     "$\\angle ABD=180^\\circ-{{e}}^\\circ={{180 - e}}^\\circ$ (opp. $\\angle$s, cyclic quad.)",
+     "$\\angle ABC=90^\\circ$ ($\\angle$ in semicircle)",
+     "$\\angle CBF=90^\\circ-{{180 - e}}^\\circ={{x}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Suppose that $BC\\parallel OD$ and $OB={{R}}\\text{ cm}$. Is the perimeter of the sector $OBC$ less than ${{T}}\\text{ cm}$? Explain your answer.",
+    "answer": "{{dir == 1 ? \"Yes\" : \"No\"}} (perimeter $\\approx {{P|dp(2)}}\\text{ cm}$)",
+    "steps": [
+     "$\\angle ODB=\\angle CBD={{x}}^\\circ$ (alt. $\\angle$s, $BC\\parallel OD$)",
+     "$\\angle OBD=\\angle ODB={{x}}^\\circ$ (base $\\angle$s, isos. $\\triangle$), so $\\angle OBC={{2*x}}^\\circ$.",
+     "$\\angle OCB=\\angle OBC={{2*x}}^\\circ$ (base $\\angle$s, isos. $\\triangle$), so $\\angle BOC=180^\\circ-2({{2*x}}^\\circ)={{th}}^\\circ$.",
+     "Perimeter of sector $OBC=2({{R}})+2\\pi({{R}})\\times\\dfrac{ {{th}} }{360}\\approx {{P|dp(2)}}\\text{ cm}$",
+     "Since ${{P|dp(2)}}{{dir == 1 ? \"<\" : \">\"}}{{T}}$, the answer is {{dir == 1 ? \"yes\" : \"no\"}}."
+    ]
+   }
+  ]
+ }
+}

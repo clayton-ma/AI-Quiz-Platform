@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "a": {
+    "expr": "[5, 4, 6, 7, 7, 8, 9, 10][ti]"
+   },
+   "e": {
+    "expr": "[4, 3, 5, 5, 6, 7, 7, 9][ti]"
+   },
+   "D": {
+    "expr": "4*e^2 - a^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The base of the right pyramid $VABCD$ is the square $ABCD$. Let $\\theta$ be the angle between $\\triangle ABV$ and $\\triangle BCV$. If $AB:AV={{a}}:{{e}}$, then $\\cos\\theta=$",
+  "choices": [
+   "${{-a^2/D|frac}}$",
+   "${{-a^2/(4*e^2 + a^2)|frac}}$",
+   "${{-(a^2 - e^2)/e^2|frac}}$",
+   "$0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $AB={{a}}$ and $AV=BV={{e}}$. Let $F$ be the foot of the perpendicular from $A$ to $BV$; by symmetry $CF\\perp BV$ too, so $\\theta=\\angle AFC$.",
+   "$\\cos\\angle ABV=\\dfrac{ {{a/2|frac}} }{ {{e}} }$, so $AF^2={{a}}^2\\sin^2\\angle ABV={{a^2*(1 - a^2/(4*e^2))|frac}}$ and $AC^2=2({{a}})^2={{2*a^2}}$.",
+   "$\\cos\\theta=\\dfrac{AF^2+CF^2-AC^2}{2\\,AF\\cdot CF}=1-\\dfrac{ {{2*a^2}} }{2\\left({{a^2*(1 - a^2/(4*e^2))|frac}}\\right)}={{-a^2/D|frac}}$"
+  ]
+ }
+}

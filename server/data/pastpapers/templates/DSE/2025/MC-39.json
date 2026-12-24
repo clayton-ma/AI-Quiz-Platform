@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   },
+   "lo": {
+    "expr": "[90, 0, 0, 0][v+1]"
+   },
+   "hi": {
+    "expr": "[270, 360, 180, 270][v+1]"
+   },
+   "n0": {
+    "expr": "[1, 1, 0, 1][v+1]"
+   },
+   "np": {
+    "expr": "[1, 2, 1, 2][v+1]"
+   },
+   "nm": {
+    "expr": "[1, 2, 1, 1][v+1]"
+   },
+   "N": {
+    "expr": "n0 + np + nm"
+   }
+  },
+  "original": {
+   "v": 0,
+   "k": 2
+  },
+  "stem": "For ${{lo}}^\\circ<\\theta<{{hi}}^\\circ$, how many roots does the equation $\\tan^3\\theta={{k}}\\tan\\theta$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": "N - 2",
+  "order": "fixed",
+  "steps": [
+   "$\\tan\\theta(\\tan^2\\theta-{{k}})=0$, so $\\tan\\theta=0$ or $\\tan\\theta=\\pm\\sqrt{ {{k}} }$.",
+   "In ${{lo}}^\\circ<\\theta<{{hi}}^\\circ$: $\\tan\\theta=0$ gives ${{n0}}$ root(s){{n0 == 1 ? \" (θ = 180°)\" : \"\"}}; $\\tan\\theta=\\sqrt{ {{k}} }$ (quadrants I and III) gives ${{np}}$; $\\tan\\theta=-\\sqrt{ {{k}} }$ (quadrants II and IV) gives ${{nm}}$.",
+   "Total: ${{N}}$ roots."
+  ]
+ }
+}

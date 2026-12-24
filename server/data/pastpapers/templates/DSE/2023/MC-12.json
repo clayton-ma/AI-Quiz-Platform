@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "S": {
+    "choice": [
+     20000,
+     25000,
+     40000,
+     50000,
+     100000,
+     200000
+    ]
+   },
+   "A": {
+    "int": [
+     1,
+     50
+    ]
+   },
+   "M": {
+    "expr": "A*10^10/S^2"
+   }
+  },
+  "original": {
+   "S": 50000,
+   "A": 10
+  },
+  "constraints": [
+   "abs(M/2 - round(M/2)) < 1e-9",
+   "M <= 500",
+   "M >= 4"
+  ],
+  "stem": "The scale of a map is $1:{{S|sep}}$. If the actual area of an airport is ${{A}}\\ \\text{km}^2$, then the area of this airport on the map is",
+  "choices": [
+   {
+    "text": "${{M/20}}\\ \\text{cm}^2$",
+    "value": "M/20"
+   },
+   {
+    "text": "${{M/10}}\\ \\text{cm}^2$",
+    "value": "M/10"
+   },
+   {
+    "text": "${{M/2}}\\ \\text{cm}^2$",
+    "value": "M/2"
+   },
+   {
+    "text": "${{M}}\\ \\text{cm}^2$",
+    "value": "M"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$1\\ \\text{cm}$ on the map represents ${{S|sep}}\\ \\text{cm}={{S/100000}}\\ \\text{km}$.",
+   "So $1\\ \\text{cm}^2$ on the map represents ${{S/100000}}^2={{(S/100000)^2}}\\ \\text{km}^2$.",
+   "Area on the map $=\\dfrac{ {{A}} }{ {{(S/100000)^2}} }={{M}}\\ \\text{cm}^2$."
+  ]
+ }
+}

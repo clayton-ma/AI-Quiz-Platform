@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 1
+  },
+  "stem": "Let $c$ be a constant. If $f(x)=x^3+{{p|coef}}cx^2+{{q|coef}}c$, then $f(c)+f(-c)=$",
+  "choices": [
+   "$0$",
+   "${{2*q}}c$",
+   "${{2*p}}c^3+{{2*q}}c$",
+   "$-{{2*p}}c^3+{{2*q}}c$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "$f(c)=c^3+{{p|coef}}c^3+{{q|coef}}c$ and $f(-c)=-c^3+{{p|coef}}c^3+{{q|coef}}c$",
+   "$f(c)+f(-c)={{2*p}}c^3+{{2*q}}c$"
+  ]
+ }
+}

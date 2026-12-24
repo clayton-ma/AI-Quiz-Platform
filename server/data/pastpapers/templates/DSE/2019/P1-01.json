@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     30
+    ]
+   },
+   "g": {
+    "expr": "a - c"
+   },
+   "h0": {
+    "expr": "d/(a - c)"
+   },
+   "hk": {
+    "expr": "a*b/(a - c)"
+   }
+  },
+  "original": {
+   "a": 9,
+   "c": 7,
+   "b": 6,
+   "d": 8
+  },
+  "constraints": [
+   "a > c",
+   "abs(h0 - round(h0)) < 1e-9",
+   "abs(hk - round(hk)) < 1e-9"
+  ],
+  "stem": "Make $h$ the subject of the formula ${{a}}(h+{{b}}k)={{c}}h+{{d}}$.",
+  "answer": "$h={{h0}}-{{hk}}k$",
+  "steps": [
+   "${{a}}h+{{a*b}}k={{c}}h+{{d}}$",
+   "${{a}}h-{{c}}h={{d}}-{{a*b}}k$",
+   "${{g|coef}}h={{d}}-{{a*b}}k$",
+   "$h={{h0}}-{{hk}}k$"
+  ]
+ }
+}

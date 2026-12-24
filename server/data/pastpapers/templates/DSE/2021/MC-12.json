@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "m": 2,
+   "n": 3
+  },
+  "stem": "If $w$ varies directly as the {{m == 2 ? \"square\" : (m == 3 ? \"cube\" : (m == 4 ? \"fourth power\" : \"fifth power\"))}} of $x$ and inversely as the {{n == 2 ? \"square\" : (n == 3 ? \"cube\" : (n == 4 ? \"fourth power\" : \"fifth power\"))}} of $y$, which of the following must be constant?",
+  "choices": [
+   "$\\dfrac{x{{m - 1 == 1 ? \"\" : \"^{\"}}{{m - 1 == 1 ? \"\" : m - 1}}{{m - 1 == 1 ? \"\" : \"}\"}}}{w^2y^{ {{2*n}} }}$",
+   "$\\dfrac{x^{ {{m}} }}{wy^{ {{n}} }}$",
+   "$\\dfrac{w}{x^{ {{m}} }y^{ {{n}} }}$",
+   "$\\dfrac{w^2}{xy{{n - 1 == 1 ? \"\" : \"^{\"}}{{n - 1 == 1 ? \"\" : n - 1}}{{n - 1 == 1 ? \"\" : \"}\"}}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$w=\\dfrac{kx^{ {{m}} }}{y^{ {{n}} }}$ for some non-zero constant $k$, so $wy^{ {{n}} }=kx^{ {{m}} }$.",
+   "Hence $\\dfrac{x^{ {{m}} }}{wy^{ {{n}} }}=\\dfrac1k$ is constant."
+  ]
+ }
+}

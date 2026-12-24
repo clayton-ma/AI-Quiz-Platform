@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m1": {
+    "int": [
+     -2,
+     3
+    ]
+   },
+   "m2": {
+    "int": [
+     -2,
+     2
+    ]
+   },
+   "Rr": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "ex": {
+    "int": [
+     3,
+     20
+    ]
+   },
+   "C0": {
+    "expr": "(a - m1)*m1 + (b - m2)*m2"
+   },
+   "h": {
+    "expr": "(a - m1)*Rr/C0"
+   },
+   "k": {
+    "expr": "(b - m2)*Rr/C0"
+   },
+   "F": {
+    "expr": "a^2 + b^2 - ((a - m1)^2 + (b - m2)^2 + ex)"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 2,
+   "m1": 1,
+   "m2": 0,
+   "Rr": 6,
+   "ex": 25
+  },
+  "constraints": [
+   "C0 != 0",
+   "abs(h - round(h)) < 1e-9",
+   "abs(k - round(k)) < 1e-9",
+   "k != 0",
+   "h != k",
+   "h + k - 1 != k",
+   "h + k - 1 != h",
+   "3*k != h",
+   "3*k != h + k - 1",
+   "a != m1",
+   "b != m2",
+   "F != 0"
+  ],
+  "stem": "The straight line $hx+ky={{Rr}}$ and the circle $x^2+y^2-{{2*a}}x-{{2*b}}y{{F|signed}}=0$ intersect at the points $M$ and $N$, where $h$ and $k$ are constants. If the coordinates of the mid-point of $MN$ are $({{m1}},\\ {{m2}})$, find $k$.",
+  "choices": [
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{h}}$",
+    "value": "h"
+   },
+   {
+    "text": "${{h + k - 1}}$",
+    "value": "h + k - 1"
+   },
+   {
+    "text": "${{3*k}}$",
+    "value": "3*k"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "The centre of the circle is $G({{a}},\\ {{b}})$. The line from the centre to the mid-point of a chord is perpendicular to the chord.",
+   "So the chord $MN$ is perpendicular to the vector $({{a - m1}},\\ {{b - m2}})$ and passes through $({{m1}},\\ {{m2}})$: ${{a - m1|coef}}x{{b - m2 < 0 ? \"-\" : \"+\"}}{{abs(b - m2)|coef}}y={{C0}}$.",
+   "Comparing with $hx+ky={{Rr}}$: multiply by ${{Rr/C0|frac}}$, giving $h={{h}}$ and $k={{k}}$."
+  ]
+ }
+}

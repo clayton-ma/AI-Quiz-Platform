@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sz": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "q": {
+    "expr": "sz/sqrt(2)"
+   },
+   "Fx": {
+    "expr": "-q"
+   },
+   "Fy": {
+    "expr": "sz + q"
+   },
+   "Gx": {
+    "expr": "2*Fx - sz"
+   },
+   "Gy": {
+    "expr": "2*Fy - sz"
+   }
+  },
+  "original": {
+   "sz": 4
+  },
+  "stem": "In the figure, $ABCD$ is a square. Let $E$ be a point such that $CDEF$ is a rhombus, where $F$ is a point lying on $AC$ produced. $DF$ is produced to the point $G$ such that $AF\\parallel BG$. Which of the following are true?\n\nI. $DF=FG$\nII. $\\triangle BFG\\sim\\triangle DEF$\nIII. $\\angle ABG+\\angle BFD=180^\\circ$",
+  "figure": {
+   "width": 320,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     "sz",
+     0
+    ],
+    "D": [
+     "sz",
+     "sz"
+    ],
+    "C": [
+     0,
+     "sz"
+    ],
+    "F": [
+     "Fx",
+     "Fy"
+    ],
+    "E": [
+     "Fx + sz",
+     "Fy"
+    ],
+    "G": [
+     "Gx",
+     "Gy"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $M$ be the centre of the square. $AC$ bisects $BD$ at right angles, so $M$ is the mid-point of $BD$ and $FB=FD$.",
+   "I: In $\\triangle DBG$, $MF\\parallel BG$ and $M$ is the mid-point of $BD$, so $F$ is the mid-point of $DG$ (mid-point theorem). $DF=FG$. True.",
+   "$\\angle DCF=180^\\circ-45^\\circ=135^\\circ$ and $CF=CD$, so $\\angle CFD=22.5^\\circ$ and, by symmetry about $AC$, $\\angle BFD=45^\\circ$.",
+   "II: $FB=FD=FG$ and $ED=EF$, so both triangles are isosceles with apex angles $\\angle BFG=180^\\circ-45^\\circ=135^\\circ$ and $\\angle DEF=\\angle DCF=135^\\circ$ (opp. ∠s of rhombus). Hence $\\triangle BFG\\sim\\triangle DEF$. True.",
+   "III: $BG\\parallel AF$, so $\\angle ABG=180^\\circ-\\angle BAC=135^\\circ$ (int. ∠s). $\\angle ABG+\\angle BFD=135^\\circ+45^\\circ=180^\\circ$. True."
+  ]
+ }
+}

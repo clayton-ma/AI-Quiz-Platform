@@ -1,0 +1,376 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mn": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "g1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g2": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g3": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "g4": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "Mn": {
+    "expr": "10*mn"
+   },
+   "q1": {
+    "expr": "Mn + 10*g1"
+   },
+   "md": {
+    "expr": "q1 + 10*g2"
+   },
+   "q3": {
+    "expr": "md + 10*g3"
+   },
+   "mx": {
+    "expr": "q3 + 10*g4"
+   }
+  },
+  "original": {
+   "mn": 1,
+   "g1": 1,
+   "g2": 1,
+   "g3": 3,
+   "g4": 2
+  },
+  "constraints": [
+   "mx <= 90",
+   "q3 - q1 != q1",
+   "mx - Mn != q3",
+   "q3 - q1 != mx - Mn",
+   "q1 != mx - Mn"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the numbers of training hours of some engineers in a year. Find the upper quartile of the distribution.",
+  "figure": {
+   "equal": false,
+   "view": [
+    -6,
+    96,
+    -3.8,
+    5.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -1.3
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -1.3
+     ],
+     "text": "20"
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      0
+     ],
+     "to": [
+      30,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -1.3
+     ],
+     "text": "30"
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      0
+     ],
+     "to": [
+      40,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -1.3
+     ],
+     "text": "40"
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      0
+     ],
+     "to": [
+      50,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -1.3
+     ],
+     "text": "50"
+    },
+    {
+     "type": "segment",
+     "from": [
+      60,
+      0
+     ],
+     "to": [
+      60,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -1.3
+     ],
+     "text": "60"
+    },
+    {
+     "type": "segment",
+     "from": [
+      70,
+      0
+     ],
+     "to": [
+      70,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      70,
+      -1.3
+     ],
+     "text": "70"
+    },
+    {
+     "type": "segment",
+     "from": [
+      80,
+      0
+     ],
+     "to": [
+      80,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      80,
+      -1.3
+     ],
+     "text": "80"
+    },
+    {
+     "type": "segment",
+     "from": [
+      90,
+      0
+     ],
+     "to": [
+      90,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      90,
+      -1.3
+     ],
+     "text": "90"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      0
+     ],
+     "to": [
+      95,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      45,
+      -2.9
+     ],
+     "text": "Number of training hours"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       1.9
+      ],
+      [
+       "q3",
+       1.9
+      ],
+      [
+       "q3",
+       3.7
+      ],
+      [
+       "q1",
+       3.7
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      1.9
+     ],
+     "to": [
+      "md",
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "Mn",
+      2.8
+     ],
+     "to": [
+      "q1",
+      2.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      2.8
+     ],
+     "to": [
+      "mx",
+      2.8
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{q1}}$",
+    "value": "q1"
+   },
+   {
+    "text": "${{q3 - q1}}$",
+    "value": "q3 - q1"
+   },
+   {
+    "text": "${{q3}}$",
+    "value": "q3"
+   },
+   {
+    "text": "${{mx - Mn}}$",
+    "value": "mx - Mn"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "In a box-and-whisker diagram the right end of the box is the upper quartile.",
+   "Upper quartile $={{q3}}$ (the lower quartile is ${{q1}}$ and the median is ${{md}}$)."
+  ]
+ }
+}

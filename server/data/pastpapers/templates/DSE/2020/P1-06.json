@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R1": {
+    "int": [
+     -5,
+     -1
+    ]
+   },
+   "dl": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "expr": "2*a - R1"
+   },
+   "R2": {
+    "expr": "R1 + dl"
+   },
+   "e": {
+    "expr": "R2 + c"
+   },
+   "gn": {
+    "expr": "R2 < -1 ? -1 : R1 - 1"
+   }
+  },
+  "original": {
+   "R1": -1,
+   "dl": 0,
+   "a": 3,
+   "c": 5
+  },
+  "constraints": [
+   "e != 0"
+  ],
+  "stem": "Consider the compound inequality\n${{a}}-x>\\dfrac{ {{b}}-x}{2}$ or ${{c}}+x>{{e}}$ ...... (*).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Solve (*).",
+    "answer": "{{dl == 0 ? \"$x\\\\ne \" : \"$x<\"}}{{R1}}{{dl == 0 ? \"$ (all real numbers except \" : \"$ or $x>\"}}{{dl == 0 ? R1 : R2}}{{dl == 0 ? \")\" : \"$\"}}",
+    "steps": [
+     "${{a}}-x>\\dfrac{ {{b}}-x}{2}\\Rightarrow {{2*a}}-2x>{{b}}-x\\Rightarrow x<{{R1}}$",
+     "${{c}}+x>{{e}}\\Rightarrow x>{{R2}}$",
+     "\"Or\" gives the union of the two solutions."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the greatest negative integer satisfying (*).",
+    "answer": "${{gn}}$",
+    "steps": [
+     "{{R2 < -1 ? \"Since −1 > \" : \"The negative integers satisfying (*) are those less than \"}}${{R2 < -1 ? R2 : R1}}${{R2 < -1 ? \", −1 satisfies (*).\" : \"\"}}",
+     "The greatest negative integer is ${{gn}}$."
+    ]
+   }
+  ]
+ }
+}

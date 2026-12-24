@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "ta": {
+    "expr": "[5, 12, 3, 4, 8, 15][ti]"
+   },
+   "tb": {
+    "expr": "[12, 5, 4, 3, 15, 8][ti]"
+   },
+   "tc": {
+    "expr": "[13, 13, 5, 5, 17, 17][ti]"
+   },
+   "R": {
+    "expr": "3*m*ta"
+   },
+   "H": {
+    "expr": "3*m*tb"
+   },
+   "Ls": {
+    "expr": "3*m*tc"
+   },
+   "V": {
+    "expr": "R^2*H/3"
+   },
+   "Vm": {
+    "expr": "7*V/27"
+   },
+   "A": {
+    "expr": "R*Ls"
+   },
+   "Am": {
+    "expr": "A/3"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "m": 1
+  },
+  "constraints": [
+   "H <= 60",
+   "R <= 50"
+  ],
+  "stem": "The height and the base radius of a solid right circular cone are ${{H}}\\text{ cm}$ and ${{R}}\\text{ cm}$ respectively. The circular cone is divided into three parts by two planes which are parallel to its base. The heights of the three parts are equal. Express, in terms of $\\pi$,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "the volume of the middle part of the circular cone;",
+    "answer": "${{Vm|frac}}\\pi\\text{ cm}^3$",
+    "steps": [
+     "Volume of the whole cone $=\\dfrac13\\pi({{R}})^2({{H}})={{V|frac}}\\pi\\text{ cm}^3$",
+     "The top two parts together and the top part are similar to the whole cone with ratios $2:3$ and $1:3$.",
+     "Volume of the middle part $=\\left(\\dfrac{8}{27}-\\dfrac{1}{27}\\right)({{V|frac}}\\pi)={{Vm|frac}}\\pi\\text{ cm}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "the curved surface area of the middle part of the circular cone.",
+    "answer": "${{Am|frac}}\\pi\\text{ cm}^2$",
+    "steps": [
+     "Slant height $=\\sqrt{ {{H}}^2+{{R}}^2}={{Ls}}\\text{ cm}$",
+     "Curved surface area of the whole cone $=\\pi({{R}})({{Ls}})={{A}}\\pi\\text{ cm}^2$",
+     "Curved surface area of the middle part $=\\left(\\dfrac49-\\dfrac19\\right)({{A}}\\pi)={{Am|frac}}\\pi\\text{ cm}^2$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "S": {
+    "int": [
+     4,
+     14
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "co": {
+    "expr": "p + q - S"
+   },
+   "D": {
+    "expr": "co^2 + 4*q*S"
+   },
+   "u1": {
+    "expr": "(-co + sqrt(D))/2"
+   },
+   "u2": {
+    "expr": "(-co - sqrt(D))/2"
+   },
+   "ok1": {
+    "expr": "u1 != 0 and S - u1 != 0 and S - u1 < u1"
+   },
+   "ok2": {
+    "expr": "u2 != 0 and S - u2 != 0 and S - u2 < u2"
+   },
+   "u": {
+    "expr": "ok1 ? u1 : u2"
+   },
+   "a": {
+    "expr": "S - u"
+   },
+   "X": {
+    "expr": "B^a"
+   }
+  },
+  "original": {
+   "B": 3,
+   "S": 9,
+   "p": 4,
+   "q": 2
+  },
+  "constraints": [
+   "abs(sqrt(D) - round(sqrt(D))) < 1e-9",
+   "co != 0",
+   "ok1 != ok2",
+   "B^p <= 1000",
+   "B^q <= 200",
+   "abs(a) <= 12"
+  ],
+  "stem": "It is given that $\\begin{cases}\\log_{ {{B}} } x+\\log_{ {{B}} } y={{S}} \\\\ \\log_x {{B^p}}-\\log_y {{B^q}}=1\\end{cases}$, where $0<x<y$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Let $u=\\log_{ {{B}} } y$. Prove that $u^2{{co|sc}}u{{-q*S|signed}}=0$.",
+    "answer": "",
+    "steps": [
+     "$\\log_{ {{B}} } x={{S}}-u$. Also $\\log_x {{B^p}}=\\dfrac{ {{p}} }{\\log_{ {{B}} } x}=\\dfrac{ {{p}} }{ {{S}}-u}$ and $\\log_y {{B^q}}=\\dfrac{ {{q}} }{u}$.",
+     "$\\dfrac{ {{p}} }{ {{S}}-u}-\\dfrac{ {{q}} }{u}=1$, so ${{p|coef}}u-{{q|coef}}({{S}}-u)=u({{S}}-u)$.",
+     "${{p+q|coef}}u-{{q*S}}={{S}}u-u^2$, hence $u^2{{co|sc}}u{{-q*S|signed}}=0$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find $x$.",
+    "answer": "$x={{B}}^{ {{a}} }{{abs(a) <= 8 ? \"=\" : \"\"}}{{abs(a) <= 8 ? X : \"\"}}$",
+    "steps": [
+     "$u={{u1}}$ or $u={{u2}}$.",
+     "Since $0<x<y$, $\\log_{ {{B}} } x<\\log_{ {{B}} } y$, i.e. ${{S}}-u<u$, so $u={{u}}$.",
+     "$\\log_{ {{B}} } x={{S}}-{{u}}={{a}}$, so $x={{B}}^{ {{a}} }{{abs(a) <= 8 ? \"=\" : \"\"}}{{abs(a) <= 8 ? X : \"\"}}$."
+    ]
+   }
+  ]
+ }
+}

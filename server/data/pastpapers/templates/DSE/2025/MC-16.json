@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "choice": [
+     3,
+     6,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "S": {
+    "expr": "2*rr^2 + 2*rr*h"
+   },
+   "V": {
+    "expr": "4*rr^3/3"
+   }
+  },
+  "original": {
+   "rr": 6,
+   "h": 35
+  },
+  "stem": "The height and the total surface area of a solid right circular cylinder are ${{h}}$ cm and ${{S}}\\pi$ cm² respectively. If the radius of a solid sphere is equal to the base radius of the circular cylinder, then the volume of the sphere is",
+  "choices": [
+   {
+    "text": "${{V/2}}\\pi$ cm³",
+    "value": "V/2"
+   },
+   {
+    "text": "${{V}}\\pi$ cm³",
+    "value": "V"
+   },
+   {
+    "text": "${{2*V}}\\pi$ cm³",
+    "value": "2*V"
+   },
+   {
+    "text": "${{3*V}}\\pi$ cm³",
+    "value": "3*V"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $r$ cm be the base radius. $2\\pi r^2+2\\pi r({{h}})={{S}}\\pi$",
+   "$r^2+{{h}}r-{{S/2}}=0$, so $(r-{{rr}})(r+{{rr+h}})=0$ and $r={{rr}}$ ($r>0$).",
+   "Volume of the sphere $=\\dfrac43\\pi({{rr}})^3={{V}}\\pi$ cm³"
+  ]
+ }
+}

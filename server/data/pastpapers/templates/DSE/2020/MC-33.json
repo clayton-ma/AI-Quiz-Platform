@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     1.6,
+     1.4,
+     1.8,
+     2,
+     2.5
+    ]
+   }
+  },
+  "original": {
+   "b": 1.6
+  },
+  "stem": "The figure shows the graph of $y=a^x$ and the graph of $y=b^x$ on the same rectangular coordinate system, where $a$ and $b$ are positive constants. If the graph of $y=a^x$ is the reflection image of the graph of $y=b^x$ with respect to the $y$-axis, which of the following are true?\n\nI. $a<1$\nII. $b>1$\nIII. $ab=1$",
+  "figure": {
+   "width": 240,
+   "equal": false,
+   "view": [
+    -4,
+    4,
+    -0.6,
+    7
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O"
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "b^x",
+     "domain": [
+      -4,
+      "log(6.5)/log(b)"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "b^(-x)",
+     "domain": [
+      "-log(6.5)/log(b)",
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "log(6.5)/log(b) - 0.3",
+      6.7
+     ],
+     "text": "y = bˣ"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-log(6.5)/log(b) + 0.3",
+      6.7
+     ],
+     "text": "y = aˣ"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "From the figure, $y=b^x$ is increasing, so $b>1$. II is true.",
+   "Reflecting $y=b^x$ in the $y$-axis gives $y=b^{-x}=\\left(\\dfrac1b\\right)^x$, so $a=\\dfrac1b$.",
+   "Hence $ab=1$ (III is true) and $a=\\dfrac1b<1$ (I is true)."
+  ]
+ }
+}

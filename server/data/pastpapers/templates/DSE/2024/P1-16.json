@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     10,
+     18
+    ]
+   },
+   "W": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     5
+    ]
+   },
+   "T": {
+    "expr": "R + W"
+   },
+   "tot": {
+    "expr": "combinations(T, n)"
+   },
+   "p1": {
+    "expr": "W*combinations(R, n - 1)/tot"
+   },
+   "p0": {
+    "expr": "combinations(R, n)/tot"
+   }
+  },
+  "original": {
+   "R": 16,
+   "W": 4,
+   "n": 5
+  },
+  "stem": "In a bag, there are ${{R}}$ red cups and ${{W}}$ white cups. If ${{n}}$ cups are randomly drawn from the bag at the same time, find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "the probability that exactly $1$ white cup is drawn;",
+    "answer": "${{p1|frac}}$",
+    "steps": [
+     "$\\dfrac{C^{ {{W}} }_1C^{ {{R}} }_{ {{n - 1}} } }{C^{ {{T}} }_{ {{n}} } }={{p1|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "the probability that at most ${{n - 2}}$ red cups are drawn.",
+    "answer": "${{1 - p0 - p1|frac}}$",
+    "steps": [
+     "$1-\\dfrac{C^{ {{R}} }_{ {{n}} } }{C^{ {{T}} }_{ {{n}} } }-{{p1|frac}}={{1 - p0 - p1|frac}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "ans": {
+    "expr": "[4, 2, 3, 4, 4, 2][ti]"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "k": 6
+  },
+  "stem": "For $0^\\circ\\le x<360^\\circ$, how many roots does the equation ${{ti == 1 ? \"\\\\sin^2x=\" : (ti == 2 ? \"\\\\sin x=\" : (ti == 3 ? \"\\\\sin^2x=\\\\sin x\" : (ti == 4 ? \"\\\\sin x=\" : (ti == 5 ? \"\" : \"\\\\cos^2x+\"))))}}{{ti == 3 ? \"\" : k}}{{ti == 1 ? \"\\\\cos^2x\" : (ti == 2 ? \"\\\\cos x\" : (ti == 3 ? \"\" : (ti == 4 ? \"\\\\sin x\\\\cos x\" : (ti == 5 ? \"\\\\sin^2x=\\\\sin x\" : \"\\\\cos x=0\"))))}}$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": "ans - 2",
+  "order": "fixed",
+  "steps": [
+   "{{ti == 1 ? \"tan²x = k, so tan x = ±√k: one root in each quadrant, 4 roots.\" : (ti == 2 ? \"tan x = k > 0: one root in quadrant I and one in quadrant III, 2 roots.\" : (ti == 3 ? \"sin x (sin x − 1) = 0: sin x = 0 gives 0°, 180°; sin x = 1 gives 90°. 3 roots.\" : (ti == 4 ? \"sin x (1 − k cos x) = 0: sin x = 0 gives 0°, 180°; cos x = 1/k gives 2 more roots. 4 roots.\" : (ti == 5 ? \"sin x (k sin x − 1) = 0: sin x = 0 gives 0°, 180°; sin x = 1/k gives 2 more roots. 4 roots.\" : \"cos x (cos x + k) = 0: cos x = −k is impossible, cos x = 0 gives 90°, 270°. 2 roots.\"))))}}"
+  ]
+ }
+}

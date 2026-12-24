@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rd": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "y": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "N": {
+    "expr": "rd + y + b"
+   },
+   "nb": {
+    "expr": "rd + y"
+   },
+   "ans": {
+    "expr": "1 - nb*(nb - 1)*(nb - 2)/(N*(N - 1)*(N - 2))"
+   },
+   "a2": {
+    "expr": "1 - nb*(nb - 1)/(N*(N - 1))"
+   },
+   "w2": {
+    "expr": "1 - (nb/N)^2"
+   },
+   "w3": {
+    "expr": "1 - (nb/N)^3"
+   }
+  },
+  "original": {
+   "rd": 7,
+   "y": 3,
+   "b": 5
+  },
+  "stem": "A bag contains ${{rd}}$ red balls, ${{y}}$ yellow balls and ${{b}}$ black balls. A child repeats drawing one ball at a time randomly from the bag without replacement until a black ball is drawn. Find the probability that the child needs at most three draws.",
+  "choices": [
+   {
+    "text": "${{a2|frac}}$",
+    "value": "a2"
+   },
+   {
+    "text": "${{w2|frac}}$",
+    "value": "w2"
+   },
+   {
+    "text": "${{w3|frac}}$",
+    "value": "w3"
+   },
+   {
+    "text": "${{ans|frac}}$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "The child needs more than three draws only if the first three balls are all not black.",
+   "Probability $=1-\\dfrac{ {{nb}} }{ {{N}} }\\times\\dfrac{ {{nb - 1}} }{ {{N - 1}} }\\times\\dfrac{ {{nb - 2}} }{ {{N - 2}} }={{ans|frac}}$"
+  ]
+ }
+}

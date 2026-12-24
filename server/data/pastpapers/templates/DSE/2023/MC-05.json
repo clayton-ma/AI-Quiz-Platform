@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "dq": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "q": {
+    "expr": "p + dq"
+   },
+   "Kc": {
+    "expr": "c*dq"
+   },
+   "d": {
+    "expr": "p - (q - 1)*c"
+   },
+   "wr": {
+    "expr": "p + (q - 1)*c"
+   }
+  },
+  "original": {
+   "p": 2,
+   "dq": 4,
+   "c": 3
+  },
+  "constraints": [
+   "d != -c",
+   "d != c",
+   "q <= 9"
+  ],
+  "stem": "If $c$ and $d$ are constants such that $(x+{{p}})(x+c)+{{Kc}}\\equiv x(x+d)+{{q}}c(x+1)$, then $d=$",
+  "choices": [
+   {
+    "text": "${{d}}$",
+    "value": "d"
+   },
+   {
+    "text": "${{-c}}$",
+    "value": "-c"
+   },
+   {
+    "text": "${{c}}$",
+    "value": "c"
+   },
+   {
+    "text": "${{wr}}$",
+    "value": "wr"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "L.H.S. $=x^2+({{p}}+c)x+{{p}}c+{{Kc}}$; R.H.S. $=x^2+(d+{{q}}c)x+{{q}}c$.",
+   "Constants: ${{p}}c+{{Kc}}={{q}}c\\Rightarrow c={{c}}$.",
+   "Coefficients of $x$: ${{p}}+{{c}}=d+{{q*c}}\\Rightarrow d={{d}}$."
+  ]
+ }
+}

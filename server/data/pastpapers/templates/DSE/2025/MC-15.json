@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     "R+1",
+     "3*R-1"
+    ]
+   },
+   "f": {
+    "choice": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "P": {
+    "expr": "k + 2*R"
+   },
+   "A1": {
+    "expr": "R*k/2"
+   },
+   "AI": {
+    "expr": "f == 1 ? 2*A1 : A1"
+   },
+   "Tp": {
+    "expr": "2*R*pi + 2*R*pi*sin(k/(2*R))"
+   },
+   "T": {
+    "expr": "f == 2 ? floor(Tp) : ceil(Tp)"
+   },
+   "Ad": {
+    "expr": "k/R*180/pi"
+   },
+   "Th": {
+    "expr": "f == 3 ? ceil(Ad/20)*20 : floor(Ad/20)*20"
+   }
+  },
+  "original": {
+   "R": 3,
+   "k": 6,
+   "f": 0
+  },
+  "constraints": [
+   "Ad < 170",
+   "Ad > 50",
+   "Th > 0",
+   "Th < 180"
+  ],
+  "stem": "The perimeter of the sector $OMN$ is ${{P}}\\pi$ cm, where $O$ is the centre of the sector $OMN$. If the radius of the sector $OMN$ is ${{R}}\\pi$ cm, which of the following are true?\n\nI. The area of the sector $OMN$ is ${{AI|num}}\\pi^2$ cm².\nII. The perimeter of $\\triangle OMN$ is less than ${{T}}$ cm.\nIII. The angle of the sector $OMN$ is greater than ${{Th}}^\\circ$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "f == 0 ? 3 : (f == 1 ? 2 : (f == 2 ? 1 : 0))",
+  "order": "fixed",
+  "steps": [
+   "Arc length $MN={{P}}\\pi-2({{R}}\\pi)={{k}}\\pi$ cm.",
+   "Area of the sector $=\\dfrac12 \\times {{R}}\\pi\\times {{k}}\\pi={{A1|num}}\\pi^2$ cm². I is {{f == 1 ? \"false\" : \"true\"}}.",
+   "Angle of the sector $=\\dfrac{ {{k}}\\pi}{ {{R}}\\pi}$ rad $={{k/R|frac}}\\times\\dfrac{180^\\circ}{\\pi}\\approx {{Ad|dp(1)}}^\\circ$. III is {{f == 3 ? \"false\" : \"true\"}}.",
+   "$MN=2({{R}}\\pi)\\sin\\dfrac{ {{Ad|dp(1)}}^\\circ}{2}$, so the perimeter of $\\triangle OMN\\approx {{Tp|dp(2)}}$ cm. II is {{f == 2 ? \"false\" : \"true\"}}."
+  ]
+ }
+}

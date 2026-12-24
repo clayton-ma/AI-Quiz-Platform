@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 5,
+   "c": 4
+  },
+  "constraints": [
+   "b - a*c != 0"
+  ],
+  "stem": "If $h={{a}}-\\dfrac{ {{b}} }{k+{{c}} }$, then $k=$",
+  "choices": [
+   "$\\dfrac{ {{c}}h{{b - a*c|signed}} }{ {{a}}-h}$",
+   "$\\dfrac{ {{c}}h-{{b + a*c}} }{ {{a}}-h}$",
+   "$\\dfrac{ {{c}}h{{b - a*c|signed}} }{ {{a}}+h}$",
+   "$\\dfrac{ {{c}}h-{{b + a*c}} }{ {{a}}+h}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "$\\dfrac{ {{b}} }{k+{{c}} }={{a}}-h\\Rightarrow k+{{c}}=\\dfrac{ {{b}} }{ {{a}}-h}$",
+   "$k=\\dfrac{ {{b}}-{{c}}({{a}}-h)}{ {{a}}-h}=\\dfrac{ {{c}}h{{b - a*c|signed}} }{ {{a}}-h}$"
+  ]
+ }
+}

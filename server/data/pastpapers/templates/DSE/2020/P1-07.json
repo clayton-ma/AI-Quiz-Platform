@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "b": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "c": {
+    "expr": "b^2"
+   },
+   "k": {
+    "expr": "m^2"
+   },
+   "x1": {
+    "expr": "(-m - b)/a"
+   },
+   "x2": {
+    "expr": "(m - b)/a"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "m": 13
+  },
+  "constraints": [
+   "b != 0",
+   "m != abs(b)"
+  ],
+  "stem": "Let $\\mathrm{p}(x)={{a^2|coef}}x^2{{2*a*b|sc}}x+c$, where $c$ is a constant. The equation $\\mathrm{p}(x)=0$ has equal roots. Find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "$c$,",
+    "answer": "$c={{c}}$",
+    "steps": [
+     "Equal roots $\\Rightarrow \\Delta=0$: $({{2*a*b}})^2-4({{a^2}})c=0$",
+     "${{4*a^2*b^2}}={{4*a^2}}c\\Rightarrow c={{c}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "the $x$-intercept(s) of the graph of $y=\\mathrm{p}(x)-{{k}}$.",
+    "answer": "${{x1|frac}}$ and ${{x2|frac}}$",
+    "steps": [
+     "$\\mathrm{p}(x)={{a^2|coef}}x^2{{2*a*b|sc}}x+{{c}}=({{a|coef}}x{{b|signed}})^2$",
+     "$({{a|coef}}x{{b|signed}})^2-{{k}}=0\\Rightarrow {{a|coef}}x{{b|signed}}=\\pm {{m}}$",
+     "$x={{x1|frac}}$ or $x={{x2|frac}}$, so the $x$-intercepts are ${{x1|frac}}$ and ${{x2|frac}}$."
+    ]
+   }
+  ]
+ }
+}

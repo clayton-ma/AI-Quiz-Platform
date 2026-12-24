@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "p": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "N": {
+    "expr": "b + g + p"
+   },
+   "sg": {
+    "expr": "combinations(g, 4)"
+   },
+   "sp": {
+    "expr": "combinations(p, 4)"
+   },
+   "T": {
+    "expr": "combinations(N, 4)"
+   },
+   "P1": {
+    "expr": "(sg + sp)/T"
+   }
+  },
+  "original": {
+   "b": 3,
+   "g": 7,
+   "p": 9
+  },
+  "constraints": [
+   "g != p"
+  ],
+  "stem": "In a box, there are ${{b}}$ blue {{b == 1 ? \"plate\" : \"plates\"}}, ${{g}}$ green plates and ${{p}}$ purple plates. If $4$ plates are randomly selected from the box at the same time, find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "the probability that $4$ plates of the same colour are selected;",
+    "answer": "${{P1|frac}}$",
+    "steps": [
+     "There are fewer than $4$ blue plates, so the $4$ plates are all green or all purple.",
+     "Probability $=\\dfrac{C^{ {{g}} }_4+C^{ {{p}} }_4}{C^{ {{N}} }_4}=\\dfrac{ {{sg}}+{{sp}} }{ {{T}} }={{P1|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "the probability that at least $2$ plates of different colours are selected.",
+    "answer": "${{1 - P1|frac}}$",
+    "steps": [
+     "\"At least 2 plates of different colours\" is the complement of \"all 4 plates of the same colour\".",
+     "Probability $=1-{{P1|frac}}={{1 - P1|frac}}$"
+    ]
+   }
+  ]
+ }
+}

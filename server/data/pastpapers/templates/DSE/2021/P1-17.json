@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "m1": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "m2": {
+    "int": [
+     9,
+     15
+    ]
+   },
+   "e": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "Lm": {
+    "choice": [
+     999,
+     500,
+     888,
+     2021
+    ]
+   },
+   "v1": {
+    "expr": "a + (m1 - 1)*d"
+   },
+   "v2": {
+    "expr": "a + (m2 - 1)*d"
+   },
+   "rt": {
+    "expr": "(-(2*a - d) + sqrt((2*a - d)^2 + 8*d*e*Lm))/(2*d)"
+   },
+   "km": {
+    "expr": "ceil(rt) - 1"
+   }
+  },
+  "original": {
+   "a": 6,
+   "d": 5,
+   "m1": 5,
+   "m2": 12,
+   "e": 3,
+   "Lm": 999
+  },
+  "constraints": [
+   "abs(rt - round(rt)) > 1e-6"
+  ],
+  "stem": "Let $\\mathrm{A}(n)$ be the $n$th term of an arithmetic sequence. It is given that $\\mathrm{A}({{m1}})={{v1}}$ and $\\mathrm{A}({{m2}})={{v2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\mathrm{A}(1)$.",
+    "answer": "${{a}}$",
+    "steps": [
+     "$a+{{m1 - 1}}d={{v1}}$ and $a+{{m2 - 1}}d={{v2}}$, so ${{m2 - m1}}d={{v2 - v1}}\\Rightarrow d={{d}}$ and $\\mathrm{A}(1)=a={{a}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Suppose that $\\log_2\\mathrm{G}(n)=\\mathrm{A}(n)$ for any positive integer $n$. Find the greatest value of $k$ such that $\\log_{ {{2^e}} }(\\mathrm{G}(1)\\mathrm{G}(2)\\mathrm{G}(3)\\cdots\\mathrm{G}(k))<{{Lm}}$.",
+    "answer": "${{km}}$",
+    "steps": [
+     "$\\log_{ {{2^e}} }(\\mathrm{G}(1)\\cdots\\mathrm{G}(k))=\\dfrac{\\log_2\\mathrm{G}(1)+\\cdots+\\log_2\\mathrm{G}(k)}{\\log_2 {{2^e}} }=\\dfrac{\\mathrm{A}(1)+\\cdots+\\mathrm{A}(k)}{ {{e}} }$",
+     "$=\\dfrac{1}{ {{e}} }\\cdot\\dfrac{k[2({{a}})+(k-1)({{d}})]}{2}=\\dfrac{k({{d}}k{{2*a - d|signed}})}{ {{2*e}} }<{{Lm}}$",
+     "${{d}}k^2{{2*a - d|sc}}k-{{2*e*Lm}}<0\\Rightarrow k<{{rt|dp(4)}}$. The greatest value of $k$ is ${{km}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "a": {
+    "expr": "[3, 5, 8, 7, 4, 12][i]"
+   },
+   "bb": {
+    "expr": "[4, 12, 15, 24, 3, 5][i]"
+   },
+   "c": {
+    "expr": "[5, 13, 17, 25, 5, 13][i]"
+   },
+   "s": {
+    "expr": "a*u"
+   },
+   "WZ": {
+    "expr": "a*s"
+   },
+   "XZ": {
+    "expr": "bb*s"
+   },
+   "WX": {
+    "expr": "c*s"
+   },
+   "XY": {
+    "expr": "bb*c*s/a"
+   },
+   "YZ": {
+    "expr": "bb^2*s/a"
+   }
+  },
+  "original": {
+   "i": 2,
+   "u": 1
+  },
+  "constraints": [
+   "i <= 2 or i == 5 or u == 1",
+   "XY - WZ != YZ"
+  ],
+  "stem": "The figure shows the triangle $WXY$. Let $Z$ be a point lying on $WY$ such that $WY:XY=XY:YZ$. If $WX={{WX}}$ cm, $WZ={{WZ}}$ cm and $XZ={{XZ}}$ cm, then $XY=$",
+  "figure": {
+   "width": 300,
+   "points": {
+    "W": [
+     0,
+     0
+    ],
+    "Z": [
+     "WZ",
+     0
+    ],
+    "X": [
+     "WZ",
+     "XZ"
+    ],
+    "Y": [
+     "WZ + YZ",
+     0
+    ]
+   },
+   "labels": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "W",
+      "X",
+      "Y"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "Z"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{XY - WZ}}$ cm",
+    "value": "XY - WZ"
+   },
+   {
+    "text": "${{YZ}}$ cm",
+    "value": "YZ"
+   },
+   {
+    "text": "${{XY}}$ cm",
+    "value": "XY"
+   },
+   {
+    "text": "${{c^2*s/a}}$ cm",
+    "value": "c^2*s/a"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac{WY}{XY}=\\dfrac{XY}{YZ}$ and $\\angle Y$ is common, so $\\triangle WYX\\sim\\triangle XYZ$ (ratio of 2 sides, inc. ∠).",
+   "Hence $\\dfrac{XY}{YZ}=\\dfrac{WX}{XZ}=\\dfrac{ {{WX}} }{ {{XZ}} }=\\dfrac{ {{c}} }{ {{bb}} }$ and $\\dfrac{WY}{XY}=\\dfrac{ {{c}} }{ {{bb}} }$.",
+   "So $YZ=\\dfrac{ {{bb}} }{ {{c}} }XY$ and $WY=\\dfrac{ {{c}} }{ {{bb}} }XY$. Since $WY=WZ+YZ$: $\\dfrac{ {{c}} }{ {{bb}} }XY-\\dfrac{ {{bb}} }{ {{c}} }XY={{WZ}}$.",
+   "$\\dfrac{ {{c^2-bb^2}} }{ {{bb*c}} }XY={{WZ}}$, so $XY={{XY}}$ cm."
+  ]
+ }
+}

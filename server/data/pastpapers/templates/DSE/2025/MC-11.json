@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "Aa": {
+    "expr": "p - 2*q + 4*s"
+   },
+   "Bb": {
+    "expr": "q - 2*s + 4*p"
+   },
+   "Gg": {
+    "expr": "s - 2*p + 4*q"
+   },
+   "g": {
+    "expr": "gcd(Aa, Bb)"
+   },
+   "x": {
+    "expr": "Aa/g"
+   },
+   "y": {
+    "expr": "Bb/g"
+   },
+   "og": {
+    "expr": "p == 4 and q == 9 and s == 5"
+   },
+   "g2": {
+    "expr": "gcd(Aa, Gg)"
+   },
+   "u": {
+    "expr": "og ? 128 : Aa/g2"
+   },
+   "w": {
+    "expr": "og ? 149 : Gg/g2"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 9,
+   "s": 5
+  },
+  "constraints": [
+   "Aa > 0",
+   "Bb > 0",
+   "Gg > 0",
+   "x != y",
+   "gcd(gcd(p, q), s) == 1",
+   "u*y != w*x",
+   "u*x != w*y",
+   "u != w",
+   "x <= 20",
+   "y <= 20"
+  ],
+  "stem": "If $\\alpha$, $\\beta$ and $\\gamma$ are non-zero constants such that $(\\alpha+2\\beta):(\\beta+2\\gamma):(\\gamma+2\\alpha)={{p}}:{{q}}:{{s}}$, then $\\alpha:\\beta=$",
+  "choices": [
+   "${{x}}:{{y}}$",
+   "${{y}}:{{x}}$",
+   "${{u}}:{{w}}$",
+   "${{w}}:{{u}}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "Let $\\alpha+2\\beta={{p}}k$, $\\beta+2\\gamma={{q}}k$ and $\\gamma+2\\alpha={{s}}k$.",
+   "From the first two, $\\alpha={{p}}k-2\\beta$ and $\\gamma=\\dfrac{ {{q}}k-\\beta}{2}$. Substituting into the third: $\\dfrac{ {{q}}k-\\beta}{2}+2({{p}}k-2\\beta)={{s}}k$, so $9\\beta=({{q}}+{{4*p}}-{{2*s}})k$ and $\\beta=\\dfrac{ {{Bb}}k}{9}$.",
+   "Then $\\alpha={{p}}k-\\dfrac{ {{2*Bb}}k}{9}=\\dfrac{ {{Aa}}k}{9}$.",
+   "$\\alpha:\\beta={{Aa}}:{{Bb}}={{x}}:{{y}}$"
+  ]
+ }
+}

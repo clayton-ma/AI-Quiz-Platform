@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "c": 4,
+   "k": 3,
+   "m": 5
+  },
+  "constraints": [
+   "gcd(gcd(c, m), k) == 1"
+  ],
+  "stem": "Make $a$ the subject of the formula $\\dfrac{ {{c}}-{{k}}a}{b}={{m}}$.",
+  "answer": "$a=\\dfrac{ {{c}}-{{m}}b}{ {{k}} }$",
+  "steps": [
+   "${{c}}-{{k}}a={{m}}b$",
+   "${{k}}a={{c}}-{{m}}b$",
+   "$a=\\dfrac{ {{c}}-{{m}}b}{ {{k}} }$"
+  ]
+ }
+}

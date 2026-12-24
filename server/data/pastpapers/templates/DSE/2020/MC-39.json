@@ -1,0 +1,185 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     95,
+     125
+    ]
+   },
+   "be": {
+    "int": [
+     25,
+     45
+    ]
+   },
+   "ans": {
+    "expr": "2*al + be - 180"
+   },
+   "ECB": {
+    "expr": "180 - al - be"
+   },
+   "dg": {
+    "expr": "pi/180"
+   },
+   "R1": {
+    "expr": "5"
+   },
+   "tq": {
+    "expr": "(2*ECB + be)*dg"
+   },
+   "Ax": {
+    "expr": "2*R1*sin(tq)*cos(tq)"
+   },
+   "Ay": {
+    "expr": "2*R1*sin(tq)*sin(tq)"
+   },
+   "Bx": {
+    "expr": "2*R1*sin(be*dg)*cos(be*dg)"
+   },
+   "By": {
+    "expr": "2*R1*sin(be*dg)*sin(be*dg)"
+   },
+   "ex": {
+    "expr": "cos((180 - al)*dg)"
+   },
+   "ey": {
+    "expr": "sin((180 - al)*dg)"
+   },
+   "sE": {
+    "expr": "(Ax*(By - Ay) - Ay*(Bx - Ax))/(ex*(By - Ay) - ey*(Bx - Ax))"
+   },
+   "R2": {
+    "expr": "sE/(2*sin((180 - al)*dg))"
+   },
+   "sD": {
+    "expr": "2*R2*sin(tq)"
+   }
+  },
+  "original": {
+   "al": 100,
+   "be": 35
+  },
+  "constraints": [
+   "ans >= 20",
+   "ECB >= 15",
+   "ans != 180 - al",
+   "ans + 10 != 180 - al",
+   "ans + 15 != 180 - al"
+  ],
+  "stem": "In the figure, $ABC$ and $CDE$ are circles such that $ADC$ is a straight line. $PQ$ is the common tangent to the two circles at $C$. $AB$ is the tangent to the circle $CDE$ at $E$. If $\\angle ADE={{al}}^\\circ$ and $\\angle BCQ={{be}}^\\circ$, then $\\angle ABC=$",
+  "figure": {
+   "width": 250,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "O1": [
+     0,
+     "R1"
+    ],
+    "O2": [
+     0,
+     "R2"
+    ],
+    "P": [
+     "-1.1*R1",
+     0
+    ],
+    "Q": [
+     "1.1*R1",
+     0
+    ],
+    "A": [
+     "Ax",
+     "Ay"
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "E": [
+     "sE*ex",
+     "sE*ey"
+    ],
+    "D": [
+     "sD*cos(tq)",
+     "sD*sin(tq)"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O1",
+     "r": "R1"
+    },
+    {
+     "type": "circle",
+     "center": "O2",
+     "r": "R2"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "P",
+    "Q"
+   ]
+  },
+  "choices": [
+   "${{ans}}^\\circ$",
+   "${{ans + 10}}^\\circ$",
+   "${{ans + 15}}^\\circ$",
+   "${{180 - al}}^\\circ$"
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle BAC=\\angle BCQ={{be}}^\\circ$ ($\\angle$ in alt. segment, circle $ABC$).",
+   "$\\angle CDE=180^\\circ-{{al}}^\\circ={{180 - al}}^\\circ$ (adj. $\\angle$s on st. line), so $\\angle ECQ=\\angle CDE={{180 - al}}^\\circ$ ($\\angle$ in alt. segment, circle $CDE$).",
+   "$\\angle ECB={{180 - al}}^\\circ-{{be}}^\\circ={{ECB}}^\\circ$. In $\\triangle ADE$: $\\angle AED=180^\\circ-{{be}}^\\circ-{{al}}^\\circ={{ECB}}^\\circ$, so $\\angle DCE=\\angle AED={{ECB}}^\\circ$ ($\\angle$ in alt. segment).",
+   "In $\\triangle ABC$: $\\angle ABC=180^\\circ-{{be}}^\\circ-{{ECB}}^\\circ-{{ECB}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

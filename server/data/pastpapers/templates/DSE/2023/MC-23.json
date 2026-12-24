@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a trapezium with $AD\\parallel BC$. Let $E$ be the mid-point of $AD$. It is given that $\\angle ABE=\\angle BCE=90^\\circ$. Find $\\dfrac{CE}{DE}$.",
+  "figure": {
+   "points": {
+    "A": [
+     5,
+     0
+    ],
+    "D": [
+     -5,
+     0
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "B": [
+     1.6449,
+     -2.3492
+    ],
+    "C": [
+     0,
+     -2.3492
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "α"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "$\\dfrac12$",
+   "$1$",
+   "$\\tan\\alpha$",
+   "$\\sin\\alpha\\cos\\alpha$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $AE=DE=m$. In right-angled $\\triangle ABE$: $BE=AE\\sin\\alpha=m\\sin\\alpha$, and $\\angle AEB=90^\\circ-\\alpha$.",
+   "$AD\\parallel BC$, so $\\angle EBC=\\angle AEB=90^\\circ-\\alpha$ (alt. $\\angle$s).",
+   "In right-angled $\\triangle BCE$: $CE=BE\\sin\\angle EBC=m\\sin\\alpha\\cos\\alpha$. Hence $\\dfrac{CE}{DE}=\\sin\\alpha\\cos\\alpha$."
+  ]
+ }
+}

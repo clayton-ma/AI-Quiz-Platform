@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "It is given that $\\mathrm{T}(n)$ is the $n$th term of an arithmetic sequence. Let $x_1$, $y_1$ and $z_1$ be the median, the range and the variance of the group of numbers $\\{\\mathrm{T}(1),\\ \\mathrm{T}(2),\\ \\mathrm{T}(3),\\ \\ldots,\\ \\mathrm{T}(49)\\}$ respectively while $x_2$, $y_2$ and $z_2$ be the median, the range and the variance of the group of numbers $\\{\\mathrm{T}(51),\\ \\mathrm{T}(52),\\ \\mathrm{T}(53),\\ \\ldots,\\ \\mathrm{T}(99)\\}$ respectively. Which of the following must be true?\nI. $x_1<x_2$\nII. $y_1=y_2$\nIII. $z_1{{ti == 1 ? \">\" : \"=\"}}z_2$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "ti == 1 ? 1 : 3",
+  "order": "fixed",
+  "steps": [
+   "The second group is the first group with $50d$ added to every number ($d$ is the common difference).",
+   "I: $x_2=x_1+50d$; if $d\\le 0$ then $x_1\\ge x_2$. Not necessarily true.",
+   "II and III: adding a constant does not change the range or the variance, so $y_1=y_2$ and $z_1=z_2$. II is true; III is {{ti == 1 ? \"false\" : \"true\"}}."
+  ]
+ }
+}

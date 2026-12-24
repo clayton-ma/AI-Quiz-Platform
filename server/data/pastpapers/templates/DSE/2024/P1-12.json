@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "w": {
+    "int": [
+     4,
+     16
+    ]
+   },
+   "xP": {
+    "expr": "u*w/(w + v)"
+   },
+   "Qx": {
+    "expr": "w*(u + v)/(w + v)"
+   }
+  },
+  "original": {
+   "u": 6,
+   "v": 5,
+   "w": 10
+  },
+  "constraints": [
+   "w >= u + 2",
+   "gcd(u, v) == 1",
+   "abs(6*xP - round(6*xP)) < 1e-9"
+  ],
+  "stem": "Denote the origin by $O$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "$A$ and $B$ are points lying on the positive $x$-axis such that the $x$-coordinate of $A$ is greater than the $x$-coordinate of $B$. A vertical line which passes through $B$ cuts the straight line $y=mx$ at the point $C$ such that $AB=BC$, where $m$ is a positive constant. Let $D$ be a point such that $ABCD$ is a square. Express the slope of $OD$ in terms of $m$.",
+    "answer": "$\\dfrac{m}{1+m}$",
+    "steps": [
+     "Let $B=(t,\\ 0)$. Then $C=(t,\\ mt)$, $AB=BC=mt$, so $A=(t+mt,\\ 0)$ and $D=(t+mt,\\ mt)$.",
+     "Slope of $OD=\\dfrac{mt}{t+mt}=\\dfrac{m}{1+m}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The coordinates of the points $M$ and $N$ are $({{u}},\\ {{v}})$ and $({{w}},\\ 0)$ respectively. Let $P$ and $Q$ be points lying on $OM$ and $MN$ respectively while $R$ and $S$ be points lying on the $x$-axis. If the quadrilateral $PQRS$ is a square, find the $x$-coordinate of $P$.",
+    "answer": "${{xP|frac}}$",
+    "steps": [
+     "Slope of $OM={{texfrac(v, u)}}$. By (a) with $m={{texfrac(v, u)}}$, $Q$ lies on the line $OQ$ with slope $\\dfrac{m}{1+m}={{texfrac(v, u + v)}}$.",
+     "Equation of $MN$: $y=-{{texfrac(v, w - u)}}(x-{{w}})$. Solving with $y={{texfrac(v, u + v)}}x$: $x$-coordinate of $Q={{Qx|frac}}$.",
+     "$x$-coordinate of $P=\\dfrac{ {{Qx|frac}} }{1+m}={{Qx|frac}}\\times{{texfrac(u, u + v)}}={{xP|frac}}$"
+    ]
+   }
+  ]
+ }
+}

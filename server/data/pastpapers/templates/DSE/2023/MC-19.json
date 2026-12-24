@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is given that $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Which of the following must be true?\n\nI. $AE=BE$\nII. $\\dfrac{AE}{AC}=\\dfrac{BE}{BD}$\nIII. $AE^2+BE^2=CD^2$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The diagonals of a rhombus bisect each other at right angles, but they need not be equal. So $AE=BE$ need not hold. I is not necessarily true.",
+   "$E$ is the mid-point of both diagonals, so $\\dfrac{AE}{AC}=\\dfrac{BE}{BD}=\\dfrac12$. II is true.",
+   "$\\angle AEB=90^\\circ$, so $AE^2+BE^2=AB^2=CD^2$ (all sides of a rhombus are equal). III is true."
+  ]
+ }
+}

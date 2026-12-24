@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     35,
+     60
+    ]
+   },
+   "h": {
+    "expr": "4"
+   }
+  },
+  "original": {
+   "th": 48
+  },
+  "stem": "The figure shows the quadrilateral $ABCD$. If $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^\\circ$, which of the following must be true?",
+  "figure": {
+   "width": 300,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     "h"
+    ],
+    "D": [
+     "-h/tand(th)",
+     0
+    ],
+    "B": [
+     "h*tand(th)",
+     "h"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$\\tan\\angle ACB=\\dfrac{AB}{AD}$",
+   "$\\tan\\angle ACB=\\dfrac{AB}{CD}$",
+   "$\\tan\\angle ADC=\\dfrac{BC}{AD}$",
+   "$\\tan\\angle ADC=\\dfrac{BC}{CD}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABC$, $\\angle ACB=90^\\circ-\\angle ABC=\\angle ADC$.",
+   "$\\triangle BAC$ (right-angled at $A$) and $\\triangle ACD$ (right-angled at $C$) have $\\angle BCA=\\angle ADC$, so $\\triangle BAC\\sim\\triangle ACD$ (AAA), with $B\\leftrightarrow A$, $A\\leftrightarrow C$, $C\\leftrightarrow D$.",
+   "Hence $\\dfrac{BC}{AD}=\\dfrac{AC}{CD}=\\tan\\angle ADC$. (The other options mix sides from the two triangles that do not correspond.)"
+  ]
+ }
+}

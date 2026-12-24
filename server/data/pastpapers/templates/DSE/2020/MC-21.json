@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "expr": "k*[8, 15, 3, 4, 5, 12, 7, 24][ti]"
+   },
+   "q": {
+    "expr": "k*[15, 8, 4, 3, 12, 5, 24, 7][ti]"
+   },
+   "h": {
+    "expr": "k*[17, 17, 5, 5, 13, 13, 25, 25][ti]"
+   },
+   "ht": {
+    "expr": "p*q/h"
+   },
+   "ex": {
+    "expr": "p^2/h"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "k": 1
+  },
+  "constraints": [
+   "h <= 30",
+   "h >= 10"
+  ],
+  "stem": "In the figure, $ABCD$ is a rectangle. Let $E$ be a point lying on $AD$ such that $BE={{p}}\\text{ cm}$ and $CE={{q}}\\text{ cm}$. If $BC={{h}}\\text{ cm}$, find the area of the rectangle $ABCD$.",
+  "figure": {
+   "width": 260,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     "h",
+     0
+    ],
+    "A": [
+     0,
+     "ht"
+    ],
+    "D": [
+     "h",
+     "ht"
+    ],
+    "E": [
+     "ex",
+     "ht"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "${{p*q/2}}\\text{ cm}^2$",
+   "${{p*h/2}}\\text{ cm}^2$",
+   "${{p*q}}\\text{ cm}^2$",
+   "${{p*h}}\\text{ cm}^2$"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$BE^2+CE^2={{p^2}}+{{q^2}}={{h^2}}=BC^2$, so $\\angle BEC=90^\\circ$ (converse of Pyth. theorem).",
+   "Area of $\\triangle BEC=\\dfrac12({{p}})({{q}})={{p*q/2}}\\text{ cm}^2$, which is half of the rectangle (same base $BC$, same height).",
+   "Area of $ABCD=2({{p*q/2}})={{p*q}}\\text{ cm}^2$"
+  ]
+ }
+}

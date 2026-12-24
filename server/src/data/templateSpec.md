@@ -1,0 +1,144 @@
+# Past-paper question template format (version 1)
+
+A template is a JSON object that re-types one past-paper question so its numbers
+(and its figure) can be regenerated. The client engine
+(`client/webapp/src/features/pastpaper/engine`) samples the variables, checks the
+constraints, then fills every `{{ ... }}` placeholder.
+
+```json
+{
+  "version": 1,
+  "vars": {
+    "a": { "int": [2, 9] },
+    "b": { "int": [-9, 9], "not": [0, 1, -1] },
+    "c": { "int": [1, "a-1"] },
+    "p": { "choice": [2, 3, 5, 7] },
+    "r": { "real": [1, 5], "step": 0.5 },
+    "t": { "int": [20, 70], "step": 5 },
+    "L": { "list": [1, 9], "length": 6, "sorted": true },
+    "k": { "expr": "a * b" }
+  },
+  "original": { "a": 3, "b": 6, "c": 2, "p": 5, "r": 2.5, "t": 40, "L": [1, 2, 4, 4, 7, 9] },
+  "constraints": ["a != c", "isInteger(ans)", "ans > 0"],
+  "stem": "Text with $\\LaTeX$ and {{expr}} placeholders.",
+  "table": { "header": ["$x$", "1", "2"], "rows": [["$y$", "{{a}}", "{{b}}"]] },
+  "figure": { "...": "see Figures" },
+  "choices": ["${{ans}}$", "${{ans * 2}}$", "${{-ans}}$", "${{ans + 1}}$"],
+  "correct": 2,
+  "order": "sort",
+  "parts": [
+    { "label": "a", "text": "Factorize ${{poly('p', a, -b)}}$.", "marks": 1,
+      "answer": "$...$", "steps": ["...", "..."] }
+  ],
+  "answer": "final answer (for a question without parts)",
+  "steps": ["worked solution step 1", "step 2"]
+}
+```
+
+## Variables (`vars`)
+Evaluated in the order written. Bounds may be expressions using earlier variables.
+
+| kind | meaning |
+|---|---|
+| `{"int": [min, max], "step": s, "not": [..]}` | random integer (multiple of `step` from `min`), excluding `not` |
+| `{"real": [min, max], "step": s}` | random multiple of `step` (default 0.1) |
+| `{"choice": [v1, v2, ...]}` | one of the listed values (numbers or strings) |
+| `{"list": [min, max], "length": n, "sorted": bool, "distinct": bool}` | list of random integers (statistics data) |
+| `{"expr": "..."}` | derived value, recomputed from the others (not random) |
+
+`original` gives the value of every **random** variable as printed on the real paper
+(derived `expr` variables are computed). Rendering with `original` must reproduce the
+real question, and for MC the choice at index `correct` must be the official answer.
+
+`constraints` are boolean expressions; values are resampled (up to 500 times) until all
+hold. Use them to keep answers "nice" (`isInteger(x)`), positive, distinct, or to keep a
+figure sensible (an acute angle, a triangle that exists, ...).
+
+## Expressions
+Expressions use [math.js](https://mathjs.org/docs/expressions/syntax.html) syntax:
+`+ - * / ^ mod`, `==, !=, <, and, or, not`, `cond ? x : y`, `sqrt abs round floor ceil
+gcd lcm min max sum mean median mode std(L, "uncorrected") variance log10 log(x, b)
+combinations(n,k) permutations(n,k) factorial isInteger`, plus helpers:
+
+* degree trig: `sind cosd tand asind acosd atand`
+* `round(x, n)` rounds to n decimal places; `sigfig(x, n)` to n significant figures
+* `quantile(L, p)` (inclusive), `count(L, v)`, `range(L) = max - min`
+
+## Placeholders `{{ expr }}` and `{{ expr | filter }}`
+Placeholders appear in `stem`, table cells, `choices`, part `text` / `answer` / `steps`,
+and figure labels. Put them **inside** `$...$` when they are maths. Default formatting:
+integers as integers, other numbers to at most 4 decimal places (trailing zeros dropped).
+
+| filter | example (value) | output |
+|---|---|---|
+| `frac` | `{{ 6/4 \| frac }}` | `\frac{3}{2}` (exact fraction, negative sign in front) |
+| `dp(n)` | `{{ x \| dp(2) }}` | `3.10` (fixed n decimal places) |
+| `sf(n)` | `{{ x \| sf(3) }}` | 3 significant figures |
+| `coef` | `{{ a \| coef }}x` | leading coefficient: `1`->``, `-1`->`-`, `3`->`3` |
+| `sc` | `x^2 {{ b \| sc }}x` | signed coefficient: `1`->`+`, `-1`->`-`, `3`->`+3`, `-3`->`-3` |
+| `signed` | `x {{ c \| signed }}` | signed constant: `+3`, `-3` (and `+0`; avoid 0 with constraints) |
+| `abs` | `{{ b \| abs }}` | absolute value |
+| `surd` | `{{ 12 \| surd }}` | `2\sqrt{3}` (simplified square root of the value) |
+| `sep` | `\${{ P \| sep }}` | `46\,422` — thousands separated by a thin space (money: write `$\$46\,422$`) |
+| `join` | `{{ L \| join }}` | list as `1, 2, 4, 4, 7, 9` |
+| `upper` / `letter` | `{{ i \| letter }}` | 0->`A`, 1->`B`, ... |
+
+Helper functions that return LaTeX (use without filters):
+`poly("x", 2, -3, 1)` -> `2x^{2}-3x+1` (coefficients from highest power, zero terms
+dropped), `linexp("x", "y", 3, -2)` -> `3x-2y`, `texfrac(n, d)` -> simplified `\frac{n}{d}`.
+
+## Multiple choice
+* `choices`: options **in the order printed on the paper** (A, B, C, D).
+* `correct`: index (0 = A) of the right option, or an expression (e.g. `"s1 and s2 ? 3 : 0"`)
+  for statement-type questions ("I only / II only / ...") whose truth depends on the numbers.
+* `order`: `"shuffle"` (default), `"sort"` (numeric ascending; give each choice a value
+  by writing it as `{"text": "...", "value": "expr"}`), or `"fixed"` (keep paper order,
+  e.g. for "I only, II only, I and II only, ..." where `correct` is an expression).
+* Distractors should come from the typical mistakes the paper's options encode
+  (wrong sign, forgot to square, used radius instead of diameter, ...). The engine
+  resamples if two choices render identically.
+
+## Conventional questions (SQ / LQ)
+* `parts`: one entry per part, labelled as on the paper (`"a"`, `"b(i)"`, ...), with
+  `marks`, the expected final `answer`, and worked-solution `steps` that use the same
+  variables (so the solution matches the student's numbers).
+* A question without parts uses top-level `answer` and `steps`.
+* "Show that" parts: put the target in `text`; `answer` may be empty, `steps` must prove it.
+
+## Figures (`figure`)
+Coordinates are in maths units (y up). Any number may be an expression string.
+
+```json
+{
+  "width": 320, "view": [-1, 10, -1, 8], "equal": true,
+  "axes": { "x": "x", "y": "y", "origin": "O", "ticks": 0 },
+  "points": { "A": [0, 0], "B": ["a", 0], "C": ["b*cosd(t)", "b*sind(t)"] },
+  "labels": ["A", "B", "C"],
+  "items": [
+    { "type": "polygon", "points": ["A", "B", "C"] },
+    { "type": "segment", "from": "A", "to": "C", "dashed": true, "label": "{{b}} cm" },
+    { "type": "angle", "at": "A", "from": "B", "to": "C", "label": "{{t}}°" },
+    { "type": "angle", "at": "B", "from": "A", "to": "C", "right": true },
+    { "type": "function", "y": "a*(x-h)^2+k", "domain": [-2, 6], "label": "y = f(x)" }
+  ]
+}
+```
+
+* `view` `[xmin, xmax, ymin, ymax]` — omit to fit all points automatically.
+* `equal` (default true) keeps one unit the same length on both axes (geometry);
+  set false for graphs whose axes have different scales.
+* `axes` omit/false for a pure geometry figure; `ticks` = tick spacing (0 = none).
+* `labels`: named points to label automatically (placed away from the figure centre).
+* Item types:
+  `point {at, label, pos}` · `segment {from, to, dashed, label, arrow}` ·
+  `line {through: [P, Q], dashed}` (extended to the view edge) · `ray {from, through}` ·
+  `polyline {points}` · `polygon {points, fill}` · `circle {center, r, dashed}` ·
+  `arc {center, r, from, to}` (degrees, anticlockwise from +x) ·
+  `sector {center, r, from, to, fill, label}` · `angle {at, from, to, label, right, reflex}` ·
+  `ticks {from, to, count}` (equal-length marks) · `function {y, domain, label, dashed}` ·
+  `text {at, text}` · `bars {x: [..], heights: [..], width, labels: [..]}` (bar chart / histogram) ·
+  `shade {points, fill}` (filled region, e.g. linear-programming feasible region).
+* `pos` for labels: `n ne e se s sw w nw` (default: auto).
+* Labels are plain text with `{{ }}` placeholders (no `$...$`); use `°`, `²`, `√` characters.
+* Figures are "not drawn to scale" in the real paper; draw them from the variables so the
+  picture stays consistent with the regenerated numbers.

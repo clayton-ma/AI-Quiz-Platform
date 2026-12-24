@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     40
+    ]
+   },
+   "sv": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "B2": {
+    "expr": "2*a*t*k"
+   },
+   "yv": {
+    "expr": "a*t^2*k^2 - c"
+   },
+   "yw": {
+    "expr": "a*t^2*k^2 + c"
+   },
+   "xs": {
+    "expr": "sv == 1 ? -t : t"
+   },
+   "ys": {
+    "expr": "sv == 1 ? yw : yv"
+   }
+  },
+  "original": {
+   "a": 3,
+   "t": 1,
+   "k": 3,
+   "c": 22,
+   "sv": 0
+  },
+  "constraints": [
+   "yv != 0",
+   "abs(yv) != yw"
+  ],
+  "stem": "Let $\\mathrm{f}(x)={{a|coef}}x^2+{{B2}}mx+{{c}}m^2$, where $m$ is a real constant. Which of the following statements about the graph of $y=-\\mathrm{f}({{k}}x)$ must be true?\n\nI. The $x$-coordinate of the vertex of the graph is ${{xs|coef}}m$.\nII. The $y$-coordinate of the vertex of the graph is ${{ys|coef}}m^2$.\nIII. The equation of the axis of symmetry of the graph is $x+{{t|coef}}m=0$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "sv == 1 ? 2 : 3",
+  "order": "fixed",
+  "steps": [
+   "$y=-\\mathrm{f}({{k}}x)=-\\left({{a*k^2}}x^2+{{B2*k}}mx+{{c}}m^2\\right)=-{{a*k^2}}(x+{{t|coef}}m)^2+{{yv|coef}}m^2$",
+   "The vertex is $(-{{t|coef}}m,\\ {{yv|coef}}m^2)$ and the axis of symmetry is $x+{{t|coef}}m=0$, so III is true.",
+   "{{sv == 1 ? \"I is true and II is false.\" : \"I is false and II is true.\"}}"
+  ]
+ }
+}

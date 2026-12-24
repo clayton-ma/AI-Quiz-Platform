@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "s": {
+    "choice": [
+     1,
+     -1
+    ]
+   }
+  },
+  "original": {
+   "k": 3,
+   "s": 1
+  },
+  "stem": "Make $x$ the subject of the formula $\\dfrac{Ax{{s > 0 ? \"+\" : \"-\"}}C}{B}={{k}}x$.",
+  "answer": "$x=\\dfrac{ {{s > 0 ? \"C\" : \"-C\"}} }{ {{k}}B-A }$",
+  "steps": [
+   "$Ax{{s > 0 ? \"+\" : \"-\"}}C={{k}}Bx$",
+   "$Ax-{{k}}Bx={{s > 0 ? \"-\" : \"\"}}C$",
+   "$x=\\dfrac{ {{s > 0 ? \"C\" : \"-C\"}} }{ {{k}}B-A }$"
+  ]
+ }
+}

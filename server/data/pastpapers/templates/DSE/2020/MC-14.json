@@ -1,0 +1,162 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     8,
+     12
+    ]
+   },
+   "h": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "A0": {
+    "expr": "a*(h - s)/2 + b*(h + s)/2"
+   },
+   "Amin": {
+    "expr": "(a - 0.5)*(h - s)/2 + (b - 0.5)*(h + s - 1)/2"
+   },
+   "Amax": {
+    "expr": "(a + 0.5)*(h - s)/2 + (b + 0.5)*(h + s + 1)/2"
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 10,
+   "h": 6,
+   "s": 3
+  },
+  "constraints": [
+   "b - a >= 3",
+   "h - s >= 2"
+  ],
+  "stem": "In the figure, $PQRST$ is a pentagon, where all the measurements are correct to the nearest $\\text{cm}$. Let $A\\text{ cm}^2$ be the actual area of the pentagon. Find the range of values of $A$.",
+  "figure": {
+   "width": 230,
+   "points": {
+    "P": [
+     0,
+     "h"
+    ],
+    "Q": [
+     0,
+     0
+    ],
+    "R": [
+     "b",
+     0
+    ],
+    "S": [
+     "b",
+     "s"
+    ],
+    "T": [
+     "a",
+     "h"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "S",
+     "to": "Q",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "Q",
+     "to": "T",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "a/2",
+      "h + 0.5"
+     ],
+     "text": "{{a}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "b/2",
+      -0.6
+     ],
+     "text": "{{b}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      "h/2"
+     ],
+     "text": "{{h}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "b + 1",
+      "s/2"
+     ],
+     "text": "{{s}} cm"
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T"
+   ]
+  },
+  "choices": [
+   "${{A0 - 2|num}}\\le A<{{A0 + 2|num}}$",
+   "${{Amin|num}}\\le A<{{Amax|num}}$",
+   "${{Amin + 2|num}}\\le A<{{Amax + 2.5|num}}$",
+   "${{Amin + 3.5|num}}\\le A<{{Amax + 4|num}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Area $=\\dfrac12(PT)(PQ-RS)+\\dfrac12(QR)(PQ+RS)$ (rectangle-plus-trapezium split)",
+   "Each length lies within $0.5\\text{ cm}$ of its measured value, e.g. ${{a - 0.5}}\\le PT<{{a + 0.5}}$.",
+   "Least area $=\\dfrac12({{a - 0.5}})({{h - s}})+\\dfrac12({{b - 0.5}})({{h + s - 1}})={{Amin|num}}$",
+   "Upper bound $=\\dfrac12({{a + 0.5}})({{h - s}})+\\dfrac12({{b + 0.5}})({{h + s + 1}})={{Amax|num}}$, so ${{Amin|num}}\\le A<{{Amax|num}}$."
+  ]
+ }
+}

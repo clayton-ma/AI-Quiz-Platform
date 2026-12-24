@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "r1": {
+    "int": [
+     -5,
+     -1
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "r2": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "d": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "c": {
+    "expr": "a - b*r1"
+   },
+   "q": {
+    "expr": "p*r2 - d"
+   }
+  },
+  "original": {
+   "b": 4,
+   "r1": -1,
+   "a": 5,
+   "p": 2,
+   "r2": 5,
+   "d": 7
+  },
+  "constraints": [
+   "q > 0"
+  ],
+  "stem": "The solution of ${{a}}-{{b}}x<{{c}}$ and $\\dfrac{ {{p}}x-{{q}} }{ {{d}} }>1$ is",
+  "choices": [
+   "$x<{{r1}}$",
+   "$x>{{r1}}$",
+   "$x<{{r2}}$",
+   "$x>{{r2}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "${{a}}-{{b}}x<{{c}}\\Rightarrow -{{b}}x<{{c - a}}\\Rightarrow x>{{r1}}$",
+   "$\\dfrac{ {{p}}x-{{q}} }{ {{d}} }>1\\Rightarrow {{p}}x>{{d + q}}\\Rightarrow x>{{r2}}$",
+   "\"And\" gives the common part: $x>{{r2}}$"
+  ]
+ }
+}

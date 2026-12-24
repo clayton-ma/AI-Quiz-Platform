@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "G": {
+    "choice": [
+     40,
+     45,
+     55,
+     60,
+     65,
+     70
+    ]
+   },
+   "g": {
+    "int": [
+     20,
+     60
+    ]
+   },
+   "x": {
+    "int": [
+     5,
+     50
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "T": {
+    "expr": "(G*g + (100 - G)*x)/100"
+   },
+   "o0": {
+    "expr": "[0, 3, 10, 40][sh + 1]"
+   }
+  },
+  "original": {
+   "G": 60,
+   "g": 45,
+   "x": 15,
+   "sh": 0
+  },
+  "constraints": [
+   "abs(T - round(T)) < 1e-9",
+   "abs(x - g) >= 5",
+   "x + 40 - o0 <= 100"
+  ],
+  "stem": "In a school, ${{T}}\\%$ of the students are overweight. It is given that ${{G}}\\%$ of the students in the school are girls and ${{g}}\\%$ of the girls are overweight. If $x\\%$ of the boys in the school are overweight, then $x=$",
+  "choices": [
+   "${{x - o0}}$",
+   "${{x + 3 - o0}}$",
+   "${{x + 10 - o0}}$",
+   "${{x + 40 - o0}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Let there be $100$ students: ${{G}}$ girls and ${{100 - G}}$ boys.",
+   "${{G}}\\times {{g}}\\%+{{100 - G}}\\times x\\%={{T}}\\Rightarrow {{G*g/100}}+{{(100 - G)/100}}x={{T}}\\Rightarrow x={{x}}$"
+  ]
+ }
+}

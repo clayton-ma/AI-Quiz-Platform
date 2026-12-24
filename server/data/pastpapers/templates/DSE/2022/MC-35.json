@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "e1": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "e2": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "e3": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "e4": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "R0": {
+    "expr": "a + b*[1, 0, -1, 0][mod(e1, 4) + 1] + c*[1, 0, -1, 0][mod(e3, 4) + 1]"
+   },
+   "I0": {
+    "expr": "b*[0, 1, 0, -1][mod(e1, 4) + 1] + c*[0, 1, 0, -1][mod(e3, 4) + 1]"
+   },
+   "R1": {
+    "expr": "-[1, 0, -1, 0][mod(e2, 4) + 1] + m*[1, 0, -1, 0][mod(e4, 4) + 1]"
+   },
+   "I1": {
+    "expr": "-[0, 1, 0, -1][mod(e2, 4) + 1] + m*[0, 1, 0, -1][mod(e4, 4) + 1]"
+   },
+   "k": {
+    "expr": "(I0 - R0)/(R1 - I1)"
+   },
+   "ans": {
+    "expr": "R0 + k*R1"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 5,
+   "c": 6,
+   "m": 2,
+   "e1": 10,
+   "e2": 15,
+   "e3": 21,
+   "e4": 28
+  },
+  "constraints": [
+   "R1 != I1",
+   "abs(k - round(k)) < 1e-9",
+   "k != 0",
+   "ans != k",
+   "ans + 4 != k",
+   "ans + 12 != k",
+   "ans != 0"
+  ],
+  "stem": "Let $z={{a}}+{{b}}i^{ {{e1}} }-ki^{ {{e2}} }+{{c}}i^{ {{e3}} }+{{m}}ki^{ {{e4}} }$, where $k$ is a real number. If the real part and the imaginary part of $z$ are equal, then the real part of $z$ is",
+  "choices": [
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{ans}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans + 4}}$",
+    "value": "ans + 4"
+   },
+   {
+    "text": "${{ans + 12}}$",
+    "value": "ans + 12"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Use $i^4=1$: reduce each power of $i$ modulo 4.",
+   "Real part $={{R0}}{{R1|sc}}k$ and imaginary part $={{I0}}{{I1|sc}}k$.",
+   "${{R0}}{{R1|sc}}k={{I0}}{{I1|sc}}k\\Rightarrow k={{k}}$, so the real part $={{ans}}$."
+  ]
+ }
+}

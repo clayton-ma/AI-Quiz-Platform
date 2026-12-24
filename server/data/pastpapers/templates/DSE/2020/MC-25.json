@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     12
+    ]
+   }
+  },
+  "original": {
+   "a": 9,
+   "b": 4,
+   "c": 7,
+   "d": 8
+  },
+  "constraints": [
+   "gcd(b, c) == 1"
+  ],
+  "stem": "Let $A$ be the point of intersection of the straight lines ${{a}}x+{{b}}y-{{c}}=0$ and ${{a}}x-{{b}}y+{{c}}=0$. If $P$ is a moving point in the rectangular coordinate plane such that the distance between $P$ and $A$ is ${{d}}$, then the locus of $P$ is a",
+  "choices": [
+   "circle.",
+   "triangle.",
+   "quadrilateral.",
+   "regular hexagon."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Adding the equations: ${{2*a}}x=0\\Rightarrow x=0$, then $y={{c/b|frac}}$. So $A=\\left(0,\\ {{c/b|frac}}\\right)$ is a fixed point.",
+   "All points at a fixed distance ${{d}}$ from a fixed point form a circle (centre $A$, radius ${{d}}$)."
+  ]
+ }
+}

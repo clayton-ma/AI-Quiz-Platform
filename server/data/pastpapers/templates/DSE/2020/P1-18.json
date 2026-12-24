@@ -1,0 +1,179 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Pt": {
+    "int": [
+     15,
+     150
+    ]
+   },
+   "off": {
+    "int": [
+     -1,
+     1
+    ]
+   },
+   "p": {
+    "expr": "[3, 5, 8, 7, 20][ti]"
+   },
+   "q": {
+    "expr": "[4, 12, 15, 24, 21][ti]"
+   },
+   "h": {
+    "expr": "[5, 13, 17, 25, 29][ti]"
+   },
+   "base": {
+    "expr": "(p + q + h)*(q^2 - p^2)"
+   },
+   "j": {
+    "expr": "max(1, round(Pt*100/base))"
+   },
+   "TU": {
+    "expr": "p*q*h*j"
+   },
+   "TV": {
+    "expr": "p^2*h*j"
+   },
+   "TW": {
+    "expr": "q^2*h*j"
+   },
+   "VW": {
+    "expr": "TW - TV"
+   },
+   "UV": {
+    "expr": "p*(q^2 - p^2)*j"
+   },
+   "UW": {
+    "expr": "q*(q^2 - p^2)*j"
+   },
+   "per": {
+    "expr": "UV + UW + VW"
+   },
+   "thr": {
+    "expr": "floor(per/100) + off"
+   },
+   "sc": {
+    "expr": "10/TU"
+   },
+   "rad": {
+    "expr": "VW/2"
+   },
+   "OT": {
+    "expr": "TV + rad"
+   },
+   "Vx": {
+    "expr": "10 - 10*TV/OT"
+   },
+   "Vy": {
+    "expr": "rad*sc*TV/OT"
+   },
+   "Wx": {
+    "expr": "10 - 10*TW/OT"
+   },
+   "Wy": {
+    "expr": "rad*sc*TW/OT"
+   }
+  },
+  "original": {
+   "ti": 2,
+   "Pt": 36,
+   "off": 0
+  },
+  "constraints": [
+   "per <= 20000",
+   "thr*100 != per",
+   "thr >= 1"
+  ],
+  "stem": "In Figure 2, $U$, $V$ and $W$ are points lying on a circle. Denote the circle by $C$. $TU$ is the tangent to $C$ at $U$ such that $TVW$ is a straight line.",
+  "figure": {
+   "points": {
+    "U": [
+     0,
+     0
+    ],
+    "T": [
+     10,
+     0
+    ],
+    "O": [
+     0,
+     "rad*sc"
+    ],
+    "V": [
+     "Vx",
+     "Vy"
+    ],
+    "W": [
+     "Wx",
+     "Wy"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": "rad*sc"
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "W"
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "W"
+    }
+   ],
+   "labels": [
+    "T",
+    "U",
+    "V",
+    "W"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle UTV\\sim\\triangle WTU$.",
+    "answer": "Proved (AAA).",
+    "steps": [
+     "In $\\triangle UTV$ and $\\triangle WTU$: $\\angle UTV=\\angle WTU$ (common $\\angle$).",
+     "$\\angle TUV=\\angle TWU$ ($\\angle$ in alt. segment).",
+     "$\\angle TVU=\\angle TUW$ ($\\angle$ sum of $\\triangle$). Hence $\\triangle UTV\\sim\\triangle WTU$ (AAA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "It is given that $VW$ is a diameter of $C$. Suppose that $TU={{TU}}\\text{ cm}$ and $TV={{TV}}\\text{ cm}$.\n(i) Express the circumference of $C$ in terms of $\\pi$.\n(ii) Someone claims that the perimeter of $\\triangle UVW$ exceeds ${{thr}}\\text{ m}$. Do you agree? Explain your answer.",
+    "answer": "(i) ${{VW}}\\pi\\text{ cm}$; (ii) {{per > thr*100 ? \"Agree\" : \"Disagree\"}} (perimeter $={{per}}\\text{ cm}$)",
+    "steps": [
+     "(i) From (a), $\\dfrac{TU}{TW}=\\dfrac{TV}{TU}\\Rightarrow TW=\\dfrac{ {{TU}}^2}{ {{TV}} }={{TW}}\\text{ cm}$",
+     "$VW={{TW}}-{{TV}}={{VW}}\\text{ cm}$, so the circumference $={{VW}}\\pi\\text{ cm}$.",
+     "(ii) $\\angle VUW=90^\\circ$ ($\\angle$ in semicircle). From (a), $\\dfrac{UV}{WU}=\\dfrac{TV}{TU}=\\dfrac{ {{p}} }{ {{q}} }$.",
+     "Let $UV={{p}}x$ and $UW={{q}}x$: $({{p}}x)^2+({{q}}x)^2={{VW}}^2\\Rightarrow x={{VW/h}}$, so $UV={{UV}}\\text{ cm}$ and $UW={{UW}}\\text{ cm}$.",
+     "Perimeter $={{UV}}+{{UW}}+{{VW}}={{per}}\\text{ cm}={{per/100}}\\text{ m}$ {{per > thr*100 ? \">\" : \"<\"}} ${{thr}}\\text{ m}$. {{per > thr*100 ? \"I agree.\" : \"I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

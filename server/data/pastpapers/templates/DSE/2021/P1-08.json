@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "expr": "[3, 5, 8, 7, 20][ti]"
+   },
+   "b": {
+    "expr": "[4, 12, 15, 24, 21][ti]"
+   },
+   "c": {
+    "expr": "[5, 13, 17, 25, 29][ti]"
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "AC": {
+    "expr": "k*a"
+   },
+   "AE": {
+    "expr": "k*b"
+   },
+   "CE": {
+    "expr": "k*c"
+   },
+   "BD": {
+    "expr": "j*a"
+   },
+   "DE": {
+    "expr": "j*b"
+   },
+   "BE": {
+    "expr": "j*c"
+   },
+   "ar": {
+    "expr": "BD*DE/2"
+   },
+   "Ax": {
+    "expr": "AC^2/CE"
+   },
+   "Ay": {
+    "expr": "AC*AE/CE"
+   },
+   "Dx": {
+    "expr": "CE - DE"
+   }
+  },
+  "original": {
+   "ti": 2,
+   "k": 5,
+   "j": 3
+  },
+  "constraints": [
+   "j < k",
+   "AC <= 100",
+   "AE <= 120"
+  ],
+  "stem": "In Figure 1, $AB$ produced and $CD$ produced meet at the point $E$. It is given that $\\angle CAE=\\angle BDE$.",
+  "figure": {
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "E": [
+     "CE",
+     0
+    ],
+    "A": [
+     "Ax",
+     "Ay"
+    ],
+    "D": [
+     "Dx",
+     0
+    ],
+    "B": [
+     "Dx",
+     "BD"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ACE\\sim\\triangle DBE$.",
+    "answer": "Proved (AAA).",
+    "steps": [
+     "In $\\triangle ACE$ and $\\triangle DBE$: $\\angle CAE=\\angle BDE$ (given) and $\\angle AEC=\\angle DEB$ (common $\\angle$).",
+     "$\\angle ACE=\\angle DBE$ ($\\angle$ sum of $\\triangle$). Hence $\\triangle ACE\\sim\\triangle DBE$ (AAA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "It is given that $AC={{AC}}\\text{ cm}$, $AE={{AE}}\\text{ cm}$, $CE={{CE}}\\text{ cm}$ and $BD={{BD}}\\text{ cm}$.\n(i) Is $\\triangle ACE$ a right-angled triangle? Explain your answer.\n(ii) Find the area of $\\triangle BDE$.",
+    "answer": "(i) Yes; (ii) ${{ar}}\\text{ cm}^2$",
+    "steps": [
+     "(i) $AC^2+AE^2={{AC^2}}+{{AE^2}}={{CE^2}}=CE^2$, so $\\angle CAE=90^\\circ$ (converse of Pyth. theorem). Yes.",
+     "(ii) $\\angle BDE=\\angle CAE=90^\\circ$. From (a), $\\dfrac{DE}{AE}=\\dfrac{BD}{AC}\\Rightarrow DE=\\dfrac{ {{BD}}\\times {{AE}} }{ {{AC}} }={{DE}}\\text{ cm}$",
+     "Area of $\\triangle BDE=\\dfrac12({{BD}})({{DE}})={{ar}}\\text{ cm}^2$"
+    ]
+   }
+  ]
+ }
+}

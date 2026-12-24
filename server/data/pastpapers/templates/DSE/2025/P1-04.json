@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0,
+     1,
+     -1
+    ]
+   },
+   "q": {
+    "int": [
+     -8,
+     8
+    ],
+    "not": [
+     0
+    ]
+   },
+   "t": {
+    "expr": "q^2/p + p"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 2
+  },
+  "constraints": [
+   "abs(q^2/p - round(q^2/p)) < 1e-9",
+   "abs(p) != abs(q)",
+   "t > 0"
+  ],
+  "stem": "The coordinates of the point $A$ are $({{p}}, {{-q}})$. $A$ is rotated clockwise about the origin $O$ through $90^\\circ$ to $B$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Write down the coordinates of $B$.",
+    "answer": "$({{-q}}, {{-p}})$",
+    "steps": [
+     "Rotating $(x, y)$ clockwise about $O$ through $90^\\circ$ gives $(y, -x)$, so $B=({{-q}}, {{-p}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Suppose that $B$ is translated upwards by $t$ units to the point $C$. If $A$, $O$ and $C$ are collinear, find $t$.",
+    "answer": "$t={{t}}$",
+    "steps": [
+     "$C=({{-q}}, {{-p}}+t)$.",
+     "Slope of $OA$ = slope of $OC$: $\\dfrac{ {{-q}} }{ {{p}} }=\\dfrac{ {{-p}}+t}{ {{-q}} }$",
+     "${{-p}}+t=\\dfrac{ {{q^2}} }{ {{p}} }={{q^2/p}}$, so $t={{t}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "d1": {
+    "expr": "[1, 1][ti]"
+   },
+   "d2": {
+    "expr": "[5, 5][ti]"
+   },
+   "d3": {
+    "expr": "[7, 11][ti]"
+   },
+   "s": {
+    "expr": "[5, 7][ti]"
+   },
+   "mo": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     30
+    ]
+   },
+   "m": {
+    "expr": "d3 + 1 + mo"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "mo": 2,
+   "k": 20
+  },
+  "constraints": [
+   "m != s",
+   "m != s^2"
+  ],
+  "stem": "The variance of the six numbers ${{k}}a+{{m - d3}}$, ${{k}}a+{{m - d2}}$, ${{k}}a+{{m - d1}}$, ${{k}}a+{{m + d1}}$, ${{k}}a+{{m + d2}}$ and ${{k}}a+{{m + d3}}$ is",
+  "choices": [
+   "${{s}}$",
+   "${{m}}$",
+   "${{s^2}}$",
+   "${{k}}a+{{s^2}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Adding the same constant ${{k}}a$ to every number does not change the variance, so consider ${{m - d3}},\\ {{m - d2}},\\ {{m - d1}},\\ {{m + d1}},\\ {{m + d2}},\\ {{m + d3}}$.",
+   "Their mean is ${{m}}$; the deviations are $\\pm {{d1}},\\ \\pm {{d2}},\\ \\pm {{d3}}$.",
+   "Variance $=\\dfrac{2({{d1^2}}+{{d2^2}}+{{d3^2}})}{6}={{s^2}}$"
+  ]
+ }
+}

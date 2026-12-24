@@ -1,0 +1,201 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "ri": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "yes": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "dl": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "p": {
+    "expr": "[9, 12, 5, 12, 8, 15][ti]"
+   },
+   "q": {
+    "expr": "[12, 9, 12, 5, 15, 8][ti]"
+   },
+   "c": {
+    "expr": "[15, 15, 13, 13, 17, 17][ti]"
+   },
+   "ra": {
+    "expr": "[2, 1, 3, 2, 4][ri]"
+   },
+   "rb": {
+    "expr": "[3, 2, 4, 5, 3][ri]"
+   },
+   "BE": {
+    "expr": "p*s"
+   },
+   "BD": {
+    "expr": "c*s"
+   },
+   "AC": {
+    "expr": "BD*ra/rb"
+   },
+   "AE": {
+    "expr": "BE*ra/rb"
+   },
+   "AB": {
+    "expr": "AE + BE"
+   },
+   "CE": {
+    "expr": "q*s*ra/rb + (yes ? 0 : dl)"
+   },
+   "DE": {
+    "expr": "CE*rb/ra"
+   },
+   "Ex": {
+    "expr": "(BD^2 + DE^2 - BE^2)/(2*BD)"
+   },
+   "Ey": {
+    "expr": "sqrt(DE^2 - Ex^2)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "s": 1,
+   "ri": 1,
+   "yes": 0,
+   "dl": 1
+  },
+  "constraints": [
+   "abs(AC - round(AC)) < 1e-9",
+   "abs(AE - round(AE)) < 1e-9",
+   "abs(CE - round(CE)) < 1e-9",
+   "CE > 0",
+   "DE < BD",
+   "BE < BD",
+   "DE^2 > Ex^2"
+  ],
+  "stem": "In Figure 2, $AB$ and $CD$ intersect at the point $E$. It is given that $AC\\parallel DB$.",
+  "figure": {
+   "width": 300,
+   "view": [
+    "min(0, Ex*(1 + CE/DE) - (BD - Ex)*AE/BE) - 1",
+    "BD + 1",
+    -1,
+    "Ey*(1 + CE/DE) + 1"
+   ],
+   "points": {
+    "D": [
+     0,
+     0
+    ],
+    "B": [
+     "BD",
+     0
+    ],
+    "E": [
+     "Ex",
+     "Ey"
+    ],
+    "A": [
+     "Ex + (Ex - BD)*AE/BE",
+     "Ey + Ey*AE/BE"
+    ],
+    "C": [
+     "Ex + Ex*CE/DE",
+     "Ey + Ey*CE/DE"
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "point",
+     "at": "A",
+     "label": "A",
+     "pos": "w"
+    },
+    {
+     "type": "point",
+     "at": "B",
+     "label": "B",
+     "pos": "se"
+    },
+    {
+     "type": "point",
+     "at": "C",
+     "label": "C",
+     "pos": "ne"
+    },
+    {
+     "type": "point",
+     "at": "D",
+     "label": "D",
+     "pos": "sw"
+    },
+    {
+     "type": "point",
+     "at": "E",
+     "label": "E",
+     "pos": "e"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ACE\\sim\\triangle BDE$.",
+    "answer": "AAA",
+    "steps": [
+     "$\\angle CAE=\\angle DBE$ (alt. $\\angle$s, $AC\\parallel DB$), $\\angle ACE=\\angle BDE$ (alt. $\\angle$s, $AC\\parallel DB$), $\\angle AEC=\\angle BED$ (vert. opp. $\\angle$s). So $\\triangle ACE\\sim\\triangle BDE$ (AAA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Suppose that $AB={{AB}}\\text{ cm}$, $AC={{AC}}\\text{ cm}$, $BD={{BD}}\\text{ cm}$ and $CE={{CE}}\\text{ cm}$. Is $\\triangle BDE$ a right-angled triangle? Explain your answer.",
+    "answer": "{{yes ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "By (a), $\\dfrac{AE}{BE}=\\dfrac{CE}{DE}=\\dfrac{AC}{BD}={{texfrac(ra, rb)}}$. So $BE={{AB}}\\times{{texfrac(rb, ra + rb)}}={{BE}}\\text{ cm}$ and $DE={{CE}}\\times{{texfrac(rb, ra)}}={{DE|num}}\\text{ cm}$.",
+     "$BE^2+DE^2={{BE^2}}+{{DE^2|num}}={{BE^2 + DE^2|num}}$ and $BD^2={{BD^2}}$.",
+     "{{yes ? \"Since BE² + DE² = BD², ΔBDE is a right-angled triangle (converse of Pyth. theorem).\" : \"BD is the longest side but BE² + DE² ≠ BD², so ΔBDE is not a right-angled triangle.\"}}"
+    ]
+   }
+  ]
+ }
+}

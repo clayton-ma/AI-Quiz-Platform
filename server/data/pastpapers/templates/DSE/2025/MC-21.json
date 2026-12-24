@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "real": [
+     0.4,
+     2.4
+    ],
+    "step": 0.2
+   },
+   "v": {
+    "choice": [
+     0,
+     1
+    ]
+   },
+   "AE": {
+    "expr": "v == 0 ? 20*u : 15*u"
+   },
+   "ED": {
+    "expr": "v == 0 ? 15*u : 20*u"
+   },
+   "AD": {
+    "expr": "25*u"
+   },
+   "ar": {
+    "expr": "AE*ED/2"
+   },
+   "ht": {
+    "expr": "12*u"
+   },
+   "ans": {
+    "expr": "ED^2/AD"
+   },
+   "xE": {
+    "expr": "AE^2/AD"
+   },
+   "og": {
+    "expr": "u == 1 and v == 0"
+   },
+   "d4": {
+    "expr": "og ? 8 : xE"
+   },
+   "Hr": {
+    "expr": "max(ht*1.6, AD*0.85)"
+   }
+  },
+  "original": {
+   "u": 1,
+   "v": 0
+  },
+  "stem": "In the figure, $ABCD$ is a rectangle. It is given that $AE={{AE|num}}$ cm and $\\angle AED=90^\\circ$. If the area of $\\triangle ADE$ is ${{ar|num}}$ cm², then the perpendicular distance from $E$ to $CD$ is",
+  "figure": {
+   "width": 280,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     "AD",
+     0
+    ],
+    "C": [
+     "AD",
+     "Hr"
+    ],
+    "B": [
+     0,
+     "Hr"
+    ],
+    "E": [
+     "xE",
+     "ht"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "E",
+      "D"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{d4|num}}$ cm",
+    "value": "d4"
+   },
+   {
+    "text": "${{ans|num}}$ cm",
+    "value": "ans"
+   },
+   {
+    "text": "${{ht|num}}$ cm",
+    "value": "ht"
+   },
+   {
+    "text": "${{ED|num}}$ cm",
+    "value": "ED"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac12({{AE|num}})(ED)={{ar|num}}$, so $ED={{ED|num}}$ cm and $AD=\\sqrt{ {{AE|num}}^2+{{ED|num}}^2}={{AD|num}}$ cm (Pyth. theorem).",
+   "Let $N$ be the foot of the perpendicular from $E$ to $AD$. $\\triangle DNE\\sim\\triangle DEA$, so $DN=\\dfrac{ED^2}{AD}=\\dfrac{ {{ED^2|num}} }{ {{AD|num}} }={{ans|num}}$ cm.",
+   "Since $CD\\perp AD$, the distance from $E$ to $CD$ equals $DN={{ans|num}}$ cm."
+  ]
+ }
+}

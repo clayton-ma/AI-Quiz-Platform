@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "e": {
+    "int": [
+     "a + 40",
+     999
+    ]
+   },
+   "rr": {
+    "expr": "mod(e - a + 1, 4)"
+   },
+   "Re": {
+    "expr": "(rr >= 1)*round(cosd(90*(a))) + (rr >= 2)*round(cosd(90*(a+1))) + (rr >= 3)*round(cosd(90*(a+2)))"
+   },
+   "Im": {
+    "expr": "(rr >= 1)*round(sind(90*(a))) + (rr >= 2)*round(sind(90*(a+1))) + (rr >= 3)*round(sind(90*(a+2)))"
+   }
+  },
+  "original": {
+   "a": 9,
+   "e": 999
+  },
+  "constraints": [
+   "(Re == -1 and Im == 0) or (Re == 0 and Im == 0) or (Re == 1 and Im == 0) or (Re == 0 and Im == 1)"
+  ],
+  "stem": "$i^{ {{a}} }+i^{ {{a+1}} }+i^{ {{a+2}} }+\\cdots+i^{ {{e}} }=$",
+  "choices": [
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$i$"
+  ],
+  "correct": "Im == 1 ? 3 : Re + 1",
+  "order": "fixed",
+  "steps": [
+   "Any four consecutive powers of $i$ add up to $0$: $i^k(1+i+i^2+i^3)=i^k(1+i-1-i)=0$.",
+   "There are ${{e}}-{{a}}+1={{e-a+1}}$ terms, which is ${{floor((e-a+1)/4)}}$ groups of four with ${{rr}}$ term(s) left over.",
+   "The leftover terms are the first ${{rr}}$ term(s) from $i^{ {{a}} }$ ($i^{ {{a}} }={{[\"1\", \"i\", \"-1\", \"-i\"][mod(a, 4) + 1]}}$), so the sum is ${{Im == 1 ? \"i\" : Re}}$."
+  ]
+ }
+}

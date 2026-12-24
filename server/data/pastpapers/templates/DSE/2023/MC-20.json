@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the square $ABCD$, the regular pentagon $ADEFG$ and the regular hexagon $AGHIJK$. Find $\\angle ABK$.",
+  "figure": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.0261,
+     2.8191
+    ],
+    "C": [
+     -1.793,
+     3.8451
+    ],
+    "D": [
+     -2.8191,
+     1.0261
+    ],
+    "E": [
+     -4.6661,
+     -1.338
+    ],
+    "F": [
+     -2.9885,
+     -3.8251
+    ],
+    "G": [
+     -0.1047,
+     -2.9982
+    ],
+    "H": [
+     2.4394,
+     -4.5879
+    ],
+    "I": [
+     5.0883,
+     -3.1795
+    ],
+    "J": [
+     5.193,
+     -0.1813
+    ],
+    "K": [
+     2.6488,
+     1.4084
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "D",
+      "E",
+      "F",
+      "G"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "K"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "K"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K"
+   ]
+  },
+  "choices": [
+   "$69^\\circ$",
+   "$72^\\circ$",
+   "$74^\\circ$",
+   "$75^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Interior angles: square $90^\\circ$, regular pentagon $\\dfrac{(5-2)\\times180^\\circ}{5}=108^\\circ$, regular hexagon $\\dfrac{(6-2)\\times180^\\circ}{6}=120^\\circ$.",
+   "$\\angle BAK=360^\\circ-90^\\circ-108^\\circ-120^\\circ=42^\\circ$.",
+   "$AB=AD=AG=AK$, so $\\triangle ABK$ is isosceles and $\\angle ABK=\\dfrac{180^\\circ-42^\\circ}{2}=69^\\circ$."
+  ]
+ }
+}

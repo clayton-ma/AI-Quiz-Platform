@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $u$ varies directly as the square root of $v$ and inversely as $w$, which of the following are true?\n\nI. $u^2$ varies directly as $v$ and inversely as the square of $w$.\nII. $v$ varies directly as $w$ and inversely as the square root of $u$.\nIII. $w$ varies directly as the square root of $v$ and inversely as $u$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$u=\\dfrac{k\\sqrt v}{w}$ for some non-zero constant $k$.",
+   "I: $u^2=\\dfrac{k^2v}{w^2}$. True.",
+   "II: $v=\\dfrac{u^2w^2}{k^2}$, so $v$ varies directly as $u^2$ and $w^2$. False.",
+   "III: $w=\\dfrac{k\\sqrt v}{u}$. True."
+  ]
+ }
+}

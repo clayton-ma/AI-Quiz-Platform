@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "v": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "B": {
+    "expr": "p*v - q*u"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 7,
+   "u": 3,
+   "v": 4,
+   "m": 2
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "gcd(u, v) == 1",
+   "p*u >= 2",
+   "abs(B) >= 2",
+   "p != u or q != v"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "${{p*u}}r^2{{B|signed}}rs-{{q*v}}s^2$,",
+    "answer": "$({{p|coef}}r-{{q}}s)({{u|coef}}r+{{v}}s)$",
+    "steps": [
+     "${{p*u}}r^2{{B|signed}}rs-{{q*v}}s^2=({{p|coef}}r-{{q}}s)({{u|coef}}r+{{v}}s)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "${{m*p}}r-{{m*q}}s+{{p*u}}r^2{{B|signed}}rs-{{q*v}}s^2$.",
+    "answer": "$({{p|coef}}r-{{q}}s)({{u|coef}}r+{{v}}s+{{m}})$",
+    "steps": [
+     "$={{m*p}}r-{{m*q}}s+({{p|coef}}r-{{q}}s)({{u|coef}}r+{{v}}s)$ (by (a))",
+     "$={{m}}({{p|coef}}r-{{q}}s)+({{p|coef}}r-{{q}}s)({{u|coef}}r+{{v}}s)=({{p|coef}}r-{{q}}s)({{u|coef}}r+{{v}}s+{{m}})$"
+    ]
+   }
+  ]
+ }
+}

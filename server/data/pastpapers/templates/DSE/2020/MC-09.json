@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "ls": {
+    "expr": "[0, 0, 0, 0, 0, 1, 1, 1, 1, 1][ti]"
+   },
+   "g": {
+    "expr": "[25, 60, 150, 300, 400, 20, 37.5, 60, 75, 80][ti]"
+   },
+   "x": {
+    "expr": "[20, 37.5, 60, 75, 80, 25, 60, 150, 300, 400][ti]"
+   },
+   "d2": {
+    "expr": "[25, 60, 150, 300, 400, 20, 37.5, 60, 75, 80][ti]"
+   },
+   "d3": {
+    "expr": "[75, 40, 40, 25, 20, 80, 40, 40, 25, 20][ti]"
+   },
+   "d4": {
+    "expr": "[80, 62.5, 250, 400, 500, 75, 62.5, 250, 400, 500][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The cost of a toy is $x\\%$ {{ls ? \"higher\" : \"lower\"}} than its selling price. After selling the toy, the percentage {{ls ? \"loss\" : \"profit\"}} is ${{g}}\\%$. Find $x$.",
+  "choices": [
+   "${{x}}$",
+   "${{d2}}$",
+   "${{d3}}$",
+   "${{d4}}$"
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the cost be $\\$C$. Selling price $={{ls ? 1 - g/100 : 1 + g/100}}C$.",
+   "$x\\%=\\dfrac{ {{ls ? \"C-\" : \"\"}}{{ls ? 1 - g/100 : 1 + g/100}}C{{ls ? \"\" : \"-C\"}} }{ {{ls ? 1 - g/100 : 1 + g/100}}C}\\times 100\\%={{x}}\\%$, so $x={{x}}$."
+  ]
+ }
+}

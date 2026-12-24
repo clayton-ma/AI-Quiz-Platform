@@ -7,13 +7,16 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:engine": "node --test src/features/pastpaper/engine/*.test.js"
   },
   "dependencies": {
     "@mantine/core": "^8.3.18",
     "@mantine/form": "^8.3.18",
     "@mantine/notifications": "^8.3.18",
     "@tabler/icons-react": "^3.40.0",
+    "katex": "^0.19.1",
+    "mathjs": "^15.3.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router": "^7.13.1",

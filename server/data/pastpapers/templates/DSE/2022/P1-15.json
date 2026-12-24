@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "G": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "N": {
+    "expr": "B + G"
+   },
+   "nA": {
+    "expr": "combinations(B, 2)*combinations(G, 2)"
+   },
+   "tot": {
+    "expr": "combinations(N, 4)"
+   },
+   "g1": {
+    "expr": "gcd(nA, tot)"
+   },
+   "nB": {
+    "expr": "tot - nA"
+   }
+  },
+  "original": {
+   "B": 10,
+   "G": 12
+  },
+  "constraints": [
+   "B != G"
+  ],
+  "stem": "There are ${{B}}$ boys and ${{G}}$ girls in a class. If $4$ students are randomly selected from the class to form a committee,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "find the probability that there are $2$ boys and $2$ girls in the committee;",
+    "answer": "$\\dfrac{ {{nA/g1}} }{ {{tot/g1}} }$",
+    "steps": [
+     "Probability $=\\dfrac{C^{ {{B}} }_2\\times C^{ {{G}} }_2}{C^{ {{N}} }_4}=\\dfrac{ {{nA}} }{ {{tot}} }=\\dfrac{ {{nA/g1}} }{ {{tot/g1}} }$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "find the probability that the number of boys and the number of girls in the committee are different.",
+    "answer": "$\\dfrac{ {{nB/g1}} }{ {{tot/g1}} }$",
+    "steps": [
+     "Probability $=1-\\dfrac{ {{nA/g1}} }{ {{tot/g1}} }=\\dfrac{ {{nB/g1}} }{ {{tot/g1}} }$"
+    ]
+   }
+  ]
+ }
+}

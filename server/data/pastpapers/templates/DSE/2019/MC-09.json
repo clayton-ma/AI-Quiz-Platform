@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     4,
+     8,
+     12,
+     16
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "n": {
+    "expr": "m*k/2"
+   }
+  },
+  "original": {
+   "k": 8,
+   "m": 4
+  },
+  "stem": "Let $k$ be a constant such that $2x^4+kx^3-{{m}}x-{{n}}$ is divisible by $2x+k$. Find $k$.",
+  "choices": [
+   {
+    "text": "${{-k/4}}$",
+    "value": "-k/4"
+   },
+   {
+    "text": "${{k/4}}$",
+    "value": "k/4"
+   },
+   {
+    "text": "${{k/2}}$",
+    "value": "k/2"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "By the factor theorem, $f\\left(-\\dfrac k2\\right)=0$: $2\\cdot\\dfrac{k^4}{16}-\\dfrac{k^4}{8}+\\dfrac{ {{m}}k}{2}-{{n}}=0$",
+   "$\\dfrac{ {{m}}k}{2}={{n}}\\Rightarrow k={{k}}$"
+  ]
+ }
+}

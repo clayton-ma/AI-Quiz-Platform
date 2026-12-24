@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dn": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "x1": {
+    "int": [
+     -2,
+     2
+    ]
+   },
+   "del": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "s": {
+    "expr": "dn == 1 ? 1 : -1"
+   },
+   "val": {
+    "expr": "s*(p - x1)*(x1 + q) + c"
+   },
+   "y1": {
+    "expr": "dn == 1 ? val - 2*del : val"
+   }
+  },
+  "original": {
+   "dn": 1,
+   "p": 3,
+   "q": 2,
+   "c": 6,
+   "x1": 1,
+   "del": 1
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "Which of the following statements about the graph of $y={{dn == 1 ? \"(\" : \"(x-\"}}{{p}}{{dn == 1 ? \"-x\" : \"\"}})(x+{{q}})+{{c}}$ is/are true?\nI. The graph opens downwards.\nII. The graph passes through the point $({{x1}}, {{y1}})$.\nIII. The $x$-intercepts of the graph are ${{-q}}$ and ${{p}}$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "dn == 1 ? 0 : 1",
+  "order": "fixed",
+  "steps": [
+   "I: the coefficient of $x^2$ is ${{-s}}$, so the graph opens {{dn == 1 ? \"downwards (true)\" : \"upwards (false)\"}}.",
+   "II: when $x={{x1}}$, $y={{val}}$, so II is {{dn == 1 ? \"false\" : \"true\"}}.",
+   "III: when $x={{-q}}$ or $x={{p}}$, $y={{c}}\\ne 0$, so III is false."
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "k": {
+    "choice": [
+     -3,
+     -2,
+     -1,
+     1,
+     2,
+     3
+    ]
+   },
+   "D": {
+    "int": [
+     -12,
+     12
+    ]
+   },
+   "E": {
+    "expr": "-(1 + t)*k"
+   },
+   "F": {
+    "expr": "t*k^2"
+   },
+   "m": {
+    "expr": "(D^2 - (1 + t)^2*k^2)/(2*(1 + t)*k*D)"
+   },
+   "disc": {
+    "expr": "(D + E*m)^2 - 4*(1 + m^2)*F"
+   }
+  },
+  "original": {
+   "t": 5,
+   "k": 2,
+   "D": -6
+  },
+  "constraints": [
+   "D != 0",
+   "m != 0",
+   "disc > 0.01",
+   "D^2/4 + E^2/4 - F > 0"
+  ],
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Let $a$ and $b$ be real constants. If the roots of the equation $x^2+ax+b=0$ are $p$ and ${{t}}p$, prove that ${{t}}a^2={{(1 + t)^2}}b$.",
+    "answer": "Proved",
+    "steps": [
+     "Sum of roots: $p+{{t}}p=-a\\Rightarrow p=-\\dfrac{a}{ {{1 + t}} }$. Product of roots: ${{t}}p^2=b$.",
+     "${{t}}\\left(-\\dfrac{a}{ {{1 + t}} }\\right)^2=b\\Rightarrow {{t}}a^2={{(1 + t)^2}}b$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Denote the circle $x^2+y^2{{D|signed}}x{{E|signed}}y+{{F}}=0$ by $C$. Find the constant $m$ such that the straight line $y=mx$ cuts $C$ at the points $Q$ and $R$ with $OQ:QR=1:{{t - 1}}$, where $O$ is the origin.",
+    "answer": "$m={{m|frac}}$",
+    "steps": [
+     "Substituting $y=mx$: $(1+m^2)x^2+({{D}}{{E|signed}}m)x+{{F}}=0$. Since $OQ:QR=1:{{t - 1}}$, the $x$-coordinates of $Q$ and $R$ are $p$ and ${{t}}p$.",
+     "By (a) with $a=\\dfrac{ {{D}}{{E|signed}}m}{1+m^2}$ and $b=\\dfrac{ {{F}} }{1+m^2}$: ${{t}}({{D}}{{E|signed}}m)^2={{(1 + t)^2}}({{F}})(1+m^2)$.",
+     "Expanding, the $m^2$ terms cancel: ${{2*t*D*E}}m={{(1 + t)^2*F - t*D^2}}\\Rightarrow m={{m|frac}}$"
+    ]
+   }
+  ]
+ }
+}

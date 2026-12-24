@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sg": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "fm": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "sg": 0,
+   "fm": 0
+  },
+  "constraints": [
+   "not (fm == 1 and sg == 1)"
+  ],
+  "stem": "Let $h$ and $k$ be real constants such that $hk{{sg == 1 ? \">\" : \"<\"}}0${{sg == 1 ? \" and h ≠ k\" : \"\"}}. Which of the following statements about the graph of $y=(h-x)({{fm == 1 ? \"x-k\" : \"k-x\"}})$ are true?\n\nI. The graph opens upwards.\nII. The graph has two $x$-intercepts.\nIII. The $y$-intercept of the graph is positive.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "fm == 0 ? (sg == 1 ? 3 : 0) : 2",
+  "order": "fixed",
+  "steps": [
+   "The coefficient of $x^2$ is ${{fm == 1 ? -1 : 1}}$, so the graph opens {{fm == 1 ? \"downwards: I is false\" : \"upwards: I is true\"}}.",
+   "The $x$-intercepts are $h$ and $k$ with $h\\ne k$, so II is true.",
+   "The $y$-intercept is ${{fm == 1 ? \"-hk\" : \"hk\"}}$, which is {{(fm == 1) == (sg == 1) ? \"negative: III is false\" : \"positive: III is true\"}}."
+  ]
+ }
+}

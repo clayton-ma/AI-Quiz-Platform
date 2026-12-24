@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     20
+    ]
+   },
+   "s": {
+    "expr": "6*k"
+   },
+   "rr": {
+    "expr": "s/3"
+   }
+  },
+  "original": {
+   "k": 10
+  },
+  "stem": "The length of a side of a solid cube is ${{s}}\\ \\text{cm}$. The volume of a solid right circular cylinder is equal to the volume of the cube while the curved surface area of the circular cylinder is equal to the total surface area of the cube. Find the base radius of the circular cylinder.",
+  "choices": [
+   "${{rr}}\\ \\text{cm}$",
+   "${{s/2}}\\ \\text{cm}$",
+   "${{round(4*s/pi)}}\\ \\text{cm}$",
+   "${{round(9*s/pi)}}\\ \\text{cm}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let the radius be $r\\ \\text{cm}$ and the height be $h\\ \\text{cm}$.",
+   "Volume: $\\pi r^2h={{s}}^3$. Curved surface area: $2\\pi rh=6({{s}})^2$.",
+   "Dividing: $\\dfrac{r}{2}=\\dfrac{ {{s}}^3 }{6({{s}})^2}={{s/6}}$, so $r={{rr}}$."
+  ]
+ }
+}

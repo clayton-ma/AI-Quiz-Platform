@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "int": [
+     40,
+     70
+    ]
+   },
+   "sd": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "z1": {
+    "int": [
+     -6,
+     -2
+    ]
+   },
+   "z2": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "x": {
+    "expr": "M + z1*sd"
+   },
+   "g": {
+    "expr": "M + z2*sd"
+   }
+  },
+  "original": {
+   "M": 45,
+   "sd": 4,
+   "z1": -5,
+   "z2": 7
+  },
+  "constraints": [
+   "x > 0",
+   "z2 != 2",
+   "M - z1*z2 != g"
+  ],
+  "stem": "In an examination, the mean of the examination scores is ${{M}}$ marks. A boy gets ${{x}}$ marks in the examination and his standard score is ${{z1}}$. If the standard score of a girl in the examination is ${{z2}}$, then her examination score is",
+  "choices": [
+   {
+    "text": "${{sd}}$ marks.",
+    "value": "sd"
+   },
+   {
+    "text": "${{M + 2*sd}}$ marks.",
+    "value": "M + 2*sd"
+   },
+   {
+    "text": "${{g}}$ marks.",
+    "value": "g"
+   },
+   {
+    "text": "${{M - z1*z2}}$ marks.",
+    "value": "M - z1*z2"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac{ {{x}}-{{M}} }{\\sigma}={{z1}}\\Rightarrow \\sigma={{sd}}$",
+   "Her score $={{M}}+{{z2}}\\times {{sd}}={{g}}$ marks."
+  ]
+ }
+}

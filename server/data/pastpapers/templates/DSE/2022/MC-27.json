@@ -1,0 +1,134 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "sa": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "sb": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "sw": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "su": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "sv": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "d1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "d2": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "tp": {
+    "expr": "[5, 3, 8][ti]"
+   },
+   "tq": {
+    "expr": "[12, 4, 15][ti]"
+   },
+   "tr": {
+    "expr": "[13, 5, 17][ti]"
+   },
+   "a": {
+    "expr": "sa*tp*k"
+   },
+   "b": {
+    "expr": "sb*tq*k"
+   },
+   "rr": {
+    "expr": "tr*k"
+   },
+   "u": {
+    "expr": "sw == 0 ? su*tq*k : su*tp*k"
+   },
+   "v": {
+    "expr": "sw == 0 ? sv*tp*k : sv*tq*k"
+   },
+   "Px": {
+    "expr": "2*a"
+   },
+   "Py": {
+    "expr": "2*b"
+   },
+   "Qx": {
+    "expr": "a + u"
+   },
+   "Qy": {
+    "expr": "b + v"
+   },
+   "Ix": {
+    "expr": "Qx - (u > 0 ? d1 : -d1)"
+   },
+   "Iy": {
+    "expr": "Qy - (v > 0 ? d2 : -d2)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "k": 1,
+   "sa": 1,
+   "sb": -1,
+   "sw": 0,
+   "su": 1,
+   "sv": 1,
+   "d1": 1,
+   "d2": 2
+  },
+  "constraints": [
+   "not (u == a and v == b)",
+   "not (u == -a and v == -b)",
+   "(Ix - a)^2 + (Iy - b)^2 < rr^2"
+  ],
+  "stem": "The coordinates of the points $P$ and $Q$ are $({{Px}},\\ {{Py}})$ and $({{Qx}},\\ {{Qy}})$ respectively. Let $C$ be the circle which passes through the origin, $P$ and $Q$. Which of the following is true?",
+  "choices": [
+   "$PQ$ is a diameter of $C$.",
+   "The area of $C$ is ${{(rr + 1)^2}}\\pi$.",
+   "The point $({{Ix}},\\ {{Iy}})$ lies inside $C$.",
+   "The centre of $C$ lies on the straight line ${{abs(a)|coef}}x{{a*b < 0 ? \"+\" : \"-\"}}{{abs(b)|coef}}y=0$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$OQ^2+PQ^2=({{Qx}})^2+({{Qy}})^2+({{Px - Qx}})^2+({{Py - Qy}})^2={{4*rr^2}}=OP^2$, so $\\angle OQP=90^\\circ$ and $OP$ is a diameter (converse of $\\angle$ in semi-circle). A is false.",
+   "Centre $=({{a}},\\ {{b}})$ (mid-point of $OP$), radius $=\\dfrac{OP}2={{rr}}$, area $={{rr^2}}\\pi$. B is false.",
+   "Distance² from the centre to $({{Ix}},\\ {{Iy}})$ $={{(Ix - a)^2 + (Iy - b)^2}}<{{rr^2}}$, so the point lies inside $C$. C is true.",
+   "${{abs(a)}}({{a}}){{a*b < 0 ? \"+\" : \"-\"}}{{abs(b)}}({{b}})\\ne 0$, so D is false."
+  ]
+ }
+}

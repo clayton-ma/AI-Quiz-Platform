@@ -1,0 +1,157 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     21,
+     48
+    ],
+    "step": 3
+   },
+   "x": {
+    "expr": "(180 - 2*a)/3"
+   },
+   "ans": {
+    "expr": "a + x"
+   },
+   "og": {
+    "expr": "a == 33"
+   },
+   "d1": {
+    "expr": "og ? 36 : x"
+   },
+   "d2": {
+    "expr": "og ? 49 : 180 - a - ans"
+   },
+   "d3": {
+    "expr": "og ? 65 : 2*a"
+   },
+   "tS": {
+    "expr": "-40"
+   },
+   "tR": {
+    "expr": "tS + 2*a"
+   },
+   "tV": {
+    "expr": "tR + 2*x"
+   },
+   "tU": {
+    "expr": "tV + 2*a"
+   },
+   "tT": {
+    "expr": "tU + 2*x"
+   }
+  },
+  "original": {
+   "a": 33
+  },
+  "constraints": [
+   "d1 != ans",
+   "d2 != ans",
+   "d3 != ans",
+   "d1 != d2",
+   "d1 != d3",
+   "d2 != d3",
+   "d2 > 0"
+  ],
+  "stem": "In the figure, $RSTUV$ is a circle. It is given that $RT\\parallel VU$ and $RT$ is the angle bisector of $\\angle SRU$. If $\\angle RTS=\\angle URV={{a}}^\\circ$, then $\\angle RUT=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "R": [
+     "5*cosd(tR)",
+     "5*sind(tR)"
+    ],
+    "S": [
+     "5*cosd(tS)",
+     "5*sind(tS)"
+    ],
+    "T": [
+     "5*cosd(tT)",
+     "5*sind(tT)"
+    ],
+    "U": [
+     "5*cosd(tU)",
+     "5*sind(tU)"
+    ],
+    "V": [
+     "5*cosd(tV)",
+     "5*sind(tV)"
+    ]
+   },
+   "labels": [
+    "R",
+    "S",
+    "T",
+    "U",
+    "V"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 5
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "T"
+    },
+    {
+     "type": "angle",
+     "at": "U",
+     "from": "T",
+     "to": "R"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{d1}}^\\circ$",
+    "value": "d1"
+   },
+   {
+    "text": "${{d2}}^\\circ$",
+    "value": "d2"
+   },
+   {
+    "text": "${{d3}}^\\circ$",
+    "value": "d3"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Let $\\angle SRT=\\angle TRU=x$ ($RT$ bisects $\\angle SRU$).",
+   "$RT\\parallel VU$, so $\\angle VUR=\\angle URT=x$ (alt. ∠s).",
+   "The angles at the circumference standing on arcs $RS, ST, TU, UV, VR$ are ${{a}}^\\circ, x, x, {{a}}^\\circ, x$ ($\\angle RTS, \\angle SRT, \\angle TRU, \\angle URV, \\angle VUR$); they add up to $180^\\circ$.",
+   "$3x+{{2*a}}^\\circ=180^\\circ$, so $x={{x}}^\\circ$.",
+   "$\\angle RUT$ stands on arc $RST$, so $\\angle RUT={{a}}^\\circ+{{x}}^\\circ={{ans}}^\\circ$."
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "A0": {
+    "expr": "s*q - 1"
+   },
+   "B0": {
+    "expr": "p - s"
+   },
+   "g": {
+    "expr": "gcd(A0, B0)"
+   },
+   "A": {
+    "expr": "A0/g"
+   },
+   "B": {
+    "expr": "B0/g"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 3,
+   "s": 2
+  },
+  "constraints": [
+   "p > s",
+   "A != B",
+   "not (A == q and B == 1)",
+   "not (A == 1 and B == q)"
+  ],
+  "stem": "If $a$, $b$ and $c$ are non-zero constants such that $a(x+{{p}})+b({{q}}x+1)\\equiv c(x+{{s}})$, then $a:b=$",
+  "choices": [
+   "$1:{{q}}$",
+   "${{B}}:{{A}}$",
+   "${{q}}:1$",
+   "${{A}}:{{B}}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "Comparing coefficients: $a+{{q}}b=c$ and ${{p}}a+b={{s}}c$.",
+   "${{p}}a+b={{s}}(a+{{q}}b)\\Rightarrow {{p - s}}a={{s*q - 1}}b\\Rightarrow a:b={{A}}:{{B}}$"
+  ]
+ }
+}

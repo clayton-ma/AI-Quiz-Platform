@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "m2": {
+    "int": [
+     40,
+     60
+    ]
+   },
+   "m1": {
+    "int": [
+     45,
+     80
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "n1": {
+    "expr": "10*a"
+   },
+   "n2": {
+    "expr": "10*b"
+   },
+   "M": {
+    "expr": "(n1*m1 + n2*m2)/(n1 + n2)"
+   },
+   "o0": {
+    "expr": "[0, 2, 5, 12][sh + 1]"
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 4,
+   "m2": 48,
+   "m1": 63,
+   "sh": 0
+  },
+  "constraints": [
+   "m1 > m2 + 3",
+   "abs(M - round(M)) < 1e-9",
+   "m2 - o0 > 0"
+  ],
+  "stem": "The mean weight of ${{n1}}$ actors and ${{n2}}$ actresses is ${{M}}\\text{ kg}$. If the mean weight of the actors is ${{m1}}\\text{ kg}$, then the mean weight of the actresses is",
+  "choices": [
+   "${{m2 - o0}}\\text{ kg}$",
+   "${{m2 + 2 - o0}}\\text{ kg}$",
+   "${{m2 + 5 - o0}}\\text{ kg}$",
+   "${{m2 + 12 - o0}}\\text{ kg}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Total weight $={{M}}\\times {{n1 + n2}}={{M*(n1 + n2)}}\\text{ kg}$; weight of the actors $={{m1}}\\times {{n1}}={{m1*n1}}\\text{ kg}$.",
+   "Mean weight of the actresses $=\\dfrac{ {{M*(n1 + n2)}}-{{m1*n1}} }{ {{n2}} }={{m2}}\\text{ kg}$"
+  ]
+ }
+}

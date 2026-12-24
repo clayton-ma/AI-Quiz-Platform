@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "o1": {
+    "int": [
+     -9,
+     -6
+    ]
+   },
+   "o2": {
+    "int": [
+     -5,
+     -2
+    ]
+   },
+   "o3": {
+    "int": [
+     -2,
+     -1
+    ]
+   },
+   "o4": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "o5": {
+    "int": [
+     4,
+     6
+    ]
+   },
+   "o6": {
+    "int": [
+     7,
+     9
+    ]
+   },
+   "s": {
+    "expr": "o1 + o2 + o3 + o4 + o5 + o6"
+   }
+  },
+  "original": {
+   "o1": -6,
+   "o2": -2,
+   "o3": -1,
+   "o4": 3,
+   "o5": 5,
+   "o6": 7
+  },
+  "constraints": [
+   "o2 < o3",
+   "s != 0"
+  ],
+  "stem": "It is given that $d$ is a real number. Let $S_1$ be a group of numbers $\\{d{{o1|signed}},\\ d{{o2|signed}},\\ d{{o3|signed}},\\ d{{o4|signed}},\\ d{{o5|signed}},\\ d{{o6|signed}}\\}$ and $S_2$ be another group of numbers $\\{d{{-o6|signed}},\\ d{{-o5|signed}},\\ d{{-o4|signed}},\\ d{{-o3|signed}},\\ d{{-o2|signed}},\\ d{{-o1|signed}}\\}$. Which of the following is/are true?\nI. The means of $S_1$ and $S_2$ are equal.\nII. The standard deviations of $S_1$ and $S_2$ are equal.\nIII. The inter-quartile ranges of $S_1$ and $S_2$ are equal.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Mean of $S_1=d+\\left({{s/6|frac}}\\right)$ and mean of $S_2=d-\\left({{s/6|frac}}\\right)$, which are different. I is false.",
+   "$S_2$ is obtained from $S_1$ by reflecting each number about $d$ ($d+k\\mapsto d-k$). Reflection keeps all distances between the numbers, so the standard deviation and the inter-quartile range are unchanged. II and III are true."
+  ]
+ }
+}

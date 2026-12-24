@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f1": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "f2": {
+    "int": [
+     3,
+     11
+    ]
+   },
+   "f3": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "f4": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "f5": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "T": {
+    "expr": "f1 + f2 + f3 + f4 + f5 + k"
+   },
+   "pr": {
+    "expr": "(f5 + k)/T"
+   },
+   "L": {
+    "expr": "concat(3*ones(f1), 4*ones(f2), 5*ones(f3), 6*ones(f4), 7*ones(f5), 8*ones(k))"
+   },
+   "F": {
+    "expr": "[f1, f2, f3, f4, f5, k]"
+   },
+   "M": {
+    "expr": "max(F)"
+   },
+   "mo": {
+    "expr": "sum((F == M) .* [3, 4, 5, 6, 7, 8])"
+   },
+   "me": {
+    "expr": "sum(L)/T"
+   },
+   "md": {
+    "expr": "median(L)"
+   }
+  },
+  "original": {
+   "f1": 10,
+   "f2": 9,
+   "f3": 4,
+   "f4": 3,
+   "f5": 4,
+   "k": 6
+  },
+  "constraints": [
+   "sum(F == M) == 1",
+   "abs(10*me - round(10*me)) < 1e-9",
+   "f5 + k < T"
+  ],
+  "stem": "The table below shows the distribution of the numbers of keys owned by a group of housewives.\n\nIf a housewife is randomly selected from the group, then the probability that she owns more than $6$ keys is ${{pr|frac}}$.",
+  "table": {
+   "header": [
+    "Number of keys",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "rows": [
+    [
+     "Number of housewives",
+     "{{f1}}",
+     "{{f2}}",
+     "{{f3}}",
+     "{{f4}}",
+     "{{f5}}",
+     "$k$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "$\\dfrac{ {{f5}}+k }{ {{T - k}}+k }={{pr|frac}}\\Rightarrow k={{k}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Write down the mean, the mode and the median of the distribution.",
+    "answer": "Mean $={{me|num}}$, mode $={{mo}}$, median $={{md|num}}$",
+    "steps": [
+     "There are ${{T}}$ housewives. Mean $=\\dfrac{3({{f1}})+4({{f2}})+5({{f3}})+6({{f4}})+7({{f5}})+8({{k}})}{ {{T}} }={{me|num}}$",
+     "Mode $={{mo}}$ (the highest frequency is ${{M}}$); median $={{md|num}}$."
+    ]
+   }
+  ]
+ }
+}

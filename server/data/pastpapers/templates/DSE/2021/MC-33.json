@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sg": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "rv": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "sg": 0,
+   "rv": 0
+  },
+  "stem": "Let $a$, $b$ and $c$ be positive constants. On the same rectangular coordinate system, the graph of $y={{sg == 0 ? \"a+\\\\log_b x\" : \"\\\\log_b x-a\"}}$ and the graph of $y=\\log_c x$ cut the $x$-axis at the points $S$ and $T$ respectively. Denote the origin by $O$. Find ${{rv == 0 ? \"OT:OS\" : \"OS:OT\"}}$.",
+  "choices": [
+   "$1:b^a$",
+   "$1:c^a$",
+   "$b^a:1$",
+   "$c^a:1$"
+  ],
+  "correct": "(sg == 0) == (rv == 0) ? 2 : 0",
+  "order": "fixed",
+  "steps": [
+   "$S$: ${{sg == 0 ? \"a+\\\\log_b x=0\\\\Rightarrow x=b^{-a}\" : \"\\\\log_b x-a=0\\\\Rightarrow x=b^{a}\"}}$. $T$: $\\log_c x=0\\Rightarrow x=1$.",
+   "So $OS={{sg == 0 ? \"b^{-a}\" : \"b^a\"}}$ and $OT=1$, giving ${{rv == 0 ? \"OT:OS\" : \"OS:OT\"}}={{(sg == 0) == (rv == 0) ? \"b^a:1\" : \"1:b^a\"}}$."
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "u": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "expr": "u*p/v"
+   },
+   "ans": {
+    "expr": "(q + 2*c)/(p + 2*q)"
+   }
+  },
+  "original": {
+   "p": 6,
+   "q": 7,
+   "u": 3,
+   "v": 4
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "gcd(u, v) == 1",
+   "p != q",
+   "u != v"
+  ],
+  "stem": "Let $a$, $b$ and $c$ be non-zero numbers such that $\\dfrac ab=\\dfrac{ {{p}} }{ {{q}} }$ and ${{u}}a={{v}}c$. Find $\\dfrac{b+2c}{a+2b}$.",
+  "answer": "${{ans|frac}}$",
+  "steps": [
+   "Let $a={{p}}k$, then $b={{q}}k$ and $c=\\dfrac{ {{u}}a}{ {{v}} }={{c|frac}}k$ for some non-zero $k$.",
+   "$\\dfrac{b+2c}{a+2b}=\\dfrac{ {{q}}k+{{2*c|frac}}k}{ {{p}}k+{{2*q}}k}={{ans|frac}}$"
+  ]
+ }
+}

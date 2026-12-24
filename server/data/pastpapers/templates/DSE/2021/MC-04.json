@@ -1,0 +1,31 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "b": {
+    "expr": "a + 1"
+   }
+  },
+  "original": {
+   "a": 6
+  },
+  "stem": "$\\dfrac{ {{a}} }{n-{{a}} }-\\dfrac{ {{b}} }{n-{{b}} }=$",
+  "choices": [
+   "$\\dfrac{n}{(n-{{a}})(n-{{b}})}$",
+   "$\\dfrac{n}{(n-{{a}})({{b}}-n)}$",
+   "$\\dfrac{n+{{2*a*b}} }{(n-{{a}})(n-{{b}})}$",
+   "$\\dfrac{n+{{2*a*b}} }{(n-{{a}})({{b}}-n)}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$=\\dfrac{ {{a}}(n-{{b}})-{{b}}(n-{{a}})}{(n-{{a}})(n-{{b}})}=\\dfrac{ {{a}}n-{{a*b}}-{{b}}n+{{a*b}} }{(n-{{a}})(n-{{b}})}=\\dfrac{-n}{(n-{{a}})(n-{{b}})}=\\dfrac{n}{(n-{{a}})({{b}}-n)}$"
+  ]
+ }
+}

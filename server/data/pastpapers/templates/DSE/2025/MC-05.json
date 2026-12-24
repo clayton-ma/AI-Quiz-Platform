@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ],
+    "not": [
+     "a"
+    ]
+   },
+   "S": {
+    "expr": "a+b"
+   },
+   "T": {
+    "expr": "b-a"
+   },
+   "c0": {
+    "expr": "b^2-a^2"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 1
+  },
+  "stem": "Let $k$ be a constant. Solve the equation $x^2+{{2*a}}x=k^2-{{2*b|coef}}k{{c0|signed}}$.",
+  "choices": [
+   "$x=k-{{S}}$ or $x=-k{{T|signed}}$",
+   "$x=k-{{S}}$ or $x=-k{{-T|signed}}$",
+   "$x=k+{{S}}$ or $x=-k{{T|signed}}$",
+   "$x=k+{{S}}$ or $x=-k{{-T|signed}}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "Complete the square: $x^2+{{2*a}}x+{{a^2}}=k^2-{{2*b|coef}}k+{{b^2}}$",
+   "$(x+{{a}})^2=(k-{{b}})^2$, so $x+{{a}}=\\pm(k-{{b}})$",
+   "$x=k-{{b}}-{{a}}=k-{{S}}$ or $x=-k+{{b}}-{{a}}=-k{{T|signed}}$"
+  ]
+ }
+}

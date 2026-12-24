@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "e": {
+    "int": [
+     80,
+     110
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "(e - d)/2"
+   },
+   "al": {
+    "expr": "(d + e)/2"
+   },
+   "o0": {
+    "expr": "[0, 3, 6, 9][sh + 1]"
+   },
+   "AD": {
+    "expr": "sind(180 - ans - d)/sind(d)"
+   },
+   "AE": {
+    "expr": "sind(al)/sind(180 - ans - al)"
+   }
+  },
+  "original": {
+   "d": 28,
+   "e": 94,
+   "sh": 1
+  },
+  "constraints": [
+   "abs(ans - round(ans)) < 1e-9",
+   "ans > 10",
+   "180 - d - e > 20",
+   "AD < 2.5"
+  ],
+  "stem": "In the figure, $AB=BC$ and $AB\\parallel CD$. Let $E$ be the point of intersection of $AD$ and $BC$. If $\\angle ADC={{d}}^\\circ$ and $\\angle AEB={{e}}^\\circ$, then $\\angle CAD=$",
+  "figure": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "B": [
+     0.5,
+     "0.5*tand(al)"
+    ],
+    "D": [
+     "AD*cosd(ans)",
+     "AD*sind(ans)"
+    ],
+    "E": [
+     "AE*cosd(ans)",
+     "AE*sind(ans)"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "${{ans - o0}}^\\circ$",
+   "${{ans + 3 - o0}}^\\circ$",
+   "${{ans + 6 - o0}}^\\circ$",
+   "${{ans + 9 - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\angle BAD=\\angle ADC={{d}}^\\circ$ (alt. $\\angle$s, $AB\\parallel CD$).",
+   "In $\\triangle ABE$: $\\angle ABE=180^\\circ-{{d}}^\\circ-{{e}}^\\circ={{180 - d - e}}^\\circ$.",
+   "$AB=BC\\Rightarrow \\angle BAC=\\angle BCA=\\dfrac{180^\\circ-{{180 - d - e}}^\\circ}{2}={{al}}^\\circ$",
+   "$\\angle CAD={{al}}^\\circ-{{d}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c1": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c2": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "a": {
+    "expr": "s*q/(p - s)"
+   },
+   "d1": {
+    "expr": "-s*q/(p + s)"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3,
+   "s": 4,
+   "c1": -5,
+   "c2": 1
+  },
+  "constraints": [
+   "p != s",
+   "abs(a - round(a)) < 1e-9",
+   "abs(d1 - round(d1)) < 1e-9",
+   "a != 0",
+   "a + q != 0",
+   "d1 != a",
+   "d1 != a + 1",
+   "d1 != s",
+   "a + 1 != s",
+   "a != s"
+  ],
+  "stem": "Find the constant $a$ such that the straight lines ${{p|coef}}x+(a+{{q}})y{{c1|signed}}=0$ and $ax-{{s|coef}}y{{c2|signed}}=0$ are perpendicular to each other.",
+  "choices": [
+   {
+    "text": "${{a}}$",
+    "value": "a"
+   },
+   {
+    "text": "${{a + 1}}$",
+    "value": "a + 1"
+   },
+   {
+    "text": "${{d1}}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{s}}$",
+    "value": "s"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Slope of the first line $=-\\dfrac{ {{p}} }{a+{{q}}}$; slope of the second line $=\\dfrac{a}{ {{s}} }$.",
+   "Perpendicular: $-\\dfrac{ {{p}} }{a+{{q}}}\\cdot\\dfrac{a}{ {{s}} }=-1\\Rightarrow {{p}}a={{s}}(a+{{q}})$.",
+   "${{p - s}}a={{s*q}}\\Rightarrow a={{a}}$"
+  ]
+ }
+}

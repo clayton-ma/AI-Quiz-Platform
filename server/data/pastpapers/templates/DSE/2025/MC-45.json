@@ -1,0 +1,34 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   }
+  },
+  "original": {
+   "s": 3
+  },
+  "stem": "It is given that $a$, $b$, $c$ and $d$ are four distinct real numbers. Let $m_1$, $r_1$ and $v_1$ be the mean, the range and the variance of the group of numbers $\\{a, b, c, d\\}$ respectively while $m_2$, $r_2$ and $v_2$ be the mean, the range and the variance of the group of numbers $\\{2a, 2b, 2c, 2d\\}$ respectively. Denote the mean, the range and the variance of the group of numbers $\\{a{{s|signed}}, b{{s|signed}}, c{{s|signed}}, d{{s|signed}}\\}$ by $m_3$, $r_3$ and $v_3$ respectively. Which of the following are true?\n\nI. $m_1+m_3>m_2$\nII. $r_1+r_3=r_2$\nIII. $v_1+v_3<v_2$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "s > 0 ? 3 : 2",
+  "order": "fixed",
+  "steps": [
+   "Doubling every number: $m_2=2m_1$, $r_2=2r_1$, $v_2=4v_1$. Adding ${{s}}$ to every number: $m_3=m_1{{s|signed}}$, $r_3=r_1$, $v_3=v_1$.",
+   "I: $m_1+m_3=2m_1{{s|signed}}$ {{s > 0 ? \">\" : \"<\"}} $2m_1=m_2$. I is {{s > 0 ? \"true\" : \"false\"}}.",
+   "II: $r_1+r_3=2r_1=r_2$. True.",
+   "III: $v_1+v_3=2v_1<4v_1=v_2$ since $v_1>0$ (the numbers are distinct). True."
+  ]
+ }
+}

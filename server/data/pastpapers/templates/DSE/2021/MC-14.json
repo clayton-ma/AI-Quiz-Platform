@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "int": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "v": 1
+  },
+  "stem": "Let $m$ and $n$ be real constants. Which of the following statements about the graph of $y=(m-x)^2+n$ must be true?\nI. The graph opens upwards.\nII. The $y$-intercept of the graph is positive.\nIII. {{v == 1 ? \"The graph passes through the point\" : \"The axis of symmetry of the graph is\"}} ${{v == 1 ? \"(n,\\\\ m)\" : \"x=m\"}}$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "v == 1 ? 0 : 2",
+  "order": "fixed",
+  "steps": [
+   "I: $y=(x-m)^2+n$; the coefficient of $x^2$ is $1>0$, so the graph opens upwards. True.",
+   "II: the $y$-intercept is $m^2+n$, which is negative when, e.g., $m=0$, $n=-1$. Not necessarily true.",
+   "{{v == 1 ? \"III: at x = n, y = (m − n)² + n, which need not equal m (e.g. m = 0, n = 1 gives y = 2). Not necessarily true.\" : \"III: the vertex is (m, n), so the axis of symmetry is x = m. True.\"}}"
+  ]
+ }
+}

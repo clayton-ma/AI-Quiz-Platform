@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "bb": {
+    "int": [
+     91,
+     115
+    ]
+   },
+   "t": {
+    "int": [
+     30,
+     55
+    ]
+   },
+   "ans": {
+    "expr": "bb + t - 90"
+   },
+   "tC": {
+    "expr": "-30"
+   },
+   "tA": {
+    "expr": "150"
+   },
+   "tD": {
+    "expr": "tC + 2*t"
+   },
+   "tB": {
+    "expr": "tC - 2*ans"
+   },
+   "Bx": {
+    "expr": "5*cosd(tB)"
+   },
+   "By": {
+    "expr": "5*sind(tB)"
+   },
+   "wx": {
+    "expr": "5*cosd(tD) - Bx"
+   },
+   "wy": {
+    "expr": "5*sind(tD) - By"
+   },
+   "ux": {
+    "expr": "cosd(tC)"
+   },
+   "uy": {
+    "expr": "sind(tC)"
+   },
+   "lam": {
+    "expr": "(Bx*wy - By*wx)/(ux*wy - uy*wx)"
+   }
+  },
+  "original": {
+   "bb": 96,
+   "t": 41
+  },
+  "constraints": [
+   "ans < 90 - t + 40",
+   "ans > 20",
+   "tB > -210",
+   "2*t + 2*ans < 180"
+  ],
+  "stem": "In the figure, $AC$ is a diameter of the circle $ABCD$. Denote the point of intersection of $AC$ and $BD$ by $E$. It is given that $TD$ is the tangent to the circle at $D$. If $\\angle BEC={{bb}}^\\circ$ and $\\angle CDT={{t}}^\\circ$, then $\\angle CDE=$",
+  "figure": {
+   "width": 280,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "5*cosd(tA)",
+     "5*sind(tA)"
+    ],
+    "C": [
+     "5*cosd(tC)",
+     "5*sind(tC)"
+    ],
+    "D": [
+     "5*cosd(tD)",
+     "5*sind(tD)"
+    ],
+    "B": [
+     "5*cosd(tB)",
+     "5*sind(tB)"
+    ],
+    "T": [
+     "5*cosd(tD) + 4*sind(tD)",
+     "5*sind(tD) - 4*cosd(tD)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 5
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "T"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "point",
+     "at": [
+      "lam*ux",
+      "lam*uy"
+     ],
+     "label": "E",
+     "pos": "n"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans+1}}^\\circ$",
+    "value": "ans+1"
+   },
+   {
+    "text": "${{ans+5}}^\\circ$",
+    "value": "ans+5"
+   },
+   {
+    "text": "${{ans+8}}^\\circ$",
+    "value": "ans+8"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle CAD=\\angle CDT={{t}}^\\circ$ (∠ in alt. segment).",
+   "$\\angle ADC=90^\\circ$ (∠ in semi-circle), so $\\angle ACD=90^\\circ-{{t}}^\\circ={{90-t}}^\\circ$.",
+   "$\\angle DEC=180^\\circ-{{bb}}^\\circ={{180-bb}}^\\circ$ (adj. ∠s on st. line).",
+   "In $\\triangle CDE$: $\\angle CDE=180^\\circ-{{180-bb}}^\\circ-{{90-t}}^\\circ={{ans}}^\\circ$."
+  ]
+ }
+}

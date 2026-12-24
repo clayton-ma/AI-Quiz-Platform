@@ -1,0 +1,28 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "$(a-{{k|coef}}b)(a^2+{{k|coef}}ab-b^2)=$",
+  "choices": [
+   "$(a-{{k|coef}}b)^3$",
+   "$a^3-{{k^3|coef}}b^3$",
+   "$a^3-{{1 + k^2}}ab^2+{{k|coef}}b^3$",
+   "$a^3-{{2*k}}a^2b+{{1 + k^2}}ab^2+{{k|coef}}b^3$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "$=a^3+{{k|coef}}a^2b-ab^2-{{k|coef}}a^2b-{{k^2|coef}}ab^2+{{k|coef}}b^3=a^3-{{1 + k^2}}ab^2+{{k|coef}}b^3$"
+  ]
+ }
+}

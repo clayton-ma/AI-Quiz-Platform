@@ -1,0 +1,65 @@
+# HKDSE / HKCEE Maths past-paper bank
+
+Public practice of every HKDSE (2012 SP – 2025) and HKCEE (1990 – 2011) Mathematics
+question, by **topic** or by **year**, as **MC**, **short (SQ)** or **long (LQ)** questions.
+Each practice question is a re-typed *template*: its numbers and figure change on every
+attempt, and the worked solution is generated for the student's numbers.
+
+* `/pastpaper` — browse by topic / year, start practice (no login needed)
+* `/pastpaper/practice?topic=VAR&type=MC` — random practice set
+* `/pastpaper/q/<id>?seed=abc` — one question; the seed reproduces the same numbers
+  (share it with a class); `seed=original` shows the real paper's numbers
+* `/pastpaper/review/<id>` — admin review screen
+
+## Copyright
+
+The original scans are HKEAA copyright. They are **never committed** (`server/storage/` is
+git-ignored) and the API only serves them to admins (`GET /questions/:id/image`). The public
+only sees question metadata (paper, number, topics, HKEAA accuracy) and approved re-typed
+templates.
+
+## Setup
+
+```bash
+# 1. Build the catalog and copy the scans (re-run whenever the topic map changes)
+python -I server/scripts/build_catalog.py --source "<path to>/Teaching Resources/Mathematics/MATH"
+#    -> server/data/pastpapers/catalog.json   (metadata, committed)
+#    -> server/storage/pastpapers/...          (scans, NOT committed; copy to the server separately)
+
+# 2. Load it into MongoDB (safe to re-run; never touches templates)
+cd server && npm run seed:pastpapers          # add --overwrite-topics to re-apply spreadsheet topics
+
+# 3. Make yourself an admin (register in the web app first)
+npm run make-admin -- you@example.com
+```
+
+Environment (server `.env`): `GEMINI_API_KEY` (already used), optional
+`GEMINI_TEMPLATE_MODEL` (default `gemini-3-flash-preview`; a Pro model drafts harder
+questions better), optional `PASTPAPER_STORAGE` (scan folder; default `server/storage/pastpapers`).
+
+Data sources: `HKDSE Maths Topic Map 2012-2025.xlsx` (topics, MC keys, accuracy, LQ parts)
+and `MATHS pastpaper MC solution.xlsx` (HKCEE MC keys). Currently 2,211 questions,
+971 with scans. Missing scans: 2024 MC (all 45), 2021 MC Q1–4 & Q19, 2025 P1 Q7–9 & Q16, and
+all HKCEE questions (only whole-paper PDFs exist) — upload crops on the review screen.
+
+## Review workflow (admin)
+
+1. On `/pastpaper`, filter (e.g. topic, *Template status: No template*) and click a question.
+   Prev / Next walk through that filtered list.
+2. **Draft from scan** — Gemini reads the scan and writes a template (~1–3 min).
+3. Check the automatic report: original numbers reproduce the paper, the original MC answer
+   matches the official key, 40 random versions render, enough variety.
+4. Press **New numbers** a few times in the preview; compare **Original** with the scan.
+5. Fix the JSON directly, or type instructions and press **Improve current**.
+6. **Approve** (only possible when the report has no errors) — it is live immediately.
+   **Unpublish** takes it down again.
+
+Template format: [`server/src/data/templateSpec.md`](../server/src/data/templateSpec.md)
+(the same file is the AI's instructions, so improving it improves the drafts).
+
+## Tests
+
+```bash
+cd server && npm run test:pastpapers        # API (in-memory MongoDB)
+cd client/webapp && npm run test:engine     # template engine
+```

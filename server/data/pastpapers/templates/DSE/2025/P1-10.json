@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "int": [
+     -7,
+     7
+    ],
+    "step": 2
+   },
+   "b": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "h": {
+    "expr": "2*b - rr"
+   },
+   "k": {
+    "expr": "2*c - rr*b"
+   },
+   "C0": {
+    "expr": "-rr*c"
+   },
+   "R": {
+    "expr": "-2*d^3 + h*d^2 - k*d + C0"
+   },
+   "D": {
+    "expr": "b^2 - 4*c"
+   },
+   "rat": {
+    "expr": "abs(sqrt(D) - round(sqrt(D))) < 1e-9"
+   },
+   "q1": {
+    "expr": "(-b + sqrt(D))/2"
+   },
+   "q2": {
+    "expr": "(-b - sqrt(D))/2"
+   }
+  },
+  "original": {
+   "rr": 5,
+   "b": -2,
+   "c": -3,
+   "d": 2
+  },
+  "constraints": [
+   "D > 0",
+   "C0 != 0",
+   "R != 0"
+  ],
+  "stem": "Let $f(x)=2x^3+hx^2+kx{{C0|signed}}$, where $h$ and $k$ are constants. When $f(x)$ is divided by $x+{{d}}$, the remainder is ${{R}}$. It is given that $f(x)$ is divisible by $2x{{-rr|signed}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $h$ and $k$.",
+    "answer": "$h={{h}}$, $k={{k}}$",
+    "steps": [
+     "$f({{-d}})={{R}}$: $2({{-d}})^3+h({{-d}})^2+k({{-d}}){{C0|signed}}={{R}}$, i.e. ${{d^2}}h-{{d|coef}}k={{R + 2*d^3 - C0}}$ ... (1)",
+     "$f\\left({{rr/2|frac}}\\right)=0$ (factor theorem). Multiplying by $4$: ${{rr^2|coef}}h{{2*rr|sc}}k={{-rr^3 - 4*C0}}$ ... (2)",
+     "Solving (1) and (2): $h={{h}}$ and $k={{k}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Someone claims that all the roots of the equation $f(x)=0$ are rational numbers. Do you agree? Explain your answer.",
+    "answer": "{{rat ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "$f(x)=2x^3{{h|sc}}x^2{{k|sc}}x{{C0|signed}}=(2x{{-rr|signed}})(x^2{{b|sc}}x{{c|signed}})$ (long division).",
+     "For $x^2{{b|sc}}x{{c|signed}}=0$: $\\Delta=({{b}})^2-4({{c}})={{D}}$.",
+     "{{rat ? \"Δ is a perfect square, so the roots of this quadratic are rational:\" : \"Δ is not a perfect square, so the roots of this quadratic are irrational:\"}} $x=\\dfrac{ {{-b}}\\pm\\sqrt{ {{D}} } }{2}{{rat ? \"=\" : \"\\\\approx \"}}{{q1|num}}$ or ${{q2|num}}$.",
+     "{{rat ? \"All the roots of f(x) = 0 are rational, so I agree.\" : \"Although x = \" }}${{rat ? \"\" : texfrac(rr, 2)}}${{rat ? \"\" : \" is rational, the other two roots are not, so I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

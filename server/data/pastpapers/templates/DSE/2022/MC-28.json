@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "t": {
+    "int": [
+     0,
+     9
+    ]
+   },
+   "m": {
+    "choice": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ]
+   },
+   "cnt": {
+    "expr": "(mod(100*h + 0 + t, m) == 0 ? 1 : 0) + (mod(100*h + 10 + t, m) == 0 ? 1 : 0) + (mod(100*h + 20 + t, m) == 0 ? 1 : 0) + (mod(100*h + 30 + t, m) == 0 ? 1 : 0) + (mod(100*h + 40 + t, m) == 0 ? 1 : 0) + (mod(100*h + 50 + t, m) == 0 ? 1 : 0) + (mod(100*h + 60 + t, m) == 0 ? 1 : 0) + (mod(100*h + 70 + t, m) == 0 ? 1 : 0) + (mod(100*h + 80 + t, m) == 0 ? 1 : 0) + (mod(100*h + 90 + t, m) == 0 ? 1 : 0)"
+   },
+   "fd": {
+    "expr": "(mod(100*h + 0 + t, m) == 0 ? 0 : (mod(100*h + 10 + t, m) == 0 ? 1 : (mod(100*h + 20 + t, m) == 0 ? 2 : (mod(100*h + 30 + t, m) == 0 ? 3 : (mod(100*h + 40 + t, m) == 0 ? 4 : (mod(100*h + 50 + t, m) == 0 ? 5 : (mod(100*h + 60 + t, m) == 0 ? 6 : (mod(100*h + 70 + t, m) == 0 ? 7 : (mod(100*h + 80 + t, m) == 0 ? 8 : (mod(100*h + 90 + t, m) == 0 ? 9 : -1))))))))))"
+   }
+  },
+  "original": {
+   "h": 5,
+   "t": 2,
+   "m": 7
+  },
+  "constraints": [
+   "cnt >= 1",
+   "cnt < 10",
+   "1/m != cnt/10",
+   "(cnt + 1)/10 != 1/m",
+   "cnt/9 != 1/m"
+  ],
+  "stem": "${{h}}\\blacklozenge{{t}}$ is a 3-digit number, where $\\blacklozenge$ is an integer from $0$ to $9$ inclusive. Find the probability that the 3-digit number is divisible by ${{m}}$.",
+  "choices": [
+   "${{(cnt + 1)/10|frac}}$",
+   "${{1/m|frac}}$",
+   "${{cnt/9|frac}}$",
+   "${{cnt/10|frac}}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "There are $10$ equally likely values of $\\blacklozenge$.",
+   "Checking ${{100*h + t}},\\ {{100*h + 10 + t}},\\ \\ldots,\\ {{100*h + 90 + t}}$: exactly ${{cnt}}$ of them are divisible by ${{m}}$ (the smallest is ${{100*h + 10*fd + t}}$).",
+   "Probability $=\\dfrac{ {{cnt}} }{10}={{cnt/10|frac}}$"
+  ]
+ }
+}

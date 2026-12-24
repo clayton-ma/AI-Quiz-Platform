@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "x1": {
+    "int": [
+     -6,
+     0
+    ]
+   },
+   "x2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "A": {
+    "expr": "-B*(x1 + h)^2"
+   },
+   "v": {
+    "expr": "A + B*(x2 + h)^2"
+   },
+   "f0": {
+    "expr": "A + B*h^2"
+   },
+   "s": {
+    "expr": "-A - B*m^2"
+   }
+  },
+  "original": {
+   "B": 3,
+   "h": 4,
+   "x1": -3,
+   "x2": 2,
+   "m": 0
+  },
+  "constraints": [
+   "x1 + h != 0",
+   "s != 0",
+   "x1 != -h - m",
+   "x1 != -h + m"
+  ],
+  "stem": "It is given that $\\mathrm{f}(x)$ is partly constant and partly varies as $(x+{{h}})^2$. Suppose that $\\mathrm{f}({{x1}})=0$ and $\\mathrm{f}({{x2}})={{v}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mathrm{f}(0)$.",
+    "answer": "${{f0}}$",
+    "steps": [
+     "Let $\\mathrm{f}(x)=p+q(x+{{h}})^2$, where $p$ and $q$ are non-zero constants.",
+     "$p+{{(x1 + h)^2}}q=0$ and $p+{{(x2 + h)^2}}q={{v}}$. Solving, $q={{B}}$ and $p={{A}}$.",
+     "$\\mathrm{f}(0)={{A}}+{{B}}({{h}})^2={{f0}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Denote the graph of $y=\\mathrm{f}(x){{s|signed}}$ by $G$.\n(i) Write down the $y$-intercept of $G$.\n(ii) Find the $x$-intercept(s) of $G$.",
+    "answer": "(i) ${{f0 + s}}$; (ii) ${{m == 0 ? -h : -h - m}}${{m == 0 ? \"\" : \" and $\"}}{{m == 0 ? \"\" : -h + m}}{{m == 0 ? \"\" : \"$\"}}",
+    "steps": [
+     "(i) $y$-intercept $=\\mathrm{f}(0){{s|signed}}={{f0 + s}}$",
+     "(ii) ${{A}}+{{B|coef}}(x+{{h}})^2{{s|signed}}=0\\Rightarrow (x+{{h}})^2={{m^2}}\\Rightarrow x={{m == 0 ? -h : -h - m}}${{m == 0 ? \"\" : \" or $x=\"}}{{m == 0 ? \"\" : -h + m}}{{m == 0 ? \"\" : \"$\"}}"
+    ]
+   }
+  ]
+ }
+}

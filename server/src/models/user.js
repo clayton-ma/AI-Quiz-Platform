@@ -8,6 +8,7 @@ import bcrypt from "bcrypt";
  * @property {string} firstname - User's given name.
  * @property {string} lastname - User's family name.
  * @property {string} status - Account status (pending, active, inactive).
+ * @property {string} role - "user" or "admin". Admins review past-paper templates.
  */
 
 /** @type {Schema} */
@@ -36,6 +37,11 @@ const userSchema = new mongoose.Schema({
     enum: ["pending", "active", "inactive"],
     required: true,
     default: "pending",
+  },
+  role: {
+    type: String,
+    enum: ["user", "admin"],
+    default: "user",
   },
 });
 

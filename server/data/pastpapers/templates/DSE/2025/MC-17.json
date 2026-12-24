@@ -1,0 +1,201 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     14
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "m": {
+    "expr": "[2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4][i]"
+   },
+   "a": {
+    "expr": "[1, 1, 2, 2, 3, 3, 1, 2, 2, 3, 1, 1, 2, 3][i]"
+   },
+   "b": {
+    "expr": "[2, 3, 1, 3, 1, 2, 2, 1, 3, 2, 2, 3, 1, 1][i]"
+   },
+   "k": {
+    "expr": "[3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 3, 2, 3][i]"
+   },
+   "T": {
+    "expr": "c*[27, 9, 27, 9, 9, 9, 16, 16, 16, 16, 25, 25, 25, 25][i]"
+   },
+   "W": {
+    "expr": "1 + m"
+   },
+   "Hh": {
+    "expr": "a + b"
+   },
+   "Gx": {
+    "expr": "W*k/(k+1)"
+   },
+   "t": {
+    "expr": "m/(Gx - 1)"
+   },
+   "cgh": {
+    "expr": "(W - Gx)*(t*Hh - Hh)/2"
+   },
+   "sc": {
+    "expr": "T/cgh"
+   },
+   "N": {
+    "expr": "round((b + Gx*Hh)/2*sc)"
+   },
+   "Nsw": {
+    "expr": "round((a + Gx*Hh)/2*sc)"
+   },
+   "PA": {
+    "expr": "round(W*Hh*sc)"
+   },
+   "AFE": {
+    "expr": "round(a/2*sc)"
+   },
+   "EB": {
+    "expr": "PA - N - AFE"
+   },
+   "og": {
+    "expr": "m == 3 and a == 2 and b == 3 and k == 2 and T == 16"
+   },
+   "d2": {
+    "expr": "og ? 105 : EB"
+   },
+   "d3": {
+    "expr": "og ? 115 : PA - AFE"
+   },
+   "sh": {
+    "expr": "0.25*Hh"
+   },
+   "xs": {
+    "expr": "1.7*Hh/W"
+   }
+  },
+  "original": {
+   "i": 9,
+   "c": 1
+  },
+  "constraints": [
+   "T <= 60",
+   "abs((b + Gx*Hh)/2*sc - round((b + Gx*Hh)/2*sc)) < 1e-9",
+   "abs((a + Gx*Hh)/2*sc - round((a + Gx*Hh)/2*sc)) < 1e-9",
+   "abs(W*Hh*sc - round(W*Hh*sc)) < 1e-9",
+   "abs(a/2*sc - round(a/2*sc)) < 1e-9",
+   "N != Nsw",
+   "N != d2",
+   "N != d3",
+   "Nsw != d2",
+   "Nsw != d3",
+   "d2 != d3",
+   "PA <= 600"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram. Let $E$, $F$ and $G$ be points lying on $AB$, $AD$ and $CD$ respectively such that $BE={{m}}AE$, ${{a|coef}}DF={{b|coef}}AF$ and $DG={{k|coef}}CG$. It is given that $BC$ produced and $EG$ produced meet at the point $H$. If the area of $\\triangle CGH$ is ${{T}}$ cm², then the area of the quadrilateral $DFEG$ is",
+  "figure": {
+   "width": 300,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "W*xs",
+     0
+    ],
+    "C": [
+     "W*xs + sh",
+     "Hh"
+    ],
+    "D": [
+     "sh",
+     "Hh"
+    ],
+    "E": [
+     "xs",
+     0
+    ],
+    "F": [
+     "sh*a/Hh",
+     "a"
+    ],
+    "G": [
+     "sh + Gx*xs",
+     "Hh"
+    ],
+    "H": [
+     "W*xs + sh*t",
+     "t*Hh"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{Nsw}}$ cm²",
+    "value": "Nsw"
+   },
+   {
+    "text": "${{N}}$ cm²",
+    "value": "N"
+   },
+   {
+    "text": "${{d2}}$ cm²",
+    "value": "d2"
+   },
+   {
+    "text": "${{d3}}$ cm²",
+    "value": "d3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $AE=x$. Then $AB=CD={{W}}x$, $EB={{m}}x$, $CG=\\dfrac{CD}{ {{k+1}} }={{W/(k+1)|frac}}x$ and $AF=\\dfrac{ {{a}} }{ {{Hh}} }AD$.",
+   "$CG\\parallel EB$, so $\\triangle CGH\\sim\\triangle BEH$ and $\\dfrac{CH}{BH}=\\dfrac{CG}{BE}={{(W-Gx)/m|frac}}$. Hence $CH={{t-1|frac}}\\,BC$.",
+   "Let $S$ be the area of $ABCD$. Area of $\\triangle CGH=\\dfrac12\\cdot\\dfrac{CG}{CD}\\cdot\\dfrac{CH}{BC}\\cdot S={{cgh/(W*Hh)|frac}}S={{T}}$, so $S={{PA}}$ cm².",
+   "Area of $\\triangle AFE=\\dfrac12\\cdot\\dfrac{AE}{AB}\\cdot\\dfrac{AF}{AD}\\cdot S={{AFE}}$ cm²; area of trapezium $EBCG=\\dfrac12\\cdot\\dfrac{EB+CG}{AB}\\cdot S={{EB}}$ cm².",
+   "Area of $DFEG={{PA}}-{{AFE}}-{{EB}}={{N}}$ cm²"
+  ]
+ }
+}

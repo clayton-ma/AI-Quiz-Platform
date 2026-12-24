@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "cf": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "E": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "rp": {
+    "expr": "[3, 2, 4, 3][ti]"
+   },
+   "rq": {
+    "expr": "[2, 1, 3, 1][ti]"
+   },
+   "rt": {
+    "expr": "rp/rq"
+   },
+   "a": {
+    "expr": "m*rq^5"
+   },
+   "T3": {
+    "expr": "a*rt^2"
+   },
+   "T6": {
+    "expr": "a*rt^5"
+   },
+   "X": {
+    "expr": "log10(cf*10^E*(rt - 1)/a + 1)/log10(rt)"
+   },
+   "n": {
+    "expr": "floor(X) + 1"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "m": 2,
+   "cf": 8,
+   "E": 18
+  },
+  "constraints": [
+   "a <= 300",
+   "abs(X - round(X)) > 0.001"
+  ],
+  "stem": "The 3rd term and the 6th term of a geometric sequence are ${{T3}}$ and ${{T6}}$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the 1st term of the sequence.",
+    "answer": "${{a}}$",
+    "steps": [
+     "Let $a$ and $r$ be the 1st term and the common ratio. $ar^2={{T3}}$ and $ar^5={{T6}}$.",
+     "$r^3=\\dfrac{ {{T6}} }{ {{T3}} }={{rt^3|frac}}\\Rightarrow r={{rt|frac}}$, so $a=\\dfrac{ {{T3}} }{\\left({{rt|frac}}\\right)^2}={{a}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the least value of $n$ such that the sum of the first $n$ terms of the sequence is greater than ${{cf}}\\times 10^{ {{E}} }$.",
+    "answer": "${{n}}$",
+    "steps": [
+     "$\\dfrac{ {{a}}\\left(\\left({{rt|frac}}\\right)^n-1\\right)}{ {{rt|frac}}-1}>{{cf}}\\times 10^{ {{E}} }$",
+     "$\\left({{rt|frac}}\\right)^n>\\dfrac{ {{cf}}\\times 10^{ {{E}} }\\times {{rt - 1|frac}} }{ {{a}} }+1$",
+     "$n\\log {{rt|frac}}>\\log\\left(\\dfrac{ {{cf}}\\times 10^{ {{E}} }\\times {{rt - 1|frac}} }{ {{a}} }+1\\right)\\Rightarrow n>{{X|dp(4)}}$",
+     "The least value of $n$ is ${{n}}$."
+    ]
+   }
+  ]
+ }
+}

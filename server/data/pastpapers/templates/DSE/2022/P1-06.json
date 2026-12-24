@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "f": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "hh": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "e": {
+    "expr": "k*(a*b + 1) - a*c"
+   },
+   "h": {
+    "expr": "k + hh"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "c": 2,
+   "k": 2,
+   "f": 2,
+   "hh": 2
+  },
+  "constraints": [
+   "e > 0"
+  ],
+  "stem": "Consider the compound inequality\n\n$-{{a}}({{b}}x+{{c}})>x+{{e}}$ or ${{f}}x\\le -{{f*h}}$ ............ (*).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Solve (*).",
+    "answer": "$x<{{-k}}$",
+    "steps": [
+     "$-{{a*b}}x-{{a*c}}>x+{{e}}\\Rightarrow -{{a*b + 1}}x>{{e + a*c}}\\Rightarrow x<{{-k}}$",
+     "${{f}}x\\le -{{f*h}}\\Rightarrow x\\le {{-h}}$",
+     "Combining with \"or\": $x<{{-k}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the greatest integer satisfying (*).",
+    "answer": "${{-k - 1}}$",
+    "steps": [
+     "The greatest integer less than ${{-k}}$ is ${{-k - 1}}$."
+    ]
+   }
+  ]
+ }
+}

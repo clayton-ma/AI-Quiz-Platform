@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "U": {
+    "expr": "[2, 2, 2, 2, 2, 3, 3, 1, 1, 1, 2, 2][ti]"
+   },
+   "W": {
+    "expr": "[37, 1, 1, 1, 13, 2, 2, 16, 40, 40, 19, 37][ti]"
+   },
+   "r1": {
+    "expr": "[5, 2, 3, 4, 3, 2, 3, 3, 3, 4, 2, 2][ti]"
+   },
+   "r2": {
+    "expr": "[-3, -1, -1, -1, -2, -1, -1, 1, 4, 3, 1, -5][ti]"
+   },
+   "c": {
+    "expr": "[-67, -16, -55, -130, -16, -23, -81, 23, 101, 101, 26, 68][ti]"
+   },
+   "q1": {
+    "expr": "[6, 4, 6, 8, 4, 6, 9, 5, 8, 8, 8, -4][ti]"
+   },
+   "q0": {
+    "expr": "[7, 9, 19, 33, 5, 13, 28, 2, 5, 5, 3, -3][ti]"
+   },
+   "disc": {
+    "expr": "[-20, -56, -116, -200, -24, -120, -255, 17, 44, 44, 40, 40][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The polynomial $\\mathrm{p}(x)$ is divisible by $x-{{r1}}$. When $\\mathrm{p}(x)$ is divided by $x^2+x+1$, the quotient and the remainder are ${{U|coef}}x^2-{{W}}$ and $cx+c-1$ respectively, where $c$ is a constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $c$.",
+    "answer": "$c={{c}}$",
+    "steps": [
+     "$\\mathrm{p}(x)=(x^2+x+1)({{U|coef}}x^2-{{W}})+cx+c-1$",
+     "$\\mathrm{p}({{r1}})=0\\Rightarrow ({{r1^2 + r1 + 1}})({{U*r1^2 - W}})+{{r1 + 1}}c-1=0\\Rightarrow c={{c}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Prove that $x{{-r2|signed}}$ is a factor of $\\mathrm{p}(x)$.",
+    "answer": "$\\mathrm{p}({{r2}})=0$, so it is a factor.",
+    "steps": [
+     "$\\mathrm{p}({{r2}})=({{r2^2 + r2 + 1}})({{U*r2^2 - W}}){{c*r2 + c - 1|signed}}=0$",
+     "By the factor theorem, $x{{-r2|signed}}$ is a factor of $\\mathrm{p}(x)$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Someone claims that all the roots of the equation $\\mathrm{p}(x)=0$ are real numbers. Is the claim correct? Explain your answer.",
+    "answer": "{{disc > 0 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "$\\mathrm{p}(x)=(x-{{r1}})(x{{-r2|signed}})({{U|coef}}x^2{{q1|sc}}x{{q0|signed}})$",
+     "For ${{U|coef}}x^2{{q1|sc}}x{{q0|signed}}=0$: $\\Delta=({{q1}})^2-4({{U}})({{q0}})={{disc}}$ {{disc > 0 ? \"> 0\" : \"< 0\"}}.",
+     "{{disc > 0 ? \"So all four roots are real. The claim is correct.\" : \"So this quadratic has no real roots, and p(x) = 0 has non-real roots. The claim is not correct.\"}}"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "al": {
+    "expr": "p - 2*h"
+   },
+   "be": {
+    "expr": "-(p - h)^2 - q"
+   },
+   "w": {
+    "expr": "2*al - q"
+   }
+  },
+  "original": {
+   "p": 8,
+   "h": 9,
+   "q": 6
+  },
+  "constraints": [
+   "p != h",
+   "al != 0",
+   "w != al",
+   "w != be",
+   "w != -q",
+   "al != be",
+   "al != -q",
+   "be != -q"
+  ],
+  "stem": "If $\\alpha$ and $\\beta$ are constants such that $(x-{{p}})(x+\\alpha)-{{q}}\\equiv(x-{{h}})^2+\\beta$, then $\\beta=$",
+  "choices": [
+   {
+    "text": "${{w}}$",
+    "value": "w"
+   },
+   {
+    "text": "${{al}}$",
+    "value": "al"
+   },
+   {
+    "text": "${{be}}$",
+    "value": "be"
+   },
+   {
+    "text": "${{-q}}$",
+    "value": "-q"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "L.H.S. $=x^2+(\\alpha-{{p}})x-{{p}}\\alpha-{{q}}$; R.H.S. $=x^2-{{2*h}}x+{{h^2}}+\\beta$",
+   "$\\alpha-{{p}}=-{{2*h}}\\Rightarrow \\alpha={{al}}$",
+   "$-{{p}}({{al}})-{{q}}={{h^2}}+\\beta\\Rightarrow \\beta={{be}}$"
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "bb": {
+    "choice": [
+     4,
+     6
+    ]
+   },
+   "E": {
+    "expr": "(s + 3*p - bb)/2"
+   }
+  },
+  "original": {
+   "s": 1,
+   "p": 3,
+   "bb": 6
+  },
+  "constraints": [
+   "abs(E - round(E)) < 1e-9",
+   "E != 0",
+   "E != 1",
+   "E != 5",
+   "E != 6"
+  ],
+  "stem": "$\\dfrac{({{2^s}}^n)(8^{ {{p|coef}}n})}{ {{2^bb}}^n}=$",
+  "choices": [
+   "$4^{ {{E - 1|coef}}n}$",
+   "$4^{ {{E|coef}}n}$",
+   "$4^{ {{E - 5|coef}}n}$",
+   "$4^{ {{E - 6|coef}}n}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$=\\dfrac{2^{ {{s|coef}}n}\\cdot 2^{ {{3*p}}n}}{2^{ {{bb}}n}}=2^{ {{s + 3*p - bb}}n}=(2^2)^{ {{E|coef}}n}=4^{ {{E|coef}}n}$"
+  ]
+ }
+}

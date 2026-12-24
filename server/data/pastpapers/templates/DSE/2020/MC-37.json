@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "k": {
+    "expr": "(a*(c^2 + 1) + 2*b*c)/(c^2 - 1)"
+   },
+   "re1": {
+    "expr": "(a + k)/2"
+   },
+   "re2": {
+    "expr": "(c*k - b)/(c^2 + 1)"
+   },
+   "im": {
+    "expr": "(k - a)/2"
+   },
+   "df": {
+    "expr": "re1 - re2"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 5,
+   "c": 2
+  },
+  "constraints": [
+   "abs(k - round(k)) < 1e-9",
+   "abs(df - round(df)) < 1e-9",
+   "df != 0",
+   "df != k",
+   "df != -2*k",
+   "k <= 40"
+  ],
+  "stem": "Define $z_1=\\dfrac{ {{a}}+ki}{1+i}$ and $z_2=\\dfrac{k+{{b}}i}{ {{c}}-i}$, where $k$ is a real number. If the imaginary part of $z_1$ is equal to the imaginary part of $z_2$, then $z_1-z_2=$",
+  "choices": [
+   "${{-2*k}}$",
+   "$0$",
+   "${{df}}$",
+   "${{k}}$"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$z_1=\\dfrac{({{a}}+ki)(1-i)}{2}=\\dfrac{ {{a}}+k}{2}+\\dfrac{k-{{a}}}{2}i$",
+   "$z_2=\\dfrac{(k+{{b}}i)({{c}}+i)}{ {{c^2 + 1}} }=\\dfrac{ {{c}}k-{{b}} }{ {{c^2 + 1}} }+\\dfrac{k+{{b*c}}}{ {{c^2 + 1}} }i$",
+   "$\\dfrac{k-{{a}}}{2}=\\dfrac{k+{{b*c}}}{ {{c^2 + 1}} }\\Rightarrow k={{k}}$",
+   "$z_1={{re1}}+{{im}}i$, $z_2={{re2}}+{{im}}i$, so $z_1-z_2={{df}}$."
+  ]
+ }
+}

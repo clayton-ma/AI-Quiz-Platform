@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "f": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "X0": {
+    "int": [
+     -3,
+     5
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "w": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "k": {
+    "expr": "c*d*e - a"
+   },
+   "b": {
+    "expr": "X0*k - c*d*f"
+   },
+   "X1": {
+    "expr": "X0 + w"
+   },
+   "g": {
+    "expr": "h*X1"
+   }
+  },
+  "original": {
+   "a": 7,
+   "c": 4,
+   "d": 2,
+   "e": 3,
+   "f": 1,
+   "X0": 2,
+   "h": 5,
+   "w": 7
+  },
+  "constraints": [
+   "k > 0",
+   "b != 0",
+   "gcd(a, c) == 1",
+   "g > 0"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Solve the inequality $\\dfrac{ {{a}}x{{b|signed}} }{ {{c}} }\\le {{d}}({{e}}x-{{f}})$.",
+    "answer": "$x\\ge {{X0}}$",
+    "steps": [
+     "${{a}}x{{b|signed}}\\le {{c*d}}({{e}}x-{{f}})={{c*d*e}}x-{{c*d*f}}$",
+     "${{b + c*d*f}}\\le {{k}}x$",
+     "$x\\ge {{X0}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the number of integers satisfying both inequalities $\\dfrac{ {{a}}x{{b|signed}} }{ {{c}} }\\le {{d}}({{e}}x-{{f}})$ and ${{g}}-{{h}}x\\ge 0$.",
+    "answer": "${{w + 1}}$",
+    "steps": [
+     "${{g}}-{{h}}x\\ge 0\\Rightarrow x\\le {{X1}}$",
+     "Combining with (a): ${{X0}}\\le x\\le {{X1}}$",
+     "Number of integers $={{X1}}-({{X0}})+1={{w + 1}}$"
+    ]
+   }
+  ]
+ }
+}

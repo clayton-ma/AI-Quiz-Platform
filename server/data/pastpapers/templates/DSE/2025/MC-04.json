@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "u": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "A": {
+    "expr": "1+t"
+   },
+   "Bc": {
+    "expr": "t*u - p"
+   },
+   "C": {
+    "expr": "p*s"
+   }
+  },
+  "original": {
+   "p": 3,
+   "s": 4,
+   "t": 2,
+   "u": 5
+  },
+  "constraints": [
+   "Bc >= 2",
+   "A != Bc"
+  ],
+  "stem": "If $({{p}}c+1)(d-{{s}})={{t}}d({{u}}c-1)$, then $c =$",
+  "choices": [
+   "$\\dfrac{ {{A}}d-{{s}} }{ {{Bc}}d+{{C}} }$",
+   "$\\dfrac{ {{A}}d+{{s}} }{ {{Bc}}d-{{C}} }$",
+   "$\\dfrac{ {{Bc}}d-{{C}} }{ {{A}}d+{{s}} }$",
+   "$\\dfrac{ {{Bc}}d+{{C}} }{ {{A}}d-{{s}} }$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "Expand: ${{p}}cd-{{C}}c+d-{{s}} = {{t*u}}cd-{{t}}d$",
+   "Collect the $c$ terms on one side: $d+{{t}}d-{{s}} = {{t*u}}cd-{{p}}cd+{{C}}c$",
+   "${{A}}d-{{s}} = c({{Bc}}d+{{C}})$, so $c=\\dfrac{ {{A}}d-{{s}} }{ {{Bc}}d+{{C}} }$"
+  ]
+ }
+}

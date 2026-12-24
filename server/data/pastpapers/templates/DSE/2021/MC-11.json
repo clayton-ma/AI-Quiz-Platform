@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "P0": {
+    "expr": "2*t + 3"
+   },
+   "Q0": {
+    "expr": "3*t + 2"
+   },
+   "g": {
+    "expr": "gcd(P0, Q0)"
+   },
+   "ans": {
+    "expr": "(2*t + 1)/(t + 2)"
+   },
+   "dd": {
+    "expr": "(2*t + 1)/(t + 8)"
+   }
+  },
+  "original": {
+   "t": 16
+  },
+  "constraints": [
+   "t != 4",
+   "t != 7",
+   "t != 22"
+  ],
+  "stem": "If $\\alpha$ and $\\beta$ are non-zero numbers such that $\\dfrac{2\\alpha+3\\beta}{3\\alpha+2\\beta}=\\dfrac{ {{P0/g}} }{ {{Q0/g}} }$, then $\\dfrac{2\\alpha+\\beta}{\\alpha+2\\beta}=$",
+  "choices": [
+   "$1$",
+   "$\\dfrac{3}{2}$",
+   "${{ans|frac}}$",
+   "${{dd|frac}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "${{Q0/g}}(2\\alpha+3\\beta)={{P0/g}}(3\\alpha+2\\beta)$ gives $\\alpha={{t}}\\beta$.",
+   "$\\dfrac{2\\alpha+\\beta}{\\alpha+2\\beta}=\\dfrac{ {{2*t}}\\beta+\\beta}{ {{t}}\\beta+2\\beta}=\\dfrac{ {{2*t + 1}} }{ {{t + 2}} }={{ans|frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     16
+    ]
+   },
+   "a": {
+    "expr": "[6, -16, -16, -12, -12, -8, -8, -6, -6, 6, 8, 8, 12, 12, 16, 16][ti]"
+   },
+   "b": {
+    "expr": "[8, -12, 12, -16, 16, -6, 6, -8, 8, -8, -6, 6, -16, 16, -12, 12][ti]"
+   },
+   "rr": {
+    "expr": "[13, 26, 26, 26, 26, 13, 13, 13, 13, 13, 13, 13, 26, 26, 26, 26][ti]"
+   },
+   "d": {
+    "expr": "sqrt(a^2 + b^2)"
+   },
+   "F": {
+    "expr": "a^2 + b^2 - rr^2"
+   },
+   "h": {
+    "expr": "sqrt(rr^2 - d^2/4)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The equation of the circle $C$ is $x^2+y^2{{-2*a|sc}}x{{-2*b|sc}}y{{F|signed}}=0$. Let $G$ be the centre of $C$. Denote the origin by $O$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $OG$.",
+    "answer": "$OG={{d}}$",
+    "steps": [
+     "$G=({{a}},\\ {{b}})$, so $OG=\\sqrt{ ({{a}})^2+({{b}})^2}={{d}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Does $O$ lie inside $C$? Explain your answer.",
+    "answer": "{{d < rr ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Radius $=\\sqrt{ {{a^2}}+{{b^2}}{{-F|signed}} }={{rr}}$. Since $OG={{d}}{{d < rr ? \"<\" : \">\"}}{{rr}}$, $O$ lies {{d < rr ? \"inside\" : \"outside\"}} $C$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "Let $P$ be a moving point in the rectangular coordinate plane such that $OP=GP$. Denote the locus of $P$ by $\\Gamma$. Suppose that $\\Gamma$ cuts $C$ at the points $M$ and $N$. Find the area of the quadrilateral $OMGN$.",
+    "answer": "${{d*h}}$",
+    "steps": [
+     "$\\Gamma$ is the perpendicular bisector of $OG$. Since $M,\\ N$ lie on $\\Gamma$ and on $C$: $OM=GM={{rr}}$ and $ON=GN={{rr}}$, so $OMGN$ is a rhombus.",
+     "The diagonals $OG$ and $MN$ bisect each other at right angles: half of $MN=\\sqrt{ {{rr}}^2-{{d/2}}^2}={{h}}$, so $MN={{2*h}}$.",
+     "Area $=\\dfrac12\\times {{d}}\\times {{2*h}}={{d*h}}$"
+    ]
+   }
+  ]
+ }
+}

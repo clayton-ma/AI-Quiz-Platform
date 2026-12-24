@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "rr": {
+    "expr": "[75, 100][ti]"
+   },
+   "ui": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "wi": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "ux": {
+    "expr": "[3, 4, -3, -4, 3, 4, -3, -4][ui]"
+   },
+   "uy": {
+    "expr": "[-4, -3, -4, -3, 4, 3, 4, 3][ui]"
+   },
+   "wx": {
+    "expr": "[-4, -3, 4, 3, -4, -3, 4, 3][wi]"
+   },
+   "wy": {
+    "expr": "[-3, -4, -3, -4, 3, 4, 3, 4][wi]"
+   },
+   "gx": {
+    "int": [
+     40,
+     130
+    ]
+   },
+   "gy": {
+    "int": [
+     40,
+     130
+    ]
+   },
+   "ax": {
+    "expr": "gx + 25*ux"
+   },
+   "ay": {
+    "expr": "gy + 25*uy"
+   },
+   "bx": {
+    "expr": "gx + rr/5*wx"
+   },
+   "by": {
+    "expr": "gy + rr/5*wy"
+   },
+   "sgn": {
+    "expr": "uy < 0 ? -1 : 1"
+   },
+   "L1": {
+    "expr": "sgn*uy"
+   },
+   "L2": {
+    "expr": "-sgn*ux"
+   },
+   "L3": {
+    "expr": "sgn*(ux*gy - uy*gx)"
+   },
+   "GN": {
+    "expr": "rr^2/125"
+   },
+   "nx": {
+    "expr": "gx + GN/125*25*ux"
+   },
+   "ny": {
+    "expr": "gy + GN/125*25*uy"
+   },
+   "ix": {
+    "expr": "gx + rr/125*25*ux"
+   },
+   "iy": {
+    "expr": "gy + rr/125*25*uy"
+   },
+   "ri": {
+    "expr": "rr - GN"
+   },
+   "K0": {
+    "expr": "ix^2 + iy^2 - ri^2"
+   },
+   "AP": {
+    "expr": "sqrt(125^2 - rr^2)"
+   },
+   "n1": {
+    "expr": "4*ri^2"
+   },
+   "g1": {
+    "expr": "gcd(4*ri^2, 15625)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "ui": 1,
+   "wi": 1,
+   "gx": 83,
+   "gy": 112
+  },
+  "constraints": [
+   "ay > 0",
+   "by > 0",
+   "ax > 0",
+   "bx > 0"
+  ],
+  "stem": "The centre of the circle $C$ is the point $G({{gx}},\\ {{gy}})$. It is found that the point $A({{ax}},\\ {{ay}})$ lies outside $C$. $AP$ and $AQ$ are the tangents to $C$ at the points $P$ and $Q$ respectively. It is given that $C$ passes through the point $({{bx}},\\ {{by}})$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of the straight line passing through $A$ and $G$.",
+    "answer": "${{L1|coef}}x{{L2|sc}}y{{L3|signed}}=0$",
+    "steps": [
+     "Slope of $AG=\\dfrac{ {{ay}}-{{gy}} }{ {{ax}}-{{gx}} }={{uy/ux|frac}}$",
+     "$y-{{gy}}={{uy/ux|frac}}(x-{{gx}})\\Rightarrow {{L1|coef}}x{{L2|sc}}y{{L3|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the coordinates of the point of intersection of $AG$ and $PQ$.",
+    "answer": "$({{nx}},\\ {{ny}})$",
+    "steps": [
+     "Radius $GP=\\sqrt{({{bx}}-{{gx}})^2+({{by}}-{{gy}})^2}={{rr}}$ and $AG=\\sqrt{({{ax}}-{{gx}})^2+({{ay}}-{{gy}})^2}=125$.",
+     "Let $N$ be the intersection. By symmetry $PQ\\perp AG$, and $\\triangle GNP\\sim\\triangle GPA$, so $GN=\\dfrac{GP^2}{AG}=\\dfrac{ {{rr^2}} }{125}={{GN}}$.",
+     "$N=G+\\dfrac{ {{GN}} }{125}(A-G)=({{nx}},\\ {{ny}})$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "Find the equation of the inscribed circle of $\\triangle APQ$.",
+    "answer": "$x^2+y^2{{-2*ix|sc}}x{{-2*iy|sc}}y{{K0|signed}}=0$",
+    "steps": [
+     "The in-centre $I$ lies on $AG$. $GA$ meets $C$ at the mid-point $I$ of arc $PQ$; since $\\angle API=\\angle PQI$ ($\\angle$ in alt. segment) $=\\angle QPI$ (equal chords), $PI$ bisects $\\angle APQ$, so $I$ is the in-centre.",
+     "$I=G+\\dfrac{ {{rr}} }{125}(A-G)=({{ix}},\\ {{iy}})$ and the in-radius $=IN={{rr}}-{{GN}}={{ri}}$.",
+     "Equation: $(x-{{ix}})^2+(y-{{iy}})^2={{ri}}^2$, i.e. $x^2+y^2{{-2*ix|sc}}x{{-2*iy|sc}}y{{K0|signed}}=0$."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "Someone claims that the ratio of the area of the inscribed circle to the area of the circumcircle of $\\triangle APQ$ is $1:4$. Do you agree? Explain your answer.",
+    "answer": "Disagree",
+    "steps": [
+     "$\\angle APG=\\angle AQG=90^\\circ$ (tangent $\\perp$ radius), so $AG$ is a diameter of the circumcircle of $\\triangle APQ$; its radius $=\\dfrac{125}{2}$.",
+     "Ratio $={{ri}}^2:\\left(\\dfrac{125}{2}\\right)^2=4({{ri^2}}):15625={{n1/g1}}:{{15625/g1}}\\ne 1:4$. So I disagree."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "r1": {
+    "int": [
+     -3,
+     8
+    ],
+    "not": [
+     0
+    ]
+   },
+   "r2": {
+    "int": [
+     -3,
+     8
+    ],
+    "not": [
+     0
+    ]
+   },
+   "x1": {
+    "int": [
+     -5,
+     -1
+    ]
+   },
+   "x2": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "expr": "k*(r1 + r2)"
+   },
+   "a": {
+    "expr": "-k*r1*r2"
+   },
+   "H1": {
+    "expr": "a + b*x1"
+   },
+   "H2": {
+    "expr": "a + b*x2"
+   }
+  },
+  "original": {
+   "k": 3,
+   "r1": 4,
+   "r2": 4,
+   "x1": -2,
+   "x2": 5
+  },
+  "constraints": [
+   "r1 <= r2",
+   "b != 0",
+   "a != 0",
+   "H1 != 0",
+   "H2 != 0"
+  ],
+  "stem": "It is given that $h(x)$ is partly constant and partly varies as $x$. Suppose that $h({{x1}})={{H1}}$ and $h({{x2}})={{H2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $h(x)$.",
+    "answer": "$h(x)={{b|coef}}x{{a|signed}}$",
+    "steps": [
+     "Let $h(x)=p+qx$, where $p$ and $q$ are non-zero constants.",
+     "$p{{x1|sc}}q={{H1}}$ and $p{{x2|sc}}q={{H2}}$",
+     "Subtracting: ${{x2 - x1}}q={{H2 - H1}}\\Rightarrow q={{b}}$, so $p={{a}}$.",
+     "$h(x)={{b|coef}}x{{a|signed}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Solve the equation $h(x)={{k}}x^2$.",
+    "answer": "{{r1 == r2 ? \"$x=\" : \"$x=\"}}{{r1}}{{r1 == r2 ? \"$ (repeated)\" : \"$ or $x=\"}}{{r1 == r2 ? \"\" : r2}}{{r1 == r2 ? \"\" : \"$\"}}",
+    "steps": [
+     "${{b|coef}}x{{a|signed}}={{k}}x^2\\Rightarrow {{k}}x^2{{-b|sc}}x{{-a|signed}}=0$",
+     "$x^2{{-(r1 + r2)|sc}}x{{r1*r2|signed}}=0\\Rightarrow (x{{-r1|signed}})(x{{-r2|signed}})=0$",
+     "$x={{r1}}${{r1 == r2 ? \" (repeated root)\" : \" or \"}}{{r1 == r2 ? \"\" : \"$x=\"}}{{r1 == r2 ? \"\" : r2}}{{r1 == r2 ? \"\" : \"$\"}}"
+    ]
+   }
+  ]
+ }
+}

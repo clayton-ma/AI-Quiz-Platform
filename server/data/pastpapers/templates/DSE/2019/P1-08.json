@@ -1,0 +1,203 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     108,
+     162
+    ],
+    "step": 18
+   },
+   "B": {
+    "int": [
+     36,
+     72
+    ],
+    "step": 18
+   },
+   "v1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g2": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "g3": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g4": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "C": {
+    "expr": "270 - A - B"
+   },
+   "v2": {
+    "expr": "v1 + g2"
+   },
+   "v3": {
+    "expr": "v2 + g3"
+   },
+   "v4": {
+    "expr": "v3 + g4"
+   },
+   "mean": {
+    "expr": "(v1*A + v2*B + v3*C + v4*90)/360"
+   },
+   "P": {
+    "expr": "(C + 90)/360"
+   }
+  },
+  "original": {
+   "A": 144,
+   "B": 54,
+   "v1": 2,
+   "g2": 1,
+   "g3": 2,
+   "g4": 2
+  },
+  "constraints": [
+   "C > 0",
+   "C != B",
+   "A > 90",
+   "A > C"
+  ],
+  "stem": "The pie chart below shows the distribution of the numbers of rings owned by the girls in a group.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "view": [
+    -1.2,
+    1.2,
+    -1.2,
+    1.2
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "N": [
+     0,
+     1
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "PA": [
+     "cosd(90 + A)",
+     "sind(90 + A)"
+    ],
+    "PB": [
+     "cosd(90 + A + B)",
+     "sind(90 + A + B)"
+    ]
+   },
+   "items": [
+    {
+     "type": "sector",
+     "center": "O",
+     "r": 1,
+     "from": 0,
+     "to": 90,
+     "label": "{{v4}}"
+    },
+    {
+     "type": "sector",
+     "center": "O",
+     "r": 1,
+     "from": 90,
+     "to": "90 + A",
+     "label": "{{v1}}"
+    },
+    {
+     "type": "sector",
+     "center": "O",
+     "r": 1,
+     "from": "90 + A",
+     "to": "90 + A + B",
+     "label": "{{v2}}"
+    },
+    {
+     "type": "sector",
+     "center": "O",
+     "r": 1,
+     "from": "90 + A + B",
+     "to": 360,
+     "label": "{{v3}}"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "E",
+     "to": "N",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "N",
+     "to": "PA",
+     "label": "{{A}}°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "PA",
+     "to": "PB",
+     "label": "{{B}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.15
+     ],
+     "text": "Distribution of the numbers of rings owned by the girls in the group"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Write down the mode of the distribution.",
+    "answer": "${{v1}}$",
+    "steps": [
+     "The largest sector (${{A}}^\\circ$) corresponds to ${{v1}}$ rings, so the mode is ${{v1}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the mean of the distribution.",
+    "answer": "${{mean}}$",
+    "steps": [
+     "The angle of the sector for ${{v3}}$ rings $=360^\\circ-90^\\circ-{{A}}^\\circ-{{B}}^\\circ={{C}}^\\circ$",
+     "Mean $=\\dfrac{ {{v1}}({{A}})+{{v2}}({{B}})+{{v3}}({{C}})+{{v4}}(90)}{360}={{mean}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If a girl is randomly selected from the group, find the probability that the selected girl owns more than ${{v2}}$ rings.",
+    "answer": "${{P|frac}}$",
+    "steps": [
+     "Required probability $=\\dfrac{ {{C}}+90}{360}={{P|frac}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     10,
+     15,
+     20,
+     25,
+     30,
+     40
+    ]
+   },
+   "pp": {
+    "choice": [
+     12,
+     15,
+     20,
+     24,
+     25,
+     26,
+     30,
+     35
+    ]
+   },
+   "C": {
+    "int": [
+     10,
+     80
+    ]
+   },
+   "Cs": {
+    "expr": "10*C"
+   },
+   "P": {
+    "expr": "Cs*pp/100"
+   },
+   "SP": {
+    "expr": "Cs + P"
+   },
+   "MP": {
+    "expr": "SP/(1 - d/100)"
+   }
+  },
+  "original": {
+   "d": 30,
+   "pp": 26,
+   "C": 30
+  },
+  "constraints": [
+   "abs(P - round(P)) < 1e-9",
+   "abs(MP - round(MP)) < 1e-9"
+  ],
+  "stem": "A fan is sold at a discount of ${{d}}\\%$ on its marked price. After selling the fan, the profit is $\\${{P}}$ and the percentage profit is ${{pp}}\\%$. Find the marked price of the fan.",
+  "answer": "$\\${{MP}}$",
+  "steps": [
+   "Cost $=\\dfrac{ {{P}} }{ {{pp}}\\% }=\\${{Cs}}$",
+   "Selling price $={{Cs}}+{{P}}=\\${{SP}}$",
+   "Marked price $=\\dfrac{ {{SP}} }{1-{{d}}\\%}=\\${{MP}}$"
+  ]
+ }
+}

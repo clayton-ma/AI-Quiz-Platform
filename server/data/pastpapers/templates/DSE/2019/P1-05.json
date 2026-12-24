@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "int": [
+     20,
+     150
+    ]
+   },
+   "pf": {
+    "choice": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40
+    ]
+   },
+   "d": {
+    "choice": [
+     10,
+     15,
+     20,
+     25,
+     30,
+     40
+    ]
+   },
+   "cost": {
+    "expr": "C*10"
+   },
+   "SP": {
+    "expr": "cost*(1 + pf/100)"
+   },
+   "MP": {
+    "expr": "SP/(1 - d/100)"
+   }
+  },
+  "original": {
+   "C": 60,
+   "pf": 15,
+   "d": 25
+  },
+  "constraints": [
+   "abs(SP - round(SP)) < 1e-9",
+   "abs(MP - round(MP)) < 1e-9"
+  ],
+  "stem": "A wallet is sold at a discount of ${{d}}\\%$ on its marked price. The selling price of the wallet is $\\${{SP}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the marked price of the wallet.",
+    "answer": "$\\${{MP}}$",
+    "steps": [
+     "Let $\\$x$ be the marked price. $x(1-{{d}}\\%)={{SP}}$",
+     "$x=\\dfrac{ {{SP}} }{ {{1 - d/100}} }={{MP}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "After selling the wallet, the percentage profit is ${{pf}}\\%$. Find the cost of the wallet.",
+    "answer": "$\\${{cost}}$",
+    "steps": [
+     "Let $\\$y$ be the cost. $y(1+{{pf}}\\%)={{SP}}$",
+     "$y=\\dfrac{ {{SP}} }{ {{1 + pf/100}} }={{cost}}$"
+    ]
+   }
+  ]
+ }
+}

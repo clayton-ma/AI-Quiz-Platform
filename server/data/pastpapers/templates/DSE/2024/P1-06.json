@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     20,
+     25,
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "d": {
+    "choice": [
+     5,
+     10,
+     15,
+     20,
+     25
+    ]
+   },
+   "C": {
+    "int": [
+     40,
+     900
+    ]
+   },
+   "MP": {
+    "expr": "C*(1 + m/100)"
+   },
+   "SP": {
+    "expr": "MP*(1 - d/100)"
+   },
+   "P": {
+    "expr": "SP - C"
+   }
+  },
+  "original": {
+   "m": 40,
+   "d": 25,
+   "C": 260
+  },
+  "constraints": [
+   "P > 0",
+   "abs(P - round(P)) < 1e-9",
+   "abs(MP - round(MP)) < 1e-9",
+   "abs(SP - round(SP)) < 1e-9",
+   "P <= 200"
+  ],
+  "stem": "The marked price of a calculator is ${{m}}\\%$ higher than its cost. The calculator is sold at a discount of ${{d}}\\%$ on its marked price and the profit is $\\${{P}}$. Find the marked price of the calculator.",
+  "answer": "$\\${{MP}}$",
+  "steps": [
+   "Let $\\$x$ be the cost. Marked price $=\\$(1+{{m}}\\%)x=\\${{1 + m/100}}x$.",
+   "$(1-{{d}}\\%)({{1 + m/100}}x)-x={{P}}\\Rightarrow {{(1 + m/100)*(1 - d/100) - 1}}x={{P}}\\Rightarrow x={{C}}$",
+   "Marked price $=\\${{1 + m/100}}({{C}})=\\${{MP}}$"
+  ]
+ }
+}

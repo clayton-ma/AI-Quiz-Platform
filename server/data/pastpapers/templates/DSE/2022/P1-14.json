@@ -1,0 +1,110 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "u": {
+    "int": [
+     -8,
+     8
+    ]
+   },
+   "v": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "e": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "f": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "a": {
+    "expr": "u - 2*s"
+   },
+   "b": {
+    "expr": "v - s*u"
+   },
+   "k0": {
+    "expr": "-s*v"
+   },
+   "c": {
+    "expr": "a - 2*e"
+   },
+   "g": {
+    "expr": "b - 2*f - c*e"
+   },
+   "h": {
+    "expr": "k0 - c*f"
+   },
+   "D": {
+    "expr": "u^2 - 8*v"
+   },
+   "irr": {
+    "expr": "D > 0 and abs(sqrt(abs(D)) - round(sqrt(abs(D)))) > 1e-9"
+   }
+  },
+  "original": {
+   "s": 5,
+   "u": -5,
+   "v": 4,
+   "e": -2,
+   "f": 3
+  },
+  "constraints": [
+   "e != 0",
+   "s != 0",
+   "v != 0",
+   "g != 0",
+   "e^2 < 4*f"
+  ],
+  "stem": "Let $\\mathrm{p}(x)=2x^3+ax^2+bx{{k0|signed}}$, where $a$ and $b$ are constants. When $\\mathrm{p}(x)$ is divided by $x^2{{e|sc}}x{{f|signed}}$, the remainder is ${{g|coef}}x{{h|signed}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "Let $\\mathrm{p}(x)=(x^2{{e|sc}}x{{f|signed}})(2x+c)+({{g|coef}}x{{h|signed}})$.",
+     "Comparing constant terms: ${{f}}c{{h|signed}}={{k0}}\\Rightarrow c={{c}}$.",
+     "Comparing $x^2$: $a=c+2({{e}})={{a}}$. Comparing $x$: $b={{2*f}}+({{c}})({{e}})+({{g}})={{b}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Is $x{{-s|signed}}$ a factor of $\\mathrm{p}(x)$? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "$\\mathrm{p}({{s}})=2({{s}})^3+({{a}})({{s}})^2+({{b}})({{s}}){{k0|signed}}=0$",
+     "By the factor theorem, $x{{-s|signed}}$ is a factor of $\\mathrm{p}(x)$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Someone claims that the equation $\\mathrm{p}(x)=0$ has two irrational roots. Do you agree? Explain your answer.",
+    "answer": "{{irr ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "$\\mathrm{p}(x)=(x{{-s|signed}})(2x^2{{u|sc}}x{{v|signed}})$",
+     "For $2x^2{{u|sc}}x{{v|signed}}=0$: $\\Delta=({{u}})^2-8({{v}})={{D}}$.",
+     "{{D < 0 ? \"Since Δ < 0, this quadratic has no real roots, so p(x) = 0 has only one real root. I disagree.\" : (irr ? \"Since Δ > 0 and is not a perfect square, the quadratic has two irrational roots. I agree.\" : \"Since Δ is a perfect square, the roots of the quadratic are rational. I disagree.\")}}"
+    ]
+   }
+  ]
+ }
+}

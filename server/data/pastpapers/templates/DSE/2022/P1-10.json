@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     -12,
+     12
+    ]
+   },
+   "x1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "x2": {
+    "int": [
+     -6,
+     -2
+    ]
+   },
+   "v1": {
+    "expr": "p*x1^2 + q*x1"
+   },
+   "v2": {
+    "expr": "p*x2^2 + q*x2"
+   },
+   "r2": {
+    "expr": "-q/p"
+   },
+   "kmin": {
+    "expr": "-q^2/(4*p)"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 12,
+   "x1": 4,
+   "x2": -5
+  },
+  "constraints": [
+   "q != 0",
+   "v1 != 0",
+   "v2 != 0",
+   "x1 != -x2"
+  ],
+  "stem": "It is given that $\\mathrm{f}(x)$ partly varies as $x^2$ and partly varies as $x$. Suppose that $\\mathrm{f}({{x1}})={{v1}}$ and $\\mathrm{f}({{x2}})={{v2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mathrm{f}(x)$.",
+    "answer": "$\\mathrm{f}(x)={{p|coef}}x^2{{q|sc}}x$",
+    "steps": [
+     "Let $\\mathrm{f}(x)=\\alpha x^2+\\beta x$, where $\\alpha$ and $\\beta$ are non-zero constants.",
+     "${{x1^2}}\\alpha+{{x1}}\\beta={{v1}}$ and ${{x2^2}}\\alpha{{x2|sc}}\\beta={{v2}}$",
+     "Solving: $\\alpha={{p}}$, $\\beta={{q}}$, so $\\mathrm{f}(x)={{p|coef}}x^2{{q|sc}}x$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the $x$-intercept(s) of the graph of $y=8\\mathrm{f}(x)$.",
+    "answer": "$0$ and ${{r2|frac}}$",
+    "steps": [
+     "$8\\mathrm{f}(x)=8x({{p|coef}}x{{q|signed}})=0\\Rightarrow x=0$ or $x={{r2|frac}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Let $k$ be a real constant. Find the range of values of $k$ such that the equation $\\mathrm{f}(x)=k$ has two distinct real roots.",
+    "answer": "$k>{{kmin|frac}}$",
+    "steps": [
+     "${{p|coef}}x^2{{q|sc}}x-k=0$ has two distinct real roots $\\iff\\Delta>0$.",
+     "$({{q}})^2-4({{p}})(-k)>0\\Rightarrow {{q^2}}+{{4*p}}k>0\\Rightarrow k>{{kmin|frac}}$"
+    ]
+   }
+  ]
+ }
+}

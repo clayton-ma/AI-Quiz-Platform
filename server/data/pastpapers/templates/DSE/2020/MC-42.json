@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "g": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "ans": {
+    "expr": "factorial(g)*factorial(g + 1)/factorial(g + 1 - b)"
+   },
+   "d3": {
+    "expr": "factorial(g + 1)*factorial(b)"
+   },
+   "d4": {
+    "expr": "factorial(b + g)"
+   }
+  },
+  "original": {
+   "b": 6,
+   "g": 5
+  },
+  "constraints": [
+   "b <= g + 1",
+   "d3 != ans",
+   "d3 != 2*ans",
+   "d4 != 2*ans",
+   "d3 != d4"
+  ],
+  "stem": "A queue is formed by ${{b}}$ boys and ${{g}}$ girls. If no boys are next to each other, how many different queues can be formed?",
+  "choices": [
+   "${{ans|sep}}$",
+   "${{2*ans|sep}}$",
+   "${{d3|sep}}$",
+   "${{d4|sep}}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "Arrange the ${{g}}$ girls first: ${{g}}!={{factorial(g)|sep}}$ ways. This leaves ${{g + 1}}$ gaps (including both ends).",
+   "Put the ${{b}}$ boys into ${{b}}$ different gaps: $P^{ {{g + 1}} }_{ {{b}} }={{factorial(g + 1)/factorial(g + 1 - b)|sep}}$ ways.",
+   "Number of queues $={{factorial(g)|sep}}\\times {{factorial(g + 1)/factorial(g + 1 - b)|sep}}={{ans|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     6,
+     20
+    ]
+   },
+   "c": {
+    "int": [
+     3,
+     19
+    ]
+   },
+   "rr": {
+    "expr": "d/2"
+   },
+   "th": {
+    "expr": "2*asin(c/d)"
+   },
+   "seg": {
+    "expr": "rr^2*(th - sin(th))/2"
+   },
+   "sec": {
+    "expr": "rr^2*th/2"
+   },
+   "s1": {
+    "expr": "round(seg)"
+   },
+   "s2": {
+    "expr": "round(sec)"
+   },
+   "s3": {
+    "expr": "round(pi*rr^2 - sec)"
+   },
+   "s4": {
+    "expr": "round(pi*rr^2 - seg)"
+   }
+  },
+  "original": {
+   "d": 10,
+   "c": 8
+  },
+  "constraints": [
+   "c < d",
+   "s1 != s2",
+   "s2 != s3",
+   "s1 > 0",
+   "th < pi*0.95"
+  ],
+  "stem": "The diameter of a circle is ${{d}}\\text{ cm}$. The circle is divided into a major segment and a minor segment by a chord of length ${{c}}\\text{ cm}$. Find the area of the major segment correct to the nearest $\\text{cm}^2$.",
+  "choices": [
+   {
+    "text": "${{s1}}\\text{ cm}^2$",
+    "value": "s1"
+   },
+   {
+    "text": "${{s2}}\\text{ cm}^2$",
+    "value": "s2"
+   },
+   {
+    "text": "${{s3}}\\text{ cm}^2$",
+    "value": "s3"
+   },
+   {
+    "text": "${{s4}}\\text{ cm}^2$",
+    "value": "s4"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Radius $={{rr}}\\text{ cm}$. Let $\\theta$ be the angle subtended by the chord at the centre: $\\sin\\dfrac\\theta2=\\dfrac{ {{c/2}} }{ {{rr}} }\\Rightarrow\\theta\\approx {{th*180/pi|dp(2)}}^\\circ$.",
+   "Area of minor segment $=\\dfrac12({{rr}})^2(\\theta-\\sin\\theta)\\approx {{seg|dp(2)}}\\text{ cm}^2$ ($\\theta$ in radians)",
+   "Area of major segment $=\\pi({{rr}})^2-{{seg|dp(2)}}\\approx {{s4}}\\text{ cm}^2$"
+  ]
+ }
+}

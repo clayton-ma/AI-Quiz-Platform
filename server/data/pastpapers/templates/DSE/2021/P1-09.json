@@ -1,0 +1,199 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     16
+    ]
+   },
+   "s": {
+    "expr": "[23, 16, 20, 28, 30, 23, 16, 28, 16, 15, 26, 16, 22, 27, 21, 24][ti]"
+   },
+   "a": {
+    "expr": "[12, 8, 12, 13, 6, 11, 10, 12, 11, 10, 7, 8, 5, 12, 9, 8][ti]"
+   },
+   "k": {
+    "expr": "[28, 25, 28, 16, 21, 21, 29, 29, 18, 22, 22, 20, 30, 20, 29, 21][ti]"
+   },
+   "c": {
+    "expr": "[16, 15, 14, 13, 15, 8, 17, 15, 13, 18, 13, 8, 15, 8, 17, 15][ti]"
+   },
+   "d": {
+    "expr": "[9, 8, 10, 5, 8, 4, 10, 3, 8, 6, 4, 9, 11, 10, 6, 7][ti]"
+   },
+   "e": {
+    "expr": "[11, 11, 5, 10, 12, 8, 11, 9, 3, 3, 7, 11, 4, 8, 10, 7][ti]"
+   },
+   "f": {
+    "expr": "[4, 5, 3, 3, 4, 8, 7, 8, 4, 6, 4, 7, 5, 7, 4, 6][ti]"
+   },
+   "N": {
+    "expr": "[80, 72, 72, 60, 66, 60, 84, 76, 57, 65, 57, 63, 70, 65, 75, 64][ti]"
+   },
+   "pn": {
+    "expr": "[7, 2, 3, 7, 7, 2, 2, 14, 14, 10, 14, 4, 5, 8, 11, 11][ti]"
+   },
+   "pd": {
+    "expr": "[10, 3, 4, 10, 11, 3, 3, 19, 19, 13, 19, 7, 7, 13, 15, 16][ti]"
+   },
+   "iqr": {
+    "expr": "[2, 2, 1.5, 2, 2, 3, 2, 2, 2, 1, 2, 3, 2, 2, 2, 2][ti]"
+   },
+   "sd": {
+    "expr": "[1.431728, 1.461438, 1.321052, 1.521695, 1.431076, 1.697956, 1.487285, 1.569269, 1.417691, 1.423888, 1.434955, 1.613123, 1.317388, 1.630769, 1.394848, 1.489219][ti]"
+   },
+   "N0": {
+    "expr": "N - k"
+   },
+   "nu": {
+    "expr": "a + c"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The bar chart below shows the distribution of the numbers of books read by a group of students in a year.",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "view": [
+    -0.3,
+    6.6,
+    -4.5,
+    36
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      34
+     ]
+    },
+    {
+     "type": "bars",
+     "x": [
+      0.7,
+      1.7,
+      2.7,
+      3.7,
+      4.7,
+      5.7
+     ],
+     "heights": [
+      "a",
+      "k",
+      "c",
+      "d",
+      "e",
+      "f"
+     ],
+     "width": 0.45,
+     "labels": [
+      "{{s}}",
+      "{{s + 1}}",
+      "{{s + 2}}",
+      "{{s + 3}}",
+      "{{s + 4}}",
+      "{{s + 5}}"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      "a + 1.8"
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      "k + 1.8"
+     ],
+     "text": "k"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      "c + 1.8"
+     ],
+     "text": "{{c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      "d + 1.8"
+     ],
+     "text": "{{d}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      "e + 1.8"
+     ],
+     "text": "{{e}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      "f + 1.8"
+     ],
+     "text": "{{f}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -3.6
+     ],
+     "text": "Number of books read"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "If a student is randomly selected from the group, then the probability that the selected student reads fewer than ${{s + 3}}$ books in the year is $\\dfrac{ {{pn}} }{ {{pd}} }$. Find $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "$\\dfrac{ {{a}}+k+{{c}} }{ {{N0}}+k}=\\dfrac{ {{pn}} }{ {{pd}} }\\Rightarrow {{pd}}({{nu}}+k)={{pn}}({{N0}}+k)\\Rightarrow {{pd - pn}}k={{pn*N0 - pd*nu}}\\Rightarrow k={{k}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Write down the range, the inter-quartile range and the standard deviation of the distribution.",
+    "answer": "Range $=5$, inter-quartile range $={{iqr}}$, standard deviation $\\approx {{sd|sf(3)}}$",
+    "steps": [
+     "Range $={{s + 5}}-{{s}}=5$",
+     "There are ${{N}}$ students. Reading off the cumulative frequencies gives the inter-quartile range $={{iqr}}$.",
+     "Standard deviation $\\approx {{sd|sf(3)}}$ (by calculator)"
+    ]
+   }
+  ]
+ }
+}

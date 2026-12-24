@@ -1,0 +1,154 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "AB": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "BC": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "th": {
+    "int": [
+     25,
+     60
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "AC": {
+    "expr": "sqrt(AB^2 + BC^2)"
+   },
+   "CD": {
+    "expr": "AC*sin(th*pi/180)"
+   },
+   "ans": {
+    "expr": "round(CD)"
+   },
+   "o0": {
+    "expr": "[-2, -1, 0, 1][sh + 1]"
+   },
+   "R": {
+    "expr": "AC/2"
+   },
+   "al": {
+    "expr": "atan(BC/AB)"
+   },
+   "ph": {
+    "expr": "20*pi/180"
+   },
+   "tB": {
+    "expr": "ph + 2*al"
+   },
+   "tD": {
+    "expr": "ph - 2*th*pi/180"
+   },
+   "tE": {
+    "expr": "(ph - pi + tD)/2"
+   }
+  },
+  "original": {
+   "AB": 10,
+   "BC": 5,
+   "th": 40,
+   "sh": 2
+  },
+  "constraints": [
+   "abs(CD - round(CD)) < 0.4",
+   "ans >= 4",
+   "AB > BC"
+  ],
+  "stem": "In the figure, $ABCDE$ is a circle. If $AB={{AB}}\\text{ cm}$, $BC={{BC}}\\text{ cm}$, $\\angle ABC=90^\\circ$ and $\\angle CED={{th}}^\\circ$, find $CD$ correct to the nearest $\\text{cm}$.",
+  "figure": {
+   "width": 250,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     "R*cos(ph)",
+     "R*sin(ph)"
+    ],
+    "A": [
+     "-R*cos(ph)",
+     "-R*sin(ph)"
+    ],
+    "B": [
+     "R*cos(tB)",
+     "R*sin(tB)"
+    ],
+    "D": [
+     "R*cos(tD)",
+     "R*sin(tD)"
+    ],
+    "E": [
+     "R*cos(tE)",
+     "R*sin(tE)"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": "R"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "${{ans - 2 - o0}}\\text{ cm}$",
+   "${{ans - 1 - o0}}\\text{ cm}$",
+   "${{ans - o0}}\\text{ cm}$",
+   "${{ans + 1 - o0}}\\text{ cm}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\angle ABC=90^\\circ$, so $AC$ is a diameter (converse of $\\angle$ in semicircle): $AC=\\sqrt{ {{AB}}^2+{{BC}}^2}=\\sqrt{ {{AB^2 + BC^2}} }\\text{ cm}$.",
+   "Join $AD$. $\\angle CAD=\\angle CED={{th}}^\\circ$ ($\\angle$s in the same segment) and $\\angle ADC=90^\\circ$ ($\\angle$ in semicircle).",
+   "$CD=AC\\sin {{th}}^\\circ\\approx {{CD|dp(3)}}\\text{ cm}\\approx {{ans}}\\text{ cm}$"
+  ]
+ }
+}

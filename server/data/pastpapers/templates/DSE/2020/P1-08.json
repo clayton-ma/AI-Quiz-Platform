@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "dbe": {
+    "int": [
+     6,
+     30
+    ]
+   },
+   "be": {
+    "expr": "al + dbe"
+   },
+   "tA": {
+    "expr": "tan(al*pi/180)"
+   },
+   "tB": {
+    "expr": "tan(be*pi/180)"
+   },
+   "yB": {
+    "expr": "5*tA"
+   },
+   "xC": {
+    "expr": "10*tA/(tA + tB)"
+   },
+   "yC": {
+    "expr": "tB*xC"
+   },
+   "xD": {
+    "expr": "5 - yB/tB"
+   },
+   "t": {
+    "expr": "xD/(5*yC/yB - xC + xD)"
+   },
+   "xF": {
+    "expr": "xD + t*(xC - xD)"
+   },
+   "yF": {
+    "expr": "t*yC"
+   }
+  },
+  "original": {
+   "al": 30,
+   "dbe": 12
+  },
+  "constraints": [
+   "be <= 70"
+  ],
+  "stem": "In Figure 1, $B$ and $D$ are points lying on $AC$ and $AE$ respectively. $BE$ and $CD$ intersect at the point $F$. It is given that $AB=BE$, $BD\\parallel CE$, $\\angle CAE={{al}}^\\circ$ and $\\angle ADB={{be}}^\\circ$.",
+  "figure": {
+   "points": {
+    "E": [
+     0,
+     0
+    ],
+    "A": [
+     10,
+     0
+    ],
+    "B": [
+     5,
+     "yB"
+    ],
+    "C": [
+     "xC",
+     "yC"
+    ],
+    "D": [
+     "xD",
+     0
+    ],
+    "F": [
+     "xF",
+     "yF"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\angle BEC$.",
+    "answer": "$\\angle BEC={{dbe}}^\\circ$",
+    "steps": [
+     "$\\angle BEA=\\angle BAE={{al}}^\\circ$ (base $\\angle$s, isos. $\\triangle$, $AB=BE$)",
+     "$\\angle CEA=\\angle BDA={{be}}^\\circ$ (corr. $\\angle$s, $BD\\parallel CE$)",
+     "$\\angle BEC=\\angle CEA-\\angle BEA={{be}}^\\circ-{{al}}^\\circ={{dbe}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Let $\\angle BDC=\\theta$. Express $\\angle CFE$ in terms of $\\theta$.",
+    "answer": "$\\angle CFE={{180 - dbe}}^\\circ-\\theta$",
+    "steps": [
+     "$\\angle DCE=\\angle BDC=\\theta$ (alt. $\\angle$s, $BD\\parallel CE$)",
+     "In $\\triangle CEF$: $\\angle CFE=180^\\circ-\\theta-{{dbe}}^\\circ={{180 - dbe}}^\\circ-\\theta$ ($\\angle$ sum of $\\triangle$)"
+    ]
+   }
+  ]
+ }
+}

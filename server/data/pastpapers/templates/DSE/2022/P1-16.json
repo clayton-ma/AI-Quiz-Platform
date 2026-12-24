@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "B1": {
+    "expr": "2*a*b"
+   },
+   "C1": {
+    "expr": "a*b^2 + c"
+   },
+   "mx": {
+    "expr": "b*(1 - n)/(n + 1)"
+   },
+   "myc": {
+    "expr": "(n + m)*c/(n + 1)"
+   },
+   "myd": {
+    "expr": "(n + m)*d/(n + 1)"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 2,
+   "c": 4,
+   "d": 8,
+   "m": 2,
+   "n": 3
+  },
+  "constraints": [
+   "abs(mx - round(mx)) < 1e-9",
+   "abs(myc - round(myc)) < 1e-9",
+   "abs(myd - round(myd)) < 1e-9"
+  ],
+  "stem": "Let $\\mathrm{g}(x)={{a|coef}}x^2+{{B1}}kx+{{C1}}k^2+{{d}}$, where $k$ is a non-zero real constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the method of completing the square, express, in terms of $k$, the coordinates of the vertex of the graph of $y=\\mathrm{g}(x)$.",
+    "answer": "$({{-b|coef}}k,\\ {{c|coef}}k^2+{{d}})$",
+    "steps": [
+     "$\\mathrm{g}(x)={{a|coef}}(x^2+{{2*b}}kx+{{b^2|coef}}k^2)-{{a*b^2|coef}}k^2+{{C1}}k^2+{{d}}={{a|coef}}(x+{{b|coef}}k)^2+{{c|coef}}k^2+{{d}}$",
+     "Vertex $=({{-b|coef}}k,\\ {{c|coef}}k^2+{{d}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "On the same rectangular coordinate system, denote the vertex of the graph of $y=\\mathrm{g}(x)$ and the vertex of the graph of $y={{m}}\\mathrm{g}(-x)$ by $A$ and $B$ respectively. Let $M$ be a point lying on $AB$ such that the area of $\\triangle OBM$ is {{n == 2 ? \"double\" : (n == 3 ? \"the triple\" : \"4 times\")}} of the area of $\\triangle OAM$, where $O$ is the origin. Express, in terms of $k$, the coordinates of $M$.",
+    "answer": "$({{mx|coef}}k,\\ {{myc|coef}}k^2+{{myd}})$",
+    "steps": [
+     "${{m}}\\mathrm{g}(-x)={{m}}[{{a|coef}}(x-{{b|coef}}k)^2+{{c|coef}}k^2+{{d}}]$, so $B=({{b|coef}}k,\\ {{m*c}}k^2+{{m*d}})$.",
+     "The triangles share the same height from $O$, so $BM:AM={{n}}:1$.",
+     "$M=\\left(\\dfrac{ {{n}}({{-b|coef}}k)+{{b|coef}}k}{ {{n + 1}} },\\ \\dfrac{ {{n}}({{c|coef}}k^2+{{d}})+{{m*c}}k^2+{{m*d}} }{ {{n + 1}} }\\right)=({{mx|coef}}k,\\ {{myc|coef}}k^2+{{myd}})$"
+    ]
+   }
+  ]
+ }
+}

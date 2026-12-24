@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "L": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "d": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "U": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "expr": "-L*(c - a) - d"
+   },
+   "e": {
+    "expr": "c*U + d"
+   }
+  },
+  "original": {
+   "a": 3,
+   "c": 5,
+   "L": -3,
+   "d": 1,
+   "U": 2
+  },
+  "constraints": [
+   "c > a",
+   "b > 0",
+   "d != 0",
+   "-U != L",
+   "e != 0"
+  ],
+  "stem": "The solution of ${{a|coef}}y-{{b}}<{{c}}y{{d|signed}}\\le {{e}}$ is",
+  "choices": [
+   "${{L}}<y\\le {{U}}$",
+   "${{L}}\\le y<{{U}}$",
+   "${{-U}}<y\\le {{-L}}$",
+   "${{-U}}\\le y<{{-L}}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "${{a|coef}}y-{{b}}<{{c}}y{{d|signed}}\\Rightarrow {{-b - d}}<{{c - a|coef}}y\\Rightarrow y>{{L}}$",
+   "${{c}}y{{d|signed}}\\le {{e}}\\Rightarrow {{c}}y\\le {{e - d}}\\Rightarrow y\\le {{U}}$",
+   "Hence ${{L}}<y\\le {{U}}$."
+  ]
+ }
+}

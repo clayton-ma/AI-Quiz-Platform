@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "expr": "[3, 4, 5, 12][ti]"
+   },
+   "q": {
+    "expr": "[4, 3, 12, 5][ti]"
+   },
+   "h": {
+    "expr": "[5, 5, 13, 13][ti]"
+   },
+   "kf": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "j": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "l": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "Fx": {
+    "expr": "kf*p"
+   },
+   "Fy": {
+    "expr": "kf*q"
+   },
+   "Gx": {
+    "expr": "Fx - j*q"
+   },
+   "Gy": {
+    "expr": "Fy + j*p"
+   },
+   "r2": {
+    "expr": "h^2 + l^2"
+   },
+   "C0": {
+    "expr": "Gx^2 + Gy^2 - r2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "kf": 2,
+   "j": 1,
+   "l": 5
+  },
+  "constraints": [
+   "Fx != Fy",
+   "C0 != 0",
+   "Gx != 0",
+   "Gy != 0"
+  ],
+  "stem": "If the straight line ${{q}}x={{p}}y$ and the circle $x^2+y^2{{-2*Gx|sc}}x{{-2*Gy|sc}}y{{C0|signed}}=0$ intersect at the points $M$ and $N$, then the equation of the circle with $MN$ as a diameter is",
+  "choices": [
+   "$(x-{{Fx}})^2+(y-{{Fy}})^2={{l^2}}$",
+   "$(x-{{Fy}})^2+(y-{{Fx}})^2={{l^2}}$",
+   "$(x-{{Fx}})^2+(y-{{Fy}})^2={{4*l^2}}$",
+   "$(x-{{Fy}})^2+(y-{{Fx}})^2={{4*l^2}}$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "The centre of the given circle is $G({{Gx}},\\ {{Gy}})$ and its radius is $\\sqrt{ {{r2}} }$.",
+   "The mid-point of $MN$ is the foot of the perpendicular from $G$ to the line: $({{Fx}},\\ {{Fy}})$, at distance $\\dfrac{|{{q}}({{Gx}})-{{p}}({{Gy}})|}{ {{h}} }={{h}}$, so $\\left(\\dfrac{MN}{2}\\right)^2={{r2}}-{{h^2}}={{l^2}}$.",
+   "Required circle: $(x-{{Fx}})^2+(y-{{Fy}})^2={{l^2}}$"
+  ]
+ }
+}

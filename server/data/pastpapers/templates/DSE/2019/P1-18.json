@@ -1,0 +1,172 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     10,
+     16
+    ]
+   },
+   "bd": {
+    "int": [
+     7,
+     15
+    ]
+   },
+   "ang": {
+    "int": [
+     60,
+     80
+    ]
+   },
+   "bc": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "bad": {
+    "expr": "asind(bd*sind(ang)/s)"
+   },
+   "bda": {
+    "expr": "180 - ang - bad"
+   },
+   "BP": {
+    "expr": "bd*sind(bda)"
+   },
+   "DP": {
+    "expr": "bd*cosd(bda)"
+   },
+   "CP": {
+    "expr": "sqrt(s^2 + DP^2 - s*DP)"
+   },
+   "tt": {
+    "expr": "DP/s"
+   }
+  },
+  "original": {
+   "s": 13,
+   "bd": 12,
+   "ang": 72,
+   "bc": 8
+  },
+  "constraints": [
+   "bd < s",
+   "bc > abs(BP - CP) + 1",
+   "bc < BP + CP - 1",
+   "abs(DP - s/2) > 0.4",
+   "bda < 90"
+  ],
+  "stem": "Figure 3 shows a tetrahedron $ABCD$. Let $P$ be a point lying on $AD$ such that $BP$ is perpendicular to $AD$. A craftsman finds that $AC=AD=CD={{s}}\\text{ cm}$, $BC={{bc}}\\text{ cm}$, $BD={{bd}}\\text{ cm}$ and $\\angle ABD={{ang}}^\\circ$.",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "D": [
+     4.9,
+     9
+    ],
+    "C": [
+     0,
+     3.1
+    ],
+    "A": [
+     8.5,
+     2.3
+    ],
+    "B": [
+     5.6,
+     0
+    ],
+    "P": [
+     "4.9 + tt*3.6",
+     "9 - tt*6.7"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      -1.2
+     ],
+     "text": "Figure 3"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Find\n(i) $\\angle BAD$,\n(ii) $CP$.",
+    "answer": "(i) ${{bad|dp(1)}}^\\circ$ (approx.); (ii) ${{CP|sf(3)}}\\text{ cm}$ (approx.)",
+    "steps": [
+     "(i) In $\\triangle ABD$, $\\dfrac{\\sin\\angle BAD}{ {{bd}} }=\\dfrac{\\sin {{ang}}^\\circ}{ {{s}} }$ (sine formula), so $\\angle BAD\\approx {{bad|dp(1)}}^\\circ$.",
+     "(ii) $\\angle BDA=180^\\circ-{{ang}}^\\circ-\\angle BAD\\approx {{bda|dp(2)}}^\\circ$, so $DP={{bd}}\\cos\\angle BDA\\approx {{DP|dp(4)}}\\text{ cm}$.",
+     "$\\triangle ACD$ is equilateral, so $\\angle ADC=60^\\circ$. $CP^2={{s}}^2+DP^2-2({{s}})(DP)\\cos 60^\\circ$ (cosine formula), so $CP\\approx {{CP|sf(3)}}\\text{ cm}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The craftsman claims that $\\angle BPC$ is the angle between the face $ABD$ and the face $ACD$. Is the claim correct? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Since $\\triangle ACD$ is equilateral, $CP\\perp AD$ only if $P$ is the mid-point of $AD$, i.e. $DP={{s/2}}\\text{ cm}$.",
+     "But $DP\\approx {{DP|dp(2)}}\\text{ cm}\\ne {{s/2}}\\text{ cm}$, so $CP$ is not perpendicular to $AD$ and $\\angle BPC$ is not the angle between the two faces. The claim is incorrect."
+    ]
+   }
+  ]
+ }
+}

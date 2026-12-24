@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "ax": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "cw": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "co": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "Qx": {
+    "expr": "ax == 1 ? a : -a"
+   },
+   "Qy": {
+    "expr": "ax == 1 ? -b : b"
+   },
+   "Rx": {
+    "expr": "cw == 1 ? Qy : -Qy"
+   },
+   "Ry": {
+    "expr": "cw == 1 ? -Qx : Qx"
+   },
+   "ans": {
+    "expr": "co == 1 ? Rx : Ry"
+   }
+  },
+  "original": {
+   "a": 7,
+   "b": -5,
+   "ax": 0,
+   "cw": 1,
+   "co": 1
+  },
+  "constraints": [
+   "a != 0",
+   "b != 0",
+   "abs(a) != abs(b)"
+  ],
+  "stem": "The coordinates of the point $P$ are $({{a}},\\ {{b}})$. $P$ is reflected with respect to the ${{ax == 1 ? \"x\" : \"y\"}}$-axis to the point $Q$. $Q$ is then rotated {{cw == 1 ? \"clockwise\" : \"anticlockwise\"}} about the origin through $90^\\circ$ to the point $R$. Find the ${{co == 1 ? \"x\" : \"y\"}}$-coordinate of $R$.",
+  "choices": [
+   {
+    "text": "${{-abs(a)}}$",
+    "value": "-abs(a)"
+   },
+   {
+    "text": "${{-abs(b)}}$",
+    "value": "-abs(b)"
+   },
+   {
+    "text": "${{abs(b)}}$",
+    "value": "abs(b)"
+   },
+   {
+    "text": "${{abs(a)}}$",
+    "value": "abs(a)"
+   }
+  ],
+  "correct": "ans == -abs(a) ? 0 : (ans == -abs(b) ? 1 : (ans == abs(b) ? 2 : 3))",
+  "order": "sort",
+  "steps": [
+   "$Q=({{Qx}},\\ {{Qy}})$",
+   "Rotating {{cw == 1 ? \"clockwise\" : \"anticlockwise\"}} through $90^\\circ$: $(x,\\ y)\\mapsto {{cw == 1 ? \"(y,\\\\ -x)\" : \"(-y,\\\\ x)\"}}$, so $R=({{Rx}},\\ {{Ry}})$.",
+   "The ${{co == 1 ? \"x\" : \"y\"}}$-coordinate of $R$ is ${{ans}}$."
+  ]
+ }
+}

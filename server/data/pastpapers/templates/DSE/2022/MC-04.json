@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "h": {
+    "expr": "(p + rr)/2"
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 4,
+   "rr": 3
+  },
+  "constraints": [
+   "abs(h - round(h)) < 1e-9",
+   "h != q",
+   "p != rr",
+   "rr != q",
+   "p != q",
+   "h != rr"
+  ],
+  "stem": "Let $c$ be a constant. Solve the equation $(x-{{p|coef}}c)(x-{{q}}c)=({{rr|coef}}c-x)(x-{{q}}c)$.",
+  "choices": [
+   "$x={{h|coef}}c$",
+   "$x={{rr|coef}}c$",
+   "$x={{p|coef}}c$ or $x={{rr|coef}}c$",
+   "$x={{h|coef}}c$ or $x={{q}}c$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "$(x-{{p|coef}}c)(x-{{q}}c)-({{rr|coef}}c-x)(x-{{q}}c)=0$",
+   "$(x-{{q}}c)[(x-{{p|coef}}c)-({{rr|coef}}c-x)]=0\\Rightarrow (x-{{q}}c)(2x-{{p + rr}}c)=0$",
+   "$x={{q}}c$ or $x={{h|coef}}c$"
+  ]
+ }
+}

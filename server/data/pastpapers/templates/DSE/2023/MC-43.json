@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pi": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "p": {
+    "expr": "pi/10"
+   },
+   "q": {
+    "expr": "1 - p"
+   },
+   "lt": {
+    "expr": "m == 1 ? q^n : q^n + n*p*q^(n - 1)"
+   },
+   "pm": {
+    "expr": "combinations(n, m)*p^m*q^(n - m)"
+   },
+   "ans": {
+    "expr": "1 - lt"
+   },
+   "d1": {
+    "expr": "1 - lt - pm"
+   },
+   "d2": {
+    "expr": "lt + pm"
+   },
+   "d3": {
+    "expr": "1 - q^n"
+   }
+  },
+  "original": {
+   "pi": 6,
+   "n": 4,
+   "m": 2
+  },
+  "constraints": [
+   "m < n",
+   "abs(d1 - d2) > 1e-6",
+   "abs(ans - d3) > 1e-6",
+   "abs(d2 - ans) > 1e-6",
+   "abs(d1 - ans) > 1e-6",
+   "abs(d2 - d3) > 1e-6"
+  ],
+  "stem": "When a boy throws a dart, the probability that he hits the target is ${{p}}$. If this boy throws the dart ${{n}}$ times, find the probability that he hits the target at least ${{m}}$ {{m == 1 ? \"time\" : \"times\"}}.",
+  "choices": [
+   {
+    "text": "${{round(d1*10000)/10000}}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{round(d2*10000)/10000}}$",
+    "value": "d2"
+   },
+   {
+    "text": "${{round(ans*10000)/10000}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{round(d3*10000)/10000}}$",
+    "value": "d3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Required probability $=1-P(\\text{hits fewer than }{{m}}\\text{ times})$.",
+   "{{m == 1 ? \"P(0 hits) = \" : \"P(0 or 1 hit) = \"}}${{round(lt*10000)/10000}}$",
+   "Required probability $=1-{{round(lt*10000)/10000}}={{round(ans*10000)/10000}}$"
+  ]
+ }
+}

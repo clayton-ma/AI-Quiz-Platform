@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "rd": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "n": {
+    "expr": "w + rd + b"
+   },
+   "tot": {
+    "expr": "combinations(n, 3)"
+   },
+   "same": {
+    "expr": "combinations(w, 3) + combinations(rd, 3)"
+   },
+   "diff": {
+    "expr": "w*rd*b"
+   }
+  },
+  "original": {
+   "w": 8,
+   "rd": 4,
+   "b": 1
+  },
+  "constraints": [
+   "w != rd"
+  ],
+  "stem": "There are ${{w}}$ white plates, ${{rd}}$ red plates and ${{b}}$ black {{b == 1 ? \"plate\" : \"plates\"}} in a box. If $3$ plates are randomly drawn from the box at the same time, find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "the probability that the colours of the $3$ plates drawn are the same;",
+    "answer": "${{same/tot|frac}}$",
+    "steps": [
+     "There are fewer than $3$ black plates, so the $3$ plates are all white or all red.",
+     "Required probability $=\\dfrac{C^{ {{w}} }_3+C^{ {{rd}} }_3}{C^{ {{n}} }_3}=\\dfrac{ {{same}} }{ {{tot}} }={{same/tot|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "the probability that the colours of the $3$ plates drawn are all different.",
+    "answer": "${{diff/tot|frac}}$",
+    "steps": [
+     "Required probability $=\\dfrac{C^{ {{w}} }_1\\,C^{ {{rd}} }_1\\,C^{ {{b}} }_1}{C^{ {{n}} }_3}=\\dfrac{ {{diff}} }{ {{tot}} }={{diff/tot|frac}}$"
+    ]
+   }
+  ]
+ }
+}

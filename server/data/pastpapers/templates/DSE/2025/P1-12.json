@@ -1,0 +1,345 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r4": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 3,
+    "sorted": true,
+    "distinct": true
+   },
+   "w": {
+    "int": [
+     0,
+     5
+    ]
+   },
+   "r5": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 2,
+    "sorted": true
+   },
+   "r6": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 6,
+    "sorted": true
+   },
+   "r7": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 2,
+    "sorted": true
+   },
+   "r8": {
+    "int": [
+     0,
+     9
+    ]
+   },
+   "Q1": {
+    "expr": "50 + w"
+   },
+   "Q3": {
+    "expr": "60 + (r6[5] + r6[6])/2"
+   },
+   "R": {
+    "expr": "80 + r8 - 40 - r4[1]"
+   },
+   "IQR": {
+    "expr": "Q3 - Q1"
+   },
+   "D": {
+    "expr": "R - IQR"
+   },
+   "mn": {
+    "int": [
+     40,
+     50
+    ]
+   },
+   "q1a": {
+    "int": [
+     "mn + 3",
+     "mn + 10"
+    ]
+   },
+   "md": {
+    "int": [
+     "q1a + 2",
+     "q1a + 8"
+    ]
+   },
+   "q3a": {
+    "int": [
+     "md + 1",
+     "md + 6"
+    ]
+   },
+   "mx": {
+    "int": [
+     "q3a + 2",
+     "q3a + 8"
+    ]
+   },
+   "Ra": {
+    "expr": "mx - mn"
+   },
+   "Ia": {
+    "expr": "q3a - q1a"
+   },
+   "less": {
+    "expr": "Ra < R and Ia < IQR"
+   }
+  },
+  "original": {
+   "r4": [
+    5,
+    6,
+    8
+   ],
+   "w": 2,
+   "r5": [
+    6,
+    7
+   ],
+   "r6": [
+    3,
+    4,
+    5,
+    6,
+    9,
+    9
+   ],
+   "r7": [
+    0,
+    2
+   ],
+   "r8": 7,
+   "mn": 46,
+   "q1a": 54,
+   "md": 61,
+   "q3a": 64,
+   "mx": 67
+  },
+  "constraints": [
+   "w <= r5[1]",
+   "abs(Q3 - round(Q3)) < 1e-9",
+   "D > 0",
+   "q3a != Q3",
+   "(Ra < R and Ia < IQR) or (Ra > R and Ia > IQR)"
+  ],
+  "stem": "The stem-and-leaf diagram below shows the distribution of the weights (in kg) of some athletes before training.\n\nThe difference of the range and the inter-quartile range of the above distribution is ${{D}}$ kg.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "4",
+     "${{r4[1]}}\\quad {{r4[2]}}\\quad {{r4[3]}}$"
+    ],
+    [
+     "5",
+     "$w\\quad w\\quad {{r5[1]}}\\quad {{r5[2]}}$"
+    ],
+    [
+     "6",
+     "${{r6[1]}}\\quad {{r6[2]}}\\quad {{r6[3]}}\\quad {{r6[4]}}\\quad {{r6[5]}}\\quad {{r6[6]}}$"
+    ],
+    [
+     "7",
+     "${{r7[1]}}\\quad {{r7[2]}}$"
+    ],
+    [
+     "8",
+     "${{r8}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Write down the range of the above distribution. Hence, find $w$.",
+    "answer": "Range $={{R}}$ kg; $w={{w}}$",
+    "steps": [
+     "Range $={{80 + r8}}-{{40 + r4[1]}}={{R}}$ kg.",
+     "There are $16$ data. Lower quartile $=\\dfrac{(50+w)+(50+w)}{2}=50+w$; upper quartile $=\\dfrac{ {{60 + r6[5]}}+{{60 + r6[6]}} }{2}={{Q3}}$.",
+     "${{R}}-[{{Q3}}-(50+w)]={{D}}$, so $w={{w}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The box-and-whisker diagram below shows the distribution of the weights (in kg) of the athletes after the training.\n\n(i) Find the change in the upper quartile of the distribution due to the training.\n(ii) Is the distribution of the weights of the athletes after the training less dispersed than that before the training? Explain your answer.",
+    "figure": {
+     "width": 340,
+     "equal": false,
+     "view": [
+      "mn - 4",
+      "mx + 6",
+      -1.6,
+      2.6
+     ],
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        "mn - 3",
+        0
+       ],
+       "to": [
+        "mx + 3",
+        0
+       ]
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         "q1a",
+         0.4
+        ],
+        [
+         "q3a",
+         0.4
+        ],
+        [
+         "q3a",
+         2
+        ],
+        [
+         "q1a",
+         2
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        "md",
+        0.4
+       ],
+       "to": [
+        "md",
+        2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        "mn",
+        1.2
+       ],
+       "to": [
+        "q1a",
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        "q3a",
+        1.2
+       ],
+       "to": [
+        "mx",
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        "mn",
+        0
+       ],
+       "to": [
+        "mn",
+        1.2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        "mx",
+        0
+       ],
+       "to": [
+        "mx",
+        1.2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        "mn",
+        -0.9
+       ],
+       "text": "{{mn}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "q1a",
+        -0.9
+       ],
+       "text": "{{q1a}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "md",
+        -0.9
+       ],
+       "text": "{{md}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "q3a",
+        -0.9
+       ],
+       "text": "{{q3a}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "mx",
+        -0.9
+       ],
+       "text": "{{mx}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "mx + 3.5",
+        0.3
+       ],
+       "text": "Weight (kg)"
+      }
+     ]
+    },
+    "answer": "(i) {{q3a > Q3 ? \"increased\" : \"decreased\"}} by ${{abs(q3a - Q3)}}$ kg  (ii) {{less ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) Change $={{q3a}}-{{Q3}}={{q3a - Q3}}$ kg, i.e. the upper quartile {{q3a > Q3 ? \"increased\" : \"decreased\"}} by ${{abs(q3a - Q3)}}$ kg.",
+     "(ii) After the training: range $={{mx}}-{{mn}}={{Ra}}$ kg and inter-quartile range $={{q3a}}-{{q1a}}={{Ia}}$ kg.",
+     "Before: range $={{R}}$ kg and inter-quartile range $={{IQR}}$ kg. Both measures are {{less ? \"smaller\" : \"larger\"}} after the training, so {{less ? \"yes, it is less dispersed.\" : \"no, it is more dispersed.\"}}"
+    ]
+   }
+  ]
+ }
+}

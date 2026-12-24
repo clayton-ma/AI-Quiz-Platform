@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P0": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "P": {
+    "expr": "10000*P0"
+   },
+   "rt": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "A": {
+    "expr": "round(P*(1+rt/200)^(2*t))"
+   },
+   "Sm": {
+    "expr": "round(P*(1+rt*t/100))"
+   },
+   "Y": {
+    "expr": "round(P*(1+rt/100)^t)"
+   },
+   "M": {
+    "expr": "round(P*(1+rt/1200)^(12*t))"
+   }
+  },
+  "original": {
+   "P0": 4,
+   "rt": 3,
+   "t": 5
+  },
+  "constraints": [
+   "Sm < Y",
+   "Y < A",
+   "A < M"
+  ],
+  "stem": "A sum of $\\${{P|sep}}$ is deposited at an interest rate of ${{rt}}\\%$ per annum for ${{t}}$ years, compounded half-yearly. Find the amount correct to the nearest dollar.",
+  "choices": [
+   {
+    "text": "$\\${{Sm|sep}}$",
+    "value": "Sm"
+   },
+   {
+    "text": "$\\${{Y|sep}}$",
+    "value": "Y"
+   },
+   {
+    "text": "$\\${{A|sep}}$",
+    "value": "A"
+   },
+   {
+    "text": "$\\${{M|sep}}$",
+    "value": "M"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Compounded half-yearly: the rate per period is $\\dfrac{ {{rt}}\\% }{2}$ and there are $2\\times {{t}}={{2*t}}$ periods.",
+   "Amount $={{P|sep}}\\left(1+\\dfrac{ {{rt}}\\% }{2}\\right)^{ {{2*t}} }\\approx \\${{A|sep}}$"
+  ]
+ }
+}

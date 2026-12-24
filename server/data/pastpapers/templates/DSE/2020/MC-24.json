@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pi0": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "dir": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "ax": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "px": {
+    "expr": "a*[-1, 1, -1, 1, 1, 0, -1, 0][pi0]"
+   },
+   "py": {
+    "expr": "a*[-1, 1, 1, -1, 0, 1, 0, -1][pi0]"
+   },
+   "ang": {
+    "expr": "[225, 45, 135, 315, 0, 90, 180, 270][pi0]"
+   },
+   "diag": {
+    "expr": "pi0 <= 4 ? 1 : 0"
+   },
+   "ang2": {
+    "expr": "mod(ang + 180, 360)"
+   },
+   "qx": {
+    "expr": "px + [-t, t, 0, 0][dir + 1]"
+   },
+   "qy": {
+    "expr": "py + [0, 0, t, -t][dir + 1]"
+   },
+   "rx": {
+    "expr": "ax == 1 ? -qx : qx"
+   },
+   "ry": {
+    "expr": "ax == 1 ? qy : -qy"
+   },
+   "rT": {
+    "expr": "diag ? (a == 1 ? \"\\\\sqrt{2}\" : (a == 2 ? \"2\\\\sqrt{2}\" : \"3\\\\sqrt{2}\")) : (a == 1 ? \"1\" : (a == 2 ? \"2\" : \"3\"))"
+   },
+   "rW": {
+    "expr": "diag == 0 ? (a == 1 ? \"\\\\sqrt{2}\" : (a == 2 ? \"2\\\\sqrt{2}\" : \"3\\\\sqrt{2}\")) : (a == 1 ? \"1\" : (a == 2 ? \"2\" : \"3\"))"
+   }
+  },
+  "original": {
+   "pi0": 1,
+   "a": 1,
+   "dir": 0,
+   "t": 4,
+   "ax": 1
+  },
+  "stem": "The point $P$ is translated {{[\"leftwards\", \"rightwards\", \"upwards\", \"downwards\"][dir + 1]}} by ${{t}}$ units to the point $Q$. If the coordinates of the reflection image of $Q$ with respect to the {{ax == 1 ? \"$y$\" : \"$x$\"}}-axis are $({{rx}},\\ {{ry}})$, then the polar coordinates of $P$ are",
+  "choices": [
+   "$({{rW}},\\ {{ang2}}^\\circ)$",
+   "$({{rW}},\\ {{ang}}^\\circ)$",
+   "$({{rT}},\\ {{ang2}}^\\circ)$",
+   "$({{rT}},\\ {{ang}}^\\circ)$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "Reflecting $({{rx}},\\ {{ry}})$ back in the {{ax == 1 ? \"$y$\" : \"$x$\"}}-axis gives $Q({{qx}},\\ {{qy}})$.",
+   "Undoing the translation gives $P({{px}},\\ {{py}})$.",
+   "$r=\\sqrt{ {{px}}^2+{{py}}^2}$ and $P$ lies {{diag ? \"on the line $y=x$ or $y=-x$\" : \"on an axis\"}}, so the polar coordinates are $({{rT}},\\ {{ang}}^\\circ)$."
+  ]
+ }
+}

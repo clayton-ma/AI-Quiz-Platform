@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3,
+     5,
+     7
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "b": 3,
+   "k": 5
+  },
+  "constraints": [
+   "k != b"
+  ],
+  "stem": "Let $p$, $q$ and $r$ be non-zero real numbers. If $p, q, r$ is an arithmetic sequence, which of the following must be true?\n\nI. ${{b}}^p, {{b}}^q, {{b}}^r$ is a geometric sequence.\nII. $\\dfrac{ {{k}} }{p}, \\dfrac{ {{k}} }{q}, \\dfrac{ {{k}} }{r}$ is a geometric sequence.\nIII. $p-q, q-r, r-p$ is an arithmetic sequence.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let the common difference be $d$, so $q=p+d$ and $r=p+2d$.",
+   "I: $\\dfrac{ {{b}}^q}{ {{b}}^p}={{b}}^d=\\dfrac{ {{b}}^r}{ {{b}}^q}$, a constant ratio. True.",
+   "II: e.g. $p=1, q=2, r=3$ gives ${{k}}, \\dfrac{ {{k}} }{2}, \\dfrac{ {{k}} }{3}$ with ratios $\\dfrac12\\ne\\dfrac23$. Not necessarily true.",
+   "III: $p-q=-d$, $q-r=-d$, $r-p=2d$; the differences are $0$ and $3d$, so it is not an arithmetic sequence unless $d=0$. Not necessarily true."
+  ]
+ }
+}

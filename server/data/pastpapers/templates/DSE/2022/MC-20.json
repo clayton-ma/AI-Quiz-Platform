@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a parallelogram, where $c$ and $d$ are reflex angles. Which of the following must be true?\n\nI. $a+b=180^\\circ$\nII. $b+c=360^\\circ$\nIII. $c+d=540^\\circ$",
+  "figure": {
+   "points": {
+    "W": [
+     13.95,
+     -2.38
+    ],
+    "X": [
+     20.35,
+     -2.35
+    ],
+    "Y": [
+     23.9,
+     -8.22
+    ],
+    "Z": [
+     16.8,
+     -8.2
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "W",
+      "X",
+      "Y",
+      "Z"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "W",
+     "from": "Z",
+     "to": "X",
+     "label": "b"
+    },
+    {
+     "type": "angle",
+     "at": "X",
+     "from": "W",
+     "to": "Y",
+     "label": "a"
+    },
+    {
+     "type": "angle",
+     "at": "Z",
+     "from": "W",
+     "to": "Y",
+     "label": "c",
+     "reflex": true
+    },
+    {
+     "type": "angle",
+     "at": "Y",
+     "from": "X",
+     "to": "Z",
+     "label": "d",
+     "reflex": true
+    }
+   ],
+   "labels": []
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: $a$ and $b$ are interior angles on the same side between parallel sides, so $a+b=180^\\circ$ (int. $\\angle$s, $\\parallel$ lines). True.",
+   "II: The interior angle at the vertex of $c$ is $360^\\circ-c$ and it equals $a$ (opp. $\\angle$s of //gram), so $b+c=b+360^\\circ-a$, which need not be $360^\\circ$. False.",
+   "III: The interior angles at the vertices of $c$ and $d$ add up to $180^\\circ$, so $c+d=720^\\circ-180^\\circ=540^\\circ$. True."
+  ]
+ }
+}

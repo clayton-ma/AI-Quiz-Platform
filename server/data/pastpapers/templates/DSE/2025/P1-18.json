@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     19
+    ]
+   },
+   "A": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "p": {
+    "expr": "[4, 3, 4, 6, 5, 4, 6, 6, 2, 6, 3, 2, 3, 6, 5, 5, 2, 5, 4][i]"
+   },
+   "q": {
+    "expr": "[7, 6, 8, 9, 6, 7, 5, 7, 5, 9, 3, 9, 9, 7, 9, 7, 5, 3, 6][i]"
+   },
+   "m": {
+    "expr": "[6, 4, 2, 4, 2, 6, 4, 2, 6, 8, 2, 8, 4, 2, 8, 6, 4, 6, 8][i]"
+   },
+   "n": {
+    "expr": "[10, 12, 6, 8, 8, 8, 8, 6, 8, 10, 10, 12, 12, 10, 8, 8, 8, 6, 8][i]"
+   },
+   "k0": {
+    "expr": "[1, 5, 3, 3, 5, 1, 2, 2, 2, 3, 1, 2, 5, 2, 2, 1, 2, 1, 1][i]"
+   },
+   "Ux": {
+    "expr": "[-5, -2, 3, 1, -7, -6, 9, -5, 1, -6, 8, -2, -2, 2, -1, 2, -4, -3, 5][i]"
+   },
+   "Uy": {
+    "expr": "[5, 2, -1, 2, -5, -7, -4, 3, -8, -3, 7, 2, -5, 3, 1, -9, -7, 7, -9][i]"
+   },
+   "N1": {
+    "expr": "m - 2*p"
+   },
+   "N0": {
+    "expr": "p^2 - p*m + q^2 - q*n"
+   },
+   "D0": {
+    "expr": "n*(m - p) + m*(q - n)"
+   },
+   "g": {
+    "expr": "gcd(gcd(n, m), gcd(n, D0))"
+   },
+   "E0": {
+    "expr": "n*(m - p - Ux) + m*(q - n - Uy)"
+   },
+   "F0": {
+    "expr": "Ux*(m - p - Ux) + Uy*(q - n - Uy)"
+   },
+   "c3": {
+    "expr": "n"
+   },
+   "c2": {
+    "expr": "E0 + N1*n - Ux*n"
+   },
+   "c1": {
+    "expr": "N1*E0 + N0*n - Ux*D0 - F0*n"
+   },
+   "c0": {
+    "expr": "N0*E0 - F0*D0"
+   },
+   "g2": {
+    "expr": "gcd(gcd(c3, c2), gcd(c1, c0))"
+   },
+   "b2": {
+    "expr": "c3/g2"
+   },
+   "b1": {
+    "expr": "(c2 + k0*c3)/g2"
+   },
+   "b0": {
+    "expr": "(c1 + k0*(c2 + k0*c3))/g2"
+   },
+   "neg": {
+    "expr": "b1^2 - 4*b2*b0 < 0"
+   }
+  },
+  "original": {
+   "i": 1,
+   "A": 3
+  },
+  "stem": "Let $\\mathrm{g}(x)={{A}}x^2-{{2*A}}kx+{{2*A*p}}x+{{A}}k^2-{{2*A*p}}k+{{A*p^2 + q}}$, where $k$ is a positive constant. Denote the vertex of the graph of $y=\\mathrm{g}(x)$ by $R$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the method of completing the square, express the coordinates of $R$ in terms of $k$.",
+    "answer": "$R=(k-{{p}},\\ {{q}})$",
+    "steps": [
+     "$\\mathrm{g}(x)={{A}}[x^2-2(k-{{p}})x+(k-{{p}})^2]-{{A}}(k-{{p}})^2+{{A}}k^2-{{2*A*p}}k+{{A*p^2 + q}}$",
+     "$={{A}}(x-k+{{p}})^2+{{q}}$, so $R=(k-{{p}},\\ {{q}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 9,
+    "text": "The graph of $y=\\mathrm{h}(x)$ is obtained by translating the graph of $y=\\mathrm{g}(x)$ rightwards by ${{m}}$ units and then downwards by ${{n}}$ units. Denote the vertex of the graph of $y=\\mathrm{h}(x)$ by $S$. Let $T$ be a point such that the orthocentre of $\\triangle RST$ is the origin.\n\n(i) Express the coordinates of $T$ in terms of $k$.\n(ii) The coordinates of the point $U$ are $({{Ux}},\\ {{Uy}})$. Let $V$ be a point lying on $RS$ such that $TV$ is perpendicular to $RS$. It is given that $S$, $T$, $U$ and $V$ are concyclic. Find $k$.",
+    "answer": "(i) $T=\\left(\\dfrac{ {{poly('k', n/g, N1*n/g, N0*n/g)}} }{ {{poly('k', n/g, D0/g)}} },\\ \\dfrac{ {{poly('k', m/g, N1*m/g, N0*m/g)}} }{ {{poly('k', n/g, D0/g)}} }\\right)$  (ii) $k={{k0}}$",
+    "steps": [
+     "(i) $S=(k{{m - p|signed}},\\ {{q - n}})$. Slope of $RS={{texfrac(-n, m)}}$. Let $T=(x,\\ y)$ and $O$ be the origin.",
+     "$OT\\perp RS$, so $y=\\dfrac{ {{m/gcd(m, n)}} }{ {{n/gcd(m, n)}} }x$. $RT\\perp OS$: $(x-k+{{p}})(k{{m - p|signed}})+(y-{{q}})({{q - n}})=0$.",
+     "Substituting, $x=\\dfrac{ {{poly('k', n/g, N1*n/g, N0*n/g)}} }{ {{poly('k', n/g, D0/g)}} }$ and $y=\\dfrac{ {{poly('k', m/g, N1*m/g, N0*m/g)}} }{ {{poly('k', n/g, D0/g)}} }$.",
+     "(ii) $\\angle TVS=90^\\circ$ and $S, T, U, V$ are concyclic, so $ST$ is a diameter and $\\angle TUS=90^\\circ$, i.e. $TU\\perp SU$.",
+     "$(x_T-({{Ux}}))(k{{m - p|signed}}-({{Ux}}))+(y_T-({{Uy}}))({{q - n}}-({{Uy}}))=0$. Substituting the coordinates of $T$ and simplifying: ${{poly('k', c3/g2, c2/g2, c1/g2, c0/g2)}}=0$.",
+     "$(k-{{k0}})({{poly('k', b2, b1, b0)}})=0$. The quadratic factor has {{neg ? \"no real roots\" : \"no positive roots\"}}, and $k>0$, so $k={{k0}}$."
+    ]
+   }
+  ]
+ }
+}

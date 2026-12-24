@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n1": {
+    "int": [
+     4,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "k": {
+    "choice": [
+     3,
+     4,
+     6
+    ]
+   },
+   "wd": {
+    "expr": "n1 == 4 ? \"four\" : (n1 == 5 ? \"five\" : \"six\")"
+   },
+   "lst": {
+    "expr": "n1 == 4 ? \"1, 2, 3 and 4\" : (n1 == 5 ? \"1, 2, 3, 4 and 5\" : \"1, 2, 3, 4, 5 and 6\")"
+   },
+   "N": {
+    "expr": "4*n1"
+   },
+   "c": {
+    "expr": "(1 <= n1 and mod(1*(m + 0), k) == 0 ? 1 : 0) + (1 <= n1 and mod(1*(m + 1), k) == 0 ? 1 : 0) + (1 <= n1 and mod(1*(m + 2), k) == 0 ? 1 : 0) + (1 <= n1 and mod(1*(m + 3), k) == 0 ? 1 : 0) + (2 <= n1 and mod(2*(m + 0), k) == 0 ? 1 : 0) + (2 <= n1 and mod(2*(m + 1), k) == 0 ? 1 : 0) + (2 <= n1 and mod(2*(m + 2), k) == 0 ? 1 : 0) + (2 <= n1 and mod(2*(m + 3), k) == 0 ? 1 : 0) + (3 <= n1 and mod(3*(m + 0), k) == 0 ? 1 : 0) + (3 <= n1 and mod(3*(m + 1), k) == 0 ? 1 : 0) + (3 <= n1 and mod(3*(m + 2), k) == 0 ? 1 : 0) + (3 <= n1 and mod(3*(m + 3), k) == 0 ? 1 : 0) + (4 <= n1 and mod(4*(m + 0), k) == 0 ? 1 : 0) + (4 <= n1 and mod(4*(m + 1), k) == 0 ? 1 : 0) + (4 <= n1 and mod(4*(m + 2), k) == 0 ? 1 : 0) + (4 <= n1 and mod(4*(m + 3), k) == 0 ? 1 : 0) + (5 <= n1 and mod(5*(m + 0), k) == 0 ? 1 : 0) + (5 <= n1 and mod(5*(m + 1), k) == 0 ? 1 : 0) + (5 <= n1 and mod(5*(m + 2), k) == 0 ? 1 : 0) + (5 <= n1 and mod(5*(m + 3), k) == 0 ? 1 : 0) + (6 <= n1 and mod(6*(m + 0), k) == 0 ? 1 : 0) + (6 <= n1 and mod(6*(m + 1), k) == 0 ? 1 : 0) + (6 <= n1 and mod(6*(m + 2), k) == 0 ? 1 : 0) + (6 <= n1 and mod(6*(m + 3), k) == 0 ? 1 : 0)"
+   }
+  },
+  "original": {
+   "n1": 5,
+   "m": 6,
+   "k": 4
+  },
+  "constraints": [
+   "c >= 6",
+   "c < N"
+  ],
+  "stem": "A box contains {{wd}} cards numbered {{lst}} respectively while another box contains four cards numbered ${{m}}$, ${{m + 1}}$, ${{m + 2}}$ and ${{m + 3}}$ respectively. If a number is randomly drawn from each box, find the probability that the product of the two numbers drawn is divisible by ${{k}}$.",
+  "choices": [
+   {
+    "text": "${{(c - 5)/N|frac}}$",
+    "value": "(c - 5)/N"
+   },
+   {
+    "text": "${{(c - 3)/N|frac}}$",
+    "value": "(c - 3)/N"
+   },
+   {
+    "text": "${{(c - 2)/N|frac}}$",
+    "value": "(c - 2)/N"
+   },
+   {
+    "text": "${{c/N|frac}}$",
+    "value": "c/N"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "There are ${{n1}}\\times4={{N}}$ equally likely outcomes.",
+   "Listing all pairs, the product is divisible by ${{k}}$ in ${{c}}$ of them.",
+   "Required probability $=\\dfrac{ {{c}} }{ {{N}} }={{c/N|frac}}$"
+  ]
+ }
+}

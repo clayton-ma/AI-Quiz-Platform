@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "a": {
+    "int": [
+     3,
+     15
+    ]
+   },
+   "c": {
+    "expr": "((p*t - q*s)*k + a*t)/s"
+   },
+   "A": {
+    "expr": "p*k"
+   }
+  },
+  "original": {
+   "p": 13,
+   "q": 6,
+   "s": 8,
+   "t": 7,
+   "k": 3,
+   "a": 9
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "gcd(s, t) == 1",
+   "p*t != q*s",
+   "abs(c - round(c)) < 1e-9",
+   "c > 0",
+   "c != a"
+  ],
+  "stem": "In a playground, the ratio of the number of adults to the number of children is ${{p}}:{{q}}$. If ${{a}}$ adults and ${{c}}$ children enter the playground, then the ratio of the number of adults to the number of children is ${{s}}:{{t}}$. Find the original number of adults in the playground.",
+  "answer": "${{A}}$",
+  "steps": [
+   "Let ${{p}}k$ and ${{q}}k$ be the original numbers of adults and children respectively.",
+   "$\\dfrac{ {{p}}k+{{a}} }{ {{q}}k+{{c}} }=\\dfrac{ {{s}} }{ {{t}} }\\Rightarrow {{p*t}}k+{{a*t}}={{q*s}}k+{{c*s}}$",
+   "${{p*t - q*s}}k={{c*s - a*t}}\\Rightarrow k={{k}}$",
+   "The original number of adults $={{p}}({{k}})={{A}}$"
+  ]
+ }
+}

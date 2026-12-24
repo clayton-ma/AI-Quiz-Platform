@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "ans": {
+    "expr": "n*combinations(n - 1, k)"
+   },
+   "d1": {
+    "expr": "combinations(n, k + 1)"
+   },
+   "d2": {
+    "expr": "n*combinations(n, k)"
+   },
+   "d3": {
+    "expr": "combinations(n, k + 1)*factorial(k + 1)"
+   }
+  },
+  "original": {
+   "n": 15,
+   "k": 4
+  },
+  "constraints": [
+   "k + 1 < n"
+  ],
+  "stem": "There are ${{n}}$ teachers in a group. If ${{k + 1}}$ teachers are selected from the group to form a committee consisting of $1$ chairperson and ${{k}}$ members, how many different committees can be formed?",
+  "choices": [
+   {
+    "text": "${{d1|sep}}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{d2|sep}}$",
+    "value": "d2"
+   },
+   {
+    "text": "${{d3|sep}}$",
+    "value": "d3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Choose the chairperson: ${{n}}$ ways. Choose ${{k}}$ members from the remaining ${{n - 1}}$ teachers: $C^{ {{n - 1}} }_{ {{k}} }={{combinations(n - 1, k)|sep}}$ ways.",
+   "Number of committees $={{n}}\\times{{combinations(n - 1, k)|sep}}={{ans|sep}}$"
+  ]
+ }
+}

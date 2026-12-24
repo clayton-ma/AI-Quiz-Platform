@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     22
+    ]
+   },
+   "up": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "h": {
+    "expr": "[3, -2, 1, 0, 0, 5, 3, -2, 2, -2, -4, 5, -2, -3, -2, 1, -1, -5, 1, -4, 0, 3][i]"
+   },
+   "k": {
+    "expr": "[-5, 2, -4, -1, -5, -2, 6, -5, 5, -6, -1, -1, -3, -3, -5, 4, -3, -6, -3, 6, 1, -6][i]"
+   },
+   "Qx": {
+    "expr": "[10, 1, -3, -3, 5, 3, 3, 2, -2, 3, 3, 9, -2, 4, -2, -4, 3, -6, -2, 3, -5, -2][i]"
+   },
+   "Qy": {
+    "expr": "[-1, -2, -1, 3, -10, 7, 11, -8, 8, -1, 0, 6, 2, -2, -10, 9, -6, 1, -7, 5, 1, -6][i]"
+   },
+   "Rx": {
+    "expr": "[-4, 3, -2, 4, -7, 7, -1, -7, -1, -1, -3, 13, -7, -4, 3, -6, -4, -4, 1, -9, 4, 7][i]"
+   },
+   "Ry": {
+    "expr": "[-9, 2, 0, 2, -6, -11, 9, -5, 1, -13, 6, 0, -3, 4, -5, 3, 1, -13, 2, 1, 4, -3][i]"
+   },
+   "Sx": {
+    "expr": "[4, -5, 4, 4, -5, -4, 3, -2, 5, -7, -11, 13, -5, -2, -7, 2, -5, 2, 4, -5, 0, 6][i]"
+   },
+   "Sy": {
+    "expr": "[3, -2, -8, -4, 0, -4, 1, 0, 1, -1, -2, -2, 1, 4, -5, -3, -6, -7, 1, 13, 6, -2][i]"
+   },
+   "Ux": {
+    "expr": "[10, 5, -4, -5, -7, -2, 0, -3, -2, 2, -7, 12, 1, 3, 5, -4, 5, 2, -6, 1, 3, -3][i]"
+   },
+   "Uy": {
+    "expr": "[4, -2, -8, -5, -9, 5, 13, 1, 0, 1, 6, 4, 3, -8, -9, 10, -6, -11, -7, 12, 8, -3][i]"
+   },
+   "ga": {
+    "expr": "2*(Rx - Qx)"
+   },
+   "gb": {
+    "expr": "2*(Ry - Qy)"
+   },
+   "gc": {
+    "expr": "Qx^2 + Qy^2 - Rx^2 - Ry^2"
+   },
+   "gg": {
+    "expr": "gcd(gcd(ga, gb), gc)*sign(ga)"
+   },
+   "A1": {
+    "expr": "ga/gg"
+   },
+   "B1": {
+    "expr": "gb/gg"
+   },
+   "C1": {
+    "expr": "gc/gg"
+   },
+   "ha": {
+    "expr": "2*(Sx - Qx)"
+   },
+   "hb": {
+    "expr": "2*(Sy - Qy)"
+   },
+   "hc": {
+    "expr": "Qx^2 + Qy^2 - Sx^2 - Sy^2"
+   },
+   "hg": {
+    "expr": "gcd(gcd(ha, hb), hc)"
+   },
+   "rho2": {
+    "expr": "(Qx - h)^2 + (Qy - k)^2"
+   },
+   "d2": {
+    "expr": "(Ux - h)^2 + (Uy - k)^2"
+   },
+   "area": {
+    "expr": "pi*d2/4"
+   },
+   "A0": {
+    "expr": "up ? ceil(area/10)*10 : floor(area/10)*10"
+   },
+   "yes": {
+    "expr": "area > A0"
+   }
+  },
+  "original": {
+   "i": 1,
+   "up": 0
+  },
+  "constraints": [
+   "A0 > 0",
+   "abs(area - A0) > 0.5"
+  ],
+  "stem": "The coordinates of the points $Q$ and $R$ are $({{Qx}},\\ {{Qy}})$ and $({{Rx}},\\ {{Ry}})$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Let $P$ be a moving point in the rectangular coordinate plane such that $PQ=PR$. Denote the locus of $P$ by $\\Gamma$.\n\n(i) Describe the geometric relationship between $\\Gamma$ and $QR$.\n(ii) Find the equation of $\\Gamma$.",
+    "answer": "(i) $\\Gamma$ is the perpendicular bisector of $QR$.  (ii) ${{linexp('x', 'y', A1, B1)}}{{C1|signed}}=0$",
+    "steps": [
+     "(i) $\\Gamma$ is the perpendicular bisector of $QR$.",
+     "(ii) Let $P=(x,\\ y)$. $(x-({{Qx}}))^2+(y-({{Qy}}))^2=(x-({{Rx}}))^2+(y-({{Ry}}))^2\\Rightarrow {{linexp('x', 'y', A1, B1)}}{{C1|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Let $C$ be the circle which passes through $Q$, $R$ and the point $({{Sx}},\\ {{Sy}})$.\n\n(i) Find the equation of $C$.\n(ii) The coordinates of the point $U$ are $({{Ux}},\\ {{Uy}})$. It is found that $U$ lies outside $C$. $UV$ and $UW$ are the tangents to $C$ at the points $V$ and $W$ respectively. Is the area of the circumcircle of $\\triangle UVW$ greater than ${{A0}}$? Explain your answer.",
+    "answer": "(i) ${{poly('x', 1, -2*h, 0)}}+{{poly('y', 1, -2*k, 0)}}{{h^2 + k^2 - rho2|signed}}=0$  (ii) {{yes ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) The centre $G$ of $C$ lies on $\\Gamma$ and is equidistant from $Q$ and $({{Sx}},\\ {{Sy}})$: ${{linexp('x', 'y', ha/hg, hb/hg)}}{{hc/hg|signed}}=0$.",
+     "Solving with ${{linexp('x', 'y', A1, B1)}}{{C1|signed}}=0$: $G=({{h}},\\ {{k}})$, radius $=\\sqrt{ {{rho2}} }$.",
+     "$C$: $(x{{-h|signed}})^2+(y{{-k|signed}})^2={{rho2}}$, i.e. ${{poly('x', 1, -2*h, 0)}}+{{poly('y', 1, -2*k, 0)}}{{h^2 + k^2 - rho2|signed}}=0$.",
+     "(ii) $\\angle UVG=\\angle UWG=90^\\circ$ (tangent $\\perp$ radius), so $UG$ is a diameter of the circumcircle of $\\triangle UVW$.",
+     "$UG^2=({{Ux - h}})^2+({{Uy - k}})^2={{d2}}$. Area $=\\pi\\left(\\dfrac{UG}{2}\\right)^2=\\dfrac{ {{d2}}\\pi}{4}\\approx {{area|dp(2)}}$, which is {{yes ? \"greater\" : \"not greater\"}} than ${{A0}}$. So the answer is {{yes ? \"yes\" : \"no\"}}."
+    ]
+   }
+  ]
+ }
+}

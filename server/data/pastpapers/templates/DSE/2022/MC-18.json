@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "tA": {
+    "expr": "[8, 3, 5, 7, 20][ti]"
+   },
+   "tB": {
+    "expr": "[15, 4, 12, 24, 21][ti]"
+   },
+   "tC": {
+    "expr": "[17, 5, 13, 25, 29][ti]"
+   },
+   "AE": {
+    "expr": "tA*m"
+   },
+   "EB": {
+    "expr": "tB*m"
+   },
+   "AB": {
+    "expr": "tC*m"
+   },
+   "BC": {
+    "expr": "tC*j"
+   },
+   "BF": {
+    "expr": "tA*j"
+   },
+   "FC": {
+    "expr": "tB*j"
+   },
+   "EF": {
+    "expr": "EB + BF"
+   },
+   "per": {
+    "expr": "2*(AB + BC)"
+   },
+   "w": {
+    "expr": "EB + FC"
+   },
+   "Dx": {
+    "expr": "0 + EF - EB"
+   },
+   "Dy": {
+    "expr": "AE + FC"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "m": 3,
+   "j": 2
+  },
+  "constraints": [
+   "AB != EF",
+   "w != EF",
+   "AB != w",
+   "EB != AB"
+  ],
+  "stem": "In the figure, the perimeter of the rectangle $ABCD$ is ${{per}}\\text{ cm}$. It is given that $EBF$ is a straight line and $\\angle AEB=\\angle BFC=90^\\circ$. If $AE={{AE}}\\text{ cm}$ and $BC={{BC}}\\text{ cm}$, then $EF=$",
+  "figure": {
+   "points": {
+    "E": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     "AE"
+    ],
+    "B": [
+     "EB",
+     0
+    ],
+    "F": [
+     "EF",
+     0
+    ],
+    "C": [
+     "EF",
+     "FC"
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "F",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "C",
+     "to": "B",
+     "right": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{EB}}\\text{ cm}$",
+    "value": "EB"
+   },
+   {
+    "text": "${{AB}}\\text{ cm}$",
+    "value": "AB"
+   },
+   {
+    "text": "${{EF}}\\text{ cm}$",
+    "value": "EF"
+   },
+   {
+    "text": "${{w}}\\text{ cm}$",
+    "value": "w"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$AB=\\dfrac{ {{per}} }{2}-{{BC}}={{AB}}\\text{ cm}$, so $EB=\\sqrt{ {{AB}}^2-{{AE}}^2}={{EB}}\\text{ cm}$.",
+   "$\\angle FBC=180^\\circ-90^\\circ-\\angle ABE=\\angle EAB$, so $\\triangle AEB\\sim\\triangle BFC$ (AAA).",
+   "$\\dfrac{BF}{AE}=\\dfrac{BC}{AB}\\Rightarrow BF=\\dfrac{ {{AE}}\\times {{BC}} }{ {{AB}} }={{BF}}\\text{ cm}$",
+   "$EF={{EB}}+{{BF}}={{EF}}\\text{ cm}$"
+  ]
+ }
+}

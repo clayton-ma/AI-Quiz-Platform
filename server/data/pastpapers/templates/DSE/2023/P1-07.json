@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     25,
+     60
+    ]
+   },
+   "be": {
+    "int": [
+     40,
+     110
+    ]
+   },
+   "x": {
+    "expr": "be - al"
+   }
+  },
+  "original": {
+   "al": 41,
+   "be": 68
+  },
+  "constraints": [
+   "x >= 10 and x <= 60",
+   "2*al + 2*x < 300"
+  ],
+  "stem": "In Figure 1, $PR$ is a diameter of the circle $PQRS$. Denote the point of intersection of $PR$ and $QS$ by $T$.\n\nIf $\\angle PSQ={{al}}^\\circ$ and $\\angle PTQ={{be}}^\\circ$, find $\\angle RQS$ and $\\angle PQS$.",
+  "figure": {
+   "width": 300,
+   "view": [
+    -1.3,
+    1.3,
+    -1.3,
+    1.3
+   ],
+   "points": {
+    "P": [
+     "cosd(220)",
+     "sind(220)"
+    ],
+    "Q": [
+     "cosd(220 - 2*al)",
+     "sind(220 - 2*al)"
+    ],
+    "R": [
+     "cosd(40)",
+     "sind(40)"
+    ],
+    "S": [
+     "cosd(40 - 2*x)",
+     "sind(40 - 2*x)"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "S"
+    },
+    {
+     "type": "point",
+     "at": "P",
+     "label": "P",
+     "pos": "sw"
+    },
+    {
+     "type": "point",
+     "at": "Q",
+     "label": "Q",
+     "pos": "nw"
+    },
+    {
+     "type": "point",
+     "at": "R",
+     "label": "R",
+     "pos": "ne"
+    },
+    {
+     "type": "point",
+     "at": "S",
+     "label": "S",
+     "pos": "e"
+    }
+   ]
+  },
+  "answer": "$\\angle RQS={{x}}^\\circ$, $\\angle PQS={{90 - x}}^\\circ$",
+  "steps": [
+   "$\\angle PRQ=\\angle PSQ={{al}}^\\circ$ ($\\angle$s in the same segment).",
+   "$\\angle RQS+\\angle PRQ=\\angle PTQ$ (ext. $\\angle$ of $\\triangle$), so $\\angle RQS={{be}}^\\circ-{{al}}^\\circ={{x}}^\\circ$.",
+   "$\\angle PQR=90^\\circ$ ($\\angle$ in semi-circle), so $\\angle PQS=90^\\circ-{{x}}^\\circ={{90 - x}}^\\circ$."
+  ]
+ }
+}

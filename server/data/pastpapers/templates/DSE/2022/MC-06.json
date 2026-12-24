@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     101,
+     998
+    ]
+   },
+   "uu": {
+    "choice": [
+     1,
+     10,
+     0.1,
+     0.01
+    ]
+   },
+   "X": {
+    "expr": "N*uu"
+   }
+  },
+  "original": {
+   "N": 345,
+   "uu": 1
+  },
+  "constraints": [
+   "mod(N, 10) != 0"
+  ],
+  "stem": "It is given that $x$ is a real number. If $x$ is rounded down to 3 significant figures, then the result is ${{X}}$. Find the range of values of $x$.",
+  "choices": [
+   "${{(N - 1)*uu}}<x\\le {{X}}$",
+   "${{X}}\\le x<{{(N + 1)*uu}}$",
+   "${{X}}<x\\le {{(N + 0.5)*uu}}$",
+   "${{(N - 0.5)*uu}}\\le x<{{(N + 0.5)*uu}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "Rounding down to 3 significant figures discards the digits after the 3rd significant figure, so the result is ${{X}}$ exactly when ${{X}}\\le x<{{(N + 1)*uu}}$."
+  ]
+ }
+}

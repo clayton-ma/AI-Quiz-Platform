@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "g": {
+    "int": [
+     -10,
+     10
+    ]
+   },
+   "thc": {
+    "int": [
+     40,
+     80
+    ]
+   },
+   "u": {
+    "expr": "k*[4, 3, 12, 5, 15, 8][ti]"
+   },
+   "v": {
+    "expr": "k*[3, 4, 5, 12, 8, 15][ti]"
+   },
+   "rr": {
+    "expr": "k*[5, 5, 13, 13, 17, 17][ti]"
+   },
+   "xA": {
+    "expr": "g - u"
+   },
+   "xB": {
+    "expr": "g + u"
+   },
+   "gg": {
+    "expr": "gcd(u, v)"
+   },
+   "pp": {
+    "expr": "v/gg"
+   },
+   "qq": {
+    "expr": "u/gg"
+   },
+   "cc": {
+    "expr": "-pp*xA"
+   },
+   "d2": {
+    "expr": "u^2 - v^2"
+   },
+   "xH": {
+    "expr": "xA + 2*u*d2/rr^2"
+   },
+   "yH": {
+    "expr": "2*v*d2/rr^2"
+   },
+   "AH": {
+    "expr": "2*abs(d2)/rr"
+   },
+   "ang": {
+    "expr": "acos(abs(d2)/rr^2)*180/pi"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "k": 5,
+   "g": 10,
+   "thc": 70
+  },
+  "constraints": [
+   "rr <= 40",
+   "u >= 6",
+   "abs(ang - thc) >= 2"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{xA}},\\ 0)$ and $({{xB}},\\ 0)$ respectively. The circle $C$ passes through $A$ and $B$. Denote the centre of $C$ by $G$. It is given that the $y$-coordinate of $G$ is ${{-v}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the equation of $C$.",
+    "answer": "$(x{{-g|signed}})^2+(y+{{v}})^2={{rr^2}}$, i.e. $x^2+y^2{{-2*g|sc}}x+{{2*v}}y{{g^2 - u^2|signed}}=0$",
+    "steps": [
+     "$G$ lies on the perpendicular bisector of $AB$, i.e. $x={{g}}$. So $G=({{g}},\\ {{-v}})$.",
+     "Radius $=GA=\\sqrt{ {{u}}^2+{{v}}^2}={{rr}}$",
+     "$C:\\ (x{{-g|signed}})^2+(y+{{v}})^2={{rr^2}}$, i.e. $x^2+y^2{{-2*g|sc}}x+{{2*v}}y{{g^2 - u^2|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 6,
+    "text": "The straight line $L$ passes through $B$ and $G$. Another straight line $\\ell$ is parallel to $L$. Let $P$ be a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $L$ is equal to the perpendicular distance from $P$ to $\\ell$. Denote the locus of $P$ by $\\Gamma$. It is given that $\\Gamma$ passes through $A$.\n(i) Describe the geometric relationship between $\\Gamma$ and $L$.\n(ii) Find the equation of $\\Gamma$.\n(iii) Suppose that $\\Gamma$ cuts $C$ at another point $H$. Someone claims that $\\angle GAH<{{thc}}^\\circ$. Do you agree? Explain your answer.",
+    "answer": "(i) $\\Gamma$ is parallel to $L$; (ii) ${{pp|coef}}x-{{qq|coef}}y{{cc|signed}}=0$; (iii) {{ang < thc ? \"Agree\" : \"Disagree\"}} ($\\angle GAH\\approx {{ang|dp(1)}}^\\circ$)",
+    "steps": [
+     "(i) $\\Gamma$ is the straight line midway between $L$ and $\\ell$, so $\\Gamma$ is parallel to $L$.",
+     "(ii) Slope of $L=\\dfrac{0-({{-v}})}{ {{xB}}-{{g}} }={{v/u|frac}}$. $\\Gamma$ passes through $A({{xA}},\\ 0)$: $y={{v/u|frac}}(x{{-xA|signed}})$, i.e. ${{pp|coef}}x-{{qq|coef}}y{{cc|signed}}=0$",
+     "(iii) Solving $\\Gamma$ and $C$ gives $H=\\left({{xH|frac}},\\ {{yH|frac}}\\right)$, and $AH={{AH|frac}}$.",
+     "$GA=GH={{rr}}$, so the foot of the perpendicular from $G$ bisects $AH$: $\\cos\\angle GAH=\\dfrac{AH/2}{GA}={{abs(d2)/rr^2|frac}}$, $\\angle GAH\\approx {{ang|dp(1)}}^\\circ$.",
+     "{{ang < thc ? \"Since it is less than\" : \"Since it is not less than\"}} ${{thc}}^\\circ$, {{ang < thc ? \"I agree with the claim.\" : \"I disagree with the claim.\"}}"
+    ]
+   }
+  ]
+ }
+}

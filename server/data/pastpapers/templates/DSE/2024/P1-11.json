@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r3": {
+    "list": [
+     0,
+     9
+    ],
+    "length": 8,
+    "sorted": true
+   },
+   "M": {
+    "choice": [
+     29,
+     30,
+     31
+    ]
+   },
+   "S0": {
+    "expr": "555 + sum(r3)"
+   },
+   "T": {
+    "expr": "20*M - S0"
+   },
+   "a1": {
+    "expr": "max(1, ceil((T - 9)/3))"
+   },
+   "a3": {
+    "expr": "min(8, floor(T/3))"
+   },
+   "Q3": {
+    "expr": "30 + (r3[5] + r3[6])/2"
+   }
+  },
+  "original": {
+   "r3": [
+    0,
+    0,
+    2,
+    3,
+    4,
+    4,
+    7,
+    9
+   ],
+   "M": 30
+  },
+  "constraints": [
+   "a3 - a1 == 2",
+   "T - 3*a1 >= 0"
+  ],
+  "stem": "The stem-and-leaf diagram below shows the distribution of the numbers of hours spent on reading journals in a month by a group of researchers.\n\nThe mean of the distribution is ${{M}}$.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "2",
+     "$0\\quad 0\\quad 1\\quad a\\quad a\\quad a\\quad 8\\quad 8\\quad 9\\quad 9$"
+    ],
+    [
+     "3",
+     "${{r3[1]}}\\quad {{r3[2]}}\\quad {{r3[3]}}\\quad {{r3[4]}}\\quad {{r3[5]}}\\quad {{r3[6]}}\\quad {{r3[7]}}\\quad {{r3[8]}}$"
+    ],
+    [
+     "4",
+     "$0\\quad b$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $a$ and $b$.",
+    "answer": "$(a,\\ b)=({{a1}},\\ {{T - 3*a1}}),\\ ({{a1 + 1}},\\ {{T - 3*a1 - 3}})$ or $({{a3}},\\ {{T - 3*a3}})$",
+    "steps": [
+     "There are $20$ data. Sum $=20({{M}})={{20*M}}$, and the sum of the known data plus $3(20+a)+(40+b)$ gives ${{S0}}+3a+b={{20*M}}$, so $3a+b={{T}}$.",
+     "Since $1\\leq a\\leq 8$ and $0\\leq b\\leq 9$ are integers: $(a,\\ b)=({{a1}},\\ {{T - 3*a1}}),\\ ({{a1 + 1}},\\ {{T - 3*a1 - 3}})$ or $({{a3}},\\ {{T - 3*a3}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the least possible range of the distribution.",
+    "answer": "${{20 + T - 3*a3}}$",
+    "steps": [
+     "The range $=(40+b)-20$ is least when $b={{T - 3*a3}}$: least range $={{20 + T - 3*a3}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find the greatest possible inter-quartile range of the distribution.",
+    "answer": "${{Q3 - 20 - a1|num}}$",
+    "steps": [
+     "Lower quartile $=$ mean of the 5th and 6th data $=20+a$; upper quartile $=$ mean of the 15th and 16th data $={{Q3|num}}$.",
+     "Inter-quartile range $={{Q3|num}}-(20+a)$, greatest when $a={{a1}}$: ${{Q3|num}}-{{20 + a1}}={{Q3 - 20 - a1|num}}$."
+    ]
+   }
+  ]
+ }
+}

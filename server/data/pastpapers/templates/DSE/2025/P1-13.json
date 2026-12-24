@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     6,
+     40
+    ],
+    "step": 2
+   },
+   "n": {
+    "int": [
+     4,
+     36
+    ],
+    "step": 2
+   },
+   "g": {
+    "expr": "gcd(gcd(2*m, 2*n), m^2 - n^2)"
+   },
+   "A": {
+    "expr": "2*m/g"
+   },
+   "B": {
+    "expr": "2*n/g"
+   },
+   "C": {
+    "expr": "(m^2 - n^2)/g"
+   },
+   "h": {
+    "expr": "gcd(m, n)"
+   },
+   "R": {
+    "expr": "(m^2 - n^2)/(2*m)"
+   },
+   "ar": {
+    "expr": "n*(m + R)/4"
+   }
+  },
+  "original": {
+   "m": 36,
+   "n": 24
+  },
+  "constraints": [
+   "m > n",
+   "C <= 99"
+  ],
+  "stem": "The straight line $L$ cuts the positive $x$-axis and the positive $y$-axis at the points $M$ and $N$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that $MP=NP$. Denote the locus of $P$ by $\\Gamma$. It is given that the equation of $\\Gamma$ is ${{A}}x-{{B|coef}}y-{{C}}=0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Describe the geometric relationship between $\\Gamma$ and $MN$.",
+    "answer": "$\\Gamma$ is the perpendicular bisector of $MN$.",
+    "steps": [
+     "$P$ is equidistant from $M$ and $N$, so $\\Gamma$ is the perpendicular bisector of $MN$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the equation of $L$.",
+    "answer": "${{n/h}}x+{{m/h}}y-{{m*n/h}}=0$",
+    "steps": [
+     "Let $M=(m, 0)$ and $N=(0, n)$. Slope of $\\Gamma=\\dfrac{ {{A}} }{ {{B}} }$, so slope of $MN=-\\dfrac{ {{B}} }{ {{A}} }$: $-\\dfrac{n}{m}=-\\dfrac{ {{B}} }{ {{A}} }$.",
+     "The mid-point $\\left(\\dfrac m2, \\dfrac n2\\right)$ lies on $\\Gamma$: ${{A}}\\cdot\\dfrac m2-{{B|coef}}\\cdot\\dfrac n2-{{C}}=0$.",
+     "Solving: $m={{m}}$, $n={{n}}$. The equation of $L$ is $\\dfrac{x}{ {{m}} }+\\dfrac{y}{ {{n}} }=1$, i.e. ${{n/h}}x+{{m/h}}y-{{m*n/h}}=0$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Suppose that $\\Gamma$ cuts $L$ and the $x$-axis at the points $Q$ and $R$ respectively. Find the area of the quadrilateral $ONQR$, where $O$ is the origin.",
+    "answer": "${{ar|frac}}$",
+    "steps": [
+     "$Q$ is the mid-point of $MN$: $Q=({{m/2}}, {{n/2}})$. Putting $y=0$ in $\\Gamma$: $R=\\left({{R|frac}}, 0\\right)$.",
+     "Area of $ONQR=$ area of $\\triangle ONQ+$ area of $\\triangle OQR=\\dfrac12({{n}})({{m/2}})+\\dfrac12\\left({{R|frac}}\\right)({{n/2}})={{ar|frac}}$"
+    ]
+   }
+  ]
+ }
+}

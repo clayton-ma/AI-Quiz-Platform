@@ -1,0 +1,110 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "r2": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "t1": {
+    "int": [
+     0,
+     60
+    ],
+    "step": 10
+   },
+   "Yx": {
+    "expr": "r2/2"
+   },
+   "Yy": {
+    "expr": "r2*sqrt(3)/2"
+   },
+   "ax": {
+    "expr": "r1 + (Yx - r1)/2 + Yy*sqrt(3)/2"
+   },
+   "ay": {
+    "expr": "-(Yx - r1)*sqrt(3)/2 + Yy/2"
+   },
+   "bx": {
+    "expr": "r1 + (Yx - r1)/2 - Yy*sqrt(3)/2"
+   },
+   "by": {
+    "expr": "(Yx - r1)*sqrt(3)/2 + Yy/2"
+   },
+   "aa": {
+    "expr": "atan2(ay, ax)*180/pi"
+   },
+   "ab": {
+    "expr": "atan2(by, bx)*180/pi"
+   },
+   "ina": {
+    "expr": "aa > 0.01 and aa < 59.99"
+   },
+   "inb": {
+    "expr": "ab > 0.01 and ab < 59.99"
+   },
+   "Zx": {
+    "expr": "ina ? ax : bx"
+   },
+   "Zy": {
+    "expr": "ina ? ay : by"
+   },
+   "n": {
+    "expr": "round(Zx^2 + Zy^2)"
+   },
+   "s2": {
+    "expr": "r1^2 + r2^2 - r1*r2"
+   },
+   "ang": {
+    "expr": "acos(((0 - r1)*(Zx - r1) + 0*Zy)/(r1*sqrt(s2)))*180/pi"
+   }
+  },
+  "original": {
+   "r1": 1,
+   "r2": 2,
+   "t1": 20
+  },
+  "constraints": [
+   "r1 != r2",
+   "ina != inb",
+   "n - 2 > 0",
+   "s2 != n - 2",
+   "s2 != n + 3",
+   "s2 != n"
+  ],
+  "stem": "The polar coordinates of the points $X$, $Y$ and $Z$ are $({{r1}}, {{t1}}^\\circ)$, $({{r2}}, {{t1+60}}^\\circ)$ and $(r, \\theta)$ respectively, where ${{t1}}^\\circ<\\theta<{{t1+60}}^\\circ$. If $\\triangle XYZ$ is an equilateral triangle, find $r$.",
+  "choices": [
+   {
+    "text": "${{s2|surd}}$",
+    "value": "s2"
+   },
+   {
+    "text": "${{n-2|surd}}$",
+    "value": "n-2"
+   },
+   {
+    "text": "${{n|surd}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{n+3|surd}}$",
+    "value": "n+3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle XOY={{t1+60}}^\\circ-{{t1}}^\\circ=60^\\circ$. By the cosine formula, $XY^2={{r1}}^2+{{r2}}^2-2({{r1}})({{r2}})\\cos 60^\\circ={{s2}}$, so $XZ=XY={{s2|surd}}$.",
+   "Find $\\angle OXY$ from $\\triangle OXY$ (cosine formula); as $Z$ lies between $OX$ and $OY$, $\\angle OXZ\\approx {{ang|dp(1)}}^\\circ$.",
+   "$r^2=OZ^2={{r1}}^2+{{s2}}-2({{r1}})({{s2|surd}})\\cos\\angle OXZ={{n}}$, so $r={{n|surd}}$."
+  ]
+ }
+}

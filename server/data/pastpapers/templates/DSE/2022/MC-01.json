@@ -1,0 +1,28 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     10
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "$\\alpha^2-{{k|coef}}\\alpha-\\beta^2+{{k|coef}}\\beta=$",
+  "choices": [
+   "$(\\alpha+\\beta)(\\alpha-\\beta+{{k}})$",
+   "$(\\alpha+\\beta)(\\alpha-\\beta-{{k}})$",
+   "$(\\alpha-\\beta)(\\alpha+\\beta+{{k}})$",
+   "$(\\alpha-\\beta)(\\alpha+\\beta-{{k}})$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "$=(\\alpha^2-\\beta^2)-{{k|coef}}(\\alpha-\\beta)=(\\alpha-\\beta)(\\alpha+\\beta)-{{k|coef}}(\\alpha-\\beta)=(\\alpha-\\beta)(\\alpha+\\beta-{{k}})$"
+  ]
+ }
+}

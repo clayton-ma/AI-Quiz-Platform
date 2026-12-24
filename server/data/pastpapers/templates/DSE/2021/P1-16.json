@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "dq": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "q": {
+    "expr": "c + dq"
+   },
+   "al": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "be": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "Kc": {
+    "expr": "p^2 + q*dq"
+   },
+   "g1": {
+    "expr": "gcd(gcd(dq, p), c*p)"
+   },
+   "g2": {
+    "expr": "gcd(gcd(p, dq), Kc)"
+   },
+   "x1": {
+    "expr": "-c*p/dq"
+   },
+   "x2": {
+    "expr": "Kc/p"
+   },
+   "v1": {
+    "expr": "al*x1"
+   },
+   "v2": {
+    "expr": "al*x2"
+   },
+   "v3": {
+    "expr": "al*p - be*q"
+   },
+   "mn": {
+    "expr": "min(v1, v2, v3)"
+   }
+  },
+  "original": {
+   "p": 2,
+   "c": 3,
+   "dq": 3,
+   "al": 8,
+   "be": 5
+  },
+  "constraints": [
+   "abs(v1 - v3) > 1e-9",
+   "abs(v2 - v3) > 1e-9"
+  ],
+  "stem": "The straight lines $L_1$ and $L_2$ are perpendicular to each other. The $y$-intercept of $L_1$ is ${{c}}$. It is given that $L_1$ and $L_2$ intersect at the point $({{p}},\\ {{q}})$. Let $R$ be the region (including the boundary) bounded by $L_1$, $L_2$ and the $x$-axis.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "It is given that $R$ represents the solution of a system of inequalities. Find the system of inequalities.",
+    "answer": "${{dq/g1|coef}}x-{{p/g1|coef}}y+{{c*p/g1}}\\ge 0$, ${{p/g2|coef}}x+{{dq/g2|coef}}y-{{Kc/g2}}\\le 0$, $y\\ge 0$",
+    "steps": [
+     "Slope of $L_1=\\dfrac{ {{q}}-{{c}} }{ {{p}} }={{dq/p|frac}}$, so $L_1: y={{dq/p|frac}}x+{{c}}$, i.e. ${{dq/g1|coef}}x-{{p/g1|coef}}y+{{c*p/g1}}=0$.",
+     "Slope of $L_2={{-p/dq|frac}}$, so $L_2: y-{{q}}={{-p/dq|frac}}(x-{{p}})$, i.e. ${{p/g2|coef}}x+{{dq/g2|coef}}y-{{Kc/g2}}=0$.",
+     "The region lies below both lines and above the $x$-axis: ${{dq/g1|coef}}x-{{p/g1|coef}}y+{{c*p/g1}}\\ge 0$, ${{p/g2|coef}}x+{{dq/g2|coef}}y-{{Kc/g2}}\\le 0$ and $y\\ge 0$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the least value of ${{al}}x-{{be}}y$, where $(x,\\ y)$ is a point lying in $R$.",
+    "answer": "${{mn|frac}}$",
+    "steps": [
+     "The vertices of $R$ are $({{x1|frac}},\\ 0)$, $({{x2|frac}},\\ 0)$ and $({{p}},\\ {{q}})$.",
+     "Values of ${{al}}x-{{be}}y$: ${{v1|frac}}$, ${{v2|frac}}$ and ${{v3|frac}}$. The least value is ${{mn|frac}}$."
+    ]
+   }
+  ]
+ }
+}

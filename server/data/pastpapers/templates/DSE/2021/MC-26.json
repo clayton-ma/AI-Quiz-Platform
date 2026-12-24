@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ax": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Ay": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Bx": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "By": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "Cx": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "Cy": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "Px": {
+    "expr": "(Bx + Cx)/2"
+   },
+   "Py": {
+    "expr": "(By + Cy)/2"
+   },
+   "ux": {
+    "expr": "Cx - Bx"
+   },
+   "uy": {
+    "expr": "Cy - By"
+   },
+   "mg": {
+    "expr": "gcd(gcd(abs(Py - Ay), abs(Px - Ax)), abs((Px - Ax)*(Ay) - (Py - Ay)*(Ax)))"
+   },
+   "ms": {
+    "expr": "(Py - Ay) > 0 ? 1 : -1"
+   },
+   "ma": {
+    "expr": "ms*(Py - Ay)/mg"
+   },
+   "mb": {
+    "expr": "-ms*(Px - Ax)/mg"
+   },
+   "mc": {
+    "expr": "ms*((Px - Ax)*(Ay) - (Py - Ay)*(Ax))/mg"
+   },
+   "pg": {
+    "expr": "gcd(gcd(abs(ux), abs(-uy)), abs((-uy)*(Py) - (ux)*(Px)))"
+   },
+   "ps": {
+    "expr": "(ux) > 0 ? 1 : -1"
+   },
+   "pa": {
+    "expr": "ps*(ux)/pg"
+   },
+   "pb": {
+    "expr": "-ps*(-uy)/pg"
+   },
+   "pc": {
+    "expr": "ps*((-uy)*(Py) - (ux)*(Px))/pg"
+   },
+   "hg": {
+    "expr": "gcd(gcd(abs(ux), abs(-uy)), abs((-uy)*(Ay) - (ux)*(Ax)))"
+   },
+   "hs": {
+    "expr": "(ux) > 0 ? 1 : -1"
+   },
+   "ha": {
+    "expr": "hs*(ux)/hg"
+   },
+   "hb": {
+    "expr": "-hs*(-uy)/hg"
+   },
+   "hc": {
+    "expr": "hs*((-uy)*(Ay) - (ux)*(Ax))/hg"
+   },
+   "qg": {
+    "expr": "gcd(gcd(abs(uy), abs(ux)), abs((ux)*(Ay) - (uy)*(Ax)))"
+   },
+   "qs": {
+    "expr": "(uy) > 0 ? 1 : -1"
+   },
+   "qa": {
+    "expr": "qs*(uy)/qg"
+   },
+   "qb": {
+    "expr": "-qs*(ux)/qg"
+   },
+   "qc": {
+    "expr": "qs*((ux)*(Ay) - (uy)*(Ax))/qg"
+   }
+  },
+  "original": {
+   "Ax": 3,
+   "Ay": 3,
+   "Bx": 5,
+   "By": 8,
+   "Cx": 9,
+   "Cy": 2
+  },
+  "constraints": [
+   "abs(Px - round(Px)) < 1e-9",
+   "abs(Py - round(Py)) < 1e-9",
+   "Px != Ax",
+   "Py != Ay",
+   "ux != 0",
+   "uy != 0",
+   "(Px - Ax)*uy != (Py - Ay)*ux",
+   "(Px - Ax)*ux + (Py - Ay)*uy != 0"
+  ],
+  "stem": "The coordinates of the points $A$, $B$ and $C$ are $({{Ax}},\\ {{Ay}})$, $({{Bx}},\\ {{By}})$ and $({{Cx}},\\ {{Cy}})$ respectively. Let $P$ be a point such that $AP$ is a median of $\\triangle ABC$. Find the equation of the straight line which passes through $A$ and $P$.",
+  "choices": [
+   "${{ma|coef}}x{{mb|sc}}y{{mc|signed}}=0$",
+   "${{pa|coef}}x{{pb|sc}}y{{pc|signed}}=0$",
+   "${{ha|coef}}x{{hb|sc}}y{{hc|signed}}=0$",
+   "${{qa|coef}}x{{qb|sc}}y{{qc|signed}}=0$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "$P$ is the mid-point of $BC$: $P=\\left(\\dfrac{ {{Bx}}+{{Cx}} }{2},\\ \\dfrac{ {{By}}+{{Cy}} }{2}\\right)=({{Px}},\\ {{Py}})$.",
+   "Slope of $AP=\\dfrac{ {{Py}}-{{Ay}} }{ {{Px}}-{{Ax}} }={{(Py - Ay)/(Px - Ax)|frac}}$, so $AP$: ${{ma|coef}}x{{mb|sc}}y{{mc|signed}}=0$."
+  ]
+ }
+}

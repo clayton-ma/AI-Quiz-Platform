@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "B": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "C0": {
+    "expr": "A - B*p^2"
+   },
+   "L": {
+    "expr": "2*B*p*q"
+   },
+   "Q": {
+    "expr": "B*q^2"
+   }
+  },
+  "original": {
+   "A": 13,
+   "B": 5,
+   "p": 1,
+   "q": 3
+  },
+  "constraints": [
+   "C0 != 0"
+  ],
+  "stem": "Let $\\mathrm{g}(x)={{A}}-{{B}}x^2$. If $\\alpha$ is a constant, find $\\mathrm{g}({{p}}-{{q}}\\alpha)$.",
+  "choices": [
+   "${{C0}}-{{Q}}\\alpha^2$",
+   "${{C0}}+{{Q}}\\alpha^2$",
+   "${{C0}}-{{L}}\\alpha+{{Q}}\\alpha^2$",
+   "${{C0}}+{{L}}\\alpha-{{Q}}\\alpha^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$({{p}}-{{q}}\\alpha)^2={{p^2}}-{{2*p*q}}\\alpha+{{q^2}}\\alpha^2$",
+   "$\\mathrm{g}({{p}}-{{q}}\\alpha)={{A}}-{{B}}({{p^2}}-{{2*p*q}}\\alpha+{{q^2}}\\alpha^2)={{C0}}+{{L}}\\alpha-{{Q}}\\alpha^2$"
+  ]
+ }
+}

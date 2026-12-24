@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     15
+    ]
+   },
+   "h1": {
+    "expr": "[9, 5, 9, 16, 8, 20, 12, 30, 15, 21, 7, 7, 10, 10, 18][ti]"
+   },
+   "h2": {
+    "expr": "[12, 12, 12, 12, 15, 15, 16, 16, 20, 20, 24, 24, 24, 24, 24][ti]"
+   },
+   "k": {
+    "expr": "[14, 14, 25, 25, 28, 28, 42, 42, 36, 36, 17, 39, 17, 28, 28][ti]"
+   },
+   "OH": {
+    "expr": "[15, 13, 15, 20, 17, 25, 20, 34, 25, 29, 25, 25, 26, 26, 30][ti]"
+   },
+   "HK": {
+    "expr": "[13, 15, 20, 15, 25, 17, 34, 20, 29, 25, 26, 40, 25, 30, 26][ti]"
+   },
+   "rr": {
+    "expr": "[4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 6, 9, 6, 8, 8][ti]"
+   },
+   "Ix": {
+    "expr": "[8, 6, 10, 15, 10, 18, 14, 28, 16, 20, 8, 12, 9, 12, 16][ti]"
+   },
+   "la": {
+    "expr": "[8, 8, 7, 7, 9, 9, 9, 9, 12, 12, 18, 3, 18, 8, 8][ti]"
+   },
+   "lb": {
+    "expr": "[-1, 1, 1, -1, 2, -2, 2, -2, 1, -1, 1, 1, -1, 1, -1][ti]"
+   },
+   "lc": {
+    "expr": "[-60, -52, -75, -100, -102, -150, -140, -238, -200, -232, -150, -45, -156, -104, -120][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Let $a$ and $p$ be the area and the perimeter of $\\triangle CDE$ respectively. Denote the radius of the inscribed circle of $\\triangle CDE$ by $r$. Prove that $pr=2a$.",
+    "answer": "",
+    "steps": [
+     "Let $I$ be the in-centre of $\\triangle CDE$. The perpendicular distances from $I$ to $CD$, $DE$ and $EC$ are all $r$.",
+     "$a=\\text{area of }\\triangle ICD+\\text{area of }\\triangle IDE+\\text{area of }\\triangle IEC=\\dfrac12 r(CD+DE+EC)=\\dfrac12 pr$",
+     "So $pr=2a$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "The coordinates of the points $H$ and $K$ are $({{h1}}, {{h2}})$ and $({{k}}, 0)$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $OH$ is equal to the perpendicular distance from $P$ to $HK$, where $O$ is the origin. Denote the locus of $P$ by $\\Gamma$.\n(i) Describe the geometric relationship between $\\Gamma$ and $\\angle OHK$.\n(ii) Using (a), find the equation of $\\Gamma$.",
+    "answer": "(i) $\\Gamma$ is the angle bisector of $\\angle OHK$; (ii) ${{la|coef}}x{{lb|sc}}y{{lc|signed}}=0$",
+    "steps": [
+     "(i) Points equidistant from $OH$ and $HK$ lie on the angle bisector of $\\angle OHK$.",
+     "(ii) $OH=\\sqrt{ {{h1}}^2+{{h2}}^2}={{OH}}$, $HK=\\sqrt{({{k}}-{{h1}})^2+{{h2}}^2}={{HK}}$, $OK={{k}}$",
+     "Area of $\\triangle OHK=\\dfrac12({{k}})({{h2}})={{k*h2/2}}$; perimeter $={{OH + HK + k}}$. By (a), the in-radius $r=\\dfrac{2({{k*h2/2}})}{ {{OH + HK + k}} }={{rr}}$.",
+     "The in-centre $I$ lies on $\\Gamma$ and is ${{rr}}$ units above $OK$: let $I=(x_0, {{rr}})$. Its distance to $OH$ (${{h2}}x-{{h1}}y=0$) is ${{rr}}$: $\\dfrac{ {{h2}}x_0-{{h1*rr}} }{ {{OH}} }={{rr}}\\Rightarrow x_0={{Ix}}$.",
+     "$\\Gamma$ passes through $H({{h1}}, {{h2}})$ and $I({{Ix}}, {{rr}})$: $\\dfrac{y-{{h2}}}{x-{{h1}}}=\\dfrac{ {{h2}}-{{rr}} }{ {{h1}}-{{Ix}} }$, i.e. ${{la|coef}}x{{lb|sc}}y{{lc|signed}}=0$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "bb": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "i": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "j": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "A": {
+    "expr": "bb^i"
+   },
+   "B": {
+    "expr": "bb^j"
+   },
+   "e1": {
+    "expr": "i*p - j*t"
+   },
+   "e0": {
+    "expr": "i*q - j*t*s"
+   }
+  },
+  "original": {
+   "bb": 3,
+   "i": 4,
+   "j": 3,
+   "p": 2,
+   "q": 3,
+   "t": 2,
+   "s": 1
+  },
+  "constraints": [
+   "i != j",
+   "e1 > 0",
+   "e0 != 0",
+   "e0 != i*q - j*s"
+  ],
+  "stem": "$\\dfrac{ {{A}}^{ {{p|coef}}n+{{q}} } }{({{B}}^{n+{{s}}})^{ {{t}} } }=$",
+  "choices": [
+   "${{bb}}^{ {{abs(e0)}} }$",
+   "${{bb}}^{ {{e1|coef}}n{{e0|signed}} }$",
+   "${{bb}}^{ {{e1|coef}}n{{i*q - j*s|signed}} }$",
+   "${{bb}}^{ {{i*p + j*t}}n+{{i*q + j*t*s}} }$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "${{A}}={{bb}}^{ {{i}} }$ and ${{B}}={{bb}}^{ {{j}} }$.",
+   "$\\dfrac{ {{bb}}^{ {{i*p}}n+{{i*q}} } }{ {{bb}}^{ {{j*t}}n+{{j*t*s}} } }={{bb}}^{ {{e1|coef}}n{{e0|signed}} }$"
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i1": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "i2": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a1": {
+    "expr": "[3, 4, 5, 12, 8, 15][i1]"
+   },
+   "b1": {
+    "expr": "[4, 3, 12, 5, 15, 8][i1]"
+   },
+   "c1": {
+    "expr": "[5, 5, 13, 13, 17, 17][i1]"
+   },
+   "a2": {
+    "expr": "[3, 4, 5, 12, 8, 15][i2]"
+   },
+   "b2": {
+    "expr": "[4, 3, 12, 5, 15, 8][i2]"
+   },
+   "c2": {
+    "expr": "[5, 5, 13, 13, 17, 17][i2]"
+   },
+   "Dd": {
+    "expr": "b1*b2 - a1*a2"
+   },
+   "k": {
+    "expr": "j*Dd/gcd(abs(Dd), b1*c2)"
+   },
+   "BE": {
+    "expr": "a1*c2*k"
+   },
+   "AB": {
+    "expr": "b1*c2*k"
+   },
+   "AE": {
+    "expr": "c1*c2*k"
+   },
+   "DE": {
+    "expr": "a2*c1*k"
+   },
+   "AD": {
+    "expr": "b2*c1*k"
+   },
+   "cs": {
+    "expr": "(b1*b2 - a1*a2)/(c1*c2)"
+   },
+   "sn": {
+    "expr": "(a1*b2 + a2*b1)/(c1*c2)"
+   },
+   "AC": {
+    "expr": "AB/cs"
+   },
+   "BC": {
+    "expr": "AB*sn/cs"
+   },
+   "CD": {
+    "expr": "AC - AD"
+   },
+   "CE": {
+    "expr": "BC - BE"
+   },
+   "Bx": {
+    "expr": "AB*cs"
+   },
+   "By": {
+    "expr": "AB*sn"
+   },
+   "Ex": {
+    "expr": "Bx + BE/BC*(AC - Bx)"
+   },
+   "Ey": {
+    "expr": "By - BE/BC*By"
+   }
+  },
+  "original": {
+   "i1": 3,
+   "i2": 1,
+   "j": 1
+  },
+  "constraints": [
+   "Dd > 0",
+   "AC < 5000",
+   "CD != AE",
+   "CE != CD",
+   "CD != DE",
+   "CE != AE"
+  ],
+  "stem": "In the figure, $ABC$ is a right-angled triangle with $\\angle ABC=90^\\circ$. Let $D$ and $E$ be points lying on $AC$ and $BC$ respectively such that $ABED$ is a cyclic quadrilateral. If $AB={{AB}}\\text{ cm}$, $AD={{AD}}\\text{ cm}$ and $BE={{BE}}\\text{ cm}$, then $CD=$",
+  "figure": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     "AC",
+     0
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "D": [
+     "AD",
+     0
+    ],
+    "E": [
+     "Ex",
+     "Ey"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{DE}}\\text{ cm}$",
+    "value": "DE"
+   },
+   {
+    "text": "${{AE}}\\text{ cm}$",
+    "value": "AE"
+   },
+   {
+    "text": "${{CD}}\\text{ cm}$",
+    "value": "CD"
+   },
+   {
+    "text": "${{CE}}\\text{ cm}$",
+    "value": "CE"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle ADE=180^\\circ-\\angle ABE=90^\\circ$ (opp. $\\angle$s, cyclic quad.), so $AE$ is a diameter and $\\angle CDE=90^\\circ$.",
+   "$AE=\\sqrt{ {{AB}}^2+{{BE}}^2}={{AE}}\\text{ cm}$ and $DE=\\sqrt{ {{AE}}^2-{{AD}}^2}={{DE}}\\text{ cm}$.",
+   "$\\triangle CDE\\sim\\triangle CBA$ (AAA), so $\\dfrac{CD}{CB}=\\dfrac{CE}{CA}=\\dfrac{DE}{AB}=\\dfrac{ {{DE}} }{ {{AB}} }$.",
+   "Let $CD=y$ and $CE=x$: $y=\\dfrac{ {{DE}} }{ {{AB}} }({{BE}}+x)$ and $x=\\dfrac{ {{DE}} }{ {{AB}} }({{AD}}+y)$. Solving, $CD={{CD}}\\text{ cm}$."
+  ]
+ }
+}

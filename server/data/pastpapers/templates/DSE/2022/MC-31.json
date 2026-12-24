@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "s": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "w": {
+    "choice": [
+     4,
+     6,
+     8
+    ]
+   },
+   "N1": {
+    "expr": "100*p + 10*q + s"
+   },
+   "N2": {
+    "expr": "100*q + 10*s + p"
+   },
+   "N3": {
+    "expr": "100*q + 10*p + s"
+   },
+   "N4": {
+    "expr": "100*s + 10*q + p"
+   },
+   "E1": {
+    "expr": "100*v + 10*u + w"
+   },
+   "E2": {
+    "expr": "100*v + 10*w + u"
+   },
+   "E3": {
+    "expr": "100*w + 10*u + v"
+   },
+   "E4": {
+    "expr": "100*w + 10*v + u"
+   },
+   "LB": {
+    "expr": "E2*log(N2)"
+   },
+   "LC": {
+    "expr": "E3*log(N3)"
+   },
+   "LD": {
+    "expr": "E4*log(N4/2)"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 4,
+   "s": 5,
+   "u": 6,
+   "v": 7,
+   "w": 8
+  },
+  "constraints": [
+   "p < q",
+   "q < s",
+   "u < v",
+   "v < w",
+   "abs(LB - LC) > 5",
+   "abs(LB - LD) > 5",
+   "abs(LC - LD) > 5"
+  ],
+  "stem": "Which of the following is the least?",
+  "choices": [
+   "$(-{{N1}})^{ {{E1}} }$",
+   "${{N2}}^{-{{E2}} }$",
+   "$\\left(\\dfrac{1}{ {{N3}} }\\right)^{ {{E3}} }$",
+   "$\\left(\\dfrac{2}{ {{N4}} }\\right)^{ {{E4}} }$"
+  ],
+  "correct": "LB >= LC and LB >= LD ? 1 : (LC >= LD ? 2 : 3)",
+  "order": "fixed",
+  "steps": [
+   "$(-{{N1}})^{ {{E1}} }$ is positive and very large (even power), so it is not the least.",
+   "The other three are $\\dfrac{1}{X}$ forms. Compare their logarithms: $\\log {{N2}}^{ {{E2}} }={{E2}}\\log {{N2}}\\approx {{LB/log(10)|dp(1)}}$, $\\log {{N3}}^{ {{E3}} }\\approx {{LC/log(10)|dp(1)}}$, $\\log\\left(\\dfrac{ {{N4}} }{2}\\right)^{ {{E4}} }\\approx {{LD/log(10)|dp(1)}}$.",
+   "The one with the largest logarithm gives the least value: {{LB >= LC and LB >= LD ? \"B\" : (LC >= LD ? \"C\" : \"D\")}}."
+  ]
+ }
+}

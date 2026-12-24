@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "Mx": {
+    "int": [
+     -6,
+     8
+    ]
+   },
+   "My": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "t": {
+    "choice": [
+     -2,
+     -1,
+     1,
+     2
+    ]
+   },
+   "c": {
+    "expr": "-(a*Mx + b*My)"
+   },
+   "Ax": {
+    "expr": "Mx + t*a"
+   },
+   "Ay": {
+    "expr": "My + t*b"
+   },
+   "d": {
+    "expr": "-(b*Ax - a*Ay)"
+   },
+   "gl": {
+    "expr": "gcd(gcd(b, a), d)*(b == 0 ? 1 : sign(b))"
+   },
+   "r2": {
+    "expr": "t^2*(a^2 + b^2)"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 1,
+   "Mx": 5,
+   "My": -3,
+   "t": -1
+  },
+  "constraints": [
+   "b != 0",
+   "gcd(a, b) == 1",
+   "c != 0",
+   "d != 0",
+   "Mx != 0 and My != 0"
+  ],
+  "stem": "It is given that $A$ and $B$ are two distinct points in a rectangular coordinate plane. Let $P$ be a moving point in the rectangular coordinate plane such that $P$ is equidistant from $A$ and $B$. Denote the locus of $P$ by $\\Gamma$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Describe the geometric relationship between $\\Gamma$ and $AB$.",
+    "answer": "$\\Gamma$ is the perpendicular bisector of $AB$.",
+    "steps": [
+     "$\\Gamma$ is the perpendicular bisector of $AB$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Suppose that the coordinates of $A$ are $({{Ax}},\\ {{Ay}})$ and the equation of $\\Gamma$ is ${{linexp('x', 'y', a, b)}}{{c|signed}}=0$. Find\n\n(i) the equation of the straight line which passes through $A$ and $B$,\n(ii) the equation of the circle with $AB$ as a diameter.",
+    "answer": "(i) ${{linexp('x', 'y', b/gl, -a/gl)}}{{d/gl|signed}}=0$  (ii) ${{poly('x', 1, -2*Mx, 0)}}+{{poly('y', 1, -2*My, 0)}}{{Mx^2 + My^2 - r2|signed}}=0$",
+    "steps": [
+     "(i) Slope of $\\Gamma={{texfrac(-a, b)}}$, so slope of $AB={{texfrac(b, a)}}$. Equation of $AB$: $y-({{Ay}})={{texfrac(b, a)}}(x-({{Ax}}))$, i.e. ${{linexp('x', 'y', b/gl, -a/gl)}}{{d/gl|signed}}=0$.",
+     "(ii) The centre is the intersection $M$ of $AB$ and $\\Gamma$ (the mid-point of $AB$). Solving the two equations: $M=({{Mx}},\\ {{My}})$.",
+     "Radius $=AM=\\sqrt{({{Ax - Mx}})^2+({{Ay - My}})^2}=\\sqrt{ {{r2}} }$. Equation: $(x{{-Mx|signed}})^2+(y{{-My|signed}})^2={{r2}}$, i.e. ${{poly('x', 1, -2*Mx, 0)}}+{{poly('y', 1, -2*My, 0)}}{{Mx^2 + My^2 - r2|signed}}=0$."
+    ]
+   }
+  ]
+ }
+}

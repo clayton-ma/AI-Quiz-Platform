@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "v": {
+    "expr": "[11,13,9,7,5,15,3,13,11,9,7,11][ti]"
+   },
+   "e1": {
+    "expr": "[12,12,14,10,12,10,10,10,14,12,12,10][ti]"
+   },
+   "e2": {
+    "expr": "[6,6,7,5,6,5,5,5,7,6,6,5][ti]"
+   },
+   "bs": {
+    "expr": "ti == 1 ? \"1011001011001011\" : (ti == 2 ? \"1101001101001101\" : (ti == 3 ? \"100100010010001001\" : (ti == 4 ? \"1110011100111\" : (ti == 5 ? \"101000101000101\" : (ti == 6 ? \"11110111101111\" : (ti == 7 ? \"110001100011\" : (ti == 8 ? \"11010110101101\" : (ti == 9 ? \"101100010110001011\" : (ti == 10 ? \"1001001001001001\" : (ti == 11 ? \"111000111000111\" : (\"10110101101011\")))))))))))"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "sh": 1
+  },
+  "stem": "$\\mathrm{ {{bs}} }_2=$",
+  "choices": [
+   "${{v}}\\times2^{ {{e1 + 0 - sh}} }+{{v}}\\times2^{ {{e2 + 0 - sh}} }+{{v}}$",
+   "${{v}}\\times2^{ {{e1 + 1 - sh}} }+{{v}}\\times2^{ {{e2 + 1 - sh}} }+{{v}}$",
+   "${{v}}\\times2^{ {{e1 + 2 - sh}} }+{{v}}\\times2^{ {{e2 + 2 - sh}} }+{{v}}$",
+   "${{v}}\\times2^{ {{e1 + 3 - sh}} }+{{v}}\\times2^{ {{e2 + 3 - sh}} }+{{v}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Split the numeral into three equal blocks $\\mathrm{ {{bs}} }_2$, each block being ${{v}}$ in base 10.",
+   "The last block is in the units place; the middle block is shifted ${{e2}}$ places and the first block ${{e1}}$ places to the left.",
+   "So the number $={{v}}\\times2^{ {{e1}} }+{{v}}\\times2^{ {{e2}} }+{{v}}$."
+  ]
+ }
+}

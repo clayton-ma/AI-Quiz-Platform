@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "choice": [
+     60,
+     90,
+     120
+    ]
+   },
+   "t1": {
+    "int": [
+     1,
+     40
+    ]
+   },
+   "th1": {
+    "expr": "5*t1"
+   },
+   "th2": {
+    "expr": "th1 + al"
+   },
+   "rr": {
+    "int": [
+     6,
+     30
+    ]
+   }
+  },
+  "original": {
+   "al": 60,
+   "t1": 16,
+   "rr": 21
+  },
+  "constraints": [
+   "th2 < 360"
+  ],
+  "stem": "In a polar coordinate system, $O$ is the pole. The polar coordinates of the points $P$ and $Q$ are $(r,\\ {{th1}}^\\circ)$ and $(r,\\ {{th2}}^\\circ)$ respectively, where $r$ is a positive constant. It is given that the distance between $P$ and $Q$ is ${{rr}}{{al == 60 ? \"\" : (al == 90 ? \"\\\\sqrt{2}\" : \"\\\\sqrt{3}\")}}$. Find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "$\\angle POQ$,",
+    "answer": "${{al}}^\\circ$",
+    "steps": [
+     "$\\angle POQ={{th2}}^\\circ-{{th1}}^\\circ={{al}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "$r$,",
+    "answer": "$r={{rr}}$",
+    "steps": [
+     "{{al == 60 ? \"$OP=OQ$ and $\\\\angle POQ=60^\\\\circ$, so $\\\\triangle OPQ$ is equilateral.\" : (al == 90 ? \"By Pythagoras' theorem, $r^2+r^2=PQ^2$.\" : \"By the cosine formula, $PQ^2=r^2+r^2-2r^2\\\\cos 120^\\\\circ=3r^2$.\")}}",
+     "$r={{rr}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "the perimeter of $\\triangle OPQ$.",
+    "answer": "${{al == 60 ? 3*rr : 2*rr}}{{al == 60 ? \"\" : \"+\"}}{{al == 60 ? \"\" : rr}}{{al == 60 ? \"\" : (al == 90 ? \"\\\\sqrt{2}\" : \"\\\\sqrt{3}\")}}$",
+    "steps": [
+     "Perimeter $=r+r+PQ={{rr}}+{{rr}}+{{rr}}{{al == 60 ? \"\" : (al == 90 ? \"\\\\sqrt{2}\" : \"\\\\sqrt{3}\")}}$"
+    ]
+   }
+  ]
+ }
+}

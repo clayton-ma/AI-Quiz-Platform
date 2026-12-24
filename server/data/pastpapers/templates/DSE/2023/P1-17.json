@@ -1,0 +1,178 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     11
+    ]
+   },
+   "g": {
+    "int": [
+     50,
+     80
+    ]
+   },
+   "ph": {
+    "int": [
+     20,
+     50
+    ]
+   },
+   "up": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "W": {
+    "expr": "asind(b*sind(g)/a)"
+   },
+   "R": {
+    "expr": "a/(2*sind(g))"
+   },
+   "hh": {
+    "expr": "R*tand(ph)"
+   },
+   "dd": {
+    "expr": "R*cosd(W)"
+   },
+   "th": {
+    "expr": "atand(hh/dd)"
+   },
+   "T0": {
+    "expr": "up ? ceil(th/5)*5 : floor(th/5)*5"
+   },
+   "yes": {
+    "expr": "th > T0"
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 5,
+   "g": 70,
+   "ph": 30,
+   "up": 1
+  },
+  "constraints": [
+   "b < a",
+   "abs(th - T0) > 0.5",
+   "T0 > 0 and T0 < 90"
+  ],
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "It is given that $WXY$ is a triangle, where $WX={{a}}\\text{ cm}$, $XY={{b}}\\text{ cm}$ and $\\angle WYX={{g}}^\\circ$. Find $\\angle XWY$.",
+    "answer": "${{W|dp(1)}}^\\circ$",
+    "steps": [
+     "$\\dfrac{\\sin\\angle XWY}{ {{b}} }=\\dfrac{\\sin {{g}}^\\circ}{ {{a}} }\\Rightarrow \\angle XWY\\approx {{W|dp(4)}}^\\circ\\approx {{W|dp(1)}}^\\circ$ (the obtuse value is rejected since $XY<WX$)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Figure 3 shows the pyramid $WXYZ$, where $WZ=XZ=YZ$. The base of this pyramid is the triangle $WXY$ described in (a).\n\nIt is given that the angle between $WZ$ and the triangle $WXY$ is ${{ph}}^\\circ$. Does the angle between the triangles $WXY$ and $XYZ$ exceed ${{T0}}^\\circ$? Explain your answer.",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.5,
+      -0.5,
+      8.5
+     ],
+     "points": {
+      "Z": [
+       5.2,
+       7.8
+      ],
+      "Y": [
+       0.8,
+       2.6
+      ],
+      "W": [
+       6.6,
+       0.8
+      ],
+      "X": [
+       8.6,
+       3.5
+      ]
+     },
+     "items": [
+      {
+       "type": "segment",
+       "from": "Z",
+       "to": "Y"
+      },
+      {
+       "type": "segment",
+       "from": "Z",
+       "to": "W"
+      },
+      {
+       "type": "segment",
+       "from": "Z",
+       "to": "X"
+      },
+      {
+       "type": "segment",
+       "from": "Y",
+       "to": "W"
+      },
+      {
+       "type": "segment",
+       "from": "W",
+       "to": "X"
+      },
+      {
+       "type": "segment",
+       "from": "Y",
+       "to": "X",
+       "dashed": true
+      },
+      {
+       "type": "point",
+       "at": "Z",
+       "label": "Z",
+       "pos": "n"
+      },
+      {
+       "type": "point",
+       "at": "Y",
+       "label": "Y",
+       "pos": "w"
+      },
+      {
+       "type": "point",
+       "at": "W",
+       "label": "W",
+       "pos": "s"
+      },
+      {
+       "type": "point",
+       "at": "X",
+       "label": "X",
+       "pos": "e"
+      }
+     ]
+    },
+    "answer": "{{yes ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Let $O$ be the foot of the perpendicular from $Z$ to the plane $WXY$. Since $WZ=XZ=YZ$, $OW=OX=OY$, so $O$ is the circumcentre of $\\triangle WXY$: $OW=\\dfrac{WX}{2\\sin\\angle WYX}\\approx {{R|dp(4)}}\\text{ cm}$.",
+     "$\\angle ZWO={{ph}}^\\circ$, so $OZ=OW\\tan {{ph}}^\\circ\\approx {{hh|dp(4)}}\\text{ cm}$.",
+     "Let $M$ be the mid-point of $XY$; $OM\\perp XY$ and $ZM\\perp XY$. $\\angle XOM=\\angle XWY$, so $OM=OX\\cos\\angle XWY\\approx {{dd|dp(4)}}\\text{ cm}$.",
+     "The required angle is $\\angle ZMO$: $\\tan\\angle ZMO=\\dfrac{OZ}{OM}\\Rightarrow\\angle ZMO\\approx {{th|dp(1)}}^\\circ$, which {{yes ? \"exceeds\" : \"does not exceed\"}} ${{T0}}^\\circ$."
+    ]
+   }
+  ]
+ }
+}

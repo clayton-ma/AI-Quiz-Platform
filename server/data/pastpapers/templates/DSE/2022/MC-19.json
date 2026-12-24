@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     20,
+     50
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "120 - t"
+   },
+   "o0": {
+    "expr": "[-9, -7, -4, 0][sh + 1]"
+   },
+   "CD": {
+    "expr": "sind(t)/sind(120 - t)"
+   },
+   "Dx": {
+    "expr": "1 - CD/2"
+   },
+   "Dy": {
+    "expr": "CD*sqrt(3)/2"
+   }
+  },
+  "original": {
+   "t": 38,
+   "sh": 3
+  },
+  "stem": "In the figure, $ABC$ is an equilateral triangle. Let $D$ and $E$ be points lying on $AC$ and $BC$ respectively such that $AD=CE$. If $\\angle CBD={{t}}^\\circ$, then $\\angle AEB=$",
+  "figure": {
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "A": [
+     0.5,
+     0.8660254
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ],
+    "E": [
+     "CD",
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "A"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "${{ans - 9 - o0}}^\\circ$",
+   "${{ans - 7 - o0}}^\\circ$",
+   "${{ans - 4 - o0}}^\\circ$",
+   "${{ans - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABD$ and $\\triangle CAE$: $AB=CA$, $\\angle BAD=\\angle ACE=60^\\circ$, $AD=CE$, so $\\triangle ABD\\cong\\triangle CAE$ (SAS).",
+   "$\\angle CAE=\\angle ABD=60^\\circ-{{t}}^\\circ={{60 - t}}^\\circ$ (corr. $\\angle$s, $\\cong\\triangle$s)",
+   "$\\angle AEB=\\angle CAE+\\angle ACE={{60 - t}}^\\circ+60^\\circ={{ans}}^\\circ$ (ext. $\\angle$ of $\\triangle$)"
+  ]
+ }
+}

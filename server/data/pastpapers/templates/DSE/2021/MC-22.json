@@ -1,0 +1,145 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "int": [
+     86,
+     110
+    ]
+   },
+   "b": {
+    "int": [
+     8,
+     24
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "x": {
+    "expr": "(e - b)/2"
+   },
+   "o0": {
+    "expr": "[0, 3, 8, 14][sh + 1]"
+   },
+   "tB": {
+    "expr": "2*x"
+   },
+   "tC": {
+    "expr": "2*x + 2*b"
+   },
+   "tD": {
+    "expr": "4*x + 2*b"
+   },
+   "tE": {
+    "expr": "tD + 0.65*(360 - tD)"
+   }
+  },
+  "original": {
+   "e": 96,
+   "b": 14,
+   "sh": 0
+  },
+  "constraints": [
+   "abs(x - round(x)) < 1e-9",
+   "tD < 300",
+   "x > 20"
+  ],
+  "stem": "In the figure, $ABCDE$ is a circle. If $AC=BD$, $\\angle AED={{e}}^\\circ$ and $\\angle BDC={{b}}^\\circ$, then $\\angle CAD=$",
+  "figure": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ],
+    "E": [
+     "cosd(tE)",
+     "sind(tE)"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "${{x - o0}}^\\circ$",
+   "${{x + 3 - o0}}^\\circ$",
+   "${{x + 8 - o0}}^\\circ$",
+   "${{x + 14 - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACD=180^\\circ-{{e}}^\\circ={{180 - e}}^\\circ$ (opp. $\\angle$s, cyclic quad. $ACDE$).",
+   "$AC=BD$, so arc $AC=$ arc $BD$, hence arc $AB=$ arc $CD$ and $\\angle ADB=\\angle CAD$ (equal arcs, equal $\\angle$s). Let $\\angle CAD=x$: $\\angle ADC=x+{{b}}^\\circ$.",
+   "In $\\triangle ACD$: $x+{{180 - e}}^\\circ+x+{{b}}^\\circ=180^\\circ\\Rightarrow x={{x}}^\\circ$"
+  ]
+ }
+}

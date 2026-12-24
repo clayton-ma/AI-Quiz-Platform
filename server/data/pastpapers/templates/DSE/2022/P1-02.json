@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "x": {
+    "int": [
+     11,
+     99
+    ]
+   },
+   "S": {
+    "expr": "(m + 1)*x"
+   }
+  },
+  "original": {
+   "m": 7,
+   "x": 57
+  },
+  "stem": "Let $x$ and $y$ be two numbers. The sum of $x$ and $y$ is ${{S}}$ while the product of ${{m}}$ and $x$ is $y$. Find $x$.",
+  "answer": "$x={{x}}$",
+  "steps": [
+   "$x+y={{S}}$ and $y={{m}}x$.",
+   "$x+{{m}}x={{S}}\\Rightarrow {{m + 1}}x={{S}}\\Rightarrow x={{x}}$"
+  ]
+ }
+}

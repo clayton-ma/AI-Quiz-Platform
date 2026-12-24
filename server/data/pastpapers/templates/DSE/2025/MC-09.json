@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "C": {
+    "expr": "n*(h^3 - a*h)"
+   }
+  },
+  "original": {
+   "n": 2,
+   "a": 3,
+   "h": 3
+  },
+  "constraints": [
+   "C > 0",
+   "C <= 120"
+  ],
+  "stem": "Let $p(x)=nx^3-{{a|coef}}nx+{{C}}$, where $n$ is a constant. If $x+{{h}}$ is a factor of $p(x)$, then $p({{h}})=$",
+  "choices": [
+   {
+    "text": "${{-n}}$",
+    "value": "-n"
+   },
+   {
+    "text": "$0$",
+    "value": "0"
+   },
+   {
+    "text": "${{n}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{2*C}}$",
+    "value": "2*C"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "By the factor theorem, $p({{-h}})=0$: ${{-h^3}}n+{{a*h}}n+{{C}}=0$, so ${{h^3-a*h}}n={{C}}$ and $n={{n}}$.",
+   "$p({{h}})={{h^3}}n-{{a*h}}n+{{C}}={{h^3-a*h}}({{n}})+{{C}}={{2*C}}$"
+  ]
+ }
+}

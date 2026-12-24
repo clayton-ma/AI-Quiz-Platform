@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pk": {
+    "int": [
+     20,
+     99
+    ]
+   },
+   "rt": {
+    "choice": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "P": {
+    "expr": "1000*Pk"
+   },
+   "I0": {
+    "expr": "round(P*rt*n/100)"
+   },
+   "I1": {
+    "expr": "round(P*((1 + rt/100)^n - 1))"
+   },
+   "I12": {
+    "expr": "round(P*((1 + rt/1200)^(12*n) - 1))"
+   },
+   "I365": {
+    "expr": "round(P*((1 + rt/36500)^(365*n) - 1))"
+   }
+  },
+  "original": {
+   "Pk": 88,
+   "rt": 6,
+   "n": 4
+  },
+  "constraints": [
+   "I12 != I365"
+  ],
+  "stem": "A sum of $\\${{P|sep}}$ is deposited at an interest rate of ${{rt}}\\%$ per annum for ${{n}}$ years, compounded monthly. Find the interest correct to the nearest dollar.",
+  "choices": [
+   {
+    "text": "$\\${{I0|sep}}$",
+    "value": "I0"
+   },
+   {
+    "text": "$\\${{I1|sep}}$",
+    "value": "I1"
+   },
+   {
+    "text": "$\\${{I12|sep}}$",
+    "value": "I12"
+   },
+   {
+    "text": "$\\${{I365|sep}}$",
+    "value": "I365"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Amount $={{P|sep}}\\left(1+\\dfrac{ {{rt}}\\% }{12}\\right)^{12\\times {{n}} }$",
+   "Interest $={{P|sep}}\\left[\\left(1+\\dfrac{ {{rt}}\\% }{12}\\right)^{ {{12*n}} }-1\\right]\\approx\\${{I12|sep}}$"
+  ]
+ }
+}

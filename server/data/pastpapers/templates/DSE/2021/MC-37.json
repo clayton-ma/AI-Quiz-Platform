@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     -10,
+     -1
+    ]
+   },
+   "r2": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "m": {
+    "expr": "(r1 + r2)/4"
+   },
+   "c": {
+    "expr": "-r1*r2/4"
+   }
+  },
+  "original": {
+   "r1": -4,
+   "r2": 8
+  },
+  "constraints": [
+   "abs(m - round(m)) < 1e-9",
+   "abs(c - round(c)) < 1e-9",
+   "m != 0"
+  ],
+  "stem": "Let $k$ be a constant. Find the range of values of $k$ such that $x^2+kx{{m|sc}}k{{c|signed}}\\ge 0$ for any real number $x$.",
+  "choices": [
+   "${{-r2}}\\le k\\le {{-r1}}$",
+   "${{r1}}\\le k\\le {{r2}}$",
+   "$k\\le {{-r2}}$ or $k\\ge {{-r1}}$",
+   "$k\\le {{r1}}$ or $k\\ge {{r2}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "The quadratic is never negative, so $\\Delta\\le 0$: $k^2-4({{m|coef}}k{{c|signed}})\\le 0$.",
+   "$k^2{{-4*m|sc}}k{{-4*c|signed}}\\le 0\\Rightarrow (k{{-r1|signed}})(k{{-r2|signed}})\\le 0\\Rightarrow {{r1}}\\le k\\le {{r2}}$"
+  ]
+ }
+}

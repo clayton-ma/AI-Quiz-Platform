@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "If $p,\\ q,\\ r,\\ s$ is a geometric sequence, which of the following must be true?\nI. ${{ti == 1 ? \"ps=qr\" : (ti == 2 ? \"pr=q^2\" : \"qs=r^2\")}}$\nII. $p+s=q+r$\nIII. $p<q<r<s$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let the common ratio be $R$: $q=pR$, $r=pR^2$, $s=pR^3$.",
+   "I: {{ti == 1 ? \"ps = p²R³ = qr\" : (ti == 2 ? \"pr = p²R² = q²\" : \"qs = p²R⁴ = r²\")}}. True.",
+   "II: e.g. $1,\\ 2,\\ 4,\\ 8$: $1+8\\ne 2+4$. Not necessarily true. III: e.g. $1,\\ -2,\\ 4,\\ -8$. Not necessarily true."
+  ]
+ }
+}

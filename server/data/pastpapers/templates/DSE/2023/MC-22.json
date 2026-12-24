@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     20,
+     45
+    ]
+   },
+   "v": {
+    "int": [
+     30,
+     60
+    ]
+   },
+   "x": {
+    "expr": "(180 - w - v)/4"
+   },
+   "y": {
+    "expr": "x + v"
+   },
+   "aS": {
+    "expr": "360 - 4*x - 2*y"
+   },
+   "tR": {
+    "expr": "250 - aS/2"
+   },
+   "Rx": {
+    "expr": "cosd(tR)"
+   },
+   "Ry": {
+    "expr": "sind(tR)"
+   },
+   "Sx": {
+    "expr": "cosd(tR + aS)"
+   },
+   "Sy": {
+    "expr": "sind(tR + aS)"
+   },
+   "Tx": {
+    "expr": "cosd(tR + aS + 2*x)"
+   },
+   "Ty": {
+    "expr": "sind(tR + aS + 2*x)"
+   },
+   "Ux": {
+    "expr": "cosd(tR + aS + 4*x)"
+   },
+   "Uy": {
+    "expr": "sind(tR + aS + 4*x)"
+   }
+  },
+  "original": {
+   "w": 32,
+   "v": 48
+  },
+  "constraints": [
+   "abs(x - round(x)) < 1e-9",
+   "x >= 15",
+   "x <= 35",
+   "aS >= 40",
+   "90 - x != y",
+   "w + v != y",
+   "2*x + w != y",
+   "w + v != 2*x + w",
+   "90 - x != 2*x + w"
+  ],
+  "stem": "The figure shows the cyclic quadrilateral $RSTU$, where $ST=TU$. $RS$ produced and $UT$ produced meet at the point $V$ while $RU$ produced and $ST$ produced meet at the point $W$. If $\\angle RWS={{w}}^\\circ$ and $\\angle RVU={{v}}^\\circ$, then $\\angle RSU=$",
+  "figure": {
+   "points": {
+    "R": [
+     "Rx",
+     "Ry"
+    ],
+    "S": [
+     "Sx",
+     "Sy"
+    ],
+    "T": [
+     "Tx",
+     "Ty"
+    ],
+    "U": [
+     "Ux",
+     "Uy"
+    ],
+    "V": [
+     "((Rx*Sy-Ry*Sx)*(Ux-Tx)-(Rx-Sx)*(Ux*Ty-Uy*Tx))/((Rx-Sx)*(Uy-Ty)-(Ry-Sy)*(Ux-Tx))",
+     "((Rx*Sy-Ry*Sx)*(Uy-Ty)-(Ry-Sy)*(Ux*Ty-Uy*Tx))/((Rx-Sx)*(Uy-Ty)-(Ry-Sy)*(Ux-Tx))"
+    ],
+    "W": [
+     "((Rx*Uy-Ry*Ux)*(Sx-Tx)-(Rx-Ux)*(Sx*Ty-Sy*Tx))/((Rx-Ux)*(Sy-Ty)-(Ry-Uy)*(Sx-Tx))",
+     "((Rx*Uy-Ry*Ux)*(Sy-Ty)-(Ry-Uy)*(Sx*Ty-Sy*Tx))/((Rx-Ux)*(Sy-Ty)-(Ry-Uy)*(Sx-Tx))"
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "W"
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "W"
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "S"
+    },
+    {
+     "type": "angle",
+     "at": "S",
+     "from": "R",
+     "to": "U"
+    }
+   ],
+   "labels": [
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{90 - x}}^\\circ$",
+    "value": "90 - x"
+   },
+   {
+    "text": "${{y}}^\\circ$",
+    "value": "y"
+   },
+   {
+    "text": "${{w + v}}^\\circ$",
+    "value": "w + v"
+   },
+   {
+    "text": "${{2*x + w}}^\\circ$",
+    "value": "2*x + w"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $\\angle TSU=\\angle TUS=x$ (base $\\angle$s, isos. $\\triangle$) and $\\angle RSU=y$. Equal chords $ST=TU$ subtend equal angles, so $\\angle SRT=\\angle TRU=x$ and $\\angle SRU=2x$.",
+   "In $\\triangle RSW$: $2x+{{w}}^\\circ+(y+x)=180^\\circ$, so $3x+y={{180 - w}}^\\circ$.",
+   "In $\\triangle RVU$: $\\angle RUV=\\angle RUS+x=(180^\\circ-2x-y)+x$, so $2x+{{v}}^\\circ+180^\\circ-x-y=180^\\circ$, i.e. $y=x+{{v}}^\\circ$.",
+   "Solving: $x={{x}}^\\circ$ and $\\angle RSU=y={{y}}^\\circ$."
+  ]
+ }
+}

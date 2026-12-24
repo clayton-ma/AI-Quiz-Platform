@@ -1,0 +1,193 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     65,
+     95
+    ]
+   },
+   "p": {
+    "int": [
+     30,
+     55
+    ]
+   },
+   "q": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "p + d - q"
+   },
+   "o0": {
+    "expr": "[-6, -3, -1, 0][sh + 1]"
+   },
+   "aCD": {
+    "expr": "2*(180 - p - d)"
+   },
+   "aAB": {
+    "expr": "360 - 2*p - 2*q - aCD"
+   },
+   "tD": {
+    "expr": "90 - aCD/2"
+   },
+   "tA": {
+    "expr": "tD - 2*p"
+   },
+   "tB": {
+    "expr": "tA - aAB"
+   },
+   "tC": {
+    "expr": "tB - 2*q"
+   },
+   "Dx": {
+    "expr": "cosd(tD)"
+   },
+   "Dy": {
+    "expr": "sind(tD)"
+   },
+   "Ax": {
+    "expr": "cosd(tA)"
+   },
+   "Ay": {
+    "expr": "sind(tA)"
+   },
+   "Bx": {
+    "expr": "cosd(tB)"
+   },
+   "By": {
+    "expr": "sind(tB)"
+   },
+   "Cx": {
+    "expr": "cosd(tC)"
+   },
+   "Cy": {
+    "expr": "sind(tC)"
+   },
+   "Px": {
+    "expr": "Ax - 0.8*sind(tA)"
+   },
+   "Py": {
+    "expr": "Ay + 0.8*cosd(tA)"
+   },
+   "Qx": {
+    "expr": "Bx + 0.8*sind(tB)"
+   },
+   "Qy": {
+    "expr": "By - 0.8*cosd(tB)"
+   }
+  },
+  "original": {
+   "d": 79,
+   "p": 42,
+   "q": 39,
+   "sh": 3
+  },
+  "constraints": [
+   "aCD >= 40",
+   "aAB >= 40"
+  ],
+  "stem": "In the figure, $ABCD$ is a circle. $PA$ and $QB$ are the tangents to the circle at $A$ and $B$ respectively. If $\\angle ADC={{d}}^\\circ$, $\\angle CBQ={{q}}^\\circ$ and $\\angle DAP={{p}}^\\circ$, then $\\angle BCD=$",
+  "figure": {
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "Ax",
+     "Ay"
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "C": [
+     "Cx",
+     "Cy"
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ],
+    "P": [
+     "Px",
+     "Py"
+    ],
+    "Q": [
+     "Qx",
+     "Qy"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "Q"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P",
+    "Q"
+   ]
+  },
+  "choices": [
+   "${{ans - 6 - o0}}^\\circ$",
+   "${{ans - 3 - o0}}^\\circ$",
+   "${{ans - 1 - o0}}^\\circ$",
+   "${{ans - o0}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Join $AC$. $\\angle ACD=\\angle DAP={{p}}^\\circ$ and $\\angle BAC=\\angle CBQ={{q}}^\\circ$ ($\\angle$ in alt. segment).",
+   "In $\\triangle ACD$: $\\angle CAD=180^\\circ-{{p}}^\\circ-{{d}}^\\circ={{180 - p - d}}^\\circ$.",
+   "$\\angle BAD={{q}}^\\circ+{{180 - p - d}}^\\circ={{180 - p - d + q}}^\\circ$, so $\\angle BCD=180^\\circ-{{180 - p - d + q}}^\\circ={{ans}}^\\circ$ (opp. $\\angle$s, cyclic quad.)."
+  ]
+ }
+}

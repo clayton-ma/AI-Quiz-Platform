@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "A": {
+    "expr": "p*rr"
+   },
+   "B": {
+    "expr": "p*s - q*rr"
+   },
+   "C": {
+    "expr": "q*s"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 1,
+   "rr": 3,
+   "s": 2,
+   "k": 4
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "gcd(rr, s) == 1",
+   "B != 0",
+   "A > 1"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "${{A}}x^2{{B|sc}}xy-{{C|coef}}y^2$,",
+    "answer": "$({{p|coef}}x-{{q|coef}}y)({{rr|coef}}x+{{s|coef}}y)$",
+    "steps": [
+     "By cross-method, ${{A}}x^2{{B|sc}}xy-{{C|coef}}y^2=({{p|coef}}x-{{q|coef}}y)({{rr|coef}}x+{{s|coef}}y)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "${{k*p}}x-{{k*q}}y-{{A}}x^2{{-B|sc}}xy+{{C|coef}}y^2$.",
+    "answer": "$({{p|coef}}x-{{q|coef}}y)({{k}}-{{rr|coef}}x-{{s|coef}}y)$",
+    "steps": [
+     "${{k*p}}x-{{k*q}}y-{{A}}x^2{{-B|sc}}xy+{{C|coef}}y^2={{k}}({{p|coef}}x-{{q|coef}}y)-({{A}}x^2{{B|sc}}xy-{{C|coef}}y^2)$",
+     "$={{k}}({{p|coef}}x-{{q|coef}}y)-({{p|coef}}x-{{q|coef}}y)({{rr|coef}}x+{{s|coef}}y)$",
+     "$=({{p|coef}}x-{{q|coef}}y)({{k}}-{{rr|coef}}x-{{s|coef}}y)$"
+    ]
+   }
+  ]
+ }
+}

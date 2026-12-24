@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "cc": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "Lm": {
+    "choice": [
+     1,
+     2,
+     5
+    ]
+   },
+   "Le": {
+    "int": [
+     5,
+     7
+    ]
+   },
+   "T": {
+    "expr": "cc^2 + 4*q"
+   },
+   "L": {
+    "expr": "Lm*10^Le"
+   },
+   "B2": {
+    "expr": "cc^2 - q"
+   },
+   "rt": {
+    "expr": "(-B2 + sqrt(B2^2 + 4*q*L))/(2*q)"
+   },
+   "nn": {
+    "expr": "floor(rt) + 1"
+   },
+   "S0": {
+    "expr": "(nn - 1)*(cc^2 + q*(nn - 2))"
+   },
+   "S1": {
+    "expr": "nn*(cc^2 + q*(nn - 1))"
+   }
+  },
+  "original": {
+   "q": 9,
+   "cc": 7,
+   "Lm": 2,
+   "Le": 6
+  },
+  "constraints": [
+   "abs(rt - round(rt)) > 1e-6"
+  ],
+  "stem": "Let $c$ be a real constant. The roots of the equation $x^2+cx-{{q}}=0$ are $\\alpha$ and $\\beta$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Express $\\alpha^2+\\beta^2$ in terms of $c$.",
+    "answer": "$c^2+{{2*q}}$",
+    "steps": [
+     "$\\alpha+\\beta=-c$, $\\alpha\\beta=-{{q}}$",
+     "$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=c^2+{{2*q}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The 1st term, the 2nd term and the 3rd term of an arithmetic sequence are $c^2$, $\\alpha^2+\\beta^2$ and ${{T}}$ respectively. Find the least value of $n$ such that the sum of the first $n$ terms of the sequence is greater than ${{Lm == 1 ? \"\" : (Lm == 2 ? \"2\\\\times \" : \"5\\\\times \")}}10^{ {{Le}} }$.",
+    "answer": "${{nn}}$",
+    "steps": [
+     "Common difference $=(c^2+{{2*q}})-c^2={{2*q}}$, so ${{T}}=c^2+{{4*q}}\\Rightarrow c^2={{cc^2}}$.",
+     "$S(n)=\\dfrac n2[2({{cc^2}})+(n-1)({{2*q}})]={{q}}n^2+{{B2}}n$",
+     "${{q}}n^2+{{B2}}n>{{L}}\\Rightarrow n>{{rt|dp(2)}}$ (taking the positive root)",
+     "Least $n={{nn}}$ (check: $S({{nn - 1}})={{S0}}$, $S({{nn}})={{S1}}$)."
+    ]
+   }
+  ]
+ }
+}

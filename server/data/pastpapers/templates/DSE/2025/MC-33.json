@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3,
+     5,
+     7
+    ]
+   },
+   "v": {
+    "choice": [
+     0,
+     1
+    ]
+   },
+   "H": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "V": {
+    "expr": "v == 0 ? 2*w*H : w*H"
+   },
+   "sl": {
+    "expr": "-V/H"
+   },
+   "n": {
+    "expr": "v == 0 ? sl/2 : 2*sl"
+   },
+   "og": {
+    "expr": "b == 5 and v == 0 and H == 2 and w == 3"
+   },
+   "d1": {
+    "expr": "og ? -12 : -V"
+   },
+   "d2": {
+    "expr": "og ? -4 : sl"
+   },
+   "d4": {
+    "expr": "og ? -1 : -H"
+   }
+  },
+  "original": {
+   "b": 5,
+   "v": 0,
+   "H": 2,
+   "w": 3
+  },
+  "constraints": [
+   "d1 != n",
+   "d2 != n",
+   "d4 != n",
+   "d1 != d2",
+   "d1 != d4",
+   "d2 != d4",
+   "V <= 24"
+  ],
+  "stem": "It is given that $\\log_{ {{v == 0 ? b : b^2}} } y$ is a linear function of $\\log_{ {{v == 0 ? b^2 : b}} } x$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are ${{V}}$ and ${{H}}$ respectively. If $y=mx^n$, then $n=$",
+  "choices": [
+   {
+    "text": "${{d1}}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{d2}}$",
+    "value": "d2"
+   },
+   {
+    "text": "${{n}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{d4}}$",
+    "value": "d4"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Slope $=-\\dfrac{ {{V}} }{ {{H}} }={{sl}}$, so $\\log_{ {{v == 0 ? b : b^2}} } y={{sl}}\\log_{ {{v == 0 ? b^2 : b}} } x+{{V}}$.",
+   "Change of base: $\\log_{ {{b^2}} } {{v == 0 ? \"x\" : \"y\"}}=\\dfrac{\\log_{ {{b}} } {{v == 0 ? \"x\" : \"y\"}}}{2}$.",
+   "Hence $\\log_{ {{b}} } y={{n}}\\log_{ {{b}} } x+{{v == 0 ? V : 2*V}}$, so $y={{b}}^{ {{v == 0 ? V : 2*V}} }x^{ {{n}} }$ and $n={{n}}$."
+  ]
+ }
+}

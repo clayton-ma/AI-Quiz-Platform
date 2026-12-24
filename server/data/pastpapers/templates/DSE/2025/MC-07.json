@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     "a+1",
+     "a+3"
+    ]
+   },
+   "e": {
+    "int": [
+     "c+1",
+     "c+4"
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "int": [
+     "q+1",
+     "q+4"
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "expr": "p*(c-a) - d"
+   },
+   "f": {
+    "expr": "q*(e-c) + d"
+   }
+  },
+  "original": {
+   "a": 4,
+   "c": 5,
+   "e": 8,
+   "q": 2,
+   "p": 4,
+   "d": 3
+  },
+  "constraints": [
+   "b >= 1"
+  ],
+  "stem": "The solution of ${{a|coef}}y+{{b}}<{{c}}y-{{d}}\\le {{e}}y-{{f}}$ is",
+  "choices": [
+   {
+    "text": "$y>{{-p}}$",
+    "value": "-p"
+   },
+   {
+    "text": "$y\\ge {{-q}}$",
+    "value": "-q"
+   },
+   {
+    "text": "$y\\ge {{q}}$",
+    "value": "q"
+   },
+   {
+    "text": "$y>{{p}}$",
+    "value": "p"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "${{a|coef}}y+{{b}}<{{c}}y-{{d}}$ gives ${{b+d}}<{{c-a|coef}}y$, so $y>{{p}}$.",
+   "${{c}}y-{{d}}\\le {{e}}y-{{f}}$ gives ${{f-d}}\\le {{e-c}}y$, so $y\\ge {{q}}$.",
+   "Both must hold (\"and\"): $y>{{p}}$."
+  ]
+ }
+}

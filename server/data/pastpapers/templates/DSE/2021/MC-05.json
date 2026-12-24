@@ -1,0 +1,34 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "vv": {
+    "int": [
+     101,
+     999
+    ]
+   },
+   "v": {
+    "expr": "vv/100"
+   }
+  },
+  "original": {
+   "vv": 624
+  },
+  "constraints": [
+   "mod(vv, 10) != 0"
+  ],
+  "stem": "If $x={{v|dp(2)}}$ (correct to 2 decimal places), find the range of values of $x$.",
+  "choices": [
+   "${{v - 0.01|dp(2)}}<x\\le {{v + 0.01|dp(2)}}$",
+   "${{v - 0.01|dp(2)}}\\le x<{{v + 0.01|dp(2)}}$",
+   "${{v - 0.005|dp(3)}}<x\\le {{v + 0.005|dp(3)}}$",
+   "${{v - 0.005|dp(3)}}\\le x<{{v + 0.005|dp(3)}}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "The maximum absolute error is $0.005$. A number rounds to ${{v|dp(2)}}$ exactly when ${{v - 0.005|dp(3)}}\\le x<{{v + 0.005|dp(3)}}$."
+  ]
+ }
+}

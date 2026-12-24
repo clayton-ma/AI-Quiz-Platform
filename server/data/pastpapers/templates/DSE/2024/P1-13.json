@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "og": {
+    "int": [
+     0,
+     0
+    ]
+   },
+   "fz": {
+    "choice": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     13,
+     15,
+     17
+    ]
+   },
+   "p": {
+    "expr": "[3, 4, 12, 5, 8, 15][ti]"
+   },
+   "q": {
+    "expr": "[4, 3, 5, 12, 6, 8][ti]"
+   },
+   "c": {
+    "expr": "[5, 5, 13, 13, 10, 17][ti]"
+   },
+   "s": {
+    "expr": "2*q*k"
+   },
+   "H": {
+    "expr": "p*k"
+   },
+   "hY": {
+    "expr": "p*j"
+   },
+   "sY": {
+    "expr": "2*q*j"
+   },
+   "hX": {
+    "expr": "H - hY"
+   },
+   "V": {
+    "expr": "(s^2*H - sY^2*hY)/3"
+   },
+   "L": {
+    "expr": "c*k"
+   },
+   "l": {
+    "expr": "c*j"
+   },
+   "TA": {
+    "expr": "s^2 + sY^2 + 2*s*L - 2*sY*l"
+   },
+   "hz": {
+    "expr": "og ? 3 : hX/2"
+   },
+   "lam": {
+    "expr": "hz/hX"
+   },
+   "exp": {
+    "expr": "lam^2*TA"
+   },
+   "TZ": {
+    "expr": "og ? 960 : round(exp*fz/100)*10"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "k": 8,
+   "j": 6,
+   "og": 1,
+   "fz": 4
+  },
+  "constraints": [
+   "j < k",
+   "s <= 120",
+   "H <= 60",
+   "abs(hX/2 - round(hX/2)) < 1e-9",
+   "TZ != exp"
+  ],
+  "stem": "The base of a solid right pyramid is a square of side ${{s}}\\text{ cm}$. The height of the pyramid is ${{H}}\\text{ cm}$. The pyramid is divided into a frustum $X$ and a pyramid $Y$ by a plane which is parallel to its base. It is given that the height of $Y$ is ${{hY}}\\text{ cm}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the volume of $X$.",
+    "answer": "${{V|num}}\\text{ cm}^3$",
+    "steps": [
+     "Side of the base of $Y=\\dfrac{ {{hY}} }{ {{H}} }\\times {{s}}={{sY}}\\text{ cm}$.",
+     "Volume of $X=\\dfrac13({{s}})^2({{H}})-\\dfrac13({{sY}})^2({{hY}})={{V|num}}\\text{ cm}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The base of another solid right pyramid is a square. This pyramid is divided into a frustum $Z$ and a pyramid by a plane which is parallel to its base. The height and the total surface area of $Z$ are ${{hz}}\\text{ cm}$ and ${{TZ}}\\text{ cm}^2$ respectively. Are $X$ and $Z$ similar? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Slant height of each lateral face of the original pyramid $=\\sqrt{ {{H}}^2+{{s/2}}^2 }={{L}}\\text{ cm}$; that of $Y=\\sqrt{ {{hY}}^2+{{sY/2}}^2 }={{l}}\\text{ cm}$.",
+     "Total surface area of $X={{s}}^2+{{sY}}^2+4\\cdot\\dfrac12({{s}})({{L}})-4\\cdot\\dfrac12({{sY}})({{l}})={{TA}}\\text{ cm}^2$.",
+     "If $X$ and $Z$ were similar, the total surface area of $Z$ would be ${{TA}}\\times\\left(\\dfrac{ {{hz}} }{ {{hX}} }\\right)^2={{exp|num}}\\text{ cm}^2\\neq {{TZ}}\\text{ cm}^2$. So $X$ and $Z$ are not similar."
+    ]
+   }
+  ]
+ }
+}

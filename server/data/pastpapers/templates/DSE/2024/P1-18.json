@@ -1,0 +1,199 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "b": {
+    "int": [
+     7,
+     14
+    ]
+   },
+   "th": {
+    "int": [
+     60,
+     110
+    ]
+   },
+   "c": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "ph": {
+    "int": [
+     50,
+     80
+    ]
+   },
+   "de": {
+    "int": [
+     50,
+     85
+    ]
+   },
+   "up": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "QS": {
+    "expr": "sqrt(a^2 + b^2 - 2*a*b*cosd(th))"
+   },
+   "sS": {
+    "expr": "asind(c*sind(ph)/QS)"
+   },
+   "aQ": {
+    "expr": "180 - ph - sS"
+   },
+   "hR": {
+    "expr": "c*sind(aQ)*sind(de)"
+   },
+   "dP": {
+    "expr": "a*b*sind(th)/QS*sind(de)"
+   },
+   "d0": {
+    "expr": "up ? ceil(dP) : floor(dP)"
+   },
+   "yes": {
+    "expr": "dP > d0"
+   }
+  },
+  "original": {
+   "a": 12,
+   "b": 10,
+   "th": 82,
+   "c": 13,
+   "ph": 65,
+   "de": 80,
+   "up": 0
+  },
+  "constraints": [
+   "c < QS",
+   "dP - floor(dP) > 0.05 and dP - floor(dP) < 0.95",
+   "aQ < 90"
+  ],
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "$PQRS$ is a thin quadrilateral metal sheet, where $PQ={{a}}\\text{ cm}$, $PS={{b}}\\text{ cm}$, $QR={{c}}\\text{ cm}$, $\\angle QPS={{th}}^\\circ$ and $\\angle QRS={{ph}}^\\circ$. Find\n\n(i) the length of $QS$,\n(ii) $\\angle RQS$.",
+    "answer": "(i) ${{QS|dp(1)}}\\text{ cm}$  (ii) ${{aQ|dp(1)}}^\\circ$",
+    "steps": [
+     "(i) $QS^2={{a}}^2+{{b}}^2-2({{a}})({{b}})\\cos {{th}}^\\circ$, so $QS\\approx {{QS|dp(4)}}\\text{ cm}$ $\\approx {{QS|dp(1)}}\\text{ cm}$.",
+     "(ii) $\\dfrac{\\sin\\angle QSR}{ {{c}} }=\\dfrac{\\sin {{ph}}^\\circ}{QS}\\Rightarrow \\angle QSR\\approx {{sS|dp(4)}}^\\circ$ (the obtuse value is rejected as the angle sum would exceed $180^\\circ$).",
+     "$\\angle RQS\\approx 180^\\circ-{{ph}}^\\circ-{{sS|dp(4)}}^\\circ\\approx {{aQ|dp(1)}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The metal sheet $PQRS$ described in (a) is now folded along $QS$ (see Figure 2). It is given that the angle between the plane $PQS$ and the plane $QRS$ is ${{de}}^\\circ$.\n\n(i) Find the shortest distance from $R$ to the plane $PQS$.\n(ii) Let $X$ be any point lying on the plane $QRS$. Someone claims that the distance between $P$ and $X$ exceeds ${{d0}}\\text{ cm}$. Is the claim correct? Explain your answer.",
+    "figure": {
+     "width": 320,
+     "equal": false,
+     "view": [
+      -1,
+      12,
+      -1,
+      7.5
+     ],
+     "points": {
+      "P": [
+       0,
+       3.4
+      ],
+      "Q": [
+       1.6,
+       0.5
+      ],
+      "R": [
+       3.6,
+       6.4
+      ],
+      "S": [
+       10.6,
+       2.1
+      ]
+     },
+     "items": [
+      {
+       "type": "segment",
+       "from": "P",
+       "to": "Q"
+      },
+      {
+       "type": "segment",
+       "from": "Q",
+       "to": "S"
+      },
+      {
+       "type": "segment",
+       "from": "Q",
+       "to": "R"
+      },
+      {
+       "type": "segment",
+       "from": "R",
+       "to": "S"
+      },
+      {
+       "type": "segment",
+       "from": "P",
+       "to": [
+        2.75,
+        3.25
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.75,
+        3.25
+       ],
+       "to": "S",
+       "dashed": true
+      },
+      {
+       "type": "point",
+       "at": "P",
+       "label": "P",
+       "pos": "nw"
+      },
+      {
+       "type": "point",
+       "at": "Q",
+       "label": "Q",
+       "pos": "s"
+      },
+      {
+       "type": "point",
+       "at": "R",
+       "label": "R",
+       "pos": "n"
+      },
+      {
+       "type": "point",
+       "at": "S",
+       "label": "S",
+       "pos": "e"
+      }
+     ]
+    },
+    "answer": "(i) ${{hR|dp(1)}}\\text{ cm}$  (ii) {{yes ? \"Correct\" : \"Incorrect\"}}",
+    "steps": [
+     "(i) Let $T$ be the foot of the perpendicular from $R$ to $QS$: $RT={{c}}\\sin\\angle RQS$. The required distance $=RT\\sin {{de}}^\\circ\\approx {{hR|dp(4)}}\\text{ cm}\\approx {{hR|dp(1)}}\\text{ cm}$.",
+     "(ii) The perpendicular distance from $P$ to $QS$ $=\\dfrac{2\\times\\text{area of }\\triangle PQS}{QS}=\\dfrac{ {{a}}({{b}})\\sin {{th}}^\\circ}{QS}$, so the shortest distance from $P$ to the plane $QRS$ is $d=\\dfrac{ {{a}}({{b}})\\sin {{th}}^\\circ}{QS}\\sin {{de}}^\\circ\\approx {{dP|dp(4)}}\\text{ cm}$.",
+     "{{yes ? \"Since PX ≥ d > \" : \"Since d < \"}}${{d0}}\\text{ cm}${{yes ? \", the claim is correct.\" : \". Taking X as the foot of the perpendicular from P to the plane QRS gives PX = d, which is less than this, so the claim is incorrect.\"}}"
+    ]
+   }
+  ]
+ }
+}

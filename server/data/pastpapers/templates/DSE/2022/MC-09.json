@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b0": {
+    "expr": "p - p^2"
+   },
+   "R": {
+    "expr": "q^2 + q + b0"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 2
+  },
+  "constraints": [
+   "R != 0",
+   "R != -b0",
+   "R != b0"
+  ],
+  "stem": "Let $\\mathrm{g}(x)=x^2+ax+b$, where $a$ and $b$ are constants. If $\\mathrm{g}(x)$ is divisible by $x+{{p}}a$, find the remainder when $\\mathrm{g}(x)$ is divided by $x-{{q|coef}}a$.",
+  "choices": [
+   {
+    "text": "${{b0}}a^2$",
+    "value": "b0"
+   },
+   {
+    "text": "$0$",
+    "value": "0"
+   },
+   {
+    "text": "${{-b0}}a^2$",
+    "value": "-b0"
+   },
+   {
+    "text": "${{R|coef}}a^2$",
+    "value": "R"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\mathrm{g}(-{{p}}a)=0\\Rightarrow {{p^2}}a^2-{{p}}a^2+b=0\\Rightarrow b={{b0}}a^2$",
+   "Remainder $=\\mathrm{g}({{q|coef}}a)={{q^2|coef}}a^2+{{q|coef}}a^2{{b0|signed}}a^2={{R|coef}}a^2$"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     8,
+     40
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "h": {
+    "expr": "2*rr*(u - rr)/(u - 2*rr)"
+   },
+   "A": {
+    "expr": "u*h/2"
+   },
+   "og": {
+    "expr": "u == 20 and rr == 6"
+   },
+   "d1": {
+    "expr": "og ? 70 : u*rr"
+   },
+   "d2": {
+    "expr": "og ? 87 : rr*(u + h)/2"
+   },
+   "d4": {
+    "expr": "og ? 250 : u*(h + rr)/2"
+   }
+  },
+  "original": {
+   "u": 20,
+   "rr": 6
+  },
+  "constraints": [
+   "u > 2*rr",
+   "abs(h - round(h)) < 1e-9",
+   "abs(A - round(A)) < 1e-9",
+   "abs(d2 - round(d2)) < 1e-9",
+   "abs(d4 - round(d4)) < 1e-9",
+   "h <= 60",
+   "A != d1",
+   "A != d2",
+   "A != d4",
+   "d1 != d2",
+   "d1 != d4",
+   "d2 != d4"
+  ],
+  "stem": "Denote the origin by $O$. The coordinates of the point $U$ are $({{u}}, 0)$. Let $V$ be a point lying on the positive $y$-axis such that the $x$-coordinate of the in-centre of $\\triangle OUV$ is ${{rr}}$. Find the area of $\\triangle OUV$.",
+  "choices": [
+   {
+    "text": "${{d1}}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{d2}}$",
+    "value": "d2"
+   },
+   {
+    "text": "${{A}}$",
+    "value": "A"
+   },
+   {
+    "text": "${{d4}}$",
+    "value": "d4"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\triangle OUV$ is right-angled at $O$, so its in-centre is $(r, r)$ with in-radius $r={{rr}}$. Let $V=(0, h)$.",
+   "For a right-angled triangle, $r=\\dfrac{OU+OV-UV}{2}$: ${{rr}}=\\dfrac{ {{u}}+h-\\sqrt{ {{u^2}}+h^2} }{2}$, so $\\sqrt{ {{u^2}}+h^2}=h+{{u-2*rr}}$.",
+   "Squaring: ${{u^2}}=2({{u-2*rr}})h+{{(u-2*rr)^2}}$, so $h={{h}}$.",
+   "Area $=\\dfrac12({{u}})({{h}})={{A}}$"
+  ]
+ }
+}

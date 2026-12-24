@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "S": {
+    "expr": "2*m^2 + 2*k"
+   }
+  },
+  "original": {
+   "b": 7,
+   "m": 4,
+   "k": 3
+  },
+  "stem": "Let $f(x)=x^2+{{b}}x+k$, where $k$ is a constant. If $f({{m}})+f({{-m}})={{S}}$, find $k$.",
+  "choices": [
+   {
+    "text": "${{-2*k}}$",
+    "value": "-2*k"
+   },
+   {
+    "text": "${{-k}}$",
+    "value": "-k"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{2*k}}$",
+    "value": "2*k"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$f({{m}})={{m^2}}+{{b*m}}+k$ and $f({{-m}})={{m^2}}-{{b*m}}+k$.",
+   "$f({{m}})+f({{-m}})={{2*m^2}}+2k={{S}}$",
+   "$2k={{2*k}}$, so $k={{k}}$."
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     0,
+     1
+    ]
+   },
+   "K": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "p": {
+    "expr": "v == 0 ? 3 : 4"
+   },
+   "q": {
+    "expr": "v == 0 ? 4 : 3"
+   },
+   "d": {
+    "expr": "5*u"
+   },
+   "S": {
+    "expr": "6*u^2"
+   },
+   "xA": {
+    "expr": "K/p"
+   },
+   "xB": {
+    "expr": "K/p - d"
+   },
+   "mm": {
+    "expr": "round(K/xB)"
+   },
+   "n": {
+    "expr": "round(-p*K/xB/q)"
+   }
+  },
+  "original": {
+   "v": 0,
+   "K": 20,
+   "u": 1
+  },
+  "constraints": [
+   "abs(xB) > 1e-9",
+   "abs(K/xB - round(K/xB)) < 1e-9",
+   "abs(p*K/xB/q - round(p*K/xB/q)) < 1e-9",
+   "abs(mm) != abs(n)",
+   "abs(mm) <= 60"
+  ],
+  "stem": "The straight lines $L_1$ and $L_2$ are perpendicular to each other. The equations of $L_1$ and $L_2$ are ${{p}}x+{{q}}y-{{K}}=0$ and $mx+ny-{{K}}=0$ respectively, where $m$ and $n$ are constants. Suppose that $L_1$ and $L_2$ cut the $x$-axis at the points $A$ and $B$ respectively. Let $C$ be the point of intersection of $L_1$ and $L_2$. It is given that $C$ lies above the $x$-axis. If the area of $\\triangle ABC$ is ${{S}}$, find $n$.",
+  "choices": [
+   {
+    "text": "${{-mm}}$",
+    "value": "-mm"
+   },
+   {
+    "text": "${{n}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{-n}}$",
+    "value": "-n"
+   },
+   {
+    "text": "${{mm}}$",
+    "value": "mm"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$A=\\left({{xA|frac}}, 0\\right)$. $\\triangle ABC$ is right-angled at $C$ with hypotenuse $AB$. The inclination of $L_1$ gives $\\cos\\angle CAB=\\dfrac{ {{q}} }{5}$ and $\\sin\\angle CAB=\\dfrac{ {{p}} }{5}$.",
+   "Area $=\\dfrac12(AB\\cos\\angle CAB)(AB\\sin\\angle CAB)=\\dfrac{ {{p*q}} }{50}AB^2={{S}}$, so $AB={{d}}$.",
+   "$L_1$ slopes downwards and $C$ is above the $x$-axis, so $B$ is to the left of $A$: $B=\\left({{xB|frac}}, 0\\right)$.",
+   "$B$ lies on $L_2$: $m\\left({{xB|frac}}\\right)={{K}}$, so $m={{mm}}$. $L_1\\perp L_2$: $\\left(-\\dfrac{ {{p}} }{ {{q}} }\\right)\\left(-\\dfrac{m}{n}\\right)=-1$, so $n=-\\dfrac{ {{p}}m}{ {{q}} }={{n}}$."
+  ]
+ }
+}

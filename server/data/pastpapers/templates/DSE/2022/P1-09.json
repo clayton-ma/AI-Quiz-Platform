@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "f2": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "f4": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "x": {
+    "expr": "a + f2"
+   },
+   "y": {
+    "expr": "a + f2 + b"
+   },
+   "N": {
+    "expr": "a + f2 + b + f4"
+   },
+   "S": {
+    "expr": "12*a + 17*f2 + 22*b + 27*f4"
+   },
+   "mean": {
+    "expr": "S/N"
+   },
+   "pr": {
+    "expr": "x/N"
+   }
+  },
+  "original": {
+   "a": 3,
+   "f2": 9,
+   "b": 5,
+   "f4": 3
+  },
+  "constraints": [
+   "abs(10*mean - round(10*mean)) < 1e-9"
+  ],
+  "stem": "The frequency distribution table and the cumulative frequency distribution table below show the distribution of the times taken to complete a $3\\text{ km}$ race by a group of students.",
+  "table": {
+   "header": [
+    "Time taken (minutes)",
+    "Frequency",
+    "Time taken less than (minutes)",
+    "Cumulative frequency"
+   ],
+   "rows": [
+    [
+     "$10-14$",
+     "$a$",
+     "$14.5$",
+     "${{a}}$"
+    ],
+    [
+     "$15-19$",
+     "${{f2}}$",
+     "$19.5$",
+     "$x$"
+    ],
+    [
+     "$20-24$",
+     "$b$",
+     "$24.5$",
+     "$y$"
+    ],
+    [
+     "$25-29$",
+     "${{f4}}$",
+     "$29.5$",
+     "${{N}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Write down the value of $x$.",
+    "answer": "$x={{x}}$",
+    "steps": [
+     "$x={{a}}+{{f2}}={{x}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the mean of the distribution.",
+    "answer": "${{mean}}$ minutes",
+    "steps": [
+     "$a={{a}}$, $b={{N}}-{{x}}-{{f4}}={{b}}$",
+     "Mean $=\\dfrac{12({{a}})+17({{f2}})+22({{b}})+27({{f4}})}{ {{N}} }=\\dfrac{ {{S}} }{ {{N}} }={{mean}}$ minutes (using class marks 12, 17, 22, 27)."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the probability that the time taken to complete the $3\\text{ km}$ race by a randomly selected student from the group is less than $19.5$ minutes.",
+    "answer": "${{pr|frac}}$",
+    "steps": [
+     "Probability $=\\dfrac{ {{x}} }{ {{N}} }={{pr|frac}}$"
+    ]
+   }
+  ]
+ }
+}

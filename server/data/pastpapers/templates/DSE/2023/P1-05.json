@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     20,
+     25,
+     40,
+     50,
+     60
+    ]
+   },
+   "M": {
+    "int": [
+     10,
+     120
+    ]
+   },
+   "q": {
+    "expr": "1 + p/100"
+   },
+   "F": {
+    "expr": "q*M"
+   },
+   "n": {
+    "expr": "F - M/q"
+   }
+  },
+  "original": {
+   "p": 40,
+   "M": 35
+  },
+  "constraints": [
+   "abs(F - round(F)) < 1e-9",
+   "abs(n - round(n)) < 1e-9",
+   "n > 0"
+  ],
+  "stem": "On a ferry, the number of female passengers is ${{p}}\\%$ more than the number of male passengers. If ${{n}}$ female passengers leave the ferry, then the number of male passengers is ${{p}}\\%$ more than the number of female passengers. Find the number of male passengers on the ferry.",
+  "answer": "${{M}}$",
+  "steps": [
+   "Let $x$ be the number of male passengers. The number of female passengers is ${{q}}x$.",
+   "$x=(1+{{p}}\\%)({{q}}x-{{n}})\\Rightarrow x={{q^2}}x-{{q*n|num}}\\Rightarrow {{q^2 - 1|num}}x={{q*n|num}}$",
+   "$x={{M}}$, so there are ${{M}}$ male passengers."
+  ]
+ }
+}

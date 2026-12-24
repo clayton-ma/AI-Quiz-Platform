@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "dir": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "t0": {
+    "expr": "[30, 60, 120, 150, 210, 240, 300, 330][ti]"
+   },
+   "xs": {
+    "expr": "[1, 1, -1, -1, -1, -1, 1, 1][ti]"
+   },
+   "xr": {
+    "expr": "[1, 0, 0, 1, 1, 0, 0, 1][ti]"
+   },
+   "ys": {
+    "expr": "[1, 1, 1, 1, -1, -1, -1, -1][ti]"
+   },
+   "yr": {
+    "expr": "[0, 1, 1, 0, 0, 1, 1, 0][ti]"
+   },
+   "rr": {
+    "expr": "2*h"
+   },
+   "t1": {
+    "expr": "dir == 0 ? mod(t0 - 90, 360) : mod(t0 + 90, 360)"
+   },
+   "d1": {
+    "expr": "mod(t1 + 180, 360)"
+   },
+   "d2": {
+    "expr": "mod(t1 - 30, 360)"
+   },
+   "d3": {
+    "expr": "mod(t1 + 240, 360)"
+   }
+  },
+  "original": {
+   "h": 4,
+   "ti": 8,
+   "dir": 0
+  },
+  "stem": "The rectangular coordinates of the point $Q$ are $({{xs*h}}{{xr == 1 ? \"\\\\sqrt{3}\" : \"\"}},\\ {{ys*h}}{{yr == 1 ? \"\\\\sqrt{3}\" : \"\"}})$. If $Q$ is rotated {{dir == 0 ? \"clockwise\" : \"anticlockwise\"}} about the origin through $90^\\circ$, then the polar coordinates of its image are",
+  "choices": [
+   {
+    "text": "$({{rr}},\\ {{d1}}^\\circ)$",
+    "value": "d1"
+   },
+   {
+    "text": "$({{rr}},\\ {{d3}}^\\circ)$",
+    "value": "d3"
+   },
+   {
+    "text": "$({{rr}},\\ {{d2}}^\\circ)$",
+    "value": "d2"
+   },
+   {
+    "text": "$({{rr}},\\ {{t1}}^\\circ)$",
+    "value": "t1"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$r=\\sqrt{x^2+y^2}={{rr}}$ and $Q$ has polar coordinates $({{rr}},\\ {{t0}}^\\circ)$.",
+   "Rotating {{dir == 0 ? \"clockwise\" : \"anticlockwise\"}} through $90^\\circ$ changes the polar angle to ${{t0}}^\\circ{{dir == 0 ? \"-\" : \"+\"}}90^\\circ$, so the image is $({{rr}},\\ {{t1}}^\\circ)$."
+  ]
+ }
+}

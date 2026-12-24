@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "f": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "g": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "X1": {
+    "expr": "(c*d - b)/(a - c*e)"
+   },
+   "X2": {
+    "expr": "-g/f"
+   },
+   "first": {
+    "expr": "X1 >= X2"
+   },
+   "least": {
+    "expr": "X1 >= X2 ? floor(X1) + 1 : ceil(X2)"
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 7,
+   "c": 4,
+   "d": 1,
+   "e": 2,
+   "f": 3,
+   "g": 9
+  },
+  "constraints": [
+   "a < c*e",
+   "gcd(f, g) == 1 or g == f*round(g/f)",
+   "abs(X1 - X2) > 0.2",
+   "c*d != b"
+  ],
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range of values of $x$ which satisfy both $\\dfrac{ {{a}}x+{{b}} }{ {{c}} }-{{d}}<{{e}}x$ and ${{f}}x+{{g}}\\geq 0$.",
+    "answer": "${{first ? \"x>\" : \"x\\\\geq \"}}{{first ? X1 : X2|frac}}$",
+    "steps": [
+     "${{a}}x+{{b}}-{{c*d}}<{{c*e}}x\\Rightarrow {{a - c*e}}x<{{c*d - b}}\\Rightarrow x>{{X1|frac}}$",
+     "${{f}}x+{{g}}\\geq 0\\Rightarrow x\\geq {{X2|frac}}$",
+     "Thus, the required range is ${{first ? \"x>\" : \"x\\\\geq \"}}{{first ? X1 : X2|frac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the least integer satisfying both inequalities in (a).",
+    "answer": "${{least}}$",
+    "steps": [
+     "The least integer is ${{least}}$."
+    ]
+   }
+  ]
+ }
+}

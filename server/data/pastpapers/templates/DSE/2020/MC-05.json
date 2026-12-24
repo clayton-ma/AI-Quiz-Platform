@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "K1": {
+    "expr": "4*a*h + 2*b"
+   },
+   "K2": {
+    "expr": "4*a*h - 2*b"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": -1,
+   "c": -2,
+   "h": 1
+  },
+  "constraints": [
+   "b != 0",
+   "c != 0",
+   "K1 != 0",
+   "K2 != 0"
+  ],
+  "stem": "Let $\\mathrm{f}(x)={{a}}x^2{{b|sc}}x{{c|signed}}$. If $\\beta$ is a constant, then $\\mathrm{f}({{h}}+\\beta)-\\mathrm{f}({{h}}-\\beta)=$",
+  "choices": [
+   "${{K2|coef}}\\beta$",
+   "${{K1|coef}}\\beta$",
+   "${{2*a}}\\beta^2{{c|signed}}$",
+   "${{2*a}}\\beta^2{{2*b|sc}}\\beta$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$\\mathrm{f}({{h}}+\\beta)-\\mathrm{f}({{h}}-\\beta)={{a}}[({{h}}+\\beta)^2-({{h}}-\\beta)^2]{{b|sc}}[({{h}}+\\beta)-({{h}}-\\beta)]$",
+   "$={{a}}({{4*h}}\\beta){{b|sc}}(2\\beta)={{K1|coef}}\\beta$"
+  ]
+ }
+}

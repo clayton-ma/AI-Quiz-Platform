@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     50,
+     40,
+     60,
+     80,
+     100,
+     120
+    ]
+   },
+   "th": {
+    "choice": [
+     60,
+     35,
+     40,
+     50,
+     55,
+     65,
+     70,
+     75
+    ]
+   },
+   "md": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "t": {
+    "expr": "th*pi/180"
+   },
+   "a1": {
+    "expr": "round(d/tan(t))"
+   },
+   "a2": {
+    "expr": "round(d*cos(t))"
+   },
+   "a3": {
+    "expr": "round(d*sin(t))"
+   },
+   "a4": {
+    "expr": "round(d*tan(t))"
+   }
+  },
+  "original": {
+   "d": 50,
+   "th": 60,
+   "md": 0
+  },
+  "constraints": [
+   "a1 != a2",
+   "a1 != a3",
+   "a1 != a4",
+   "a2 != a3",
+   "a2 != a4",
+   "a3 != a4"
+  ],
+  "stem": "A ship is ${{d}}\\text{ km}$ due {{md == 0 ? \"west\" : \"east\"}} of a lighthouse. If the ship moves in the direction $\\mathrm{S}{{th}}^\\circ\\mathrm{ {{md == 0 ? \"E\" : \"W\"}} }$, find the shortest distance between the ship and the lighthouse.",
+  "choices": [
+   "${{a1}}\\text{ km}$",
+   "${{a2}}\\text{ km}$",
+   "${{a3}}\\text{ km}$",
+   "${{a4}}\\text{ km}$"
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The path of the ship makes an angle $90^\\circ-{{th}}^\\circ={{90 - th}}^\\circ$ with the line joining the ship to the lighthouse.",
+   "Shortest distance $={{d}}\\sin {{90 - th}}^\\circ={{d}}\\cos {{th}}^\\circ\\approx {{a2}}\\text{ km}$"
+  ]
+ }
+}

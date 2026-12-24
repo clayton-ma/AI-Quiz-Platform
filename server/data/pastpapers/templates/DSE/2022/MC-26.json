@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "q": {
+    "int": [
+     -15,
+     15
+    ]
+   },
+   "g": {
+    "expr": "gcd(gcd(2*p, abs(2*q)), abs(q^2 - p^2))"
+   },
+   "s": {
+    "expr": "q < 0 ? -1 : 1"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": -12
+  },
+  "constraints": [
+   "q != 0",
+   "abs(q) != p",
+   "gcd(p, abs(q)) == 1"
+  ],
+  "stem": "The straight line ${{s*q|coef}}x{{s*p|sc}}y={{s*p*q}}$ cuts the $x$-axis and the $y$-axis at the points $A$ and $B$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that $AP=BP$. Find the equation of the locus of $P$.",
+  "choices": [
+   "${{2*p/g|coef}}x{{-2*q/g|sc}}y{{(q^2 - p^2)/g|signed}}=0$",
+   "${{p|coef}}x{{-q|sc}}y{{q^2 - p^2|signed}}=0$",
+   "$x^2+y^2{{-p|sc}}x{{-q|sc}}y=0$",
+   "$x^2+y^2{{-q|sc}}x{{-p|sc}}y=0$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "$A=({{p}},\\ 0)$ and $B=(0,\\ {{q}})$.",
+   "$AP^2=BP^2\\Rightarrow (x-{{p}})^2+y^2=x^2+(y{{-q|signed}})^2$",
+   "$-{{2*p}}x+{{p^2}}={{-2*q|coef}}y+{{q^2}}\\Rightarrow {{2*p/g|coef}}x{{-2*q/g|sc}}y{{(q^2 - p^2)/g|signed}}=0$"
+  ]
+ }
+}

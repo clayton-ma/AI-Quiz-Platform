@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     7
+    ],
+    "not": [
+     "m"
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "m2": {
+    "expr": "m^2"
+   },
+   "n2": {
+    "expr": "n^2"
+   },
+   "km": {
+    "expr": "k * m"
+   },
+   "kn": {
+    "expr": "k * n"
+   }
+  },
+  "original": {
+   "m": 5,
+   "n": 3,
+   "k": 2
+  },
+  "constraints": [
+   "gcd(m, n) == 1",
+   "m > n"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "text": "$ {{km}}pr - {{kn}}qr $ ,",
+    "marks": 1,
+    "answer": "$ {{k}}r({{m}}p - {{n}}q) $",
+    "steps": [
+     "$ {{km}}pr - {{kn}}qr = {{k}}r({{m}}p - {{n}}q) $"
+    ]
+   },
+   {
+    "label": "b",
+    "text": "$ {{m2}}p^2 - {{n2}}q^2 $ ,",
+    "marks": 1,
+    "answer": "$ ({{m}}p - {{n}}q)({{m}}p + {{n}}q) $",
+    "steps": [
+     "$ {{m2}}p^2 - {{n2}}q^2 = ({{m}}p)^2 - ({{n}}q)^2 $",
+     "$ = ({{m}}p - {{n}}q)({{m}}p + {{n}}q) $"
+    ]
+   },
+   {
+    "label": "c",
+    "text": "$ {{m2}}p^2 - {{n2}}q^2 - {{km}}pr + {{kn}}qr $ .",
+    "marks": 2,
+    "answer": "$ ({{m}}p - {{n}}q)({{m}}p + {{n}}q - {{k}}r) $",
+    "steps": [
+     "$ {{m2}}p^2 - {{n2}}q^2 - {{km}}pr + {{kn}}qr = ({{m2}}p^2 - {{n2}}q^2) - ({{km}}pr - {{kn}}qr) $",
+     "$ = ({{m}}p - {{n}}q)({{m}}p + {{n}}q) - {{k}}r({{m}}p - {{n}}q) $",
+     "$ = ({{m}}p - {{n}}q)({{m}}p + {{n}}q - {{k}}r) $"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ALG"
+ ]
+}

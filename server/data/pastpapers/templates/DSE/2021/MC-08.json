@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u2": {
+    "int": [
+     -7,
+     7
+    ]
+   },
+   "u": {
+    "expr": "2*u2"
+   },
+   "a": {
+    "expr": "-u/2"
+   }
+  },
+  "original": {
+   "u2": -1
+  },
+  "constraints": [
+   "u2 != 0"
+  ],
+  "stem": "Let $\\mathrm{p}(x)$ be a polynomial. When $\\mathrm{p}(x)$ is divided by $x+1$, the remainder is ${{u}}$. If $\\mathrm{p}(x)$ is divisible by $x-1$, find the remainder when $\\mathrm{p}(x)$ is divided by $x^2-1$.",
+  "choices": [
+   "${{a|coef}}x{{a|signed}}$",
+   "${{a|coef}}x{{-a|signed}}$",
+   "${{-a|coef}}x{{a|signed}}$",
+   "${{-a|coef}}x{{-a|signed}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "Let the remainder be $ax+b$: $\\mathrm{p}(x)=(x^2-1)\\mathrm{q}(x)+ax+b$.",
+   "$\\mathrm{p}(-1)=-a+b={{u}}$ and $\\mathrm{p}(1)=a+b=0$, so $a={{a}}$, $b={{-a}}$.",
+   "Remainder $={{a|coef}}x{{-a|signed}}$"
+  ]
+ }
+}

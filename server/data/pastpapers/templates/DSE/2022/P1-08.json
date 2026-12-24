@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "q": {
+    "int": [
+     70,
+     100
+    ]
+   },
+   "u": {
+    "expr": "180 - p - q"
+   },
+   "ans": {
+    "expr": "(p + q)/2"
+   },
+   "Dx": {
+    "expr": "cosd(90 + u/2)"
+   },
+   "Dy": {
+    "expr": "sind(90 + u/2)"
+   },
+   "Cx": {
+    "expr": "-Dx"
+   },
+   "Cy": {
+    "expr": "Dy"
+   },
+   "L": {
+    "expr": "sind(q)/sind(p)"
+   },
+   "Ex": {
+    "expr": "Dx - L*cosd(90 - u/2)"
+   },
+   "Ey": {
+    "expr": "Dy - L*sind(90 - u/2)"
+   },
+   "Bx": {
+    "expr": "-Ex"
+   },
+   "By": {
+    "expr": "Ey"
+   }
+  },
+  "original": {
+   "p": 39,
+   "q": 87
+  },
+  "constraints": [
+   "mod(p + q, 2) == 0",
+   "u >= 35",
+   "u <= 75"
+  ],
+  "stem": "In Figure 1, $A$ is a point lying inside the quadrilateral $BCDE$ such that $AC\\parallel ED$ and $AD\\parallel BC$. It is given that $\\angle ABC=\\angle AED$ and $AB=AE$.",
+  "figure": {
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "C": [
+     "Cx",
+     "Cy"
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ],
+    "E": [
+     "Ex",
+     "Ey"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ABC\\cong\\triangle AED$.",
+    "answer": "Proved (AAS).",
+    "steps": [
+     "$\\angle ACB=\\angle CAD$ (alt. $\\angle$s, $AD\\parallel BC$) and $\\angle CAD=\\angle ADE$ (alt. $\\angle$s, $AC\\parallel ED$), so $\\angle ACB=\\angle ADE$.",
+     "$\\angle ABC=\\angle AED$ (given) and $AB=AE$ (given).",
+     "Hence $\\triangle ABC\\cong\\triangle AED$ (AAS)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If $\\angle ABC={{p}}^\\circ$ and $\\angle DAE={{q}}^\\circ$, find $\\angle ACD$.",
+    "answer": "${{ans}}^\\circ$",
+    "steps": [
+     "In $\\triangle AED$: $\\angle ADE=180^\\circ-{{p}}^\\circ-{{q}}^\\circ={{u}}^\\circ$ ($\\angle$ sum of $\\triangle$).",
+     "$\\angle CAD=\\angle ADE={{u}}^\\circ$ (alt. $\\angle$s, $AC\\parallel ED$).",
+     "$AC=AD$ (corr. sides, $\\cong\\triangle$s), so $\\angle ACD=\\angle ADC=\\dfrac{180^\\circ-{{u}}^\\circ}{2}={{ans}}^\\circ$ (base $\\angle$s, isos. $\\triangle$)."
+    ]
+   }
+  ]
+ }
+}

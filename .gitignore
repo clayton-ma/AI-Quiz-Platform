@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 **/.env*
 server/.env
+
+# Past-paper scans (HKEAA copyright, never commit)
+server/storage/

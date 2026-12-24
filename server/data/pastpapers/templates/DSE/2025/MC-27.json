@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "k": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "hf": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "c": {
+    "expr": "h^2 - hf^2"
+   },
+   "c2": {
+    "expr": "k^2 - hf^2"
+   }
+  },
+  "original": {
+   "h": 7,
+   "k": -5,
+   "hf": 12
+  },
+  "constraints": [
+   "abs(h) != abs(k)",
+   "c != 0",
+   "c2 != 0"
+  ],
+  "stem": "The coordinates of the centre of the circle $C$ are $({{h}}, {{k}})$. If $C$ cuts the $x$-axis at the points $P$ and $Q$ such that $PQ={{2*hf}}$, then the equation of $C$ is",
+  "choices": [
+   "$x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y{{c|signed}}=0$",
+   "$x^2+y^2{{2*h|sc}}x{{2*k|sc}}y{{c|signed}}=0$",
+   "$x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y{{c2|signed}}=0$",
+   "$x^2+y^2{{2*h|sc}}x{{2*k|sc}}y{{c2|signed}}=0$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "The distance from the centre to the $x$-axis is ${{abs(k)}}$ and half of $PQ$ is ${{hf}}$, so $r^2={{hf}}^2+{{abs(k)}}^2={{hf^2+k^2}}$.",
+   "$(x{{-h|signed}})^2+(y{{-k|signed}})^2={{hf^2+k^2}}$",
+   "$x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y+{{h^2+k^2}}-{{hf^2+k^2}}=0$, i.e. $x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y{{c|signed}}=0$"
+  ]
+ }
+}

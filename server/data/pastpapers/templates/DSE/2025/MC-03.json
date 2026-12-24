@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "p": {
+    "expr": "a*(q-1)"
+   },
+   "b": {
+    "expr": "a*(q*rr - p)"
+   }
+  },
+  "original": {
+   "a": 2,
+   "q": 5,
+   "rr": 3
+  },
+  "constraints": [
+   "p >= 2",
+   "b != 0",
+   "abs(b) != a",
+   "p <= 15"
+  ],
+  "stem": "If $a$ and $b$ are constants such that $(x+{{p}})(x+a)+b \\equiv x^2+{{q}}a(x+{{rr}})$, then $b =$",
+  "choices": [
+   {
+    "text": "${{-abs(b)}}$",
+    "value": "-abs(b)"
+   },
+   {
+    "text": "${{-a}}$",
+    "value": "-a"
+   },
+   {
+    "text": "${{a}}$",
+    "value": "a"
+   },
+   {
+    "text": "${{abs(b)}}$",
+    "value": "abs(b)"
+   }
+  ],
+  "correct": "b > 0 ? 3 : 0",
+  "order": "sort",
+  "steps": [
+   "L.H.S. $= x^2+({{p}}+a)x+{{p}}a+b$; R.H.S. $= x^2+{{q}}ax+{{q*rr}}a$.",
+   "Comparing coefficients of $x$: ${{p}}+a={{q}}a$, so $a={{a}}$.",
+   "Comparing constants: ${{p}}a+b={{q*rr}}a$, so $b={{q*rr}}({{a}})-{{p}}({{a}})={{b}}$."
+  ]
+ }
+}

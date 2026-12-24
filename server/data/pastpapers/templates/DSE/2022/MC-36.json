@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "md": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "v1": {
+    "expr": "2*p + 4*q"
+   },
+   "v2": {
+    "expr": "p + 6*q"
+   },
+   "v3": {
+    "expr": "3*p + 10*q/3"
+   },
+   "mn": {
+    "expr": "min(v1, v2, v3)"
+   },
+   "mx": {
+    "expr": "max(v1, v2, v3)"
+   },
+   "ex": {
+    "expr": "md == 0 ? mn - 6 : mx + 6"
+   }
+  },
+  "original": {
+   "p": 7,
+   "q": 6,
+   "md": 0
+  },
+  "constraints": [
+   "v1 != v2",
+   "v2 != v3",
+   "v1 != v3",
+   "gcd(p, q) == 1",
+   "abs(ex - v1) > 0.5",
+   "abs(ex - v2) > 0.5",
+   "abs(ex - v3) > 0.5"
+  ],
+  "stem": "Consider the following system of inequalities:\n\n$\\begin{cases}2x+y\\ge 8\\\\2x+3y\\ge 16\\\\4x+3y\\le 22\\end{cases}$\n\nLet $R$ be the region which represents the solution of the above system of inequalities. If $(x,\\ y)$ is a point lying in $R$, then the {{md == 0 ? \"least\" : \"greatest\"}} value of ${{p|coef}}x+{{q|coef}}y$ is",
+  "choices": [
+   {
+    "text": "${{ex|frac}}$",
+    "value": "ex"
+   },
+   {
+    "text": "${{v1|frac}}$",
+    "value": "v1"
+   },
+   {
+    "text": "${{v3|frac}}$",
+    "value": "v3"
+   },
+   {
+    "text": "${{v2|frac}}$",
+    "value": "v2"
+   }
+  ],
+  "correct": "md == 0 ? (mn == v1 ? 1 : (mn == v2 ? 3 : 2)) : (mx == v1 ? 1 : (mx == v2 ? 3 : 2))",
+  "order": "sort",
+  "steps": [
+   "The region $R$ is the triangle with vertices $(2,\\ 4)$, $(1,\\ 6)$ and $\\left(3,\\ \\dfrac{10}{3}\\right)$ (intersections of the boundary lines).",
+   "Values of ${{p|coef}}x+{{q|coef}}y$: ${{v1|frac}}$, ${{v2|frac}}$ and ${{v3|frac}}$ respectively.",
+   "The {{md == 0 ? \"least\" : \"greatest\"}} value is ${{(md == 0 ? mn : mx)|frac}}$."
+  ]
+ }
+}

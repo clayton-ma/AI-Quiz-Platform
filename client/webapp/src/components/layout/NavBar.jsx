@@ -45,6 +45,7 @@ import { useAuth } from "../../app/providers/AuthContext";
 const NAV_ITEMS = [
   { label: "Home", href: "/", dropdown: false },
   { label: "About", href: "/about", dropdown: false, auth: false },
+  { label: "Past Papers", href: "/pastpaper", dropdown: false },
   { label: "Quiz", href: "/quiz", auth: true },
   { label: "Group", href: "/group", auth: true },
   { label: "Profile", href: "/profile", auth: true },

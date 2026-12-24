@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 1
+  },
+  "stem": "Let $\\mathrm{f}(x)=x^2-{{p|coef}}x+{{q}}$. If $k$ is a constant, which of the following must be true?",
+  "choices": [
+   "$\\mathrm{f}(k)=\\mathrm{f}(-k)$",
+   "$\\mathrm{f}(k)=\\mathrm{f}({{p}}-k)$",
+   "$\\mathrm{f}(k+1)=\\mathrm{f}(k)+\\mathrm{f}(1)$",
+   "$\\mathrm{f}(k-1)=\\mathrm{f}(k)-\\mathrm{f}(1)$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$\\mathrm{f}({{p}}-k)=({{p}}-k)^2-{{p|coef}}({{p}}-k)+{{q}}={{p^2}}-{{2*p|coef}}k+k^2-{{p^2}}+{{p|coef}}k+{{q}}=k^2-{{p|coef}}k+{{q}}=\\mathrm{f}(k)$",
+   "(The graph of $y=\\mathrm{f}(x)$ is symmetric about $x=\\dfrac{ {{p}} }{2}$.) The other options fail, e.g. for $k=1$."
+  ]
+ }
+}

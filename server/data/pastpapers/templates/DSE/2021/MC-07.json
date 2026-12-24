@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "v": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "h": {
+    "expr": "rr - t"
+   },
+   "k": {
+    "expr": "v + h*rr"
+   },
+   "o0": {
+    "expr": "[0, 9, 34, 45][sh + 1]"
+   }
+  },
+  "original": {
+   "rr": 3,
+   "t": 8,
+   "v": 1,
+   "sh": 0
+  },
+  "constraints": [
+   "h != 0",
+   "h != k"
+  ],
+  "stem": "Let $\\mathrm{f}(x)=(x+h)(x-{{rr}})+k$, where $h$ and $k$ are constants. If $\\mathrm{f}(0)=\\mathrm{f}({{t}})={{v}}$, find $k$.",
+  "choices": [
+   "${{k - o0}}$",
+   "${{k + 9 - o0}}$",
+   "${{k + 34 - o0}}$",
+   "${{k + 45 - o0}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\mathrm{f}(0)=\\mathrm{f}({{t}})$, so the axis of symmetry is $x={{t/2|frac}}$. The roots of $(x+h)(x-{{rr}})$ are $-h$ and ${{rr}}$: $\\dfrac{-h+{{rr}}}{2}={{t/2|frac}}\\Rightarrow h={{h}}$.",
+   "$\\mathrm{f}(0)=({{h}})(-{{rr}})+k={{v}}\\Rightarrow k={{k}}$"
+  ]
+ }
+}

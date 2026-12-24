@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $ABCDEFGH$ is a regular 8-sided polygon, which of the following are true?\nI. $AG\\parallel BF$\nII. $BD=EG$\nIII. $\\angle CAG=2\\angle BDH$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The vertices lie on a circle and each side subtends $45^\\circ$ at the centre, so each side subtends $22.5^\\circ$ at the circumference.",
+   "I: $\\angle GAB$ and $\\angle ABF$ each subtend 3 sides (arcs $BCDEFG$... ), giving $\\angle FBA+\\angle BAG=180^\\circ$ by symmetry about the perpendicular bisector of $AB$; so $AG\\parallel BF$ (int. $\\angle$s supp.). True.",
+   "II: $BD$ and $EG$ each span two sides, so $BD=EG$ (equal arcs, equal chords). True.",
+   "III: $\\angle CAG$ subtends arc $CDEFG$ (4 sides): $4\\times 22.5^\\circ=90^\\circ$. $\\angle BDH$ subtends arc $HAB$ (2 sides): $45^\\circ$. True."
+  ]
+ }
+}

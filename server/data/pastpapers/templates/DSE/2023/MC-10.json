@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "h": 3,
+   "k": 5
+  },
+  "constraints": [
+   "abs(h) != k",
+   "k + h^2 != k"
+  ],
+  "stem": "Which of the following statements about the graph of $y={{k}}+(x{{-h|signed}})^2$ is true?",
+  "choices": [
+   "The graph opens downwards.",
+   "The $x$-intercept of the graph is ${{h}}$.",
+   "The $y$-intercept of the graph is ${{k}}$.",
+   "The graph passes through the point $({{h}},\\ {{k}})$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The coefficient of $x^2$ is $1>0$, so the graph opens upwards.",
+   "$y\\ge {{k}}>0$ for all $x$, so the graph has no $x$-intercepts.",
+   "Putting $x=0$: $y={{k}}+{{h^2}}={{k + h^2}}$, so the $y$-intercept is not ${{k}}$.",
+   "The vertex is $({{h}},\\ {{k}})$, so the graph passes through $({{h}},\\ {{k}})$."
+  ]
+ }
+}

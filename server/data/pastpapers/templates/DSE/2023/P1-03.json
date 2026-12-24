@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     12,
+     60
+    ]
+   },
+   "n": {
+    "choice": [
+     150,
+     200,
+     250,
+     300,
+     400
+    ]
+   },
+   "j": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "ok": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "W": {
+    "expr": "10*w"
+   },
+   "Lo": {
+    "expr": "n*(W - 5)/1000"
+   },
+   "Hi": {
+    "expr": "n*(W + 5)/1000"
+   },
+   "C": {
+    "expr": "ok ? round(n*W/100)/10 : floor((Lo - 0.05)*10 + 1e-9)/10 - j/10"
+   }
+  },
+  "original": {
+   "w": 22,
+   "n": 250,
+   "j": 1,
+   "ok": 0
+  },
+  "stem": "A packet of cheese is termed $\\textit{regular}$ if its weight is measured as ${{W}}\\text{ g}$ correct to the nearest $10\\text{ g}$. Someone claims that the total weight of ${{n}}$ $\\textit{regular}$ packets of cheese can be measured as ${{C|dp(1)}}\\text{ kg}$ correct to the nearest $0.1\\text{ kg}$. Is the claim correct? Explain your answer.",
+  "answer": "{{ok ? \"Yes\" : \"No\"}}",
+  "steps": [
+   "The least possible weight of a $\\textit{regular}$ packet is ${{W - 5}}\\text{ g}$ and the weight is less than ${{W + 5}}\\text{ g}$.",
+   "So the total weight $T$ satisfies ${{n}}({{W - 5}})\\leq T<{{n}}({{W + 5}})$, i.e. ${{Lo|num}}\\text{ kg}\\leq T<{{Hi|num}}\\text{ kg}$.",
+   "A weight measured as ${{C|dp(1)}}\\text{ kg}$ (nearest $0.1\\text{ kg}$) lies in ${{C - 0.05|num}}\\text{ kg}\\leq T<{{C + 0.05|num}}\\text{ kg}$.",
+   "{{ok ? \"These ranges overlap, so the claim is correct.\" : \"These ranges do not overlap, so the claim is incorrect.\"}}"
+  ]
+ }
+}
