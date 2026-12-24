@@ -82,7 +82,7 @@
     "label": "b(i)",
     "marks": 2,
     "text": "At a certain point N between the Earth and the Moon, the gravitational forces due to the Earth and the Moon balance each other. Estimate the distance of N from the Earth’s centre in terms of the average Earth-Moon separation D.",
-    "answer": "{{rN|sfz(2)}}D",
+    "answer": "${{rN|sfz(2)}}$D",
     "steps": [
      "$\\dfrac{GM_{Earth}m}{r^2} = \\dfrac{GM_{Moon}m}{(D - r)^2}$, so $\\dfrac{D - r}{r} = \\sqrt{0.0123}$.",
      "$r = \\dfrac{D}{1 + \\sqrt{0.0123}} = {{rN|sf(3)}}D \\approx {{rN|sfz(2)}}D$"
@@ -91,7 +91,7 @@
    {
     "label": "b(ii)",
     "marks": 2,
-    "text": "For launching an object from point A on the Earth’s surface so that it eventually reaches the Moon, the object must possess enough energy to reach point N. Estimate the minimum launching velocity of the robot. Given: the change in gravitational potential energy of an object from A to N in the Earth-Moon system is {{dU|sci(3)}} J kg$^{-1}$.",
+    "text": "For launching an object from point A on the Earth’s surface so that it eventually reaches the Moon, the object must possess enough energy to reach point N. Estimate the minimum launching velocity of the robot. Given: the change in gravitational potential energy of an object from A to N in the Earth-Moon system is ${{dU|sci(3)}}$ J kg$^{-1}$.",
     "answer": "{{vl/1000|sf(3)}} km s⁻¹",
     "steps": [
      "Required KE = increase in gravitational PE: $\\tfrac{1}{2}mv^2 = m({{dU|sci(3)}})$",

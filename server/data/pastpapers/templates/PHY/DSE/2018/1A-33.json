@@ -30,7 +30,7 @@
   "original": {
    "ti": 1
   },
-  "stem": "Given: mass of proton = 1.007276 u; mass of neutron = 1.008665 u; mass of {{nm}} nucleus = {{M|sfz(7)}} u; 1 u = 931 MeV. When a {{nm}} nucleus is formed from {{Z}} proton(s) and {{N}} neutron(s),",
+  "stem": "Given: mass of proton = 1.007276 u; mass of neutron = 1.008665 u; mass of {{nm}} nucleus = ${{M|sfz(7)}}$ u; 1 u = 931 MeV. When a {{nm}} nucleus is formed from {{Z}} proton(s) and {{N}} neutron(s),",
   "choices": [
    "{{E|sf(2)}} MeV energy is released.",
    "{{E|sf(2)}} MeV energy is required.",

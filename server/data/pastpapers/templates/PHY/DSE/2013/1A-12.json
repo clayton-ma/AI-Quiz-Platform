@@ -182,7 +182,7 @@
   "choices": [
    "${{F|sci(3)}}$ N",
    "${{F/4|sci(3)}}$ N",
-   "{{F3|sfz(3)}} N",
+   "${{F3|sfz(3)}}$ N",
    "Answer cannot be found as the time of travel of the bullet within the block is not known."
   ],
   "correct": 0,

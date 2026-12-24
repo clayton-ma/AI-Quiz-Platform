@@ -241,7 +241,7 @@
     "label": "b",
     "marks": 3,
     "text": "The reading of the balance changes during the person's ride on the lift and the readings registered are {{RC}} N, {{RB}} N and {{RA}} N. Match these readings with the three stages, A, B and C, of the ride. Hence deduce the mass of the person.",
-    "answer": "A: {{RA}} N, B: {{RB}} N, C: {{RC}} N; m = {{RB/9.81|sfz(3)}} kg",
+    "answer": "A: {{RA}} N, B: {{RB}} N, C: {{RC}} N; m = ${{RB/9.81|sfz(3)}}$ kg",
     "steps": [
      "Stage A: accelerating downwards, reading < weight → {{RA}} N. Stage B: constant velocity, reading = weight → {{RB}} N. Stage C: decelerating (acceleration upwards), reading > weight → {{RC}} N.",
      "In stage B (Newton's first law): $m \\times 9.81 = {{RB}} \\Rightarrow m = {{RB/9.81|sfz(3)}}$ kg."

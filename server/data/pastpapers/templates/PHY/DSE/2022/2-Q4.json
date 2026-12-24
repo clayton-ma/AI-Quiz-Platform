@@ -67,7 +67,7 @@
     "label": "a(i)",
     "marks": 1,
     "text": "Find the acoustic impedance of {{tis}}.",
-    "answer": "{{Z|sci(3)}} kg m⁻² s⁻¹",
+    "answer": "${{Z|sci(3)}}$ kg m⁻² s⁻¹",
     "steps": [
      "$Z = \\rho c = ({{rho}})({{c}}) = {{Z|sci(3)}}$ kg m$^{-2}$ s$^{-1}$"
     ]

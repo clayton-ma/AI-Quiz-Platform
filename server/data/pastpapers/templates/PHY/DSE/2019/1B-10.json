@@ -82,7 +82,7 @@
     "label": "b(i)",
     "marks": 2,
     "text": "Estimate the amount $m_0$ (in kg) of U-235 in the sample 2 × $10^9$ years ago.",
-    "answer": "{{m0|sfz(3)}} kg",
+    "answer": "${{m0|sfz(3)}}$ kg",
     "steps": [
      "Decay constant $k = \\dfrac{\\ln 2}{7.04 \\times 10^8} = 9.85 \\times 10^{-10}$ yr$^{-1}$.",
      "${{m5|sf(3)}} = m_0e^{-k(2 \\times 10^9)}$, so $m_0 = {{m5|sf(3)}} \\times 2^{2 \\times 10^9 / 7.04 \\times 10^8} = {{m0|sf(3)}}$ kg."

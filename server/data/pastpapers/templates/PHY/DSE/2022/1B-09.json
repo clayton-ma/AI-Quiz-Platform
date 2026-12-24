@@ -396,7 +396,7 @@
     "label": "b",
     "marks": 2,
     "text": "Find v.",
-    "answer": "{{v|sfz(2)}} m s⁻¹",
+    "answer": "${{v|sfz(2)}}$ m s⁻¹",
     "steps": [
      "Only side YZ cuts the field: $\\varepsilon = Bav$, and $I = \\dfrac{\\varepsilon}{R} = \\dfrac{Bav}{4R_s}$.",
      "${{I}} = \\dfrac{({{B}})({{a}})v}{4 \\times {{Rs}}}$, so $v = {{v|sf(2)}}$ m s$^{-1}$."

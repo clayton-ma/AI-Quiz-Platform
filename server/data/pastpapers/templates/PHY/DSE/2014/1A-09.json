@@ -29,22 +29,22 @@
    "u": 2,
    "v": 11
   },
-  "stem": "A particle is projected vertically downward with an initial speed of {{u|sfz(2)}} m s$^{-1}$ from the rooftop of a house. The particle reaches the ground with a speed of {{v}} m s$^{-1}$. Estimate the height of the house. Neglect air resistance. ($g = 9.81$ m s$^{-2}$)",
+  "stem": "A particle is projected vertically downward with an initial speed of ${{u|sfz(2)}}$ m s$^{-1}$ from the rooftop of a house. The particle reaches the ground with a speed of {{v}} m s$^{-1}$. Estimate the height of the house. Neglect air resistance. ($g = 9.81$ m s$^{-2}$)",
   "choices": [
    {
-    "text": "{{h*3.3/5.963|sfz(2)}} m",
+    "text": "${{h*3.3/5.963|sfz(2)}}$ m",
     "value": "h*3.3/5.963"
    },
    {
-    "text": "{{h|sfz(2)}} m",
+    "text": "${{h|sfz(2)}}$ m",
     "value": "h"
    },
    {
-    "text": "{{h*6.5/5.963|sfz(2)}} m",
+    "text": "${{h*6.5/5.963|sfz(2)}}$ m",
     "value": "h*6.5/5.963"
    },
    {
-    "text": "{{2*h|sfz(2)}} m",
+    "text": "${{2*h|sfz(2)}}$ m",
     "value": "2*h"
    }
   ],

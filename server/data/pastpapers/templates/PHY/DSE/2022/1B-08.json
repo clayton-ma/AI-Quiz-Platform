@@ -471,10 +471,10 @@
     "label": "c(i)",
     "marks": 2,
     "text": "Add a straight line on Figure 8.2 to determine the current I.",
-    "answer": "{{Ix|sfz(2)}} A (at V = {{Vx}} V)",
+    "answer": "${{Ix|sfz(2)}}$ A (at V = {{Vx}} V)",
     "steps": [
      "Draw the line $I = {{E/R|sf(3)}} - {{1/R|sf(3)}}V$ from ({{E}} V, 0) to (0, {{E/R|sf(3)}} A).",
-     "It intersects the curve at about ({{Vx}} V, {{Ix|sfz(2)}} A), so I ≈ {{Ix|sfz(2)}} A."
+     "It intersects the curve at about ({{Vx}} V, ${{Ix|sfz(2)}}$ A), so I ≈ ${{Ix|sfz(2)}}$ A."
     ]
    },
    {

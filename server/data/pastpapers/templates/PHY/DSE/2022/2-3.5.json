@@ -29,7 +29,7 @@
   "constraints": [
    "c2 - c1 >= 1"
   ],
-  "stem": "The COP (coefficient of performance) of an air-conditioner is {{c1|sfz(2)}}. If it is replaced by another one with the same input power and of COP {{c2|sfz(2)}}, the percentage increase in the rate of total thermal energy released to the environment outside is",
+  "stem": "The COP (coefficient of performance) of an air-conditioner is ${{c1|sfz(2)}}$. If it is replaced by another one with the same input power and of COP ${{c2|sfz(2)}}$, the percentage increase in the rate of total thermal energy released to the environment outside is",
   "choices": [
    "{{(c2 - c1)/(1 + c2)*100|sf(2)}}%.",
    "{{(c2 - c1)/c2*100|sf(2)}}%.",

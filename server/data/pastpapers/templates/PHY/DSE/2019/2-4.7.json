@@ -33,7 +33,7 @@
   "stem": "The effective half-life of a certain radioactive tracer X is {{Te}} hours. If the biological half-life of X is {{Tb}} days, find its physical half-life.",
   "choices": [
    "{{Tp*0.347|sf(2)}} hours",
-   "{{Te*24*Tb/(Te + 24*Tb)|sfz(2)}} hours",
+   "${{Te*24*Tb/(Te + 24*Tb)|sfz(2)}}$ hours",
    "{{Tp*0.906|sf(2)}} hours",
    "{{Tp|sf(2)}} hours"
   ],

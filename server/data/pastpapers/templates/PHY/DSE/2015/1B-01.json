@@ -31,7 +31,7 @@
    "ti": 1,
    "Tc": 60
   },
-  "stem": "The solid curve in Figure 1.1 shows how the resistance of a metallic resistance thermometer varies with temperature. This thermometer is calibrated at standard atmospheric pressure for the melting point of ice and the steam point of boiling water. The dotted calibration line represents how the resistance of the thermometer varies with temperature if a linear resistance–temperature relationship is assumed (the actual curve lies above the line between 0 °C and 100 °C; the deviation has been exaggerated). At 0 °C the resistance is {{R0|sfz(5)}} Ω and at 100 °C it is {{R1|sfz(5)}} Ω.",
+  "stem": "The solid curve in Figure 1.1 shows how the resistance of a metallic resistance thermometer varies with temperature. This thermometer is calibrated at standard atmospheric pressure for the melting point of ice and the steam point of boiling water. The dotted calibration line represents how the resistance of the thermometer varies with temperature if a linear resistance–temperature relationship is assumed (the actual curve lies above the line between 0 °C and 100 °C; the deviation has been exaggerated). At 0 °C the resistance is ${{R0|sfz(5)}}$ Ω and at 100 °C it is ${{R1|sfz(5)}}$ Ω.",
   "figure": {
    "width": 260,
    "equal": false,

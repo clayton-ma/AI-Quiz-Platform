@@ -50,19 +50,19 @@
   "stem": "A particle is moving along a straight line with uniform acceleration. It takes {{t1}} s to travel a distance of {{s}} m and then {{t2}} s to travel the next {{s}} m. What is its acceleration?",
   "choices": [
    {
-    "text": "{{a*2.5/3|sfz(2)}} m s$^{-2}$",
+    "text": "${{a*2.5/3|sfz(2)}}$ m s$^{-2}$",
     "value": "a*2.5/3"
    },
    {
-    "text": "{{a|sfz(2)}} m s$^{-2}$",
+    "text": "${{a|sfz(2)}}$ m s$^{-2}$",
     "value": "a"
    },
    {
-    "text": "{{a*4/3|sfz(2)}} m s$^{-2}$",
+    "text": "${{a*4/3|sfz(2)}}$ m s$^{-2}$",
     "value": "a*4/3"
    },
    {
-    "text": "{{(v2-v1)/t2|sfz(2)}} m s$^{-2}$",
+    "text": "${{(v2-v1)/t2|sfz(2)}}$ m s$^{-2}$",
     "value": "(v2-v1)/t2"
    }
   ],

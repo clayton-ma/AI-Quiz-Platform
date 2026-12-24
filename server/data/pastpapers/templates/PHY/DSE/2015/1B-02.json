@@ -69,7 +69,7 @@
    {
     "label": "a",
     "marks": 2,
-    "text": "A diver stays in water of temperature 24 °C and pressure {{Pw|sfz(2)}} atm. Find the total volume of air (in cm$^3$) available for the diver from the aqua-lung at this water pressure.",
+    "text": "A diver stays in water of temperature 24 °C and pressure ${{Pw|sfz(2)}}$ atm. Find the total volume of air (in cm$^3$) available for the diver from the aqua-lung at this water pressure.",
     "answer": "${{V|sci(3)}}$ cm$^3$",
     "steps": [
      "Boyle's law (same temperature): ${{P1}} \\times 1.0 \\times 10^4 = {{Pw}} \\times V \\Rightarrow V = {{P1*1e4/Pw|sci(3)}}$ cm$^3$.",
@@ -88,8 +88,8 @@
    {
     "label": "b(ii)",
     "marks": 3,
-    "text": "If the diver dives deeper where the water is of temperature {{T2}} °C and pressure {{P2|sfz(2)}} atm, estimate how long (in minutes) the air in a fully-filled aqua-lung would last. Assume that the diver breathes in the same volume of air per minute as that found in (b)(i).",
-    "answer": "{{tt|sfz(3)}} min",
+    "text": "If the diver dives deeper where the water is of temperature {{T2}} °C and pressure ${{P2|sfz(2)}}$ atm, estimate how long (in minutes) the air in a fully-filled aqua-lung would last. Assume that the diver breathes in the same volume of air per minute as that found in (b)(i).",
+    "answer": "${{tt|sfz(3)}}$ min",
     "steps": [
      "$\\dfrac{P_1V_1}{T_1} = \\dfrac{P_2V_2}{T_2}$: $\\dfrac{ {{P1}} \\times 1.0 \\times 10^4}{297} = \\dfrac{ {{P2}}V'}{ {{T2 + 273}} } \\Rightarrow V' = {{Vp + 1e4|sci(3)}}$ cm$^3$.",
      "Air available $= {{Vp + 1e4|sci(3)}} - 1.0 \\times 10^4 = {{Vp|sci(3)}}$ cm$^3$.",

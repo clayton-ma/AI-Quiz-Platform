@@ -42,7 +42,7 @@
   "constraints": [
    "d > 1.5*h"
   ],
-  "stem": "A lamp is fixed on the ceiling of a room as the only light source. The illuminance on the floor directly under the lamp ({{h|sfz(2)}} m below it) is {{E0}} lux. Assuming that the lamp emits light uniformly in all directions, what is the illuminance on the floor around point X, which is {{d|sfz(2)}} m from the lamp? Neglect any reflections of the walls and the ceiling.",
+  "stem": "A lamp is fixed on the ceiling of a room as the only light source. The illuminance on the floor directly under the lamp (${{h|sfz(2)}}$ m below it) is {{E0}} lux. Assuming that the lamp emits light uniformly in all directions, what is the illuminance on the floor around point X, which is ${{d|sfz(2)}}$ m from the lamp? Neglect any reflections of the walls and the ceiling.",
   "figure": {
    "width": 230,
    "equal": true,

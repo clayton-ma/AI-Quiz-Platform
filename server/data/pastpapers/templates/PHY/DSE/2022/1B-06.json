@@ -292,7 +292,7 @@
    {
     "label": "c",
     "marks": 2,
-    "text": "Given: AQ = {{AQ|sfz(3)}} m, BQ = {{BQ|sfz(3)}} m. Find the speed of sound in air if the frequency of the signal generator is {{f}} Hz.",
+    "text": "Given: AQ = ${{AQ|sfz(3)}}$ m, BQ = ${{BQ|sfz(3)}}$ m. Find the speed of sound in air if the frequency of the signal generator is {{f}} Hz.",
     "answer": "{{v|sf(3)}} m s⁻¹",
     "steps": [
      "Q is the second minimum: $BQ - AQ = \\tfrac{3}{2}\\lambda$, so ${{BQ}} - {{AQ}} = {{BQ - AQ|sf(3)}} = 1.5\\lambda$ and $\\lambda = {{lam|sf(3)}}$ m.",
@@ -302,8 +302,8 @@
    {
     "label": "d",
     "marks": 2,
-    "text": "Given that the separation of A and B is {{d|sfz(2)}} m, explain why no more maximum can be detected when the microphone is moved beyond position R along OY.",
-    "answer": "The path difference can never exceed AB = {{d|sfz(2)}} m = {{d/lam|sf(3)}}λ < 3λ, so after R (path difference 2λ) no further maximum is possible.",
+    "text": "Given that the separation of A and B is ${{d|sfz(2)}}$ m, explain why no more maximum can be detected when the microphone is moved beyond position R along OY.",
+    "answer": "The path difference can never exceed AB = ${{d|sfz(2)}}$ m = {{d/lam|sf(3)}}λ < 3λ, so after R (path difference 2λ) no further maximum is possible.",
     "steps": [
      "At R the path difference is 2λ. The next maximum would need a path difference of 3λ.",
      "The path difference is always less than AB: $\\dfrac{ {{d}} }{ {{lam|sf(3)}} } = {{d/lam|sf(3)}}\\lambda < 3\\lambda$.",

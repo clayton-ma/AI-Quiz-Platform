@@ -36,22 +36,22 @@
   "original": {
    "ti": 1
   },
-  "stem": "A particle travels at {{v1|sfz(2)}} m s$^{-1}$ due east for {{t1|sfz(2)}} s and then travels at {{v2|sfz(2)}} m s$^{-1}$ due north for {{t2|sfz(2)}} s. What is the magnitude of its average velocity for the whole journey?",
+  "stem": "A particle travels at ${{v1|sfz(2)}}$ m s$^{-1}$ due east for ${{t1|sfz(2)}}$ s and then travels at ${{v2|sfz(2)}}$ m s$^{-1}$ due north for ${{t2|sfz(2)}}$ s. What is the magnitude of its average velocity for the whole journey?",
   "choices": [
    {
-    "text": "{{va|sfz(2)}} m s$^{-1}$",
+    "text": "${{va|sfz(2)}}$ m s$^{-1}$",
     "value": "va"
    },
    {
-    "text": "{{(s1+s2)/(t1+t2)|sfz(2)}} m s$^{-1}$",
+    "text": "${{(s1+s2)/(t1+t2)|sfz(2)}}$ m s$^{-1}$",
     "value": "(s1+s2)/(t1+t2)"
    },
    {
-    "text": "{{(v1+v2)/2|sfz(2)}} m s$^{-1}$",
+    "text": "${{(v1+v2)/2|sfz(2)}}$ m s$^{-1}$",
     "value": "(v1+v2)/2"
    },
    {
-    "text": "{{d|sfz(2)}} m s$^{-1}$",
+    "text": "${{d|sfz(2)}}$ m s$^{-1}$",
     "value": "d"
    }
   ],
@@ -59,7 +59,7 @@
   "order": "sort",
   "steps": [
    "Displacements: ${{v1}} \\times {{t1}} = {{s1}}$ m east and ${{v2}} \\times {{t2}} = {{s2}}$ m north; resultant $\\sqrt{ {{s1}}^2 + {{s2}}^2} = {{d|sf(3)}}$ m.",
-   "Average velocity $= \\dfrac{ {{d|sf(3)}} }{ {{t1}} + {{t2}} } = {{va|sfz(2)}}$ m s$^{-1}$. (Total distance ÷ time gives the average speed {{(s1+s2)/(t1+t2)|sfz(2)}} m s$^{-1}$ instead.)"
+   "Average velocity $= \\dfrac{ {{d|sf(3)}} }{ {{t1}} + {{t2}} } = {{va|sfz(2)}}$ m s$^{-1}$. (Total distance ÷ time gives the average speed ${{(s1+s2)/(t1+t2)|sfz(2)}}$ m s$^{-1}$ instead.)"
   ]
  },
  "topics": [

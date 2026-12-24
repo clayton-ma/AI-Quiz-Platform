@@ -258,7 +258,7 @@
    {
     "label": "a(i)",
     "marks": 2,
-    "text": "A load is placed on the pan which is {{dl|sfz(2)}} cm from the pivot. The set-up is in equilibrium when the counter-weight of mass {{mc}} g is {{dc|sfz(3)}} cm away from the pivot as shown. Find the mass of the load.",
+    "text": "A load is placed on the pan which is ${{dl|sfz(2)}}$ cm from the pivot. The set-up is in equilibrium when the counter-weight of mass {{mc}} g is ${{dc|sfz(3)}}$ cm away from the pivot as shown. Find the mass of the load.",
     "answer": "{{ml|sf(3)}} g",
     "steps": [
      "Principle of moments: $m({{dl}}) = {{mc}}({{dc}})$.",

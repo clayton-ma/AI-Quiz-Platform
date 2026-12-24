@@ -81,7 +81,7 @@
    {
     "label": "c(ii)",
     "marks": 3,
-    "text": "Water is pumped to the water jetpack at a height of {{h|sfz(2)}} m above sea surface and then ejected from it. By considering the gain in mechanical energy of the water, estimate the minimum output power of the pump.",
+    "text": "Water is pumped to the water jetpack at a height of ${{h|sfz(2)}}$ m above sea surface and then ejected from it. By considering the gain in mechanical energy of the water, estimate the minimum output power of the pump.",
     "answer": "{{Pw|sf(3)}} W",
     "steps": [
      "Gain in PE per second $= \\dfrac{m}{t}gh = {{q|sf(4)}} \\times 9.81 \\times {{h}} = {{PE|sf(5)}}$ W.",

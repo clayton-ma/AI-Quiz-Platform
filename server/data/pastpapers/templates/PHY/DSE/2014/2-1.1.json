@@ -32,16 +32,16 @@
   },
   "stem": "{{pl}} is {{a}} AU from the Sun. Which of the following is NOT a possible distance between {{pl}} and the Earth? Assume that the orbits of {{pl}} and the Earth are circular and co-planar.",
   "choices": [
-   "{{o1|sfz(3)}} AU",
-   "{{o2|sfz(3)}} AU",
-   "{{o3|sfz(3)}} AU",
-   "{{o4|sfz(3)}} AU"
+   "${{o1|sfz(3)}}$ AU",
+   "${{o2|sfz(3)}}$ AU",
+   "${{o3|sfz(3)}}$ AU",
+   "${{o4|sfz(3)}}$ AU"
   ],
   "correct": 3,
   "order": "fixed",
   "steps": [
    "The distance ranges from $1 - {{a}} = {{1-a|sfz(2)}}$ AU (same side of the Sun) to $1 + {{a}} = {{1+a|sfz(3)}}$ AU (opposite sides).",
-   "{{o4|sfz(3)}} AU lies outside this range, so it is impossible."
+   "${{o4|sfz(3)}}$ AU lies outside this range, so it is impossible."
   ]
  }
 }

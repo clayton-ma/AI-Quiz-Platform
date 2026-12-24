@@ -89,7 +89,7 @@
     "label": "b(ii)",
     "marks": 3,
     "text": "Given: length of mast XY = {{Lm}} m; speed of the ship = {{v}} m s$^{-1}$; Earth's magnetic field = {{B}} μT; θ = {{ph}}°. Referring to (a)(iii), calculate the e.m.f. induced across XY and state whether the distribution of free electrons along the mast is more at end X, more at end Y or uniform along XY.",
-    "answer": "{{e*1000|sfz(3)}} mV; more electrons at end X",
+    "answer": "${{e*1000|sfz(3)}}$ mV; more electrons at end X",
     "steps": [
      "$\\varepsilon = (B\\cos\\theta)Lv = ({{B}} \\times 10^{-6}\\cos{{ph}}°)({{Lm}})({{v}}) = {{e|sci(3)}}$ V $= {{e*1000|sfz(3)}}$ mV.",
      "With v to the west and the horizontal field to the north, the force on positive charges is downwards, so free electrons are pushed up: more electrons at the top end X."

@@ -37,10 +37,10 @@
   },
   "stem": "The upper and lower reservoirs of a hydroelectric power plant have a height difference of {{H}} m in water levels. The turbine of the power plant gives a total output power of {{Pm}} MW. Assuming that the overall efficiency of the hydroelectric power plant is {{ef}}%, estimate the water flow rate, in kg s$^{-1}$, through the turbine. (g = 9.81 m s$^{-2}$)",
   "choices": [
-   "{{ans*(ef/100)^2|sci(3)}}",
-   "{{ans*ef/100|sci(3)}}",
-   "{{ans*0.955|sci(3)}}",
-   "{{ans|sci(3)}}"
+   "${{ans*(ef/100)^2|sci(3)}}$",
+   "${{ans*ef/100|sci(3)}}$",
+   "${{ans*0.955|sci(3)}}$",
+   "${{ans|sci(3)}}$"
   ],
   "correct": 3,
   "order": "fixed",

@@ -31,7 +31,7 @@
   "constraints": [
    "Rr < R0*0.9"
   ],
-  "stem": "A piece of wood found in an archaeological site is dated using carbon-14 dating method. It registers a corrected count rate of {{Rr|sfz(3)}} counts per minute while a fresh wood sample cut from the same kind of trees gives a corrected count rate of {{R0|sfz(3)}} counts per minute. What is the approximate age of the wood found in the archaeological site? Given: half-life of carbon-14 is 5730 years.",
+  "stem": "A piece of wood found in an archaeological site is dated using carbon-14 dating method. It registers a corrected count rate of ${{Rr|sfz(3)}}$ counts per minute while a fresh wood sample cut from the same kind of trees gives a corrected count rate of ${{R0|sfz(3)}}$ counts per minute. What is the approximate age of the wood found in the archaeological site? Given: half-life of carbon-14 is 5730 years.",
   "choices": [
    {
     "text": "{{5730*log10(R0/Rr)|sf(2)}} years",

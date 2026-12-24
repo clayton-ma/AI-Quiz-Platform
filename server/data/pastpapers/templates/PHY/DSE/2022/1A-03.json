@@ -46,10 +46,10 @@
   ],
   "stem": "A weather balloon filled with {{m}} kg of helium gas has a volume of {{V}} m$^3$ at {{T}} °C. Find the gas pressure in the balloon. Given: mass of one mole of helium gas = 4 × $10^{-3}$ kg",
   "choices": [
-   "{{n*8.31*273/V|sci(3)}} Pa",
-   "{{p*0.917|sci(3)}} Pa",
-   "{{p*0.963|sci(3)}} Pa",
-   "{{p|sci(3)}} Pa"
+   "${{n*8.31*273/V|sci(3)}}$ Pa",
+   "${{p*0.917|sci(3)}}$ Pa",
+   "${{p*0.963|sci(3)}}$ Pa",
+   "${{p|sci(3)}}$ Pa"
   ],
   "correct": 3,
   "order": "fixed",

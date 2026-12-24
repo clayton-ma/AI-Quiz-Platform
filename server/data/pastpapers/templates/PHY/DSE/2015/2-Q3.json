@@ -72,12 +72,12 @@
   "constraints": [
    "cop > 1.8 and cop < 5"
   ],
-  "stem": "The Energy Efficiency Label of an air-conditioner X shows: Annual Energy Consumption (cooling, based on 1200 hours operation per year) {{E}} kW h; Cooling Capacity {{cap|sfz(3)}} kW.",
+  "stem": "The Energy Efficiency Label of an air-conditioner X shows: Annual Energy Consumption (cooling, based on 1200 hours operation per year) {{E}} kW h; Cooling Capacity ${{cap|sfz(3)}}$ kW.",
   "parts": [
    {
     "label": "a(i)",
     "marks": 2,
-    "text": "This air-conditioner is installed in a room of floor area of {{A|sfz(3)}} m$^2$ and height of {{h|sfz(2)}} m. Given: density of air = 1.2 kg m$^{-3}$, specific heat capacity of air = 1000 J kg$^{-1}$ °C$^{-1}$. Estimate the time required to cool the room from {{T1}} °C to {{T2}} °C. Assume that the density and specific heat capacity of air remain constant throughout.",
+    "text": "This air-conditioner is installed in a room of floor area of ${{A|sfz(3)}}$ m$^2$ and height of ${{h|sfz(2)}}$ m. Given: density of air = 1.2 kg m$^{-3}$, specific heat capacity of air = 1000 J kg$^{-1}$ °C$^{-1}$. Estimate the time required to cool the room from {{T1}} °C to {{T2}} °C. Assume that the density and specific heat capacity of air remain constant throughout.",
     "answer": "{{t|sf(3)}} s",
     "steps": [
      "Mass of air $= {{A}} \\times {{h}} \\times 1.2 = {{A*h*1.2|sf(4)}}$ kg; heat to remove $= mc\\Delta T = {{A*h*1.2|sf(4)}} \\times 1000 \\times {{T1 - T2}} = {{Q|sf(4)}}$ J.",

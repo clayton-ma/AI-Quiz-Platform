@@ -159,7 +159,7 @@
     "label": "a(i)",
     "marks": 1,
     "text": "What is the bob’s rotation rate (in revolutions per second)?",
-    "answer": "{{w/(2*pi)|sfz(2)}} rev s⁻¹",
+    "answer": "${{w/(2*pi)|sfz(2)}}$ rev s⁻¹",
     "steps": [
      "Rotation rate $= \\dfrac{\\omega}{2\\pi} = \\dfrac{ {{w}} }{2\\pi} = {{w/(2*pi)|sf(3)}}$ rev s$^{-1}$."
     ]
@@ -168,7 +168,7 @@
     "label": "a(ii)",
     "marks": 3,
     "text": "Indicate the centripetal force $F_C$ required for the motion of the bob. Find $F_C$.",
-    "answer": "{{Fc|sfz(3)}} N, horizontally towards the centre of the circle",
+    "answer": "${{Fc|sfz(3)}}$ N, horizontally towards the centre of the circle",
     "steps": [
      "F_C acts horizontally towards the centre of the circle (directly below O); it is the horizontal component of the tension.",
      "Radius $r = {{l}}\\cos {{th|sf(3)}}° = {{l*cosd(th)|sf(3)}}$ m.",
@@ -179,7 +179,7 @@
     "label": "a(iii)",
     "marks": 2,
     "text": "Explain whether the magnitude of the tension in the string is greater than, equal to or smaller than the centripetal force $F_C$ found in (a)(ii).",
-    "answer": "Greater: only the horizontal component of the tension provides F_C (T = {{Tn|sfz(3)}} N).",
+    "answer": "Greater: only the horizontal component of the tension provides F_C (T = ${{Tn|sfz(3)}}$ N).",
     "steps": [
      "$T\\cos\\theta = F_C$ and $T\\sin\\theta = mg$; only the horizontal component of tension provides the centripetal force.",
      "So $T > F_C$ ($T = mg/\\sin\\theta = {{Tn|sf(3)}}$ N)."

@@ -90,7 +90,7 @@
    {
     "label": "b(ii)",
     "marks": 2,
-    "text": "The display panel of a smart phone X is made up of numerous tiny square pixels. John is looking at the graphics on the display panel. The diameter of his eye's pupil is {{dp|sfz(2)}} mm. Estimate the resolving power θ (in radians) of his eye for graphics in {{col}} colour. Given: wavelength of {{col}} light = ${{lam|sci(3)}}$ m.",
+    "text": "The display panel of a smart phone X is made up of numerous tiny square pixels. John is looking at the graphics on the display panel. The diameter of his eye's pupil is ${{dp|sfz(2)}}$ mm. Estimate the resolving power θ (in radians) of his eye for graphics in {{col}} colour. Given: wavelength of {{col}} light = ${{lam|sci(3)}}$ m.",
     "answer": "${{th|sci(3)}}$ rad",
     "steps": [
      "Rayleigh criterion: $\\theta = \\dfrac{1.22\\lambda}{d} = \\dfrac{1.22 \\times {{lam|sci(3)}} }{ {{dp/1000|sci(2)}} } = {{th|sci(3)}}$ rad."
@@ -99,7 +99,7 @@
    {
     "label": "b(iii)",
     "marks": 2,
-    "text": "The pixels of smart phone X are so small that the human eye is unable to distinguish two adjacent pixels at a typical viewing distance L = {{Ld|sfz(2)}} m. Using the result of (b)(ii), estimate the maximum length of a side of a square pixel, r, on the display panel. You may assume that for small angle θ in radians, tan θ ≈ θ.",
+    "text": "The pixels of smart phone X are so small that the human eye is unable to distinguish two adjacent pixels at a typical viewing distance L = ${{Ld|sfz(2)}}$ m. Using the result of (b)(ii), estimate the maximum length of a side of a square pixel, r, on the display panel. You may assume that for small angle θ in radians, tan θ ≈ θ.",
     "answer": "${{rr|sci(3)}}$ m ({{rr*1e6|sf(3)}} µm)",
     "steps": [
      "$\\theta \\approx \\dfrac{r}{L} \\Rightarrow r = \\theta L = {{th|sci(3)}} \\times {{Ld}} = {{rr|sci(3)}}$ m $\\approx {{rr*1e6|sf(3)}}$ µm."

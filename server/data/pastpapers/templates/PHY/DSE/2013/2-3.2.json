@@ -61,7 +61,7 @@
     "value": "E*ef/100"
    },
    {
-    "text": "{{E*sind(th)|sfz(3)}} kJ",
+    "text": "${{E*sind(th)|sfz(3)}}$ kJ",
     "value": "E*sind(th)"
    },
    {

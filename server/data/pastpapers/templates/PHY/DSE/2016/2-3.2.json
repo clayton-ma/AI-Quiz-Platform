@@ -44,7 +44,7 @@
   "constraints": [
    "x < h/sqrt(3)"
   ],
-  "stem": "A vertical signage is to be illuminated by a point light source on the ground placed {{x}} m in front of the signage. The centre of the signage is {{h|sfz(2)}} m above the ground. What is the luminous flux of the source required for producing an illuminance of {{E}} lux at the centre of the signage? Assume that the source emits light uniformly in all directions and neglect any reflection from the ground.",
+  "stem": "A vertical signage is to be illuminated by a point light source on the ground placed {{x}} m in front of the signage. The centre of the signage is ${{h|sfz(2)}}$ m above the ground. What is the luminous flux of the source required for producing an illuminance of {{E}} lux at the centre of the signage? Assume that the source emits light uniformly in all directions and neglect any reflection from the ground.",
   "figure": {
    "width": 230,
    "equal": true,

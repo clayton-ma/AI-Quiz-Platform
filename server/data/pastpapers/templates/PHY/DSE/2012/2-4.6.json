@@ -32,19 +32,19 @@
   "stem": "A certain body tissue of {{x}} cm thick reduces the intensity of a particular X-ray beam to {{f}}% of its original value. What is the linear attenuation coefficient of this body tissue?",
   "choices": [
    {
-    "text": "{{log(2)/mu|sfz(2)}} m$^{-1}$",
+    "text": "${{log(2)/mu|sfz(2)}}$ m$^{-1}$",
     "value": "log(2)/mu"
    },
    {
-    "text": "{{log(2)/lin|sfz(2)}} m$^{-1}$",
+    "text": "${{log(2)/lin|sfz(2)}}$ m$^{-1}$",
     "value": "log(2)/lin"
    },
    {
-    "text": "{{lin|sfz(2)}} m$^{-1}$",
+    "text": "${{lin|sfz(2)}}$ m$^{-1}$",
     "value": "lin"
    },
    {
-    "text": "{{mu|sfz(3)}} m$^{-1}$",
+    "text": "${{mu|sfz(3)}}$ m$^{-1}$",
     "value": "mu"
    }
   ],

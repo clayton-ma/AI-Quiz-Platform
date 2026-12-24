@@ -104,7 +104,7 @@
     "label": "a(i)",
     "marks": 3,
     "text": "Name the force that provides the centripetal force for the car. If the maximum value of this force is {{f}} N, calculate the highest speed of the car such that it can keep in lane 1.",
-    "answer": "Friction between the tyres and the road; {{v|sfz(3)}} m s$^{-1}$",
+    "answer": "Friction between the tyres and the road; ${{v|sfz(3)}}$ m s$^{-1}$",
     "steps": [
      "The centripetal force is provided by the (static) friction between the tyres and the road.",
      "$f = \\dfrac{mv^2}{r}$: ${{f}} = \\dfrac{ {{m}}v^2}{ {{rr}} }$",

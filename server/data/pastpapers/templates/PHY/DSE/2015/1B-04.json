@@ -265,7 +265,7 @@
    {
     "label": "d",
     "marks": 3,
-    "text": "If the mass of the block is {{m|sfz(2)}} kg, find the magnitude of the frictional force.",
+    "text": "If the mass of the block is ${{m|sfz(2)}}$ kg, find the magnitude of the frictional force.",
     "answer": "{{f|sf(3)}} N",
     "steps": [
      "Moving up: $-mg\\sin\\theta - f = m(-{{a1|sf(3)}})$ …(1)",

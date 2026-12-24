@@ -62,7 +62,7 @@
    "lam > 4.0e-7 and lam < 7.0e-7",
    "2*s1 < 0.95"
   ],
-  "stem": "A laser beam is directed perpendicularly towards a double slit of separation a = {{a}} mm. The pattern of bright spots is projected on a screen {{Dd|sfz(2)}} m away from the slits; measured with a ruler with centimetre scale marks, adjacent bright spots are {{y|sfz(2)}} mm apart.",
+  "stem": "A laser beam is directed perpendicularly towards a double slit of separation a = {{a}} mm. The pattern of bright spots is projected on a screen ${{Dd|sfz(2)}}$ m away from the slits; measured with a ruler with centimetre scale marks, adjacent bright spots are ${{y|sfz(2)}}$ mm apart.",
   "parts": [
    {
     "label": "a(i)",

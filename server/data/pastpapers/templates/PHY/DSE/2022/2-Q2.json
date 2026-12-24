@@ -445,8 +445,8 @@
    {
     "label": "a(ii)",
     "marks": 2,
-    "text": "Given that the light intensity is {{I|sfz(2)}} W m$^{-2}$ and the area of the metal surface is {{A|sci(2)}} m$^2$, estimate the maximum number of electrons emitted per second.",
-    "answer": "{{N|sci(3)}}",
+    "text": "Given that the light intensity is ${{I|sfz(2)}}$ W m$^{-2}$ and the area of the metal surface is ${{A|sci(2)}}$ m$^2$, estimate the maximum number of electrons emitted per second.",
+    "answer": "${{N|sci(3)}}$",
     "steps": [
      "Energy per second $= IA = ({{I}})({{A|sci(2)}}) = {{I*A|sci(3)}}$ W.",
      "Assuming every photon emits one electron: $N = \\dfrac{ {{I*A|sci(3)}} }{4.97 \\times 10^{-19}} = {{N|sci(3)}}$ per second."
@@ -455,7 +455,7 @@
    {
     "label": "b",
     "marks": 2,
-    "text": "If monochromatic light of wavelength {{lb|sfz(2)}} × $10^{-7}$ m is used, find the corresponding stopping potential.",
+    "text": "If monochromatic light of wavelength ${{lb|sfz(2)}}$ × $10^{-7}$ m is used, find the corresponding stopping potential.",
     "answer": "{{Vs|sf(3)}} V",
     "steps": [
      "From the graph, at $\\lambda = {{lb|sfz(2)}} \\times 10^{-7}$ m, $KE_{max} \\approx {{KEb|sfz(2)}} \\times 10^{-19}$ J.",

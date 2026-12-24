@@ -75,7 +75,7 @@
   "constraints": [
    "eff >= 14 and eff <= 25"
   ],
-  "stem": "Mr. Chan plans to install a solar photovoltaic system on the roof of his house for generating electricity domestically.\n(a) Each solar panel in the system has an area of {{A|sfz(3)}} m$^2$. When it is normal to the Sun, the output voltage and current are {{V}} V and {{I}} A respectively on a clear day. Given: the maximum solar power per unit area reaching the Earth’s surface is 1000 W m$^{-2}$.\n(b) Mr. Chan can take part in the ‘Feed-in Tariff (FiT) Scheme’ by connecting his solar photovoltaic system to the power grid of the power company via an inverter and a meter. The renewable energy generated can then be sold to the power company.",
+  "stem": "Mr. Chan plans to install a solar photovoltaic system on the roof of his house for generating electricity domestically.\n(a) Each solar panel in the system has an area of ${{A|sfz(3)}}$ m$^2$. When it is normal to the Sun, the output voltage and current are {{V}} V and {{I}} A respectively on a clear day. Given: the maximum solar power per unit area reaching the Earth’s surface is 1000 W m$^{-2}$.\n(b) Mr. Chan can take part in the ‘Feed-in Tariff (FiT) Scheme’ by connecting his solar photovoltaic system to the power grid of the power company via an inverter and a meter. The renewable energy generated can then be sold to the power company.",
   "parts": [
    {
     "label": "a(i)",

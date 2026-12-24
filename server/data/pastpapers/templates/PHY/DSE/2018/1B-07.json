@@ -58,7 +58,7 @@
   "constraints": [
    "lam > 4.0e-7 and lam < 7.0e-7"
   ],
-  "stem": "Light from a laser pointer passes through a double slit placed {{D|sfz(3)}} m from a screen. Several bright dots of average separation about 2 mm can be seen on the screen.",
+  "stem": "Light from a laser pointer passes through a double slit placed ${{D|sfz(3)}}$ m from a screen. Several bright dots of average separation about 2 mm can be seen on the screen.",
   "parts": [
    {
     "label": "a(i)",

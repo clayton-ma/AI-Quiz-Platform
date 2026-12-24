@@ -195,7 +195,7 @@
     "label": "c",
     "marks": 3,
     "text": "When switch S is closed, calculate the current passing through resistor R$_2$.",
-    "answer": "{{I2|sfz(3)}} A",
+    "answer": "${{I2|sfz(3)}}$ A",
     "steps": [
      "Total current $I = \\dfrac{P}{V} = \\dfrac{ {{Ph}} }{220} = {{I0|sfz(3)}}$ A; current in R$_1$ $= \\dfrac{ {{Pw}} }{220} = {{I1|sfz(3)}}$ A.",
      "Current in R$_2$ $= {{I0|sfz(3)}} - {{I1|sfz(3)}} = {{I2|sfz(3)}}$ A."
@@ -205,9 +205,9 @@
     "label": "d",
     "marks": 2,
     "text": "What is the peak value of the sinusoidal current flowing through the heater when switch S is closed?",
-    "answer": "{{Ip|sfz(3)}} A",
+    "answer": "${{Ip|sfz(3)}}$ A",
     "steps": [
-     "The {{I0|sfz(3)}} A found from the power is the r.m.s. current: $I_0 = \\sqrt{2}\\,I_{rms} = \\sqrt{2}({{I0|sfz(3)}}) = {{Ip|sfz(3)}}$ A."
+     "The ${{I0|sfz(3)}}$ A found from the power is the r.m.s. current: $I_0 = \\sqrt{2}\\,I_{rms} = \\sqrt{2}({{I0|sfz(3)}}) = {{Ip|sfz(3)}}$ A."
     ]
    }
   ]

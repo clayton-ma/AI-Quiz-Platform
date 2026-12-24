@@ -31,7 +31,7 @@
    "x": 1,
    "y": 0.8
   },
-  "stem": "A particle is projected horizontally towards a vertical wall {{x|sfz(2)}} m away. It hits the wall at a position {{y}} m vertically below its point of projection. At what speed is it projected? Neglect air resistance. ($g = 9.81$ m s$^{-2}$)",
+  "stem": "A particle is projected horizontally towards a vertical wall ${{x|sfz(2)}}$ m away. It hits the wall at a position {{y}} m vertically below its point of projection. At what speed is it projected? Neglect air resistance. ($g = 9.81$ m s$^{-2}$)",
   "figure": {
    "width": 220,
    "equal": true,
@@ -144,19 +144,19 @@
   },
   "choices": [
    {
-    "text": "{{u*0.8|sfz(2)}} m s$^{-1}$",
+    "text": "${{u*0.8|sfz(2)}}$ m s$^{-1}$",
     "value": "u*0.8"
    },
    {
-    "text": "{{u|sfz(2)}} m s$^{-1}$",
+    "text": "${{u|sfz(2)}}$ m s$^{-1}$",
     "value": "u"
    },
    {
-    "text": "{{2*u|sfz(2)}} m s$^{-1}$",
+    "text": "${{2*u|sfz(2)}}$ m s$^{-1}$",
     "value": "2*u"
    },
    {
-    "text": "{{u*2.54|sfz(2)}} m s$^{-1}$",
+    "text": "${{u*2.54|sfz(2)}}$ m s$^{-1}$",
     "value": "u*2.54"
    }
   ],

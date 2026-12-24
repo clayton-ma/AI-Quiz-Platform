@@ -33,7 +33,7 @@
    "mw": 0.5,
    "Tb": 80
   },
-  "stem": "The following experimental items are provided for estimating the specific heat capacity of bronze $c_b$:\n• a bronze sphere of mass {{ms|sfz(2)}} kg hung with a thread at room temperature $T_0$\n• a polystyrene cup containing {{mw|sfz(2)}} kg of water at room temperature $T_0$\n• a water bath maintained at {{Tb}} °C\n• a thermometer, a stirrer and a towel\nGiven: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$.",
+  "stem": "The following experimental items are provided for estimating the specific heat capacity of bronze $c_b$:\n• a bronze sphere of mass ${{ms|sfz(2)}}$ kg hung with a thread at room temperature $T_0$\n• a polystyrene cup containing ${{mw|sfz(2)}}$ kg of water at room temperature $T_0$\n• a water bath maintained at {{Tb}} °C\n• a thermometer, a stirrer and a towel\nGiven: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$.",
   "parts": [
    {
     "label": "a",

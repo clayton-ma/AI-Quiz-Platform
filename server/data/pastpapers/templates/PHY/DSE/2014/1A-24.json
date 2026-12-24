@@ -41,7 +41,7 @@
   "constraints": [
    "lo < 0.8*I"
   ],
-  "stem": "A cell of constant e.m.f. and fixed internal resistance is connected in series with an ammeter, a {{R1}} Ω resistor and a {{R2}} Ω resistor. A switch S is connected across the {{R1}} Ω resistor. When S is closed, the ammeter reads {{I|sfz(2)}} A. When S is open, which of the following is a possible reading of the ammeter?",
+  "stem": "A cell of constant e.m.f. and fixed internal resistance is connected in series with an ammeter, a {{R1}} Ω resistor and a {{R2}} Ω resistor. A switch S is connected across the {{R1}} Ω resistor. When S is closed, the ammeter reads ${{I|sfz(2)}}$ A. When S is open, which of the following is a possible reading of the ammeter?",
   "figure": {
    "width": 220,
    "equal": true,
@@ -155,19 +155,19 @@
   },
   "choices": [
    {
-    "text": "{{0.8*lo|sfz(2)}} A",
+    "text": "${{0.8*lo|sfz(2)}}$ A",
     "value": "0.8*lo"
    },
    {
-    "text": "{{lo|sfz(2)}} A",
+    "text": "${{lo|sfz(2)}}$ A",
     "value": "lo"
    },
    {
-    "text": "{{lo + 0.4*(I-lo)|sfz(2)}} A",
+    "text": "${{lo + 0.4*(I-lo)|sfz(2)}}$ A",
     "value": "lo + 0.4*(I-lo)"
    },
    {
-    "text": "{{I*16/15|sfz(2)}} A",
+    "text": "${{I*16/15|sfz(2)}}$ A",
     "value": "I*16/15"
    }
   ],
@@ -176,7 +176,7 @@
   "steps": [
    "S closed: $I = \\dfrac{E}{ {{R2}} + r} = {{I}}$ A. S open: $I' = \\dfrac{E}{ {{R1+R2}} + r}$.",
    "$\\dfrac{I'}{I} = \\dfrac{ {{R2}} + r}{ {{R1+R2}} + r}$, which lies between $\\dfrac{ {{R2}} }{ {{R1+R2}} }$ (when $r = 0$) and 1.",
-   "So ${{lo|sf(3)}} \\text{ A} < I' < {{I}} \\text{ A}$: only {{lo + 0.4*(I-lo)|sfz(2)}} A is possible."
+   "So ${{lo|sf(3)}} \\text{ A} < I' < {{I}} \\text{ A}$: only ${{lo + 0.4*(I-lo)|sfz(2)}}$ A is possible."
   ]
  },
  "topics": [

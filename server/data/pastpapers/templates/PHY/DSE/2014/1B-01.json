@@ -465,7 +465,7 @@
    {
     "label": "c(i)",
     "marks": 2,
-    "text": "Given: mass of the metal block = {{m|sfz(2)}} kg; heater voltage = {{V}} V; heater current = {{I|sfz(2)}} A. By considering the maximum temperature rise of the metal block, calculate the specific heat capacity of the metal as found from the experiment.",
+    "text": "Given: mass of the metal block = ${{m|sfz(2)}}$ kg; heater voltage = {{V}} V; heater current = ${{I|sfz(2)}}$ A. By considering the maximum temperature rise of the metal block, calculate the specific heat capacity of the metal as found from the experiment.",
     "answer": "{{c|sf(3)}} J kg$^{-1}$ °C$^{-1}$",
     "steps": [
      "Maximum temperature $= 20 + {{dT}} = {{20+dT}}$ °C, so $\\Delta T = {{dT}}$ °C.",

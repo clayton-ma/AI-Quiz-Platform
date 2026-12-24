@@ -62,13 +62,13 @@
    "cA": 600,
    "cC": 200
   },
-  "stem": "(a)(i) Figure 2.1 shows a sealed tank of volume {{V|sci(1)}} m$^3$ containing a monatomic gas A at a pressure of 1.0 × $10^5$ Pa and at a temperature of {{Tk}} K. (Boltzmann constant k = 1.38 × $10^{-23}$ J K$^{-1}$)\n(a)(ii) Figure 2.2 shows another identical tank containing monatomic gas B under the same pressure and temperature. A molecule of gas B has $\\frac{1}{ {{n}} }$ the mass of a molecule of gas A.\n(b) Figure 2.3 shows two glass jars, the upper one containing air and the lower one containing gas C, separated by a glass plate. Both are at the same pressure and temperature. Gas C is red in colour.",
+  "stem": "(a)(i) Figure 2.1 shows a sealed tank of volume ${{V|sci(1)}}$ m$^3$ containing a monatomic gas A at a pressure of 1.0 × $10^5$ Pa and at a temperature of {{Tk}} K. (Boltzmann constant k = 1.38 × $10^{-23}$ J K$^{-1}$)\n(a)(ii) Figure 2.2 shows another identical tank containing monatomic gas B under the same pressure and temperature. A molecule of gas B has $\\frac{1}{ {{n}} }$ the mass of a molecule of gas A.\n(b) Figure 2.3 shows two glass jars, the upper one containing air and the lower one containing gas C, separated by a glass plate. Both are at the same pressure and temperature. Gas C is red in colour.",
   "parts": [
    {
     "label": "a(i)(I)",
     "marks": 2,
     "text": "Estimate the number of gas molecules in the tank, N.",
-    "answer": "{{N|sci(3)}}",
+    "answer": "${{N|sci(3)}}$",
     "steps": [
      "$pV = NkT$: $N = \\dfrac{pV}{kT} = \\dfrac{(1.0 \\times 10^5)({{V|sci(1)}})}{(1.38 \\times 10^{-23})({{Tk}})}$",
      "$N = {{N|sci(3)}}$"
@@ -78,7 +78,7 @@
     "label": "a(i)(II)",
     "marks": 2,
     "text": "Estimate the average kinetic energy of the gas molecules, $E_K$.",
-    "answer": "{{Ek|sci(3)}} J",
+    "answer": "${{Ek|sci(3)}}$ J",
     "steps": [
      "$E_K = \\tfrac{3}{2}kT = \\tfrac{3}{2}(1.38 \\times 10^{-23})({{Tk}})$",
      "$E_K = {{Ek|sci(3)}}$ J"

@@ -27,7 +27,7 @@
     "label": "a",
     "marks": 3,
     "text": "1 in 6420 atoms of hydrogen in nature is a deuterium. Estimate the maximum energy, in MeV, that could be produced from this fusion reaction with {{nm}} mole of hydrogen nuclides.",
-    "answer": "{{E|sci(3)}} MeV",
+    "answer": "${{E|sci(3)}}$ MeV",
     "steps": [
      "Mass defect per reaction: $\\Delta m = 2(2.014102) - (3.016029 + 1.008665) = 0.003510$ u",
      "Number of reactions $= \\dfrac{ {{nm}} \\times 6.02 \\times 10^{23} }{6420 \\times 2}$ (two deuterium nuclides per reaction)",

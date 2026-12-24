@@ -41,7 +41,7 @@
    {
     "label": "a",
     "marks": 2,
-    "text": "A laser light beam of wavelength {{lam}} nm is incident normally on a pair of slits separated by a = {{a}} mm. An interference pattern is observed on a screen at a distance D = {{D|sfz(2)}} m from the slits. What is the separation between adjacent first- and second-order bright fringes?",
+    "text": "A laser light beam of wavelength {{lam}} nm is incident normally on a pair of slits separated by a = {{a}} mm. An interference pattern is observed on a screen at a distance D = ${{D|sfz(2)}}$ m from the slits. What is the separation between adjacent first- and second-order bright fringes?",
     "answer": "{{dy*1000|sf(3)}} mm",
     "steps": [
      "$\\Delta y = \\dfrac{\\lambda D}{a} = \\dfrac{({{lam}} \\times 10^{-9})({{D}})}{ {{a}} \\times 10^{-3}} = {{dy|sci(3)}}$ m $= {{dy*1000|sf(3)}}$ mm."

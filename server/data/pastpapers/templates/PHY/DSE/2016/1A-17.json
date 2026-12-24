@@ -21,7 +21,7 @@
   "original": {
    "ti": 1
   },
-  "stem": "A parallel-sided glass sheet separates {{liq}} from air. A ray of light in {{liq}} is incident at an angle θ on the glass sheet and finally emerges into air along the glass–air interface. Find θ. Given: refractive index of {{liq}} is {{n|sfz(3)}}.",
+  "stem": "A parallel-sided glass sheet separates {{liq}} from air. A ray of light in {{liq}} is incident at an angle θ on the glass sheet and finally emerges into air along the glass–air interface. Find θ. Given: refractive index of {{liq}} is ${{n|sfz(3)}}$.",
   "choices": [
    {
     "text": "{{90 - th|sf(3)}}°",

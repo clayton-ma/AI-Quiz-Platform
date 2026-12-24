@@ -175,7 +175,7 @@
     "label": "b(ii)",
     "marks": 2,
     "text": "Hence, find the speed v that enables the quadcopter to hover.",
-    "answer": "{{v|sfz(3)}} m s⁻¹",
+    "answer": "${{v|sfz(3)}}$ m s⁻¹",
     "steps": [
      "Thrust = rate of change of momentum of air $= m_a v = {{ma|sf(4)}}v^2$.",
      "Hovering: ${{ma|sf(4)}}v^2 = ({{M}})(9.81)$, so $v = {{v|sf(3)}}$ m s$^{-1}$."
