@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     10000,
+     30000
+    ],
+    "step": 1000
+   },
+   "rr": {
+    "choice": [
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "n": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "I": {
+    "expr": "round(P*((1 + rr/1200)^(12*n) - 1))"
+   },
+   "S": {
+    "expr": "P*rr*n/100"
+   },
+   "Y": {
+    "expr": "round(P*((1 + rr/100)^n - 1))"
+   }
+  },
+  "original": {
+   "P": 15000,
+   "rr": 6,
+   "n": 10
+  },
+  "stem": "A sum of $\\$ {{P|sep}}$ is deposited at an interest rate of ${{rr}}\\%$ per annum for ${{n}}$ years, compounded monthly. Find the interest correct to the nearest dollar.",
+  "choices": [
+   "$\\$ {{S|sep}}$",
+   "$\\$ {{Y|sep}}$",
+   "$\\$ {{I|sep}}$",
+   "$\\$ {{I + P|sep}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Amount $={{P|sep}}\\left(1+\\dfrac{ {{rr}}\\%}{12}\\right)^{12\\times {{n}} }\\approx {{I + P|sep}}$",
+   "Interest $\\approx {{I + P|sep}}-{{P|sep}}=\\$ {{I|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a cuboid. If $\\angle FHG=x$, $\\angle BFG=y$ and $\\angle HBG=z$, then $\\tan z=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view3d": {
+    "turn": 45,
+    "tilt": 0.5
+   },
+   "points": {
+    "B": [
+     0,
+     0,
+     0
+    ],
+    "C": [
+     2.6,
+     0,
+     0
+    ],
+    "D": [
+     2.6,
+     2,
+     0
+    ],
+    "A": [
+     0,
+     2,
+     0
+    ],
+    "G": [
+     0,
+     0,
+     2.2
+    ],
+    "H": [
+     2.6,
+     0,
+     2.2
+    ],
+    "E": [
+     2.6,
+     2,
+     2.2
+    ],
+    "F": [
+     0,
+     2,
+     2.2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "solid",
+     "faces": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "F",
+       "G",
+       "H",
+       "E"
+      ],
+      [
+       "A",
+       "B",
+       "G",
+       "F"
+      ],
+      [
+       "B",
+       "C",
+       "H",
+       "G"
+      ],
+      [
+       "C",
+       "D",
+       "E",
+       "H"
+      ],
+      [
+       "D",
+       "A",
+       "F",
+       "E"
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "H",
+     "face": [
+      "F",
+      "G",
+      "H",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F",
+     "face": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "H",
+     "face": [
+      "B",
+      "C",
+      "H",
+      "G"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\tan x\\tan y$.",
+   "$\\dfrac{1}{\\tan x\\tan y}$.",
+   "$\\dfrac{\\tan x}{\\tan y}$.",
+   "$\\dfrac{\\tan y}{\\tan x}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $FG=a$, $GH=b$ and $BG=h$. The angles at $G$ in $\\triangle FGH$, $\\triangle BGF$ and $\\triangle BGH$ are right angles.",
+   "$\\tan x=\\dfrac ab$, $\\tan y=\\dfrac ha$, $\\tan z=\\dfrac bh$.",
+   "$\\tan x\\tan y=\\dfrac hb$, so $\\tan z=\\dfrac{1}{\\tan x\\tan y}$."
+  ]
+ }
+}

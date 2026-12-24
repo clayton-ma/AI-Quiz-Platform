@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     -6,
+     -2
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "e": {
+    "expr": "c + d - c*s"
+   },
+   "w": {
+    "expr": "d - e"
+   }
+  },
+  "original": {
+   "c": 2,
+   "s": -5,
+   "d": 5
+  },
+  "constraints": [
+   "w != s"
+  ],
+  "stem": "The solution of ${{c}}(1-x)+{{d}}\\ge {{e}}$ is",
+  "choices": [
+   "$x\\le {{s}}$.",
+   "$x\\ge {{s}}$.",
+   "$x\\le {{w}}$.",
+   "$x\\ge {{w}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{c}}-{{c}}x+{{d}}\\ge {{e}}$",
+   "$-{{c}}x\\ge {{e - c - d}}$",
+   "$x\\le {{s}}$ (the inequality sign reverses when dividing by a negative number)"
+  ]
+ }
+}

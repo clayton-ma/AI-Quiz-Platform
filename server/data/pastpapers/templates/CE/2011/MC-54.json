@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "There are three groups of students in a tutorial class. The following table shows the mean mark of each of the three groups of students in a Mathematics test. Which of the following must be true?\nI. In the test, the mean mark of all students in the tutorial class is $70$ marks.\nII. In the test, the mean mark of all students of Group $A$ and Group $B$ is lower than the mean mark of all students of Group $B$ and Group $C$.\nIII. In the test, the student who gets the highest mark is in Group $C$.",
+  "table": {
+   "header": [
+    "Group",
+    "Mean mark"
+   ],
+   "rows": [
+    [
+     "Group A",
+     "60 marks"
+    ],
+    [
+     "Group B",
+     "70 marks"
+    ],
+    [
+     "Group C",
+     "80 marks"
+    ]
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: the overall mean depends on the group sizes, so it need not be $70$.",
+   "II: the mean of Groups $A$ and $B$ lies between $60$ and $70$; the mean of Groups $B$ and $C$ lies between $70$ and $80$. So II must be true.",
+   "III: a student in Group $A$ or $B$ may get the highest mark. III need not be true."
+  ]
+ }
+}

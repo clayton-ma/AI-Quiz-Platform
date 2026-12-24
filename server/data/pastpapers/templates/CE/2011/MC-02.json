@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac{2+a}{a}=\\dfrac{2-x}{x}$, then $x=$",
+  "choices": [
+   "$\\dfrac{a}{1+a}$.",
+   "$\\dfrac{2a}{1+a}$.",
+   "$\\dfrac{a}{2+a}$.",
+   "$\\dfrac{2a}{2+a}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x(2+a)=a(2-x)$",
+   "$2x+ax=2a-ax\\Rightarrow 2x+2ax=2a$",
+   "$x=\\dfrac{2a}{2+2a}=\\dfrac{a}{1+a}$"
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "s": {
+    "expr": "p + q"
+   },
+   "dd": {
+    "expr": "p - q"
+   },
+   "ax": {
+    "expr": "(2*p^2 - q^2)/p"
+   },
+   "ay": {
+    "expr": "sqrt(4*p^2 - ((2*p^2 - q^2)/p)^2)"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 2
+  },
+  "constraints": [
+   "p - q >= 2"
+  ],
+  "stem": "In the figure, the area of $\\triangle ABC=$",
+  "figure": {
+   "width": 270,
+   "vary": false,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "B": [
+     "2*p",
+     0
+    ],
+    "A": [
+     "ax",
+     "ay"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "ax/2 - 0.6",
+      "ay/2 + 0.5"
+     ],
+     "text": "{{2*p}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(ax + 2*p)/2 + 0.9",
+      "ay/2 + 0.4"
+     ],
+     "text": "{{2*q}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p",
+      -0.6
+     ],
+     "text": "2k cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt{(k^2-{{dd^2}})({{s^2}}-k^2)}\\text{ cm}^2$.",
+   "$\\sqrt{(k^2-{{dd^2}})({{s^2}}+k^2)}\\text{ cm}^2$.",
+   "$\\sqrt{(k^2+{{dd^2}})({{s^2}}-k^2)}\\text{ cm}^2$.",
+   "$\\sqrt{(k^2+{{dd^2}})({{s^2}}+k^2)}\\text{ cm}^2$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "By Heron's formula, $s=\\dfrac{ {{2*p}}+{{2*q}}+2k}{2}={{s}}+k$.",
+   "Area $=\\sqrt{({{s}}+k)({{s}}+k-{{2*p}})({{s}}+k-{{2*q}})({{s}}+k-2k)}=\\sqrt{(k+{{s}})(k-{{dd}})(k+{{dd}})({{s}}-k)}$",
+   "$=\\sqrt{(k^2-{{dd^2}})({{s^2}}-k^2)}\\text{ cm}^2$"
+  ]
+ }
+}

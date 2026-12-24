@@ -1,0 +1,136 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     15,
+     25
+    ]
+   },
+   "ph": {
+    "int": [
+     60,
+     90
+    ],
+    "step": 2
+   },
+   "Ans": {
+    "expr": "ph - al"
+   },
+   "w": {
+    "expr": "(360 - 4*al - 2*Ans)/2"
+   },
+   "tA": {
+    "expr": "240"
+   }
+  },
+  "original": {
+   "al": 20,
+   "ph": 70
+  },
+  "constraints": [
+   "ph >= 2*al + 12",
+   "w >= 40"
+  ],
+  "stem": "In the figure, $ABCDE$ is a circle. $AC$ and $BD$ intersect at $F$. If $AE\\parallel BD$, $\\angle DAE={{al}}^\\circ$ and $\\angle CFD={{ph}}^\\circ$, then $\\angle CBD=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view": [
+    -1.25,
+    1.25,
+    -1.25,
+    1.25
+   ],
+   "points": {
+    "A": [
+     "cosd(tA)",
+     "sind(tA)"
+    ],
+    "B": [
+     "cosd(tA + 2*al)",
+     "sind(tA + 2*al)"
+    ],
+    "C": [
+     "cosd(tA + 2*al + w)",
+     "sind(tA + 2*al + w)"
+    ],
+    "D": [
+     "cosd(tA + 2*al + w + 2*Ans)",
+     "sind(tA + 2*al + w + 2*Ans)"
+    ],
+    "E": [
+     "cosd(tA + 4*al + w + 2*Ans)",
+     "sind(tA + 4*al + w + 2*Ans)"
+    ],
+    "F": [
+     "(((cosd(tA))*(sind(tA + 2*al + w)) - (sind(tA))*(cosd(tA + 2*al + w)))*((cosd(tA + 2*al)) - (cosd(tA + 2*al + w + 2*Ans))) - ((cosd(tA)) - (cosd(tA + 2*al + w)))*((cosd(tA + 2*al))*(sind(tA + 2*al + w + 2*Ans)) - (sind(tA + 2*al))*(cosd(tA + 2*al + w + 2*Ans))))/(((cosd(tA)) - (cosd(tA + 2*al + w)))*((sind(tA + 2*al)) - (sind(tA + 2*al + w + 2*Ans))) - ((sind(tA)) - (sind(tA + 2*al + w)))*((cosd(tA + 2*al)) - (cosd(tA + 2*al + w + 2*Ans))))",
+     "(((cosd(tA))*(sind(tA + 2*al + w)) - (sind(tA))*(cosd(tA + 2*al + w)))*((sind(tA + 2*al)) - (sind(tA + 2*al + w + 2*Ans))) - ((sind(tA)) - (sind(tA + 2*al + w)))*((cosd(tA + 2*al))*(sind(tA + 2*al + w + 2*Ans)) - (sind(tA + 2*al))*(cosd(tA + 2*al + w + 2*Ans))))/(((cosd(tA)) - (cosd(tA + 2*al + w)))*((sind(tA + 2*al)) - (sind(tA + 2*al + w + 2*Ans))) - ((sind(tA)) - (sind(tA + 2*al + w)))*((cosd(tA + 2*al)) - (cosd(tA + 2*al + w + 2*Ans))))"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "E",
+      "A",
+      "C",
+      "B",
+      "D",
+      "A"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "E",
+     "to": "D",
+     "label": "{{al}}°"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "C",
+     "to": "D",
+     "label": "{{ph}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "${{al}}^\\circ$.",
+   "${{ph/2}}^\\circ$.",
+   "${{Ans - 5}}^\\circ$.",
+   "${{Ans}}^\\circ$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AE\\parallel BD\\Rightarrow\\angle ADB=\\angle DAE={{al}}^\\circ$ (alt. ∠s)",
+   "In $\\triangle AFD$: $\\angle CFD$ is an exterior angle, so $\\angle DAF={{ph}}^\\circ-{{al}}^\\circ={{Ans}}^\\circ$.",
+   "$\\angle CBD=\\angle CAD={{Ans}}^\\circ$ (∠s in the same segment)"
+  ]
+ }
+}

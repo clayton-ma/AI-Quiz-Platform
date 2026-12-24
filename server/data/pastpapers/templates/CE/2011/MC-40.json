@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "a": {
+    "expr": "1 - 2*c"
+   },
+   "R": {
+    "expr": "3*a^2 - c"
+   }
+  },
+  "original": {
+   "c": 3
+  },
+  "stem": "Let $\\mathrm{f}(x)=2x^2+ax-{{c}}$, where $a$ is a constant. If $\\mathrm{f}(x)$ is divisible by $2x+1$, find the remainder when $\\mathrm{f}(x)$ is divided by $x-a$.",
+  "choices": [
+   {
+    "text": "${{-(2*a^2 + 2)}}$",
+    "value": "-(2*a^2 + 2)"
+   },
+   {
+    "text": "${{a^2 - c}}$",
+    "value": "a^2 - c"
+   },
+   {
+    "text": "${{2*a^2 - c - 1}}$",
+    "value": "2*a^2 - c - 1"
+   },
+   {
+    "text": "${{R}}$",
+    "value": "R"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\mathrm{f}\\left(-\\dfrac12\\right)=0$: $\\dfrac12-\\dfrac a2-{{c}}=0$, so $a={{a}}$.",
+   "Remainder $=\\mathrm{f}(a)=\\mathrm{f}({{a}})=2({{a}})^2+({{a}})({{a}})-{{c}}={{R}}$"
+  ]
+ }
+}

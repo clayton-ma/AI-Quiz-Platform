@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "expr": "(p^2 + q^2)/(2*q)"
+   }
+  },
+  "original": {
+   "p": -3,
+   "q": 1
+  },
+  "constraints": [
+   "mod(p^2 + q^2, 2*q) == 0"
+  ],
+  "stem": "A circle $C$ touches the $x$-axis and passes through the point $({{p}},{{q}})$. If the centre of $C$ lies on the $y$-axis, then the equation of $C$ is",
+  "choices": [
+   "$x^2+y^2-{{k|coef}}y=0$.",
+   "$x^2+y^2-{{2*k}}y=0$.",
+   "$x^2+y^2{{-p|sc}}x{{-q|sc}}y=0$.",
+   "$x^2+y^2{{-2*p|sc}}x{{-2*q|sc}}y+{{p^2 + q^2}}=0$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the centre be $(0,k)$. Since $C$ touches the $x$-axis, its radius is $k$.",
+   "$({{p}}-0)^2+({{q}}-k)^2=k^2\\Rightarrow {{p^2 + q^2}}-{{2*q|coef}}k=0\\Rightarrow k={{k}}$",
+   "$x^2+(y-{{k}})^2={{k}}^2$, i.e. $x^2+y^2-{{2*k}}y=0$."
+  ]
+ }
+}

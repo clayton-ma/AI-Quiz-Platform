@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "T": {
+    "expr": "a + (n - 1)*d"
+   }
+  },
+  "original": {
+   "a": 4,
+   "d": 3,
+   "n": 8
+  },
+  "stem": "The 1st pattern of a sequence of dot patterns consists of ${{a}}$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding ${{d}}$ dots to the $n$th pattern. Find the number of dots in the ${{n}}$th pattern.",
+  "choices": [
+   "${{T - d}}$",
+   "${{T}}$",
+   "${{T + d}}$",
+   "${{T + 2*d}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The numbers of dots form an arithmetic sequence with first term ${{a}}$ and common difference ${{d}}$.",
+   "${{n}}$th pattern: ${{a}}+({{n}}-1)({{d}})={{T}}$"
+  ]
+ }
+}

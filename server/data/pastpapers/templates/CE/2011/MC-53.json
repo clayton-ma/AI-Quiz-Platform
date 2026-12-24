@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The manager of a popular restaurant designs a questionnaire to collect the opinions from customers about the food provided by the restaurant. The manager has four relatives who are customers of the restaurant and only these four relatives are selected as a sample to fill in the questionnaire. Which of the following are disadvantages of this sampling method?\nI. The sample size is too small.\nII. The customers are not randomly selected.\nIII. Not all the customers are selected.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A sample of $4$ is too small to represent the customers (I), and choosing only relatives is not random and may be biased (II).",
+   "Selecting only some of the customers is the purpose of sampling, so III is not a disadvantage."
+  ]
+ }
+}

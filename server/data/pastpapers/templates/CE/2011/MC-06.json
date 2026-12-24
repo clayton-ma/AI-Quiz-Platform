@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "A": {
+    "expr": "5*p + 4*q"
+   },
+   "B": {
+    "expr": "2*p + 3*q"
+   }
+  },
+  "original": {
+   "p": 6,
+   "q": 4
+  },
+  "constraints": [
+   "p > q"
+  ],
+  "stem": "The price of $5$ pens and $4$ pencils is $\\$ {{A}}$ while the price of $2$ pens and $3$ pencils is $\\$ {{B}}$. Find the price of $3$ pens and $2$ pencils.",
+  "choices": [
+   "$\\$ {{2*p + 2*q}}$",
+   "$\\$ {{2*p + 3*q}}$",
+   "$\\$ {{3*p + 2*q}}$",
+   "$\\$ {{3*p + 3*q}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let a pen cost $\\$x$ and a pencil cost $\\$y$: $5x+4y={{A}}$ and $2x+3y={{B}}$.",
+   "Solving, $x={{p}}$ and $y={{q}}$.",
+   "$3x+2y=3({{p}})+2({{q}})={{3*p + 2*q}}$, i.e. $\\$ {{3*p + 2*q}}$."
+  ]
+ }
+}

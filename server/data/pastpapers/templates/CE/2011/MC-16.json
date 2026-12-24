@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     6,
+     18
+    ]
+   },
+   "th": {
+    "choice": [
+     60,
+     90,
+     120,
+     150,
+     240
+    ]
+   },
+   "k": {
+    "expr": "R^2*th/360"
+   },
+   "L": {
+    "expr": "2*pi*R*th/360"
+   }
+  },
+  "original": {
+   "R": 12,
+   "th": 120
+  },
+  "constraints": [
+   "mod(R^2*th, 360) == 0"
+  ],
+  "stem": "If the radius and the area of a sector are ${{R}}\\text{ cm}$ and ${{k}}\\pi\\text{ cm}^2$ respectively, find the perimeter of the sector correct to the nearest $0.1\\text{ cm}$.",
+  "choices": [
+   "${{L|dp(1)}}\\text{ cm}$",
+   "${{2*R + L/2|dp(1)}}\\text{ cm}$",
+   "${{2*R + L|dp(1)}}\\text{ cm}$",
+   "${{2*R + 2*pi*R|dp(1)}}\\text{ cm}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\pi({{R}})^2\\times\\dfrac{\\theta}{360^\\circ}={{k}}\\pi$, so $\\theta={{th}}^\\circ$.",
+   "Arc length $=2\\pi({{R}})\\times\\dfrac{ {{th}}^\\circ}{360^\\circ}\\approx {{L|dp(3)}}\\text{ cm}$",
+   "Perimeter $={{R}}+{{R}}+{{L|dp(3)}}\\approx {{2*R + L|dp(1)}}\\text{ cm}$"
+  ]
+ }
+}

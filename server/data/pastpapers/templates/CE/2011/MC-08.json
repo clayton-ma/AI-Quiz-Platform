@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "D": {
+    "expr": "p^2 - q^2 + b*(p - q)"
+   },
+   "F1": {
+    "expr": "(p - q)^2 + b*(p - q)"
+   },
+   "F2": {
+    "expr": "p^2 + b*p"
+   },
+   "F3": {
+    "expr": "p^2 + b*p + q^2 + b*q"
+   }
+  },
+  "original": {
+   "b": 2,
+   "p": 5,
+   "q": 3
+  },
+  "stem": "Let $\\mathrm{f}(x)=x^2+{{b|coef}}x+k$, where $k$ is a constant. Find $\\mathrm{f}({{p}})-\\mathrm{f}({{q}})$.",
+  "choices": [
+   "${{D}}$",
+   "$k+{{F1}}$",
+   "$k+{{F2}}$",
+   "$2k+{{F3}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\mathrm{f}({{p}})={{p^2}}+{{b*p}}+k={{F2}}+k$",
+   "$\\mathrm{f}({{q}})={{q^2}}+{{b*q}}+k={{q^2 + b*q}}+k$",
+   "$\\mathrm{f}({{p}})-\\mathrm{f}({{q}})={{D}}$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x$, $y$ and $z$ are the angles of a triangle with $x+y=90^\\circ$, which of the following are true?\nI. $\\tan x\\tan y=\\sin z$\nII. $\\cos y+\\cos z=\\sin x$\nIII. $\\sin^2x+\\sin^2y=\\sin^2z$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$z=180^\\circ-90^\\circ=90^\\circ$, so $\\sin z=1$ and $\\cos z=0$; also $y=90^\\circ-x$.",
+   "I: $\\tan x\\tan(90^\\circ-x)=\\tan x\\cdot\\dfrac{1}{\\tan x}=1=\\sin z$. True.",
+   "II: $\\cos y+0=\\cos(90^\\circ-x)=\\sin x$. True.",
+   "III: $\\sin^2x+\\cos^2x=1=\\sin^2z$. True."
+  ]
+ }
+}

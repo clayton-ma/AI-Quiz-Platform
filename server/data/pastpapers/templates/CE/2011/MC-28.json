@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the sum of the exterior angles of a regular $n$-sided polygon is $3$ times an interior angle of the polygon, then $n=$",
+  "choices": [
+   "$3$.",
+   "$4$.",
+   "$6$.",
+   "$12$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Sum of exterior angles $=360^\\circ$, so each interior angle $=\\dfrac{360^\\circ}{3}=120^\\circ$.",
+   "Each exterior angle $=180^\\circ-120^\\circ=60^\\circ$, so $n=\\dfrac{360^\\circ}{60^\\circ}=6$."
+  ]
+ }
+}

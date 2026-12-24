@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     10,
+     50
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "c": 35
+  },
+  "constraints": [
+   "b > a"
+  ],
+  "stem": "In the figure, the equations of $PQ$, $QR$ and $RS$ are $x-y=7$, $x+y=5$ and $y=3$ respectively. If $(x,y)$ is a point lying in the shaded region $PQRS$ (including the boundary), at which point does ${{a|coef}}x-{{b|coef}}y+{{c}}$ attain its greatest value?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -1.5,
+    7.5,
+    -8,
+    4.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "P": [
+     0,
+     -7
+    ],
+    "Q": [
+     6,
+     -1
+    ],
+    "R": [
+     2,
+     3
+    ],
+    "S": [
+     0,
+     3
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$P$",
+   "$Q$",
+   "$R$",
+   "$S$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The vertices are $P(0,-7)$, $Q(6,-1)$, $R(2,3)$ and $S(0,3)$.",
+   "Values: $P$: ${{7*b + c}}$; $Q$: ${{6*a + b + c}}$; $R$: ${{2*a - 3*b + c}}$; $S$: ${{-3*b + c}}$.",
+   "The greatest value is attained at $P$."
+  ]
+ }
+}

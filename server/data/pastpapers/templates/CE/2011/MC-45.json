@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     5,
+     30
+    ]
+   }
+  },
+  "original": {
+   "u": 18
+  },
+  "stem": "The product of the 1st term and the 2nd term of a geometric sequence is ${{u}}$ while the product of the 3rd term and the 4th term of the sequence is ${{16*u}}$. The product of the 4th term and the 5th term of the sequence is",
+  "choices": [
+   "${{32*u}}$.",
+   "${{48*u}}$.",
+   "${{64*u}}$.",
+   "${{16*u^2}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let the terms be $a, ar, ar^2,\\dots$. $a^2r={{u}}$ and $a^2r^5={{16*u}}$.",
+   "Dividing, $r^4=16$, so $r^2=4$.",
+   "$T(4)T(5)=a^2r^7=a^2r\\cdot r^6={{u}}\\times 64={{64*u}}$"
+  ]
+ }
+}

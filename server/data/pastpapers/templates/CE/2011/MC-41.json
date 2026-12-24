@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     6,
+     9
+    ]
+   },
+   "L": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "b2": {
+    "expr": "floor(L/4)"
+   },
+   "b1": {
+    "expr": "mod(floor(L/2), 2)"
+   },
+   "b0": {
+    "expr": "mod(L, 2)"
+   }
+  },
+  "original": {
+   "m": 7,
+   "L": 5
+  },
+  "constraints": [
+   "L != 2*L"
+  ],
+  "stem": "$1{{m == 11 ? 1 : 0}}{{m == 10 ? 1 : 0}}{{m == 9 ? 1 : 0}}{{m == 8 ? 1 : 0}}{{m == 7 ? 1 : 0}}{{m == 6 ? 1 : 0}}{{m == 5 ? 1 : 0}}{{m == 4 ? 1 : 0}}{{m == 3 ? 1 : 0}}{{b2}}{{b1}}{{b0}}_2=$",
+  "choices": [
+   "${{L}}+2^{ {{m}} }+2^{12}$.",
+   "${{L}}+2^{ {{m + 1}} }+2^{13}$.",
+   "${{2*L}}+2^{ {{m}} }+2^{12}$.",
+   "${{2*L}}+2^{ {{m + 1}} }+2^{13}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The number has $13$ digits, so its leading $1$ is in the $2^{12}$ place; the other $1$s are in the $2^{ {{m}} }$ place and in the last three digits.",
+   "The last three digits ${{b2}}{{b1}}{{b0}}_2={{L}}$, so the number $={{L}}+2^{ {{m}} }+2^{12}$."
+  ]
+ }
+}

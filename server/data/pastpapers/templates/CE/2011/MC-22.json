@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "AB": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "be": {
+    "int": [
+     30,
+     55
+    ]
+   },
+   "al": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "AD": {
+    "expr": "AB*sind(be)"
+   },
+   "X": {
+    "expr": "AD/cosd(al)"
+   }
+  },
+  "original": {
+   "AB": 12,
+   "be": 40,
+   "al": 20
+  },
+  "constraints": [
+   "abs((round(100*0.8358*X)) - (round(100*AD*cosd(al)))) > 1e-9",
+   "abs((round(100*0.8358*X)) - (round(100*X))) > 1e-9",
+   "abs((round(100*0.8358*X)) - (round(100*AB*cosd(be)/cosd(al)))) > 1e-9",
+   "abs((round(100*AD*cosd(al))) - (round(100*X))) > 1e-9",
+   "abs((round(100*AD*cosd(al))) - (round(100*AB*cosd(be)/cosd(al)))) > 1e-9",
+   "abs((round(100*X)) - (round(100*AB*cosd(be)/cosd(al)))) > 1e-9"
+  ],
+  "stem": "In the figure, $D$ is a point lying on $BC$ such that $AD$ is perpendicular to $BC$. If $AB={{AB}}\\text{ cm}$, $\\angle ABD={{be}}^\\circ$ and $\\angle DAC={{al}}^\\circ$, find $x$ correct to 2 decimal places.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "D": [
+     "AB*cosd(be)",
+     0
+    ],
+    "A": [
+     "AB*cosd(be)",
+     "AD"
+    ],
+    "C": [
+     "AB*cosd(be) + AD*tand(al)",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "{{be}}°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "C",
+     "label": "{{al}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "AB*cosd(be)/2 - 0.6",
+      "AD/2 + 0.6"
+     ],
+     "text": "{{AB}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "AB*cosd(be) + AD*tand(al)/2 + 1.1",
+      "AD/2 + 0.3"
+     ],
+     "text": "x cm"
+    }
+   ]
+  },
+  "choices": [
+   "${{0.8358*X|dp(2)}}$",
+   "${{AD*cosd(al)|dp(2)}}$",
+   "${{X|dp(2)}}$",
+   "${{AB*cosd(be)/cosd(al)|dp(2)}}$"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$AD={{AB}}\\sin {{be}}^\\circ\\approx {{AD|dp(4)}}\\text{ cm}$",
+   "$\\cos {{al}}^\\circ=\\dfrac{AD}{x}$, so $x=\\dfrac{ {{AD|dp(4)}} }{\\cos {{al}}^\\circ}\\approx {{X|dp(2)}}$."
+  ]
+ }
+}

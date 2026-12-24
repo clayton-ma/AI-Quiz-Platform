@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rd": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "bl": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "ye": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "expr": "rd + bl + ye"
+   },
+   "P": {
+    "expr": "((n - rd)/n)^2"
+   },
+   "W": {
+    "expr": "(n - rd)*(n - rd - 1)/(n*(n - 1))"
+   }
+  },
+  "original": {
+   "rd": 2,
+   "bl": 3,
+   "ye": 4
+  },
+  "constraints": [
+   "abs((1 - W) - (W)) > 1e-9",
+   "abs((1 - W) - (P)) > 1e-9",
+   "abs((1 - W) - (((n - rd)/n)^3)) > 1e-9",
+   "abs((W) - (P)) > 1e-9",
+   "abs((W) - (((n - rd)/n)^3)) > 1e-9",
+   "abs((P) - (((n - rd)/n)^3)) > 1e-9"
+  ],
+  "stem": "A box contains ${{rd}}$ red cards, ${{bl}}$ blue cards and ${{ye}}$ yellow cards. Mary repeats drawing one card at a time randomly from the box with replacement until a red card is drawn. Find the probability that Mary needs at least three draws.",
+  "choices": [
+   "${{1 - W|frac}}$",
+   "${{W|frac}}$",
+   "${{P|frac}}$",
+   "${{((n - rd)/n)^3|frac}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Mary needs at least three draws exactly when the first two cards drawn are not red.",
+   "Probability $=\\left(\\dfrac{ {{n - rd}} }{ {{n}} }\\right)^2={{P|frac}}$"
+  ]
+ }
+}

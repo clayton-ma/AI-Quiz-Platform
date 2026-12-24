@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     100,
+     300
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "c": 211
+  },
+  "stem": "If the straight line $x+{{a}}y-{{c}}=0$ is perpendicular to the straight line $kx-{{a}}y+{{c}}=0$, then $k=$",
+  "choices": [
+   "${{-a^2}}$.",
+   "$-1$.",
+   "$1$.",
+   "${{a^2}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Slope of the first line $=-\\dfrac{1}{ {{a}} }$; slope of the second line $=\\dfrac{k}{ {{a}} }$.",
+   "$\\left(-\\dfrac{1}{ {{a}} }\\right)\\left(\\dfrac{k}{ {{a}} }\\right)=-1$, so $k={{a^2}}$."
+  ]
+ }
+}

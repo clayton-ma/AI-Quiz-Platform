@@ -1,0 +1,259 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the positions of four real numbers $p$, $q$, $r$ and $s$ on the number line. Which of the following is the best estimate of $(p-q)(r+s)$?",
+  "figure": {
+   "width": 380,
+   "vary": false,
+   "view": [
+    -7,
+    7,
+    -1,
+    0.9
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -6.5,
+      0
+     ],
+     "to": [
+      6.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      0
+     ],
+     "to": [
+      -6.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -6,
+      -0.15
+     ],
+     "to": [
+      -6,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      -0.15
+     ],
+     "to": [
+      -5,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      -0.15
+     ],
+     "to": [
+      -4,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      -0.15
+     ],
+     "to": [
+      -3,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.15
+     ],
+     "to": [
+      -2,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.15
+     ],
+     "to": [
+      -1,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.15
+     ],
+     "to": [
+      0,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.15
+     ],
+     "to": [
+      1,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.15
+     ],
+     "to": [
+      2,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -0.15
+     ],
+     "to": [
+      3,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.15
+     ],
+     "to": [
+      4,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -0.15
+     ],
+     "to": [
+      5,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.15
+     ],
+     "to": [
+      6,
+      0.15
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -5,
+      -0.55
+     ],
+     "text": "-5"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.55
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.55
+     ],
+     "text": "5"
+    },
+    {
+     "type": "point",
+     "at": [
+      -3.8,
+      0
+     ],
+     "label": "p",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": [
+      -2,
+      0
+     ],
+     "label": "q",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      0
+     ],
+     "label": "r",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      0
+     ],
+     "label": "s",
+     "pos": "n"
+    }
+   ]
+  },
+  "choices": [
+   "$-36$",
+   "$-12$",
+   "$12$",
+   "$36$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "From the figure, $p\\approx -4$, $q\\approx -2$, $r\\approx 1$ and $s\\approx 4$.",
+   "$(p-q)(r+s)\\approx(-2)(5)=-10$, so the best estimate is $-12$."
+  ]
+ }
+}

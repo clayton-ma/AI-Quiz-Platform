@@ -1,0 +1,292 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the rhombus $ABCD$ is divided into sixteen identical rhombuses and six of them are shaded. The number of axes of reflectional symmetry of the figure is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     4,
+     2.32
+    ],
+    "B": [
+     4,
+     -2.32
+    ],
+    "C": [
+     8,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       3,
+       1.7399999999999998
+      ],
+      [
+       4,
+       2.32
+      ],
+      [
+       5,
+       1.7399999999999998
+      ],
+      [
+       4,
+       1.1599999999999997
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       3,
+       -1.7399999999999998
+      ],
+      [
+       4,
+       -1.1599999999999997
+      ],
+      [
+       5,
+       -1.7399999999999998
+      ],
+      [
+       4,
+       -2.32
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       1,
+       0.58
+      ],
+      [
+       2,
+       1.16
+      ],
+      [
+       3,
+       0.58
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       1,
+       -0.58
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       -0.58
+      ],
+      [
+       2,
+       -1.16
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       5,
+       0.5799999999999998
+      ],
+      [
+       6,
+       1.16
+      ],
+      [
+       7,
+       0.5800000000000001
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       5,
+       -0.5799999999999998
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       -0.5800000000000001
+      ],
+      [
+       6,
+       -1.16
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      -2.32
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      2.32
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0.58
+     ],
+     "to": [
+      5,
+      -1.7399999999999998
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.58
+     ],
+     "to": [
+      5,
+      1.7399999999999998
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      1.16
+     ],
+     "to": [
+      6,
+      -1.16
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -1.16
+     ],
+     "to": [
+      6,
+      1.16
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      1.7399999999999998
+     ],
+     "to": [
+      7,
+      -0.5800000000000001
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -1.7399999999999998
+     ],
+     "to": [
+      7,
+      0.5800000000000001
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      2.32
+     ],
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -2.32
+     ],
+     "to": [
+      8,
+      0
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$2$.",
+   "$3$.",
+   "$4$.",
+   "$6$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A rhombus has at most two axes of reflectional symmetry: its diagonals $AC$ and $BD$.",
+   "The shading is symmetric about both $AC$ and $BD$, so the figure has $2$ axes of reflectional symmetry."
+  ]
+ }
+}

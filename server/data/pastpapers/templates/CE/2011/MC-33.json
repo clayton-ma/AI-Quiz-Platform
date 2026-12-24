@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     8,
+     11
+    ]
+   },
+   "P": {
+    "expr": "(t == 8 ? 15 : (t == 9 ? 10 : (t == 10 ? 6 : (t == 11 ? 3 : 1))))/36"
+   },
+   "Q": {
+    "expr": "(t + 1 == 8 ? 15 : (t + 1 == 9 ? 10 : (t + 1 == 10 ? 6 : (t + 1 == 11 ? 3 : 1))))/36"
+   }
+  },
+  "original": {
+   "t": 10
+  },
+  "stem": "Two fair dice are thrown. Find the probability that the sum of the two numbers thrown is not less than ${{t}}$.",
+  "choices": [
+   "${{P|frac}}$",
+   "${{1 - P|frac}}$",
+   "${{Q|frac}}$",
+   "${{1 - Q|frac}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "There are $36$ equally likely outcomes.",
+   "The number of outcomes with sum $\\ge {{t}}$ is ${{36*P}}$.",
+   "Probability $=\\dfrac{ {{36*P}} }{36}={{P|frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "int": [
+     56,
+     60
+    ]
+   },
+   "x": {
+    "expr": "7*M - 352"
+   },
+   "md": {
+    "expr": "median([70, 55, 53, 56, 64, 54, x])"
+   }
+  },
+  "original": {
+   "M": 58
+  },
+  "stem": "The weights of seven boys are $70\\text{ kg}$, $55\\text{ kg}$, $53\\text{ kg}$, $56\\text{ kg}$, $64\\text{ kg}$, $54\\text{ kg}$ and $x\\text{ kg}$. If the mean weight of the boys is ${{M}}\\text{ kg}$, then the median of their weights is",
+  "choices": [
+   "${{md - 1}}\\text{ kg}$.",
+   "${{md}}\\text{ kg}$.",
+   "${{md + 1}}\\text{ kg}$.",
+   "${{md + 2}}\\text{ kg}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$70+55+53+56+64+54+x=7({{M}})$, so $x={{x}}$.",
+   "Arranging the weights in ascending order, the median is the $4$th weight: ${{md}}\\text{ kg}$."
+  ]
+ }
+}

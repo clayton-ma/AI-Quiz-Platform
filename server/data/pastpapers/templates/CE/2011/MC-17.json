@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "ty": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "Ln": {
+    "int": [
+     10,
+     25
+    ]
+   },
+   "a": {
+    "expr": "s*(ty == 1 ? 5 : (ty == 2 ? 3 : 8))"
+   },
+   "b": {
+    "expr": "s*(ty == 1 ? 12 : (ty == 2 ? 4 : 15))"
+   },
+   "c": {
+    "expr": "s*(ty == 1 ? 13 : (ty == 2 ? 5 : 17))"
+   },
+   "Lat": {
+    "expr": "(a + b + c)*Ln"
+   }
+  },
+  "original": {
+   "s": 1,
+   "ty": 1,
+   "Ln": 20
+  },
+  "constraints": [
+   "2*a*b < Lat",
+   "b <= 24"
+  ],
+  "stem": "The cross-section of a solid right triangular prism is a right-angled triangle with the two sides containing the right angle ${{a}}\\text{ cm}$ and ${{b}}\\text{ cm}$ long. The length of the prism is ${{Ln}}\\text{ cm}$. The total surface area of the prism is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view3d": {
+    "turn": 35,
+    "tilt": 0.45
+   },
+   "points": {
+    "P": [
+     0,
+     0,
+     0
+    ],
+    "Q": [
+     0,
+     0,
+     "a"
+    ],
+    "R": [
+     "b",
+     0,
+     0
+    ],
+    "P2": [
+     0,
+     "Ln",
+     0
+    ],
+    "Q2": [
+     0,
+     "Ln",
+     "a"
+    ],
+    "R2": [
+     "b",
+     "Ln",
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "solid",
+     "faces": [
+      [
+       "P",
+       "Q",
+       "R"
+      ],
+      [
+       "P2",
+       "Q2",
+       "R2"
+      ],
+      [
+       "P",
+       "R",
+       "R2",
+       "P2"
+      ],
+      [
+       "P",
+       "Q",
+       "Q2",
+       "P2"
+      ],
+      [
+       "Q",
+       "R",
+       "R2",
+       "Q2"
+      ]
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "${{2*a*b}}\\text{ cm}^2$.",
+   "${{Lat}}\\text{ cm}^2$.",
+   "${{Lat + a*b}}\\text{ cm}^2$.",
+   "${{Lat + 2*a*b}}\\text{ cm}^2$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Hypotenuse $=\\sqrt{ {{a}}^2+{{b}}^2}={{c}}\\text{ cm}$",
+   "Area of the two ends $=2\\times\\dfrac12({{a}})({{b}})={{a*b}}\\text{ cm}^2$",
+   "Lateral area $=({{a}}+{{b}}+{{c}})({{Ln}})={{Lat}}\\text{ cm}^2$",
+   "Total surface area $={{Lat + a*b}}\\text{ cm}^2$"
+  ]
+ }
+}

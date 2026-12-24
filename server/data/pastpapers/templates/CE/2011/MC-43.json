@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following systems of inequalities has its solution represented by the shaded region in the figure?",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view": [
+    -1.2,
+    7,
+    -1,
+    7
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       2.5,
+       3.5
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "through": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "through": [
+      [
+       0,
+       6
+      ],
+      [
+       6,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      6.4
+     ],
+     "text": "y − x = 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      1
+     ],
+     "text": "x + y = 6"
+    }
+   ]
+  },
+  "choices": [
+   "$\\begin{cases}y-x\\ge 1\\\\x+y\\ge 6\\\\x\\ge 0\\end{cases}$",
+   "$\\begin{cases}y-x\\ge 1\\\\x+y\\le 6\\\\x\\ge 0\\end{cases}$",
+   "$\\begin{cases}y-x\\le 1\\\\x+y\\ge 6\\\\y\\ge 0\\end{cases}$",
+   "$\\begin{cases}y-x\\le 1\\\\x+y\\le 6\\\\y\\ge 0\\end{cases}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The region lies on the right of the $y$-axis: $x\\ge 0$.",
+   "It lies above the line $y-x=1$ (test $(0,3)$: $3\\ge 1$): $y-x\\ge 1$.",
+   "It lies below the line $x+y=6$ (test $(0,3)$: $3\\le 6$): $x+y\\le 6$."
+  ]
+ }
+}

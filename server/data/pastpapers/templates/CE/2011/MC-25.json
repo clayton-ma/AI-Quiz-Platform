@@ -1,0 +1,268 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a plane figure and a point $O$. If the plane figure is rotated anticlockwise about the point $O$ through $270^\\circ$, which of the following is its image?",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "view": [
+    -3.5,
+    3.5,
+    -3.5,
+    3.5
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "T": [
+     0,
+     2
+    ],
+    "R": [
+     3,
+     0
+    ],
+    "M": [
+     1.4,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "T",
+      "R"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "M"
+    },
+    {
+     "type": "point",
+     "at": "O",
+     "label": "O"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 210,
+     "vary": false,
+     "view": [
+      -3.5,
+      3.5,
+      -3.5,
+      3.5
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ],
+      "T": [
+       2,
+       0
+      ],
+      "R": [
+       0,
+       -3
+      ],
+      "M": [
+       0,
+       -1.4
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        "O",
+        "T",
+        "R"
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "T",
+       "to": "M"
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 210,
+     "vary": false,
+     "view": [
+      -3.5,
+      3.5,
+      -3.5,
+      3.5
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ],
+      "T": [
+       -2,
+       0
+      ],
+      "R": [
+       0,
+       3
+      ],
+      "M": [
+       0,
+       1.4
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        "O",
+        "T",
+        "R"
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "T",
+       "to": "M"
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 210,
+     "vary": false,
+     "view": [
+      -3.5,
+      3.5,
+      -3.5,
+      3.5
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ],
+      "T": [
+       0,
+       2
+      ],
+      "R": [
+       -3,
+       0
+      ],
+      "M": [
+       -1.4,
+       0
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        "O",
+        "T",
+        "R"
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "T",
+       "to": "M"
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 210,
+     "vary": false,
+     "view": [
+      -3.5,
+      3.5,
+      -3.5,
+      3.5
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ],
+      "T": [
+       0,
+       -2
+      ],
+      "R": [
+       -3,
+       0
+      ],
+      "M": [
+       -1.4,
+       0
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        "O",
+        "T",
+        "R"
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "T",
+       "to": "M"
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Rotating anticlockwise through $270^\\circ$ is the same as rotating clockwise through $90^\\circ$.",
+   "The vertical side above $O$ turns to point right of $O$, and the horizontal side to the right of $O$ turns to point down from $O$."
+  ]
+ }
+}

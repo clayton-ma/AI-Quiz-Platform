@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "u": {
+    "expr": "2*c - 1"
+   },
+   "v": {
+    "expr": "c - 2"
+   }
+  },
+  "original": {
+   "c": 3
+  },
+  "constraints": [
+   "abs((u/v) - (v/u)) > 1e-9",
+   "abs((u/v) - (u/(u + 2))) > 1e-9",
+   "abs((u/v) - ((u + 2)/u)) > 1e-9",
+   "abs((v/u) - (u/(u + 2))) > 1e-9",
+   "abs((v/u) - ((u + 2)/u)) > 1e-9",
+   "abs((u/(u + 2)) - ((u + 2)/u)) > 1e-9"
+  ],
+  "stem": "Let $m$ and $n$ be non-zero numbers. If $\\dfrac{2m-n}{m-2n}={{c}}$, then $m:n=$",
+  "choices": [
+   "${{(v)/gcd(v, u)}}:{{(u)/gcd(v, u)}}$.",
+   "${{(u)/gcd(u, v)}}:{{(v)/gcd(u, v)}}$.",
+   "${{(u)/gcd(u, u + 2)}}:{{(u + 2)/gcd(u, u + 2)}}$.",
+   "${{(u + 2)/gcd(u + 2, u)}}:{{(u)/gcd(u + 2, u)}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$2m-n={{c}}(m-2n)={{c}}m-{{2*c}}n$",
+   "${{2*c - 1}}n={{c - 2|coef}}m$",
+   "$m:n={{(u)/gcd(u, v)}}:{{(v)/gcd(u, v)}}$"
+  ]
+ }
+}

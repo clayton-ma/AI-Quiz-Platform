@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "b": 7
+  },
+  "stem": "The figure shows the graph of $y={{b}}^{-x}$. The coordinates of $R$ are",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1.6,
+    2.6,
+    -0.6,
+    4.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "b^(-x)",
+     "domain": [
+      "-log(4)/log(b)",
+      2.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1
+     ],
+     "label": "R",
+     "pos": "ne"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      1
+     ],
+     "text": "y = {{b}}^(-x)"
+    }
+   ]
+  },
+  "choices": [
+   "$(1,0)$.",
+   "$(0,1)$.",
+   "$({{b}},0)$.",
+   "$(0,{{b}})$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$R$ is the $y$-intercept of the graph. Put $x=0$: $y={{b}}^0=1$.",
+   "$R=(0,1)$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x$ and $y$ are non-zero numbers with $x<y$, which of the following must be true?\nI. $-x>-y$\nII. $\\dfrac{1}{x^2}>\\dfrac{1}{y^2}$\nIII. $x^3<y^3$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Multiplying $x<y$ by $-1$ reverses the inequality: $-x>-y$. I is true.",
+   "Take $x=1$, $y=2$: $\\dfrac{1}{1}>\\dfrac14$ holds, but $x=-2$, $y=1$ gives $\\dfrac14<1$. II need not be true.",
+   "$t^3$ is increasing for all real $t$, so $x^3<y^3$. III is true."
+  ]
+ }
+}

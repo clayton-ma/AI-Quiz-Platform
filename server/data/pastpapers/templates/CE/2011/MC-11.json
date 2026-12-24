@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The length of a rectangle is decreased by $20\\%$ but its breadth is increased by $k\\%$. If the area of the rectangle remains unchanged, find the value of $k$.",
+  "choices": [
+   "$20$",
+   "$25$",
+   "$75$",
+   "$80$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$(1-20\\%)(1+k\\%)=1$",
+   "$1+k\\%=\\dfrac{1}{0.8}=1.25$, so $k=25$."
+  ]
+ }
+}

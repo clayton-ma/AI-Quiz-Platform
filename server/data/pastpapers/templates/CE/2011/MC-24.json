@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right prism $ABCDEF$ with a right-angled triangle as the cross-section ($\\angle BAF=\\angle CDE=90^\\circ$). The angle between $BE$ and the plane $ABCD$ is",
+  "figure": {
+   "width": 270,
+   "vary": false,
+   "view3d": {
+    "turn": 30,
+    "tilt": 0.5
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     2
+    ],
+    "B": [
+     0,
+     2.6,
+     2
+    ],
+    "C": [
+     5,
+     2.6,
+     2
+    ],
+    "D": [
+     5,
+     0,
+     2
+    ],
+    "F": [
+     0,
+     0,
+     0
+    ],
+    "E": [
+     5,
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "solid",
+     "faces": [
+      [
+       "A",
+       "B",
+       "F"
+      ],
+      [
+       "D",
+       "C",
+       "E"
+      ],
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "A",
+       "D",
+       "E",
+       "F"
+      ],
+      [
+       "B",
+       "C",
+       "E",
+       "F"
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "face": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\angle ABE$.",
+   "$\\angle CBE$.",
+   "$\\angle DBE$.",
+   "$\\angle EBF$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$ED\\perp DC$ (cross-section) and $ED\\perp DA$ (rectangle $ADEF$), so $ED$ is perpendicular to the plane $ABCD$.",
+   "The projection of $BE$ on the plane $ABCD$ is $BD$, so the required angle is $\\angle DBE$."
+  ]
+ }
+}

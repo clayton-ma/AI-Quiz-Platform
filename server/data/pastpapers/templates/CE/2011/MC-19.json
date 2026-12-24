@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ],
+    "step": 2
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$ is the mid-point of $AB$. $F$ and $G$ are points lying on $CD$ such that $DF=FG=GC$. $BG$ and $CE$ intersect at $H$. If the area of $\\triangle BCH$ is ${{3*k}}\\text{ cm}^2$, then the area of the quadrilateral $EFGH$ is",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     7.8,
+     3.3
+    ],
+    "D": [
+     1.8,
+     3.3
+    ],
+    "E": [
+     3,
+     0
+    ],
+    "F": [
+     3.8,
+     3.3
+    ],
+    "G": [
+     5.8,
+     3.3
+    ],
+    "H": [
+     5.88,
+     1.98
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   "${{5*k}}\\text{ cm}^2$.",
+   "${{6*k}}\\text{ cm}^2$.",
+   "${{7.5*k}}\\text{ cm}^2$.",
+   "${{8*k}}\\text{ cm}^2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$GC\\parallel EB$ with $GC=\\dfrac13AB$ and $EB=\\dfrac12AB$, so $\\triangle HCG\\sim\\triangle HEB$ and $CH:HE=GH:HB=2:3$.",
+   "Let the area of $ABCD$ be $S\\text{ cm}^2$. $\\triangle BCE=\\dfrac12\\times\\dfrac{AB}{2}\\times\\text{height}=\\dfrac14S$, so $\\triangle BCH=\\dfrac25\\times\\dfrac14S=\\dfrac{1}{10}S$ and $S={{30*k}}$.",
+   "$EFGB$ is a trapezium: area $=\\dfrac12\\left(\\dfrac13+\\dfrac12\\right)AB\\times\\text{height}=\\dfrac{5}{12}S={{12.5*k}}\\text{ cm}^2$",
+   "$\\triangle EHB=\\dfrac35\\triangle EGB=\\dfrac35\\times\\dfrac14S=\\dfrac{3}{20}S={{4.5*k}}\\text{ cm}^2$",
+   "Area of $EFGH={{12.5*k}}-{{4.5*k}}={{8*k}}\\text{ cm}^2$"
+  ]
+ }
+}

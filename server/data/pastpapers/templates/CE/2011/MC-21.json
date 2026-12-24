@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ty": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "a": {
+    "expr": "ty == 1 ? 8 : (ty == 2 ? 5 : (ty == 3 ? 7 : 20))"
+   },
+   "b": {
+    "expr": "ty == 1 ? 15 : (ty == 2 ? 12 : (ty == 3 ? 24 : 21))"
+   },
+   "c": {
+    "expr": "ty == 1 ? 17 : (ty == 2 ? 13 : (ty == 3 ? 25 : 29))"
+   }
+  },
+  "original": {
+   "ty": 1
+  },
+  "stem": "In the figure, $\\cos\\theta-\\sin\\theta=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     "a",
+     0
+    ],
+    "R": [
+     "a",
+     "b"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "Q",
+     "to": "R",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a/2",
+      "-0.09*b"
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + 0.12*b",
+      "b/2"
+     ],
+     "text": "{{b}}"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac35$.",
+   "$\\dfrac{-3}{5}$.",
+   "$\\dfrac{ {{b - a}} }{ {{c}} }$.",
+   "$\\dfrac{ {{a - b}} }{ {{c}} }$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Hypotenuse $=\\sqrt{ {{a}}^2+{{b}}^2}={{c}}$",
+   "$\\cos\\theta=\\dfrac{ {{a}} }{ {{c}} }$ and $\\sin\\theta=\\dfrac{ {{b}} }{ {{c}} }$",
+   "$\\cos\\theta-\\sin\\theta=\\dfrac{ {{a - b}} }{ {{c}} }$"
+  ]
+ }
+}

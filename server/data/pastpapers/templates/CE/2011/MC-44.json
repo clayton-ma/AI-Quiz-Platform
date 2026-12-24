@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     -2,
+     -4,
+     -6
+    ]
+   },
+   "T3": {
+    "int": [
+     30,
+     60
+    ]
+   },
+   "T12": {
+    "expr": "T3 + 9*d"
+   }
+  },
+  "original": {
+   "d": -4,
+   "T3": 42
+  },
+  "constraints": [
+   "T12 > 0"
+  ],
+  "stem": "If the 3rd term and the 12th term of an arithmetic sequence are ${{T3}}$ and ${{T12}}$ respectively, then the sum of the first $n$ terms of the sequence is",
+  "choices": [
+   "${{(T3 + 3*d) - (-d)/2}}n{{(-d)/2|sc}}n^2$.",
+   "${{(T3 + 2*d) - (-d)/2}}n{{(-d)/2|sc}}n^2$.",
+   "${{(T3 - 2*d) - (d)/2}}n{{(d)/2|sc}}n^2$.",
+   "${{(T3 - 3*d) - (d)/2}}n{{(d)/2|sc}}n^2$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$9d={{T12}}-{{T3}}={{9*d}}$, so $d={{d}}$; $a={{T3}}-2({{d}})={{T3 - 2*d}}$.",
+   "$S(n)=\\dfrac n2[2({{T3 - 2*d}})+(n-1)({{d}})]={{(T3 - 2*d) - (d)/2}}n{{(d)/2|sc}}n^2$"
+  ]
+ }
+}

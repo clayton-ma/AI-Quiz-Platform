@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following can be obtained from any box-and-whisker diagram?\nI. Mean\nII. Mode\nIII. Range\nIV. Upper quartile",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and IV only",
+   "III and IV only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A box-and-whisker diagram shows only the minimum, lower quartile, median, upper quartile and maximum.",
+   "So the range (maximum − minimum) and the upper quartile can be obtained, but not the mean or the mode."
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     3,
+     7
+    ]
+   }
+  },
+  "original": {
+   "h": 3,
+   "c": 5
+  },
+  "constraints": [
+   "c > h + 1",
+   "c^2 - h^2 != c^2"
+  ],
+  "stem": "Which of the following statements about the graph of $y={{c^2}}-(x-{{h}})^2$ is true?",
+  "choices": [
+   "The $x$-intercepts of the graph are ${{h - c}}$ and ${{h + c}}$.",
+   "The $y$-intercept of the graph is ${{c^2}}$.",
+   "The equation of the axis of symmetry of the graph is $x={{-h}}$.",
+   "The $y$-coordinate of the vertex of the graph is ${{c^2 - h^2}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y=0\\Rightarrow (x-{{h}})^2={{c^2}}\\Rightarrow x={{h}}\\pm {{c}}$, i.e. $x={{h - c}}$ or ${{h + c}}$. A is true.",
+   "$y$-intercept $={{c^2}}-{{h^2}}={{c^2 - h^2}}$; the axis of symmetry is $x={{h}}$; the vertex is $({{h}},{{c^2}})$. B, C and D are false."
+  ]
+ }
+}

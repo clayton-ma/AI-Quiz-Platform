@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "be": {
+    "int": [
+     115,
+     140
+    ]
+   },
+   "Ans": {
+    "expr": "be - al"
+   },
+   "BE": {
+    "expr": "6*sind(be - al)/sind(be)"
+   },
+   "ED": {
+    "expr": "3/cosd(al)"
+   }
+  },
+  "original": {
+   "al": 20,
+   "be": 130
+  },
+  "constraints": [
+   "Ans >= 90",
+   "Ans <= 115"
+  ],
+  "stem": "In the figure, $BED$ is a diagonal of the parallelogram $ABCD$. If $\\angle DCE={{al}}^\\circ$, $\\angle AED={{be}}^\\circ$ and $CE=DE$, then $\\angle BAE=$",
+  "figure": {
+   "width": 300,
+   "vary": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     6,
+     0
+    ],
+    "E": [
+     "BE*cosd(al)",
+     "BE*sind(al)"
+    ],
+    "D": [
+     "(BE + ED)*cosd(al)",
+     "(BE + ED)*sind(al)"
+    ],
+    "C": [
+     "(BE + ED)*cosd(al) - 6",
+     "(BE + ED)*sind(al)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "E",
+     "label": "{{al}}°"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "A",
+     "to": "D",
+     "label": "{{be}}°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "E",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "${{Ans - 10}}^\\circ$.",
+   "${{Ans - 5}}^\\circ$.",
+   "${{Ans}}^\\circ$.",
+   "${{Ans + 5}}^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$CE=DE\\Rightarrow\\angle CDE=\\angle DCE={{al}}^\\circ$ (base ∠s, isos. △)",
+   "$AB\\parallel DC\\Rightarrow\\angle ABE=\\angle CDE={{al}}^\\circ$ (alt. ∠s)",
+   "$\\angle AEB=180^\\circ-{{be}}^\\circ={{180 - be}}^\\circ$ (adj. ∠s on st. line)",
+   "$\\angle BAE=180^\\circ-{{al}}^\\circ-{{180 - be}}^\\circ={{Ans}}^\\circ$"
+  ]
+ }
+}

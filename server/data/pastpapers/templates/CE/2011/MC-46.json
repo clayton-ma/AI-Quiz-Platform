@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "t": {
+    "int": [
+     30,
+     70
+    ],
+    "step": 10
+   },
+   "Z": {
+    "expr": "t + 90"
+   }
+  },
+  "original": {
+   "A": 4,
+   "t": 60
+  },
+  "stem": "Let $a$ be a constant and $-90^\\circ<\\theta<90^\\circ$. If the figure shows the graph of $y=a\\cos(x^\\circ+\\theta)$, then",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -50,
+    400,
+    "-1.4*A",
+    "1.5*A"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-A*cosd(x - t)",
+     "domain": [
+      -15,
+      "t + 290"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "A"
+     ],
+     "to": [
+      "t + 180",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      "A"
+     ],
+     "text": "{{A}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "Z + 20",
+      "-0.3*A"
+     ],
+     "text": "{{Z}}"
+    }
+   ]
+  },
+  "choices": [
+   "$a={{A}}$ and $\\theta={{t}}^\\circ$.",
+   "$a={{A}}$ and $\\theta=-{{t}}^\\circ$.",
+   "$a={{-A}}$ and $\\theta={{t}}^\\circ$.",
+   "$a={{-A}}$ and $\\theta=-{{t}}^\\circ$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The maximum value is ${{A}}$, so $|a|={{A}}$. At $x=0$, $y<0$ while $\\cos\\theta>0$, so $a={{-A}}$.",
+   "$y={{-A}}\\cos(x^\\circ+\\theta)$ rises through $0$ when $x^\\circ+\\theta=90^\\circ$; this happens at $x={{Z}}$, so $\\theta=90^\\circ-{{Z}}^\\circ=-{{t}}^\\circ$."
+  ]
+ }
+}

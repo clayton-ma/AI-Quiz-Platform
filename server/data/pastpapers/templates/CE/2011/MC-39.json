@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is the least?",
+  "choices": [
+   "$1234^{1811}$",
+   "$2345^{1711}$",
+   "$3456^{1511}$",
+   "$7890^{1411}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Compare the common logarithms: $1811\\log 1234\\approx 5598.4$, $1711\\log 2345\\approx 5766.3$, $1511\\log 3456\\approx 5346.8$, $1411\\log 7890\\approx 5498.8$.",
+   "The least is $3456^{1511}$."
+  ]
+ }
+}

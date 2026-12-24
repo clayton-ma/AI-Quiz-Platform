@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $D$ is a point lying on $AB$ such that $AD=BD=CD$. Find $x+y$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "B": [
+     5,
+     4.2
+    ],
+    "D": [
+     2.5,
+     2.1
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "B"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "D",
+     "label": "y"
+    }
+   ]
+  },
+  "choices": [
+   "$75^\\circ$",
+   "$90^\\circ$",
+   "$95^\\circ$",
+   "$105^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$AD=CD\\Rightarrow\\angle ACD=\\angle CAD=x$ (base ∠s, isos. △)",
+   "$BD=CD\\Rightarrow\\angle CBD=\\angle BCD=y$",
+   "Angle sum of $\\triangle ABC$: $x+(x+y)+y=180^\\circ$, so $x+y=90^\\circ$."
+  ]
+ }
+}

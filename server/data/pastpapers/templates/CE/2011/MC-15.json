@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "m": 1
+  },
+  "stem": "In the figure, $A$ is due south of a point $P$, and $B$ is due east of $P$ with $PB={{10*m}}\\text{ km}$ and $AB={{20*m}}\\text{ km}$. The bearing of $B$ from $A$ is",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "view": [
+    -0.6,
+    2.6,
+    -0.3,
+    2.3
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "P": [
+     0,
+     1.732
+    ],
+    "B": [
+     1,
+     1.732
+    ]
+   },
+   "labels": [
+    "A",
+    "P",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "P",
+      "B"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "B",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      1,
+      2.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2.38
+     ],
+     "text": "North"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      1.9,
+      1.732
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      1.732
+     ],
+     "text": "East"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.9
+     ],
+     "text": "{{10*m}} km"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.85,
+      0.8
+     ],
+     "text": "{{20*m}} km"
+    }
+   ]
+  },
+  "choices": [
+   "$030^\\circ$.",
+   "$060^\\circ$.",
+   "$210^\\circ$.",
+   "$240^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\sin\\angle PAB=\\dfrac{PB}{AB}=\\dfrac{ {{10*m}} }{ {{20*m}} }=\\dfrac12$, so $\\angle PAB=30^\\circ$.",
+   "$AP$ points due north, so the bearing of $B$ from $A$ is $030^\\circ$."
+  ]
+ }
+}

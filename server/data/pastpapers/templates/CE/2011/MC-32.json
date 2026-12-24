@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     -2,
+     -3
+    ]
+   },
+   "b": {
+    "choice": [
+     -2,
+     -3
+    ]
+   }
+  },
+  "original": {
+   "a": -2,
+   "b": -3
+  },
+  "stem": "The figure shows the graph of $ax+y=1$ and the graph of $x+by=1$. Which of the following is true?",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1.8,
+    3.2,
+    -1.6,
+    2.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "1 - a*x",
+     "domain": [
+      "-2.4/(-a)",
+      "1.4/(-a)"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "(1 - x)/b",
+     "domain": [
+      -1.6,
+      2.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.4/(-a) + 0.5",
+      2.45
+     ],
+     "text": "ax + y = 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      "(1 - 2.9)/b + 0.3"
+     ],
+     "text": "x + by = 1"
+    }
+   ]
+  },
+  "choices": [
+   "$a>0$",
+   "$b>0$",
+   "$ab<1$",
+   "$ab>1$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$y=1-ax$ has slope $-a$; the line rises steeply (slope greater than $1$), so $-a>1$, i.e. $a<-1$.",
+   "$y=\\dfrac{1-x}{b}$ has slope $-\\dfrac1b$; the line rises gently (slope between $0$ and $1$), so $b<-1$.",
+   "Hence $ab>1$."
+  ]
+ }
+}
