@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)$ be a polynomial. If $f(x)$ is divisible by $x-1$, which of the following must be a factor of $f(2x+1)$?",
+  "choices": [
+   "$x$",
+   "$x-3$",
+   "$2x-1$",
+   "$2x+1$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "By the factor theorem, $f(1)=0$.",
+   "Let $g(x)=f(2x+1)$. Then $g(0)=f(1)=0$, so $x$ is a factor of $f(2x+1)$."
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$ is a point lying on $AB$. If $EC$ and $BD$ intersect at $F$, then the ratio of the area of $\\triangle DEF$ to the area of $\\triangle CBF$ is",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "D": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "B": [
+     7.5,
+     3.5
+    ],
+    "A": [
+     2.5,
+     3.5
+    ],
+    "E": [
+     4,
+     3.5
+    ],
+    "F": [
+     4.4118,
+     2.0588
+    ]
+   },
+   "labels": [
+    "A",
+    "E",
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$1:1$.",
+   "$1:2$.",
+   "$2:1$.",
+   "$2:3$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle DEC$ and $\\triangle DBC$ have the same base $DC$ and equal heights ($AB\\parallel DC$), so they have equal areas.",
+   "Subtract the common $\\triangle DFC$: area of $\\triangle DEF=$ area of $\\triangle CBF$, i.e. $1:1$."
+  ]
+ }
+}

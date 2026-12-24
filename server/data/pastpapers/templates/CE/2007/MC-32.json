@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the straight line $ax+by+1=0$. Which of the following is true?",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -4,
+    1.4,
+    -3,
+    1.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-0.6*x - 1.5",
+     "domain": [
+      -3.8,
+      0.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      -1.4
+     ],
+     "text": "ax + by + 1 = 0"
+    }
+   ]
+  },
+  "choices": [
+   "$a>0$ and $b>0$",
+   "$a>0$ and $b<0$",
+   "$a<0$ and $b>0$",
+   "$a<0$ and $b<0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x$-intercept $=-\\dfrac1a<0\\Rightarrow a>0$",
+   "$y$-intercept $=-\\dfrac1b<0\\Rightarrow b>0$"
+  ]
+ }
+}

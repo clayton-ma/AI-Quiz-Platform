@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is the greatest?",
+  "choices": [
+   "$500^{3000}$",
+   "$2000^{2500}$",
+   "$2500^{2000}$",
+   "$3000^{500}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Compare the logarithms: $3000\\log500\\approx8097$, $2500\\log2000\\approx8253$, $2000\\log2500\\approx6796$, $500\\log3000\\approx1739$.",
+   "The greatest is $2000^{2500}$."
+  ]
+ }
+}

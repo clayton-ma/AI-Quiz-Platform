@@ -1,0 +1,265 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     6,
+     12
+    ]
+   }
+  },
+  "original": {
+   "k": 9
+  },
+  "stem": "In the figure, the 1st pattern consists of $4$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $4$ dots to the $n$th pattern. Find the number of dots in the {{k}}th pattern.",
+  "figure": {
+   "width": 400,
+   "vary": false,
+   "view": [
+    -0.8,
+    16,
+    -2.2,
+    2.2
+   ],
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      -0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      -0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      -1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      -0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      10,
+      -1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      10,
+      1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      11,
+      -1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      11,
+      1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      0.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      0
+     ],
+     "to": [
+      8.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12.6,
+      0
+     ],
+     "to": [
+      14.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      15.2,
+      0
+     ],
+     "text": "…"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{4*k}}$",
+    "value": "4*k"
+   },
+   {
+    "text": "${{4*k + 4}}$",
+    "value": "4*k + 4"
+   },
+   {
+    "text": "${{k^2}}$",
+    "value": "k^2"
+   },
+   {
+    "text": "${{(k + 1)^2}}$",
+    "value": "(k + 1)^2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "The numbers of dots are $4,8,12,\\dots$, so the $n$th pattern has $4n$ dots.",
+   "The {{k}}th pattern has $4\\times{{k}}={{4*k}}$ dots."
+  ]
+ }
+}

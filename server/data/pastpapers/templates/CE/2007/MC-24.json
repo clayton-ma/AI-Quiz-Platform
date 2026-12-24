@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDE$ is a right pyramid with the square base $BCDE$. $F$ is a point lying on $AC$ such that $BF$ and $DF$ are perpendicular to $AC$. The angle between the plane $ABC$ and the plane $ACD$ is",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "B": [
+     -2,
+     -2,
+     0
+    ],
+    "C": [
+     2,
+     -2,
+     0
+    ],
+    "D": [
+     2,
+     2,
+     0
+    ],
+    "E": [
+     -2,
+     2,
+     0
+    ],
+    "A": [
+     0,
+     0,
+     3
+    ],
+    "F": [
+     1.0588,
+     -1.0588,
+     1.4118
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "D",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$\\angle ACB$.",
+   "$\\angle BAD$.",
+   "$\\angle BCD$.",
+   "$\\angle BFD$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AC$ is the line of intersection of the planes $ABC$ and $ACD$.",
+   "$BF\\perp AC$ (in plane $ABC$) and $DF\\perp AC$ (in plane $ACD$), so the angle between the planes is $\\angle BFD$."
+  ]
+ }
+}

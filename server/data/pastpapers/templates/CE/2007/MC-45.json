@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The sum of all the positive terms in the geometric sequence $4,-2,1,\\dots$ is",
+  "choices": [
+   "$8$.",
+   "$\\dfrac83$.",
+   "$\\dfrac{16}{3}$.",
+   "$\\dfrac{16}{5}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The positive terms are $4,1,\\dfrac14,\\dots$: a geometric sequence with common ratio $\\dfrac14$.",
+   "Sum $=\\dfrac{4}{1-\\frac14}=\\dfrac{16}{3}$"
+  ]
+ }
+}

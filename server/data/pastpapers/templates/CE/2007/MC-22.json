@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve the equation $\\sin\\theta=\\sqrt3\\cos\\theta$, where $0^\\circ\\le\\theta\\le90^\\circ$.",
+  "choices": [
+   "$\\theta=0^\\circ$",
+   "$\\theta=30^\\circ$",
+   "$\\theta=45^\\circ$",
+   "$\\theta=60^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\tan\\theta=\\sqrt3$",
+   "$\\theta=60^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x$ and $y$ are acute angles such that $x+y=90^\\circ$, which of the following must be true?\nI. $\\sin x=\\cos y$\nII. $\\sin(90^\\circ-x)=\\cos(90^\\circ-y)$\nIII. $\\tan x\\tan y=1$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$y=90^\\circ-x$.",
+   "I: $\\cos y=\\cos(90^\\circ-x)=\\sin x$ ✓",
+   "II: $\\sin(90^\\circ-x)=\\cos x$ and $\\cos(90^\\circ-y)=\\sin y=\\sin(90^\\circ-x)=\\cos x$ ✓",
+   "III: $\\tan x\\tan(90^\\circ-x)=\\tan x\\cdot\\dfrac{1}{\\tan x}=1$ ✓"
+  ]
+ }
+}

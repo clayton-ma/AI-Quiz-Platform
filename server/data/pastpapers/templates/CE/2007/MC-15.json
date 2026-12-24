@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     100,
+     125
+    ]
+   }
+  },
+  "original": {
+   "t": 110
+  },
+  "stem": "$A$ and $B$ are two points on a map. If the bearing of $A$ from $B$ is ${{t}}^\\circ$, then the bearing of $B$ from $A$ is",
+  "choices": [
+   "$0{{180 - t}}^\\circ$.",
+   "${{360 - t}}^\\circ$.",
+   "${{t + 180}}^\\circ$.",
+   "${{t + 230}}^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The two bearings differ by $180^\\circ$.",
+   "Bearing of $B$ from $A$ $={{t}}^\\circ+180^\\circ={{t + 180}}^\\circ$"
+  ]
+ }
+}

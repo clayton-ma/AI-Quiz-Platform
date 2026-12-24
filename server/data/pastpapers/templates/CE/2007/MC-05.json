@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "h": 1,
+   "k": 4
+  },
+  "constraints": [
+   "k != h^2"
+  ],
+  "stem": "Which of the following statements about the graph of $y=(x+{{h}})^2-{{k}}$ is true?",
+  "choices": [
+   "The coordinates of the vertex of the graph are $(-{{h}},{{k}})$.",
+   "The equation of the axis of symmetry of the graph is $x={{h}}$.",
+   "The $x$-intercepts of the graph are $-{{h}}$ and ${{k}}$.",
+   "The $y$-intercept of the graph is ${{h^2 - k}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The vertex is $(-{{h}},-{{k}})$ and the axis of symmetry is $x=-{{h}}$.",
+   "$x$-intercepts: $(x+{{h}})^2={{k}}\\Rightarrow x=-{{h}}\\pm\\sqrt{ {{k}} }$.",
+   "$y$-intercept: put $x=0$: $y={{h}}^2-{{k}}={{h^2 - k}}$ ✓"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$ and $b$ be non-zero numbers. If $7a+5b=3a+8b$, then $a:b=$",
+  "choices": [
+   "$3:4$.",
+   "$4:3$.",
+   "$10:13$.",
+   "$13:10$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$4a=3b$",
+   "$\\dfrac ab=\\dfrac34\\Rightarrow a:b=3:4$"
+  ]
+ }
+}

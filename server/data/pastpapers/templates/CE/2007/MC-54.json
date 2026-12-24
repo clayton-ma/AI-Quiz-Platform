@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "One letter is chosen randomly from each of the two words 'CUBE' and 'CONE'. Find the probability that the two letters chosen are different.",
+  "choices": [
+   "$\\dfrac14$",
+   "$\\dfrac34$",
+   "$\\dfrac18$",
+   "$\\dfrac78$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "There are $4\\times4=16$ equally likely pairs.",
+   "The letters are the same only for C–C and E–E: $2$ pairs.",
+   "P(different) $=1-\\dfrac{2}{16}=\\dfrac78$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a>0$, then $\\dfrac{3\\sqrt a}{2}-\\dfrac{a}{\\sqrt{4a}}=$",
+  "choices": [
+   "$1$.",
+   "$\\dfrac{\\sqrt a}{2}$.",
+   "$\\sqrt a$.",
+   "$2\\sqrt a$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{a}{\\sqrt{4a}}=\\dfrac{a}{2\\sqrt a}=\\dfrac{\\sqrt a}{2}$",
+   "$\\dfrac{3\\sqrt a}{2}-\\dfrac{\\sqrt a}{2}=\\sqrt a$"
+  ]
+ }
+}

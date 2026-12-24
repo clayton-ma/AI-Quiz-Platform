@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$ be a constant. If the circle $x^2+y^2+ax-6y-3=0$ passes through the point $(-2,3)$, then the area of the circle is",
+  "choices": [
+   "$8\\pi$.",
+   "$10\\pi$.",
+   "$16\\pi$.",
+   "$55\\pi$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$4+9-2a-18-3=0\\Rightarrow a=-4$",
+   "Centre $(2,3)$, radius$^2=2^2+3^2+3=16$.",
+   "Area $=16\\pi$"
+  ]
+ }
+}

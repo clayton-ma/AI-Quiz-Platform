@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$ correct to the nearest integer.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     16,
+     0
+    ],
+    "B": [
+     2.778,
+     -7.633
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "B"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "L",
+     "to": "B",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "R",
+     "to": "L",
+     "label": "80°"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      0.9
+     ],
+     "text": "16 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.6,
+      -4.6
+     ],
+     "text": "x cm"
+    }
+   ]
+  },
+  "choices": [
+   "$14$",
+   "$15$",
+   "$16$",
+   "$17$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The third angle (opposite $x\\text{ cm}$) is $180^\\circ-30^\\circ-80^\\circ=70^\\circ$.",
+   "Sine formula: $\\dfrac{x}{\\sin70^\\circ}=\\dfrac{16}{\\sin80^\\circ}$",
+   "$x=\\dfrac{16\\sin70^\\circ}{\\sin80^\\circ}\\approx15.27\\approx15$"
+  ]
+ }
+}

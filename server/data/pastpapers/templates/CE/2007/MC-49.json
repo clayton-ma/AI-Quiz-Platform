@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $A$, $B$ and $C$ are points lying on the circle. $AB$ is a diameter of the circle. $DB$ is the tangent to the circle at $B$. If $ACD$ is a straight line with $AC=4$ and $CD=2$, then $AB=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     2.4495
+    ],
+    "B": [
+     0,
+     -2.4495
+    ],
+    "D": [
+     -3.4641,
+     -2.4495
+    ],
+    "C": [
+     -2.3094,
+     -0.8165
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "D",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2.4495
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "$2\\sqrt6$.",
+   "$4\\sqrt3$.",
+   "$4\\sqrt6$.",
+   "$8\\sqrt3$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Tangent–secant: $DB^2=DC\\cdot DA=2\\times6=12$.",
+   "$\\angle ABD=90^\\circ$ (tangent $\\perp$ radius), so $AB^2=AD^2-DB^2=36-12=24$.",
+   "$AB=\\sqrt{24}=2\\sqrt6$"
+  ]
+ }
+}

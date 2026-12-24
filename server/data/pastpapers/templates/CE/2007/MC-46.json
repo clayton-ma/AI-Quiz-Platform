@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $k$ be a constant and $-90^\\circ<\\theta<90^\\circ$. If the figure shows the graph of $y=k\\sin(x^\\circ+\\theta)$, then",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -50,
+    380,
+    -3,
+    3.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "2*sind(x + 30)",
+     "domain": [
+      0,
+      345
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      240,
+      0
+     ],
+     "to": [
+      240,
+      -2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      240,
+      -2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      240,
+      0.45
+     ],
+     "text": "240"
+    },
+    {
+     "type": "text",
+     "at": [
+      -20,
+      -2
+     ],
+     "text": "−2"
+    }
+   ]
+  },
+  "choices": [
+   "$k=-2$ and $\\theta=-30^\\circ$.",
+   "$k=-2$ and $\\theta=30^\\circ$.",
+   "$k=2$ and $\\theta=-30^\\circ$.",
+   "$k=2$ and $\\theta=30^\\circ$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The minimum value is $-2$ and the graph rises from $x=0$, so $k=2$.",
+   "The minimum of $2\\sin(x^\\circ+\\theta)$ occurs when $x^\\circ+\\theta=270^\\circ$: $240^\\circ+\\theta=270^\\circ\\Rightarrow\\theta=30^\\circ$."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "h": 3,
+   "k": 4
+  },
+  "constraints": [
+   "h != k"
+  ],
+  "stem": "A circle $C$ touches the $y$-axis. If the coordinates of the centre of $C$ are $(-{{h}},{{k}})$, then the equation of $C$ is",
+  "choices": [
+   "$(x-{{h}})^2+(y+{{k}})^2={{h^2}}$.",
+   "$(x-{{h}})^2+(y+{{k}})^2={{k^2}}$.",
+   "$(x+{{h}})^2+(y-{{k}})^2={{h^2}}$.",
+   "$(x+{{h}})^2+(y-{{k}})^2={{k^2}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The circle touches the $y$-axis, so its radius is the distance from the centre to the $y$-axis: ${{h}}$.",
+   "Equation: $(x+{{h}})^2+(y-{{k}})^2={{h^2}}$"
+  ]
+ }
+}

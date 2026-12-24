@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is given that $y$ is partly constant and partly varies directly as $x$. When $x=2$, $y=17$ and when $x=4$, $y=11$. Find the value of $x$ when $y=5$.",
+  "choices": [
+   "$-3$",
+   "$6$",
+   "$8$",
+   "$112$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $y=a+bx$: $a+2b=17$, $a+4b=11$.",
+   "$b=-3$, $a=23$, so $y=23-3x$.",
+   "$5=23-3x\\Rightarrow x=6$"
+  ]
+ }
+}

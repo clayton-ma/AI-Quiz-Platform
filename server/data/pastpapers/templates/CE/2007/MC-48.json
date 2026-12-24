@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $A$, $B$, $C$ and $D$ are points lying on the circle. If $AB=5$, $AD=3$ and $BD=7$, then $\\angle BCD=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2.5978,
+     -3.096
+    ],
+    "D": [
+     4.0161,
+     -0.4526
+    ],
+    "B": [
+     -2.4003,
+     -3.2515
+    ],
+    "C": [
+     -2.0208,
+     3.5
+    ]
+   },
+   "labels": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 4.0415
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "B",
+      "C",
+      "D",
+      "A"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -1.25
+     ],
+     "text": "7"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -1.5
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1,
+      -3.75
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$60^\\circ$.",
+   "$85^\\circ$.",
+   "$95^\\circ$.",
+   "$120^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABD$: $\\cos\\angle BAD=\\dfrac{5^2+3^2-7^2}{2(5)(3)}=-\\dfrac12$, so $\\angle BAD=120^\\circ$.",
+   "$ABCD$ is a cyclic quadrilateral: $\\angle BCD=180^\\circ-120^\\circ=60^\\circ$ (opp. $\\angle$s, cyclic quad.)."
+  ]
+ }
+}

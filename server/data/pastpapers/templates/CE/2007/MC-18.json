@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  "original": {
+   "n": 3
+  },
+  "stem": "If a solid metal hemisphere of radius $r$ is melted and recast into ${{n}}$ identical solid right circular cones of height $h$ and base radius $r$, then $r:h=$",
+  "choices": [
+   "$2:{{n}}$.",
+   "${{n}}:2$.",
+   "${{n}}:4$.",
+   "$4:{{n}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac23\\pi r^3={{n}}\\times\\dfrac13\\pi r^2h$",
+   "$2r={{n}}h\\Rightarrow r:h={{n}}:2$"
+  ]
+ }
+}

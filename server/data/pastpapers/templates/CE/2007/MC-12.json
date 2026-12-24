@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Express $\\sqrt{2007}$ as a decimal correct to $5$ significant figures.",
+  "choices": [
+   "$44.790$",
+   "$44.799$",
+   "$44.79955$",
+   "$44.800$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt{2007}=44.799553\\ldots$",
+   "To $5$ significant figures: $44.800$ (the zeros are significant)."
+  ]
+ }
+}

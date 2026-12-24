@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n": {
+    "expr": "2*k + 2"
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "If the sum of the interior angles of a convex $n$-sided polygon is ${{k}}$ times the sum of the exterior angles of the polygon, then $n=$",
+  "choices": [
+   {
+    "text": "${{n - 6}}$.",
+    "value": "n - 6"
+   },
+   {
+    "text": "${{n - 4}}$.",
+    "value": "n - 4"
+   },
+   {
+    "text": "${{n - 2}}$.",
+    "value": "n - 2"
+   },
+   {
+    "text": "${{n}}$.",
+    "value": "n"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Sum of exterior angles $=360^\\circ$.",
+   "$(n-2)\\times180^\\circ={{k}}\\times360^\\circ\\Rightarrow n-2={{2*k}}\\Rightarrow n={{n}}$"
+  ]
+ }
+}

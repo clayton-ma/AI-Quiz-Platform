@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the regions in the figure may represent the solution of $\\begin{cases}y\\ge4\\\\x+y\\le8\\\\2x+y\\ge8\\end{cases}$ ?",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    -1,
+    10,
+    -1,
+    9.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      8
+     ],
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      8
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.55
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -0.55
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      4.4
+     ],
+     "text": "(4, 4)"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      4.9
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1,
+      4.9
+     ],
+     "text": "II"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.8
+     ],
+     "text": "III"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      1.6
+     ],
+     "text": "IV"
+    }
+   ]
+  },
+  "choices": [
+   "Region I",
+   "Region II",
+   "Region III",
+   "Region IV"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$y\\ge4$: above the horizontal line $y=4$ (regions I and II).",
+   "$2x+y\\ge8$: to the right of the line through $(0,8)$ and $(4,0)$ — this excludes region I.",
+   "$x+y\\le8$: below the line through $(0,8)$ and $(8,0)$ — region II satisfies all three."
+  ]
+ }
+}

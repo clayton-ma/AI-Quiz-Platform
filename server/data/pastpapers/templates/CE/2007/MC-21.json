@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos A}{\\sin A}+\\dfrac{\\sin A}{\\cos A}=$",
+  "choices": [
+   "$1$.",
+   "$1+\\tan^2A$.",
+   "$\\sin A\\cos A$.",
+   "$\\dfrac{1}{\\sin A\\cos A}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{\\cos^2A+\\sin^2A}{\\sin A\\cos A}=\\dfrac{1}{\\sin A\\cos A}$"
+  ]
+ }
+}

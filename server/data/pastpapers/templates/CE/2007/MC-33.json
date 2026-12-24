@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two numbers are randomly drawn at the same time from five cards numbered $1$, $2$, $3$, $4$ and $5$ respectively. Find the probability that the sum of the numbers drawn is a multiple of $3$.",
+  "choices": [
+   "$\\dfrac25$",
+   "$\\dfrac{3}{10}$",
+   "$\\dfrac{9}{20}$",
+   "$\\dfrac{9}{25}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "There are ${}_5C_2=10$ equally likely pairs.",
+   "Sum $3$ or $6$ or $9$: $\\{1,2\\},\\{1,5\\},\\{2,4\\},\\{4,5\\}$ — $4$ pairs.",
+   "Probability $=\\dfrac{4}{10}=\\dfrac25$"
+  ]
+ }
+}

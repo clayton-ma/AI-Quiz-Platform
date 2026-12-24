@@ -1,0 +1,204 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The stem-and-leaf diagram below shows the distribution of the weights (in kg) of some students. Which of the following frequency curves may represent the distribution of their weights?",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "3",
+     "6"
+    ],
+    [
+     "4",
+     "2  4  5  7  8  9"
+    ],
+    [
+     "5",
+     "2  3  4  5  5  6  7  8"
+    ],
+    [
+     "6",
+     "1  2  3  6  7"
+    ],
+    [
+     "7",
+     "0  5  8"
+    ],
+    [
+     "8",
+     "4  7"
+    ],
+    [
+     "9",
+     "3"
+    ]
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.8,
+      11,
+      -1.2,
+      3.8
+     ],
+     "axes": {
+      "x": "",
+      "y": "Frequency",
+      "origin": "",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "2.6*(10 - x)^2*exp(-(10 - x)/1.4)/ (4*1.96*exp(-2))",
+       "domain": [
+        0.4,
+        9.8
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        8.2,
+        -0.7
+       ],
+       "text": "Weight (kg)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.8,
+      11,
+      -1.2,
+      3.8
+     ],
+     "axes": {
+      "x": "",
+      "y": "Frequency",
+      "origin": "",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "3*exp(-(x - 5)^2/3)",
+       "domain": [
+        0.4,
+        9.8
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        8.2,
+        -0.7
+       ],
+       "text": "Weight (kg)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.8,
+      11,
+      -1.2,
+      3.8
+     ],
+     "axes": {
+      "x": "",
+      "y": "Frequency",
+      "origin": "",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "2.6*x^2*exp(-x/1.4)/(4*1.96*exp(-2))",
+       "domain": [
+        0.4,
+        9.8
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        8.2,
+        -0.7
+       ],
+       "text": "Weight (kg)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.8,
+      11,
+      -1.2,
+      3.8
+     ],
+     "axes": {
+      "x": "",
+      "y": "Frequency",
+      "origin": "",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "2.4*exp(-(x - 3.6)^2/1.1) + 2.4*exp(-(x - 6.4)^2/1.1)",
+       "domain": [
+        0.4,
+        9.8
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        8.2,
+        -0.7
+       ],
+       "text": "Weight (kg)"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Most weights are in the $40$s and $50$s, with a few large weights stretching up to $93\\text{ kg}$.",
+   "So the distribution peaks on the left and has a long tail to the right (positively skewed). That is C."
+  ]
+ }
+}

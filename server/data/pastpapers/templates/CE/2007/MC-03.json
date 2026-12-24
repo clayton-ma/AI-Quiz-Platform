@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$(x+x)(y+y+y)=$",
+  "choices": [
+   "$6xy$.",
+   "$2x+3y$.",
+   "$x^2y^3$.",
+   "$6x^2y^3$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$(x+x)(y+y+y)=(2x)(3y)=6xy$"
+  ]
+ }
+}

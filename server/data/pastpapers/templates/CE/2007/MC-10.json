@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the bus fare is increased from $\\$4$ to $\\$5$, then the percentage increase of the fare is",
+  "choices": [
+   "$20\\%$.",
+   "$25\\%$.",
+   "$80\\%$.",
+   "$125\\%$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Percentage increase $=\\dfrac{5-4}{4}\\times100\\%=25\\%$"
+  ]
+ }
+}

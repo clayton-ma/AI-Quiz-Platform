@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the rectangular coordinates of the point $A$ are $(-1,1)$, then the polar coordinates of $A$ are",
+  "choices": [
+   "$(1,135^\\circ)$.",
+   "$(1,225^\\circ)$.",
+   "$(\\sqrt2,135^\\circ)$.",
+   "$(\\sqrt2,225^\\circ)$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$r=\\sqrt{(-1)^2+1^2}=\\sqrt2$",
+   "$A$ is in the second quadrant with $\\tan\\theta=-1$, so $\\theta=135^\\circ$."
+  ]
+ }
+}

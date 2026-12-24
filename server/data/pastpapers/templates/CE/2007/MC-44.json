@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -30,
+     -5
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     8
+    ],
+    "step": 2
+   },
+   "S": {
+    "expr": "14*(2*a + 27*d)"
+   }
+  },
+  "original": {
+   "a": -23,
+   "d": 6
+  },
+  "constraints": [
+   "S != 0"
+  ],
+  "stem": "Let $a_n$ be the $n$th term of an arithmetic sequence. If $a_1=a_2-{{d}}$ and $a_1+a_2+\\cdots+a_{28}={{S}}$, then $a_1=$",
+  "choices": [
+   {
+    "text": "${{2*a - d}}$.",
+    "value": "2*a - d"
+   },
+   {
+    "text": "${{a - d/2}}$.",
+    "value": "a - d/2"
+   },
+   {
+    "text": "${{a}}$.",
+    "value": "a"
+   },
+   {
+    "text": "${{a + 27*d}}$.",
+    "value": "a + 27*d"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The common difference is $d=a_2-a_1={{d}}$.",
+   "$\\dfrac{28}{2}\\left[2a_1+27({{d}})\\right]={{S}}\\Rightarrow2a_1+{{27*d}}={{S/14}}$",
+   "$a_1={{a}}$"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     8,
+     20
+    ]
+   }
+  },
+  "original": {
+   "P": 12
+  },
+  "constraints": [
+   "abs(sqrt(4*P/pi) - P/(2 + pi/4)) > 0.02",
+   "abs(sqrt(4*P/pi) - P/(2 + pi/2)) > 0.02"
+  ],
+  "stem": "In the figure, $OAB$ is a sector with centre $O$. If the perimeter of the sector $OAB$ is ${{P}}\\text{ cm}$, find $OA$ correct to the nearest $0.01\\text{ cm}$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     4,
+     0
+    ],
+    "B": [
+     0,
+     4
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 4,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "B",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{P/(2 + pi/2) | dp(2)}}\\text{ cm}$",
+    "value": "P/(2 + pi/2)"
+   },
+   {
+    "text": "${{sqrt(4*P/pi) | dp(2)}}\\text{ cm}$",
+    "value": "sqrt(4*P/pi)"
+   },
+   {
+    "text": "${{P/(2 + pi/4) | dp(2)}}\\text{ cm}$",
+    "value": "P/(2 + pi/4)"
+   },
+   {
+    "text": "${{P/(pi/2) | dp(2)}}\\text{ cm}$",
+    "value": "P/(pi/2)"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle AOB=90^\\circ$, so arc $AB=\\dfrac{90^\\circ}{360^\\circ}\\times2\\pi r=\\dfrac{\\pi r}{2}$.",
+   "Perimeter: $2r+\\dfrac{\\pi r}{2}={{P}}$",
+   "$r=\\dfrac{ {{P}} }{2+\\frac{\\pi}{2}}\\approx{{P/(2 + pi/2) | dp(2)}}\\text{ cm}$"
+  ]
+ }
+}

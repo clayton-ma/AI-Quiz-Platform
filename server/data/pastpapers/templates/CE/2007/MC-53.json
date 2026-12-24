@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "w": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "n": {
+    "expr": "b + w"
+   }
+  },
+  "original": {
+   "b": 8,
+   "w": 5
+  },
+  "constraints": [
+   "b != w",
+   "abs((b*(b-1)/(n*(n-1))) - ((b*(b-1) + w*(w-1))/(n*(n-1)))) > 1e-9",
+   "abs((b*(b-1)/(n*(n-1))) - ((b^2 + w^2)/(n*(n-1)))) > 1e-9",
+   "abs((b*(b-1)/(n*(n-1))) - ((b^2 + w^2)/n^2)) > 1e-9",
+   "abs(((b*(b-1) + w*(w-1))/(n*(n-1))) - ((b^2 + w^2)/(n*(n-1)))) > 1e-9",
+   "abs(((b*(b-1) + w*(w-1))/(n*(n-1))) - ((b^2 + w^2)/n^2)) > 1e-9",
+   "abs(((b^2 + w^2)/(n*(n-1))) - ((b^2 + w^2)/n^2)) > 1e-9",
+   "(b^2 + w^2) < n*(n-1)"
+  ],
+  "stem": "A bag contains ${{b}}$ black balls and ${{w}}$ white balls. If two balls are drawn randomly from the bag one by one without replacement, then the probability that the two balls are of the same colour is",
+  "choices": [
+   "${{texfrac(b*(b-1), n*(n-1))}}$.",
+   "${{texfrac(b*(b-1) + w*(w-1), n*(n-1))}}$.",
+   "${{texfrac(b^2 + w^2, n*(n-1))}}$.",
+   "${{texfrac(b^2 + w^2, n^2)}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P(both black) $=\\dfrac{ {{b}} }{ {{n}} }\\times\\dfrac{ {{b - 1}} }{ {{n - 1}} }$, P(both white) $=\\dfrac{ {{w}} }{ {{n}} }\\times\\dfrac{ {{w - 1}} }{ {{n - 1}} }$",
+   "P(same colour) $=\\dfrac{ {{b*(b-1) + w*(w-1)}} }{ {{n*(n-1)}} }={{texfrac(b*(b-1) + w*(w-1), n*(n-1))}}$"
+  ]
+ }
+}

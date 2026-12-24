@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\triangle ABC$ is an obtuse-angled triangle, which of the following points must lie outside $\\triangle ABC$?\nI. The centroid of $\\triangle ABC$\nII. The circumcentre of $\\triangle ABC$\nIII. The orthocentre of $\\triangle ABC$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The centroid of any triangle lies inside the triangle.",
+   "For an obtuse-angled triangle, the circumcentre and the orthocentre both lie outside the triangle."
+  ]
+ }
+}

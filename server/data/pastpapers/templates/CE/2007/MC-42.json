@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $p=q^2-12q+6=2q-7$, then $p=$",
+  "choices": [
+   "$1$ or $13$.",
+   "$-1$ or $-13$.",
+   "$-5$ or $19$.",
+   "$-9$ or $-33$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$q^2-12q+6=2q-7\\Rightarrow q^2-14q+13=0\\Rightarrow(q-1)(q-13)=0$",
+   "$q=1$ or $13$, so $p=2q-7=-5$ or $19$."
+  ]
+ }
+}

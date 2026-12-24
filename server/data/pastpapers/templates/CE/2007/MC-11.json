@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     20,
+     50
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "P": 30,
+   "n": 4
+  },
+  "stem": "A sum of $\\${{P}}\\,000$ is deposited at an interest rate of $12\\%$ per annum for ${{n}}$ years, compounded monthly. Find the amount correct to the nearest dollar.",
+  "choices": [
+   {
+    "text": "$\\${{round(1000*P*(1 + 0.12*n)) | sep}}$",
+    "value": "round(1000*P*(1 + 0.12*n))"
+   },
+   {
+    "text": "$\\${{round(1000*P*1.12^n) | sep}}$",
+    "value": "round(1000*P*1.12^n)"
+   },
+   {
+    "text": "$\\${{round(1000*P*1.03^(4*n)) | sep}}$",
+    "value": "round(1000*P*1.03^(4*n))"
+   },
+   {
+    "text": "$\\${{round(1000*P*1.01^(12*n)) | sep}}$",
+    "value": "round(1000*P*1.01^(12*n))"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Monthly rate $=\\dfrac{12\\%}{12}=1\\%$, number of periods $=12\\times{{n}}={{12*n}}$.",
+   "Amount $={{P*1000}}(1+1\\%)^{ {{12*n}} }\\approx\\${{round(1000*P*1.01^(12*n)) | sep}}$"
+  ]
+ }
+}

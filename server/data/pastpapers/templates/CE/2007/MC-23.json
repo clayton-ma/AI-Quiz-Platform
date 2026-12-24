@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is a right-angled triangle. $BD$ is the angle bisector of $\\angle ABC$. If $AB=c$, then $CD=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "B": [
+     6,
+     3.4641
+    ],
+    "D": [
+     4,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "B"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "B",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      2.1
+     ],
+     "text": "c"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{c}{\\sqrt3}$.",
+   "$\\dfrac{c}{2\\sqrt3}$.",
+   "$\\dfrac{\\sqrt3c}{2}$.",
+   "$\\dfrac{\\sqrt3c}{4}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$BC=c\\sin30^\\circ=\\dfrac c2$ and $\\angle ABC=60^\\circ$, so $\\angle CBD=30^\\circ$.",
+   "$CD=BC\\tan30^\\circ=\\dfrac c2\\cdot\\dfrac{1}{\\sqrt3}=\\dfrac{c}{2\\sqrt3}$"
+  ]
+ }
+}

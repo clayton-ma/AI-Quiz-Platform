@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $n$ is a positive integer, then $3^{2n}\\cdot4^n=$",
+  "choices": [
+   "$6^{2n}$.",
+   "$6^{3n}$.",
+   "$12^{2n}$.",
+   "$12^{3n}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$3^{2n}\\cdot4^n=9^n\\cdot4^n=36^n$",
+   "$=(6^2)^n=6^{2n}$"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "expr": "b*(s + c) - d"
+   }
+  },
+  "original": {
+   "b": 4,
+   "s": 2,
+   "c": 2,
+   "d": 1
+  },
+  "stem": "The solution of ${{a}}\\ge{{b}}(x+{{c}})-{{d}}$ is",
+  "choices": [
+   "$x\\le{{-s}}$.",
+   "$x\\le{{s}}$.",
+   "$x\\ge{{-s}}$.",
+   "$x\\ge{{s}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "${{a}}\\ge{{b}}x+{{b*c - d}}$",
+   "${{a - b*c + d}}\\ge{{b}}x\\Rightarrow x\\le{{s}}$"
+  ]
+ }
+}

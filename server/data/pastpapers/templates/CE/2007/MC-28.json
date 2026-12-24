@@ -1,0 +1,128 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AY$ and $CY$ are the angle bisectors of $\\angle BAX$ and $\\angle DCX$ respectively. If $\\angle AXC=100^\\circ$, then $\\angle AYC=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     7,
+     2
+    ],
+    "C": [
+     0,
+     -2
+    ],
+    "D": [
+     7,
+     -2
+    ],
+    "X": [
+     1.6475,
+     0.3525
+    ],
+    "Y": [
+     4.2794,
+     0.2275
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "X",
+    "Y"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      4.6,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      2
+     ],
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": [
+      4.6,
+      -2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      -2
+     ],
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "X"
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "Y"
+    },
+    {
+     "type": "segment",
+     "from": "Y",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "X",
+     "from": "A",
+     "to": "C",
+     "label": "100°"
+    },
+    {
+     "type": "angle",
+     "at": "Y",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$40^\\circ$.",
+   "$50^\\circ$.",
+   "$60^\\circ$.",
+   "$80^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Draw a line through $X$ parallel to $AB$. By alternate angles, $\\angle AXC=\\angle BAX+\\angle DCX=100^\\circ$.",
+   "Similarly $\\angle AYC=\\angle BAY+\\angle DCY=\\dfrac12(\\angle BAX+\\angle DCX)$.",
+   "$\\angle AYC=\\dfrac12\\times100^\\circ=50^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "V": {
+    "expr": "k^2 + (k + 2)*a"
+   }
+  },
+  "original": {
+   "k": 3,
+   "a": 4
+  },
+  "constraints": [
+   "abs((-(V + k^2)) - (k^2 - V)) > 1e-9",
+   "abs((-(V + k^2)) - (-a)) > 1e-9",
+   "abs((-(V + k^2)) - (a)) > 1e-9",
+   "abs((k^2 - V) - (-a)) > 1e-9",
+   "abs((k^2 - V) - (a)) > 1e-9",
+   "abs((-a) - (a)) > 1e-9"
+  ],
+  "stem": "Let $f(x)=x^2-ax+2a$, where $a$ is a constant. If $f(-{{k}})={{V}}$, then $a=$",
+  "choices": [
+   {
+    "text": "${{-(V + k^2)}}$.",
+    "value": "-(V + k^2)"
+   },
+   {
+    "text": "${{k^2 - V}}$.",
+    "value": "k^2 - V"
+   },
+   {
+    "text": "${{-a}}$.",
+    "value": "-a"
+   },
+   {
+    "text": "${{a}}$.",
+    "value": "a"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$f(-{{k}})={{k^2}}+{{k}}a+2a={{k^2}}+{{k + 2}}a$",
+   "${{k^2}}+{{k + 2}}a={{V}}\\Rightarrow a={{a}}$"
+  ]
+ }
+}

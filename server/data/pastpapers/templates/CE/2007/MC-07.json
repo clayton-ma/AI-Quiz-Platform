@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "o": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "p": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "rr": {
+    "expr": "p + 2"
+   },
+   "ss": {
+    "expr": "q + 2"
+   },
+   "M": {
+    "expr": "p*o + q*a"
+   },
+   "N": {
+    "expr": "rr*o + ss*a"
+   }
+  },
+  "original": {
+   "o": 5,
+   "a": 4,
+   "p": 6,
+   "q": 3
+  },
+  "constraints": [
+   "p != q",
+   "a >= 3"
+  ],
+  "stem": "The price of ${{p}}$ oranges and ${{q}}$ apples is $\\${{M}}$ while the price of ${{rr}}$ oranges and ${{ss}}$ apples is $\\${{N}}$. Find the price of an apple.",
+  "choices": [
+   {
+    "text": "$\\${{a - 1}}$",
+    "value": "a - 1"
+   },
+   {
+    "text": "$\\${{a}}$",
+    "value": "a"
+   },
+   {
+    "text": "$\\${{a + 1}}$",
+    "value": "a + 1"
+   },
+   {
+    "text": "$\\${{a + 2}}$",
+    "value": "a + 2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let an orange cost $\\$x$ and an apple $\\$y$: ${{p}}x+{{q}}y={{M}}$ and ${{rr}}x+{{ss}}y={{N}}$.",
+   "Multiply the first by ${{rr}}$ and the second by ${{p}}$ and subtract: ${{p*ss - q*rr}}y={{p*N - rr*M}}$.",
+   "$y={{a}}$, so an apple costs $\\${{a}}$."
+  ]
+ }
+}
