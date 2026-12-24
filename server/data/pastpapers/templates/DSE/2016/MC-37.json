@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "sg": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "a": {
+    "expr": "sg*A"
+   },
+   "b": {
+    "expr": "sg < 0 ? 180/k : 360/k"
+   }
+  },
+  "original": {
+   "A": 2,
+   "k": 2,
+   "sg": -1
+  },
+  "constraints": [
+   "abs(b - round(b)) < 1e-9"
+  ],
+  "stem": "Let $a$ and $b$ be constants. If the figure shows the graph of $y=a\\cos {{k == 1 ? \"\" : k}}x^\\circ$, then",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    "-0.12*b",
+    "1.6*b",
+    "-1.3*A",
+    "1.35*A"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "a*cos(k*x*pi/180)",
+     "domain": [
+      0,
+      "1.45*b"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "A"
+     ],
+     "to": [
+      "b",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "b",
+      0
+     ],
+     "to": [
+      "b",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.07*b",
+      "A"
+     ],
+     "text": "{{A}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "b",
+      "-0.15*A"
+     ],
+     "text": "b"
+    }
+   ]
+  },
+  "choices": [
+   "$a={{-A}}$ and $b={{180/k}}$.",
+   "$a={{-A}}$ and $b={{360/k}}$.",
+   "$a={{A}}$ and $b={{180/k}}$.",
+   "$a={{A}}$ and $b={{360/k}}$."
+  ],
+  "correct": "sg < 0 ? 0 : 3",
+  "order": "fixed",
+  "steps": [
+   "The maximum value is ${{A}}$, so $|a|={{A}}$. {{sg < 0 ? \"At x = 0 the graph is at its minimum, so a is negative: a = \" : \"At x = 0 the graph is at its maximum, so a is positive: a = \"}}${{a}}$.",
+   "The period is $\\dfrac{360^\\circ}{ {{k}} }={{360/k}}^\\circ$. $b$ is the $x$-coordinate of the {{sg < 0 ? \"first maximum, half a period\" : \"next maximum, one period\"}} from the origin: $b={{b}}$."
+  ]
+ }
+}

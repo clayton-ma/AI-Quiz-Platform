@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "albert": {
+    "name": "male"
+   },
+   "mary": {
+    "name": "female"
+   },
+   "mu": {
+    "int": [
+     50,
+     75
+    ]
+   },
+   "sd": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "za": {
+    "int": [
+     -30,
+     -10
+    ]
+   },
+   "zm": {
+    "int": [
+     5,
+     25
+    ]
+   },
+   "dd": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "A": {
+    "expr": "mu + za*sd/10"
+   },
+   "M": {
+    "expr": "mu + zm*sd/10"
+   },
+   "R0": {
+    "expr": "M - A"
+   },
+   "T": {
+    "expr": "R0 - dd"
+   }
+  },
+  "original": {
+   "albert": "Albert",
+   "mary": "Mary",
+   "mu": 61,
+   "sd": 15,
+   "za": -26,
+   "zm": 14,
+   "dd": 1
+  },
+  "constraints": [
+   "abs(A - round(A)) < 1e-9",
+   "abs(M - round(M)) < 1e-9",
+   "A > 0",
+   "M <= 100"
+  ],
+  "stem": "In a test, the mean of the distribution of the scores of a class of students is ${{mu}}$ marks. The standard scores of {{albert}} and {{mary}} are ${{za/10}}$ and ${{zm/10}}$ respectively. {{albert}} gets ${{A}}$ marks. A student claims that the range of the distribution is at most ${{T}}$ marks. Is the claim correct? Explain your answer.",
+  "answer": "No, the claim is not correct.",
+  "steps": [
+   "Let $\\sigma$ be the standard deviation: $\\dfrac{ {{A}}-{{mu}} }{\\sigma}={{za/10}}\\Rightarrow\\sigma={{sd}}$",
+   "{{mary}}'s score $={{mu}}+{{zm/10}}({{sd}})={{M}}$",
+   "Range $\\ge {{M}}-{{A}}={{R0}}>{{T}}$, so the claim is not correct."
+  ]
+ }
+}

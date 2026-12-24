@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "be": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "c": {
+    "expr": "p*al + be"
+   },
+   "q": {
+    "expr": "(c - t*be)/al"
+   }
+  },
+  "original": {
+   "al": 2,
+   "be": -3,
+   "p": 4,
+   "t": 3
+  },
+  "constraints": [
+   "abs(q - round(q)) < 1e-9",
+   "q != p",
+   "q != 0",
+   "abs(al) != abs(be)",
+   "abs(q) <= 12"
+  ],
+  "stem": "If ${{p}}\\alpha+\\beta={{q}}\\alpha+{{t}}\\beta={{c}}$, then $\\beta=$",
+  "choices": [
+   {
+    "text": "${{be}}$",
+    "value": "be"
+   },
+   {
+    "text": "${{-al}}$",
+    "value": "-al"
+   },
+   {
+    "text": "${{al}}$",
+    "value": "al"
+   },
+   {
+    "text": "${{-be}}$",
+    "value": "-be"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "From ${{p}}\\alpha+\\beta={{c}}$: $\\beta={{c}}-{{p}}\\alpha$.",
+   "Substituting into ${{q}}\\alpha+{{t}}\\beta={{c}}$: ${{q}}\\alpha+{{t}}({{c}}-{{p}}\\alpha)={{c}}\\Rightarrow\\alpha={{al}}$",
+   "$\\beta={{c}}-{{p}}({{al}})={{be}}$"
+  ]
+ }
+}

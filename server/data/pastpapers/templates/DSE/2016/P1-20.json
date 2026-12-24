@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     4,
+     16
+    ],
+    "step": 2
+   },
+   "yP": {
+    "int": [
+     1,
+     60
+    ]
+   },
+   "dd": {
+    "int": [
+     -1,
+     1
+    ]
+   },
+   "xP": {
+    "expr": "(12.5*s - 3*yP)/4"
+   },
+   "det": {
+    "expr": "xP*3*s - yP*4*s"
+   },
+   "Dc": {
+    "expr": "(-(xP^2 + yP^2)*3*s + yP*25*s^2)/det"
+   },
+   "Ec": {
+    "expr": "(-xP*25*s^2 + 4*s*(xP^2 + yP^2))/det"
+   },
+   "cx": {
+    "expr": "-Dc/2"
+   },
+   "cy": {
+    "expr": "-Ec/2"
+   },
+   "r2": {
+    "expr": "cx^2 + cy^2"
+   },
+   "rr": {
+    "expr": "sqrt(r2)"
+   },
+   "c1": {
+    "expr": "(5*rr - 3*cx + 4*cy)/4"
+   },
+   "c2": {
+    "expr": "(-5*rr - 3*cx + 4*cy)/4"
+   },
+   "Ar": {
+    "expr": "25*r2/6"
+   },
+   "T": {
+    "expr": "(floor(Ar/1000) + dd)*1000"
+   }
+  },
+  "original": {
+   "s": 10,
+   "yP": 19,
+   "dd": 0
+  },
+  "constraints": [
+   "abs(xP - round(xP)) < 1e-9",
+   "(xP - 2*s)^2 + (yP - 1.5*s)^2 < (2.5*s)^2",
+   "abs(yP - 1.5*s) > 0.5",
+   "abs(Dc - round(Dc)) < 1e-9",
+   "abs(Ec - round(Ec)) < 1e-9",
+   "abs(rr - round(rr)) < 1e-9",
+   "abs(Ar - T) > 100",
+   "T > 0"
+  ],
+  "stem": "$\\triangle OPQ$ is an obtuse-angled triangle. Denote the in-centre and the circumcentre of $\\triangle OPQ$ by $I$ and $J$ respectively. It is given that $P$, $I$ and $J$ are collinear.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Prove that $OP=PQ$.",
+    "answer": "Proof",
+    "steps": [
+     "Since $J$ is the circumcentre, $JO=JP=JQ$. Since $P$, $I$, $J$ are collinear, $PJ$ bisects $\\angle OPQ$: $\\angle OPJ=\\angle QPJ$.",
+     "$\\angle JOP=\\angle JPO$ and $\\angle JQP=\\angle JPQ$ (base $\\angle$s, isos. $\\triangle$), so $\\angle JOP=\\angle JQP$.",
+     "In $\\triangle OPJ$ and $\\triangle QPJ$: $\\angle OPJ=\\angle QPJ$, $\\angle JOP=\\angle JQP$, $PJ=PJ$, so $\\triangle OPJ\\cong\\triangle QPJ$ (AAS) and $OP=PQ$ (corr. sides, $\\cong\\triangle$s)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 9,
+    "text": "A rectangular coordinate system is introduced so that the coordinates of $O$ and $Q$ are $(0,0)$ and $({{4*s}},{{3*s}})$ respectively while the $y$-coordinate of $P$ is ${{yP}}$. Let $C$ be the circle which passes through $O$, $P$ and $Q$.\n(i) Find the equation of $C$.\n(ii) Let $L_1$ and $L_2$ be two tangents to $C$ such that the slope of each tangent is $\\dfrac34$ and the $y$-intercept of $L_1$ is greater than that of $L_2$. $L_1$ cuts the $x$-axis and the $y$-axis at $S$ and $T$ respectively while $L_2$ cuts the $x$-axis and the $y$-axis at $U$ and $V$ respectively. Someone claims that the area of the trapezium $STUV$ exceeds ${{T|sep}}$. Is the claim correct? Explain your answer.",
+    "answer": "(i) $x^2+y^2{{Dc|sc}}x{{Ec|sc}}y=0$; (ii) {{Ar > T ? \"Correct\" : \"Not correct\"}}",
+    "steps": [
+     "(i) By (a), $OP=PQ$, so $P$ lies on the perpendicular bisector of $OQ$: ${{4*s}}x+{{3*s}}y=\\dfrac{ {{25*s^2}} }{2}$. With $y={{yP}}$, $x={{xP}}$, so $P=({{xP}},{{yP}})$.",
+     "Let $C: x^2+y^2+Dx+Ey=0$. Substituting $P$ and $Q$: ${{xP}}D+{{yP}}E=-{{xP^2 + yP^2}}$ and ${{4*s}}D+{{3*s}}E=-{{25*s^2}}$, so $D={{Dc}}$, $E={{Ec}}$.",
+     "$C: x^2+y^2{{Dc|sc}}x{{Ec|sc}}y=0$; centre $({{cx}},{{cy}})$, radius ${{rr}}$.",
+     "(ii) Let the tangents be $y=\\dfrac34x+c$, i.e. $3x-4y+4c=0$. Distance from the centre $=\\dfrac{|3({{cx}})-4({{cy}})+4c|}{5}={{rr}}$, so $c={{c1|frac}}$ or $c={{c2|frac}}$.",
+     "$T=(0,{{c1|frac}})$, $S=({{-4*c1/3|frac}},0)$, $V=(0,{{c2|frac}})$, $U=({{-4*c2/3|frac}},0)$. The diagonals $SU$ and $TV$ lie on the axes and are perpendicular.",
+     "Area of $STUV=\\dfrac12(SU)(TV)=\\dfrac12\\left({{4*(c1 - c2)/3|frac}}\\right)\\left({{c1 - c2|frac}}\\right)\\approx {{Ar|sf(6)}}$",
+     "{{Ar > T ? \"This exceeds the given value, so the claim is correct.\" : \"This does not exceed the given value, so the claim is not correct.\"}}"
+    ]
+   }
+  ]
+ }
+}

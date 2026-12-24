@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "D": {
+    "int": [
+     -10,
+     10
+    ],
+    "step": 2
+   },
+   "E": {
+    "int": [
+     -10,
+     10
+    ],
+    "step": 2
+   },
+   "F": {
+    "int": [
+     -30,
+     0
+    ]
+   },
+   "xm": {
+    "expr": "(2*a*c - D - E*a)/(2*(1 + a^2))"
+   },
+   "ym": {
+    "expr": "a*xm - c"
+   },
+   "disc": {
+    "expr": "(-2*a*c + D + E*a)^2 - 4*(1 + a^2)*(c^2 - E*c + F)"
+   }
+  },
+  "original": {
+   "a": 2,
+   "c": 6,
+   "D": 0,
+   "E": -8,
+   "F": -14
+  },
+  "constraints": [
+   "abs(ym - round(ym)) < 1e-9",
+   "ym != 0",
+   "disc > 0"
+  ],
+  "stem": "The straight line ${{a|coef}}x-y{{-c|signed}}=0$ and the circle $x^2+y^2{{D > 0 ? \"+\" : \"\"}}{{D == 0 ? \"\" : D}}{{D == 0 ? \"\" : \"x\"}}{{E|sc}}y{{F|signed}}=0$ intersect at $P$ and $Q$. Find the $y$-coordinate of the mid-point of $PQ$.",
+  "choices": [
+   {
+    "text": "${{-2*abs(ym)}}$",
+    "value": "-2*abs(ym)"
+   },
+   {
+    "text": "${{-abs(ym)}}$",
+    "value": "-abs(ym)"
+   },
+   {
+    "text": "${{abs(ym)}}$",
+    "value": "abs(ym)"
+   },
+   {
+    "text": "${{2*abs(ym)}}$",
+    "value": "2*abs(ym)"
+   }
+  ],
+  "correct": "ym > 0 ? 2 : 1",
+  "order": "fixed",
+  "steps": [
+   "Substitute $y={{a|coef}}x{{-c|signed}}$ into the circle: ${{1 + a^2}}x^2{{-2*a*c + D + E*a|sc}}x+\\cdots=0$",
+   "Sum of roots $={{2*xm|frac}}$, so the mid-point has $x={{xm|frac}}$ and $y={{a|coef}}\\left({{xm|frac}}\\right){{-c|signed}}={{ym}}$."
+  ]
+ }
+}

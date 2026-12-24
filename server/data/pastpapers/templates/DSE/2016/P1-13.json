@@ -1,0 +1,155 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "yes": {
+    "choice": [
+     1,
+     0
+    ]
+   },
+   "dx": {
+    "int": [
+     -3,
+     3
+    ],
+    "not": [
+     0
+    ]
+   },
+   "d": {
+    "expr": "[9,18,27][ti]"
+   },
+   "h": {
+    "expr": "[12,24,36][ti]"
+   },
+   "AD": {
+    "expr": "[15,30,45][ti]"
+   },
+   "x0": {
+    "expr": "[7,14,21][ti]"
+   },
+   "x": {
+    "expr": "yes == 1 ? x0 : x0 + dx"
+   },
+   "AB2": {
+    "expr": "h^2 + (x + d)^2"
+   },
+   "BE2": {
+    "expr": "(x + 2*d)^2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "yes": 1,
+   "dx": 1
+  },
+  "constraints": [
+   "x > 0"
+  ],
+  "stem": "In Figure 1, $ABC$ is a triangle. $D$, $E$ and $M$ are points lying on $BC$ such that $BD=CE$, $\\angle ADC=\\angle AEB$ and $DM=EM$.",
+  "figure": {
+   "width": 420,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     "h"
+    ],
+    "B": [
+     "-(x + d)",
+     0
+    ],
+    "D": [
+     "-d",
+     0
+    ],
+    "M": [
+     0,
+     0
+    ],
+    "E": [
+     "d",
+     0
+    ],
+    "C": [
+     "x + d",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "M"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      "-0.18*h"
+     ],
+     "text": "Figure 1"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ACD\\cong\\triangle ABE$.",
+    "answer": "Proof (SAS).",
+    "steps": [
+     "In $\\triangle ACD$ and $\\triangle ABE$: $\\angle ADC=\\angle AEB$ (given).",
+     "$\\angle ADE=\\angle AED$ (adj. $\\angle$s on st. line), so $AD=AE$ (sides opp. equal $\\angle$s).",
+     "$CD=CE+ED=BD+DE=BE$ (given $BD=CE$).",
+     "$\\therefore\\ \\triangle ACD\\cong\\triangle ABE$ (SAS)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Suppose that $AD={{AD}}\\text{ cm}$, $BD={{x}}\\text{ cm}$ and $DE={{2*d}}\\text{ cm}$.\n(i) Find $AM$.\n(ii) Is $\\triangle ABE$ a right-angled triangle? Explain your answer.",
+    "answer": "(i) ${{h}}\\text{ cm}$; (ii) {{yes == 1 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) $DM=EM={{d}}\\text{ cm}$. Since $AD=AE$ and $DM=EM$, $AM\\perp DE$. $AM=\\sqrt{ {{AD}}^2-{{d}}^2}={{h}}\\text{ cm}$",
+     "(ii) $AB^2=AM^2+BM^2={{h}}^2+{{x + d}}^2={{AB2}}$ and $AE=AD={{AD}}\\text{ cm}$.",
+     "$AB^2+AE^2={{AB2}}+{{AD^2}}={{AB2 + AD^2}}$ and $BE^2=({{x}}+{{2*d}})^2={{BE2}}$.",
+     "{{yes == 1 ? \"Since AB² + AE² = BE², ∠BAE = 90° (converse of Pyth. thm.), so △ABE is a right-angled triangle.\" : \"Since AB² + AE² ≠ BE², ∠BAE ≠ 90°; also ∠ABE and ∠AEB are acute, so △ABE is not a right-angled triangle.\"}}"
+    ]
+   }
+  ]
+ }
+}

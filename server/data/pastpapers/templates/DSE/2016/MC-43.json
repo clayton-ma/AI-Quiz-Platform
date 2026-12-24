@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     12,
+     25
+    ]
+   },
+   "g": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "k": {
+    "int": [
+     5,
+     7
+    ]
+   },
+   "E0": {
+    "expr": "combinations(b, k)"
+   },
+   "E1": {
+    "expr": "combinations(b, k - 1)*g"
+   },
+   "E2": {
+    "expr": "combinations(b, k - 2)*combinations(g, 2)"
+   },
+   "ans": {
+    "expr": "E0 + E1 + E2"
+   },
+   "D1": {
+    "expr": "E0 + E1"
+   },
+   "D2": {
+    "expr": "E0 + E1 + combinations(b, k - 2) + combinations(g, 2)"
+   }
+  },
+  "original": {
+   "b": 20,
+   "g": 15,
+   "k": 6
+  },
+  "constraints": [
+   "D2 != E2",
+   "D2 < E2"
+  ],
+  "stem": "There are ${{b}}$ boys and ${{g}}$ girls in a class. If ${{k}}$ students are selected from the class to form a committee consisting of at most $2$ girls, how many different committees can be formed?",
+  "choices": [
+   {
+    "text": "${{D1|sep}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|sep}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{E2|sep}}$",
+    "value": "E2"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "No girls: $C^{ {{b}} }_{ {{k}} }={{E0}}$; 1 girl: $C^{ {{b}} }_{ {{k - 1}} }C^{ {{g}} }_1={{E1}}$; 2 girls: $C^{ {{b}} }_{ {{k - 2}} }C^{ {{g}} }_2={{E2}}$",
+   "Total $={{ans|sep}}$"
+  ]
+ },
+ "notes": "Distractor B differs from the paper."
+}

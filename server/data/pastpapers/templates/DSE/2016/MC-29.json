@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rn": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "yn": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "wn": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "a": {
+    "int": [
+     50,
+     100
+    ],
+    "step": 10
+   },
+   "b": {
+    "int": [
+     15,
+     40
+    ],
+    "step": 5
+   },
+   "c": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "N": {
+    "expr": "rn + yn + wn"
+   },
+   "E": {
+    "expr": "(rn*a + yn*b + wn*c)/N"
+   },
+   "D2": {
+    "expr": "(a + b + c)/3"
+   },
+   "D3": {
+    "expr": "(a + b + c)/2"
+   }
+  },
+  "original": {
+   "rn": 1,
+   "yn": 3,
+   "wn": 6,
+   "a": 90,
+   "b": 20,
+   "c": 10
+  },
+  "constraints": [
+   "abs(E - round(E)) < 1e-9",
+   "abs(D2 - round(D2)) < 1e-9",
+   "abs(D3 - round(D3)) < 1e-9",
+   "E != c",
+   "E != D2"
+  ],
+  "stem": "A bag contains ${{rn}}$ red ball{{rn > 1 ? \"s\" : \"\"}}, ${{yn}}$ yellow balls and ${{wn}}$ white balls. In a lucky draw, a ball is randomly drawn from the bag and a certain number of tokens will be got according to the following table. Find the expected number of tokens got in the lucky draw.",
+  "table": {
+   "header": [
+    "Colour of the ball drawn",
+    "Red",
+    "Yellow",
+    "White"
+   ],
+   "rows": [
+    [
+     "Number of tokens got",
+     "${{a}}$",
+     "${{b}}$",
+     "${{c}}$"
+    ]
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{c}}$",
+    "value": "c"
+   },
+   {
+    "text": "${{E}}$",
+    "value": "E"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Expected number $={{a}}\\times\\dfrac{ {{rn}} }{ {{N}} }+{{b}}\\times\\dfrac{ {{yn}} }{ {{N}} }+{{c}}\\times\\dfrac{ {{wn}} }{ {{N}} }={{E}}$"
+  ]
+ },
+ "notes": "Distractor D differs from the paper."
+}

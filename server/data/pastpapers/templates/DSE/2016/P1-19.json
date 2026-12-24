@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "bd": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "al": {
+    "int": [
+     70,
+     100
+    ]
+   },
+   "be": {
+    "int": [
+     30,
+     60
+    ]
+   },
+   "AB": {
+    "expr": "[10,13,10,15,17,15][ti]"
+   },
+   "AC": {
+    "expr": "[6,5,8,9,8,12][ti]"
+   },
+   "BC": {
+    "expr": "[8,12,6,12,15,9][ti]"
+   },
+   "BD": {
+    "expr": "AB + bd"
+   },
+   "adb": {
+    "expr": "asind(AB*sind(al)/BD)"
+   },
+   "abd": {
+    "expr": "180 - al - adb"
+   },
+   "CD": {
+    "expr": "sqrt(BC^2 + BD^2 - 2*BC*BD*cosd(be))"
+   },
+   "abc": {
+    "expr": "acosd(BC/AB)"
+   },
+   "AD": {
+    "expr": "BD*sind(abd)/sind(al)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "bd": 5,
+   "al": 86,
+   "be": 43
+  },
+  "constraints": [
+   "be > abs(abd - abc)",
+   "be < abd + abc"
+  ],
+  "stem": "Figure 2 shows a geometric model $ABCD$ in the form of tetrahedron. It is given that $\\angle BAD={{al}}^\\circ$, $\\angle CBD={{be}}^\\circ$, $AB={{AB}}\\text{ cm}$, $AC={{AC}}\\text{ cm}$, $BC={{BC}}\\text{ cm}$ and $BD={{BD}}\\text{ cm}$.",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "A": [
+     3.1,
+     6
+    ],
+    "B": [
+     0,
+     1.6
+    ],
+    "C": [
+     3.4,
+     2.8
+    ],
+    "D": [
+     6.2,
+     0.8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      -0.2
+     ],
+     "text": "Figure 2"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $\\angle ABD$ and $CD$.",
+    "answer": "$\\angle ABD\\approx {{abd|dp(1)}}^\\circ$, $CD\\approx {{CD|sf(3)}}\\text{ cm}$",
+    "steps": [
+     "In $\\triangle ABD$: $\\dfrac{\\sin\\angle ADB}{ {{AB}} }=\\dfrac{\\sin {{al}}^\\circ}{ {{BD}} }\\Rightarrow\\angle ADB\\approx {{adb|dp(2)}}^\\circ$",
+     "$\\angle ABD=180^\\circ-{{al}}^\\circ-\\angle ADB\\approx {{abd|dp(1)}}^\\circ$",
+     "In $\\triangle BCD$: $CD^2={{BC}}^2+{{BD}}^2-2({{BC}})({{BD}})\\cos {{be}}^\\circ\\Rightarrow CD\\approx {{CD|sf(3)}}\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "A craftsman claims that the angle between $AB$ and the face $BCD$ is $\\angle ABC$. Do you agree? Explain your answer.",
+    "answer": "Disagree",
+    "steps": [
+     "$AC^2+BC^2={{AC^2 + BC^2}}=AB^2$, so $\\angle ACB=90^\\circ$.",
+     "$AD=\\dfrac{ {{BD}}\\sin\\angle ABD}{\\sin {{al}}^\\circ}\\approx {{AD|sf(4)}}\\text{ cm}$, so $AD^2\\approx {{AD^2|sf(4)}}$ while $AC^2+CD^2\\approx {{AC^2 + CD^2|sf(4)}}$.",
+     "Since $AC^2+CD^2\\ne AD^2$, $\\angle ACD\\ne 90^\\circ$, so $AC$ is not perpendicular to the face $BCD$. Hence the angle between $AB$ and $BCD$ is not $\\angle ABC$; I disagree."
+    ]
+   }
+  ]
+ }
+}

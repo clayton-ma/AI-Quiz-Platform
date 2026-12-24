@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "donald": {
+    "name": "male"
+   },
+   "peter": {
+    "name": "male"
+   },
+   "teresa": {
+    "name": "female"
+   },
+   "p1": {
+    "choice": [
+     25,
+     20,
+     40,
+     50,
+     10
+    ]
+   },
+   "p2": {
+    "choice": [
+     25,
+     20,
+     10,
+     40,
+     50
+    ]
+   },
+   "T": {
+    "int": [
+     20000,
+     60000
+    ],
+    "step": 8
+   },
+   "P": {
+    "expr": "T*(100 - p2)/100"
+   },
+   "D": {
+    "expr": "P*(100 + p1)/100"
+   },
+   "A1": {
+    "expr": "D*(100 + p1)*(100 - p2)/10000"
+   },
+   "A4": {
+    "expr": "D*(100 + p1)^2/10000"
+   }
+  },
+  "original": {
+   "donald": "Donald",
+   "peter": "Peter",
+   "teresa": "Teresa",
+   "p1": 25,
+   "p2": 25,
+   "T": 35584
+  },
+  "constraints": [
+   "abs(P - round(P)) < 1e-9",
+   "abs(D - round(D)) < 1e-9",
+   "abs(A1 - round(A1)) < 1e-9",
+   "abs(A4 - round(A4)) < 1e-9",
+   "D != T",
+   "A1 != T"
+  ],
+  "stem": "The monthly salary of {{donald}} is ${{p1}}\\%$ higher than that of {{peter}} while the monthly salary of {{peter}} is ${{p2}}\\%$ lower than that of {{teresa}}. It is given that the monthly salary of {{donald}} is $\\${{D|sep}}$. The monthly salary of {{teresa}} is",
+  "choices": [
+   {
+    "text": "$\\${{A1|sep}}$",
+    "value": "A1"
+   },
+   {
+    "text": "$\\${{D|sep}}$",
+    "value": "D"
+   },
+   {
+    "text": "$\\${{T|sep}}$",
+    "value": "T"
+   },
+   {
+    "text": "$\\${{A4|sep}}$",
+    "value": "A4"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let {{teresa}}'s salary be $\\$t$. {{peter}}'s salary $=(1-{{p2/100}})t$ and {{donald}}'s $=(1+{{p1/100}})(1-{{p2/100}})t$.",
+   "${{(100 + p1)*(100 - p2)/10000}}t={{D}}\\Rightarrow t={{T}}$"
+  ]
+ }
+}

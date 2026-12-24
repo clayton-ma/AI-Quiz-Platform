@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mi": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "expr": "[0.5, 1, 1.5, 2][mi]"
+   },
+   "b": {
+    "expr": "9^m"
+   },
+   "X": {
+    "expr": "k/m"
+   }
+  },
+  "original": {
+   "mi": 1,
+   "k": 2
+  },
+  "constraints": [
+   "abs(X - round(X)) < 1e-9",
+   "X <= 8"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $x$ and $\\log_9 y$. If $y=ab^x$, then $b=$",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    "-0.6*X",
+    "1.6*X",
+    "-1.8*k",
+    "1.2*k"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "log₉ y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "m*x - k",
+     "domain": [
+      "-0.5*X",
+      "1.5*X"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "X",
+      "-0.18*k"
+     ],
+     "text": "{{X}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.15*X",
+      "-k"
+     ],
+     "text": "{{-k}}"
+    }
+   ]
+  },
+  "choices": [
+   "${{-k}}$",
+   "$\\dfrac{1}{ {{9^k}} }$",
+   "${{m|frac}}$",
+   "${{b}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\log_9 y=\\log_9 a+x\\log_9 b$. From the graph, the intercept is $\\log_9 a={{-k}}$ and the slope is $\\log_9 b=\\dfrac{0-({{-k}})}{ {{X}}-0}={{m|frac}}$.",
+   "$b=9^{ {{m|frac}} }={{b}}$"
+  ]
+ }
+}

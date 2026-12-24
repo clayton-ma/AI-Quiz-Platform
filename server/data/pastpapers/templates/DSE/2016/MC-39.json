@@ -1,0 +1,219 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "AB": {
+    "expr": "[16,12,12,16,18,24][ti]"
+   },
+   "BC": {
+    "expr": "[12,16,16,12,24,18][ti]"
+   },
+   "h": {
+    "expr": "[24,24,24,24,20,20][ti]"
+   },
+   "cq": {
+    "expr": "[9,3,9,3,4,4][ti]"
+   },
+   "FP": {
+    "expr": "sqrt((AB/2)^2 + (BC/2)^2 + h^2)"
+   },
+   "FQ": {
+    "expr": "sqrt(AB^2 + BC^2 + (h - cq)^2)"
+   },
+   "PQ2": {
+    "expr": "(AB/2)^2 + (BC/2)^2 + cq^2"
+   },
+   "dot": {
+    "expr": "AB^2/2 + BC^2/2 + h*(h - cq)"
+   },
+   "cs": {
+    "expr": "dot/(FP*FQ)"
+   },
+   "sn": {
+    "expr": "sqrt(FP^2*FQ^2 - dot^2)/(FP*FQ)"
+   },
+   "n1": {
+    "expr": "FQ*sn"
+   },
+   "n2": {
+    "expr": "FP*sn"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $ABCDEFGH$ is a rectangular block. $AC$ and $BD$ intersect at $P$. $Q$ is a point lying on $CH$ such that $CQ={{cq}}\\text{ cm}$ and $QH={{h - cq}}\\text{ cm}$. Find $\\sin\\angle PFQ$.",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.2,
+     0
+    ],
+    "C": [
+     4.6,
+     1
+    ],
+    "D": [
+     1.4,
+     1
+    ],
+    "F": [
+     0,
+     4.6
+    ],
+    "G": [
+     3.2,
+     4.6
+    ],
+    "H": [
+     4.6,
+     5.6
+    ],
+    "E": [
+     1.4,
+     5.6
+    ],
+    "P": [
+     2.3,
+     0.5
+    ],
+    "Q": [
+     4.6,
+     "1 + 4.6*cq/h"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "F",
+      "G",
+      "H",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "Q",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      -0.35
+     ],
+     "text": "{{AB}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      0.3
+     ],
+     "text": "{{BC}} cm"
+    }
+   ]
+  },
+  "choices": [
+   "${{sn|frac}}$",
+   "${{cs|frac}}$",
+   "$\\dfrac{ {{n1|frac}} }{\\sqrt{ {{PQ2}} }}$",
+   "$\\dfrac{ {{n2|frac}} }{\\sqrt{ {{PQ2}} }}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$FP=\\sqrt{ {{AB/2}}^2+{{BC/2}}^2+{{h}}^2}={{FP}}\\text{ cm}$, $FQ=\\sqrt{ {{AB}}^2+{{BC}}^2+{{h - cq}}^2}={{FQ}}\\text{ cm}$, $PQ=\\sqrt{ {{AB/2}}^2+{{BC/2}}^2+{{cq}}^2}=\\sqrt{ {{PQ2}} }\\text{ cm}$",
+   "$\\cos\\angle PFQ=\\dfrac{ {{FP}}^2+{{FQ}}^2-{{PQ2}} }{2({{FP}})({{FQ}})}={{cs|frac}}$",
+   "$\\sin\\angle PFQ=\\sqrt{1-\\left({{cs|frac}}\\right)^2}={{sn|frac}}$"
+  ]
+ },
+ "notes": "Distractors C and D differ from the paper."
+}

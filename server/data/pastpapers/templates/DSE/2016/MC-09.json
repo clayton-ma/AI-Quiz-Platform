@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cs": {
+    "choice": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "cs": 1
+  },
+  "stem": "If {{cs == 1 ? \"$-1<a<0$\" : \"$a<-1$\"}}, which of the following may represent the graph of $y=(ax+1)^2+a$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -1.2,
+      4,
+      -3.5,
+      3.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x-1.5)^2+1",
+       "domain": [
+        -0.9,
+        3.9
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -1.2,
+      4,
+      -3.5,
+      3.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x-1.5)^2-3",
+       "domain": [
+        -0.9,
+        3.9
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -1.2,
+      4,
+      -3.5,
+      3.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x-1.5)^2+3",
+       "domain": [
+        -0.9,
+        3.9
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -1.2,
+      4,
+      -3.5,
+      3.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x-1.5)^2-1",
+       "domain": [
+        -0.9,
+        3.9
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": "cs == 1 ? 3 : 1",
+  "order": "fixed",
+  "steps": [
+   "$y=a^2\\left(x+\\dfrac1a\\right)^2+a$: the coefficient of $x^2$ is $a^2>0$, so the graph opens upwards.",
+   "The vertex is $\\left(-\\dfrac1a,a\\right)$; since $a<0$, it is to the right of the $y$-axis and below the $x$-axis.",
+   "The $y$-intercept is $1+a$, which is {{cs == 1 ? \"positive since a > −1.\" : \"negative since a < −1.\"}}"
+  ]
+ }
+}

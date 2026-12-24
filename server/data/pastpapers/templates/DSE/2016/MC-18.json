@@ -1,0 +1,205 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "d": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "h": {
+    "expr": "[5,3,8,6,4,9][ti]"
+   },
+   "x": {
+    "expr": "[12,4,15,8,3,12][ti]"
+   },
+   "s": {
+    "expr": "[13,5,17,10,5,15][ti]"
+   },
+   "V": {
+    "expr": "(2*t + x)*h*d/2"
+   },
+   "D1": {
+    "expr": "(t + x)*h*d/2"
+   },
+   "D2": {
+    "expr": "x*h*d/2"
+   },
+   "D3": {
+    "expr": "(2*t + x)*s*d/2"
+   },
+   "k": {
+    "expr": "(t + x)/14"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "t": 4,
+   "d": 6
+  },
+  "constraints": [
+   "abs(V - round(V)) < 1e-9",
+   "abs(D1 - round(D1)) < 1e-9",
+   "abs(D2 - round(D2)) < 1e-9",
+   "V != D1",
+   "V != D2",
+   "D1 != D2"
+  ],
+  "stem": "The figure shows a right prism. Find the volume of the prism.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "P1": [
+     0,
+     "h"
+    ],
+    "P2": [
+     "t",
+     "h"
+    ],
+    "P3": [
+     "t + x",
+     0
+    ],
+    "P4": [
+     0,
+     0
+    ],
+    "Q1": [
+     "3*k*d/6",
+     "h + 2*k*d/6"
+    ],
+    "Q2": [
+     "t + 3*k*d/6",
+     "h + 2*k*d/6"
+    ],
+    "Q3": [
+     "t + x + 3*k*d/6",
+     "2*k*d/6"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P1",
+     "to": "Q1"
+    },
+    {
+     "type": "segment",
+     "from": "P2",
+     "to": "Q2"
+    },
+    {
+     "type": "segment",
+     "from": "P3",
+     "to": "Q3"
+    },
+    {
+     "type": "segment",
+     "from": "Q1",
+     "to": "Q2"
+    },
+    {
+     "type": "segment",
+     "from": "Q2",
+     "to": "Q3"
+    },
+    {
+     "type": "angle",
+     "at": "P1",
+     "from": "P2",
+     "to": "P4",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "P4",
+     "from": "P1",
+     "to": "P3",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.9*k*d/6",
+      "h + 1.6*k*d/6"
+     ],
+     "text": "{{d}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t/2",
+      "h - 0.8*k"
+     ],
+     "text": "{{t}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-1.4*k",
+      "h/2"
+     ],
+     "text": "{{h}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t + x/2 + 1.2*k",
+      "h/2 + 0.8*k"
+     ],
+     "text": "{{s}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D2}}\\text{ cm}^3$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D1}}\\text{ cm}^3$",
+    "value": "D1"
+   },
+   {
+    "text": "${{V}}\\text{ cm}^3$",
+    "value": "V"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}^3$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The cross-section is a trapezium of height ${{h}}\\text{ cm}$. The horizontal projection of the slant side is $\\sqrt{ {{s}}^2-{{h}}^2}={{x}}\\text{ cm}$, so the bottom side is ${{t}}+{{x}}={{t + x}}\\text{ cm}$.",
+   "Area of cross-section $=\\dfrac{({{t}}+{{t + x}})({{h}})}{2}={{(2*t + x)*h/2}}\\text{ cm}^2$",
+   "Volume $={{(2*t + x)*h/2}}\\times {{d}}={{V}}\\text{ cm}^3$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

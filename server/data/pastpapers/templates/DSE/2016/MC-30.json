@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v1": {
+    "int": [
+     20,
+     45
+    ]
+   },
+   "m": {
+    "int": [
+     55,
+     70
+    ]
+   },
+   "g1": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "g2": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "g3": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "g4": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "mu": {
+    "int": [
+     65,
+     85
+    ]
+   },
+   "v3": {
+    "expr": "m + g1"
+   },
+   "v4": {
+    "expr": "v3 + g2"
+   },
+   "v5": {
+    "expr": "v4 + g3"
+   },
+   "d": {
+    "expr": "v5 + g4"
+   },
+   "c": {
+    "expr": "10*mu - (v1 + m + v3 + v4 + v5 + 2*d) - 2*m"
+   },
+   "med": {
+    "expr": "median([v1, m, v3, v4, v5, d, d, m, m, c])"
+   },
+   "D1": {
+    "expr": "mu - 1"
+   },
+   "D3": {
+    "expr": "(v5 + d)/2"
+   }
+  },
+  "original": {
+   "v1": 32,
+   "m": 68,
+   "g1": 11,
+   "g2": 7,
+   "g3": 2,
+   "g4": 10,
+   "mu": 77
+  },
+  "constraints": [
+   "c > v1",
+   "c <= 100",
+   "c != m",
+   "c != v3",
+   "c != v4",
+   "c != v5",
+   "c != d",
+   "med != D1",
+   "med != c",
+   "med != D3",
+   "D1 != c",
+   "D1 != D3",
+   "c != D3"
+  ],
+  "stem": "Consider the following data:\n\\[{{v1}}\\quad {{m}}\\quad {{v3}}\\quad {{v4}}\\quad {{v5}}\\quad {{d}}\\quad {{d}}\\quad a\\quad b\\quad c\\]\nIf the mean and the mode of the above data are ${{mu}}$ and ${{m}}$ respectively, then the median of the above data is",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{med}}$",
+    "value": "med"
+   },
+   {
+    "text": "${{c}}$",
+    "value": "c"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "${{d}}$ already appears twice, so for the mode to be ${{m}}$, ${{m}}$ must appear at least three times: two of $a,b,c$ equal ${{m}}$, say $a=b={{m}}$.",
+   "Sum $=10\\times {{mu}}={{10*mu}}\\Rightarrow c={{c}}$",
+   "Arranged in order, the 5th and 6th values give the median $={{med}}$."
+  ]
+ }
+}

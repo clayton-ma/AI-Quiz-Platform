@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     16
+    ]
+   },
+   "c": {
+    "int": [
+     -150,
+     -20
+    ]
+   },
+   "ty": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "h": {
+    "expr": "b*k/2"
+   },
+   "vy": {
+    "expr": "h^2/k + c"
+   },
+   "g0": {
+    "expr": "-h^2/k"
+   }
+  },
+  "original": {
+   "k": 3,
+   "b": 12,
+   "c": -121,
+   "ty": 1
+  },
+  "constraints": [
+   "abs(h - round(h)) < 1e-9",
+   "abs(vy - round(vy)) < 1e-9",
+   "vy != 0",
+   "abs(vy) <= 60"
+  ],
+  "stem": "Let $f(x)=\\dfrac{-1}{ {{k}} }x^2+{{b}}x{{c|signed}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the method of completing the square, find the coordinates of the vertex of the graph of $y=f(x)$.",
+    "answer": "$({{h}},{{vy}})$",
+    "steps": [
+     "$f(x)=\\dfrac{-1}{ {{k}} }(x^2-{{b*k}}x){{c|signed}}=\\dfrac{-1}{ {{k}} }(x^2-{{b*k}}x+{{h^2}})+{{h^2/k}}{{c|signed}}$",
+     "$=\\dfrac{-1}{ {{k}} }(x-{{h}})^2{{vy|signed}}$",
+     "The vertex is $({{h}},{{vy}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The graph of $y=g(x)$ is obtained by translating the graph of $y=f(x)$ vertically. If the graph of $y=g(x)$ touches the $x$-axis, find $g(x)$.",
+    "answer": "$g(x)=\\dfrac{-1}{ {{k}} }x^2+{{b}}x{{g0|signed}}$",
+    "steps": [
+     "The graph must be translated {{vy < 0 ? \"upwards\" : \"downwards\"}} by ${{abs(vy)}}$ units so that the vertex is $({{h}},0)$.",
+     "$g(x)=\\dfrac{-1}{ {{k}} }(x-{{h}})^2=\\dfrac{-1}{ {{k}} }x^2+{{b}}x{{g0|signed}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Under a transformation, $f(x)$ is changed to $\\dfrac{ {{ty == 1 ? -1 : 1}} }{ {{k}} }x^2-{{b}}x{{(ty == 1 ? c : -c)|signed}}$. Describe the geometric meaning of the transformation.",
+    "answer": "{{ty == 1 ? \"Reflection in the y-axis\" : \"Reflection in the x-axis\"}}",
+    "steps": [
+     "{{ty == 1 ? \"The new function is f(−x).\" : \"The new function is −f(x).\"}}",
+     "{{ty == 1 ? \"So the graph is reflected in the y-axis.\" : \"So the graph is reflected in the x-axis.\"}}"
+    ]
+   }
+  ]
+ }
+}

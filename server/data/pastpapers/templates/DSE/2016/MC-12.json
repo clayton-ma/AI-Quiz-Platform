@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "q": {
+    "choice": [
+     60,
+     25,
+     20,
+     50,
+     100,
+     150,
+     300
+    ]
+   },
+   "p": {
+    "expr": "[36,19,51,64,75,84][ti]"
+   },
+   "s": {
+    "expr": "[0.8,0.9,0.7,0.6,0.5,0.4][ti]"
+   },
+   "c0": {
+    "expr": "round((s/(1 + q/100) - 1)*10000)/100"
+   },
+   "c1": {
+    "expr": "round((s*(1 + q/100) - 1)*10000)/100"
+   },
+   "c2": {
+    "expr": "q - p"
+   },
+   "c3": {
+    "expr": "round(((1 - p/100)/(1 + q/100) - 1)*10000)/100"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "q": 60
+  },
+  "constraints": [
+   "abs(c0 - round(c0)) < 1e-9",
+   "abs(c1 - round(c1)) < 1e-9",
+   "abs(c3 - round(c3)) < 1e-9",
+   "c0 != 0",
+   "c1 != 0",
+   "c2 != 0",
+   "c3 != 0",
+   "c0 != c1",
+   "c0 != c2",
+   "c0 != c3",
+   "c1 != c2",
+   "c1 != c3",
+   "c2 != c3"
+  ],
+  "stem": "It is given that $z$ varies directly as $\\sqrt{x}$ and inversely as $y$. If $x$ is decreased by ${{p}}\\%$ and $y$ is increased by ${{q}}\\%$, then $z$",
+  "choices": [
+   {
+    "text": "{{c2 > 0 ? \"is increased by\" : \"is decreased by\"}} ${{abs(c2)}}\\%$.",
+    "value": "c2"
+   },
+   {
+    "text": "{{c1 > 0 ? \"is increased by\" : \"is decreased by\"}} ${{abs(c1)}}\\%$.",
+    "value": "c1"
+   },
+   {
+    "text": "{{c3 > 0 ? \"is increased by\" : \"is decreased by\"}} ${{abs(c3)}}\\%$.",
+    "value": "c3"
+   },
+   {
+    "text": "{{c0 > 0 ? \"is increased by\" : \"is decreased by\"}} ${{abs(c0)}}\\%$.",
+    "value": "c0"
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$z=\\dfrac{k\\sqrt{x}}{y}$. New value $=\\dfrac{k\\sqrt{ {{1 - p/100}}x}}{ {{1 + q/100}}y}=\\dfrac{ {{s}} }{ {{1 + q/100}} }z={{s/(1 + q/100)}}z$",
+   "So $z$ is {{c0 > 0 ? \"increased\" : \"decreased\"}} by ${{abs(c0)}}\\%$."
+  ]
+ },
+ "notes": "Distractor C differs from the paper."
+}

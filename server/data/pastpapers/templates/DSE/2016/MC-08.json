@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "t": {
+    "expr": "4*p + s"
+   },
+   "q": {
+    "expr": "s*t/4"
+   }
+  },
+  "original": {
+   "p": 8,
+   "s": 4
+  },
+  "constraints": [
+   "abs(q - round(q)) < 1e-9"
+  ],
+  "stem": "If $k$ is a constant such that the quadratic equation $x^2+kx+{{p}}k+{{q}}=0$ has equal roots, then $k=$",
+  "choices": [
+   "${{-s}}$",
+   "${{t}}$",
+   "${{-s}}$ or ${{t}}$",
+   "${{-t}}$ or ${{s}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Equal roots: $\\Delta=k^2-4({{p}}k+{{q}})=0\\Rightarrow k^2-{{4*p}}k-{{4*q}}=0$",
+   "$(k+{{s}})(k-{{t}})=0\\Rightarrow k={{-s}}$ or $k={{t}}$"
+  ]
+ },
+ "notes": "Distractors A, B and D differ from the paper."
+}

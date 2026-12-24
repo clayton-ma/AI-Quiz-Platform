@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "g": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "P": {
+    "expr": "combinations(g + 1, b)/combinations(b + g, b)"
+   }
+  },
+  "original": {
+   "b": 4,
+   "g": 5
+  },
+  "constraints": [
+   "b <= g"
+  ],
+  "stem": "If ${{b}}$ boys and ${{g}}$ girls randomly form a queue, find the probability that no boys are next to each other in the queue.",
+  "answer": "${{P|frac}}$",
+  "steps": [
+   "Arrange the girls first: ${{g}}!$ ways. The boys must occupy ${{b}}$ of the ${{g + 1}}$ gaps between/around the girls: $P^{ {{g + 1}} }_{ {{b}} }$ ways.",
+   "Probability $=\\dfrac{ {{g}}!\\times P^{ {{g + 1}} }_{ {{b}} } }{ {{b + g}}! }={{P|frac}}$"
+  ]
+ }
+}

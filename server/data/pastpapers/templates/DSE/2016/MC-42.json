@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cf": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "tc": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "Tt": {
+    "expr": "combinations(cf + tc, k)"
+   },
+   "Pex": {
+    "expr": "combinations(tc, 2)*combinations(cf, k - 2)/Tt"
+   },
+   "P": {
+    "expr": "(sum(map([2, 3, 4, 5], f(j) = (j <= tc and j <= k) ? combinations(tc, j)*combinations(cf, k - j) : 0)))/Tt"
+   }
+  },
+  "original": {
+   "cf": 9,
+   "tc": 3,
+   "k": 4
+  },
+  "constraints": [
+   "k <= tc + 1",
+   "P != Pex",
+   "P != 1 - Pex",
+   "P != 1 - P"
+  ],
+  "stem": "There are ${{cf}}$ cans of coffee and ${{tc}}$ cans of tea in a box. If ${{k}}$ cans are randomly chosen from the box, find the probability that at least $2$ cans of tea are chosen.",
+  "choices": [
+   {
+    "text": "${{P|frac}}$",
+    "value": "P"
+   },
+   {
+    "text": "${{Pex|frac}}$",
+    "value": "Pex"
+   },
+   {
+    "text": "${{1 - Pex|frac}}$",
+    "value": "1 - Pex"
+   },
+   {
+    "text": "${{1 - P|frac}}$",
+    "value": "1 - P"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Total number of ways $=C^{ {{cf + tc}} }_{ {{k}} }={{Tt}}$",
+   "Ways with at least 2 cans of tea $=C^{ {{tc}} }_2C^{ {{cf}} }_{ {{k - 2}} }+C^{ {{tc}} }_3C^{ {{cf}} }_{ {{k - 3}} }+\\cdots={{P*Tt}}$",
+   "Probability $=\\dfrac{ {{P*Tt}} }{ {{Tt}} }={{P|frac}}$"
+  ]
+ },
+ "notes": "Distractors B and C differ from the paper."
+}

@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "p": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "q": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     90
+    ]
+   },
+   "r2": {
+    "expr": "p^2 + q^2 - c/k"
+   },
+   "Rw": {
+    "expr": "abs(p) + abs(q) + 7"
+   }
+  },
+  "original": {
+   "k": 3,
+   "p": 2,
+   "q": -5,
+   "c": 65
+  },
+  "constraints": [
+   "r2 > 0",
+   "gcd(c, k) == 1",
+   "abs(Rw^2 - r2) > 1e-9"
+  ],
+  "stem": "The equation of the circle $C$ is ${{k}}x^2+{{k}}y^2{{-2*k*p|signed}}x{{-2*k*q|signed}}y+{{c}}=0$. Which of the following are true?\nI. The radius of $C$ is ${{Rw}}$.\nII. The origin lies outside $C$.\nIII. The coordinates of the centre of $C$ are $({{p}},{{q}})$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x^2+y^2{{-2*p|signed}}x{{-2*q|signed}}y+{{c/k|frac}}=0$: centre $({{p}},{{q}})$, so III is true.",
+   "Radius $=\\sqrt{ {{p}}^2+({{q}})^2-{{c/k|frac}}}=\\sqrt{ {{r2|frac}}}\\ne {{Rw}}$, so I is false.",
+   "Substituting $(0,0)$: ${{c/k|frac}}>0$, so the origin lies outside $C$: II is true."
+  ]
+ }
+}

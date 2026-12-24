@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "r1": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "F1": {
+    "expr": "a*p + b*p^2"
+   },
+   "F2": {
+    "expr": "a*q + b*q^2"
+   },
+   "V": {
+    "expr": "b*r1^2 + a*r1"
+   },
+   "r2": {
+    "expr": "-a/b - r1"
+   }
+  },
+  "original": {
+   "a": 13,
+   "b": 1,
+   "p": 3,
+   "q": 9,
+   "r1": 5
+  },
+  "constraints": [
+   "gcd(a, b) == 1"
+  ],
+  "stem": "It is given that $f(x)$ is the sum of two parts, one part varies as $x$ and the other part varies as $x^2$. Suppose that $f({{p}})={{F1}}$ and $f({{q}})={{F2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $f(x)$.",
+    "answer": "$f(x)={{a}}x+{{b|coef}}x^2$",
+    "steps": [
+     "Let $f(x)=hx+kx^2$, where $h$ and $k$ are non-zero constants.",
+     "${{p}}h+{{p^2}}k={{F1}}\\Rightarrow h+{{p|coef}}k={{F1/p|frac}}$ and ${{q}}h+{{q^2}}k={{F2}}\\Rightarrow h+{{q}}k={{F2/q|frac}}$",
+     "Subtracting: ${{q - p}}k={{F2/q - F1/p|frac}}\\Rightarrow k={{b}}$, and then $h={{a}}$.",
+     "$f(x)={{a}}x+{{b|coef}}x^2$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Solve the equation $f(x)={{V}}$.",
+    "answer": "$x={{r1}}$ or $x={{r2|frac}}$",
+    "steps": [
+     "${{b|coef}}x^2+{{a}}x-{{V}}=0$",
+     "$(x-{{r1}})({{b|coef}}x+{{b*r1 + a}})=0$",
+     "$x={{r1}}$ or $x={{r2|frac}}$"
+    ]
+   }
+  ]
+ }
+}

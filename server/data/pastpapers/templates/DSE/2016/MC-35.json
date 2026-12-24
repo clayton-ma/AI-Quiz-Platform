@@ -1,0 +1,247 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "w1": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "w2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "a": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "b": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "Y0": {
+    "expr": "4*u"
+   },
+   "X1": {
+    "expr": "4*w1"
+   },
+   "X2": {
+    "expr": "X1 + 4*w2"
+   },
+   "y1": {
+    "expr": "u"
+   },
+   "y2": {
+    "expr": "2*u"
+   },
+   "xP": {
+    "expr": "X1*3/4"
+   },
+   "xQ": {
+    "expr": "X2*3/4"
+   },
+   "xR": {
+    "expr": "X2/2"
+   },
+   "xS": {
+    "expr": "X1/2"
+   },
+   "vP": {
+    "expr": "a*y1 - b*xP + c"
+   },
+   "vQ": {
+    "expr": "a*y1 - b*xQ + c"
+   },
+   "vR": {
+    "expr": "a*y2 - b*xR + c"
+   },
+   "vS": {
+    "expr": "a*y2 - b*xS + c"
+   },
+   "M": {
+    "expr": "max(vP, vQ, vR, vS)"
+   }
+  },
+  "original": {
+   "u": 6,
+   "w1": 3,
+   "w2": 3,
+   "a": 7,
+   "b": 5,
+   "c": 3
+  },
+  "constraints": [
+   "(vP == M) + (vQ == M) + (vR == M) + (vS == M) == 1"
+  ],
+  "stem": "In the figure, $PQ$ and $SR$ are parallel to the $x$-axis. If $(x,y)$ is a point lying in the shaded region $PQRS$ (including the boundary), at which point does ${{a|coef}}y{{-b|sc}}x+{{c}}$ attain its greatest value?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    "-0.15*X2",
+    "1.15*X2",
+    "-0.15*Y0",
+    "1.1*Y0"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "points": {
+    "T": [
+     0,
+     "Y0"
+    ],
+    "U": [
+     "X1",
+     0
+    ],
+    "V": [
+     "X2",
+     0
+    ],
+    "P": [
+     "xP",
+     "y1"
+    ],
+    "Q": [
+     "xQ",
+     "y1"
+    ],
+    "R": [
+     "xR",
+     "y2"
+    ],
+    "S": [
+     "xS",
+     "y2"
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "U"
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "y1"
+     ],
+     "to": "Q",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "y2"
+     ],
+     "to": "R",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.07*X2",
+      "Y0"
+     ],
+     "text": "{{Y0}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.07*X2",
+      "y2"
+     ],
+     "text": "{{y2}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.07*X2",
+      "y1"
+     ],
+     "text": "{{y1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "X1",
+      "-0.08*Y0"
+     ],
+     "text": "{{X1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "X2",
+      "-0.08*Y0"
+     ],
+     "text": "{{X2}}"
+    }
+   ]
+  },
+  "choices": [
+   "$P$",
+   "$Q$",
+   "$R$",
+   "$S$"
+  ],
+  "correct": "vP == M ? 0 : (vQ == M ? 1 : (vR == M ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "The greatest value is attained at a vertex: $P({{xP}},{{y1}})$, $Q({{xQ}},{{y1}})$, $R({{xR}},{{y2}})$, $S({{xS}},{{y2}})$.",
+   "Values: $P:{{vP}}$, $Q:{{vQ}}$, $R:{{vR}}$, $S:{{vS}}$.",
+   "The greatest value ${{M}}$ is attained at {{vP == M ? \"P\" : (vQ == M ? \"Q\" : (vR == M ? \"R\" : \"S\"))}}."
+  ]
+ }
+}

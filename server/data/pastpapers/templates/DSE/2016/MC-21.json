@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AD=$",
+  "figure": {
+   "width": 230,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     5
+    ],
+    "B": [
+     3.6,
+     2.6
+    ],
+    "C": [
+     4.4,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "a"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "c"
+    }
+   ]
+  },
+  "choices": [
+   "$AB\\cos a+BC\\cos c$",
+   "$AB\\cos a+BC\\sin c$",
+   "$AB\\sin a+BC\\cos c$",
+   "$AB\\sin a+BC\\sin c$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The vertical drop from $A$ to the level of $B$ is $AB\\cos a$ ($a$ is measured from the vertical $AD$).",
+   "The height of $B$ above $DC$ is $BC\\sin c$ ($c$ is measured from the horizontal $DC$).",
+   "$AD=AB\\cos a+BC\\sin c$"
+  ]
+ }
+}

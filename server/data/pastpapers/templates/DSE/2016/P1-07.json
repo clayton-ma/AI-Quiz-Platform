@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     4,
+     20
+    ]
+   },
+   "al": {
+    "int": [
+     10,
+     280
+    ],
+    "step": 5
+   },
+   "be": {
+    "expr": "al + 60"
+   }
+  },
+  "original": {
+   "R": 12,
+   "al": 75
+  },
+  "constraints": [
+   "be < 360"
+  ],
+  "stem": "In a polar coordinate system, $O$ is the pole. The polar coordinates of the points $A$ and $B$ are $({{R}},{{al}}^\\circ)$ and $({{R}},{{be}}^\\circ)$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find $\\angle AOB$.",
+    "answer": "$60^\\circ$",
+    "steps": [
+     "$\\angle AOB={{be}}^\\circ-{{al}}^\\circ=60^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the perimeter of $\\triangle AOB$.",
+    "answer": "${{3*R}}$",
+    "steps": [
+     "$OA=OB={{R}}$, so $\\angle OAB=\\angle OBA=\\dfrac{180^\\circ-60^\\circ}{2}=60^\\circ$ and $\\triangle AOB$ is equilateral.",
+     "Perimeter $=3\\times {{R}}={{3*R}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Write down the number of folds of rotational symmetry of $\\triangle AOB$.",
+    "answer": "$3$",
+    "steps": [
+     "An equilateral triangle has 3-fold rotational symmetry."
+    ]
+   }
+  ]
+ }
+}

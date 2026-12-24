@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     3,
+     2,
+     5,
+     6,
+     7
+    ]
+   },
+   "a1": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "n": {
+    "int": [
+     51,
+     99
+    ],
+    "step": 2
+   },
+   "fl": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "A3": {
+    "expr": "a1*s"
+   },
+   "A7": {
+    "expr": "a1*s^3"
+   },
+   "rt": {
+    "expr": "sqrt(s)"
+   },
+   "Sp": {
+    "expr": "a1*(rt^n - 1)/(rt - 1)"
+   },
+   "Sm": {
+    "expr": "a1*(1 + rt^n)/(1 + rt)"
+   },
+   "Ep": {
+    "expr": "floor(log10(Sp))"
+   },
+   "Em": {
+    "expr": "floor(log10(Sm))"
+   },
+   "mT": {
+    "expr": "fl == 0 ? floor(Sp/10^Ep) : floor(Sm/10^Em)"
+   },
+   "eT": {
+    "expr": "fl == 0 ? Ep : Em"
+   },
+   "T": {
+    "expr": "mT*10^eT"
+   }
+  },
+  "original": {
+   "s": 3,
+   "a1": 7,
+   "n": 99,
+   "fl": 0
+  },
+  "constraints": [
+   "T > Sm or fl == 1",
+   "T < Sm or fl == 0",
+   "T < Sp"
+  ],
+  "stem": "Let $a_n$ be the $n$th term of a geometric sequence. If $a_3={{A3}}$ and $a_7={{A7}}$, which of the following must be true?\nI. The common ratio of the sequence is less than $1$.\nII. Some of the terms of the sequence are irrational numbers.\nIII. The sum of the first ${{n}}$ terms of the sequence is greater than ${{mT}}\\times10^{ {{eT}} }$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "fl == 1 ? 3 : 1",
+  "order": "fixed",
+  "steps": [
+   "$r^4=\\dfrac{ {{A7}} }{ {{A3}} }={{s^2}}\\Rightarrow r=\\sqrt{ {{s}} }$ or $r=-\\sqrt{ {{s}} }$. If $r=\\sqrt{ {{s}} }>1$, I is false, so I need not be true.",
+   "$a_1=\\dfrac{ {{A3}} }{ {{s}} }={{a1}}$ and $a_2={{a1}}r=\\pm{{a1}}\\sqrt{ {{s}} }$, which is irrational. So II is true.",
+   "If $r=\\sqrt{ {{s}} }$: $S_{ {{n}} }\\approx {{Sp|sci(3)}}$; if $r=-\\sqrt{ {{s}} }$: $S_{ {{n}} }\\approx {{Sm|sci(3)}}$.",
+   "{{fl == 1 ? \"Both sums exceed the given value, so III must be true.\" : \"The second sum does not exceed the given value, so III need not be true.\"}}"
+  ]
+ }
+}

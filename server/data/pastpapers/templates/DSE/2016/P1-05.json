@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "int": [
+     40,
+     150
+    ],
+    "step": 5
+   },
+   "pc": {
+    "choice": [
+     20,
+     25,
+     40,
+     50,
+     60,
+     80
+    ]
+   },
+   "M": {
+    "expr": "F*(100 + pc)/100"
+   },
+   "N": {
+    "expr": "F + M"
+   }
+  },
+  "original": {
+   "F": 75,
+   "pc": 40
+  },
+  "constraints": [
+   "abs(M - round(M)) < 1e-9"
+  ],
+  "stem": "In a recreation club, there are ${{N}}$ members and the number of male members is ${{pc}}\\%$ more than the number of female members. Find the difference of the number of male members and the number of female members.",
+  "answer": "${{M - F}}$",
+  "steps": [
+   "Let $f$ be the number of female members. Then the number of male members is ${{(100 + pc)/100}}f$.",
+   "$f+{{(100 + pc)/100}}f={{N}}\\Rightarrow {{(200 + pc)/100}}f={{N}}\\Rightarrow f={{F}}$",
+   "Number of male members $={{M}}$, so the difference $={{M}}-{{F}}={{M - F}}$."
+  ]
+ }
+}

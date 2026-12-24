@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "peter": {
+    "name": "male"
+   },
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "ri": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     -1,
+     1
+    ]
+   },
+   "R": {
+    "expr": "[3,4,5,8,12,7][ti]*s"
+   },
+   "H": {
+    "expr": "[4,3,12,15,5,24][ti]*s"
+   },
+   "L": {
+    "expr": "[5,5,13,17,13,25][ti]*s"
+   },
+   "m": {
+    "expr": "[3,1,2,3,4,2][ri]"
+   },
+   "n": {
+    "expr": "[4,2,3,5,5,5][ri]"
+   },
+   "h1": {
+    "expr": "H*m/n"
+   },
+   "V2": {
+    "expr": "R^2*H/3"
+   },
+   "P": {
+    "expr": "V2*(1 - (m/n)^3)"
+   },
+   "A": {
+    "expr": "pi*R*L"
+   },
+   "T": {
+    "expr": "(round(A/100) + d)*100"
+   }
+  },
+  "original": {
+   "peter": "Peter",
+   "ti": 1,
+   "s": 4,
+   "ri": 1,
+   "d": 0
+  },
+  "constraints": [
+   "abs(h1 - round(h1)) < 1e-9",
+   "abs(V2 - round(V2)) < 1e-9",
+   "abs(P - round(P)) < 1e-9",
+   "abs(A - T) > 8",
+   "T > 0"
+  ],
+  "stem": "An inverted right circular conical vessel contains some milk. The vessel is held vertically. The depth of milk in the vessel is ${{h1}}\\text{ cm}$. {{peter}} then pours ${{P}}\\pi\\text{ cm}^3$ of milk into the vessel without overflowing. He now finds that the depth of milk in the vessel is ${{H}}\\text{ cm}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Express the final volume of milk in the vessel in terms of $\\pi$.",
+    "answer": "${{V2}}\\pi\\text{ cm}^3$",
+    "steps": [
+     "Let $V\\text{ cm}^3$ be the final volume. By similar figures, $\\dfrac{V-{{P}}\\pi}{V}=\\left(\\dfrac{ {{h1}} }{ {{H}} }\\right)^3$.",
+     "$1-\\dfrac{ {{P}}\\pi}{V}={{(m/n)^3|frac}}\\Rightarrow V=\\dfrac{ {{P}}\\pi}{ {{1 - (m/n)^3|frac}} }={{V2}}\\pi$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "{{peter}} claims that the final area of the wet curved surface of the vessel is at least ${{T}}\\text{ cm}^2$. Do you agree? Explain your answer.",
+    "answer": "{{A >= T ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "Let $r\\text{ cm}$ be the final radius of the milk surface: $\\dfrac13\\pi r^2({{H}})={{V2}}\\pi\\Rightarrow r={{R}}$",
+     "Slant height $=\\sqrt{ {{R}}^2+{{H}}^2}={{L}}\\text{ cm}$",
+     "Wet curved surface area $=\\pi({{R}})({{L}})={{R*L}}\\pi\\approx {{A|sf(4)}}\\text{ cm}^2$, which is {{A >= T ? \"at least\" : \"less than\"}} ${{T}}\\text{ cm}^2$.",
+     "{{A >= T ? \"So I agree.\" : \"So I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

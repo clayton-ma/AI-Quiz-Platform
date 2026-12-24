@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     15
+    ]
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "Make $x$ the subject of the formula $Ax=({{k}}x+B)C$.",
+  "answer": "$x=\\dfrac{BC}{A-{{k}}C}$",
+  "steps": [
+   "$Ax={{k}}Cx+BC$",
+   "$Ax-{{k}}Cx=BC\\Rightarrow x(A-{{k}}C)=BC$",
+   "$x=\\dfrac{BC}{A-{{k}}C}$"
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "PX": {
+    "int": [
+     30,
+     80
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "M": {
+    "int": [
+     20,
+     70
+    ]
+   },
+   "Yc": {
+    "expr": "((a + b)*M - a*PX)/b"
+   },
+   "D1": {
+    "expr": "2*M - PX"
+   },
+   "D2": {
+    "expr": "((a + b)*M - b*PX)/a"
+   },
+   "D3": {
+    "expr": "(PX + M)/2"
+   }
+  },
+  "original": {
+   "PX": 42,
+   "a": 3,
+   "b": 2,
+   "M": 36
+  },
+  "constraints": [
+   "abs(Yc - round(Yc)) < 1e-9",
+   "abs(D2 - round(D2)) < 1e-9",
+   "abs(D3 - round(D3)) < 1e-9",
+   "a != b",
+   "Yc > 0",
+   "Yc < M",
+   "D1 > 0",
+   "D2 > 0",
+   "Yc != D1",
+   "Yc != D2",
+   "Yc != D3",
+   "D1 != D2",
+   "D1 != D3",
+   "D2 != D3"
+  ],
+  "stem": "The cost of flour of brand $X$ is $\\${{PX}}/\\text{kg}$. If ${{a}}\\text{ kg}$ of flour of brand $X$ and ${{b}}\\text{ kg}$ of flour of brand $Y$ are mixed so that the cost of the mixture is $\\${{M}}/\\text{kg}$, find the cost of flour of brand $Y$.",
+  "choices": [
+   {
+    "text": "$\\${{Yc}}/\\text{kg}$",
+    "value": "Yc"
+   },
+   {
+    "text": "$\\${{D1}}/\\text{kg}$",
+    "value": "D1"
+   },
+   {
+    "text": "$\\${{D2}}/\\text{kg}$",
+    "value": "D2"
+   },
+   {
+    "text": "$\\${{D3}}/\\text{kg}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the cost of brand $Y$ be $\\$y/\\text{kg}$: ${{a}}({{PX}})+{{b}}y=({{a}}+{{b}})({{M}})$",
+   "${{b}}y={{(a + b)*M - a*PX}}\\Rightarrow y={{Yc}}$"
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "m": {
+    "int": [
+     -20,
+     20
+    ],
+    "not": [
+     0
+    ]
+   },
+   "h": {
+    "expr": "-m*a/c"
+   },
+   "k": {
+    "expr": "-h*a/b"
+   },
+   "D1": {
+    "expr": "h*b/a"
+   },
+   "D2": {
+    "expr": "-h*b/a"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 3,
+   "c": 5,
+   "m": 15
+  },
+  "constraints": [
+   "abs(h - round(h)) < 1e-9",
+   "abs(k - round(k)) < 1e-9",
+   "abs(D1 - round(D1)) < 1e-9",
+   "a != b",
+   "h != 0",
+   "k != D2",
+   "k != D1",
+   "h != D1",
+   "h != D2",
+   "abs(k) <= 40"
+  ],
+  "stem": "If the straight lines $hx+ky{{m|signed}}=0$ and ${{a|coef}}x+{{b|coef}}y-{{c}}=0$ are perpendicular to each other and intersect at a point on the $x$-axis, then $k=$",
+  "choices": [
+   {
+    "text": "${{h}}$",
+    "value": "h"
+   },
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "The second line meets the $x$-axis at $\\left({{c/a|frac}},0\\right)$, which lies on the first line: ${{c/a|frac}}h{{m|signed}}=0\\Rightarrow h={{h}}$",
+   "Perpendicular: $\\left(-\\dfrac{h}{k}\\right)\\left(-\\dfrac{ {{a}} }{ {{b}} }\\right)=-1\\Rightarrow {{a}}h=-{{b}}k\\Rightarrow k={{k}}$"
+  ]
+ },
+ "notes": "Distractors B and C differ from the paper."
+}

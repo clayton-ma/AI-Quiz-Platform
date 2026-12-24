@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 7
+  },
+  "stem": "Let $u=\\dfrac{ {{k}} }{a+i}$ and $v=\\dfrac{ {{k}} }{a-i}$, where $a$ is a real number. Which of the following must be true?\nI. $uv$ is a rational number.\nII. The real part of $u$ is equal to the real part of $v$.\nIII. The imaginary part of $\\dfrac1u$ is equal to the imaginary part of $\\dfrac1v$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$uv=\\dfrac{ {{k^2}} }{a^2+1}$, which need not be rational (e.g. $a=\\sqrt[4]{2}$). So I need not be true.",
+   "$u=\\dfrac{ {{k}}(a-i)}{a^2+1}$ and $v=\\dfrac{ {{k}}(a+i)}{a^2+1}$: both real parts are $\\dfrac{ {{k}}a}{a^2+1}$, so II is true.",
+   "$\\dfrac1u=\\dfrac{a+i}{ {{k}} }$ and $\\dfrac1v=\\dfrac{a-i}{ {{k}} }$: imaginary parts $\\dfrac1{ {{k}} }$ and $-\\dfrac1{ {{k}} }$, so III is false."
+  ]
+ }
+}

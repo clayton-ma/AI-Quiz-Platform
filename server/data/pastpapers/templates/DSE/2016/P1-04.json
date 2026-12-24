@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "k": 5,
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "q > p"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "${{k}}m-{{k*p}}n$",
+    "answer": "${{k}}(m-{{p|coef}}n)$",
+    "steps": [
+     "${{k}}m-{{k*p}}n={{k}}(m-{{p|coef}}n)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "$m^2+{{q - p|coef}}mn-{{p*q}}n^2$",
+    "answer": "$(m+{{q}}n)(m-{{p|coef}}n)$",
+    "steps": [
+     "$m^2+{{q - p|coef}}mn-{{p*q}}n^2=(m+{{q}}n)(m-{{p|coef}}n)$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "$m^2+{{q - p|coef}}mn-{{p*q}}n^2-{{k}}m+{{k*p}}n$",
+    "answer": "$(m-{{p|coef}}n)(m+{{q}}n-{{k}})$",
+    "steps": [
+     "$=(m+{{q}}n)(m-{{p|coef}}n)-{{k}}(m-{{p|coef}}n)$",
+     "$=(m-{{p|coef}}n)(m+{{q}}n-{{k}})$"
+    ]
+   }
+  ]
+ }
+}

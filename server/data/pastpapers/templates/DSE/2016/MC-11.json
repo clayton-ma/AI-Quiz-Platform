@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "X": {
+    "expr": "q*a - p"
+   },
+   "Y": {
+    "expr": "q*b + p*c"
+   },
+   "g": {
+    "expr": "gcd(X, Y)"
+   },
+   "X2": {
+    "expr": "q*a + p"
+   },
+   "g2": {
+    "expr": "gcd(X2, Y)"
+   },
+   "Y3": {
+    "expr": "q*b - p*c"
+   },
+   "g3": {
+    "expr": "gcd(X, Y3)"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 4,
+   "c": 2,
+   "p": 5,
+   "q": 6
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "p < q",
+   "X > 0",
+   "Y3 > 0",
+   "a != b"
+  ],
+  "stem": "If $x$ and $y$ are non-zero numbers such that $({{a}}y-{{b}}x):({{c}}x+y)={{p}}:{{q}}$, then $x:y=$",
+  "choices": [
+   "${{X2/g2}}:{{Y/g2}}$",
+   "${{X/g3}}:{{Y3/g3}}$",
+   "${{Y/g}}:{{X/g}}$",
+   "${{X/g}}:{{Y/g}}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "${{q}}({{a}}y-{{b}}x)={{p}}({{c}}x+y)$",
+   "${{q*a}}y-{{q*b}}x={{p*c}}x+{{p}}y\\Rightarrow {{X}}y={{Y}}x$",
+   "$x:y={{X}}:{{Y}}={{X/g}}:{{Y/g}}$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

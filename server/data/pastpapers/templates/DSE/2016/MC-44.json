@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "expr": "[45, 46, 47, 48, 55, 55, 56, 58, 63, 65, 65, 66, 69, 69, 70, 70, 71, 80, 82, 85]"
+   },
+   "mu": {
+    "expr": "mean(L)"
+   },
+   "sd": {
+    "expr": "std(L, \"uncorrected\")"
+   },
+   "z": {
+    "expr": "(85 - mu)/sd"
+   }
+  },
+  "original": {},
+  "stem": "The stem-and-leaf diagram below shows the distribution of the scores (in marks) of a group of students in a test. Ada gets the highest score in the test.\nWhich of the following is/are true?\nI. The upper quartile of the distribution is $55$ marks.\nII. The standard score of Ada in the test is lower than $2$.\nIII. The standard deviation of the distribution is greater than $12$ marks.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "4",
+     "5  6  7  8"
+    ],
+    [
+     "5",
+     "5  5  6  8"
+    ],
+    [
+     "6",
+     "3  5  5  6  9  9"
+    ],
+    [
+     "7",
+     "0  0  1"
+    ],
+    [
+     "8",
+     "0  2  5"
+    ]
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "There are $20$ scores. The upper quartile $=\\dfrac{69+70}{2}=69.5$ marks ($55$ is the lower quartile), so I is false.",
+   "Mean $={{mu}}$ marks and standard deviation $\\approx {{sd|sf(4)}}$ marks, so III is false.",
+   "Ada's standard score $=\\dfrac{85-{{mu}}}{ {{sd|sf(4)}} }\\approx {{z|sf(3)}}<2$, so II is true."
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "choice": [
+     60,
+     30,
+     36,
+     40,
+     45,
+     72,
+     90,
+     120
+    ]
+   },
+   "r1": {
+    "int": [
+     6,
+     40
+    ]
+   },
+   "dr": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "r2": {
+    "expr": "r1 + dr"
+   },
+   "S": {
+    "expr": "th/360*(r2^2 - r1^2)"
+   },
+   "AOB": {
+    "expr": "th/360*r1^2"
+   },
+   "L": {
+    "expr": "th/180*r2"
+   },
+   "th1": {
+    "expr": "k == 1 or k == 3 ? th : 2*th"
+   },
+   "A2": {
+    "expr": "k == 2 or k == 4 ? AOB : th/180*r1"
+   },
+   "u": {
+    "expr": "1/r2"
+   }
+  },
+  "original": {
+   "th": 60,
+   "r1": 33,
+   "dr": 6,
+   "k": 1
+  },
+  "constraints": [
+   "abs(S - round(S)) < 1e-9",
+   "abs(L - round(L)) < 1e-9",
+   "th1 < 360",
+   "abs(A2 - AOB) > 1e-9 or k == 2 or k == 4"
+  ],
+  "stem": "In the figure, $OAB$ and $OCD$ are sectors with centre $O$, where $OA={{r1}}\\text{ cm}$ and $OC={{r2}}\\text{ cm}$. The area of the shaded region $ABDC$ is ${{S}}\\pi\\text{ cm}^2$. Which of the following is/are true?\nI. The angle of the sector $OAB$ is ${{th1}}^\\circ$.\nII. The area of the sector $OAB$ is ${{A2|frac}}\\pi\\text{ cm}^2$.\nIII. The perimeter of the sector $OCD$ is ${{k >= 3 ? 2*r2 : \"\"}}{{k >= 3 ? \"+\" : \"\"}}{{L}}\\pi\\text{ cm}$.",
+  "figure": {
+   "width": 230,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "r1*u*cosd(-th/2)",
+     "r1*u*sind(-th/2)"
+    ],
+    "B": [
+     "r1*u*cosd(th/2)",
+     "r1*u*sind(th/2)"
+    ],
+    "C": [
+     "cosd(-th/2)",
+     "sind(-th/2)"
+    ],
+    "D": [
+     "cosd(th/2)",
+     "sind(th/2)"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       "r1*u*cosd(-th/2 + th*0/8)",
+       "r1*u*sind(-th/2 + th*0/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*1/8)",
+       "r1*u*sind(-th/2 + th*1/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*2/8)",
+       "r1*u*sind(-th/2 + th*2/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*3/8)",
+       "r1*u*sind(-th/2 + th*3/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*4/8)",
+       "r1*u*sind(-th/2 + th*4/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*5/8)",
+       "r1*u*sind(-th/2 + th*5/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*6/8)",
+       "r1*u*sind(-th/2 + th*6/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*7/8)",
+       "r1*u*sind(-th/2 + th*7/8)"
+      ],
+      [
+       "r1*u*cosd(-th/2 + th*8/8)",
+       "r1*u*sind(-th/2 + th*8/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*8/8)",
+       "1*sind(-th/2 + th*8/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*7/8)",
+       "1*sind(-th/2 + th*7/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*6/8)",
+       "1*sind(-th/2 + th*6/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*5/8)",
+       "1*sind(-th/2 + th*5/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*4/8)",
+       "1*sind(-th/2 + th*4/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*3/8)",
+       "1*sind(-th/2 + th*3/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*2/8)",
+       "1*sind(-th/2 + th*2/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*1/8)",
+       "1*sind(-th/2 + th*1/8)"
+      ],
+      [
+       "1*cosd(-th/2 + th*0/8)",
+       "1*sind(-th/2 + th*0/8)"
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": "r1*u",
+     "from": "-th/2",
+     "to": "th/2"
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 1,
+     "from": "-th/2",
+     "to": "th/2"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "k - 1",
+  "order": "fixed",
+  "steps": [
+   "Let $\\theta$ be the angle of the sectors: $\\dfrac{\\theta}{360^\\circ}\\pi({{r2}}^2-{{r1}}^2)={{S}}\\pi\\Rightarrow\\theta={{th}}^\\circ$. So I is {{k == 1 or k == 3 ? \"true\" : \"false\"}}.",
+   "Area of sector $OAB=\\dfrac{ {{th}}^\\circ}{360^\\circ}\\pi({{r1}})^2={{AOB|frac}}\\pi\\text{ cm}^2$, so II is {{k == 2 or k == 4 ? \"true\" : \"false\"}}.",
+   "Perimeter of sector $OCD=2({{r2}})+\\dfrac{ {{th}}^\\circ}{360^\\circ}\\cdot2\\pi({{r2}})=({{2*r2}}+{{L}}\\pi)\\text{ cm}$, so III is {{k >= 3 ? \"true\" : \"false\"}}."
+  ]
+ }
+}

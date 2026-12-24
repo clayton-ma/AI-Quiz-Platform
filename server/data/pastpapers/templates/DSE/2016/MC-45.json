@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "int": [
+     4,
+     64
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     12
+    ]
+   }
+  },
+  "original": {
+   "v": 49,
+   "k": 4,
+   "c": 9
+  },
+  "stem": "The variance of a set of numbers is ${{v}}$. Each number of the set is multiplied by ${{k}}$ and then ${{c}}$ is added to each resulting number to form a new set of numbers. Find the variance of the new set of numbers.",
+  "choices": [
+   "${{k*v}}$",
+   "${{k*v + c}}$",
+   "${{k^2*v}}$",
+   "${{k^2*v + c}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Adding a constant does not change the variance; multiplying by ${{k}}$ multiplies the variance by ${{k}}^2$.",
+   "New variance $={{k}}^2\\times {{v}}={{k^2*v}}$"
+  ]
+ }
+}

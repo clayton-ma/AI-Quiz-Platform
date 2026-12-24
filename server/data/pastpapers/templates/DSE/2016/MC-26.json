@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x1": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "y1": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "x2": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "y2": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "den": {
+    "expr": "4*(x2 - x1) + 2*(y2 - y1)"
+   },
+   "t": {
+    "expr": "(x2^2 + y2^2 - x1^2 - y1^2)/den"
+   },
+   "X": {
+    "expr": "2*t"
+   }
+  },
+  "original": {
+   "x1": 9,
+   "y1": -2,
+   "x2": -1,
+   "y2": 8,
+   "sh": 1
+  },
+  "constraints": [
+   "den != 0",
+   "abs(X - round(X)) < 1e-9",
+   "X - sh >= 1",
+   "X <= 12",
+   "x1 != x2"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{x1}},{{y1}})$ and $({{x2}},{{y2}})$ respectively. If $C$ is a point lying on the straight line $x-2y=0$ such that $AC=BC$, then the $x$-coordinate of $C$ is",
+  "choices": [
+   "${{X - sh}}$",
+   "${{X + 1 - sh}}$",
+   "${{X + 2 - sh}}$",
+   "${{X + 3 - sh}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Let $C=(2t,t)$. $AC^2=BC^2$: $(2t-{{x1}})^2+(t{{-y1|signed}})^2=(2t{{-x2|signed}})^2+(t{{-y2|signed}})^2$",
+   "${{den}}t={{x2^2 + y2^2 - x1^2 - y1^2}}\\Rightarrow t={{t|frac}}$, so the $x$-coordinate is ${{X}}$."
+  ]
+ }
+}

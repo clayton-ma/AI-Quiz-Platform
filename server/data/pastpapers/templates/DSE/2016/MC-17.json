@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     106,
+     130
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "2*th - 180"
+   },
+   "D1": {
+    "expr": "th/2"
+   },
+   "D2": {
+    "expr": "180 - th"
+   },
+   "D3": {
+    "expr": "ans + 14"
+   },
+   "CE": {
+    "expr": "3/cosd(180 - th)"
+   },
+   "w": {
+    "expr": "CE + 2.5"
+   }
+  },
+  "original": {
+   "th": 114
+  },
+  "constraints": [
+   "ans != D1",
+   "ans != D2",
+   "D1 != D2",
+   "D3 != D1",
+   "D3 != D2"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$ is a point lying on $CD$ such that $BE=CE$. If $\\angle ADC={{th}}^\\circ$, then $\\angle ABE=$",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "w",
+     0
+    ],
+    "D": [
+     "6*cosd(180 - th)",
+     "6*sind(180 - th)"
+    ],
+    "C": [
+     "w + 6*cosd(180 - th)",
+     "6*sind(180 - th)"
+    ],
+    "E": [
+     "w + 6*cosd(180 - th) - CE",
+     "6*sind(180 - th)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "E",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D1}}^\\circ$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D3}}^\\circ$",
+    "value": "D3"
+   },
+   {
+    "text": "${{D2}}^\\circ$",
+    "value": "D2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle BCE=180^\\circ-{{th}}^\\circ={{180 - th}}^\\circ$ (int. $\\angle$s, $AD\\parallel BC$)",
+   "$\\angle EBC=\\angle BCE={{180 - th}}^\\circ$ (base $\\angle$s, isos. $\\triangle$)",
+   "$\\angle ABC=\\angle ADC={{th}}^\\circ$ (opp. $\\angle$s of //gram), so $\\angle ABE={{th}}^\\circ-{{180 - th}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

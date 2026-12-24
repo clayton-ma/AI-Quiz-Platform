@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "L": {
+    "int": [
+     -15,
+     -2
+    ]
+   },
+   "c": {
+    "int": [
+     -9,
+     -1
+    ]
+   },
+   "a": {
+    "expr": "k*b + (k - 1)*L"
+   }
+  },
+  "original": {
+   "k": 6,
+   "b": 11,
+   "L": -12,
+   "c": -5
+  },
+  "constraints": [
+   "c >= L",
+   "a != 0"
+  ],
+  "stem": "Consider the compound inequality \\[x{{a|sc}}<{{k}}(x+{{b}})\\quad\\text{or}\\quad x\\le {{c}}\\qquad\\cdots\\cdots(*).\\]",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Solve $(*)$.",
+    "answer": "all real numbers",
+    "steps": [
+     "$x{{a|sc}}<{{k}}x+{{k*b}}\\Rightarrow {{a - k*b}}<{{k - 1|coef}}x\\Rightarrow x>{{L}}$",
+     "So $(*)$ means $x>{{L}}$ or $x\\le {{c}}$. Since ${{c}}\\ge {{L}}$, every real number satisfies at least one of them.",
+     "The solution is all real numbers."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the greatest negative integer satisfying $(*)$.",
+    "answer": "$-1$",
+    "steps": [
+     "All real numbers satisfy $(*)$, so the greatest negative integer is $-1$."
+    ]
+   }
+  ]
+ }
+}

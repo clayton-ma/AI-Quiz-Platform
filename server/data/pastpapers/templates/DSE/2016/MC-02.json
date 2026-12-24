@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     15
+    ]
+   }
+  },
+  "original": {
+   "k": 3
+  },
+  "stem": "If $\\dfrac{a}{x}+\\dfrac{b}{y}={{k}}$, then $x=$",
+  "choices": [
+   "$\\dfrac{ay}{ {{k}}y-b}$",
+   "$\\dfrac{ay}{b-{{k}}y}$",
+   "$\\dfrac{by}{ {{k}}y-a}$",
+   "$\\dfrac{by}{a-{{k}}y}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{a}{x}={{k}}-\\dfrac{b}{y}=\\dfrac{ {{k}}y-b}{y}$",
+   "$x=\\dfrac{ay}{ {{k}}y-b}$"
+  ]
+ }
+}

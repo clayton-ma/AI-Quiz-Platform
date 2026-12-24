@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     -9,
+     -1
+    ]
+   },
+   "dd": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "U": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "expr": "dd + rr"
+   },
+   "q": {
+    "expr": "-dd*L"
+   },
+   "n": {
+    "expr": "m*U"
+   }
+  },
+  "original": {
+   "L": -7,
+   "dd": 3,
+   "rr": 2,
+   "U": 3,
+   "m": 6
+  },
+  "stem": "The solution of $-{{p}}x>{{q}}-{{rr|coef}}x$ and ${{m}}x-{{n}}<0$ is",
+  "choices": [
+   "$x<{{L}}$",
+   "$x<{{U}}$",
+   "${{L}}<x<{{U}}$",
+   "$x<{{L}}$ or $x>{{U}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$-{{p}}x>{{q}}-{{rr|coef}}x\\Rightarrow -{{dd}}x>{{q}}\\Rightarrow x<{{L}}$",
+   "${{m}}x-{{n}}<0\\Rightarrow x<{{U}}$",
+   "Both hold: $x<{{L}}$."
+  ]
+ }
+}

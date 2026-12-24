@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following must be true?\nI. $a+c=180^\\circ$\nII. $a+b-c=180^\\circ$\nIII. $b+c=360^\\circ$",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "S": [
+     0,
+     0
+    ],
+    "P": [
+     1.6,
+     0.4
+    ],
+    "Q": [
+     2.6,
+     -0.6
+    ],
+    "R": [
+     2.45,
+     -1.85
+    ],
+    "E": [
+     4.05,
+     -1.45
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "P",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "E",
+     "arrow": true
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "Q",
+     "to": "S",
+     "label": "c"
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "label": "b",
+     "reflex": true
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "E",
+     "to": "Q",
+     "label": "a"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Draw a line through the middle vertex parallel to the two arrowed lines.",
+   "The non-reflex angle at the middle vertex is $360^\\circ-b=(180^\\circ-c)+a$ (int. $\\angle$s and alt. $\\angle$s, // lines).",
+   "So $a+b-c=180^\\circ$: II must be true. I and III depend on the actual sizes of the angles, so they need not be true."
+  ]
+ }
+}

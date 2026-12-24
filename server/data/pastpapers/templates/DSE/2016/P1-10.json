@@ -1,0 +1,119 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x1": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "y1": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "x2": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "y2": {
+    "int": [
+     -3,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "dT": {
+    "int": [
+     -3,
+     3
+    ],
+    "not": [
+     0
+    ]
+   },
+   "A0": {
+    "expr": "2*(x2 - x1)"
+   },
+   "B0": {
+    "expr": "2*(y2 - y1)"
+   },
+   "C0": {
+    "expr": "x1^2 + y1^2 - x2^2 - y2^2"
+   },
+   "g": {
+    "expr": "gcd(gcd(A0, B0), C0)*sign(A0)"
+   },
+   "A": {
+    "expr": "A0/g"
+   },
+   "B": {
+    "expr": "B0/g"
+   },
+   "C": {
+    "expr": "C0/g"
+   },
+   "H": {
+    "expr": "-C/A"
+   },
+   "Kk": {
+    "expr": "-C/B"
+   },
+   "D": {
+    "expr": "sqrt(H^2 + Kk^2)"
+   },
+   "L": {
+    "expr": "pi*D"
+   },
+   "T": {
+    "expr": "round(L) + dT"
+   }
+  },
+  "original": {
+   "x1": 5,
+   "y1": 7,
+   "x2": 13,
+   "y2": 1,
+   "dT": -1
+  },
+  "constraints": [
+   "x2 != x1",
+   "y2 != y1",
+   "C0 != 0",
+   "abs(L - T) > 0.3",
+   "T > 0"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{x1}},{{y1}})$ and $({{x2}},{{y2}})$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that $P$ is equidistant from $A$ and $B$. Denote the locus of $P$ by $\\Gamma$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of $\\Gamma$.",
+    "answer": "${{A|coef}}x{{B|sc}}y{{C|signed}}=0$",
+    "steps": [
+     "Let $(x,y)$ be on $\\Gamma$: $(x-{{x1}})^2+(y-{{y1}})^2=(x-{{x2}})^2+(y{{-y2|signed}})^2$",
+     "${{A0}}x{{B0|signed}}y{{C0|signed}}=0$",
+     "${{A|coef}}x{{B|sc}}y{{C|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "$\\Gamma$ intersects the $x$-axis and the $y$-axis at $H$ and $K$ respectively. Denote the origin by $O$. Let $C$ be the circle which passes through $O$, $H$ and $K$. Someone claims that the circumference of $C$ exceeds ${{T}}$. Is the claim correct? Explain your answer.",
+    "answer": "{{L > T ? \"Yes, the claim is correct.\" : \"No, the claim is not correct.\"}}",
+    "steps": [
+     "$H=({{H|frac}},0)$ and $K=(0,{{Kk|frac}})$.",
+     "Since $\\angle HOK=90^\\circ$, $HK$ is a diameter of $C$ (converse of angle in semi-circle).",
+     "$HK=\\sqrt{({{H|frac}})^2+({{Kk|frac}})^2}\\approx {{D|sf(4)}}$",
+     "Circumference $=\\pi\\times HK\\approx {{L|sf(4)}}$, which {{L > T ? \"exceeds\" : \"does not exceed\"}} ${{T}}$."
+    ]
+   }
+  ]
+ }
+}

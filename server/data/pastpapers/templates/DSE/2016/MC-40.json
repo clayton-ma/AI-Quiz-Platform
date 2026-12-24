@@ -1,0 +1,174 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     40,
+     100
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "th/2"
+   },
+   "tb": {
+    "expr": "-100"
+   },
+   "td": {
+    "expr": "tb + 180 - th"
+   },
+   "tc": {
+    "expr": "(tb + td)/2 + 8"
+   },
+   "ta": {
+    "expr": "tc + 180"
+   },
+   "ax": {
+    "expr": "cosd(ta)"
+   },
+   "ay": {
+    "expr": "sind(ta)"
+   },
+   "bx": {
+    "expr": "cosd(tb)"
+   },
+   "by": {
+    "expr": "sind(tb)"
+   },
+   "cx": {
+    "expr": "cosd(tc)"
+   },
+   "cy": {
+    "expr": "sind(tc)"
+   },
+   "dx": {
+    "expr": "cosd(td)"
+   },
+   "dy": {
+    "expr": "sind(td)"
+   },
+   "pr": {
+    "expr": "1/cosd((180 - th)/2)"
+   },
+   "px": {
+    "expr": "pr*cosd((tb + td)/2)"
+   },
+   "py": {
+    "expr": "pr*sind((tb + td)/2)"
+   },
+   "cr": {
+    "expr": "(dx - ax)*(cy - by) - (dy - ay)*(cx - bx)"
+   },
+   "tq": {
+    "expr": "((bx - ax)*(cy - by) - (by - ay)*(cx - bx))/cr"
+   }
+  },
+  "original": {
+   "th": 68
+  },
+  "constraints": [
+   "tq > 1",
+   "tq < 3"
+  ],
+  "stem": "In the figure, $AC$ is a diameter of the circle $ABCD$. $PB$ and $PD$ are tangents to the circle. $AD$ produced and $BC$ produced meet at $Q$. If $\\angle BPD={{th}}^\\circ$, then $\\angle AQB=$",
+  "figure": {
+   "width": 280,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "ax",
+     "ay"
+    ],
+    "B": [
+     "bx",
+     "by"
+    ],
+    "C": [
+     "cx",
+     "cy"
+    ],
+    "D": [
+     "dx",
+     "dy"
+    ],
+    "P": [
+     "px",
+     "py"
+    ],
+    "Q": [
+     "ax + tq*(dx - ax)",
+     "ay + tq*(dy - ay)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "A",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "${{ans - 12}}^\\circ$",
+   "${{ans - 6}}^\\circ$",
+   "${{ans - 2}}^\\circ$",
+   "${{ans}}^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $O$ be the centre. $\\angle OBP=\\angle ODP=90^\\circ$ (tangent $\\perp$ radius), so $\\angle BOD=180^\\circ-{{th}}^\\circ={{180 - th}}^\\circ$.",
+   "$\\angle BAD=\\dfrac12\\angle BOD={{(180 - th)/2}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at $\\odot^{ce}$)",
+   "$\\angle ABC=90^\\circ$ ($\\angle$ in semi-circle), so in $\\triangle ABQ$: $\\angle AQB=180^\\circ-90^\\circ-{{(180 - th)/2}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

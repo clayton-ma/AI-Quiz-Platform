@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d1": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d2": {
+    "int": [
+     0,
+     8
+    ]
+   },
+   "d3": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "d4": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d5": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "d6": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "d1": 7,
+   "d2": 6,
+   "d3": 5,
+   "d4": 4,
+   "d5": 0,
+   "d6": 3
+  },
+  "stem": "$0.0{{d1}}{{d2}}{{d3}}{{d4}}{{d5}}{{d6}}=$",
+  "choices": [
+   "$0.0{{d1}}{{d2}}$ (correct to 2 significant figures).",
+   "$0.0{{d1}}{{d2}}{{d3}}$ (correct to 3 decimal places).",
+   "$0.0{{d1}}{{d2}}{{d3}}{{d4}}$ (correct to 4 significant figures).",
+   "$0.0{{d1}}{{d2}}{{d3}}{{d4}}{{d5}}$ (correct to 5 decimal places)."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "2 s.f.: $0.0{{d1}}{{d2 + 1}}$ (the next digit is ${{d3}}\\ge5$), so A is wrong. 3 d.p.: $0.0{{d1}}{{d2 + 1}}$, so B is wrong.",
+   "4 s.f.: $0.0{{d1}}{{d2}}{{d3}}{{d4}}$ (the next digit is ${{d5}}<5$), so C is correct. 5 d.p. would have only 5 decimal places, so D is wrong."
+  ]
+ }
+}

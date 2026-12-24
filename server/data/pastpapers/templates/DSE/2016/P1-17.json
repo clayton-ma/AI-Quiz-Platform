@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     100,
+     999
+    ]
+   },
+   "dd": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     10,
+     60
+    ]
+   },
+   "ak": {
+    "expr": "a - (k - 1)*dd"
+   },
+   "X": {
+    "expr": "1 + 2*a/dd"
+   },
+   "nmax": {
+    "expr": "ceil(X) - 1"
+   }
+  },
+  "original": {
+   "a": 666,
+   "dd": 3,
+   "k": 38
+  },
+  "stem": "The 1st term and the ${{k}}$th term of an arithmetic sequence are ${{a}}$ and ${{ak}}$ respectively. Find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "the common difference of the sequence,",
+    "answer": "${{-dd}}$",
+    "steps": [
+     "${{a}}+({{k}}-1)d={{ak}}\\Rightarrow {{k - 1}}d={{ak - a}}\\Rightarrow d={{-dd}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "the greatest value of $n$ such that the sum of the first $n$ terms of the sequence is positive.",
+    "answer": "${{nmax}}$",
+    "steps": [
+     "$\\dfrac{n}{2}[2({{a}})+(n-1)({{-dd}})]>0\\Rightarrow {{2*a}}-{{dd}}(n-1)>0$",
+     "$n<1+\\dfrac{ {{2*a}} }{ {{dd}} }={{X|frac}}$",
+     "The greatest value of $n$ is ${{nmax}}$."
+    ]
+   }
+  ]
+ }
+}

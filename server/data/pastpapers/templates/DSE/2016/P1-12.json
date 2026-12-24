@@ -1,0 +1,169 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Kc": {
+    "int": [
+     9,
+     14
+    ]
+   },
+   "s": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "N1": {
+    "expr": "4*Kc + 2"
+   },
+   "N2": {
+    "expr": "4*Kc + 4"
+   },
+   "mn": {
+    "expr": "s + (6*Kc + 14)/(4*Kc + 6)"
+   },
+   "mn2": {
+    "expr": "s + (6*Kc + 18)/(4*Kc + 8)"
+   }
+  },
+  "original": {
+   "Kc": 11,
+   "s": 6
+  },
+  "stem": "The bar chart below shows the distribution of the ages of the children in a group, where $a>{{Kc}}$ and $4<b<{{Kc - 1}}$. The median of the ages of the children in the group is ${{s + 1.5}}$.",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -0.6,
+    6,
+    -2,
+    "Kc + 4.5"
+   ],
+   "axes": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       5.6,
+       0
+      ],
+      [
+       5.6,
+       "Kc + 3.5"
+      ],
+      [
+       0,
+       "Kc + 3.5"
+      ]
+     ]
+    },
+    {
+     "type": "bars",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "heights": [
+      "Kc",
+      "Kc + 1.6",
+      "Kc",
+      "Kc - 2.5",
+      4
+     ],
+     "width": 0.45,
+     "labels": [
+      "{{s}}",
+      "{{s + 1}}",
+      "{{s + 2}}",
+      "{{s + 3}}",
+      "{{s + 4}}"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      "Kc + 0.8"
+     ],
+     "text": "{{Kc}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      "Kc + 2.4"
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      "Kc + 0.8"
+     ],
+     "text": "{{Kc}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      "Kc - 1.7"
+     ],
+     "text": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      4.8
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -1.5
+     ],
+     "text": "Age"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $a$ and $b$.",
+    "answer": "$a={{Kc + 1}}, b={{Kc - 3}}$ or $a={{Kc + 2}}, b={{Kc - 2}}$",
+    "steps": [
+     "The median ${{s + 1.5}}$ lies between ${{s + 1}}$ and ${{s + 2}}$, so the numbers of children on both sides are equal: ${{Kc}}+a={{Kc}}+b+4\\Rightarrow a=b+4$.",
+     "Since $a>{{Kc}}$, $b>{{Kc - 4}}$; together with $b<{{Kc - 1}}$, $b={{Kc - 3}}$ or ${{Kc - 2}}$.",
+     "So $a={{Kc + 1}}, b={{Kc - 3}}$ or $a={{Kc + 2}}, b={{Kc - 2}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Four more children now join the group. It is found that the ages of these four children are all different and the range of the ages of the children in the group remains unchanged. Find\n(i) the greatest possible median of the ages of the children in the group,\n(ii) the least possible mean of the ages of the children in the group.",
+    "answer": "(i) ${{s + 2}}$; (ii) ${{mn|sf(3)}}$",
+    "steps": [
+     "(i) The median is greatest when the ages of the four children are ${{s + 1}}, {{s + 2}}, {{s + 3}}, {{s + 4}}$. In both cases the middle values are then ${{s + 2}}$, so the greatest possible median is ${{s + 2}}$.",
+     "(ii) The mean is least when the ages are ${{s}}, {{s + 1}}, {{s + 2}}, {{s + 3}}$.",
+     "Case 1: mean $=\\dfrac{ {{Kc + 1}}({{s}})+{{Kc + 2}}({{s + 1}})+{{Kc + 1}}({{s + 2}})+{{Kc - 2}}({{s + 3}})+4({{s + 4}})}{ {{N1 + 4}} }\\approx {{mn|sf(4)}}$",
+     "Case 2: mean $=\\dfrac{ {{Kc + 1}}({{s}})+{{Kc + 3}}({{s + 1}})+{{Kc + 1}}({{s + 2}})+{{Kc - 1}}({{s + 3}})+4({{s + 4}})}{ {{N2 + 4}} }\\approx {{mn2|sf(4)}}$",
+     "The least possible mean is ${{mn|sf(3)}}$."
+    ]
+   }
+  ]
+ }
+}

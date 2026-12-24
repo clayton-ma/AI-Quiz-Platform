@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     20,
+     10,
+     12,
+     15,
+     18,
+     24,
+     30,
+     36
+    ]
+   },
+   "S": {
+    "expr": "(n - 2)*180"
+   }
+  },
+  "original": {
+   "n": 20
+  },
+  "stem": "If the sum of the interior angles of a regular $n$-sided polygon is ${{S|sep}}^\\circ$, which of the following is true?",
+  "choices": [
+   "The value of $n$ is ${{n - 4}}$.",
+   "Each exterior angle of the polygon is ${{360/n}}^\\circ$.",
+   "The number of diagonals of the polygon is ${{n}}$.",
+   "Each interior angle of the polygon is ${{180 - 360/n - 2}}^\\circ$."
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$(n-2)\\times180^\\circ={{S}}^\\circ\\Rightarrow n={{n}}$",
+   "Each exterior angle $=\\dfrac{360^\\circ}{ {{n}} }={{360/n}}^\\circ$; each interior angle $={{180 - 360/n}}^\\circ$.",
+   "Number of diagonals $=\\dfrac{ {{n}}({{n - 3}})}{2}={{n*(n - 3)/2}}$. Only the statement about the exterior angle is true."
+  ]
+ }
+}

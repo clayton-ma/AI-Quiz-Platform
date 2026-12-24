@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 8,
+   "b": 7,
+   "n": 2,
+   "c": 5,
+   "d": 6
+  },
+  "constraints": [
+   "n*a - c > 0",
+   "a != b"
+  ],
+  "stem": "Simplify $\\dfrac{(x^{ {{a}} }y^{ {{b}} })^{ {{n}} } }{x^{ {{c}} }y^{ {{-d}} } }$ and express your answer with positive indices.",
+  "answer": "$x^{ {{n*a - c}} }y^{ {{n*b + d}} }$",
+  "steps": [
+   "$=\\dfrac{x^{ {{n*a}} }y^{ {{n*b}} } }{x^{ {{c}} }y^{ {{-d}} } }$",
+   "$=x^{ {{n*a}}-{{c}} }y^{ {{n*b}}+{{d}} }=x^{ {{n*a - c}} }y^{ {{n*b + d}} }$"
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     100,
+     136
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "3*th/2 - 90"
+   },
+   "D1": {
+    "expr": "th/2"
+   },
+   "D2": {
+    "expr": "180 - th"
+   },
+   "D3": {
+    "expr": "ans - 9"
+   },
+   "Bx": {
+    "expr": "3*cosd(th - 180)"
+   },
+   "By": {
+    "expr": "3*sind(th - 180)"
+   },
+   "Ex": {
+    "expr": "3 - 2*Bx*Bx/3"
+   },
+   "Ey": {
+    "expr": "-2*Bx*By/3"
+   },
+   "lam": {
+    "expr": "-By/(Ey - By)"
+   }
+  },
+  "original": {
+   "th": 118
+  },
+  "constraints": [
+   "ans != D1",
+   "ans != D2",
+   "D1 != D2",
+   "D3 != D1",
+   "D3 != D2",
+   "ans < 180"
+  ],
+  "stem": "In the figure, $ABCD$ is a rhombus. $C$ is the centre of the circle $BDE$ and $ADE$ is a straight line. $BE$ and $CD$ intersect at $F$. If $\\angle ADC={{th}}^\\circ$, then $\\angle DFE=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     3,
+     0
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "A": [
+     "Bx + 3",
+     "By"
+    ],
+    "E": [
+     "Ex",
+     "Ey"
+    ],
+    "F": [
+     "Bx + lam*(Ex - Bx)",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "C",
+     "r": 3
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "D",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}^\\circ$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}^\\circ$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}^\\circ$",
+    "value": "D3"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\angle BCD=180^\\circ-{{th}}^\\circ={{180 - th}}^\\circ$ (int. $\\angle$s, $AD\\parallel BC$)",
+   "$\\angle BED=\\dfrac12\\angle BCD={{(180 - th)/2}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at $\\odot^{ce}$)",
+   "$\\angle CDE=180^\\circ-{{th}}^\\circ={{180 - th}}^\\circ$ (adj. $\\angle$s on st. line)",
+   "$\\angle DFE=180^\\circ-{{180 - th}}^\\circ-{{(180 - th)/2}}^\\circ={{ans}}^\\circ$ ($\\angle$ sum of $\\triangle$)"
+  ]
+ }
+}

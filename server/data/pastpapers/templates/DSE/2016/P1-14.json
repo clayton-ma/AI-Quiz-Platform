@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "l": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "m": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c3": {
+    "expr": "l*m + u*w"
+   },
+   "B": {
+    "expr": "-4*c3"
+   },
+   "n": {
+    "expr": "(B - v*m)/u"
+   },
+   "d1": {
+    "expr": "u^2 - 4*l*v"
+   },
+   "d2": {
+    "expr": "m^2 - 4*w*n"
+   },
+   "nr": {
+    "expr": "2*(d1 > 0) + 2*(d2 > 0)"
+   }
+  },
+  "original": {
+   "l": 3,
+   "w": 2,
+   "u": 5,
+   "v": 8,
+   "m": -1
+  },
+  "constraints": [
+   "c3 != 0",
+   "abs(n - round(n)) < 1e-9",
+   "n != 0",
+   "d1 != 0",
+   "d2 != 0",
+   "l != w or l == 3",
+   "abs(n) <= 30"
+  ],
+  "stem": "Let $p(x)={{l*w}}x^4{{c3|sc}}x^3+ax^2+bx+c$, where $a$, $b$ and $c$ are constants. When $p(x)$ is divided by $x+2$ and when $p(x)$ is divided by $x-2$, the two remainders are equal. It is given that $p(x)\\equiv(lx^2+{{u|coef}}x{{v|signed}})({{w|coef}}x^2+mx+n)$, where $l$, $m$ and $n$ are constants.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Find $l$, $m$ and $n$.",
+    "answer": "$l={{l}}, m={{m}}, n={{n}}$",
+    "steps": [
+     "$p(2)={{16*l*w}}{{8*c3|signed}}+4a+2b+c$ and $p(-2)={{16*l*w}}{{-8*c3|signed}}+4a-2b+c$",
+     "$p(2)=p(-2)\\Rightarrow {{16*c3}}+4b=0\\Rightarrow b={{B}}$",
+     "Comparing coefficients of $x^4$: ${{w|coef}}l={{l*w}}\\Rightarrow l={{l}}$",
+     "Coefficients of $x^3$: ${{l}}m+{{u*w}}={{c3}}\\Rightarrow m={{m}}$",
+     "Coefficients of $x$: ${{u}}n{{v|signed}}m={{B}}\\Rightarrow {{u}}n{{-v*m|signed}}={{B}}\\Rightarrow n={{n}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "How many real roots does the equation $p(x)=0$ have? Explain your answer.",
+    "answer": "${{nr}}$",
+    "steps": [
+     "$p(x)=0\\Rightarrow {{l|coef}}x^2+{{u|coef}}x{{v|signed}}=0$ or ${{w|coef}}x^2{{m|sc}}x{{n|signed}}=0$",
+     "For ${{l|coef}}x^2+{{u|coef}}x{{v|signed}}=0$: $\\Delta={{u}}^2-4({{l}})({{v}})={{d1}}$ {{d1 > 0 ? \">0, so 2 real roots.\" : \"<0, so no real roots.\"}}",
+     "For ${{w|coef}}x^2{{m|sc}}x{{n|signed}}=0$: $\\Delta=({{m}})^2-4({{w}})({{n}})={{d2}}$ {{d2 > 0 ? \">0, so 2 real roots.\" : \"<0, so no real roots.\"}}",
+     "Hence $p(x)=0$ has ${{nr}}$ real roots."
+    ]
+   }
+  ]
+ }
+}
