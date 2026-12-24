@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Th": {
+    "choice": [
+     4,
+     6,
+     8,
+     10,
+     12,
+     16,
+     20,
+     24,
+     30,
+     40
+    ]
+   },
+   "q": {
+    "choice": [
+     0.25,
+     0.5,
+     1,
+     1.5
+    ]
+   },
+   "t": {
+    "expr": "q*Th"
+   },
+   "f": {
+    "expr": "2^(-q)"
+   }
+  },
+  "original": {
+   "Th": 20,
+   "q": 0.5
+  },
+  "constraints": [
+   "isInteger(t)"
+  ],
+  "stem": "A certain radioactive isotope X has a half-life of {{Th}} hours. After a time interval of {{t}} hours, what is the approximate fraction ($f$) of a sample of the radioactive isotope X remaining?",
+  "choices": [
+   "$\\dfrac{1}{4} < f < \\dfrac{1}{2}$",
+   "$f = \\dfrac{1}{2}$",
+   "$\\dfrac{3}{4} > f > \\dfrac{1}{2}$",
+   "$f > \\dfrac{3}{4}$"
+  ],
+  "correct": "q == 0.25 ? 3 : (q == 0.5 ? 2 : (q == 1 ? 1 : 0))",
+  "order": "fixed",
+  "steps": [
+   "$f = \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = \\left(\\tfrac{1}{2}\\right)^{ {{t}}/{{Th}} } = {{f|dp(3)}}$.",
+   "So {{q == 0.25 ? \"f > 3/4\" : (q == 0.5 ? \"1/2 < f < 3/4\" : (q == 1 ? \"f = 1/2\" : \"1/4 < f < 1/2\"))}}. (Decay is exponential, so the fraction is not the straight-line value $1 - \\tfrac{1}{2}\\cdot\\tfrac{t}{T_{1/2}}$.)"
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

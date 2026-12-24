@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T": {
+    "int": [
+     3400,
+     3900
+    ],
+    "step": 50
+   },
+   "Lr": {
+    "int": [
+     100000,
+     150000
+    ],
+    "step": 1000
+   },
+   "d": {
+    "int": [
+     150,
+     250
+    ],
+    "step": 10
+   },
+   "R": {
+    "expr": "(5780/T)^2*sqrt(Lr)"
+   },
+   "dAU": {
+    "expr": "d*206265"
+   },
+   "b": {
+    "expr": "0.01*1e9/dAU^2"
+   }
+  },
+  "original": {
+   "T": 3650,
+   "Lr": 126000,
+   "d": 200
+  },
+  "stem": "Let $R_S$, $T_S$ and $L_S$ be the radius, surface temperature and luminosity of the Sun and $R$, $T$ and $L$ be the radius, surface temperature and luminosity of another star.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Show that $R = \\left(\\dfrac{T_S}{T}\\right)^2\\left(\\dfrac{L}{L_S}\\right)^{1/2}R_S$.",
+    "answer": "Shown.",
+    "steps": [
+     "Stefan's law: $L_S = \\sigma T_S^4 (4\\pi R_S^2)$ and $L = \\sigma T^4 (4\\pi R^2)$.",
+     "Dividing: $\\dfrac{L}{L_S} = \\dfrac{T^4R^2}{T_S^4R_S^2}$, so $R = \\left(\\dfrac{T_S}{T}\\right)^2\\left(\\dfrac{L}{L_S}\\right)^{1/2}R_S$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Betelgeuse is a star with surface temperature {{T}} K and luminosity {{Lr}} times that of the Sun. Find the radius of Betelgeuse in terms of $R_S$. Take the surface temperature of the Sun to be 5780 K.",
+    "answer": "{{R|dp(0)}} $R_S$",
+    "steps": [
+     "$R = \\left(\\dfrac{5780}{ {{T}} }\\right)^2 \\left({{Lr}}\\right)^{1/2} R_S = {{R|dp(0)}}\\,R_S$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "An estimate of the distance to Betelgeuse is 197 pc which corresponds to the luminosity given in (a)(ii). A measurement of this distance made in 2008 was 197 ± 45 pc. Without calculating the actual value, explain how the radius of Betelgeuse found in (a)(ii) would change if the upper limit of this distance measurement were used. Betelgeuse at this distance can be treated as a point source emitting light evenly in all directions.",
+    "answer": "The radius would be larger.",
+    "steps": [
+     "The measured brightness is fixed and brightness $= \\dfrac{L}{4\\pi d^2}$, so a larger $d$ (242 pc) means a larger $L$.",
+     "With $T$ unchanged, $L \\propto R^2$, so $R$ increases."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Suggest a reason why it is difficult to measure accurately the distance to Betelgeuse by the method of parallax.",
+    "answer": "The star is too far away, so its parallax angle is too small.",
+    "steps": [
+     "$p = \\dfrac{1}{d}$: at about 200 pc the parallax is only about 0.005 arcsec, too small to measure accurately."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "In 2011, some media reports suggested that when Betelgeuse undergoes a supernova explosion (i.e. the death of a star), it will appear as the \"second sun\" in the sky for a few weeks. Referring to the information given below, explain whether this is true or not by comparing the brightness of Betelgeuse in supernova explosion with that of the Sun.\nA star of similar mass as that of Betelgeuse gives off a luminosity of about $10^9$ times that of the Sun for a certain period of time when the star undergoes a supernova explosion. About 1% of the power of explosion appears in the form of visible light. Take the distance of Betelgeuse to be {{d}} pc.",
+    "answer": "Brightness ≈ ${{b|sci(3)}}$ of the Sun's: not a \"second sun\".",
+    "steps": [
+     "$d = {{d}} \\times 206265 \\text{ AU} = {{dAU|sci(4)}}$ AU.",
+     "Brightness $= \\dfrac{0.01 \\times 10^9 L_S}{4\\pi d^2}$; the Sun's brightness $= \\dfrac{L_S}{4\\pi (1\\text{ AU})^2}$.",
+     "Ratio $= \\dfrac{0.01 \\times 10^9}{({{dAU|sci(4)}})^2} = {{b|sci(3)}}$: far dimmer than the Sun, so the report is not true."
+    ]
+   }
+  ]
+ }
+}

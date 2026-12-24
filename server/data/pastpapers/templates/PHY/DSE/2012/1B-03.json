@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     900,
+     2000
+    ],
+    "step": 100
+   },
+   "rr": {
+    "int": [
+     30,
+     80
+    ],
+    "step": 5
+   },
+   "f": {
+    "int": [
+     5000,
+     12000
+    ],
+    "step": 500
+   },
+   "v": {
+    "expr": "sqrt(f*rr/m)"
+   }
+  },
+  "original": {
+   "m": 1200,
+   "rr": 45,
+   "f": 8000
+  },
+  "constraints": [
+   "v > 8",
+   "v < 30"
+  ],
+  "stem": "The figure shows the top view of a horizontal road with two circular lanes (lane 2 is inside lane 1). A car of mass {{m}} kg moves with constant speed in lane 1 of radius {{rr}} m.",
+  "figure": {
+   "width": 240,
+   "view": [
+    -3.4,
+    3.4,
+    -3.4,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2.4,
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.8
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.7
+     ],
+     "text": "lane 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.1
+     ],
+     "text": "lane 2"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "Top View"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Name the force that provides the centripetal force for the car. If the maximum value of this force is {{f}} N, calculate the highest speed of the car such that it can keep in lane 1.",
+    "answer": "Friction between the tyres and the road; {{v|sfz(3)}} m s$^{-1}$",
+    "steps": [
+     "The centripetal force is provided by the (static) friction between the tyres and the road.",
+     "$f = \\dfrac{mv^2}{r}$: ${{f}} = \\dfrac{ {{m}}v^2}{ {{rr}} }$",
+     "$v = \\sqrt{\\dfrac{ {{f}} \\times {{rr}} }{ {{m}} }} = {{v|sfz(3)}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Suppose the car takes lane 2 instead of lane 1 and the maximum value of the force providing the centripetal force is still {{f}} N. Would the car's highest speed in lane 2 be smaller than, larger than or the same as that found in (a)(i)? Explain.",
+    "answer": "Smaller",
+    "steps": [
+     "For the same maximum friction, $v^2 = \\dfrac{fr}{m} \\propto r$. Lane 2 has a smaller radius, so the highest speed is smaller."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Explain why the chance of skidding would increase if there are oil patches on the road surface.",
+    "answer": "Oil reduces the maximum friction, which may not be enough to provide the centripetal force needed.",
+    "steps": [
+     "Oil lowers the coefficient of friction, so the maximum friction decreases.",
+     "It may then be insufficient to provide the centripetal force $mv^2/r$ required, and the car skids outwards."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM7",
+  "FM2"
+ ]
+}

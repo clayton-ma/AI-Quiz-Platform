@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Weightlessness occurs inside a spacecraft orbiting around the Earth. Which statement is correct?",
+  "choices": [
+   "Weightlessness only occurs for objects inside a spacecraft orbiting around the Earth.",
+   "The gravitational attraction of the Earth in the spacecraft's orbit is so weak that the gravitational force is practically zero.",
+   "The gravitational attraction of the Earth is cancelled out by that of the Moon.",
+   "Both the spacecraft and the objects inside it undergo free fall towards the Earth."
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "Gravity still acts in orbit ($g$ at a few hundred km is about 90% of its surface value), and the Moon's pull is negligible.",
+   "The spacecraft and everything in it accelerate towards the Earth with the same acceleration (free fall), so nothing presses on the floor: apparent weightlessness. Weightlessness also occurs in any free fall, not only in orbit."
+  ]
+ }
+}

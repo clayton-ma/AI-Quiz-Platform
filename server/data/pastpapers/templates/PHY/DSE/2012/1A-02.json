@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When a patient's arm is wiped by a piece of cotton soaked with alcohol, the wiped area will feel cool as that patch of alcohol on the skin evaporates. Which statement explains this phenomenon?",
+  "choices": [
+   "The evaporation of alcohol absorbs heat from the patient's arm.",
+   "The alcohol on the skin releases latent heat to the surrounding air.",
+   "The motion of all the molecules in the patch of alcohol slows down.",
+   "Air molecules remove heat from the patch of alcohol by conduction."
+  ],
+  "correct": 0,
+  "steps": [
+   "Evaporation needs latent heat of vaporization: the more energetic alcohol molecules escape, taking energy with them.",
+   "This latent heat is absorbed from the skin in contact with the alcohol, so the wiped area feels cool."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

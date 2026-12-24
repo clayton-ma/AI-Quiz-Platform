@@ -1,0 +1,466 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     2.5,
+     3,
+     3.5,
+     4,
+     4.5
+    ]
+   },
+   "lam": {
+    "int": [
+     420,
+     680
+    ],
+    "step": 10
+   },
+   "a": {
+    "real": [
+     0.2,
+     1
+    ],
+    "step": 0.1
+   },
+   "D": {
+    "real": [
+     1,
+     3
+    ],
+    "step": 0.5
+   },
+   "y": {
+    "expr": "lam*1e-9*D/(a*1e-3)"
+   },
+   "half": {
+    "expr": "abs(s - round(s)) > 0.1"
+   }
+  },
+  "original": {
+   "s": 3.5,
+   "lam": 550,
+   "a": 0.5,
+   "D": 2.5
+  },
+  "stem": "In a ripple tank, circular water waves are produced by two vibrators S$_1$ and S$_2$ of the same frequency vibrating in phase. Their separation is {{s}}$\\lambda$, where $\\lambda$ is the wavelength of the waves. The figure shows the two circular waves (solid: crests, dashed: troughs) at a certain moment. Line L connects all points P which have path difference S$_1$P − S$_2$P = 0. Q is a point on the line through S$_1$ and S$_2$, beyond S$_1$.",
+  "figure": {
+   "width": 300,
+   "view": [
+    -1,
+    7.6,
+    -5,
+    5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 1,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 0.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 2,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 1.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 3,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 2.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 4,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 3.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 5,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 4.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 6,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 5.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 7,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "s/2"
+     ],
+     "r": 6.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 1,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 0.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 2,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 1.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 3,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 2.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 4,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 3.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 5,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 4.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 6,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 5.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 7,
+     "from": -80,
+     "to": 80
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      "-s/2"
+     ],
+     "r": 6.5,
+     "from": -80,
+     "to": 80,
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      "s/2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "s/2"
+     ],
+     "text": "S₁"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      "-s/2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "-s/2"
+     ],
+     "text": "S₂"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      "s/2+1"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "s/2+1"
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      7.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.3,
+      0.35
+     ],
+     "text": "L"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Draw and label a line connecting all points P which have path difference (i) S$_1$P − S$_2$P = $\\lambda$ (label it L$_1$); (ii) S$_1$P − S$_2$P = $-\\tfrac{3}{2}\\lambda$ (label it L$_2$). What would happen to L$_1$ and L$_2$ if the separation between S$_1$ and S$_2$ is reduced slightly?",
+    "answer": "L$_1$: through the crossings of crests (and troughs) one wavelength nearer S$_2$, below L; L$_2$: through crest–trough crossings above L. With a smaller separation, L$_1$ and L$_2$ move further from L (the angles between the lines increase).",
+    "steps": [
+     "Points with S$_1$P − S$_2$P = $\\lambda$ are closer to S$_2$: L$_1$ is the antinodal line next to L on S$_2$'s side, passing through points where crest meets crest (and trough meets trough).",
+     "Points with S$_1$P − S$_2$P = $-\\tfrac{3}{2}\\lambda$ are closer to S$_1$: L$_2$ is the second nodal line on S$_1$'s side, passing through points where a crest meets a trough.",
+     "The lines spread out from the midpoint with $\\sin\\theta \\approx \\Delta/(\\text{separation})$; a smaller separation gives larger angles, so L$_1$ and L$_2$ move further away from L."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Along line L the water level varies periodically about the undisturbed level. Sketch the profile at a time $\\tfrac{T}{2}$ later, where $T$ is the period of the water waves.",
+    "answer": "The same profile inverted (crests become troughs), with the same amplitude.",
+    "steps": [
+     "L is an antinodal line. After half a period every point has moved to the opposite extreme: the profile is the mirror image about the undisturbed level, same amplitude and wavelength."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "State the kind of interference that occurs at Q and give a reason for this occurrence.",
+    "answer": "{{half ? \"Destructive\" : \"Constructive\"}} interference.",
+    "steps": [
+     "For Q on the line through the sources, the path difference QS$_2$ − QS$_1$ equals the separation, {{s}}$\\lambda$.",
+     "{{half ? \"This is a half-odd multiple of λ: the waves arrive out of phase (antiphase), so destructive interference occurs.\" : \"This is a whole number of wavelengths: the waves arrive in phase, so constructive interference occurs.\"}}"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "A similar double-slit set-up is used for the demonstration of the interference of light in which the separation between slits S$_1$ and S$_2$ is {{a}} mm and the screen is at {{D}} m from the slits. Calculate the average separation between adjacent bright fringes on the screen for a monochromatic light of wavelength {{lam}} nm.",
+    "answer": "${{y|sci(3)}}$ m",
+    "steps": [
+     "$\\Delta y = \\dfrac{\\lambda D}{a} = \\dfrac{({{lam}} \\times 10^{-9})({{D}})}{ {{a}} \\times 10^{-3} } = {{y|sci(3)}}$ m."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM1",
+  "WM3"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In studying the photoelectric effect, a certain metal is illuminated by ultraviolet radiation of different frequency $f$ and the maximum kinetic energy $K$ of the photoelectrons emitted is measured. The graph is plotted as shown. What would happen to the graph if ultraviolet radiation of higher intensity is shone on the same metal?\n| | slope of the graph | intercept of the graph on the horizontal axis |\n|---|---|---|\n| A. | smaller | unchanged |\n| B. | larger | unchanged |\n| C. | unchanged | unchanged |\n| D. | unchanged | smaller |",
+  "figure": {
+   "width": 200,
+   "view": [
+    -0.5,
+    5.6,
+    -0.6,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      0
+     ],
+     "text": "f"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      4.45
+     ],
+     "text": "K"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.35
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0
+     ],
+     "to": [
+      3.8,
+      4.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.4,
+      0.323076923076923
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.9,
+      1.1307692307692307
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.5,
+      2.1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      2.5846153846153843
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      2.9076923076923076
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.5,
+      3.7153846153846155
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$K = hf - \\phi$: the slope is Planck's constant $h$ and the horizontal intercept is the threshold frequency $f_0 = \\phi/h$.",
+   "Intensity changes only the number of photons (and photoelectrons) per second, not the energy of each photon, so both are unchanged."
+  ]
+ }
+}

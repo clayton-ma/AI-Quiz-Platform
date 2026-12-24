@@ -1,0 +1,198 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two point charges $+2Q$ and $-Q$ are situated at fixed positions as shown. M is the mid-point between the charges. X, Y and Z are points marked on the line joining these two charges. At which point could\n(1) the resultant electric field due to the two charges be zero?\n(2) the total electric potential due to the two charges be zero?",
+  "figure": {
+   "width": 380,
+   "view": [
+    -4.5,
+    7.5,
+    -0.9,
+    0.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -4.5,
+      0
+     ],
+     "to": [
+      7.5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.22
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "+"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.6
+     ],
+     "text": "+2Q"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      0
+     ],
+     "r": 0.22
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "−"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.6
+     ],
+     "text": "−Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.5
+     ],
+     "text": "M"
+    },
+    {
+     "type": "ticks",
+     "from": [
+      0.8,
+      0
+     ],
+     "to": [
+      0.8,
+      0
+     ],
+     "count": 1
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      0.5
+     ],
+     "text": "X"
+    },
+    {
+     "type": "ticks",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "count": 1
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.5
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "ticks",
+     "from": [
+      6.5,
+      0
+     ],
+     "to": [
+      6.5,
+      0
+     ],
+     "count": 1
+    },
+    {
+     "type": "text",
+     "at": [
+      6.5,
+      0.5
+     ],
+     "text": "Z"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "(1)",
+    "(2)"
+   ],
+   "rows": [
+    [
+     "A.",
+     "Z",
+     "X"
+    ],
+    [
+     "B.",
+     "Z",
+     "Y"
+    ],
+    [
+     "C.",
+     "X",
+     "Z"
+    ],
+    [
+     "D.",
+     "Y",
+     "Z"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Field: between the charges both fields point towards $-Q$, so $E \\ne 0$ there. Beyond $-Q$ the fields are opposite, and the nearer, smaller charge can balance the larger, farther one: zero field at Z.",
+   "Potential: $V = \\dfrac{k(2Q)}{r_1} - \\dfrac{kQ}{r_2} = 0$ when $r_1 = 2r_2$, i.e. between the charges, two-thirds of the way to $-Q$ — beyond M: point Y."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

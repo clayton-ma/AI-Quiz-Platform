@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following properties could explain the Lotus effect?",
+  "choices": [
+   "water-attractive property",
+   "water-repelling property",
+   "wave-particle duality of matter",
+   "high electrical conductivity"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "The nanostructured surface of a lotus leaf is superhydrophobic (water-repelling): water forms beads that roll off and carry dirt away."
+  ]
+ }
+}

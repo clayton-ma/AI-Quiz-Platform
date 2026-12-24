@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "P, Q, R, S are charged objects. When two of them are brought close to each other, P and Q repel, R and S also repel while Q and R attract each other. Which of the following descriptions about their charges is/are possible?\n(1) P and R are negatively charged.\n(2) Q and S are positively charged.\n(3) P is positively charged and S is negatively charged.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Like charges repel: P, Q have the same sign; R, S have the same sign. Q and R attract, so they have opposite signs.",
+   "So P, Q have one sign and R, S the other. (1) P and R the same sign — impossible. (2) Q and S the same sign — impossible. (3) P positive, S negative — possible."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

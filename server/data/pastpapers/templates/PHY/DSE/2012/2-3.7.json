@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     30,
+     80
+    ],
+    "step": 5
+   },
+   "q": {
+    "int": [
+     2000,
+     5000
+    ],
+    "step": 100
+   },
+   "P": {
+    "real": [
+     0.5,
+     2
+    ],
+    "step": 0.1
+   },
+   "eta": {
+    "expr": "P*1e6/(q*9.81*h)"
+   },
+   "e": {
+    "expr": "round(eta*100)"
+   }
+  },
+  "original": {
+   "h": 50,
+   "q": 3000,
+   "P": 1
+  },
+  "constraints": [
+   "eta >= 0.45",
+   "eta <= 0.85",
+   "e - 8 != 100 - e",
+   "e + 7 != 100 - e",
+   "abs(e - 50) >= 3"
+  ],
+  "stem": "The difference in water levels of a hydroelectric power plant is {{h}} m. Water passes through the turbine of the power plant at the lower water level at a rate of {{q}} kg s$^{-1}$. Estimate the efficiency of the turbine if its output power is {{P}} MW. (g = 9.81 m s$^{-2}$)",
+  "choices": [
+   {
+    "text": "{{100 - e}}%",
+    "value": "100 - e"
+   },
+   {
+    "text": "{{e - 8}}%",
+    "value": "e - 8"
+   },
+   {
+    "text": "{{e}}%",
+    "value": "e"
+   },
+   {
+    "text": "{{e + 7}}%",
+    "value": "e + 7"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Input power = rate of loss of gravitational PE $= \\dfrac{m}{t}gh = {{q}} \\times 9.81 \\times {{h}} = {{q*9.81*h|sci(3)}}$ W.",
+   "Efficiency $= \\dfrac{ {{P}} \\times 10^6}{ {{q*9.81*h|sci(3)}} } = {{e}}\\%$."
+  ]
+ }
+}

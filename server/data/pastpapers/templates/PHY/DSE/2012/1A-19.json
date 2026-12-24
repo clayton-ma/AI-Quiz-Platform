@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements is INCORRECT?",
+  "choices": [
+   "In air, the wavelength of infra-red radiation is shorter than that of ultra-violet radiation.",
+   "Visible light travels faster in air than in glass.",
+   "Microwaves travel at the speed of light in a vacuum.",
+   "Both light and sound exhibit diffraction."
+  ],
+  "correct": 0,
+  "steps": [
+   "Electromagnetic spectrum in order of increasing wavelength: ... ultra-violet, visible, infra-red, microwaves ... so infra-red has the LONGER wavelength: A is incorrect.",
+   "B, C, D are true: $n_{glass} > 1$; all EM waves travel at $c$ in a vacuum; all waves diffract."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

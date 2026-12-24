@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "real": [
+     0.5,
+     0.9
+    ],
+    "step": 0.1
+   },
+   "r2": {
+    "real": [
+     0.8,
+     1.5
+    ],
+    "step": 0.1
+   },
+   "p2": {
+    "choice": [
+     101000,
+     100000,
+     102000
+    ]
+   },
+   "p1": {
+    "expr": "p2*(r2/r1)^3"
+   }
+  },
+  "original": {
+   "r1": 0.8,
+   "r2": 1,
+   "p2": 101000
+  },
+  "constraints": [
+   "r2 > r1",
+   "p1 < 8e5"
+  ],
+  "stem": "A gas bubble rises from the bottom of a lake to the water surface. Its radius increases from {{r1}} cm to {{r2}} cm.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "If the gas pressure in the bubble at the water surface is ${{p2|sci(3)}}$ Pa, find the gas pressure in the bubble when it is at the bottom of the lake. Assume that the temperature of the gas in the bubble remains constant.",
+    "answer": "${{p1|sci(3)}}$ Pa",
+    "steps": [
+     "Boyle's law (constant temperature): $p_1V_1 = p_2V_2$ with $V = \\tfrac{4}{3}\\pi r^3$.",
+     "$p_1 \\cdot \\tfrac{4}{3}\\pi({{r1}})^3 = ({{p2|sci(3)}})\\cdot\\tfrac{4}{3}\\pi({{r2}})^3$",
+     "$p_1 = {{p2|sci(3)}} \\times \\left(\\dfrac{ {{r2}} }{ {{r1}} }\\right)^3 = {{p1|sci(3)}}$ Pa."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Use kinetic theory to explain the change in gas pressure in the bubble as its volume increases.",
+    "answer": "Pressure decreases: same molecular speed, fewer collisions per unit time on each unit area of the wall.",
+    "steps": [
+     "The temperature is constant, so the average speed (k.e.) of the gas molecules is unchanged.",
+     "With a larger volume the molecules hit the inner surface of the bubble less frequently, so the average force per unit area — the pressure — decreases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

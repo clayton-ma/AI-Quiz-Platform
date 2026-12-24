@@ -1,0 +1,208 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R1": {
+    "choice": [
+     2,
+     3,
+     4,
+     6,
+     12
+    ]
+   },
+   "R2": {
+    "choice": [
+     3,
+     4,
+     6,
+     12
+    ]
+   },
+   "E": {
+    "int": [
+     6,
+     24
+    ],
+    "step": 3
+   },
+   "r0": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "Rp": {
+    "expr": "R1*R2/(R1+R2)"
+   },
+   "I": {
+    "expr": "E/(Rp+r0)"
+   },
+   "V": {
+    "expr": "I*Rp"
+   },
+   "I2": {
+    "expr": "V/R2"
+   },
+   "w1": {
+    "expr": "E/(R2+r0)"
+   },
+   "w2": {
+    "expr": "E/R2"
+   },
+   "w3": {
+    "expr": "I2/2"
+   }
+  },
+  "original": {
+   "R1": 3,
+   "R2": 6,
+   "E": 12,
+   "r0": 2
+  },
+  "constraints": [
+   "R1 != R2",
+   "isInteger(I2*10)",
+   "I2 > 0.1",
+   "abs(w1-I2) > 0.05",
+   "abs(w2-I2) > 0.05",
+   "abs(w3-I2) > 0.05",
+   "abs(w1-w2) > 0.05",
+   "abs(w1-w3) > 0.05",
+   "abs(w2-w3) > 0.05",
+   "isInteger(round(w1*10, 6))",
+   "isInteger(round(w2*10, 6))",
+   "isInteger(round(w3*10, 6))"
+  ],
+  "stem": "In the circuit shown, the cell has e.m.f. {{E}} V and internal resistance {{r0}} Ω. What is the current in the {{R2}} Ω resistor?",
+  "figure": {
+   "width": 240,
+   "view": [
+    -0.6,
+    4.6,
+    -0.6,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      3.45
+     ],
+     "text": "{{R1}} Ω"
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      0,
+      1.5
+     ],
+     "to": [
+      4,
+      1.5
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.45
+     ],
+     "text": "{{R2}} Ω"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      1.5
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{w3|dp(1)}} A",
+    "value": "w3"
+   },
+   {
+    "text": "{{I2|dp(1)}} A",
+    "value": "I2"
+   },
+   {
+    "text": "{{w1|dp(1)}} A",
+    "value": "w1"
+   },
+   {
+    "text": "{{w2|dp(1)}} A",
+    "value": "w2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The two resistors are in parallel across the cell: $R_p = \\dfrac{ {{R1}} \\times {{R2}} }{ {{R1}} + {{R2}} } = {{Rp|sf(3)}}$ Ω.",
+   "$I = \\dfrac{E}{R_p + r} = \\dfrac{ {{E}} }{ {{Rp|sf(3)}} + {{r0}} } = {{I|sf(3)}}$ A; terminal p.d. $V = IR_p = {{V|sf(3)}}$ V.",
+   "Current in the {{R2}} Ω resistor $= \\dfrac{ {{V|sf(3)}} }{ {{R2}} } = {{I2|sf(3)}}$ A."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

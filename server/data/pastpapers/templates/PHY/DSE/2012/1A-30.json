@@ -1,0 +1,947 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "b": 0
+  },
+  "stem": "An electron enters a region in which both a uniform electric field $E$ and a uniform magnetic field $B$ exist. The magnetic field $B$ is pointing {{b ? \"out of\" : \"into\"}} the paper. In which direction should the electric field be applied so that the electron could be undeflected?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 190,
+     "view": [
+      -0.5,
+      5,
+      -1.6,
+      1.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.22
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0
+       ],
+       "text": "−"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.3,
+        0
+       ],
+       "to": [
+        0.9,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.6
+       ],
+       "text": "electron"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.3,
+        -1.05
+       ],
+       "to": [
+        3.8,
+        -1.05
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.3,
+        -0.45
+       ],
+       "to": [
+        3.8,
+        -0.45
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.3,
+        0.15
+       ],
+       "to": [
+        3.8,
+        0.15
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.3,
+        0.75
+       ],
+       "to": [
+        3.8,
+        0.75
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        1
+       ],
+       "text": "E"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 190,
+     "view": [
+      -0.5,
+      5,
+      -1.6,
+      1.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.22
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0
+       ],
+       "text": "−"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.3,
+        0
+       ],
+       "to": [
+        0.9,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.6
+       ],
+       "text": "electron"
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.8,
+        -1.05
+       ],
+       "to": [
+        1.3,
+        -1.05
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.8,
+        -0.45
+       ],
+       "to": [
+        1.3,
+        -0.45
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.8,
+        0.15
+       ],
+       "to": [
+        1.3,
+        0.15
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.8,
+        0.75
+       ],
+       "to": [
+        1.3,
+        0.75
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        1
+       ],
+       "text": "E"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 190,
+     "view": [
+      -0.5,
+      5,
+      -1.6,
+      1.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.22
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0
+       ],
+       "text": "−"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.3,
+        0
+       ],
+       "to": [
+        0.9,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.6
+       ],
+       "text": "electron"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.9,
+        1.2
+       ],
+       "to": [
+        1.9,
+        -1.4
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.5,
+        1.2
+       ],
+       "to": [
+        2.5,
+        -1.4
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.1,
+        1.2
+       ],
+       "to": [
+        3.1,
+        -1.4
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        1
+       ],
+       "text": "E"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 190,
+     "view": [
+      -0.5,
+      5,
+      -1.6,
+      1.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.2,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.9
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -0.30000000000000004
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.29999999999999993
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0.8999999999999998
+       ],
+       "text": "×"
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.22
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0
+       ],
+       "text": "−"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.3,
+        0
+       ],
+       "to": [
+        0.9,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.6
+       ],
+       "text": "electron"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.9,
+        -1.4
+       ],
+       "to": [
+        1.9,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.5,
+        -1.4
+       ],
+       "to": [
+        2.5,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.1,
+        -1.4
+       ],
+       "to": [
+        3.1,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        1
+       ],
+       "text": "E"
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": "b ? 3 : 2",
+  "steps": [
+   "By Fleming's left-hand rule (conventional current is opposite to the electron's motion, i.e. to the left), the magnetic force on the electron is {{b ? \"upwards\" : \"downwards\"}}.",
+   "The electric force must be {{b ? \"downwards\" : \"upwards\"}}. An electron is pushed against the field direction, so $E$ must point {{b ? \"upwards\" : \"downwards\"}}."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

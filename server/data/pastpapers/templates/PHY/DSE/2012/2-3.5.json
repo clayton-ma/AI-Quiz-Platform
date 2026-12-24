@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "real": [
+     20,
+     40
+    ],
+    "step": 0.5
+   },
+   "T1": {
+    "int": [
+     30,
+     38
+    ]
+   },
+   "T2": {
+    "int": [
+     20,
+     26
+    ]
+   },
+   "P": {
+    "real": [
+     1.5,
+     3.5
+    ],
+    "step": 0.1
+   },
+   "t": {
+    "expr": "1.2*V*1000*(T1 - T2)/(P*1000)"
+   }
+  },
+  "original": {
+   "V": 29,
+   "T1": 37,
+   "T2": 24,
+   "P": 2.2
+  },
+  "constraints": [
+   "T1 - T2 >= 6"
+  ],
+  "stem": "Estimate the time required to cool an insulated room of interior volume {{V|dp(1)}} m$^3$ from {{T1}} °C to {{T2}} °C by an air conditioner of cooling capacity {{P}} kW.\nGiven: density of air = 1.2 kg m$^{-3}$; specific heat capacity of air = 1000 J kg$^{-1}$ K$^{-1}$",
+  "choices": [
+   {
+    "text": "{{t/1.2|dp(0)}} s",
+    "value": "t/1.2"
+   },
+   {
+    "text": "{{t|dp(0)}} s",
+    "value": "t"
+   },
+   {
+    "text": "{{round(t)*T2/(T1 - T2)|dp(0)}} s",
+    "value": "round(t)*T2/(T1-T2)"
+   },
+   {
+    "text": "{{round(t)*T1/(T1 - T2)|dp(0)}} s",
+    "value": "round(t)*T1/(T1-T2)"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Mass of air $m = \\rho V = 1.2 \\times {{V|dp(1)}} = {{1.2*V|dp(1)}}$ kg.",
+   "Heat to remove $Q = mc\\Delta T = {{1.2*V|dp(1)}} \\times 1000 \\times ({{T1}} - {{T2}}) = {{1.2*V*1000*(T1-T2)|dp(0)}}$ J.",
+   "$t = \\dfrac{Q}{P} = \\dfrac{ {{1.2*V*1000*(T1-T2)|dp(0)}} }{ {{P*1000}} } = {{t|dp(0)}}$ s."
+  ]
+ }
+}

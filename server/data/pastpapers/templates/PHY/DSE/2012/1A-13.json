@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "On a smooth horizontal surface, a circular disk P moving at velocity $u$ along the $x$ direction collides obliquely with an identical disk Q initially at rest as shown below. The mass of each disk is $m$. Which statements about the collision is/are correct?\n(1) Momentum of the system in the $y$ direction is not conserved.\n(2) The total kinetic energy of P and Q after collision is $\\tfrac{1}{2}mu^2$ if the collision is perfectly elastic.\n(3) Speed of Q after collision is less than $u$.",
+  "figure": {
+   "width": 300,
+   "view": [
+    -0.5,
+    8.5,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0.5,
+      0.45
+     ],
+     "r": 0.4
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.45
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0.45
+     ],
+     "to": [
+      2.2,
+      0.45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.8
+     ],
+     "text": "u"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.2,
+      -0.3
+     ],
+     "r": 0.4
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -0.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      0
+     ],
+     "to": [
+      6.5,
+      1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.2,
+      0
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.5,
+      1.55
+     ],
+     "text": "y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "No external force acts in either direction on the smooth surface, so momentum is conserved in the $y$ direction too: (1) is wrong.",
+   "In a perfectly elastic collision the total KE is unchanged: $\\tfrac{1}{2}mu^2$, so (2) is correct.",
+   "In an oblique collision P keeps some velocity, so Q cannot take all of P's kinetic energy: $\\tfrac{1}{2}mv_Q^2 < \\tfrac{1}{2}mu^2$, $v_Q < u$. (3) is correct."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

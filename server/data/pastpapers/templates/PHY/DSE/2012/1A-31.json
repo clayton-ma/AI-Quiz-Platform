@@ -1,0 +1,161 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.5,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "original": {
+   "k": 5
+  },
+  "stem": "A square metal frame of length of side $L$ moving with constant velocity $v$ passes through a region of uniform magnetic field of width {{k == 0.5 ? \"L/\" : k}}{{k == 0.5 ? 2 : \"L\"}} as shown. What is the total time period during which a current is induced in the frame?",
+  "figure": {
+   "width": 340,
+   "view": [
+    -0.3,
+    "2.4+max(k,1)+1.6",
+    -1.3,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.3
+     ],
+     "text": "L"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.15,
+      0.5
+     ],
+     "to": [
+      1.8,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.8
+     ],
+     "text": "v"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.4,
+       -0.6
+      ],
+      [
+       "2.4+k",
+       -0.6
+      ],
+      [
+       "2.4+k",
+       1.4
+      ],
+      [
+       2.4,
+       1.4
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.4+k/2",
+      0.4
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.4+k/2",
+      -0.9
+     ],
+     "to": [
+      2.4,
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.4+k/2",
+      -0.9
+     ],
+     "to": [
+      "2.4+k",
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.4+k/2",
+      -1.15
+     ],
+     "text": "{{k == 0.5 ? \"L/\" : k}}{{k == 0.5 ? 2 : \"L\"}}"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{L}{v}$",
+   "$\\dfrac{2L}{v}$",
+   "$\\dfrac{3L}{v}$",
+   "$\\dfrac{4L}{v}$"
+  ],
+  "correct": "k >= 1 ? 1 : 0",
+  "order": "fixed",
+  "steps": [
+   "A current flows only while the magnetic flux through the frame changes.",
+   "{{k >= 1 ? \"Entering: the flux increases while the frame moves its own length L (time L/v). Fully inside: the flux is constant, no current. Leaving: another L/v.\" : \"The field region is narrower than the frame: the flux changes while the front edge crosses the field (L/(2v)) and while the back edge crosses it (L/(2v)); in between the whole field region lies inside the frame and the flux is constant.\"}}",
+   "Total time with a current: ${{k >= 1 ? \"\\\\dfrac{2L}{v}\" : \"\\\\dfrac{L}{v}\"}}$."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

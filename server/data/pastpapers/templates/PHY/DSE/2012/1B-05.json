@@ -1,0 +1,219 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "int": [
+     40,
+     100
+    ],
+    "step": 5
+   },
+   "th": {
+    "int": [
+     65,
+     80
+    ]
+   },
+   "ma": {
+    "real": [
+     0.1,
+     0.3
+    ],
+    "step": 0.05
+   },
+   "v": {
+    "int": [
+     35,
+     60
+    ],
+    "step": 5
+   },
+   "d": {
+    "int": [
+     40,
+     80
+    ],
+    "step": 5
+   },
+   "H": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "an": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "Tn": {
+    "expr": "F/(2*cosd(th))"
+   },
+   "E": {
+    "expr": "0.5*ma*v^2"
+   },
+   "t": {
+    "expr": "d/(v*cosd(an))"
+   },
+   "h": {
+    "expr": "H - 0.5*9.81*t^2"
+   }
+  },
+  "original": {
+   "F": 60,
+   "th": 75,
+   "ma": 0.2,
+   "v": 45,
+   "d": 60,
+   "H": 25,
+   "an": 20
+  },
+  "constraints": [
+   "h > 2"
+  ],
+  "stem": "(a) A bow and arrow is a kind of projectile weapon. The string of a bow is drawn taut by a hunter with a force of {{F}} N and an arrow of mass {{ma}} kg is held stationary as shown. Each half of the string makes an angle of {{th}}° with the arrow.",
+  "figure": {
+   "width": 260,
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "1.6*tand(th)",
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "1.6*tand(th)",
+      -1.6
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      "1.6*tand(th)",
+      0
+     ],
+     "r": 1.6,
+     "from": 90,
+     "to": 270
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -1.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      0.3
+     ],
+     "text": "{{F}} N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "1.6*tand(th)+1",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.6*tand(th)+1.2",
+      0.3
+     ],
+     "text": "arrow"
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      "1.6*tand(th)",
+      0
+     ],
+     "to": [
+      "1.6*tand(th)",
+      1.6
+     ],
+     "label": "{{th}}°",
+     "radius": 30
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the tension of the string. Neglect the weight of the arrow.",
+    "answer": "{{Tn|sfz(3)}} N",
+    "steps": [
+     "The two halves of the string pull with tension $T$ at {{th}}° to the arrow; their components along the arrow balance the pull: $2T\\cos {{th}}° = {{F}}$.",
+     "$T = \\dfrac{ {{F}} }{2\\cos {{th}}°} = {{Tn|sfz(3)}}$ N."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Estimate the energy stored in the taut string if the initial speed of the arrow is {{v}} m s$^{-1}$ when released. Assume that the bow is rigid and neglect the mass of the string.",
+    "answer": "{{E|sfz(3)}} J",
+    "steps": [
+     "Energy stored = k.e. of the arrow $= \\tfrac{1}{2}mv^2 = \\tfrac{1}{2}({{ma}})({{v}})^2 = {{E|sfz(3)}}$ J."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The hunter stands {{d}} m away from a tree and shoots at a coconut held by a monkey at a height of {{H}} m from the ground. The hunter aims directly at the coconut and the arrow leaves the bow at a speed of {{v}} m s$^{-1}$ making an angle of {{an}}° to the horizontal. At the moment the hunter releases the arrow, the monkey drops the coconut so that it falls vertically from rest. Neglect air resistance and the arrow's size. ($g$ = 9.81 m s$^{-2}$)\nFind the time taken for the arrow to hit the coconut.",
+    "answer": "{{t|sfz(3)}} s",
+    "steps": [
+     "Horizontal velocity is constant: $d = (v\\cos\\theta)t$, ${{d}} = {{v}}\\cos {{an}}°\\, t$",
+     "$t = {{t|sfz(3)}}$ s."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the height of the coconut from the ground at the moment the arrow hits it.",
+    "answer": "{{h|sfz(3)}} m",
+    "steps": [
+     "The coconut falls from rest: $s = \\tfrac{1}{2}gt^2 = \\tfrac{1}{2}(9.81)({{t|sfz(3)}})^2 = {{0.5*9.81*t^2|sfz(3)}}$ m.",
+     "Height $h = {{H}} - {{0.5*9.81*t^2|sfz(3)}} = {{h|sfz(3)}}$ m."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM4",
+  "FM6"
+ ]
+}

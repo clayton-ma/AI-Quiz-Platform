@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Blocks P and Q of mass $m$ and ${{k}}m$ respectively are connected by a light spring balance and placed on a smooth horizontal surface as shown. If horizontal forces $F_1$ and $F_2$ (with $F_1 > F_2$) act on P and Q respectively and the whole system moves to the left with constant acceleration, what is the reading of the spring balance?",
+  "figure": {
+   "width": 330,
+   "view": [
+    -1.6,
+    8.2,
+    -0.4,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1.2,
+       0
+      ],
+      [
+       1.2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      0.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "component",
+     "kind": "spring",
+     "from": [
+      1.2,
+      0.5
+     ],
+     "to": [
+      4.6,
+      0.5
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.6,
+       0
+      ],
+      [
+       6.4,
+       0
+      ],
+      [
+       6.4,
+       1.1
+      ],
+      [
+       4.6,
+       1.1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      0.55
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      -1.4,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      0.85
+     ],
+     "text": "F₁"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.4,
+      0.5
+     ],
+     "to": [
+      7.9,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7.3,
+      0.85
+     ],
+     "text": "F₂"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{ {{k}}F_1 - F_2}{ {{k+1}} }$",
+   "$\\dfrac{ {{k}}(F_1 - F_2)}{ {{k+1}} }$",
+   "$\\dfrac{ {{k}}F_1 + F_2}{ {{k+1}} }$",
+   "$\\dfrac{F_1 + {{k}}F_2}{ {{k+1}} }$"
+  ],
+  "correct": 2,
+  "steps": [
+   "Whole system: $F_1 - F_2 = ({{k+1}}m)a$, so $a = \\dfrac{F_1 - F_2}{ {{k+1}}m}$ (to the left).",
+   "Q alone: the spring pulls Q to the left with tension $T$ and $F_2$ acts to the right: $T - F_2 = {{k}}m\\,a = \\dfrac{ {{k}}(F_1 - F_2)}{ {{k+1}} }$.",
+   "$T = F_2 + \\dfrac{ {{k}}(F_1 - F_2)}{ {{k+1}} } = \\dfrac{ {{k}}F_1 + F_2}{ {{k+1}} }$."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

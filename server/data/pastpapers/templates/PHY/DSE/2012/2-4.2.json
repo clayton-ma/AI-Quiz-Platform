@@ -1,0 +1,1486 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The diagram shows a coherent bundle of optical fibres consisting of 36 square elements (6 × 6). The bundle is used for viewing the object shown (drawing is not to scale). Which of the following best represents the picture as viewed by the observer?",
+  "figure": {
+   "width": 300,
+   "view": [
+    -0.5,
+    13,
+    -2.6,
+    6.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.15,
+       1.3
+      ],
+      [
+       0.45,
+       1.5
+      ],
+      [
+       0.8,
+       0.85
+      ],
+      [
+       2.6,
+       2.9
+      ],
+      [
+       2.85,
+       2.75
+      ],
+      [
+       0.85,
+       0.15
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      3.4
+     ],
+     "text": "object"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.5,
+       0
+      ],
+      [
+       6.5,
+       0
+      ],
+      [
+       6.5,
+       3
+      ],
+      [
+       3.5,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      3.4
+     ],
+     "text": "fibre ends"
+    },
+    {
+     "type": "arc",
+     "center": [
+      8.5,
+      1.5
+     ],
+     "r": 2,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "type": "arc",
+     "center": [
+      8.5,
+      1.5
+     ],
+     "r": 3.5,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      3
+     ],
+     "to": [
+      8.5,
+      3.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      0
+     ],
+     "to": [
+      8.5,
+      -0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      5
+     ],
+     "to": [
+      6.5,
+      5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      -2
+     ],
+     "to": [
+      6.5,
+      -2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      5
+     ],
+     "to": [
+      6.5,
+      -2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      -1.2
+     ],
+     "text": "observer's eye ←"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.4,
+      5.9
+     ],
+     "text": "bundle bent through 180°"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "view": [
+      -0.3,
+      6.3,
+      -0.3,
+      6.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6,
+        0
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        0
+       ],
+       "to": [
+        1,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        0
+       ],
+       "to": [
+        2,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        2
+       ],
+       "to": [
+        6,
+        2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        0
+       ],
+       "to": [
+        3,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        6,
+        3
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        4,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        4
+       ],
+       "to": [
+        6,
+        4
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        0
+       ],
+       "to": [
+        5,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        5
+       ],
+       "to": [
+        6,
+        5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        0
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        6
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0.3,
+         2.6
+        ],
+        [
+         0.9,
+         3
+        ],
+        [
+         1.6,
+         1.7
+        ],
+        [
+         5.2,
+         5.8
+        ],
+        [
+         5.7,
+         5.5
+        ],
+        [
+         1.7,
+         0.3
+        ]
+       ],
+       "fill": "#000"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "view": [
+      -0.3,
+      6.3,
+      -0.3,
+      6.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6,
+        0
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        0
+       ],
+       "to": [
+        1,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        0
+       ],
+       "to": [
+        2,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        2
+       ],
+       "to": [
+        6,
+        2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        0
+       ],
+       "to": [
+        3,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        6,
+        3
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        4,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        4
+       ],
+       "to": [
+        6,
+        4
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        0
+       ],
+       "to": [
+        5,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        5
+       ],
+       "to": [
+        6,
+        5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        0
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        6
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5.7,
+         2.6
+        ],
+        [
+         5.1,
+         3
+        ],
+        [
+         4.4,
+         1.7
+        ],
+        [
+         0.8,
+         5.8
+        ],
+        [
+         0.3,
+         5.5
+        ],
+        [
+         4.3,
+         0.3
+        ]
+       ],
+       "fill": "#000"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "view": [
+      -0.3,
+      6.3,
+      -0.3,
+      6.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6,
+        0
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        0
+       ],
+       "to": [
+        1,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        0
+       ],
+       "to": [
+        2,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        2
+       ],
+       "to": [
+        6,
+        2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        0
+       ],
+       "to": [
+        3,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        6,
+        3
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        4,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        4
+       ],
+       "to": [
+        6,
+        4
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        0
+       ],
+       "to": [
+        5,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        5
+       ],
+       "to": [
+        6,
+        5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        0
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        6
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         1,
+         1
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         2,
+         1
+        ],
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         3,
+         2
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         3,
+         3
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         4,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         4,
+         3
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         4,
+         4
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         4,
+         4
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5,
+         5
+        ],
+        [
+         6,
+         5
+        ],
+        [
+         6,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "fill": "#333"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "view": [
+      -0.3,
+      6.3,
+      -0.3,
+      6.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6,
+        0
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        0
+       ],
+       "to": [
+        1,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        0
+       ],
+       "to": [
+        2,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        2
+       ],
+       "to": [
+        6,
+        2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        0
+       ],
+       "to": [
+        3,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        6,
+        3
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        4,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        4
+       ],
+       "to": [
+        6,
+        4
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        0
+       ],
+       "to": [
+        5,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        5
+       ],
+       "to": [
+        6,
+        5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        0
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        6
+       ],
+       "to": [
+        6,
+        6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5,
+         2
+        ],
+        [
+         6,
+         2
+        ],
+        [
+         6,
+         3
+        ],
+        [
+         5,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         4,
+         2
+        ],
+        [
+         5,
+         2
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         4,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         4,
+         1
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         5,
+         2
+        ],
+        [
+         4,
+         2
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         4,
+         0
+        ],
+        [
+         5,
+         0
+        ],
+        [
+         5,
+         1
+        ],
+        [
+         4,
+         1
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         3,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         3,
+         2
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         2,
+         4
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         1,
+         4
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         1,
+         5
+        ]
+       ],
+       "fill": "#333"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "fill": "#333"
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Each fibre carries only the average brightness of the small part of the object at its end, so the picture is made of 36 uniform squares (pixelated): C or D.",
+   "In a coherent bundle the fibres keep the same relative positions at both ends, so the picture is not reversed: C."
+  ]
+ }
+}

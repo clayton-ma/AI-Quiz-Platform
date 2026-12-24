@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "real": [
+     0.5,
+     2
+    ],
+    "step": 0.1
+   },
+   "u": {
+    "int": [
+     120,
+     300
+    ],
+    "step": 10
+   },
+   "t": {
+    "expr": "sqrt(2*h*1000/9.81)"
+   },
+   "b": {
+    "expr": "sqrt(h*1000/9.81)"
+   },
+   "a": {
+    "expr": "0.39*t"
+   }
+  },
+  "original": {
+   "h": 1,
+   "u": 200
+  },
+  "stem": "A bomber aircraft is {{h}} km above the ground and is flying horizontally at a speed of {{u}} m s$^{-1}$. The aircraft is going to release a bomb to destroy a target on the ground. How long before flying over the target should the bomb be released? Assume that the bomber aircraft and the target are in the same vertical plane and neglect air resistance. ($g$ = 9.81 m s$^{-2}$)",
+  "choices": [
+   "{{a|dp(1)}} s",
+   "{{b|dp(1)}} s",
+   "{{t|dp(1)}} s",
+   "It cannot be calculated as the horizontal distance between the aircraft and the target is not known."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The bomb keeps the aircraft's horizontal velocity, so it stays vertically below the aircraft: it must be released exactly the fall time before the aircraft passes over the target.",
+   "Vertical motion from rest: ${{h*1000}} = \\tfrac{1}{2}(9.81)t^2$, so $t = \\sqrt{\\dfrac{2 \\times {{h*1000}} }{9.81}} = {{t|dp(1)}}$ s (independent of the speed {{u}} m s$^{-1}$)."
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

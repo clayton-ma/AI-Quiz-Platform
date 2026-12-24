@@ -1,0 +1,421 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "f": 0
+  },
+  "stem": "An ideal gas is contained in a closed vessel of fixed volume. The graph below shows the variation of pressure $p$ of the gas against its Celsius temperature $\\theta$.\nIf the number of gas molecules in the vessel is {{f ? \"doubled\" : \"halved\"}}, which graph of the dotted line best shows the relationship between $p$ and $\\theta$?",
+  "figure": {
+   "width": 200,
+   "equal": false,
+   "view": [
+    -0.6,
+    6,
+    -0.6,
+    5.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      -0.35
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      5.3
+     ],
+     "text": "p"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "1.2 + 0.6*x",
+     "domain": [
+      0,
+      5
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      6,
+      -0.6,
+      5.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5.5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        5.7,
+        -0.35
+       ],
+       "text": "θ"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.15,
+        5.3
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.2 + 0.6*x",
+       "domain": [
+        0,
+        5
+       ]
+      },
+      {
+       "type": "function",
+       "y": "0.6 + 0.3*x",
+       "domain": [
+        0,
+        5
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      6,
+      -0.6,
+      5.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5.5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        5.7,
+        -0.35
+       ],
+       "text": "θ"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.15,
+        5.3
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.2 + 0.6*x",
+       "domain": [
+        0,
+        5
+       ]
+      },
+      {
+       "type": "function",
+       "y": "0.7 + 0.6*x",
+       "domain": [
+        0,
+        5
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      6,
+      -0.6,
+      5.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5.5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        5.7,
+        -0.35
+       ],
+       "text": "θ"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.15,
+        5.3
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.2 + 0.6*x",
+       "domain": [
+        0,
+        5
+       ]
+      },
+      {
+       "type": "function",
+       "y": "1.2 + 0.3*x",
+       "domain": [
+        0,
+        5
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      6,
+      -0.6,
+      5.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5.5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        5.7,
+        -0.35
+       ],
+       "text": "θ"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.15,
+        5.3
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.2 + 0.6*x",
+       "domain": [
+        0,
+        5
+       ]
+      },
+      {
+       "type": "function",
+       "y": "2.4 + 1.2*x",
+       "domain": [
+        0,
+        2.5
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": "f ? 3 : 0",
+  "steps": [
+   "At fixed volume $pV = NkT$ with $T = \\theta + 273$, so $p = \\dfrac{Nk}{V}(\\theta + 273)$: a straight line that extrapolates to $p = 0$ at $\\theta = -273$°C.",
+   "{{f ? \"Doubling\" : \"Halving\"}} $N$ {{f ? \"doubles\" : \"halves\"}} $p$ at every temperature: both the intercept on the $p$-axis and the slope are {{f ? \"doubled\" : \"halved\"}}, and the line still meets $p = 0$ at $-273$°C."
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

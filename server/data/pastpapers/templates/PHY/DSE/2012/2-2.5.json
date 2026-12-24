@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "a": {
+    "expr": "[3, 3, 4][ti]"
+   },
+   "b": {
+    "expr": "[4, 5, 5][ti]"
+   },
+   "g2": {
+    "expr": "gcd((a-1)^2, (b-1)^2)"
+   },
+   "g1": {
+    "expr": "gcd(a-1, b-1)"
+   },
+   "g0": {
+    "expr": "gcd(a-2, b-2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "According to Bohr's model of the hydrogen atom, the ratio of the radius of the electron's orbit in the {{[\"first\", \"first\", \"second\"][ti]}} excited state to that in the {{[\"second\", \"third\", \"third\"][ti]}} excited state is",
+  "choices": [
+   "${{(a-2)/g0}} : {{(b-2)/g0}}$.",
+   "${{a - 2 == 1 ? \"1\" : \"\\\\sqrt{2}\"}} : \\sqrt{ {{b - 2}} }$.",
+   "${{(a-1)^2/g2}} : {{(b-1)^2/g2}}$.",
+   "${{(a-1)/g1}} : {{(b-1)/g1}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The {{[\"first\", \"first\", \"second\"][ti]}} excited state has $n = {{a - 1}}$ and the {{[\"second\", \"third\", \"third\"][ti]}} excited state has $n = {{b - 1}}$ (ground state $n = 1$).",
+   "Bohr's model: $r_n \\propto n^2$, so $r_{ {{a-1}} } : r_{ {{b-1}} } = {{(a-1)^2}} : {{(b-1)^2}} = {{(a-1)^2/g2}} : {{(b-1)^2/g2}}$."
+  ]
+ }
+}

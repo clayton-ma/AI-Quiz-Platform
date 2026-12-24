@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "choice": [
+     20,
+     25,
+     30,
+     35,
+     40,
+     45
+    ]
+   },
+   "s2": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "f": {
+    "expr": "s2 ? sind(th) : cosd(th)"
+   }
+  },
+  "original": {
+   "th": 30,
+   "s2": 1
+  },
+  "constraints": [
+   "abs(sind(th) - cosd(th)) > 0.05"
+  ],
+  "stem": "A block of mass $m$ resting on a {{th}}° incline is given a slight push and slides down the incline with a uniform speed. Which of the following statements about the block's motion on the incline is/are correct?\n(1) There is no net force acting on the block.\n(2) The frictional force acting on the block is {{f|sf(2)}}$mg$.\n(3) If the block is given a greater initial speed, it will slide down the incline with acceleration.",
+  "figure": {
+   "width": 240,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     0,
+     "4*tand(th)"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "label": "{{th}}°",
+     "radius": 26
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "1.6",
+       "(4-1.6)*tand(th)"
+      ],
+      [
+       "1.6+0.8*cosd(th)",
+       "(4-1.6-0.8*cosd(th))*tand(th)"
+      ],
+      [
+       "1.6+0.8*cosd(th)-0.8*sind(th)",
+       "(4-1.6-0.8*cosd(th))*tand(th)+0.8*cosd(th)"
+      ],
+      [
+       "1.6-0.8*sind(th)",
+       "(4-1.6)*tand(th)+0.8*cosd(th)"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.75",
+      "(4-1.75)*tand(th)+1.15"
+     ],
+     "text": "m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": "s2 ? 2 : 0",
+  "order": "fixed",
+  "steps": [
+   "Uniform speed means zero acceleration, so the net force is zero: (1) is correct.",
+   "Along the incline, friction balances the component of the weight: $f = mg\\sin {{th}}° = {{sind(th)|sf(2)}}mg$, so (2) is {{s2 ? \"correct\" : \"wrong\"}}.",
+   "Kinetic friction does not depend on the speed, so with a greater initial speed the forces still balance and the block keeps a uniform (greater) speed: (3) is wrong."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

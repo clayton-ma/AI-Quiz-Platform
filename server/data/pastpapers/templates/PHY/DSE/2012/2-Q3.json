@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "real": [
+     20,
+     33
+    ],
+    "step": 0.1
+   },
+   "Pe": {
+    "real": [
+     5,
+     10
+    ],
+    "step": 0.05
+   },
+   "A": {
+    "real": [
+     0.015,
+     0.02
+    ],
+    "step": 0.0001
+   },
+   "eta": {
+    "int": [
+     10,
+     18
+    ]
+   },
+   "I": {
+    "expr": "1366*(1 - a/100)"
+   },
+   "Ir": {
+    "expr": "round(I/10)*10"
+   },
+   "p1": {
+    "expr": "Ir*A"
+   },
+   "pe1": {
+    "expr": "p1*eta/100"
+   },
+   "N": {
+    "expr": "4*Pe*1000/pe1"
+   }
+  },
+  "original": {
+   "a": 26.8,
+   "Pe": 7.35,
+   "A": 0.0172,
+   "eta": 12
+  },
+  "constraints": [
+   "N > 12500"
+  ],
+  "stem": "Solar energy.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "It is known that even on a clear day, the atmosphere absorbs an average of {{a|dp(1)}}% of solar power. Find the maximum solar power per unit area reaching the Earth's surface. Given: solar constant = 1366 W m$^{-2}$",
+    "answer": "{{Ir}} W m$^{-2}$",
+    "steps": [
+     "$1366 \\times (1 - {{a/100|dp(3)}}) = {{I|dp(1)}} \\approx {{Ir}}$ W m$^{-2}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "State the energy conversion of a solar cell and suggest a way to improve its absorption of energy.",
+    "answer": "Light (solar/radiant) energy → electrical energy; e.g. an anti-reflection coating, tracking the Sun, or mirrors/lenses to concentrate sunlight.",
+    "steps": [
+     "A solar cell converts light (radiant) energy directly into electrical energy.",
+     "Absorption improves with an anti-reflection film, a mount that tracks the Sun, or mirrors/lenses that collect more light onto the cells."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "Solar Impulse is a Swiss project to make a solar-powered aircraft that can fly long distances. Its first prototype HB-SIA has four engines driven by batteries which are charged by the solar cells installed on the aircraft. Power of each engine is {{Pe}} kW; the surface area of each solar cell panel = {{A|dp(4)}} m$^2$; conversion efficiency of solar cells = {{eta}}% during midday at normal incidence of solar radiation. Assume that all the electrical power output of the solar cells is shared equally by the four engines. Estimate the number of solar cells required if each engine is driven to its full power. Assume that all the solar cells on HB-SIA receive the same solar power per unit area found in (a).",
+    "answer": "{{round(N)}}",
+    "steps": [
+     "Solar power on each cell $= {{Ir}} \\times {{A|dp(4)}} = {{p1|dp(2)}}$ W; electrical output $= {{p1|dp(2)}} \\times {{eta/100}} = {{pe1|dp(4)}}$ W.",
+     "Number of cells $= \\dfrac{4 \\times {{Pe*1000}}}{ {{pe1|dp(4)}} } = {{round(N)}}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "For the 2011 flight, a total of 11628 solar cells are installed on HB-SIA for a certain reason, which would not have been enough to drive the four engines to their full power. Suggest a practical reason for such a design.",
+    "answer": "To limit the weight of the aircraft / limited area for the cells / the batteries supply peak power and the cells only charge them.",
+    "steps": [
+     "Any one: more cells add weight; the wing area is limited; the engines are run from the batteries, which can deliver full power when needed, while the cells only recharge them."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "Explain why solar power is said to be a renewable energy source. Besides solar power, suggest a renewable energy source that is most feasible to be used in Hong Kong. Justify your choice.",
+    "answer": "It comes from a natural source that is constantly replenished. Wind power: the north-east and south-west monsoons blow in Hong Kong in winter and summer.",
+    "steps": [
+     "Renewable: the energy comes from natural processes that are replenished constantly and will not run out.",
+     "Wind power is feasible: Hong Kong has prevailing monsoon winds (north-east in winter, south-west in summer), e.g. on outlying islands."
+    ]
+   }
+  ]
+ }
+}

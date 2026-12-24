@@ -1,0 +1,226 @@
+{
+ "template": {
+  "version": 1,
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -1.6,
+    6.8,
+    -1.2,
+    7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      6.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -0.9
+     ],
+     "text": "Surface temperature / K"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      6.75
+     ],
+     "text": "Luminosity (solar luminosity)"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "40000"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.35
+     ],
+     "text": "20000"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.35
+     ],
+     "text": "10000"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.499999999999999,
+      -0.35
+     ],
+     "text": "5000"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.35
+     ],
+     "text": "2500"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      0
+     ],
+     "text": "0.001"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      1
+     ],
+     "text": "0.01"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      2
+     ],
+     "text": "0.1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      3
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      4
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      5
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      6
+     ],
+     "text": "1000"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(20000))/log10(16)",
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(20000))/log10(16)",
+      5.35
+     ],
+     "text": "star W"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(2600))/log10(16)",
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(2600))/log10(16)",
+      5.35
+     ],
+     "text": "star X"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(20000))/log10(16)",
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(20000))/log10(16)",
+      1.35
+     ],
+     "text": "star Y"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(2600))/log10(16)",
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(2600))/log10(16)",
+      1.35
+     ],
+     "text": "star Z"
+    }
+   ],
+   "vary": false
+  },
+  "stem": "(For questions 1.7 and 1.8) The figure shows some information of stars W, X, Y and Z. The absorption spectrum of star X contains hydrogen absorption lines. What can be concluded from this?\n(1) Star X is mainly composed of hydrogen.\n(2) There is hydrogen gas in the outer atmosphere of star X.\n(3) The abundance of hydrogen in star X is less than that in a similar star of the same temperature.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Absorption lines form when light from the hot interior passes through cooler gas in the star's outer atmosphere, so hydrogen is present there: (2).",
+   "The strength of the lines depends mainly on temperature; the lines alone do not show that the star is mostly hydrogen, nor compare its abundance with other stars."
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a schematic diagram of an X-ray tube in which the filament F and the metal target T are connected to terminals P and Q of an E.H.T. respectively. Which statement is correct?",
+  "figure": {
+   "width": 280,
+   "view": [
+    -0.5,
+    6.5,
+    -1.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.5,
+       1.8
+      ],
+      [
+       4.5,
+       1.8
+      ],
+      [
+       4.5,
+       2.5
+      ],
+      [
+       1.5,
+       2.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.15
+     ],
+     "text": "E.H.T."
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1,
+      1.55
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      1.55
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      1.8
+     ],
+     "to": [
+      2.1,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      1.2
+     ],
+     "to": [
+      0.8,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      1.2
+     ],
+     "to": [
+      0.8,
+      0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      1.8
+     ],
+     "to": [
+      3.9,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      1.2
+     ],
+     "to": [
+      5.2,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      1.2
+     ],
+     "to": [
+      5.2,
+      0.3
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      -0.2
+     ],
+     "r": 2.6
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      -0.2
+     ],
+     "text": "F"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.9,
+       -0.8
+      ],
+      [
+       5.4,
+       0.3
+      ],
+      [
+       5.4,
+       -0.8
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -1
+     ],
+     "text": "T"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P is the positive terminal and X-rays are emitted from T.",
+   "P is the positive terminal and X-rays are emitted from F.",
+   "Q is the positive terminal and X-rays are emitted from T.",
+   "Q is the positive terminal and X-rays are emitted from F."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Electrons are emitted by the hot filament F (thermionic emission) and accelerated towards the target, so the target T (terminal Q) must be positive.",
+   "X-rays are produced when the fast electrons are stopped by the metal target, so they are emitted from T. Answer: C."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

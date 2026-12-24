@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "MX": {
+    "real": [
+     -1,
+     7
+    ],
+    "step": 0.1
+   },
+   "mX": {
+    "real": [
+     0.5,
+     6.5
+    ],
+    "step": 0.1
+   },
+   "MY": {
+    "real": [
+     -1,
+     7
+    ],
+    "step": 0.1
+   },
+   "mY": {
+    "real": [
+     0.5,
+     6.5
+    ],
+    "step": 0.1
+   },
+   "dX": {
+    "expr": "10^((mX - MX)/5 + 1)"
+   },
+   "dY": {
+    "expr": "10^((mY - MY)/5 + 1)"
+   }
+  },
+  "original": {
+   "MX": 2.8,
+   "mX": 4.7,
+   "MY": 5.4,
+   "mY": 3.2
+  },
+  "constraints": [
+   "abs((mX - MX) - (mY - MY)) >= 1"
+  ],
+  "stem": "Referring to the information given, which statements about stars X and Y is/are correct?\n| | absolute magnitude | apparent magnitude |\n|---|---|---|\n| star X | {{MX|dp(1)}} | {{mX|dp(1)}} |\n| star Y | {{MY|dp(1)}} | {{mY|dp(1)}} |\n(1) Star X is further away from the Earth than star Y.\n(2) Star Y is further away from the Earth than star X.\n(3) The distances of stars X and Y from the Earth can be determined from the information provided.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": "dX > dY ? 2 : 3",
+  "order": "fixed",
+  "steps": [
+   "Distance modulus: $m - M = 5\\log_{10}\\dfrac{d}{10\\text{ pc}}$, so the star with the larger $m - M$ is further away and $d$ can be calculated: (3) is correct.",
+   "Star X: $m - M = {{mX - MX|dp(1)}}$, $d = {{dX|sfz(2)}}$ pc. Star Y: $m - M = {{mY - MY|dp(1)}}$, $d = {{dY|sfz(2)}}$ pc.",
+   "So star {{dX > dY ? \"X\" : \"Y\"}} is further away: statement ({{dX > dY ? 1 : 2}}) is correct."
+  ]
+ }
+}

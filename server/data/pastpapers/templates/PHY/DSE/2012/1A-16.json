@@ -1,0 +1,308 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A pulse on a string propagates towards the right end which is fixed. Which of the following represents the reflected pulse?",
+  "figure": {
+   "equal": false,
+   "width": 240,
+   "view": [
+    -0.2,
+    6.2,
+    -0.9,
+    0.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "x < 1.2 ? 0 : (x < 3.6 ? 1*0.5*(x-1.2)/2.4 : (x < 3.9 ? 1*0.5*(3.9-x)/0.3 : 0))",
+     "domain": [
+      0,
+      5.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.6,
+       -0.4
+      ],
+      [
+       5.8,
+       -0.4
+      ],
+      [
+       5.8,
+       0.4
+      ],
+      [
+       5.6,
+       0.4
+      ]
+     ],
+     "fill": "#555"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      0.75
+     ],
+     "to": [
+      3.4,
+      0.75
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 240,
+     "view": [
+      -0.2,
+      6.2,
+      -0.9,
+      0.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "x < 1.2 ? 0 : (x < 3.6 ? 1*0.5*(x-1.2)/2.4 : (x < 3.9 ? 1*0.5*(3.9-x)/0.3 : 0))",
+       "domain": [
+        0,
+        5.6
+       ]
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5.6,
+         -0.4
+        ],
+        [
+         5.8,
+         -0.4
+        ],
+        [
+         5.8,
+         0.4
+        ],
+        [
+         5.6,
+         0.4
+        ]
+       ],
+       "fill": "#555"
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.4,
+        0.75
+       ],
+       "to": [
+        2.6,
+        0.75
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 240,
+     "view": [
+      -0.2,
+      6.2,
+      -0.9,
+      0.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "x < 1.2 ? 0 : (x < 1.5 ? 1*0.5*(x-1.2)/0.3 : (x < 3.9 ? 1*0.5*(3.9-x)/2.4 : 0))",
+       "domain": [
+        0,
+        5.6
+       ]
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5.6,
+         -0.4
+        ],
+        [
+         5.8,
+         -0.4
+        ],
+        [
+         5.8,
+         0.4
+        ],
+        [
+         5.6,
+         0.4
+        ]
+       ],
+       "fill": "#555"
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.4,
+        0.75
+       ],
+       "to": [
+        2.6,
+        0.75
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 240,
+     "view": [
+      -0.2,
+      6.2,
+      -0.9,
+      0.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "x < 1.2 ? 0 : (x < 3.6 ? -1*0.5*(x-1.2)/2.4 : (x < 3.9 ? -1*0.5*(3.9-x)/0.3 : 0))",
+       "domain": [
+        0,
+        5.6
+       ]
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5.6,
+         -0.4
+        ],
+        [
+         5.8,
+         -0.4
+        ],
+        [
+         5.8,
+         0.4
+        ],
+        [
+         5.6,
+         0.4
+        ]
+       ],
+       "fill": "#555"
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.4,
+        -0.75
+       ],
+       "to": [
+        2.6,
+        -0.75
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 240,
+     "view": [
+      -0.2,
+      6.2,
+      -0.9,
+      0.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "x < 1.2 ? 0 : (x < 1.5 ? -1*0.5*(x-1.2)/0.3 : (x < 3.9 ? -1*0.5*(3.9-x)/2.4 : 0))",
+       "domain": [
+        0,
+        5.6
+       ]
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         5.6,
+         -0.4
+        ],
+        [
+         5.8,
+         -0.4
+        ],
+        [
+         5.8,
+         0.4
+        ],
+        [
+         5.6,
+         0.4
+        ]
+       ],
+       "fill": "#555"
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.4,
+        -0.75
+       ],
+       "to": [
+        2.6,
+        -0.75
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "steps": [
+   "At a fixed end the reflected pulse is inverted (a phase change of $\\pi$).",
+   "It also travels back to the left, so its leading (steep) edge is now on the left: the shape is reversed left-to-right as well as turned upside down. Answer: D."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sm": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "sm": 0
+  },
+  "stem": "A block of mass $m$ initially resting on a {{sm ? \"smooth\" : \"rough\"}} horizontal surface is pulled along the surface by a horizontal force $F$ increasing from zero. {{sm ? \"\" : \"If the frictional force is constant, which\"}}{{sm ? \"Which\" : \"\"}} graph shows the relation between the acceleration of the block $a$ and force $F$?",
+  "figure": {
+   "width": 260,
+   "view": [
+    -2,
+    6,
+    -0.4,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       2.4,
+       0
+      ],
+      [
+       2.4,
+       1.2
+      ],
+      [
+       1,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      0.6
+     ],
+     "text": "m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0.6
+     ],
+     "to": [
+      4.2,
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      0.6
+     ],
+     "text": "F"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.5,
+      4.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.3
+       ],
+       "text": "a"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "x - 1.2",
+       "domain": [
+        1.2,
+        4.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.5,
+      4.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.3
+       ],
+       "text": "a"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "0.25*(x-1.2)^2",
+       "domain": [
+        1.2,
+        4.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.5,
+      4.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.3
+       ],
+       "text": "a"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "0.85*x",
+       "domain": [
+        0,
+        4.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.5,
+      4.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.3
+       ],
+       "text": "a"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "0.18*x^2",
+       "domain": [
+        0,
+        4.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": "sm ? 2 : 0",
+  "steps": [
+   "{{sm ? \"With no friction\" : \"Newton's second law with friction $f$\"}}: $ma = F{{sm ? \"\" : \" - f\"}}$, so $a = \\dfrac{F}{m}{{sm ? \"\" : \" - \\\\dfrac{f}{m}\"}}$.",
+   "{{sm ? \"$a$ is directly proportional to $F$: a straight line through the origin.\" : \"The block does not move until $F$ exceeds the friction, then $a$ increases linearly with $F$ (slope $1/m$): a straight line cutting the $F$-axis at $F = f$.\"}}"
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

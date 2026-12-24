@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "act": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "Nn": {
+    "expr": "6.02e23*act*1e-6/226"
+   },
+   "A": {
+    "expr": "log(2)/(1600*365*24*3600)*Nn"
+   }
+  },
+  "original": {
+   "act": 5
+  },
+  "stem": "Radium-226 ($^{226}_{88}\\mathrm{Ra}$) undergoes $\\alpha$-decay into radon (Rn).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write a nuclear equation for the decay.",
+    "answer": "$^{226}_{88}\\mathrm{Ra} \\to ^{222}_{86}\\mathrm{Rn} + ^{4}_{2}\\mathrm{He}$",
+    "steps": [
+     "An $\\alpha$-particle is $^{4}_{2}\\mathrm{He}$: the mass number falls by 4 and the atomic number by 2."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Given: mass of a radium nucleus = 226.0254 u, mass of a radon nucleus = 222.0176 u, mass of an $\\alpha$-particle = 4.0026 u. Calculate the energy released in the decay in MeV.",
+    "answer": "4.84 MeV",
+    "steps": [
+     "Mass defect $\\Delta m = 226.0254 - (222.0176 + 4.0026) = 0.0052$ u.",
+     "Energy $= 0.0052 \\times 931 = 4.84$ MeV."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "1 curie (Ci) is defined as the activity of 1 g of radium. The activity of a radium source used in laboratories is about {{act}} $\\mu$Ci. Estimate the number of radium atoms in this source and hence find its activity expressed in disintegrations per second. The half-life of radium-226 is 1600 years and take the mass of one mole of radium as 226 g. (1 $\\mu$Ci = $1 \\times 10^{-6}$ Ci)",
+    "answer": "$N = {{Nn|sci(3)}}$; $A = {{A|sci(3)}}$ s$^{-1}$",
+    "steps": [
+     "The source contains {{act}} $\\mu$g of radium: $N = \\dfrac{ {{act}} \\times 10^{-6} }{226} \\times 6.02 \\times 10^{23} = {{Nn|sci(3)}}$.",
+     "$A = kN = \\dfrac{\\ln 2}{t_{1/2}}N = \\dfrac{\\ln 2}{1600 \\times 365 \\times 24 \\times 3600} \\times {{Nn|sci(3)}} = {{A|sci(3)}}$ disintegrations per second."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2",
+  "RN3"
+ ]
+}

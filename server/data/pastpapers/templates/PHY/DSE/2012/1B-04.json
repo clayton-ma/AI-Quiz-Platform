@@ -1,0 +1,341 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "uA": {
+    "int": [
+     40,
+     70
+    ],
+    "step": 5
+   },
+   "uB": {
+    "int": [
+     10,
+     30
+    ],
+    "step": 5
+   },
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "t": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     4000,
+     8000
+    ],
+    "step": 500
+   },
+   "dt": {
+    "real": [
+     0.1,
+     0.5
+    ],
+    "step": 0.1
+   },
+   "vA": {
+    "expr": "uA - a*t"
+   },
+   "sA": {
+    "expr": "(uA + vA)/2*t"
+   },
+   "sB": {
+    "expr": "uB*t"
+   },
+   "x": {
+    "expr": "sA - sB"
+   },
+   "V": {
+    "expr": "(vA + uB)/2"
+   },
+   "F": {
+    "expr": "m*(V - vA)/dt"
+   }
+  },
+  "original": {
+   "uA": 60,
+   "uB": 20,
+   "a": 4,
+   "t": 5,
+   "m": 5000,
+   "dt": 0.2
+  },
+  "constraints": [
+   "vA > uB + 5",
+   "x > 0"
+  ],
+  "stem": "Train A initially travels at a speed of {{uA}} m s$^{-1}$ along a straight horizontal railway. Another identical train B travels ahead of A in the same direction on the same railway. Due to mechanical failure, B is only travelling at {{uB}} m s$^{-1}$.\nAt time $t = 0$, A and B are $x$ m apart, the captain of A receives a stopping signal and immediately A decelerates at {{a}} m s$^{-2}$ while B continues to travel at {{uB}} m s$^{-1}$. A eventually collides with B after {{t}} s. Neglect air resistance.",
+  "figure": {
+   "width": 300,
+   "view": [
+    -0.3,
+    9.3,
+    -0.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      0
+     ],
+     "to": [
+      9.3,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0.1
+      ],
+      [
+       2.2,
+       0.1
+      ],
+      [
+       2.2,
+       0.9
+      ],
+      [
+       0,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      0.5
+     ],
+     "text": "A"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0.5
+     ],
+     "to": [
+      3.4,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      0.85
+     ],
+     "text": "{{uA}} m/s"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.5,
+       0.1
+      ],
+      [
+       7.7,
+       0.1
+      ],
+      [
+       7.7,
+       0.9
+      ],
+      [
+       5.5,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      0.5
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.9,
+      0.5
+     ],
+     "to": [
+      8.9,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      0.85
+     ],
+     "text": "{{uB}} m/s"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the speed of A just before collision.",
+    "answer": "{{vA}} m s$^{-1}$",
+    "steps": [
+     "$v = u + at = {{uA}} + (-{{a}})({{t}}) = {{vA}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "The graph below shows how the speed of B varies with time within this {{t}} s. Sketch on the same graph the variation of the speed of A within the same period.",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      -0.8,
+      "t+1.2",
+      -6,
+      "uA+12"
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        "t+0.8",
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        "uA+10"
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        "(t+0.8)*0.22",
+        "uA+11"
+       ],
+       "text": "speed / m s⁻¹"
+      },
+      {
+       "type": "text",
+       "at": [
+        "t+0.9",
+        -4
+       ],
+       "text": "time / s"
+      },
+      {
+       "type": "function",
+       "y": "uB",
+       "domain": [
+        0,
+        "t"
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        "t-0.3",
+        "uB+4"
+       ],
+       "text": "B"
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        "uA"
+       ],
+       "text": "— {{uA}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        "uA - a*t"
+       ],
+       "text": "— {{vA}}"
+      }
+     ],
+     "vary": false
+    },
+    "answer": "A straight line from {{uA}} m s$^{-1}$ at $t = 0$ down to {{vA}} m s$^{-1}$ at $t = {{t}}$ s.",
+    "steps": [
+     "A has uniform deceleration, so its speed–time graph is a straight line of slope $-{{a}}$ m s$^{-2}$ from ({{0}}, {{uA}}) to ({{t}}, {{vA}})."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 3,
+    "text": "Based on the above information, determine the separation $x$ of the two trains at $t = 0$.",
+    "answer": "{{x}} m",
+    "steps": [
+     "Distance travelled by A = area under its graph $= \\dfrac{ {{uA}} + {{vA}} }{2} \\times {{t}} = {{sA}}$ m.",
+     "Distance travelled by B $= {{uB}} \\times {{t}} = {{sB}}$ m.",
+     "$x = {{sA}} - {{sB}} = {{x}}$ m (the area between the two graphs)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "A and B lock together after collision. Find the speed of them just after collision.",
+    "answer": "{{V}} m s$^{-1}$",
+    "steps": [
+     "Conservation of momentum (identical masses $m$): $m({{vA}}) + m({{uB}}) = 2mV$",
+     "$V = {{V}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "If the collision time between the trains is {{dt}} s and the mass of each train is {{m}} kg, find the magnitude and direction of the average impact force acted on A during collision.",
+    "answer": "${{abs(F)|sci(3)}}$ N, opposite to A's direction of travel (backwards)",
+    "steps": [
+     "$F = \\dfrac{m(V - v_A)}{\\Delta t} = \\dfrac{ {{m}}({{V}} - {{vA}})}{ {{dt}} } = {{F|sci(3)}}$ N.",
+     "The negative sign means the force on A is opposite to its direction of travel."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM1",
+  "FM5"
+ ]
+}

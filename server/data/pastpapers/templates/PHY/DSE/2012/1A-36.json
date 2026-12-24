@@ -1,0 +1,331 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Isotopes of an element have different mass number $A$ and neutron number $N$. Which of the following $N$–$A$ plots correctly shows the relationship of $N$ and $A$ for any given element?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.6,
+      4.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.4
+       ],
+       "text": "N"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "4 - 0.9*(x-0.6)",
+       "domain": [
+        0.6,
+        3.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.6,
+      4.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.4
+       ],
+       "text": "N"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "0.9*x",
+       "domain": [
+        1.8,
+        4.6
+       ]
+      },
+      {
+       "type": "function",
+       "y": "0.9*x",
+       "domain": [
+        0,
+        1.8
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.6,
+      4.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.4
+       ],
+       "text": "N"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1 + 0.75*x",
+       "domain": [
+        1.4,
+        4.4
+       ]
+      },
+      {
+       "type": "function",
+       "y": "1 + 0.75*x",
+       "domain": [
+        0,
+        1.4
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "view": [
+      -0.6,
+      5.4,
+      -0.6,
+      4.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        5,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        4.4
+       ],
+       "text": "N"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.2,
+        -0.3
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "0.9*(x-1)",
+       "domain": [
+        2.5,
+        4.8
+       ]
+      },
+      {
+       "type": "function",
+       "y": "0.9*(x-1)",
+       "domain": [
+        1,
+        2.5
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "steps": [
+   "$A = Z + N$, and all isotopes of an element have the same atomic number $Z$: $N = A - Z$.",
+   "So $N$ against $A$ is a straight line of slope 1 that would cut the $A$-axis at $A = Z > 0$: graph D."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

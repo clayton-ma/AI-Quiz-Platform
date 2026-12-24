@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "f": {
+    "int": [
+     40,
+     80
+    ]
+   },
+   "mu": {
+    "expr": "-log(f/100)/(x/100)"
+   },
+   "lin": {
+    "expr": "(1 - f/100)/(x/100)"
+   }
+  },
+  "original": {
+   "x": 5,
+   "f": 59
+  },
+  "constraints": [
+   "mu >= 3",
+   "mu <= 30"
+  ],
+  "stem": "A certain body tissue of {{x}} cm thick reduces the intensity of a particular X-ray beam to {{f}}% of its original value. What is the linear attenuation coefficient of this body tissue?",
+  "choices": [
+   {
+    "text": "{{log(2)/mu|sfz(2)}} m$^{-1}$",
+    "value": "log(2)/mu"
+   },
+   {
+    "text": "{{log(2)/lin|sfz(2)}} m$^{-1}$",
+    "value": "log(2)/lin"
+   },
+   {
+    "text": "{{lin|sfz(2)}} m$^{-1}$",
+    "value": "lin"
+   },
+   {
+    "text": "{{mu|sfz(3)}} m$^{-1}$",
+    "value": "mu"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$I = I_0e^{-\\mu x}$: ${{f/100}} = e^{-\\mu({{x/100}})}$.",
+   "$\\mu = \\dfrac{-\\ln {{f/100}}}{ {{x/100}} } = {{mu|sfz(3)}}$ m$^{-1}$."
+  ]
+ }
+}

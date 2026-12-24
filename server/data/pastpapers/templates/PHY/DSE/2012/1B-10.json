@@ -1,0 +1,174 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "You are given a long conducting wire, a pair of slab-shaped magnets on a steel yoke and a light-beam galvanometer for detecting small currents. With the aid of a diagram, describe an experiment to investigate TWO factors affecting the e.m.f. induced in a conductor when it moves in a magnetic field.",
+  "figure": {
+   "width": 260,
+   "view": [
+    -0.5,
+    6.5,
+    -1.6,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2.5,
+       0
+      ],
+      [
+       2.5,
+       0.6
+      ],
+      [
+       0,
+       0.6
+      ]
+     ],
+     "fill": "#e03131"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       1.4
+      ],
+      [
+       2.5,
+       1.4
+      ],
+      [
+       2.5,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "fill": "#1c7ed6"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      0.3
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      1.7
+     ],
+     "text": "N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      1
+     ],
+     "to": [
+      3.5,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      1
+     ],
+     "to": [
+      4.6,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      1
+     ],
+     "to": [
+      -0.3,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      -1
+     ],
+     "to": [
+      4.6,
+      -1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      4.6,
+      1
+     ],
+     "to": [
+      4.6,
+      -1
+     ],
+     "text": "G"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      1.3
+     ],
+     "to": [
+      1.6,
+      0.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -1.4
+     ],
+     "text": "move the wire across the field"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "",
+    "marks": 7,
+    "text": "Describe the set-up, the procedure and the expected observations for TWO factors.",
+    "answer": "Any two of: speed (rate) of movement, number of turns (coil), direction/orientation of motion relative to the field — each with method and observation.",
+    "steps": [
+     "Set-up: connect the long wire to the galvanometer and place part of it in the field between the pair of magnets (diagram).",
+     "Speed of movement: move the wire slowly, then quickly, down across the field; the galvanometer deflects more for faster motion — a larger e.m.f.",
+     "Number of turns: wind the wire into, say, a 10-turn coil and move it across the field at the same speed; the deflection is larger for more turns.",
+     "Orientation: with the wire perpendicular to the field, moving it up/down gives a large deflection; moving it along the field lines (or with the wire parallel to the field) gives no deflection.",
+     "(Direction also matters: moving down then up, or reversing the magnets, deflects the galvanometer to opposite sides.)"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about spectra is/are correct?\n(1) A tungsten-filament lamp emits a continuous spectrum.\n(2) A line absorption spectrum can be obtained when a tungsten-filament lamp is viewed through some hydrogen gas.\n(3) The emission spectrum of hydrogen consists of dark lines on a bright background.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A hot filament gives a continuous spectrum (1); cooler hydrogen in front absorbs particular wavelengths, giving dark lines (2).",
+   "An emission spectrum is bright lines on a dark background, so (3) is wrong."
+  ]
+ }
+}

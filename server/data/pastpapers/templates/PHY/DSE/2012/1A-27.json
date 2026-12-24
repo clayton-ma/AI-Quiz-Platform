@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What will happen if the variable resistor is set to zero in the circuit below?",
+  "figure": {
+   "width": 300,
+   "view": [
+    -0.4,
+    6.4,
+    -1.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      2.6,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      2.6,
+      2
+     ],
+     "to": [
+      3.4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      2
+     ],
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.8
+     ],
+     "to": [
+      3,
+      -0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0.8
+     ],
+     "to": [
+      5,
+      -0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      3,
+      0.8
+     ],
+     "to": [
+      5,
+      0.8
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3,
+      -0.8
+     ],
+     "to": [
+      5,
+      -0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      -1.3
+     ],
+     "to": [
+      4.7,
+      -0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The light bulb will burn out.",
+   "The light bulb will not light up.",
+   "The brightness of the light bulb will increase.",
+   "The brightness of the light bulb will remain unchanged."
+  ],
+  "correct": 1,
+  "steps": [
+   "With zero resistance the variable resistor short-circuits the bulb: the p.d. across their parallel combination becomes zero.",
+   "All the current goes through the variable resistor and none through the bulb, so the bulb will not light up."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

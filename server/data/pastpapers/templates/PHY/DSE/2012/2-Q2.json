@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   },
+   "dE": {
+    "expr": "13.6*(1 - 1/n^2)"
+   },
+   "lam": {
+    "expr": "round(1243.1/dE*10)/10"
+   },
+   "Eph": {
+    "expr": "6.63e-34*3e8/(lam*1e-9)"
+   },
+   "EeV": {
+    "expr": "Eph/1.6e-19"
+   },
+   "nt": {
+    "expr": "n*(n-1)/2"
+   }
+  },
+  "original": {
+   "n": 3
+  },
+  "stem": "The energy level of an electron in a hydrogen atom is given by: $E = -\\dfrac{13.6}{n^2}$ eV",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Explain the physical meaning of the negative sign of E.",
+    "answer": "The electron is bound to the atom.",
+    "steps": [
+     "The electron is bound to the nucleus (attractive force): work must be done to remove it to infinity, where E = 0."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "State TWO postulates of Bohr's model of the hydrogen atom which are not \"classical\".",
+    "answer": "Electrons move in stable orbits without radiating; angular momentum is quantised (or: emission/absorption only as a photon in a jump between levels).",
+    "steps": [
+     "1. The electron can occupy only certain orbits, in which it does not radiate (stationary states).",
+     "2. Its angular momentum is a whole-number multiple of $\\dfrac{h}{2\\pi}$; or: radiation is emitted/absorbed as one photon of energy $hf = E_i - E_f$ when it jumps between levels."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "Hydrogen gas in ground state is illuminated by an ultraviolet light beam of wavelengths {{lam|dp(1)}} nm and 100.0 nm. It is found that the {{lam|dp(1)}} nm ultraviolet light is absorbed by the hydrogen gas while the 100.0 nm ultraviolet light is unaffected. Calculate the energy of an ultraviolet light photon of wavelength {{lam|dp(1)}} nm in eV. What is the quantum number of the hydrogen atom after absorbing such a photon?",
+    "answer": "{{EeV|dp(2)}} eV; n = {{n}}",
+    "steps": [
+     "$E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^8)}{ {{lam|dp(1)}} \\times 10^{-9} } = {{Eph|sci(3)}}$ J $= {{EeV|dp(2)}}$ eV.",
+     "${{EeV|dp(2)}} = 13.6\\left(\\dfrac{1}{1^2} - \\dfrac{1}{n^2}\\right)$ ⇒ $n^2 = {{1/(1 - EeV/13.6)|dp(2)}}$, so $n = {{n}}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "Why does the 100.0 nm ultraviolet light pass through the hydrogen gas without absorption?",
+    "answer": "Its photon energy (12.43 eV) does not match any energy difference between the ground state and another level.",
+    "steps": [
+     "$E = \\dfrac{1243 \\text{ eV nm}}{100.0 \\text{ nm}} = 12.43$ eV. Gaps from $n = 1$: 10.2 eV ($n = 2$), 12.09 eV ($n = 3$), 12.75 eV ($n = 4$), ... None equals 12.43 eV, so the photon is not absorbed."
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "When the excited hydrogen atom returns to its ground state, how many transitions are possible? State {{n == 3 ? \"which one of these transitions gives\" : \"which of these transitions give\"}} visible light and explain your answer. Given: the energy of a visible light photon ranges from 1.7 eV to 3.2 eV.",
+    "answer": "{{nt}} transitions; {{n == 3 ? \"n = 3 → 2 (1.89 eV)\" : (n == 4 ? \"n = 3 → 2 (1.89 eV) and n = 4 → 2 (2.55 eV)\" : \"n = 3 → 2 (1.89 eV), 4 → 2 (2.55 eV) and 5 → 2 (2.86 eV)\")}}",
+    "steps": [
+     "From $n = {{n}}$ the atom can jump between any two of the levels $1, ..., {{n}}$: $\\dfrac{ {{n}}({{n - 1}})}{2} = {{nt}}$ possible transitions.",
+     "Levels: $E_1 = -13.6$, $E_2 = -3.40$, $E_3 = -1.51${{n >= 4 ? \", E₄ = −0.85\" : \"\"}}{{n >= 5 ? \", E₅ = −0.54\" : \"\"}} eV.",
+     "Transitions to $n = 1$ give at least 10.2 eV (ultraviolet); transitions ending at $n = 3$ or above give less than 1.7 eV (infrared). Only the jumps down to $n = 2$ lie in 1.7–3.2 eV: $3 \\to 2$ gives 1.89 eV{{n >= 4 ? \", 4 → 2 gives 2.55 eV\" : \"\"}}{{n >= 5 ? \", 5 → 2 gives 2.86 eV\" : \"\"}}."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about the motion of the Earth around the Sun is INCORRECT?",
+  "choices": [
+   "The speed of the Earth in its orbit is not constant.",
+   "The Sun is at the centre of the Earth's orbit.",
+   "The distance from the Sun to the Earth changes periodically.",
+   "In general, the instantaneous velocity of the Earth is not perpendicular to the Sun's gravitational force."
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "Kepler's first law: the orbit is an ellipse with the Sun at one focus, not at the centre, so B is incorrect.",
+   "Because the distance changes, the speed changes (Kepler's second law) and the velocity is generally not perpendicular to the radial gravitational force."
+  ]
+ }
+}

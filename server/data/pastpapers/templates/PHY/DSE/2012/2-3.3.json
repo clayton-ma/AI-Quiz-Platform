@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which sequence best describes the energy conversion in an electric vehicle's regenerative braking system during braking?",
+  "choices": [
+   "kinetic energy → electrical energy",
+   "kinetic energy → chemical energy",
+   "kinetic energy → chemical energy → electrical energy",
+   "kinetic energy → electrical energy → chemical energy"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The motor acts as a generator: kinetic energy → electrical energy, which charges the battery and is stored as chemical energy."
+  ]
+ }
+}

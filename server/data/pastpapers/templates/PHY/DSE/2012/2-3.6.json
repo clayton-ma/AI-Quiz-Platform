@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "real": [
+     4,
+     8
+    ],
+    "step": 0.5
+   },
+   "v": {
+    "int": [
+     8,
+     14
+    ]
+   },
+   "eta": {
+    "int": [
+     20,
+     40
+    ],
+    "step": 5
+   },
+   "P1": {
+    "expr": "0.5*1.2*pi*R^2*v^3*eta/100"
+   },
+   "n": {
+    "expr": "1e6/P1"
+   }
+  },
+  "original": {
+   "R": 5,
+   "v": 12,
+   "eta": 25
+  },
+  "constraints": [
+   "n >= 8"
+  ],
+  "stem": "The blades of a wind turbine are {{R}} m long, which are set to rotate when wind blows normally at {{v}} m s$^{-1}$. The overall efficiency of the wind turbine is {{eta}}%. Estimate the number of wind turbines required to generate an electrical power output of 1 MW. Given: density of air = 1.2 kg m$^{-3}$",
+  "choices": [
+   {
+    "text": "{{round(n*eta/100)}}",
+    "value": "n*eta/100"
+   },
+   {
+    "text": "{{round(n)}}",
+    "value": "n"
+   },
+   {
+    "text": "{{floor(n*R/2)}}",
+    "value": "n*R/2"
+   },
+   {
+    "text": "{{round(4*n)}}",
+    "value": "4*n"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Wind power through the swept area $A = \\pi r^2$: $P = \\tfrac{1}{2}\\rho A v^3$.",
+   "Electrical output of one turbine $= {{eta/100}} \\times \\tfrac{1}{2}(1.2)\\pi({{R}})^2({{v}})^3 = {{P1|sfz(3)}}$ W.",
+   "Number $= \\dfrac{1 \\times 10^6}{ {{P1|sfz(3)}} } = {{n|dp(1)}} \\approx {{round(n)}}$."
+  ]
+ }
+}

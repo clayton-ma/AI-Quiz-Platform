@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "phi": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "E1": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "E2": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "K1": {
+    "expr": "E1 - phi"
+   },
+   "V": {
+    "expr": "E2 - phi"
+   }
+  },
+  "original": {
+   "phi": 3,
+   "E1": 7,
+   "E2": 4
+  },
+  "constraints": [
+   "V >= 1",
+   "V <= 3",
+   "K1 >= 2",
+   "E1 != E2"
+  ],
+  "stem": "Photons with energy {{E1}} eV are incident on the cathode of a photocell. The maximum kinetic energy of the photoelectrons emitted is {{K1}} eV. When photons of energy {{E2}} eV are incident on the cathode, the stopping potential will be",
+  "choices": [
+   "0 V.",
+   "1 V.",
+   "2 V.",
+   "3 V."
+  ],
+  "correct": "V",
+  "order": "fixed",
+  "steps": [
+   "Einstein's equation: $hf = \\phi + K_{max}$, so the work function $\\phi = {{E1}} - {{K1}} = {{phi}}$ eV.",
+   "For {{E2}} eV photons: $K_{max} = {{E2}} - {{phi}} = {{V}}$ eV, so the stopping potential is $V_s = \\dfrac{K_{max}}{e} = {{V}}$ V."
+  ]
+ }
+}

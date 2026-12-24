@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "From the classical point of view what are the limitations of Rutherford's model of the atom?\n(1) Atoms would continuously emit electromagnetic radiation.\n(2) Atoms would be unstable and they would collapse eventually.\n(3) The atomic emission spectrum would be continuous instead of discrete.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "An orbiting electron is accelerating; classically an accelerating charge radiates continuously (1).",
+   "It loses energy and spirals into the nucleus, so the atom collapses (2), and the radiated frequency changes continuously, giving a continuous spectrum (3). All three."
+  ]
+ }
+}

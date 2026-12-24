@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "real": [
+     0.5,
+     2
+    ],
+    "step": 0.05
+   },
+   "P": {
+    "expr": "1/0.25 - 1/u"
+   },
+   "Q": {
+    "expr": "1/0.25 + 1/u"
+   }
+  },
+  "original": {
+   "u": 0.8
+  },
+  "stem": "Joan cannot see things clearly closer than {{u|dp(2)}} m from her eyes. What kind of lens and with what power should she wear so as to correct her near point to 0.25 m?",
+  "choices": [
+   "convex lens, +{{P|dp(2)}} D",
+   "convex lens, +{{Q|dp(2)}} D",
+   "concave lens, −{{P|dp(2)}} D",
+   "concave lens, −{{Q|dp(2)}} D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "She is long-sighted, so a converging (convex) lens forms a virtual image at her near point of an object at 0.25 m.",
+   "$\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{0.25} + \\dfrac{1}{-{{u|dp(2)}}} = {{P|dp(2)}}$ D (virtual image, $v < 0$)."
+  ]
+ }
+}

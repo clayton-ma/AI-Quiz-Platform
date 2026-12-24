@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     400,
+     500,
+     600,
+     700
+    ]
+   },
+   "lv": {
+    "int": [
+     400,
+     450
+    ],
+    "step": 2
+   },
+   "lr": {
+    "expr": "1.5*lv"
+   },
+   "th": {
+    "expr": "round(asind(2*lr*N/1e6))"
+   }
+  },
+  "original": {
+   "N": 600,
+   "lv": 438
+  },
+  "constraints": [
+   "2*lr*N/1e6 < 0.98",
+   "lr*N/1e6 > 0.2"
+  ],
+  "stem": "For a diffraction grating of {{N}} lines per mm, the diffracted red light ({{lr}} nm) coincides with the diffracted violet light ({{lv}} nm) at angle of diffraction {{th}}°. What are the respective orders of the diffracted red light and violet light?",
+  "table": {
+   "header": [
+    "",
+    "red",
+    "violet"
+   ],
+   "rows": [
+    [
+     "A.",
+     "2",
+     "3"
+    ],
+    [
+     "B.",
+     "3",
+     "4"
+    ],
+    [
+     "C.",
+     "3",
+     "2"
+    ],
+    [
+     "D.",
+     "4",
+     "3"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Grating spacing $d = \\dfrac{1}{ {{N}} }$ mm $= {{1e6/N|sf(4)}}$ nm. $d\\sin\\theta = {{1e6/N|sf(4)}} \\times \\sin {{th}}° \\approx {{1e6/N*sind(th)|sf(4)}}$ nm.",
+   "Red: $n = \\dfrac{d\\sin\\theta}{\\lambda} = \\dfrac{ {{1e6/N*sind(th)|sf(4)}} }{ {{lr}} } \\approx {{1e6/N*sind(th)/lr|dp(2)}} \\approx 2$; violet: $\\dfrac{ {{1e6/N*sind(th)|sf(4)}} }{ {{lv}} } \\approx {{1e6/N*sind(th)/lv|dp(2)}} \\approx 3$.",
+   "(Check: $2 \\times {{lr}} = 3 \\times {{lv}} = {{2*lr}}$ nm.)"
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

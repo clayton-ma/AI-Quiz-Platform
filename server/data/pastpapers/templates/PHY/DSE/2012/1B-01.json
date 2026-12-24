@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ms": {
+    "int": [
+     10,
+     30
+    ],
+    "step": 5
+   },
+   "Ts": {
+    "int": [
+     102,
+     120
+    ],
+    "step": 2
+   },
+   "mm": {
+    "int": [
+     150,
+     300
+    ],
+    "step": 10
+   },
+   "T0": {
+    "int": [
+     5,
+     25
+    ]
+   },
+   "Q1": {
+    "expr": "ms/1000*2000*(Ts-100)"
+   },
+   "Q2": {
+    "expr": "ms/1000*2.26e6"
+   },
+   "Q": {
+    "expr": "Q1 + Q2"
+   },
+   "Tf": {
+    "expr": "(Q + ms/1000*4200*100 + mm/1000*3900*T0)/(mm/1000*3900 + ms/1000*4200)"
+   }
+  },
+  "original": {
+   "ms": 20,
+   "Ts": 110,
+   "mm": 200,
+   "T0": 15
+  },
+  "constraints": [
+   "Tf < 95",
+   "Tf > 40"
+  ],
+  "stem": "Cappuccino is an Italian style coffee topped with a layer of frothy milk. Frothy milk is made by bubbling steam through milk, which is held in a metallic jug. Steam is ejected from the steam wand of a cappuccino machine.\nGiven: specific latent heat of vaporization of water = $2.26 \\times 10^{6}$ J kg$^{-1}$; specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$; specific heat capacity of steam = 2000 J kg$^{-1}$ °C$^{-1}$; specific heat capacity of milk = 3900 J kg$^{-1}$ °C$^{-1}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Calculate the total amount of heat released when {{ms}} g of steam at {{Ts}}°C cools to 100°C and condenses to water at 100°C.",
+    "answer": "{{Q|sf(3)}} J",
+    "steps": [
+     "Steam cooling: $Q_1 = m c_s \\Delta T = {{ms/1000}} \\times 2000 \\times ({{Ts}} - 100) = {{Q1|sf(4)}}$ J.",
+     "Condensing: $Q_2 = m l_v = {{ms/1000}} \\times 2.26 \\times 10^{6} = {{Q2|sf(4)}}$ J.",
+     "Total $Q = {{Q1|sf(4)}} + {{Q2|sf(4)}} = {{Q|sf(3)}}$ J."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "{{ms}} g of steam at {{Ts}}°C is bubbled through {{mm}} g of milk at {{T0}}°C to make frothy milk. Using the result in (a), estimate the temperature of the frothy milk.",
+    "answer": "{{Tf|dp(1)}} °C",
+    "steps": [
+     "Heat gained by milk = heat from steam (a) + heat lost by the condensed water cooling from 100°C to $T$:",
+     "${{mm/1000}}(3900)(T - {{T0}}) = {{Q|sf(4)}} + {{ms/1000}}(4200)(100 - T)$",
+     "$T = {{Tf|dp(1)}}$ °C."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Would the actual temperature of frothy milk be higher than, equal to or lower than the value found in (b)? Explain.",
+    "answer": "Lower.",
+    "steps": [
+     "Lower: part of the heat given out by the steam is also absorbed by the surroundings — the air and the (metallic) jug holding the milk — so the milk gains less heat."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG1",
+  "HG3"
+ ]
+}

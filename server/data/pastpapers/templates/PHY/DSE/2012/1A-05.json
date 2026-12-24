@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "d": 0
+  },
+  "stem": "Two forces $F_1$ and $F_2$ of constant magnitudes act at the same point as shown. When the angle $\\theta$ between $F_1$ and $F_2$ {{d ? \"decreases from 180° to 0°\" : \"increases from 0° to 180°\"}}, the magnitude of the resultant force",
+  "figure": {
+   "width": 220,
+   "view": [
+    -0.3,
+    3.4,
+    -0.3,
+    2.2
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ],
+     "arrow": true,
+     "label": ""
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.6,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      0.25
+     ],
+     "text": "F₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      1.9
+     ],
+     "text": "F₁"
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      2.6,
+      1.6
+     ],
+     "label": "θ",
+     "radius": 30
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "decreases throughout.",
+   "increases throughout.",
+   "decreases and then increases.",
+   "increases and then decreases."
+  ],
+  "correct": "d ? 1 : 0",
+  "steps": [
+   "$R^2 = F_1^2 + F_2^2 + 2F_1F_2\\cos\\theta$.",
+   "$\\cos\\theta$ {{d ? \"increases\" : \"decreases\"}} steadily as $\\theta$ goes {{d ? \"from 180° to 0°\" : \"from 0° to 180°\"}}, so $R$ {{d ? \"increases\" : \"decreases\"}} throughout (from $|F_1 - F_2|$ to $F_1 + F_2$ or the reverse)."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

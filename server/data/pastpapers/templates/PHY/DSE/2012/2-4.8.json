@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements best explain why technetium-99m is suitable for the use of medical radionuclide imaging?\n(1) It can be combined with a wide range of chemicals and proteins to form radioactive tracers.\n(2) Radiation exposure to patients can be kept low as the half-life of technetium-99m is short.\n(3) It emits suitable radiations that can be attenuated by different tissues to give a radiographic image.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Tc-99m labels many compounds (1) and its 6-hour half-life keeps the dose low (2).",
+   "Radionuclide imaging maps where the tracer emits gamma rays; it is not formed by different tissues attenuating the radiation, so (3) is wrong."
+  ]
+ }
+}

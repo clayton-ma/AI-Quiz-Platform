@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T1": {
+    "int": [
+     15,
+     40
+    ],
+    "step": 5
+   },
+   "T2": {
+    "int": [
+     45,
+     90
+    ],
+    "step": 5
+   }
+  },
+  "original": {
+   "T1": 25,
+   "T2": 50
+  },
+  "stem": "Which of the following descriptions is correct?",
+  "choices": [
+   "When water at {{T1}}°C is heated to {{T2}}°C, both the kinetic energy and potential energy of the water molecules increase.",
+   "When water at {{T1}}°C is heated to {{T2}}°C, only the potential energy of the water molecules increases.",
+   "When water boils at 100°C and turns into steam, the kinetic energy of the water molecules increases.",
+   "When water boils at 100°C and turns into steam, the potential energy of the water molecules increases."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Heating water from {{T1}}°C to {{T2}}°C raises its temperature: the (average) kinetic energy of the molecules increases, the potential energy stays (almost) the same. So A and B are wrong.",
+   "During boiling the temperature stays at 100°C, so the kinetic energy is unchanged; the latent heat separates the molecules, increasing their potential energy. D is correct."
+  ]
+ },
+ "topics": [
+  "HG1",
+  "HG3"
+ ]
+}

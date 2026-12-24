@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mA": {
+    "int": [
+     45,
+     80
+    ]
+   },
+   "vA": {
+    "real": [
+     0.5,
+     1.5
+    ],
+    "step": 0.1
+   },
+   "mB": {
+    "real": [
+     0.1,
+     0.5
+    ],
+    "step": 0.05
+   },
+   "vB": {
+    "int": [
+     10,
+     25
+    ]
+   },
+   "vC": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "mD": {
+    "real": [
+     0.005,
+     0.05
+    ],
+    "step": 0.005
+   },
+   "vD": {
+    "int": [
+     300,
+     900
+    ],
+    "step": 50
+   },
+   "pA": {
+    "expr": "mA*vA"
+   },
+   "pB": {
+    "expr": "mB*vB"
+   },
+   "pC": {
+    "expr": "0.6*vC"
+   },
+   "pD": {
+    "expr": "mD*vD"
+   },
+   "ps": {
+    "expr": "sort([pA, pB, pC, pD])"
+   }
+  },
+  "original": {
+   "mA": 60,
+   "vA": 0.8,
+   "mB": 0.3,
+   "vB": 20,
+   "vC": 12,
+   "mD": 0.05,
+   "vD": 800
+  },
+  "constraints": [
+   "ps[4] > 1.15*ps[3]"
+  ],
+  "stem": "Which of the following has the shortest de Broglie wavelength?",
+  "choices": [
+   "A {{mA}} kg person walking at {{vA}} m s$^{-1}$.",
+   "A bird of mass {{mB}} kg flying at {{vB}} m s$^{-1}$.",
+   "A basketball of mass 0.6 kg moving at {{vC}} m s$^{-1}$.",
+   "A bullet of mass {{mD}} kg moving at {{vD}} m s$^{-1}$."
+  ],
+  "correct": "pA == ps[4] ? 0 : (pB == ps[4] ? 1 : (pC == ps[4] ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{h}{p} = \\dfrac{h}{mv}$: the shortest wavelength belongs to the largest momentum.",
+   "Momenta (kg m s$^{-1}$): person {{pA|dp(2)}}, bird {{pB|dp(2)}}, basketball {{pC|dp(2)}}, bullet {{pD|dp(2)}}. The largest is {{ps[4]|dp(2)}}."
+  ]
+ }
+}

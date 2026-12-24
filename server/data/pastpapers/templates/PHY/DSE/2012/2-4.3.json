@@ -1,0 +1,274 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three musicians play three different notes P, Q and R. The loudness of these notes as heard by an audience is the same and the notes are shown in the equal loudness graph below. Their play is picked up by a microphone and is then reproduced by a loudspeaker at 20 dB above the original sound intensity level. Which of the following is the order of the loudness of the reproduced sound?",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -1.4,
+    13.5,
+    42,
+    100
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      45
+     ],
+     "to": [
+      11,
+      45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      45
+     ],
+     "to": [
+      0,
+      98
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      45
+     ],
+     "text": "frequency"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      99
+     ],
+     "text": "sound intensity level / dB"
+    },
+    {
+     "type": "function",
+     "y": "50 + (x < 5 ? 1.1 : 0.4)*(x - 5)^2",
+     "domain": [
+      1,
+      9.5
+     ]
+    },
+    {
+     "type": "function",
+     "y": "60 + (x < 5 ? 0.75 : 0.3)*(x - 5)^2",
+     "domain": [
+      1,
+      9.5
+     ]
+    },
+    {
+     "type": "function",
+     "y": "70 + (x < 5 ? 0.5 : 0.22)*(x - 5)^2",
+     "domain": [
+      1,
+      9.5
+     ]
+    },
+    {
+     "type": "function",
+     "y": "80 + (x < 5 ? 0.3 : 0.15)*(x - 5)^2",
+     "domain": [
+      1,
+      9.5
+     ]
+    },
+    {
+     "type": "function",
+     "y": "90 + (x < 5 ? 0.12 : 0.07)*(x - 5)^2",
+     "domain": [
+      1,
+      9.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      50
+     ],
+     "to": [
+      5,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      60
+     ],
+     "to": [
+      5,
+      60
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      70
+     ],
+     "to": [
+      5,
+      70
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      80
+     ],
+     "to": [
+      5,
+      80
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      90
+     ],
+     "to": [
+      5,
+      90
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      50
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      60
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      70
+     ],
+     "text": "70"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      80
+     ],
+     "text": "80"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      90
+     ],
+     "text": "90"
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      67.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      65.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      50
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      47.5
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      8.6,
+      55.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      53
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.6,
+      93
+     ],
+     "text": "curves of equal"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.6,
+      89.5
+     ],
+     "text": "loudness"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P = Q = R",
+   "P > R > Q",
+   "R > Q > P",
+   "Q > R > P"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P, Q and R lie on the same equal-loudness curve; raising each by 20 dB moves P to about 88 dB, R to about 75 dB and Q to 70 dB at the same frequencies.",
+   "The curves crowd together at low frequency (they are flatter at higher levels), so a 20 dB rise crosses more curves at P's low frequency than at R's, and the fewest at Q's minimum.",
+   "So the reproduced loudness is P > R > Q."
+  ]
+ }
+}

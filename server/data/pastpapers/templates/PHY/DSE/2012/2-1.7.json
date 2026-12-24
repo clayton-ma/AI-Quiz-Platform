@@ -1,0 +1,258 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "f": {
+    "choice": [
+     1,
+     0.9,
+     1.1
+    ]
+   },
+   "tW": {
+    "expr": "round(f*[20000, 20000, 4500, 20000][ti]/50)*50"
+   },
+   "tX": {
+    "expr": "round(f*[2600, 2600, 2600, 9000][ti]/50)*50"
+   },
+   "tY": {
+    "expr": "round(f*[20000, 4000, 20000, 20000][ti]/50)*50"
+   },
+   "tZ": {
+    "expr": "round(f*[2600, 9000, 2600, 2600][ti]/50)*50"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "f": 1
+  },
+  "stem": "(For questions 1.7 and 1.8) The figure below shows some information of stars W, X, Y and Z. Which of the following statements is/are correct?\n(1) For star X, the intensity of red light is higher than any other colour light.\n(2) For star W, the intensity of blue light is higher than any other colour light.\n(3) Intensity ratio of red light to other colours of light is larger in star Z than that in star Y.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -1.6,
+    6.8,
+    -1.2,
+    7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      6.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -0.9
+     ],
+     "text": "Surface temperature / K"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      6.75
+     ],
+     "text": "Luminosity (solar luminosity)"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "40000"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.35
+     ],
+     "text": "20000"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.35
+     ],
+     "text": "10000"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.499999999999999,
+      -0.35
+     ],
+     "text": "5000"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.35
+     ],
+     "text": "2500"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      0
+     ],
+     "text": "0.001"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      1
+     ],
+     "text": "0.01"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      2
+     ],
+     "text": "0.1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      3
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      4
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      5
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      6
+     ],
+     "text": "1000"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(tW))/log10(16)",
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(tW))/log10(16)",
+      5.35
+     ],
+     "text": "star W"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(tX))/log10(16)",
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(tX))/log10(16)",
+      5.35
+     ],
+     "text": "star X"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(tY))/log10(16)",
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(tY))/log10(16)",
+      1.35
+     ],
+     "text": "star Y"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6*log10(40000/(tZ))/log10(16)",
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6*log10(40000/(tZ))/log10(16)",
+      1.35
+     ],
+     "text": "star Z"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": "[3, 0, 1, 2][ti]",
+  "order": "fixed",
+  "steps": [
+   "Wien's law: the peak wavelength is $\\lambda_{max} = \\dfrac{2.9 \\times 10^{-3}}{T}$; a cool star peaks in the red/infrared, a hot star in the blue/ultraviolet.",
+   "Star X ({{tX}} K): $\\lambda_{max} = {{2.9e6/tX|dp(0)}}$ nm, so (1) is {{tX < 5000 ? \"correct\" : \"incorrect\"}}. Star W ({{tW}} K): $\\lambda_{max} = {{2.9e6/tW|dp(0)}}$ nm, so (2) is {{tW > 8000 ? \"correct\" : \"incorrect\"}}.",
+   "The cooler the star, the larger its red-to-other-colours ratio. Star Z is {{tZ < tY ? \"cooler\" : \"hotter\"}} than star Y, so (3) is {{tZ < tY ? \"correct\" : \"incorrect\"}}."
+  ]
+ }
+}

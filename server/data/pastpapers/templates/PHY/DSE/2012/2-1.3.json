@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "v": {
+    "int": [
+     180,
+     260
+    ],
+    "step": 10
+   },
+   "ans": {
+    "expr": "2*pi*d*1000*3.09e16/(v*1000)/3.1536e7"
+   }
+  },
+  "original": {
+   "d": 8,
+   "v": 220
+  },
+  "stem": "The Sun is about {{d}} kpc from the centre of the Milky Way galaxy and its rotation speed about the centre is {{v}} km s$^{-1}$. How long does it take to complete one rotation about the centre of the Milky Way?",
+  "choices": [
+   {
+    "text": "${{ans|sci(3)}}$ years",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans*10^0.2|sci(3)}}$ years",
+    "value": "ans*10^0.2"
+   },
+   {
+    "text": "${{ans*1000|sci(3)}}$ years",
+    "value": "ans*1000"
+   },
+   {
+    "text": "${{ans*1000*10^0.2|sci(3)}}$ years",
+    "value": "ans*1000*10^0.2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$r = {{d}} \\text{ kpc} = {{d}} \\times 10^3 \\times 3.09 \\times 10^{16} \\text{ m}$, $v = {{v}} \\times 10^3$ m s$^{-1}$.",
+   "$T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi({{d*1000*3.09e16|sci(3)}})}{ {{v*1000|sci(3)}} } = {{ans*3.1536e7|sci(3)}}$ s $= {{ans|sci(3)}}$ years (1 year $= 3.15 \\times 10^7$ s). The options $\\times 10^{11}$ forget to convert km to m."
+  ]
+ }
+}

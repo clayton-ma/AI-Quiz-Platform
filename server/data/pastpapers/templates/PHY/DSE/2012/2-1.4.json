@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a view of the horizon when you are facing east in Hong Kong. Which arrow, P, Q or R, represents the direction in which the stars rise from the horizon?",
+  "figure": {
+   "width": 260,
+   "view": [
+    -3.2,
+    3.2,
+    -0.9,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -3,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       -0.4
+      ],
+      [
+       -3,
+       -0.4
+      ]
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -1.3,
+      2.7
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.9
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.3,
+      2.7
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.45,
+      3.05
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.2
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.45,
+      3.05
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.7
+     ],
+     "text": "East"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Arrow P",
+   "Arrow Q",
+   "Arrow R",
+   "The direction varies according to the seasons."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Stars move in circles parallel to the celestial equator, which meets the horizon due east.",
+   "Hong Kong is at latitude about 22°N, so the celestial equator is tilted at $90° - 22° = 68°$ to the horizon, leaning towards the south.",
+   "Facing east, south is on the right, so stars rise along arrow R, every night of the year."
+  ]
+ }
+}

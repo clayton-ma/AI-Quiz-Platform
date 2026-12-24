@@ -1,0 +1,262 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "X": {
+    "choice": [
+     12,
+     18,
+     24,
+     30,
+     36
+    ]
+   },
+   "f": {
+    "choice": [
+     0.5,
+     0.3333333333333333,
+     2
+    ]
+   },
+   "Y": {
+    "expr": "X*f"
+   },
+   "Rt": {
+    "expr": "X/2"
+   },
+   "nw": {
+    "expr": "X*Y/(X+Y)"
+   },
+   "wa": {
+    "expr": "Y/3"
+   }
+  },
+  "original": {
+   "X": 12,
+   "f": 0.5
+  },
+  "constraints": [
+   "isInteger(Y)",
+   "abs(nw - wa) > 0.4",
+   "abs(nw - Y) > 0.4",
+   "abs(nw*10 - round(nw*10)) < 1e-9"
+  ],
+  "stem": "In the network shown, the resistance across terminals a and b is {{Rt}} Ω. If the {{X}} Ω resistor is replaced by a {{Y}} Ω resistor, the resistance across terminals a and b",
+  "figure": {
+   "width": 300,
+   "view": [
+    -1.3,
+    5.3,
+    -0.9,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1,
+      0
+     ],
+     "r": 0.08
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      0
+     ],
+     "text": "a"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      5,
+      0
+     ],
+     "r": 0.08
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      0
+     ],
+     "text": "b"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.5
+     ],
+     "text": "{{X}} Ω"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2
+     ],
+     "text": "R"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      4.45
+     ],
+     "text": "R"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      4,
+      4
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.45,
+      2
+     ],
+     "text": "R"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      2.4
+     ],
+     "text": "R"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      4
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "becomes {{wa}} Ω.",
+    "value": "wa"
+   },
+   {
+    "text": "becomes {{nw}} Ω.",
+    "value": "nw"
+   },
+   {
+    "text": "becomes {{Y}} Ω.",
+    "value": "Y"
+   },
+   {
+    "text": "cannot be found as the value of $R$ is unknown.",
+    "value": "1e9"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The resistors R form one branch between a and b, in parallel with the {{X}} Ω resistor. Let this branch have resistance $R_b$.",
+   "$\\dfrac{1}{ {{Rt}} } = \\dfrac{1}{ {{X}} } + \\dfrac{1}{R_b}$ $\\Rightarrow$ $R_b = {{X}}$ Ω (no need to find R).",
+   "New resistance: $\\dfrac{ {{X}} \\times {{Y}} }{ {{X}} + {{Y}} } = {{nw}}$ Ω."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

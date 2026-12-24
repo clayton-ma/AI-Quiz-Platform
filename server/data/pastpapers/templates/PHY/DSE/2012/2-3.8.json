@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What would happen if the moderator of a nuclear fission reactor fails to function?",
+  "choices": [
+   "The chain reaction might stop eventually.",
+   "Neutrons cannot be absorbed by the moderator.",
+   "Heat cannot be transferred to the steam generator.",
+   "The fuel rods might melt down."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The moderator slows fast neutrons to thermal speeds, at which U-235 is most likely to capture them and fission.",
+   "Without it the neutrons stay fast, few cause fission, and the chain reaction dies down."
+  ]
+ }
+}

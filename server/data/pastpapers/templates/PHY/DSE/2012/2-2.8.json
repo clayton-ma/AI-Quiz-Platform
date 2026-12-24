@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "If substance is reduced in size to become particles of about 10 nm large, which of the following properties of these particles would differ from those of the substance in bulk form?\n(1) optical\n(2) mechanical\n(3) electrical",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "At the nanoscale the surface-to-volume ratio is very large and quantum effects appear, so optical (colour), mechanical (strength) and electrical properties all change."
+  ]
+ }
+}

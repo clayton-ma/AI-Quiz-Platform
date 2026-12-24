@@ -1,0 +1,581 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A series of particles is uniformly distributed along a slinky spring initially. Figure (a) shows their positions at a certain instant when a travelling wave propagates along the slinky spring from left to right. Figure (b) shows their positions 0.1 s later. Which statement is correct? (Each square is 5 cm wide.)",
+  "figure": {
+   "width": 440,
+   "view": [
+    -1,
+    47,
+    -9,
+    3.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       40,
+       -1
+      ],
+      [
+       40,
+       0.8
+      ],
+      [
+       0,
+       0.8
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -1
+     ],
+     "to": [
+      5,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -1
+     ],
+     "to": [
+      10,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      -1
+     ],
+     "to": [
+      15,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -1
+     ],
+     "to": [
+      20,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      -1
+     ],
+     "to": [
+      25,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -1
+     ],
+     "to": [
+      30,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      -1
+     ],
+     "to": [
+      35,
+      0.8
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.4
+     ],
+     "text": "a"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      1.4
+     ],
+     "text": "b"
+    },
+    {
+     "type": "point",
+     "at": [
+      3.1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      1.4
+     ],
+     "text": "c"
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      9,
+      1.4
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      16,
+      1.4
+     ],
+     "text": "e"
+    },
+    {
+     "type": "point",
+     "at": [
+      23.1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      23.1,
+      1.4
+     ],
+     "text": "f"
+    },
+    {
+     "type": "point",
+     "at": [
+      29.1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      29.1,
+      1.4
+     ],
+     "text": "g"
+    },
+    {
+     "type": "point",
+     "at": [
+      31.1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      31.1,
+      1.4
+     ],
+     "text": "h"
+    },
+    {
+     "type": "point",
+     "at": [
+      32.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      32.2,
+      1.4
+     ],
+     "text": "i"
+    },
+    {
+     "type": "point",
+     "at": [
+      33.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      33.2,
+      1.4
+     ],
+     "text": "j"
+    },
+    {
+     "type": "point",
+     "at": [
+      35.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      35.2,
+      1.4
+     ],
+     "text": "k"
+    },
+    {
+     "type": "text",
+     "at": [
+      43.5,
+      0
+     ],
+     "text": "Figure (a)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -7
+      ],
+      [
+       40,
+       -7
+      ],
+      [
+       40,
+       -5.2
+      ],
+      [
+       0,
+       -5.2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -7
+     ],
+     "to": [
+      5,
+      -5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -7
+     ],
+     "to": [
+      10,
+      -5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      -7
+     ],
+     "to": [
+      15,
+      -5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -7
+     ],
+     "to": [
+      20,
+      -5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      -7
+     ],
+     "to": [
+      25,
+      -5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -7
+     ],
+     "to": [
+      30,
+      -5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      -7
+     ],
+     "to": [
+      35,
+      -5.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -4.6
+     ],
+     "text": "a"
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.9,
+      -4.6
+     ],
+     "text": "b"
+    },
+    {
+     "type": "point",
+     "at": [
+      12.8,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      12.8,
+      -4.6
+     ],
+     "text": "c"
+    },
+    {
+     "type": "point",
+     "at": [
+      14.9,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14.9,
+      -4.6
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      16,
+      -4.6
+     ],
+     "text": "e"
+    },
+    {
+     "type": "point",
+     "at": [
+      17.1,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      17.1,
+      -4.6
+     ],
+     "text": "f"
+    },
+    {
+     "type": "point",
+     "at": [
+      19,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      19,
+      -4.6
+     ],
+     "text": "g"
+    },
+    {
+     "type": "point",
+     "at": [
+      25,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      -4.6
+     ],
+     "text": "h"
+    },
+    {
+     "type": "point",
+     "at": [
+      32.2,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      32.2,
+      -4.6
+     ],
+     "text": "i"
+    },
+    {
+     "type": "point",
+     "at": [
+      38.9,
+      -6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      38.9,
+      -4.6
+     ],
+     "text": "j"
+    },
+    {
+     "type": "text",
+     "at": [
+      43.5,
+      -6
+     ],
+     "text": "Figure (b)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -8
+     ],
+     "to": [
+      5,
+      -8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -8.7
+     ],
+     "text": "5 cm"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Particle e is always stationary.",
+   "Particles a and i are in phase.",
+   "The wavelength of the wave is 16 cm.",
+   "The frequency of the wave is 10 Hz."
+  ],
+  "correct": 1,
+  "steps": [
+   "The particles were 4 cm apart (e is at its equilibrium position 16 cm). Compressions in (a) are at a (0 cm) and around i (32 cm), so $\\lambda = 32$ cm and a, i (8 spacings = one wavelength apart) are in phase. C is wrong.",
+   "In 0.1 s the compression at a has moved to e, i.e. 16 cm $= \\lambda/2$, so the period is 0.2 s and $f = 5$ Hz (D wrong).",
+   "e is at its equilibrium position in both snapshots but it oscillates (A wrong). Answer: B."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

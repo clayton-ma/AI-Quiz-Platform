@@ -1,0 +1,255 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "real": [
+     1.6,
+     3
+    ],
+    "step": 0.2
+   },
+   "d": {
+    "real": [
+     1,
+     2.8
+    ],
+    "step": 0.1
+   },
+   "th": {
+    "choice": [
+     30,
+     40,
+     45,
+     50,
+     60
+    ]
+   },
+   "h": {
+    "expr": "d*tand(th)"
+   },
+   "k": {
+    "expr": "L/(2*d*sind(th))"
+   },
+   "k1": {
+    "expr": "L/(2*d)"
+   }
+  },
+  "original": {
+   "L": 2,
+   "d": 1.5,
+   "th": 45
+  },
+  "constraints": [
+   "d >= 0.55*L",
+   "d <= 0.9*L",
+   "abs(k - k1) > 0.05"
+  ],
+  "stem": "A uniform gangplank PQ of a ferry smoothly hinged at end P initially rests horizontally on the pier. The gangplank has mass $M$ and length {{L}} m. It is raised by a man on the ferry using a light rope passing a smooth fixed light pulley vertically above P and connecting to R on the gangplank as shown. R is {{d}} m from end P. Which of the following correctly describes the force required to raise the gangplank steadily?",
+  "figure": {
+   "width": 330,
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     "L",
+     0
+    ],
+    "R": [
+     "d",
+     0
+    ],
+    "S": [
+     0,
+     "h"
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "L",
+       0
+      ],
+      [
+       "L",
+       0.06
+      ],
+      [
+       0,
+       0.06
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": [
+      "-0.45*h",
+      "0.25*h"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": "S",
+     "r": 0.08
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "R",
+     "to": "S",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "P",
+     "to": "S",
+     "label": "{{th}}°"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.2
+     ],
+     "to": [
+      "d",
+      -0.2
+     ],
+     "arrow": true,
+     "label": "{{d}} m"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "-0.6*L",
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -0.5
+      ],
+      [
+       "-0.6*L",
+       -0.5
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.3*L",
+      -0.25
+     ],
+     "text": "ferry"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "L-0.25",
+       0
+      ],
+      [
+       "L+0.4",
+       0
+      ],
+      [
+       "L+0.4",
+       -0.5
+      ],
+      [
+       "L-0.25",
+       -0.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "L+0.07",
+      -0.25
+     ],
+     "text": "pier"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "initial force required (gangplank horizontal)",
+    "subsequent force required"
+   ],
+   "rows": [
+    [
+     "A.",
+     "${{k1|dp(2)}}\\,Mg$",
+     "greater than ${{k1|dp(2)}}\\,Mg$"
+    ],
+    [
+     "B.",
+     "${{k1|dp(2)}}\\,Mg$",
+     "smaller than ${{k1|dp(2)}}\\,Mg$"
+    ],
+    [
+     "C.",
+     "${{k|dp(2)}}\\,Mg$",
+     "greater than ${{k|dp(2)}}\\,Mg$"
+    ],
+    [
+     "D.",
+     "${{k|dp(2)}}\\,Mg$",
+     "smaller than ${{k|dp(2)}}\\,Mg$"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Take moments about P with the plank horizontal. The weight $Mg$ acts at the centre, {{L/2}} m from P; the tension $T$ acts along the rope at {{th}}° to the plank, so its perpendicular distance from P is ${{d}}\\sin {{th}}°$ m.",
+   "$T({{d}}\\sin {{th}}°) = Mg({{L/2}})$ $\\Rightarrow$ $T = {{k|dp(2)}}\\,Mg$. (${{k1|dp(2)}}\\,Mg$ forgets that the rope is not perpendicular to the plank.)",
+   "As the plank rises, R moves towards the pulley: the moment of the weight falls (its arm $\\tfrac{L}{2}\\cos\\phi$ shrinks) while the rope becomes more perpendicular to PR, so the force needed becomes smaller than ${{k|dp(2)}}\\,Mg$."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

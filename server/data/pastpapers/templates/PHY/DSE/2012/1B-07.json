@@ -1,0 +1,222 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     12,
+     30
+    ]
+   },
+   "f1": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "f2": {
+    "int": [
+     8,
+     25
+    ]
+   },
+   "v1": {
+    "expr": "u*f1/(u-f1)"
+   },
+   "v2": {
+    "expr": "u*f2/(u-f2)"
+   },
+   "m2": {
+    "expr": "v2/u"
+   }
+  },
+  "original": {
+   "u": 15,
+   "f1": 5,
+   "f2": 10
+  },
+  "constraints": [
+   "u > 2*f1 + 1",
+   "u < 2*f2 - 1",
+   "u > f2 + 2",
+   "isInteger(v2*10)",
+   "isInteger(m2*100)"
+  ],
+  "stem": "A luminous object PQ is placed {{u}} cm in front of a convex lens AB (ray r leaves the top of the object).",
+  "figure": {
+   "width": 340,
+   "view": [
+    "-u-2",
+    "v1+6",
+    -3,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "-u-2",
+      0
+     ],
+     "to": [
+      "v1+6",
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "lens",
+     "from": [
+      0,
+      -2.5
+     ],
+     "to": [
+      0,
+      2.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.9
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2.8
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-u",
+      0
+     ],
+     "to": [
+      "-u",
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-u",
+      1.9
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-u",
+      -0.4
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      "-f1",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-f1",
+      -0.4
+     ],
+     "text": "F"
+    },
+    {
+     "type": "point",
+     "at": [
+      "f1",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "f1",
+      -0.4
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-u",
+      1.5
+     ],
+     "to": [
+      "-u/2",
+      0.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-u/2",
+      0.6
+     ],
+     "text": "r"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "The focal length of the lens is {{f1}} cm. Use a graphical method to find the location of the image of the object, and state the nature of the image.",
+    "answer": "Image {{v1|dp(1)}} cm behind the lens; real, inverted and diminished.",
+    "steps": [
+     "Ray 1: from Q parallel to the axis, refracted through the far focus. Ray 2: from Q through the optical centre, undeviated. They meet at the image of Q.",
+     "Check with the lens formula: $\\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{f}$: $\\dfrac{1}{ {{u}} } + \\dfrac{1}{v} = \\dfrac{1}{ {{f1}} }$, $v = {{v1|dp(1)}}$ cm.",
+     "$u > 2f$, so the image is real, inverted and diminished (magnification {{v1/u|dp(2)}})."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Complete the path of ray r to show how it travels after passing through the convex lens.",
+    "answer": "After the lens, ray r passes through the image of Q.",
+    "steps": [
+     "All rays from Q that pass through the lens converge to the image point of Q, so ray r is refracted to pass through it."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Suppose that a convex lens of focal length {{f2}} cm is used instead while the size of the lens and the object distance remain unchanged. Use the lens formula to find the image distance. Find also the linear magnification of the image.",
+    "answer": "$v = {{v2|dp(1)}}$ cm, $m = {{m2|dp(2)}}$",
+    "steps": [
+     "$\\dfrac{1}{ {{u}} } + \\dfrac{1}{v} = \\dfrac{1}{ {{f2}} }$ ⇒ $v = {{v2|dp(1)}}$ cm.",
+     "$m = \\dfrac{v}{u} = \\dfrac{ {{v2|dp(1)}} }{ {{u}} } = {{m2|dp(2)}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Compare the brightness of this image with that in (a). Explain.",
+    "answer": "Dimmer.",
+    "steps": [
+     "The lens collects the same amount of light in both cases.",
+     "In (b) the image is magnified (larger), so the same light energy is spread over a larger area: the image is dimmer."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

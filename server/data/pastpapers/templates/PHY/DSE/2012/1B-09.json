@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Vs": {
+    "choice": [
+     110,
+     55,
+     220
+    ]
+   }
+  },
+  "original": {
+   "Vs": 110
+  },
+  "stem": "The danger of electric shock is particularly high in bathrooms. Normal electric socket outlets should not be installed in bathrooms. A special unit, called 'shaver supply unit', is common in bathrooms to provide electricity for low-power appliances such as electric shavers. It consists of a transformer in which the secondary is not earthed and is completely isolated from the 220 V a.c. mains supply connected to the primary.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Explain why the chance of electric shock is high in bathrooms.",
+    "answer": "Humid/wet conditions: water conducts and lowers the resistance between the body and the supply.",
+    "steps": [
+     "Bathrooms are humid and wet; water is a conductor.",
+     "It provides a conducting path or lowers the resistance between our hands/body and the source of electricity, so a larger current can flow through the body."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Explain what would happen if the human body touches the live wire of the mains supply in the primary circuit.",
+    "answer": "Electric shock.",
+    "steps": [
+     "The full 220 V is applied across the body (live to earth through the body), so a large current flows through the body: electric shock."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Explain what would happen if the human body touches one of the conducting wires in the shaver circuit outlet.",
+    "answer": "No shock.",
+    "steps": [
+     "The secondary circuit is isolated and not earthed, so there is no return path for current through the body to earth: nothing happens."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "What is the turns ratio of the primary coil to the secondary coil of the transformer so as to provide {{Vs}} V?",
+    "answer": "{{220/Vs}} : 1",
+    "steps": [
+     "$\\dfrac{N_p}{N_s} = \\dfrac{V_p}{V_s} = \\dfrac{220}{ {{Vs}} } = {{220/Vs}}$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2",
+  "EM4"
+ ]
+}

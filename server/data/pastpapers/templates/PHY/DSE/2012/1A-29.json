@@ -1,0 +1,169 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "sY": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "k": {
+    "expr": "c/a"
+   },
+   "m1": {
+    "expr": "k - 1"
+   },
+   "m2": {
+    "expr": "k + 1"
+   }
+  },
+  "original": {
+   "a": 1,
+   "c": 3,
+   "sY": 0
+  },
+  "constraints": [
+   "isInteger(k)",
+   "k >= 2"
+  ],
+  "stem": "In the figure below, X, Y and Z are three long straight parallel wires with Z placed midway between X and Y. X and Z carry currents of {{a}} A in the same direction while Y carries a current of {{c}} A in the {{sY ? \"same\" : \"opposite\"}} direction. The magnetic force per unit length experienced by wire X due to wire Z is of magnitude $F$.\nThe magnetic force per unit length acting on wire Z due to both X and Y is",
+  "figure": {
+   "width": 260,
+   "view": [
+    -0.6,
+    4.6,
+    -0.9,
+    0.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.25
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "•"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.55
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.6
+     ],
+     "text": "{{a}} A"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 0.25
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0
+     ],
+     "text": "•"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.55
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.6
+     ],
+     "text": "{{a}} A"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4,
+      0
+     ],
+     "r": 0.25
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      0
+     ],
+     "text": "{{sY ? \"•\" : \"×\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      0.55
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.6
+     ],
+     "text": "{{c}} A"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "${{m1 == 1 ? \"\" : m1}}F$ to the right.",
+   "${{m1 == 1 ? \"\" : m1}}F$ to the left.",
+   "${{m2}}F$ to the right.",
+   "${{m2}}F$ to the left."
+  ],
+  "correct": "sY ? 0 : 3",
+  "order": "fixed",
+  "steps": [
+   "$F \\propto \\dfrac{I_1I_2}{d}$. X and Z (parallel currents, distance $d$) attract: force on Z due to X is $F$ to the left.",
+   "Y is also a distance $d$ from Z and carries {{k}} times X's current, so its force on Z is ${{k}}F$, {{sY ? \"attractive (same direction): to the right.\" : \"repulsive (opposite direction): to the left.\"}}",
+   "Resultant on Z: ${{sY ? k : 1}}F {{sY ? \"-\" : \"+\"}} {{sY ? 1 : k}}F = {{sY ? m1 : m2}}F$ to the {{sY ? \"right\" : \"left\"}}."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a simple domestic circuit for an electric iron. The fuse will blow when which of the following points are short-circuited?\n(1) X and Y\n(2) Y and Z\n(3) X and Z",
+  "figure": {
+   "width": 320,
+   "view": [
+    -1.5,
+    7.5,
+    -1.5,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      1.5
+     ],
+     "text": "Neutral"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.5
+     ],
+     "to": [
+      4.5,
+      1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      1.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.85
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      0.6
+     ],
+     "text": "Live"
+    },
+    {
+     "type": "component",
+     "kind": "fuse",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      2,
+      0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.6
+     ],
+     "to": [
+      4.5,
+      0.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.25
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      -0.8
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.8
+     ],
+     "to": [
+      4.5,
+      -0.8
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      -0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.45
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      4.5,
+      0.6
+     ],
+     "to": [
+      6.3,
+      0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.3,
+      0.6
+     ],
+     "to": [
+      6.3,
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      1.5
+     ],
+     "to": [
+      6.3,
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      -0.8
+     ],
+     "to": [
+      4.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      0
+     ],
+     "to": [
+      7,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.2,
+       1.8
+      ],
+      [
+       7.2,
+       1.8
+      ],
+      [
+       7.2,
+       2.3
+      ],
+      [
+       4.2,
+       2.3
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      -0.4
+     ],
+     "text": "iron (metal case)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The fuse is in the live wire. It blows when a very large current flows through it, i.e. when live is connected to neutral or to earth through (almost) no resistance.",
+   "X–Y: neutral to live, short circuit — blows. Y–Z: live to earth — blows. X–Z: neutral to earth, both at about 0 V — no large current. Answer: (1) and (2) only."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f1": {
+    "int": [
+     500,
+     1200
+    ],
+    "step": 50
+   },
+   "p1": {
+    "int": [
+     10,
+     30
+    ],
+    "step": 5
+   },
+   "f2": {
+    "int": [
+     500,
+     1200
+    ],
+    "step": 50
+   },
+   "p2": {
+    "int": [
+     15,
+     60
+    ],
+    "step": 5
+   },
+   "f3": {
+    "int": [
+     500,
+     1200
+    ],
+    "step": 50
+   },
+   "p3": {
+    "int": [
+     30,
+     100
+    ],
+    "step": 5
+   },
+   "f4": {
+    "int": [
+     500,
+     1200
+    ],
+    "step": 50
+   },
+   "p4": {
+    "int": [
+     40,
+     100
+    ],
+    "step": 10
+   },
+   "e1": {
+    "expr": "f1/p1"
+   },
+   "e2": {
+    "expr": "f2/p2"
+   },
+   "e3": {
+    "expr": "f3/p3"
+   },
+   "e4": {
+    "expr": "f4/p4"
+   },
+   "es": {
+    "expr": "sort([e1, e2, e3, e4])"
+   }
+  },
+  "original": {
+   "f1": 750,
+   "p1": 15,
+   "f2": 900,
+   "p2": 30,
+   "f3": 750,
+   "p3": 60,
+   "f4": 600,
+   "p4": 90
+  },
+  "constraints": [
+   "es[4] > 1.2*es[3]"
+  ],
+  "stem": "Which of the following lamps has the greatest end-use energy efficiency?\n| | luminous flux | power rating |\n|---|---|---|\n| A. | {{f1}} lm | {{p1}} W |\n| B. | {{f2}} lm | {{p2}} W |\n| C. | {{f3}} lm | {{p3}} W |\n| D. | {{f4}} lm | {{p4}} W |",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "e1 == es[4] ? 0 : (e2 == es[4] ? 1 : (e3 == es[4] ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "End-use efficiency of a lamp is its luminous efficacy: luminous flux ÷ power (lm W$^{-1}$).",
+   "A: {{e1|dp(1)}}, B: {{e2|dp(1)}}, C: {{e3|dp(1)}}, D: {{e4|dp(1)}} lm W$^{-1}$. The greatest is {{es[4]|dp(1)}} lm W$^{-1}$."
+  ]
+ }
+}

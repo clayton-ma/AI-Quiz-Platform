@@ -1,0 +1,250 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Below is a diagram of a room, the illuminance at corner P is $E$ under the illumination of a point light source S as shown. Neglect the reflections from the room surfaces. The illuminance at point Q {{k == 2 ? \"midway between P and S\" : (k == 3 ? \"one third of the way from S to P\" : \"one quarter of the way from S to P\")}} is",
+  "figure": {
+   "width": 240,
+   "view": [
+    -0.3,
+    5.6,
+    -0.4,
+    5.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3.6,
+       0
+      ],
+      [
+       3.6,
+       3.6
+      ],
+      [
+       0,
+       3.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.6
+     ],
+     "to": [
+      1.6,
+      5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      3.6
+     ],
+     "to": [
+      5.2,
+      5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      5.2,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      5.2
+     ],
+     "to": [
+      5.2,
+      5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      5.2
+     ],
+     "to": [
+      5.2,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.6,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      1.6
+     ],
+     "to": [
+      5.2,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      1.6
+     ],
+     "to": [
+      1.6,
+      5.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.6
+     ],
+     "to": [
+      5.2,
+      5.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      5.2
+     ],
+     "to": [
+      3.6,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      2.6,
+      4.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      4.75
+     ],
+     "text": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      4.4
+     ],
+     "to": [
+      3.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.65,
+      -0.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      4.4
+     ],
+     "to": [
+      2.6,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      3.6
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "point",
+     "at": [
+      "2.6 + 1/k",
+      "4.4 - 4.4/k"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.6 + 1/k - 0.3",
+      "4.4 - 4.4/k"
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{\\sqrt{2}E}{\\cos\\theta}$.",
+   "${{k == 2 ? \"\" : k}}2E\\cos\\theta$.",
+   "${{k^2}}E$.",
+   "${{k^3}}E$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "For a point source, the illuminance on a surface is $E = \\dfrac{I\\cos\\theta}{d^2}$, where $\\theta$ is the angle between the ray and the normal to the surface.",
+   "Q lies on SP, so on a horizontal surface at Q the angle $\\theta$ is the same, while $SQ = \\dfrac{SP}{ {{k}} }$.",
+   "$E_Q = \\dfrac{I\\cos\\theta}{(SP/{{k}})^2} = {{k^2}} \\times \\dfrac{I\\cos\\theta}{SP^2} = {{k^2}}E$."
+  ]
+ }
+}

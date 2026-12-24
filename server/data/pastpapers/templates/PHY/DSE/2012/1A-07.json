@@ -1,0 +1,427 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following graphs (velocity–time and displacement–time) best represent the motion of a ball falling from rest under gravity at a height $H$ and bouncing back from the ground two times? Assume that the collision with the ground is perfectly elastic and neglect air resistance. (Downward measurement is taken to be negative.)",
+  "figure": {
+   "width": 420,
+   "equal": false,
+   "view": [
+    -0.6,
+    11,
+    -5.8,
+    2.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.3
+     ],
+     "to": [
+      0,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.75
+     ],
+     "text": "velocity"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      -0.3
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      1.8
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "function",
+     "y": "-x",
+     "domain": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "function",
+     "y": "2-x",
+     "domain": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "4-x",
+     "domain": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -1
+     ],
+     "to": [
+      1,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -1
+     ],
+     "to": [
+      3,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      10.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -1.3
+     ],
+     "to": [
+      6,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      1.75
+     ],
+     "text": "velocity"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.4,
+      -0.3
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.8,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.3,
+      1.8
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "function",
+     "y": "x-6",
+     "domain": [
+      6,
+      7
+     ]
+    },
+    {
+     "type": "function",
+     "y": "x-8",
+     "domain": [
+      7,
+      9
+     ]
+    },
+    {
+     "type": "function",
+     "y": "x-10",
+     "domain": [
+      9,
+      10
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      -1
+     ],
+     "to": [
+      7,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      -1
+     ],
+     "to": [
+      9,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -4.3
+     ],
+     "to": [
+      4.6,
+      -4.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -4.5
+     ],
+     "to": [
+      0,
+      -2.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -2.55
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      -4.6
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -4.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      -2.5
+     ],
+     "text": "(3)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -3.3
+     ],
+     "text": "H"
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (1 - x^2)",
+     "domain": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (1 - (x-2)^2)",
+     "domain": [
+      1,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (1 - (x-4)^2)",
+     "domain": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -4.3
+     ],
+     "to": [
+      10.6,
+      -4.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -4.5
+     ],
+     "to": [
+      6,
+      -2.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -2.55
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.4,
+      -4.6
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.8,
+      -4.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.3,
+      -2.5
+     ],
+     "text": "(4)"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      -3.3
+     ],
+     "text": "H"
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (x-7)^2",
+     "domain": [
+      6,
+      7
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (x-7)^2",
+     "domain": [
+      7,
+      8
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (x-9)^2",
+     "domain": [
+      8,
+      9
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-4.3 + (x-9)^2",
+     "domain": [
+      9,
+      10
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (3) only",
+   "(1) and (4) only",
+   "(2) and (3) only",
+   "(2) and (4) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Velocity: falling, the velocity is negative (downward) and its magnitude grows uniformly (slope $-g$). At each elastic bounce it reverses instantly to the same speed upward, then decreases with the same slope $-g$. That is graph (1).",
+   "Displacement (height): starting at $H$, the ball's height falls ever faster (curve concave down) to 0, then rises and slows to the top $H$ again: arches like graph (3). Graph (4) would mean the ball slows down as it falls."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "TX": {
+    "int": [
+     30,
+     90
+    ]
+   },
+   "TY": {
+    "int": [
+     10,
+     80
+    ]
+   },
+   "g": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "mean": {
+    "expr": "(TX+TY)/2"
+   }
+  },
+  "original": {
+   "TX": 40,
+   "TY": 30,
+   "g": 1
+  },
+  "constraints": [
+   "TX - TY >= 6"
+  ],
+  "stem": "Two metal blocks X and Y of the same mass and of initial temperatures {{TX}}°C and {{TY}}°C respectively are in good thermal contact as shown. The specific heat capacity of X is {{g ? \"greater\" : \"smaller\"}} than that of Y. Which statement is correct when a steady state is reached? Assume no heat loss to the surroundings.",
+  "figure": {
+   "width": 260,
+   "view": [
+    -0.2,
+    4.2,
+    -0.6,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1.2
+      ],
+      [
+       0,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       1.2
+      ],
+      [
+       2,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.6
+     ],
+     "text": "Block X"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.6
+     ],
+     "text": "Block Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.5
+     ],
+     "text": "{{TX}}°C"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.5
+     ],
+     "text": "{{TY}}°C"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The temperature of block X is higher than that of block Y.",
+   "Their temperature becomes the same and is lower than {{mean}}°C.",
+   "Their temperature becomes the same and is higher than {{mean}}°C.",
+   "Their temperature becomes the same and is equal to {{mean}}°C."
+  ],
+  "correct": "g ? 2 : 1",
+  "order": "fixed",
+  "steps": [
+   "At steady state there is no net heat flow, so both blocks reach the same temperature $T$.",
+   "Heat lost by X = heat gained by Y: $mc_X({{TX}} - T) = mc_Y(T - {{TY}})$, so $T = \\dfrac{c_X({{TX}}) + c_Y({{TY}})}{c_X + c_Y}$.",
+   "$T$ is the average of the two temperatures weighted by the specific heat capacities. Since $c_X$ is {{g ? \"greater\" : \"smaller\"}}, $T$ is closer to {{g ? TX : TY}}°C, i.e. {{g ? \"higher\" : \"lower\"}} than {{mean}}°C."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

@@ -1,0 +1,957 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "j": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "q": {
+    "choice": [
+     0.3,
+     0.35,
+     0.65,
+     0.7
+    ]
+   },
+   "sg": {
+    "expr": "j == 2 ? -1 : 1"
+   },
+   "a": {
+    "expr": "abs(sin(pi*q))"
+   },
+   "ph": {
+    "expr": "acos(a)"
+   }
+  },
+  "original": {
+   "j": 1,
+   "q": 0.7
+  },
+  "stem": "A stationary wave is formed on a string fixed at both ends X and Y. The following is a snapshot of the string at time $t = 0$. The amplitude of vibration at an antinode is $A$. Which of the following shows the displacement–time graph of point P on the string for one period? (Upward displacement is taken as positive.)",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "view": [
+    -0.4,
+    3.4,
+    -1.3,
+    1.4
+   ],
+   "points": {
+    "X": [
+     0,
+     0
+    ],
+    "Y": [
+     3,
+     0
+    ],
+    "P": [
+     "j-1+q",
+     "sin(pi*(j-1+q))"
+    ]
+   },
+   "labels": [
+    "X",
+    "Y"
+   ],
+   "items": [
+    {
+     "type": "function",
+     "y": "sin(pi*x)",
+     "domain": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": "P",
+     "label": "P",
+     "pos": "ne"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      0.5,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      1
+     ],
+     "to": [
+      0.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.38,
+      0.5
+     ],
+     "text": "A"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 210,
+     "view": [
+      -1.3,
+      9.5,
+      -1.35,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        1,
+        -1
+       ],
+       "to": [
+        1,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        -1
+       ],
+       "to": [
+        2,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        -1
+       ],
+       "to": [
+        3,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        -1
+       ],
+       "to": [
+        4,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        -1
+       ],
+       "to": [
+        5,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        -1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        7,
+        -1
+       ],
+       "to": [
+        7,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        8,
+        -1
+       ],
+       "to": [
+        8,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         -1
+        ],
+        [
+         8,
+         -1
+        ],
+        [
+         8,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        8.8,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1
+       ],
+       "to": [
+        0,
+        1.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        1
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0
+       ],
+       "text": "0"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.7,
+        -1
+       ],
+       "text": "−A"
+      },
+      {
+       "type": "text",
+       "at": [
+        8.6,
+        -0.3
+       ],
+       "text": "time"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        1.35
+       ],
+       "text": "displacement"
+      },
+      {
+       "type": "function",
+       "y": "sg*a*sin(pi*x/4)",
+       "domain": [
+        0,
+        8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 210,
+     "view": [
+      -1.3,
+      9.5,
+      -1.35,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        1,
+        -1
+       ],
+       "to": [
+        1,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        -1
+       ],
+       "to": [
+        2,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        -1
+       ],
+       "to": [
+        3,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        -1
+       ],
+       "to": [
+        4,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        -1
+       ],
+       "to": [
+        5,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        -1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        7,
+        -1
+       ],
+       "to": [
+        7,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        8,
+        -1
+       ],
+       "to": [
+        8,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         -1
+        ],
+        [
+         8,
+         -1
+        ],
+        [
+         8,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        8.8,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1
+       ],
+       "to": [
+        0,
+        1.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        1
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0
+       ],
+       "text": "0"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.7,
+        -1
+       ],
+       "text": "−A"
+      },
+      {
+       "type": "text",
+       "at": [
+        8.6,
+        -0.3
+       ],
+       "text": "time"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        1.35
+       ],
+       "text": "displacement"
+      },
+      {
+       "type": "function",
+       "y": "sg*cos(pi*x/4 + ph)",
+       "domain": [
+        0,
+        8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 210,
+     "view": [
+      -1.3,
+      9.5,
+      -1.35,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        1,
+        -1
+       ],
+       "to": [
+        1,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        -1
+       ],
+       "to": [
+        2,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        -1
+       ],
+       "to": [
+        3,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        -1
+       ],
+       "to": [
+        4,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        -1
+       ],
+       "to": [
+        5,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        -1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        7,
+        -1
+       ],
+       "to": [
+        7,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        8,
+        -1
+       ],
+       "to": [
+        8,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         -1
+        ],
+        [
+         8,
+         -1
+        ],
+        [
+         8,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        8.8,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1
+       ],
+       "to": [
+        0,
+        1.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        1
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0
+       ],
+       "text": "0"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.7,
+        -1
+       ],
+       "text": "−A"
+      },
+      {
+       "type": "text",
+       "at": [
+        8.6,
+        -0.3
+       ],
+       "text": "time"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        1.35
+       ],
+       "text": "displacement"
+      },
+      {
+       "type": "function",
+       "y": "sg*cos(pi*x/4 - ph)",
+       "domain": [
+        0,
+        8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "equal": false,
+     "width": 210,
+     "view": [
+      -1.3,
+      9.5,
+      -1.35,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        1,
+        -1
+       ],
+       "to": [
+        1,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        -1
+       ],
+       "to": [
+        2,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        -1
+       ],
+       "to": [
+        3,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        -1
+       ],
+       "to": [
+        4,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        -1
+       ],
+       "to": [
+        5,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        6,
+        -1
+       ],
+       "to": [
+        6,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        7,
+        -1
+       ],
+       "to": [
+        7,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        8,
+        -1
+       ],
+       "to": [
+        8,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         -1
+        ],
+        [
+         8,
+         -1
+        ],
+        [
+         8,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        8.8,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1
+       ],
+       "to": [
+        0,
+        1.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        1
+       ],
+       "text": "A"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0
+       ],
+       "text": "0"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.7,
+        -1
+       ],
+       "text": "−A"
+      },
+      {
+       "type": "text",
+       "at": [
+        8.6,
+        -0.3
+       ],
+       "text": "time"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        1.35
+       ],
+       "text": "displacement"
+      },
+      {
+       "type": "function",
+       "y": "sg*a*cos(pi*x/4)",
+       "domain": [
+        0,
+        8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "steps": [
+   "In a stationary wave every point between two nodes oscillates in phase with its own amplitude; P is not at an antinode, so its amplitude is less than $A$ (about {{a|dp(2)}}$A$).",
+   "At $t = 0$ the whole string is at maximum displacement (the snapshot shows the extreme shape), so P starts at its {{sg > 0 ? \"positive\" : \"negative\"}} maximum and the graph is a cosine curve of amplitude less than $A$: D."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}
