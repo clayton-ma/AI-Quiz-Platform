@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Each interior angle of a regular $24$-sided polygon is",
+  "choices": [
+   "$144^\\circ$.",
+   "$160^\\circ$.",
+   "$165^\\circ$.",
+   "$171^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Each exterior angle $=\\dfrac{360^\\circ}{24}=15^\\circ$.",
+   "Each interior angle $=180^\\circ-15^\\circ=165^\\circ$"
+  ]
+ }
+}

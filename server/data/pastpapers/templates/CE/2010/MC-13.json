@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     25,
+     60
+    ]
+   },
+   "A": {
+    "expr": "100*p/(100 + p)"
+   }
+  },
+  "original": {
+   "p": 60
+  },
+  "stem": "If the price of a magazine is ${{p}}\\%$ higher than the price of a newspaper, then the price of the newspaper is",
+  "choices": [
+   "${{A}}\\%$ lower than the price of the magazine.",
+   "${{100 - p}}\\%$ lower than the price of the magazine.",
+   "${{p}}\\%$ lower than the price of the magazine.",
+   "${{100 - A}}\\%$ lower than the price of the magazine."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let the newspaper cost $\\$x$. The magazine costs $\\$ {{1 + p/100}}x$.",
+   "$\\dfrac{ {{1 + p/100}}x-x}{ {{1 + p/100}}x}\\times 100\\%={{A}}\\%$, so the newspaper is ${{A}}\\%$ lower."
+  ]
+ }
+}

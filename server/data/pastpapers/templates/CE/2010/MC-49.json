@@ -1,0 +1,128 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "R": {
+    "expr": "5*k"
+   },
+   "h": {
+    "expr": "3*k"
+   },
+   "d": {
+    "expr": "4*k"
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "In the figure, $AD$ is a diameter of the circle $ABCD$. It is given that $XBCY$ is a straight line. If $AD={{2*R}}\\text{ cm}$ and $BC={{2*h}}\\text{ cm}$, then $AX+DY=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     "d"
+    ],
+    "A": [
+     "R*cosd(195)",
+     "d + R*sind(195)"
+    ],
+    "D": [
+     "-R*cosd(195)",
+     "d - R*sind(195)"
+    ],
+    "X": [
+     "R*cosd(195)",
+     0
+    ],
+    "Y": [
+     "-R*cosd(195)",
+     0
+    ],
+    "B": [
+     "-h",
+     0
+    ],
+    "C": [
+     "h",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "X",
+    "Y"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "R*cosd(195) - 0.25*R",
+      0
+     ],
+     "to": [
+      "-R*cosd(195) + 0.25*R",
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "X"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "Y"
+    },
+    {
+     "type": "angle",
+     "at": "X",
+     "from": "Y",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "Y",
+     "from": "D",
+     "to": "X",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{6*k}}\\text{ cm}$.",
+   "${{8*k}}\\text{ cm}$.",
+   "${{16*k}}\\text{ cm}$.",
+   "${{18*k}}\\text{ cm}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $O$ be the centre and $M$ the foot of the perpendicular from $O$ to $XY$. $M$ is the mid-point of $BC$, so $MB={{h}}\\text{ cm}$ and $OM=\\sqrt{ {{R}}^2-{{h}}^2}={{d}}\\text{ cm}$.",
+   "$AX\\parallel OM\\parallel DY$ and $O$ is the mid-point of $AD$, so $OM$ is the mid-line of trapezium $AXYD$: $AX+DY=2(OM)$.",
+   "$AX+DY=2({{d}})={{2*d}}\\text{ cm}$"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "m": 1
+  },
+  "stem": "If $2p+q=p-q={{3*m}}$, then $q=$",
+  "choices": [
+   "${{-m}}$.",
+   "${{m}}$.",
+   "${{2*m}}$.",
+   "${{3*m}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$2p+q=p-q\\Rightarrow p=-2q$",
+   "$p-q=-3q={{3*m}}$, so $q={{-m}}$."
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "r1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "r2": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "Y": {
+    "expr": "-k*r1*r2"
+   }
+  },
+  "original": {
+   "k": 2,
+   "r1": 1,
+   "r2": 4
+  },
+  "constraints": [
+   "r2 >= r1 + 2"
+  ],
+  "stem": "The equation of the quadratic graph shown in the figure is",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    "-r2 - 1.6",
+    1.6,
+    "1.15*Y",
+    "-0.25*Y"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-k*(x + r1)*(x + r2)",
+     "domain": [
+      "-r2 - 1.2",
+      "0.25"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-r2",
+      "0.08*Y"
+     ],
+     "text": "{{-r2}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-r1 + 0.2",
+      "0.08*Y"
+     ],
+     "text": "{{-r1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      "Y"
+     ],
+     "text": "{{Y}}"
+    }
+   ]
+  },
+  "choices": [
+   "$y=(x-{{r1}})(x-{{r2}})$.",
+   "$y=-(x+{{r1}})(x+{{r2}})$.",
+   "$y={{-k}}(x+{{r1}})(x+{{r2}})$.",
+   "$y={{-k}}(x-{{r1}})(x-{{r2}})$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The $x$-intercepts are ${{-r1}}$ and ${{-r2}}$, so $y=a(x+{{r1}})(x+{{r2}})$.",
+   "The $y$-intercept is ${{Y}}$: $a({{r1}})({{r2}})={{Y}}$, so $a={{-k}}$."
+  ]
+ }
+}

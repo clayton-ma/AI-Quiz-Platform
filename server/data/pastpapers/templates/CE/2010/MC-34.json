@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$, $b$, $c$ and $d$ be the mean, the median, the mode and the range of the group of numbers $\\{x,x,x,x,x,x,x+1,x+1,x+2,x+3\\}$ respectively. Which of the following must be true?\nI. $a>b$\nII. $b>c$\nIII. $c>d$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Mean $a=\\dfrac{10x+7}{10}=x+0.7$; median $b=x$ (5th and 6th data); mode $c=x$; range $d=3$.",
+   "I: $x+0.7>x$. True. II: $b=c$. False. III: $x>3$ need not hold. False."
+  ]
+ }
+}

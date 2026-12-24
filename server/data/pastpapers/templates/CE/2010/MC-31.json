@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 7,
+   "c": 5
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "The straight line ${{a}}x+{{b}}y={{c}}$ is perpendicular to the straight line",
+  "choices": [
+   "${{a}}x+{{b}}y+{{c}}=0$.",
+   "${{a}}x-{{b}}y+{{c}}=0$.",
+   "${{b}}x+{{a}}y+{{c}}=0$.",
+   "${{b}}x-{{a}}y+{{c}}=0$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Slope of ${{a}}x+{{b}}y={{c}}$ $=-\\dfrac{ {{a}} }{ {{b}} }$; slope of ${{b}}x-{{a}}y+{{c}}=0$ $=\\dfrac{ {{b}} }{ {{a}} }$.",
+   "$\\left(-\\dfrac{ {{a}} }{ {{b}} }\\right)\\left(\\dfrac{ {{b}} }{ {{a}} }\\right)=-1$, so these lines are perpendicular."
+  ]
+ }
+}

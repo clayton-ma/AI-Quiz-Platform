@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -15,
+    205,
+    -0.35,
+    2.5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "1 + cos(2*x*pi/180)",
+     "domain": [
+      0,
+      180
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      180,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      180,
+      0
+     ],
+     "to": [
+      180,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      90,
+      -0.18
+     ],
+     "text": "90"
+    },
+    {
+     "type": "text",
+     "at": [
+      180,
+      -0.18
+     ],
+     "text": "180"
+    },
+    {
+     "type": "text",
+     "at": [
+      -8,
+      2
+     ],
+     "text": "2"
+    }
+   ]
+  },
+  "choices": [
+   "the graph of $y=1+\\cos\\dfrac{x^\\circ}{2}$.",
+   "the graph of $y=1+\\cos2x^\\circ$.",
+   "the graph of $y=2+\\sin\\dfrac{x^\\circ}{2}$.",
+   "the graph of $y=2+\\sin2x^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The graph starts at its maximum $2$ when $x=0$, so it is a cosine graph shifted up: $y=1+\\cos(\\cdot)$.",
+   "One full cycle takes $180^\\circ$, so the period is $180^\\circ$: $y=1+\\cos2x^\\circ$."
+  ]
+ }
+}

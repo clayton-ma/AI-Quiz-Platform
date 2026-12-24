@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "If $x=\\dfrac{ {{p}}a}{a+{{q}}b}$, then $a=$",
+  "choices": [
+   "$\\dfrac{ {{q}}b}{ {{p}}-x}$.",
+   "$\\dfrac{ {{q}}b}{x-{{p}}}$.",
+   "$\\dfrac{ {{q}}bx}{ {{p}}-x}$.",
+   "$\\dfrac{ {{q}}bx}{x-{{p}}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x(a+{{q}}b)={{p}}a$",
+   "$ax+{{q}}bx={{p}}a\\Rightarrow a({{p}}-x)={{q}}bx$",
+   "$a=\\dfrac{ {{q}}bx}{ {{p}}-x}$"
+  ]
+ }
+}

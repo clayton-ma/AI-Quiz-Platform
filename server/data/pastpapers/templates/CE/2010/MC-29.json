@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "q": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "p": -4,
+   "q": -3,
+   "m": 7
+  },
+  "constraints": [
+   "q != 0",
+   "q > -m",
+   "q - m != -2*m - q",
+   "-2*m - p != p",
+   "-2*m - p != p - m"
+  ],
+  "stem": "If the point $R({{p}},{{q}})$ is reflected with respect to the straight line $y+{{m}}=0$ to the point $S$, then the coordinates of $S$ are",
+  "choices": [
+   "$({{p}},{{q - m}})$.",
+   "$({{p}},{{-2*m - q}})$.",
+   "$({{-2*m - p}},{{q}})$.",
+   "$({{p - m}},{{q}})$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The line $y=-{{m}}$ is horizontal, so the $x$-coordinate is unchanged.",
+   "$R$ is ${{q + m}}$ units above the line, so $S$ is ${{q + m}}$ units below it: $y=-{{m}}-{{q + m}}={{-2*m - q}}$.",
+   "$S=({{p}},{{-2*m - q}})$"
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "h": {
+    "int": [
+     10,
+     14
+    ]
+   },
+   "a": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "L": {
+    "int": [
+     10,
+     18
+    ]
+   },
+   "A": {
+    "expr": "w*h - a*b"
+   },
+   "P": {
+    "expr": "2*(w + h)"
+   }
+  },
+  "original": {
+   "w": 8,
+   "h": 12,
+   "a": 5,
+   "b": 7,
+   "L": 14
+  },
+  "constraints": [
+   "a <= w - 2",
+   "b <= h - 4",
+   "abs((P*L) - (P*L + A)) > 1e-9",
+   "abs((P*L) - (P*L + 2*A)) > 1e-9",
+   "abs((P*L) - (A*L)) > 1e-9",
+   "abs((P*L + A) - (P*L + 2*A)) > 1e-9",
+   "abs((P*L + A) - (A*L)) > 1e-9",
+   "abs((P*L + 2*A) - (A*L)) > 1e-9"
+  ],
+  "stem": "The figure shows a solid right prism of length ${{L}}\\text{ cm}$. Its cross-section is a ${{w}}\\text{ cm}\\times{{h}}\\text{ cm}$ rectangle with a ${{a}}\\text{ cm}\\times{{b}}\\text{ cm}$ rectangle removed from one corner. The total surface area of the prism is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view3d": {
+    "turn": 30,
+    "tilt": 0.45
+   },
+   "points": {
+    "P1": [
+     0,
+     0,
+     0
+    ],
+    "P2": [
+     "w",
+     0,
+     0
+    ],
+    "P3": [
+     "w",
+     0,
+     "h - b"
+    ],
+    "P4": [
+     "w - a",
+     0,
+     "h - b"
+    ],
+    "P5": [
+     "w - a",
+     0,
+     "h"
+    ],
+    "P6": [
+     0,
+     0,
+     "h"
+    ],
+    "Q2": [
+     "w",
+     "L",
+     0
+    ],
+    "Q3": [
+     "w",
+     "L",
+     "h - b"
+    ],
+    "Q4": [
+     "w - a",
+     "L",
+     "h - b"
+    ],
+    "Q5": [
+     "w - a",
+     "L",
+     "h"
+    ],
+    "Q6": [
+     0,
+     "L",
+     "h"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P2",
+     "to": "Q2"
+    },
+    {
+     "type": "segment",
+     "from": "P3",
+     "to": "Q3"
+    },
+    {
+     "type": "segment",
+     "from": "P4",
+     "to": "Q4"
+    },
+    {
+     "type": "segment",
+     "from": "P5",
+     "to": "Q5"
+    },
+    {
+     "type": "segment",
+     "from": "P6",
+     "to": "Q6"
+    },
+    {
+     "type": "segment",
+     "from": "Q2",
+     "to": "Q3"
+    },
+    {
+     "type": "segment",
+     "from": "Q3",
+     "to": "Q4"
+    },
+    {
+     "type": "segment",
+     "from": "Q4",
+     "to": "Q5"
+    },
+    {
+     "type": "segment",
+     "from": "Q5",
+     "to": "Q6"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{P*L}}\\text{ cm}^2$.",
+    "value": "P*L"
+   },
+   {
+    "text": "${{P*L + A}}\\text{ cm}^2$.",
+    "value": "P*L + A"
+   },
+   {
+    "text": "${{P*L + 2*A}}\\text{ cm}^2$.",
+    "value": "P*L + 2*A"
+   },
+   {
+    "text": "${{A*L}}\\text{ cm}^2$.",
+    "value": "A*L"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Area of the cross-section $={{w}}({{h}})-{{a}}({{b}})={{A}}\\text{ cm}^2$",
+   "Perimeter of the cross-section $=2({{w}}+{{h}})={{P}}\\text{ cm}$ (removing a corner rectangle does not change it).",
+   "Total surface area $=2({{A}})+{{P}}({{L}})={{P*L + 2*A}}\\text{ cm}^2$"
+  ]
+ }
+}

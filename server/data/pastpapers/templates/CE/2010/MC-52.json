@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "K1": {
+    "expr": "k^2 - c^2"
+   },
+   "K2": {
+    "expr": "h^2 - c^2"
+   }
+  },
+  "original": {
+   "h": 5,
+   "k": 2,
+   "c": 3
+  },
+  "constraints": [
+   "h != k",
+   "h != c",
+   "k != c"
+  ],
+  "stem": "A circle cuts the $x$-axis at $P$ and $Q$ such that $PQ={{2*c}}$. If the coordinates of the centre of the circle are $({{-h}},{{k}})$, find the equation of the circle.",
+  "choices": [
+   "$x^2+y^2-{{2*h}}x+{{2*k}}y{{K1|signed}}=0$",
+   "$x^2+y^2-{{2*h}}x+{{2*k}}y{{K2|signed}}=0$",
+   "$x^2+y^2+{{2*h}}x-{{2*k}}y{{K1|signed}}=0$",
+   "$x^2+y^2+{{2*h}}x-{{2*k}}y{{K2|signed}}=0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The distance from the centre to the $x$-axis is ${{k}}$ and half of $PQ$ is ${{c}}$, so $r^2={{k}}^2+{{c}}^2={{k^2 + c^2}}$.",
+   "$(x+{{h}})^2+(y-{{k}})^2={{k^2 + c^2}}$",
+   "$x^2+y^2+{{2*h}}x-{{2*k}}y+{{h^2 + k^2}}-{{k^2 + c^2}}=0$, i.e. $x^2+y^2+{{2*h}}x-{{2*k}}y{{K2|signed}}=0$"
+  ]
+ }
+}

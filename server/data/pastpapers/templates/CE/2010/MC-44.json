@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The sum of the first $2$ terms of a geometric sequence is $8$ and the 3rd term of the sequence is $18$. Find the 1st term of the sequence.",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$2$ or $32$",
+   "$3$ or $32$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$a(1+r)=8$ and $ar^2=18$. Dividing: $\\dfrac{r^2}{1+r}=\\dfrac{9}{4}\\Rightarrow4r^2-9r-9=0$.",
+   "$(r-3)(4r+3)=0\\Rightarrow r=3$ or $r=-\\dfrac{3}{4}$.",
+   "$a=\\dfrac{8}{1+r}=2$ or $32$"
+  ]
+ }
+}

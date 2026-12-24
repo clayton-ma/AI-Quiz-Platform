@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $D$ is a point lying on $BC$ such that $AD$ is perpendicular to $BC$. Find $\\dfrac{AC}{BD}$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "D": [
+     3,
+     0
+    ],
+    "C": [
+     7,
+     0
+    ],
+    "A": [
+     3,
+     3.2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "α"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "D",
+     "label": "β"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\tan\\beta}{\\tan\\alpha}$",
+   "$\\dfrac{\\tan\\alpha}{\\sin\\beta}$",
+   "$\\tan\\alpha\\tan\\beta$",
+   "$\\tan\\alpha\\sin\\beta$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABD$: $AD=BD\\tan\\alpha$.",
+   "In $\\triangle ACD$: $AD=AC\\sin\\beta$.",
+   "So $AC\\sin\\beta=BD\\tan\\alpha$ and $\\dfrac{AC}{BD}=\\dfrac{\\tan\\alpha}{\\sin\\beta}$."
+  ]
+ }
+}

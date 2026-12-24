@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a$ and $b$ are real numbers such that $ab>0$, which of the following must be true?\nI. $\\dfrac ab>0$\nII. $a+b>0$\nIII. $a^2+b^2>0$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$ab>0$ means $a$ and $b$ are both positive or both negative (and non-zero).",
+   "I: same signs, so $\\dfrac ab>0$. True.",
+   "II: $a=b=-1$ gives $a+b<0$. Not necessarily true.",
+   "III: $a,b\\ne 0$, so $a^2+b^2>0$. True."
+  ]
+ }
+}

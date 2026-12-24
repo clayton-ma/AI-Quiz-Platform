@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "Dg": {
+    "expr": "p^2 + q^2"
+   }
+  },
+  "original": {
+   "p": 8,
+   "q": 6
+  },
+  "constraints": [
+   "q < p"
+  ],
+  "stem": "In the figure, $ABCD$ is a rectangle with $AB={{p}}\\text{ cm}$ and $BC={{q}}\\text{ cm}$. If $M$ is a point lying on $AC$ such that $DM$ is perpendicular to $AC$, then $AM:MC=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "p",
+     0
+    ],
+    "C": [
+     "p",
+     "q"
+    ],
+    "D": [
+     0,
+     "q"
+    ],
+    "M": [
+     "p*q^2/Dg",
+     "q^3/Dg"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "M"
+    },
+    {
+     "type": "angle",
+     "at": "M",
+     "from": "C",
+     "to": "D",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{(q)/gcd(q, p)}}:{{(p)/gcd(q, p)}}$.",
+   "${{(p)/gcd(p, q)}}:{{(q)/gcd(p, q)}}$.",
+   "${{(q^2)/gcd(q^2, p^2)}}:{{(p^2)/gcd(q^2, p^2)}}$.",
+   "${{(p^2)/gcd(p^2, q^2)}}:{{(q^2)/gcd(p^2, q^2)}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle AMD\\sim\\triangle ADC$ and $\\triangle DMC\\sim\\triangle ADC$ (AAA), so $AM=\\dfrac{AD^2}{AC}$ and $MC=\\dfrac{DC^2}{AC}$.",
+   "$AM:MC=AD^2:DC^2={{q^2}}:{{p^2}}={{(q^2)/gcd(q^2, p^2)}}:{{(p^2)/gcd(q^2, p^2)}}$"
+  ]
+ }
+}

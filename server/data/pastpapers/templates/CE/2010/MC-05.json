@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "p": {
+    "int": [
+     4,
+     12
+    ]
+   }
+  },
+  "original": {
+   "m": 3,
+   "p": 10
+  },
+  "stem": "If $h$ and $k$ are constants such that $hx+(x-{{m}})^2\\equiv x^2+{{p}}x+k$, then",
+  "choices": [
+   "$h={{p}}$ and $k={{-m^2}}$.",
+   "$h={{p}}$ and $k={{m^2}}$.",
+   "$h={{p + 2*m}}$ and $k={{-m^2}}$.",
+   "$h={{p + 2*m}}$ and $k={{m^2}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$hx+(x-{{m}})^2=x^2+(h-{{2*m}})x+{{m^2}}$",
+   "Comparing coefficients: $h-{{2*m}}={{p}}$ and $k={{m^2}}$, so $h={{p + 2*m}}$."
+  ]
+ }
+}

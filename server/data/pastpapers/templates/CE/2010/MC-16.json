@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     10,
+     20,
+     25
+    ]
+   },
+   "u": {
+    "choice": [
+     5,
+     10,
+     15,
+     20,
+     25
+    ]
+   },
+   "f": {
+    "expr": "(1 - d/100)*(1 + u/100)^2"
+   },
+   "g": {
+    "expr": "(1 - d/100)*(1 + u/100)"
+   }
+  },
+  "original": {
+   "d": 20,
+   "u": 15
+  },
+  "constraints": [
+   "f > 1.01",
+   "g < 0.99"
+  ],
+  "stem": "It is given that $z$ varies directly as $x$ and directly as $y^2$. If $x$ is decreased by ${{d}}\\%$ and $y$ is increased by ${{u}}\\%$, then $z$",
+  "choices": [
+   "is increased by ${{100*(f - 1)|dp(1)}}\\%$.",
+   "is decreased by ${{100*(f - 1)|dp(1)}}\\%$.",
+   "is increased by ${{100*(1 - g)|dp(1)}}\\%$.",
+   "is decreased by ${{100*(1 - g)|dp(1)}}\\%$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$z=kxy^2$, so the new value of $z$ is $k(1-{{d}}\\%)x\\,[(1+{{u}}\\%)y]^2={{f|dp(4)}}kxy^2$.",
+   "So $z$ is increased by ${{100*(f - 1)|dp(1)}}\\%$."
+  ]
+ }
+}

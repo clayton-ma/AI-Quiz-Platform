@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The volume of a right circular cylinder of radius $R$ is twice the volume of another right circular cylinder of radius $r$. If the heights of these two circular cylinders are the same, then $R:r=$",
+  "choices": [
+   "$2:1$.",
+   "$4:1$.",
+   "$\\sqrt2:1$.",
+   "$\\sqrt3:1$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\pi R^2h=2\\pi r^2h\\Rightarrow R^2=2r^2$",
+   "$R:r=\\sqrt2:1$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$ab+ac-a^2-bc=$",
+  "choices": [
+   "$(a-b)(b+c)$.",
+   "$(a-b)(c-a)$.",
+   "$(a-c)(b+c)$.",
+   "$(a+b)(c-a)$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$ab+ac-a^2-bc=a(b-a)+c(a-b)$",
+   "$=-a(a-b)+c(a-b)=(a-b)(c-a)$"
+  ]
+ }
+}

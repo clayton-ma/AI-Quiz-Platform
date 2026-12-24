@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equations of $AB$ and $BC$ are $x+3y=18$ and $2x+y=16$ respectively. If $(x,y)$ is a point lying in the shaded region $OABC$ (including the boundary), then the greatest value of $3x-y+16$ is",
+  "figure": {
+   "width": 240,
+   "view": [
+    -1,
+    10,
+    -1,
+    8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     0,
+     6
+    ],
+    "B": [
+     6,
+     4
+    ],
+    "C": [
+     8,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$10$.",
+   "$30$.",
+   "$40$.",
+   "$70$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The vertices are $O(0,0)$, $A(0,6)$, $B(6,4)$ (solving $x+3y=18$, $2x+y=16$) and $C(8,0)$.",
+   "$3x-y+16$ at $O,A,B,C$: $16,\\;10,\\;30,\\;40$.",
+   "The greatest value is $40$ (at $C$)."
+  ]
+ }
+}

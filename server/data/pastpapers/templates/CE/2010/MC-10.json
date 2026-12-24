@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     4,
+     6,
+     8
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "s": {
+    "expr": "b^2/4"
+   }
+  },
+  "original": {
+   "b": 6,
+   "c": 3
+  },
+  "stem": "Let $k$ be a constant. Find the range of values of $k$ such that the quadratic equation $x^2+{{b}}x+k={{c}}$ has no real roots.",
+  "choices": [
+   "$k<{{s}}$",
+   "$k>{{s}}$",
+   "$k<{{s + c}}$",
+   "$k>{{s + c}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x^2+{{b}}x+(k-{{c}})=0$",
+   "No real roots: ${{b}}^2-4(k-{{c}})<0$",
+   "${{b^2}}-4k+{{4*c}}<0\\Rightarrow k>{{s + c}}$"
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     10000,
+     80000
+    ],
+    "step": 5000
+   },
+   "rr": {
+    "choice": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "S": {
+    "expr": "round(P*(1 + rr*n/100))"
+   },
+   "Y": {
+    "expr": "round(P*(1 + rr/100)^n)"
+   },
+   "H": {
+    "expr": "round(P*(1 + rr/200)^(2*n))"
+   },
+   "Q": {
+    "expr": "round(P*(1 + rr/400)^(4*n))"
+   }
+  },
+  "original": {
+   "P": 40000,
+   "rr": 4,
+   "n": 3
+  },
+  "constraints": [
+   "abs((S) - (Y)) > 1e-9",
+   "abs((S) - (H)) > 1e-9",
+   "abs((S) - (Q)) > 1e-9",
+   "abs((Y) - (H)) > 1e-9",
+   "abs((Y) - (Q)) > 1e-9",
+   "abs((H) - (Q)) > 1e-9"
+  ],
+  "stem": "A sum of $\\$ {{P|sep}}$ is deposited at an interest rate of ${{rr}}\\%$ per annum for ${{n}}$ years, compounded quarterly. Find the amount correct to the nearest dollar.",
+  "choices": [
+   "$\\$ {{S|sep}}$",
+   "$\\$ {{Y|sep}}$",
+   "$\\$ {{H|sep}}$",
+   "$\\$ {{Q|sep}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Amount $={{P|sep}}\\left(1+\\dfrac{ {{rr}}\\%}{4}\\right)^{4\\times {{n}} }\\approx\\$ {{Q|sep}}$"
+  ]
+ }
+}

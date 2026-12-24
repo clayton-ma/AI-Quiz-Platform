@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     11,
+     15
+    ]
+   },
+   "d3": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "e": {
+    "int": [
+     11,
+     15
+    ]
+   },
+   "d0": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "La": {
+    "expr": "a == 10 ? \"A\" : a == 11 ? \"B\" : a == 12 ? \"C\" : a == 13 ? \"D\" : a == 14 ? \"E\" : \"F\""
+   },
+   "Lam": {
+    "expr": "(a - 1) == 10 ? \"A\" : (a - 1) == 11 ? \"B\" : (a - 1) == 12 ? \"C\" : (a - 1) == 13 ? \"D\" : (a - 1) == 14 ? \"E\" : \"F\""
+   },
+   "Le": {
+    "expr": "e == 10 ? \"A\" : e == 11 ? \"B\" : e == 12 ? \"C\" : e == 13 ? \"D\" : e == 14 ? \"E\" : \"F\""
+   },
+   "Lem": {
+    "expr": "(e - 1) == 10 ? \"A\" : (e - 1) == 11 ? \"B\" : (e - 1) == 12 ? \"C\" : (e - 1) == 13 ? \"D\" : (e - 1) == 14 ? \"E\" : \"F\""
+   }
+  },
+  "original": {
+   "a": 11,
+   "d3": 4,
+   "e": 14,
+   "d0": 8
+  },
+  "stem": "Convert the decimal number ${{a}}\\times16^8+{{d3}}\\times16^3+{{e}}\\times16^1+{{d0}}$ to a hexadecimal number.",
+  "choices": [
+   "$\\mathrm{ {{Lam}}000{{d3}}0{{Lem}}{{d0}}}_{16}$",
+   "$\\mathrm{ {{La}}000{{d3}}0{{Le}}{{d0}}}_{16}$",
+   "$\\mathrm{ {{Lam}}0000{{d3}}0{{Lem}}{{d0}}}_{16}$",
+   "$\\mathrm{ {{La}}0000{{d3}}0{{Le}}{{d0}}}_{16}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "In base 16 the digits are ${{a}}=\\mathrm{ {{La}}}$, ${{e}}=\\mathrm{ {{Le}}}$.",
+   "The place values $16^8,16^7,\\dots,16^0$ hold ${{a}},0,0,0,0,{{d3}},0,{{e}},{{d0}}$.",
+   "So the number is $\\mathrm{ {{La}}0000{{d3}}0{{Le}}{{d0}}}_{16}$ (nine digits)."
+  ]
+ }
+}

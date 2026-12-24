@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following may represent the $n$th term of the sequence $0,\\ \\dfrac{-1}{4},\\ \\dfrac{2}{5},\\ \\dfrac{-3}{6},\\ \\dfrac{4}{7},\\ \\dots$?",
+  "choices": [
+   "$(-1)^n\\dfrac{n-1}{n+1}$",
+   "$(-1)^n\\dfrac{n-1}{n+2}$",
+   "$(-1)^{n+1}\\dfrac{n}{n+3}$",
+   "$(-1)^{n+1}\\dfrac{n-1}{n+2}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The numerators are $0,1,2,3,\\dots$, i.e. $n-1$; the denominators are $3,4,5,6,\\dots$, i.e. $n+2$.",
+   "The 2nd term is negative, so the sign is $(-1)^{n+1}$: $T(n)=(-1)^{n+1}\\dfrac{n-1}{n+2}$."
+  ]
+ }
+}

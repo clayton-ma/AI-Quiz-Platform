@@ -1,0 +1,402 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mn": {
+    "int": [
+     15,
+     20
+    ],
+    "step": 5
+   },
+   "q1": {
+    "int": [
+     30,
+     45
+    ],
+    "step": 5
+   },
+   "md": {
+    "int": [
+     50,
+     60
+    ],
+    "step": 5
+   },
+   "q3": {
+    "int": [
+     65,
+     75
+    ],
+    "step": 5
+   },
+   "mx": {
+    "int": [
+     75,
+     80
+    ],
+    "step": 5
+   }
+  },
+  "original": {
+   "mn": 15,
+   "q1": 40,
+   "md": 60,
+   "q3": 70,
+   "mx": 80
+  },
+  "constraints": [
+   "q3 < mx",
+   "md < q3",
+   "abs((q3 - q1) - (q1)) > 1e-9",
+   "abs((q3 - q1) - (q3 - mn)) > 1e-9",
+   "abs((q3 - q1) - (mx - mn)) > 1e-9",
+   "abs((q1) - (q3 - mn)) > 1e-9",
+   "abs((q1) - (mx - mn)) > 1e-9",
+   "abs((q3 - mn) - (mx - mn)) > 1e-9"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the numbers of books read by some students in a year. Find the inter-quartile range of the numbers of books read.",
+  "figure": {
+   "width": 440,
+   "vary": false,
+   "view": [
+    6,
+    104,
+    -7,
+    23
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -1.2
+     ],
+     "to": [
+      10,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      -1.2
+     ],
+     "to": [
+      15,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -1.2
+     ],
+     "to": [
+      20,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      -1.2
+     ],
+     "to": [
+      25,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -1.2
+     ],
+     "to": [
+      30,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      -1.2
+     ],
+     "to": [
+      35,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      -1.2
+     ],
+     "to": [
+      40,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      -1.2
+     ],
+     "to": [
+      45,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      -1.2
+     ],
+     "to": [
+      50,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      55,
+      -1.2
+     ],
+     "to": [
+      55,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      60,
+      -1.2
+     ],
+     "to": [
+      60,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      65,
+      -1.2
+     ],
+     "to": [
+      65,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      70,
+      -1.2
+     ],
+     "to": [
+      70,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      75,
+      -1.2
+     ],
+     "to": [
+      75,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      80,
+      -1.2
+     ],
+     "to": [
+      80,
+      21
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -4.5
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -4.5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -4.5
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -4.5
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -4.5
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -4.5
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      70,
+      -4.5
+     ],
+     "text": "70"
+    },
+    {
+     "type": "text",
+     "at": [
+      80,
+      -4.5
+     ],
+     "text": "80"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      84,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      95,
+      0
+     ],
+     "text": "Number of books read"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       7
+      ],
+      [
+       "q3",
+       7
+      ],
+      [
+       "q3",
+       16
+      ],
+      [
+       "q1",
+       16
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      7
+     ],
+     "to": [
+      "md",
+      16
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mn",
+      11.5
+     ],
+     "to": [
+      "q1",
+      11.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      11.5
+     ],
+     "to": [
+      "mx",
+      11.5
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "${{q3 - q1}}$",
+   "${{q1}}$",
+   "${{q3 - mn}}$",
+   "${{mx - mn}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "From the diagram, the lower quartile is ${{q1}}$ and the upper quartile is ${{q3}}$.",
+   "Inter-quartile range $={{q3}}-{{q1}}={{q3 - q1}}$"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     -5,
+     -2
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "b": {
+    "expr": "-1 - (c - 1)*k"
+   }
+  },
+  "original": {
+   "k": -3,
+   "c": 3
+  },
+  "stem": "Let $k$ be a constant. If $x^3+{{b}}x^2+{{c}}kx-k$ is divisible by $x-1$, find the value of $k$.",
+  "choices": [
+   "${{k}}$",
+   "$-1$",
+   "$0$",
+   "$1$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "By the factor theorem, $f(1)=0$: $1+{{b}}+{{c}}k-k=0$.",
+   "${{c - 1}}k={{-1 - b}}\\Rightarrow k={{k}}$"
+  ]
+ }
+}

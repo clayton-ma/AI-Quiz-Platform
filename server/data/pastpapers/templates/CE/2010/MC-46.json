@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\cos^2 1^\\circ+\\cos^2 2^\\circ+\\cos^2 3^\\circ+\\cdots+\\cos^2 89^\\circ+\\cos^2 90^\\circ=$",
+  "choices": [
+   "$44$.",
+   "$44.5$.",
+   "$45$.",
+   "$45.5$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Pair $\\cos^2\\theta+\\cos^2(90^\\circ-\\theta)=\\cos^2\\theta+\\sin^2\\theta=1$ for $\\theta=1^\\circ,\\dots,44^\\circ$: $44$ pairs.",
+   "The remaining terms are $\\cos^245^\\circ=\\dfrac12$ and $\\cos^290^\\circ=0$.",
+   "Sum $=44+\\dfrac12=44.5$"
+  ]
+ }
+}

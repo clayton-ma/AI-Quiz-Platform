@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     4,
+     20
+    ],
+    "step": 2
+   },
+   "b": {
+    "int": [
+     4,
+     20
+    ],
+    "step": 2
+   },
+   "g": {
+    "expr": "gcd(a, b)"
+   },
+   "p": {
+    "expr": "b/g"
+   },
+   "q": {
+    "expr": "a/g"
+   },
+   "c": {
+    "expr": "a*b/g"
+   }
+  },
+  "original": {
+   "a": 16,
+   "b": 12
+  },
+  "constraints": [
+   "a != b",
+   "b/gcd(a, b) > 1",
+   "a/gcd(a, b) > 1"
+  ],
+  "stem": "Let $O$ be the origin. If $A$ and $B$ are points lying on the $x$-axis and the $y$-axis respectively such that the equation of the circumcircle of $\\triangle OAB$ is $x^2+y^2-{{a}}x-{{b}}y=0$, then the equation of the straight line passing through $A$ and $B$ is",
+  "choices": [
+   "${{p}}x+{{q}}y-{{c}}=0$.",
+   "${{p}}x+{{q}}y+{{c}}=0$.",
+   "${{q}}x+{{p}}y-{{c}}=0$.",
+   "${{q}}x+{{p}}y+{{c}}=0$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Put $y=0$: $x^2-{{a}}x=0\\Rightarrow A=({{a}},0)$. Put $x=0$: $y^2-{{b}}y=0\\Rightarrow B=(0,{{b}})$.",
+   "$AB$: $\\dfrac{x}{ {{a}} }+\\dfrac{y}{ {{b}} }=1\\Rightarrow{{b}}x+{{a}}y={{a*b}}$.",
+   "${{p}}x+{{q}}y-{{c}}=0$"
+  ]
+ }
+}

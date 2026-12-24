@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "choice": [
+     40,
+     50,
+     70,
+     80
+    ]
+   },
+   "y": {
+    "int": [
+     20,
+     40
+    ],
+    "step": 5
+   }
+  },
+  "original": {
+   "x": 50,
+   "y": 30
+  },
+  "constraints": [
+   "abs((90 - x/2) - (x + y)) > 1e-9",
+   "abs((90 - x/2) - (90 - x/2 + y)) > 1e-9",
+   "abs((90 - x/2) - (180 - x)) > 1e-9",
+   "abs((x + y) - (90 - x/2 + y)) > 1e-9",
+   "abs((x + y) - (180 - x)) > 1e-9",
+   "abs((90 - x/2 + y) - (180 - x)) > 1e-9"
+  ],
+  "stem": "In the figure, $XY$ and $XZ$ are the tangents to the circle $ABCD$ at $A$ and $B$ respectively. If $\\angle AXB={{x}}^\\circ$ and $\\angle DAY={{y}}^\\circ$, then $\\angle BCD=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(180 + x/2)",
+     "sind(180 + x/2)"
+    ],
+    "B": [
+     "cosd(-x/2)",
+     "sind(-x/2)"
+    ],
+    "X": [
+     0,
+     "-1/sind(x/2)"
+    ],
+    "D": [
+     "cosd(180 + x/2 - 2*y)",
+     "sind(180 + x/2 - 2*y)"
+    ],
+    "C": [
+     "cosd(90 - y)",
+     "sind(90 - y)"
+    ],
+    "Y": [
+     "cosd(180 + x/2) + 0.5*tand(x/2)*cosd(180 + x/2)",
+     "sind(180 + x/2) + 0.5*tand(x/2)*(sind(180 + x/2) + 1/sind(x/2))"
+    ],
+    "Z": [
+     "cosd(-x/2) + 0.5*tand(x/2)*cosd(-x/2)",
+     "sind(-x/2) + 0.5*tand(x/2)*(sind(-x/2) + 1/sind(x/2))"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "Y"
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "Z"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "${{90 - x/2}}^\\circ$.",
+   "${{x + y}}^\\circ$.",
+   "${{90 - x/2 + y}}^\\circ$.",
+   "${{180 - x}}^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$XA=XB$ (tangent properties), so $\\angle XAB=\\dfrac{180^\\circ-{{x}}^\\circ}{2}={{90 - x/2}}^\\circ$.",
+   "$\\angle DAB=180^\\circ-{{y}}^\\circ-{{90 - x/2}}^\\circ={{90 + x/2 - y}}^\\circ$ (adj. ∠s on st. line)",
+   "$\\angle BCD=180^\\circ-{{90 + x/2 - y}}^\\circ={{90 - x/2 + y}}^\\circ$ (opp. ∠s, cyclic quad.)"
+  ]
+ }
+}

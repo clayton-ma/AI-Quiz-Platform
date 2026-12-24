@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AD$ is produced to meet $BC$ at $E$. If $AB=BC=AC$, $BE=CE$ and $AD=DE$, find $\\sin\\theta$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "E": [
+     1,
+     0
+    ],
+    "A": [
+     1,
+     1.7320508
+    ],
+    "D": [
+     1,
+     0.8660254
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "θ"
+    },
+    {
+     "type": "point",
+     "at": "D",
+     "label": "D",
+     "pos": "e"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\sqrt3}{5}$",
+   "$\\dfrac{\\sqrt3}{10}$",
+   "$\\dfrac{\\sqrt{21}}{7}$",
+   "$\\dfrac{\\sqrt{21}}{14}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $BE=1$. Then $AB=2$, $AE=\\sqrt3$ and $DE=\\dfrac{\\sqrt3}{2}$, so $BD=\\sqrt{1+\\dfrac34}=\\dfrac{\\sqrt7}{2}$.",
+   "$\\sin\\angle ADB=\\sin(180^\\circ-\\angle BDE)=\\sin\\angle BDE=\\dfrac{BE}{BD}=\\dfrac{2}{\\sqrt7}$.",
+   "Sine rule in $\\triangle ABD$: $\\dfrac{AD}{\\sin\\theta}=\\dfrac{AB}{\\sin\\angle ADB}$.",
+   "$\\sin\\theta=\\dfrac{(\\sqrt3/2)(2/\\sqrt7)}{2}=\\dfrac{\\sqrt3}{2\\sqrt7}=\\dfrac{\\sqrt{21}}{14}$"
+  ]
+ }
+}

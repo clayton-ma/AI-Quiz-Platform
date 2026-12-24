@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     95,
+     120
+    ],
+    "step": 5
+   },
+   "Ans": {
+    "expr": "2*th - 180"
+   },
+   "c": {
+    "expr": "4"
+   }
+  },
+  "original": {
+   "th": 100
+  },
+  "stem": "In the figure, $C$ is a point lying on $AB$ such that $AC=AD$. If $AB\\parallel ED$ and $\\angle DCB={{th}}^\\circ$, find $\\angle ADE$.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     "c",
+     0
+    ],
+    "B": [
+     "c + 2",
+     0
+    ],
+    "D": [
+     "c*cosd(Ans)",
+     "c*sind(Ans)"
+    ],
+    "E": [
+     -0.8,
+     "c*sind(Ans)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "D",
+     "label": "{{th}}°"
+    }
+   ]
+  },
+  "choices": [
+   "${{Ans}}^\\circ$",
+   "${{Ans + 10}}^\\circ$",
+   "${{Ans + 20}}^\\circ$",
+   "${{Ans + 30}}^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACD=180^\\circ-{{th}}^\\circ={{180 - th}}^\\circ$ (adj. ∠s on st. line)",
+   "$AC=AD\\Rightarrow\\angle ADC=\\angle ACD={{180 - th}}^\\circ$, so $\\angle CAD=180^\\circ-2({{180 - th}}^\\circ)={{Ans}}^\\circ$.",
+   "$ED\\parallel AB\\Rightarrow\\angle ADE=\\angle CAD={{Ans}}^\\circ$ (alt. ∠s)"
+  ]
+ }
+}

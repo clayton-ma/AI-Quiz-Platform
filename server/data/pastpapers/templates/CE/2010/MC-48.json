@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a cube. If $M$ and $N$ are the mid-points of $AB$ and $EH$ respectively, then $\\cos\\theta=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.35
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0,
+     0
+    ],
+    "C": [
+     2,
+     2,
+     0
+    ],
+    "D": [
+     0,
+     2,
+     0
+    ],
+    "F": [
+     0,
+     0,
+     2
+    ],
+    "G": [
+     2,
+     0,
+     2
+    ],
+    "H": [
+     2,
+     2,
+     2
+    ],
+    "E": [
+     0,
+     2,
+     2
+    ],
+    "M": [
+     1,
+     0,
+     0
+    ],
+    "N": [
+     1,
+     2,
+     2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "M",
+    "N"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "M",
+     "to": "N"
+    },
+    {
+     "type": "segment",
+     "from": "M",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "M",
+     "from": "C",
+     "to": "N",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\sqrt6}{4}$.",
+   "$\\dfrac{\\sqrt6}{5}$.",
+   "$\\dfrac{\\sqrt{10}}{4}$.",
+   "$\\dfrac{\\sqrt{10}}{5}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the side be $2$. $MC=\\sqrt{1^2+2^2}=\\sqrt5$ and $MN=\\sqrt{2^2+2^2}=2\\sqrt2$ and $NC=\\sqrt{NH^2+HC^2}=\\sqrt{1^2+2^2}=\\sqrt5$.",
+   "In $\\triangle MNC$: $\\cos\\theta=\\dfrac{MN^2+MC^2-NC^2}{2(MN)(MC)}=\\dfrac{8+5-5}{2(2\\sqrt2)(\\sqrt5)}=\\dfrac{2}{\\sqrt{10}}$.",
+   "$\\cos\\theta=\\dfrac{\\sqrt{10}}{5}$"
+  ]
+ }
+}

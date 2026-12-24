@@ -1,0 +1,112 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ty": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "R": {
+    "expr": "ty == 1 ? 13 : (ty == 2 ? 5 : (ty == 3 ? 10 : (ty == 4 ? 17 : 25)))"
+   },
+   "d": {
+    "expr": "ty == 1 ? 12 : (ty == 2 ? 4 : (ty == 3 ? 8 : (ty == 4 ? 15 : 24)))"
+   },
+   "hh": {
+    "expr": "sqrt(R^2 - d^2)"
+   }
+  },
+  "original": {
+   "ty": 1
+  },
+  "stem": "In the figure, $ABCD$ is a semicircle of diameter ${{2*R}}\\text{ cm}$. It is given that $CDEF$ is a rectangle such that $E$ and $F$ are points lying on $AB$. If $AE={{R - d}}\\text{ cm}$, find the area of the rectangle $CDEF$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view": [
+    "-1.1*R",
+    "1.1*R",
+    "-0.2*R",
+    "1.1*R"
+   ],
+   "points": {
+    "A": [
+     "-R",
+     0
+    ],
+    "B": [
+     "R",
+     0
+    ],
+    "E": [
+     "-d",
+     0
+    ],
+    "F": [
+     "d",
+     0
+    ],
+    "D": [
+     "-d",
+     "hh"
+    ],
+    "C": [
+     "d",
+     "hh"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": "R",
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "E",
+      "F",
+      "C",
+      "D"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "${{2*d*hh}}\\text{ cm}^2$",
+   "${{2*R*hh}}\\text{ cm}^2$",
+   "${{2*d*d}}\\text{ cm}^2$",
+   "${{2*R*d}}\\text{ cm}^2$"
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let $O$ be the centre. $OE={{R}}-{{R - d}}={{d}}\\text{ cm}$ and $OD={{R}}\\text{ cm}$.",
+   "$DE=\\sqrt{ {{R}}^2-{{d}}^2}={{hh}}\\text{ cm}$ and $EF=2({{d}})={{2*d}}\\text{ cm}$.",
+   "Area $={{2*d}}\\times {{hh}}={{2*d*hh}}\\text{ cm}^2$"
+  ]
+ }
+}

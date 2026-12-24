@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $x$ be the larger one of two consecutive odd numbers. If the sum of the squares of the two odd numbers is less than four times the product of the two odd numbers by $2$, then",
+  "choices": [
+   "$x^2+(x-1)^2=4x(x-1)+2$.",
+   "$x^2+(x-1)^2=4x(x-1)-2$.",
+   "$x^2+(x-2)^2=4x(x-2)+2$.",
+   "$x^2+(x-2)^2=4x(x-2)-2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The two consecutive odd numbers are $x-2$ and $x$.",
+   "\"Less than four times the product by $2$\": $x^2+(x-2)^2=4x(x-2)-2$"
+  ]
+ }
+}

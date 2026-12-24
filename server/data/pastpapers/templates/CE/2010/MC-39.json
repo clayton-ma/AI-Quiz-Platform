@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a$ and $b$ are positive numbers, then $\\dfrac{1}{\\sqrt{a^3}}\\div\\dfrac{\\sqrt{b}}{a}=$",
+  "choices": [
+   "$\\dfrac{\\sqrt{b}}{ab}$.",
+   "$\\dfrac{\\sqrt{ab}}{b}$.",
+   "$\\dfrac{\\sqrt{ab}}{ab}$.",
+   "$\\dfrac{\\sqrt{a^3b}}{b}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{\\sqrt{a^3}}\\times\\dfrac{a}{\\sqrt{b}}=\\dfrac{a}{a\\sqrt{a}\\sqrt{b}}=\\dfrac{1}{\\sqrt{ab}}$",
+   "$=\\dfrac{\\sqrt{ab}}{ab}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following statements about a cube must be true?\nI. The number of planes of reflection is $9$.\nII. All the axes of rotational symmetry intersect at the same point.\nIII. The angle between any two intersecting axes of rotational symmetry is $90^\\circ$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $3$ planes parallel to the faces and $6$ planes through opposite edges, $9$ in all. True.",
+   "II: every axis passes through the centre of the cube. True.",
+   "III: an axis joining the centres of opposite faces and a diagonal of the cube are not perpendicular. False."
+  ]
+ }
+}

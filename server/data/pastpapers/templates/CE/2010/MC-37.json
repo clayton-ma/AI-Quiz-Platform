@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)$ be a quadratic function. The figure shows the graph of $y=f(x)$ and",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -5,
+    5,
+    -0.6,
+    4.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "0.6*(x+2)^2",
+     "domain": [
+      -4.65,
+      0.65
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.6*(x-2)^2",
+     "domain": [
+      -0.65,
+      4.65
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      -0.35
+     ],
+     "text": "−2"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.35
+     ],
+     "text": "2"
+    }
+   ]
+  },
+  "choices": [
+   "the graph of $y=f(x-2)$.",
+   "the graph of $y=f(x+2)$.",
+   "the graph of $y=f(-x)$.",
+   "the graph of $y=-f(x)$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The two graphs are reflections of each other in the $y$-axis (vertices at $x=-2$ and $x=2$, same $y$-intercept).",
+   "Reflecting $y=f(x)$ in the $y$-axis gives $y=f(-x)$."
+  ]
+ }
+}

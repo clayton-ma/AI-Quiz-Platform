@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AD$ is a vertical pole standing on the horizontal ground $BCD$. If $E$ is a point lying on $BC$ such that $DE$ and $AE$ are perpendicular to $BC$, then the angle between the plane $ABC$ and the horizontal ground is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view3d": {
+    "turn": 20,
+    "tilt": 0.4
+   },
+   "points": {
+    "D": [
+     0,
+     0,
+     0
+    ],
+    "A": [
+     0,
+     0,
+     3.5
+    ],
+    "B": [
+     4,
+     0,
+     0
+    ],
+    "C": [
+     -2,
+     -3,
+     0
+    ],
+    "E": [
+     0.8,
+     -1.6,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$\\angle ABD$",
+   "$\\angle ABE$",
+   "$\\angle ACD$",
+   "$\\angle AED$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$BC$ is the line of intersection of the plane $ABC$ and the ground.",
+   "$AE\\perp BC$ (in plane $ABC$) and $DE\\perp BC$ (on the ground), so the required angle is $\\angle AED$."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "g": {
+    "int": [
+     2,
+     8
+    ]
+   }
+  },
+  "original": {
+   "m": 5,
+   "g": 4
+  },
+  "constraints": [
+   "g < m"
+  ],
+  "stem": "If $h,{{m}},k$ are the first $3$ terms of an arithmetic sequence and $h,{{g}},k$ are the first $3$ terms of a geometric sequence, then $h^2+k^2=$",
+  "choices": [
+   "${{4*m^2 - 4*g^2}}$.",
+   "${{4*m^2 - 2*g^2}}$.",
+   "${{4*m^2 - g^2}}$.",
+   "${{4*m^2}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Arithmetic: $h+k=2({{m}})={{2*m}}$. Geometric: $hk={{g}}^2={{g^2}}$.",
+   "$h^2+k^2=(h+k)^2-2hk={{4*m^2}}-{{2*g^2}}={{4*m^2 - 2*g^2}}$"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=a^x+b$, where $a$ and $b$ are constants. Which of the following must be true?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -2,
+    4,
+    -0.5,
+    3.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "0.5^x + 1",
+     "domain": [
+      -1.6,
+      3.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.9,
+      1
+     ],
+     "to": [
+      3.8,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1.55
+     ],
+     "text": "y = aˣ + b"
+    }
+   ]
+  },
+  "choices": [
+   "$0<a<1$ and $b>0$",
+   "$0<a<1$ and $b<0$",
+   "$a>1$ and $b>0$",
+   "$a>1$ and $b<0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The graph falls from left to right, so $y=a^x$ is decreasing: $0<a<1$.",
+   "$a^x\\to0$ as $x$ grows, so the asymptote is $y=b$; it lies above the $x$-axis, so $b>0$."
+  ]
+ }
+}

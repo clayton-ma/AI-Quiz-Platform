@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rd": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     6
+    ]
+   }
+  },
+  "original": {
+   "rd": 12,
+   "k": 4
+  },
+  "stem": "A bag contains $n$ white balls and ${{rd}}$ red balls. If a ball is randomly drawn from the bag, then the probability of drawing a red ball is $\\dfrac{1}{ {{k}} }$. Find the value of $n$.",
+  "choices": [
+   "${{k - 1}}$",
+   "${{k}}$",
+   "${{rd*(k - 1)}}$",
+   "${{rd*k}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{rd}} }{n+{{rd}} }=\\dfrac{1}{ {{k}} }$",
+   "$n+{{rd}}={{rd*k}}$, so $n={{rd*(k - 1)}}$."
+  ]
+ }
+}

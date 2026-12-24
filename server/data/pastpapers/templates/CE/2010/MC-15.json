@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pA": {
+    "int": [
+     60,
+     100
+    ],
+    "step": 10
+   },
+   "pB": {
+    "int": [
+     20,
+     50
+    ],
+    "step": 10
+   },
+   "mA": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "mB": {
+    "expr": "10 - mA"
+   }
+  },
+  "original": {
+   "pA": 80,
+   "pB": 40,
+   "mA": 4
+  },
+  "stem": "If tea of brand $A$ costs $\\$ {{pA}}/\\text{kg}$ and tea of brand $B$ costs $\\$ {{pB}}/\\text{kg}$, then a mixture of ${{mA}}\\text{ kg}$ of tea of brand $A$ and ${{mB}}\\text{ kg}$ of tea of brand $B$ costs",
+  "choices": [
+   "$\\$ {{((mA - 1)*pA + (mB + 1)*pB)/10}}/\\text{kg}$.",
+   "$\\$ {{(mA*pA + mB*pB)/10}}/\\text{kg}$.",
+   "$\\$ {{(pA + pB)/2}}/\\text{kg}$.",
+   "$\\$ {{(mB*pA + mA*pB)/10}}/\\text{kg}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Total cost $={{mA}}({{pA}})+{{mB}}({{pB}})=\\$ {{mA*pA + mB*pB}}$ for $10\\text{ kg}$.",
+   "Cost per kg $=\\$ {{(mA*pA + mB*pB)/10}}$"
+  ]
+ }
+}

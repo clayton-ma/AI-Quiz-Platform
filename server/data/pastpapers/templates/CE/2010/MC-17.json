@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "W": {
+    "int": [
+     5,
+     15
+    ]
+   }
+  },
+  "original": {
+   "L": 12,
+   "W": 10
+  },
+  "constraints": [
+   "W < L"
+  ],
+  "stem": "If the length and the breadth of a rectangle are measured as ${{L}}\\text{ cm}$ and ${{W}}\\text{ cm}$ respectively and all the measurements are correct to the nearest $\\text{cm}$, then the least possible area of the rectangle is",
+  "choices": [
+   "${{(L - 1)*(W - 1)}}\\text{ cm}^2$.",
+   "${{(L - 0.5)*(W - 0.5)}}\\text{ cm}^2$.",
+   "${{L*W}}\\text{ cm}^2$.",
+   "${{(L + 0.5)*(W + 0.5)}}\\text{ cm}^2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The least possible length and breadth are ${{L - 0.5}}\\text{ cm}$ and ${{W - 0.5}}\\text{ cm}$.",
+   "Least possible area $={{L - 0.5}}\\times {{W - 0.5}}={{(L - 0.5)*(W - 0.5)}}\\text{ cm}^2$"
+  ]
+ }
+}

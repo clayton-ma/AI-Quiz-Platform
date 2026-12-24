@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     35,
+     40,
+     45,
+     55,
+     60,
+     65
+    ]
+   },
+   "pb": {
+    "int": [
+     40,
+     80
+    ],
+    "step": 10
+   },
+   "pg": {
+    "int": [
+     20,
+     50
+    ],
+    "step": 10
+   }
+  },
+  "original": {
+   "b": 55,
+   "pb": 60,
+   "pg": 30
+  },
+  "constraints": [
+   "pb != pg",
+   "abs(((100 - b)*pg) - (b*pg)) > 1e-9",
+   "abs(((100 - b)*pg) - ((100 - b)*pb)) > 1e-9",
+   "abs(((100 - b)*pg) - (b*pb)) > 1e-9",
+   "abs((b*pg) - ((100 - b)*pb)) > 1e-9",
+   "abs((b*pg) - (b*pb)) > 1e-9",
+   "abs(((100 - b)*pb) - (b*pb)) > 1e-9"
+  ],
+  "stem": "In a school, ${{b}}\\%$ of the students are boys. It is given that ${{pb}}\\%$ of the boys and ${{pg}}\\%$ of the girls live in Kowloon. Find the probability that a randomly selected student from the school is a girl who lives in Kowloon.",
+  "choices": [
+   {
+    "text": "${{round((100 - b)*pg/10000, 4)}}$",
+    "value": "(100 - b)*pg/10000"
+   },
+   {
+    "text": "${{round(b*pg/10000, 4)}}$",
+    "value": "b*pg/10000"
+   },
+   {
+    "text": "${{round((100 - b)*pb/10000, 4)}}$",
+    "value": "(100 - b)*pb/10000"
+   },
+   {
+    "text": "${{round(b*pb/10000, 4)}}$",
+    "value": "b*pb/10000"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$P(\\text{girl})=1-{{b/100}}={{(100 - b)/100}}$",
+   "$P(\\text{girl and Kowloon})={{(100 - b)/100}}\\times{{pg/100}}={{round((100 - b)*pg/10000, 4)}}$"
+  ]
+ }
+}
