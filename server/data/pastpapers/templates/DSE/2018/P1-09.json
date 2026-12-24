@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v1": {
+    "int": [
+     36,
+     120
+    ],
+    "step": 6
+   },
+   "v2": {
+    "int": [
+     36,
+     120
+    ],
+    "step": 6
+   },
+   "t1": {
+    "int": [
+     30,
+     180
+    ],
+    "step": 5
+   },
+   "t2": {
+    "int": [
+     30,
+     180
+    ],
+    "step": 5
+   },
+   "D": {
+    "expr": "(v1*t1 + v2*t2)/60"
+   },
+   "T": {
+    "expr": "t1 + t2"
+   }
+  },
+  "original": {
+   "v1": 72,
+   "v2": 90,
+   "t1": 105,
+   "t2": 56
+  },
+  "constraints": [
+   "v1 != v2",
+   "abs(D - round(D)) < 1e-9"
+  ],
+  "stem": "A car travels from city $P$ to city $Q$ at an average speed of ${{v1}}\\text{ km/h}$ and then the car travels from city $Q$ to city $R$ at an average speed of ${{v2}}\\text{ km/h}$. It is given that the car travels ${{D}}\\text{ km}$ in ${{T}}$ minutes for the whole journey. How long does the car take to travel from city $P$ to city $Q$?",
+  "answer": "${{t1}}$ minutes",
+  "steps": [
+   "Let $t$ minutes be the time from $P$ to $Q$.",
+   "${{v1}}\\left(\\dfrac{t}{60}\\right)+{{v2}}\\left(\\dfrac{ {{T}}-t}{60}\\right)={{D}}$",
+   "${{v1}}t+{{v2*T}}-{{v2}}t={{60*D}}\\Rightarrow {{v1 - v2}}t={{60*D - v2*T}}\\Rightarrow t={{t1}}$"
+  ]
+ }
+}

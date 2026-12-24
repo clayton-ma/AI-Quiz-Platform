@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "PP": {
+    "choice": [
+     50000,
+     80000,
+     100000,
+     120000,
+     150000,
+     200000
+    ]
+   },
+   "rt": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "S": {
+    "expr": "PP*rt/100*n"
+   },
+   "Y": {
+    "expr": "round(PP*(1 + rt/100)^n - PP)"
+   },
+   "Q": {
+    "expr": "round(PP*(1 + rt/400)^(4*n) - PP)"
+   },
+   "M": {
+    "expr": "round(PP*(1 + rt/1200)^(12*n) - PP)"
+   }
+  },
+  "original": {
+   "PP": 100000,
+   "rt": 2,
+   "n": 3
+  },
+  "constraints": [
+   "M - Q >= 3",
+   "Q - Y >= 3",
+   "Y - S >= 3"
+  ],
+  "stem": "A sum of $\\${{PP|sep}}$ is deposited at an interest rate of ${{rt}}\\%$ per annum for ${{n}}$ years, compounded monthly. Find the interest correct to the nearest dollar.",
+  "choices": [
+   {
+    "text": "$\\${{S|sep}}$",
+    "value": "S"
+   },
+   {
+    "text": "$\\${{Y|sep}}$",
+    "value": "Y"
+   },
+   {
+    "text": "$\\${{Q|sep}}$",
+    "value": "Q"
+   },
+   {
+    "text": "$\\${{M|sep}}$",
+    "value": "M"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Amount $={{PP|sep}}\\left(1+\\dfrac{ {{rt}}\\% }{12}\\right)^{12\\times {{n}} }$",
+   "Interest $\\approx \\${{M|sep}}$"
+  ]
+ }
+}

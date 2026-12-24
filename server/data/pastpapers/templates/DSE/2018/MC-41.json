@@ -1,0 +1,218 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "w": {
+    "expr": "[12,3,4,9,9,12,12,16,18,24][ti]"
+   },
+   "hx": {
+    "expr": "[9,4,3,12,12,9,16,12,24,18][ti]"
+   },
+   "d": {
+    "expr": "[8,12,12,8,20,20,15,15,16,16][ti]"
+   },
+   "hr": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "m": {
+    "expr": "sqrt(w^2 + hx^2)"
+   },
+   "n": {
+    "expr": "sqrt(m^2 + d^2)"
+   },
+   "h": {
+    "expr": "hx + hr"
+   },
+   "V": {
+    "expr": "m/n"
+   },
+   "D1": {
+    "expr": "hx/m"
+   },
+   "D2": {
+    "expr": "w/m"
+   },
+   "D3": {
+    "expr": "d/n"
+   },
+   "sc": {
+    "expr": "10/max(w, h)"
+   },
+   "vx": {
+    "expr": "0.5*d*sc"
+   },
+   "vy": {
+    "expr": "0.4*d*sc"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "hr": 4
+  },
+  "constraints": [
+   "V != D1",
+   "V != D2",
+   "V != D3",
+   "D1 != D2",
+   "D1 != D3",
+   "D2 != D3"
+  ],
+  "stem": "In the figure, $ABCDEFGH$ is a rectangular block. Let $X$ be a point lying on $DE$ such that $DX={{hx}}\\text{ cm}$ and $EX={{hr}}\\text{ cm}$. Denote the angle between $BX$ and the plane $ABGF$ by $\\theta$. Find $\\cos\\theta$.",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "w*sc",
+     0
+    ],
+    "C": [
+     "w*sc + vx",
+     "vy"
+    ],
+    "D": [
+     "vx",
+     "vy"
+    ],
+    "F": [
+     0,
+     "h*sc"
+    ],
+    "G": [
+     "w*sc",
+     "h*sc"
+    ],
+    "H": [
+     "w*sc + vx",
+     "vy + h*sc"
+    ],
+    "E": [
+     "vx",
+     "vy + h*sc"
+    ],
+    "X": [
+     "vx",
+     "vy + hx*sc"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "X"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "label": "{{d}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "X",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "w*sc/2",
+      -0.6
+     ],
+     "text": "{{w}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1|frac}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|frac}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3|frac}}$",
+    "value": "D3"
+   },
+   {
+    "text": "${{V|frac}}$",
+    "value": "V"
+   }
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "Let $Y$ be the point on $AF$ with $AY={{hx}}\\text{ cm}$. Then $XY\\perp$ plane $ABGF$ and $XY=AD={{d}}\\text{ cm}$, so $\\theta=\\angle XBY$.",
+   "$BY=\\sqrt{ {{w}}^2+{{hx}}^2}={{m}}\\text{ cm}$ and $BX=\\sqrt{ {{m}}^2+{{d}}^2}={{n}}\\text{ cm}$",
+   "$\\cos\\theta=\\dfrac{BY}{BX}={{V|frac}}$"
+  ]
+ }
+}

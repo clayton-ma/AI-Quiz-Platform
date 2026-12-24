@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDE$ is a regular pentagon. $AD$ and $CE$ intersect at the point $F$. Which of the following are true?\nI. $CD=CF$\nII. $\\triangle ABF\\cong\\triangle CBF$\nIII. $\\angle AFB+\\angle EAF=90^\\circ$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "D": [
+     0,
+     1
+    ],
+    "C": [
+     -0.9511,
+     0.309
+    ],
+    "B": [
+     -0.5878,
+     -0.809
+    ],
+    "A": [
+     0.5878,
+     -0.809
+    ],
+    "E": [
+     0.9511,
+     0.309
+    ],
+    "F": [
+     0.2245,
+     0.309
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Each interior angle of a regular pentagon is $108^\\circ$, so in the isosceles triangles $CDE$ and $DEA$, $\\angle DCE=\\angle DEC=\\angle EDA=\\angle EAD=36^\\circ$.",
+   "I: $\\angle CDF=108^\\circ-36^\\circ=72^\\circ$ and $\\angle CFD=180^\\circ-36^\\circ-72^\\circ=72^\\circ$, so $CD=CF$. True.",
+   "II: similarly $AF=AE=AB$. With $AB=CB$, $AF=CF$ and $BF$ common, $\\triangle ABF\\cong\\triangle CBF$ (SSS). True.",
+   "III: $ABCF$ is a rhombus, so $\\angle AFB=\\dfrac12\\angle AFC=\\dfrac12(108^\\circ)=54^\\circ$; $54^\\circ+36^\\circ=90^\\circ$. True."
+  ]
+ }
+}

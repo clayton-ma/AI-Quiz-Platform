@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a trapezium with $\\angle ABC=\\angle BAD=90^\\circ$. $E$ and $F$ are points lying on $AB$ such that $E$ and $F$ divide $AB$ into three equal parts. Which of the following must be true?\nI. $AF\\sin\\alpha=BE\\sin\\beta$\nII. $CE\\cos\\alpha=DF\\cos\\beta$\nIII. $AD\\tan\\alpha=BC\\tan\\beta$",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     9,
+     0
+    ],
+    "C": [
+     9,
+     4.6
+    ],
+    "D": [
+     0,
+     3.2
+    ],
+    "E": [
+     3,
+     0
+    ],
+    "F": [
+     6,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "C",
+     "label": "α"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "D",
+     "to": "A",
+     "label": "β"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $AE=EF=FB=k$. Then $BE=AF=2k$.",
+   "I: $AF\\sin\\alpha=BE\\sin\\beta\\iff\\sin\\alpha=\\sin\\beta$, which is not true in general (it needs $AD=BC$).",
+   "II: $CE\\cos\\alpha=BE=2k$ and $DF\\cos\\beta=AF=2k$. True.",
+   "III: $\\tan\\alpha=\\dfrac{BC}{2k}$ and $\\tan\\beta=\\dfrac{AD}{2k}$, so $AD\\tan\\alpha=\\dfrac{AD\\cdot BC}{2k}=BC\\tan\\beta$. True."
+  ]
+ }
+}

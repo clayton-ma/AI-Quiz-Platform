@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "rd": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "n": {
+    "expr": "rd*q/p - rd - b"
+   }
+  },
+  "original": {
+   "b": 5,
+   "rd": 8,
+   "p": 2,
+   "q": 5
+  },
+  "constraints": [
+   "p < q",
+   "gcd(p, q) == 1",
+   "abs(n - round(n)) < 1e-9",
+   "n > 0"
+  ],
+  "stem": "A box contains $n$ white balls, ${{b}}$ black balls and ${{rd}}$ red balls. If a ball is randomly drawn from the box, then the probability of drawing a red ball is $\\dfrac{ {{p}} }{ {{q}} }$. Find the value of $n$.",
+  "answer": "$n={{n}}$",
+  "steps": [
+   "$\\dfrac{ {{rd}} }{n+{{b}}+{{rd}} }=\\dfrac{ {{p}} }{ {{q}} }$",
+   "$n+{{b + rd}}={{rd*q/p}}\\Rightarrow n={{n}}$"
+  ]
+ }
+}

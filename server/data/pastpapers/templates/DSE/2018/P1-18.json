@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     24
+    ]
+   },
+   "a": {
+    "expr": "[3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4][ti]"
+   },
+   "h": {
+    "expr": "[-4, -6, -5, -5, -4, -3, -3, -2, -2, -1, -6, -5, -3, -2, -1, -1, -4, -2, -1, -6, -4, -3, -2, -2][ti]"
+   },
+   "c": {
+    "expr": "[27, 13, 11, 56, 33, 16, 55, 21, 60, 24, 26, 48, 14, 10, 6, 48, 60, 15, 24, 52, 17, 13, 9, 48][ti]"
+   },
+   "x1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "dx": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "b": {
+    "expr": "-2*a*h"
+   },
+   "m": {
+    "expr": "a*h^2"
+   },
+   "x2": {
+    "expr": "x1 + dx"
+   },
+   "F1": {
+    "expr": "a*x1^2 + b*x1"
+   },
+   "F2": {
+    "expr": "a*x2^2 + b*x2"
+   },
+   "s": {
+    "expr": "h + sqrt(m*(c + m))"
+   },
+   "my": {
+    "expr": "(c + 2*m - 2*m)/2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "x1": 2,
+   "dx": 1
+  },
+  "stem": "It is given that $f(x)$ partly varies as $x^2$ and partly varies as $x$. Suppose that $f({{x1}})={{F1}}$ and $f({{x2}})={{F2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $f(x)$.",
+    "answer": "$f(x)={{a|coef}}x^2+{{b}}x$",
+    "steps": [
+     "Let $f(x)=px^2+qx$. ${{x1^2}}p+{{x1}}q={{F1}}$ and ${{x2^2}}p+{{x2}}q={{F2}}$.",
+     "Solving, $p={{a}}$, $q={{b}}$: $f(x)={{a|coef}}x^2+{{b}}x$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Let $Q$ be the vertex of the graph of $y=f(x)$ and $R$ be the vertex of the graph of $y={{c}}-f(x)$.\n(i) Using the method of completing the square, find the coordinates of $Q$.\n(ii) Write down the coordinates of $R$.\n(iii) The coordinates of the point $S$ are $({{s}}, 0)$. Let $P$ be the circumcentre of $\\triangle QRS$. Describe the geometric relationship between $P$, $Q$ and $R$. Explain your answer.",
+    "answer": "(i) $Q({{h}}, {{-m}})$; (ii) $R({{h}}, {{c + m}})$; (iii) $P$ is the mid-point of $QR$ (so $P$, $Q$, $R$ are collinear)",
+    "steps": [
+     "(i) $f(x)={{a|coef}}(x^2+{{-2*h}}x)={{a|coef}}(x{{-h|signed}})^2-{{m}}$, so $Q=({{h}}, {{-m}})$.",
+     "(ii) $y={{c}}-f(x)=-{{a|coef}}(x{{-h|signed}})^2+{{c + m}}$, so $R=({{h}}, {{c + m}})$.",
+     "(iii) Slope of $SQ=\\dfrac{ {{-m}} }{ {{h - s}} }$, slope of $SR=\\dfrac{ {{c + m}} }{ {{h - s}} }$; product $=\\dfrac{ {{-m*(c + m)}} }{ {{(h - s)^2}} }=-1$, so $\\angle QSR=90^\\circ$.",
+     "So $QR$ is a diameter of the circumcircle of $\\triangle QRS$ (converse of $\\angle$ in semicircle) and the circumcentre $P$ is the mid-point of $QR$: $P$, $Q$, $R$ are collinear."
+    ]
+   }
+  ]
+ }
+}

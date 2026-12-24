@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     30
+    ]
+   },
+   "h": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "yi": {
+    "expr": "k - h^2"
+   }
+  },
+  "original": {
+   "k": 16,
+   "h": 6
+  },
+  "constraints": [
+   "yi != 0"
+  ],
+  "stem": "Which of the following statements about the graph of $y={{k}}-(x{{-h|signed}})^2$ is true?",
+  "choices": [
+   "The graph cuts the $x$-axis.",
+   "The graph opens upwards.",
+   "The $y$-intercept of the graph is ${{k}}$.",
+   "The graph passes through the origin."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The coefficient of $x^2$ is $-1<0$, so the graph opens downwards; its vertex $({{h}}, {{k}})$ lies above the $x$-axis, so the graph cuts the $x$-axis.",
+   "When $x=0$, $y={{k}}-({{-h}})^2={{yi}}$, so the $y$-intercept is ${{yi}}$, not ${{k}}$, and the graph does not pass through the origin."
+  ]
+ }
+}

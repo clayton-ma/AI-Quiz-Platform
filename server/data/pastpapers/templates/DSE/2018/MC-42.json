@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "G": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     4
+    ]
+   },
+   "V": {
+    "expr": "combinations(B, k) + combinations(G, k)"
+   },
+   "D1": {
+    "expr": "combinations(B + G, k)"
+   },
+   "D2": {
+    "expr": "V*factorial(k)"
+   },
+   "D3": {
+    "expr": "combinations(B, k)*combinations(G, k)"
+   }
+  },
+  "original": {
+   "B": 14,
+   "G": 15,
+   "k": 3
+  },
+  "constraints": [
+   "B != G",
+   "D1 != D2"
+  ],
+  "stem": "In a class, there are ${{B}}$ boys and ${{G}}$ girls. If ${{k}}$ students of the same gender are selected from the class to form a team, how many different teams can be formed?",
+  "choices": [
+   {
+    "text": "${{V|sep}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{D1|sep}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|sep}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3|sep}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "All boys: $C^{ {{B}} }_{ {{k}} }={{combinations(B, k)|sep}}$; all girls: $C^{ {{G}} }_{ {{k}} }={{combinations(G, k)|sep}}$",
+   "Number of teams $={{combinations(B, k)|sep}}+{{combinations(G, k)|sep}}={{V|sep}}$"
+  ]
+ }
+}

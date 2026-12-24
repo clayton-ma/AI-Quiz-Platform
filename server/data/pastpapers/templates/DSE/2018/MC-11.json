@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "nm": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "W": {
+    "expr": "[\"w\",\"z\",\"r\"][nm]"
+   },
+   "U": {
+    "expr": "[\"u\",\"x\",\"p\"][nm]"
+   },
+   "V": {
+    "expr": "[\"v\",\"y\",\"q\"][nm]"
+   },
+   "e": {
+    "expr": "rr*s"
+   }
+  },
+  "original": {
+   "rr": 2,
+   "s": 2,
+   "nm": 1
+  },
+  "stem": "If ${{W}}$ varies directly as the {{[\"square root\", \"cube root\"][rr - 1]}} of ${{U}}$ and inversely as {{[\"\", \"the square of\", \"the cube of\"][s]}} ${{V}}$, which of the following must be constant?",
+  "choices": [
+   "${{U}}^{ {{e}} }{{V}}{{W}}^{ {{rr}} }$",
+   "${{U}}{{V}}^{ {{e}} }{{W}}^{ {{rr}} }$",
+   "$\\dfrac{ {{V}}{{W}}^{ {{rr}} } }{ {{U}}^{ {{e}} } }$",
+   "$\\dfrac{ {{V}}^{ {{e}} }{{W}}^{ {{rr}} } }{ {{U}} }$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "${{W}}=\\dfrac{k\\sqrt[{{rr}}]{ {{U}} } }{ {{V}}^{ {{s}} } }$ for some non-zero constant $k$.",
+   "$\\dfrac{ {{W}}{{V}}^{ {{s}} } }{\\sqrt[{{rr}}]{ {{U}} } }=k\\Rightarrow \\dfrac{ {{V}}^{ {{e}} }{{W}}^{ {{rr}} } }{ {{U}} }=k^{ {{rr}} }$, a constant."
+  ]
+ }
+}

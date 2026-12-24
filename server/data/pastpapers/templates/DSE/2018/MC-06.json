@@ -1,0 +1,138 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     44
+    ]
+   },
+   "a": {
+    "expr": "[-2,-1,-2,-2,-3,-3,-3,-3,-3,-3,-3,-4,-4,-4,-4,-4,-4,-4,-4,-4,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-5,-6,-6,-6,-6,-6,-6,-6,-6,-6,-6,-6,-6][ti]"
+   },
+   "b": {
+    "expr": "[-8,-3,-6,-10,-5,-7,-9,-10,-12,-14,-16,-5,-7,-9,-10,-11,-12,-14,-15,-17,-5,-7,-8,-9,-10,-11,-12,-13,-15,-16,-17,-18,-7,-8,-9,-10,-11,-12,-13,-14,-15,-16,-17,-18][ti]"
+   },
+   "c": {
+    "expr": "[-1,-1,-4,-1,-4,-4,-3,-4,-3,-2,-3,-4,-4,-2,-3,-3,-4,-2,-3,-2,-3,-2,-3,-4,-4,-4,-4,-4,-1,-2,-2,-3,-3,-3,-3,-3,-3,-3,-3,-2,-2,-3,-3,-3][ti]"
+   },
+   "d": {
+    "expr": "[3,2,6,4,3,5,5,6,6,7,7,4,5,3,4,7,5,5,7,6,2,3,6,3,5,5,5,7,4,5,6,7,2,4,6,7,6,4,3,6,7,4,4,4][ti]"
+   },
+   "s1": {
+    "expr": "-3/a"
+   },
+   "s2": {
+    "expr": "-c"
+   },
+   "y1": {
+    "expr": "b/a"
+   },
+   "x1": {
+    "expr": "b/3"
+   },
+   "x2": {
+    "expr": "d/c"
+   },
+   "tI": {
+    "expr": "a*c < 3 ? 1 : 0"
+   },
+   "tII": {
+    "expr": "a*d < b ? 1 : 0"
+   },
+   "tIII": {
+    "expr": "b*c < 3*d ? 1 : 0"
+   },
+   "xl": {
+    "expr": "min(x1, x2) - 1.5"
+   },
+   "yt": {
+    "expr": "max(y1, d) + 1.2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $3x+ay=b$ and $cx+y=d$ respectively. Which of the following is/are true?\nI. $ac<3$\nII. $ad<b$\nIII. $bc<3d$",
+  "figure": {
+   "width": 300,
+   "view": [
+    "xl",
+    1.2,
+    -1.6,
+    "yt"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "P1": [
+     "x1",
+     0
+    ],
+    "Q1": [
+     0,
+     "y1"
+    ],
+    "P2": [
+     "x2",
+     0
+    ],
+    "Q2": [
+     0,
+     "d"
+    ]
+   },
+   "items": [
+    {
+     "type": "line",
+     "through": [
+      "P1",
+      "Q1"
+     ]
+    },
+    {
+     "type": "line",
+     "through": [
+      "P2",
+      "Q2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "(-1.3 - y1)/s1 + 0.35",
+      -1.3
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(-1.3 - d)/s2 - 0.35",
+      -1.3
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "II only",
+   "III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "correct": "tI == 1 ? (tII == 1 ? 2 : 3) : (tII == 1 ? 0 : 1)",
+  "order": "fixed",
+  "steps": [
+   "Slope of $L_1=-\\dfrac3a>0\\Rightarrow a<0$; $y$-intercept of $L_1=\\dfrac ba>0\\Rightarrow b<0$. Slope of $L_2=-c>0\\Rightarrow c<0$; $y$-intercept of $L_2=d>0$.",
+   "I: $L_1$ is {{tI == 1 ? \"steeper\" : \"less steep\"}} than $L_2$, so $-\\dfrac3a{{tI == 1 ? \">\" : \"<\"}}-c$. Multiplying by $a<0$: $3{{tI == 1 ? \">\" : \"<\"}}ac$. I is {{tI == 1 ? \"true\" : \"false\"}}.",
+   "II: the $y$-intercept of $L_1$ is {{tII == 1 ? \"less\" : \"greater\"}} than that of $L_2$, so $\\dfrac ba{{tII == 1 ? \"<\" : \">\"}}d$. Multiplying by $a<0$: $b{{tII == 1 ? \">\" : \"<\"}}ad$. II is {{tII == 1 ? \"true\" : \"false\"}}.",
+   "III: the $x$-intercepts are $\\dfrac b3$ and $\\dfrac dc$; from the figure $\\dfrac dc{{tIII == 1 ? \"<\" : \">\"}}\\dfrac b3$. Multiplying by $3c<0$: $3d{{tIII == 1 ? \">\" : \"<\"}}bc$. III is {{tIII == 1 ? \"true\" : \"false\"}}."
+  ]
+ }
+}

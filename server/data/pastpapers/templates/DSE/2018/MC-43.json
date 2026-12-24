@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "pos": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "q": {
+    "expr": "1 - s/6"
+   },
+   "P": {
+    "expr": "q^pos*(1/6)/(1 - q^n)"
+   },
+   "D1": {
+    "expr": "1/n"
+   },
+   "D2": {
+    "expr": "1/6"
+   },
+   "D3": {
+    "expr": "1 - P"
+   },
+   "who": {
+    "expr": "[\"John\",\"Mary\",\"Peter\"][pos + 1]"
+   }
+  },
+  "original": {
+   "s": 2,
+   "n": 2,
+   "pos": 0
+  },
+  "constraints": [
+   "pos < n",
+   "P != D1",
+   "D3 != D1",
+   "D3 != D2"
+  ],
+  "stem": "{{n == 2 ? \"John and Mary\" : \"John, Mary and Peter\"}} take turns{{n == 2 ? \"\" : \" in this order\"}} to throw a fair die until one of them gets a number {{[\"\", \"\", \"‘1’ or ‘6’\", \"‘1’, ‘2’ or ‘6’\", \"‘1’, ‘2’, ‘3’ or ‘6’\"][s]}}. John throws the die first. Find the probability that {{who}} gets a number ‘6’.",
+  "choices": [
+   {
+    "text": "${{D1|frac}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|frac}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{P|frac}}$",
+    "value": "P"
+   },
+   {
+    "text": "${{D3|frac}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "In each throw, P(the game stops) $=\\dfrac{ {{s}} }{6}$, so P(it continues) $={{q|frac}}$.",
+   "{{who}} throws after ${{pos}}$ non-stopping throw(s) in each round of ${{n}}$ throws:",
+   "P $=({{q|frac}})^{ {{pos}} }\\cdot\\dfrac16\\left[1+({{q|frac}})^{ {{n}} }+({{q|frac}})^{ {{2*n}} }+\\cdots\\right]=\\dfrac{({{q|frac}})^{ {{pos}} }\\cdot\\frac16}{1-({{q|frac}})^{ {{n}} } }={{P|frac}}$"
+  ]
+ }
+}

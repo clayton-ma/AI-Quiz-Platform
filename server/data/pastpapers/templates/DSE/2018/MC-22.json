@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     50,
+     80
+    ]
+   },
+   "b": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "x": {
+    "expr": "(180 - a - b)/3"
+   },
+   "pA": {
+    "expr": "112"
+   },
+   "pD": {
+    "expr": "pA - 2*b"
+   },
+   "pC": {
+    "expr": "pD - 2*x"
+   },
+   "pB": {
+    "expr": "pC - 2*a"
+   }
+  },
+  "original": {
+   "a": 66,
+   "b": 30
+  },
+  "constraints": [
+   "abs(x - round(x)) < 1e-9",
+   "x >= 16",
+   "x <= 40"
+  ],
+  "stem": "In the figure, $ABCD$ is a circle. $AD$ produced and $BC$ produced meet at the point $E$. It is given that $BD=DE$, $\\angle BAC={{a}}^\\circ$ and $\\angle ABD={{b}}^\\circ$. Find $\\angle CED$.",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(pA)",
+     "sind(pA)"
+    ],
+    "D": [
+     "cosd(pD)",
+     "sind(pD)"
+    ],
+    "C": [
+     "cosd(pC)",
+     "sind(pC)"
+    ],
+    "B": [
+     "cosd(pB)",
+     "sind(pB)"
+    ],
+    "E": [
+     "cosd(pD) + 2*sind(x + a)*(cosd(pD) - cosd(pA))/(2*sind(b))",
+     "sind(pD) + 2*sind(x + a)*(sind(pD) - sind(pA))/(2*sind(b))"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{x - 8}}^\\circ$",
+    "value": "x - 8"
+   },
+   {
+    "text": "${{x}}^\\circ$",
+    "value": "x"
+   },
+   {
+    "text": "${{x + 8}}^\\circ$",
+    "value": "x + 8"
+   },
+   {
+    "text": "${{x + 14}}^\\circ$",
+    "value": "x + 14"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $\\angle CED=x$. Since $BD=DE$, $\\angle DBC=\\angle DEB=x$, so $\\angle CAD=\\angle CBD=x$ (angles in the same segment).",
+   "$\\angle ADB=\\angle DBE+\\angle DEB=2x$ (ext. $\\angle$ of $\\triangle$).",
+   "In $\\triangle ABD$: $({{a}}^\\circ+x)+{{b}}^\\circ+2x=180^\\circ\\Rightarrow x={{x}}^\\circ$"
+  ]
+ }
+}

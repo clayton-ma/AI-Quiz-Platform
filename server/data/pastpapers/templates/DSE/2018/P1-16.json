@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rp": {
+    "choice": [
+     1.1,
+     1.2,
+     1.25,
+     1.5
+    ]
+   },
+   "a": {
+    "int": [
+     100,
+     999
+    ]
+   },
+   "M": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "E": {
+    "int": [
+     10,
+     16
+    ]
+   },
+   "T3": {
+    "expr": "a*rp^2"
+   },
+   "T4": {
+    "expr": "a*rp^3"
+   },
+   "Kq": {
+    "expr": "M*10^E/a"
+   },
+   "u": {
+    "expr": "(-1 + sqrt(1 + 4*Kq))/2"
+   },
+   "nr": {
+    "expr": "log10(u)/log10(rp)"
+   },
+   "n": {
+    "expr": "ceil(nr) - 1"
+   }
+  },
+  "original": {
+   "rp": 1.2,
+   "a": 500,
+   "M": 5,
+   "E": 14
+  },
+  "constraints": [
+   "abs(T3 - round(T3)) < 1e-9",
+   "abs(T4 - round(T4)) < 1e-9",
+   "nr - floor(nr) > 0.02",
+   "nr - floor(nr) < 0.98"
+  ],
+  "stem": "The 3rd term and the 4th term of a geometric sequence are ${{T3|sep}}$ and ${{T4|sep}}$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the 1st term of the sequence.",
+    "answer": "${{a}}$",
+    "steps": [
+     "Common ratio $=\\dfrac{ {{T4|sep}} }{ {{T3|sep}} }={{rp}}$",
+     "1st term $=\\dfrac{ {{T3|sep}} }{ {{rp}}^2}={{a}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the greatest value of $n$ such that the sum of the $(n+1)$th term and the $(2n+1)$th term is less than ${{M}}\\times 10^{ {{E}} }$.",
+    "answer": "${{n}}$",
+    "steps": [
+     "${{a}}({{rp}})^n+{{a}}({{rp}})^{2n}<{{M}}\\times 10^{ {{E}} }$. Let $u=({{rp}})^n$: $u^2+u-{{Kq|sf(6)}}<0$.",
+     "$u<{{u|sf(6)}}\\Rightarrow n\\log {{rp}}<\\log {{u|sf(6)}}\\Rightarrow n<{{nr|dp(4)}}$",
+     "The greatest value of $n$ is ${{n}}$."
+    ]
+   }
+  ]
+ }
+}

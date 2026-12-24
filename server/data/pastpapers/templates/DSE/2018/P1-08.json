@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In Figure 1, $ABCDE$ is a circle. It is given that $AB\\parallel ED$. $AD$ and $BE$ intersect at the point $F$. Express $x$ and $y$ in terms of $\\theta$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(150)",
+     "sind(150)"
+    ],
+    "B": [
+     "cosd(30)",
+     "sind(30)"
+    ],
+    "C": [
+     "cosd(340)",
+     "sind(340)"
+    ],
+    "D": [
+     "cosd(305)",
+     "sind(305)"
+    ],
+    "E": [
+     "cosd(235)",
+     "sind(235)"
+    ],
+    "F": [
+     0,
+     -0.2936
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "E",
+     "to": "D",
+     "label": "y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.25
+     ],
+     "text": "Figure 1"
+    }
+   ]
+  },
+  "answer": "$x=180^\\circ-\\theta$, $y=2\\theta-180^\\circ$",
+  "steps": [
+   "$x+\\theta=180^\\circ$ (opp. $\\angle$s, cyclic quad. $ABCD$), so $x=180^\\circ-\\theta$.",
+   "$\\angle ADE=\\angle BAD=x$ (alt. $\\angle$s, $AB\\parallel ED$) and $\\angle BED=\\angle BAD=x$ ($\\angle$s in the same segment).",
+   "$y=180^\\circ-2x=180^\\circ-2(180^\\circ-\\theta)=2\\theta-180^\\circ$ ($\\angle$ sum of $\\triangle$)"
+  ]
+ }
+}

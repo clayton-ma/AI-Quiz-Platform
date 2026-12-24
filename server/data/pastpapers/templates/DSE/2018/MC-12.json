@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a1": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "a2": {
+    "int": [
+     3,
+     25
+    ]
+   },
+   "a3": {
+    "expr": "a1 + a2"
+   },
+   "a4": {
+    "expr": "a2 + a3"
+   },
+   "a5": {
+    "expr": "a3 + a4"
+   },
+   "a6": {
+    "expr": "a4 + a5"
+   }
+  },
+  "original": {
+   "a1": 8,
+   "a2": 13
+  },
+  "constraints": [
+   "a2 > a1"
+  ],
+  "stem": "Let $a_n$ be the $n$th term of a sequence. If $a_3={{a3}}$, $a_6={{a6}}$ and $a_{n+2}=a_n+a_{n+1}$ for any positive integer $n$, then $a_1=$",
+  "choices": [
+   {
+    "text": "${{a1}}$",
+    "value": "a1"
+   },
+   {
+    "text": "${{a2}}$",
+    "value": "a2"
+   },
+   {
+    "text": "${{a4}}$",
+    "value": "a4"
+   },
+   {
+    "text": "${{a5}}$",
+    "value": "a5"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let $a_4=x$. Then $a_5={{a3}}+x$ and $a_6=x+({{a3}}+x)=2x+{{a3}}$.",
+   "$2x+{{a3}}={{a6}}\\Rightarrow x={{a4}}$",
+   "$a_2=a_4-a_3={{a2}}$ and $a_1=a_3-a_2={{a1}}$"
+  ]
+ }
+}

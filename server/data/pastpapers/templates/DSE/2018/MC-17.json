@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     14
+    ]
+   },
+   "OE": {
+    "expr": "[18,6,12,24,10,16,8,24,20,30,14,42,16,36][ti]"
+   },
+   "AE": {
+    "expr": "[24,8,16,32,24,12,6,18,48,40,48,40,30,48][ti]"
+   },
+   "R": {
+    "expr": "[30,10,20,40,26,20,10,30,52,50,50,58,34,60][ti]"
+   },
+   "AF": {
+    "expr": "AE - R/2"
+   },
+   "DF": {
+    "expr": "AE + R/2"
+   },
+   "Ar": {
+    "expr": "R^2/12"
+   },
+   "A1": {
+    "expr": "AE^2/12"
+   },
+   "A2": {
+    "expr": "AE^2/6"
+   },
+   "A3": {
+    "expr": "R^2/6"
+   },
+   "th": {
+    "expr": "asind(OE/R)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $O$ is the centre of the sector $OABCD$. $AD$ and $OC$ are perpendicular to each other and intersect at the point $E$. $F$ is a point lying on $AD$ such that $BF$ is perpendicular to $AD$. If $AF={{AF}}\\text{ cm}$, $DF={{DF}}\\text{ cm}$ and $OE={{OE}}\\text{ cm}$, then the area of the sector $OBC$ is",
+  "figure": {
+   "width": 330,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "AE",
+     "OE"
+    ],
+    "D": [
+     "-AE",
+     "OE"
+    ],
+    "C": [
+     0,
+     "R"
+    ],
+    "E": [
+     0,
+     "OE"
+    ],
+    "B": [
+     "R/2",
+     "R*sqrt(3)/2"
+    ],
+    "F": [
+     "R/2",
+     "OE"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": "O",
+     "r": "R",
+     "from": "th",
+     "to": "180 - th"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "A",
+     "to": "C",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{A1|frac}}\\pi\\text{ cm}^2$",
+    "value": "A1"
+   },
+   {
+    "text": "${{Ar|frac}}\\pi\\text{ cm}^2$",
+    "value": "Ar"
+   },
+   {
+    "text": "${{A2|frac}}\\pi\\text{ cm}^2$",
+    "value": "A2"
+   },
+   {
+    "text": "${{A3|frac}}\\pi\\text{ cm}^2$",
+    "value": "A3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$AD={{AF + DF}}\\text{ cm}$. Since $OE\\perp AD$, $AE=ED={{AE}}\\text{ cm}$ and $EF={{AE}}-{{AF}}={{R/2}}\\text{ cm}$.",
+   "$OA=\\sqrt{ {{OE}}^2+{{AE}}^2}={{R}}\\text{ cm}$, so $OB={{R}}\\text{ cm}$.",
+   "$\\sin\\angle BOC=\\dfrac{EF}{OB}=\\dfrac{ {{R/2}} }{ {{R}} }=\\dfrac12\\Rightarrow \\angle BOC=30^\\circ$",
+   "Area of sector $OBC=\\dfrac{30^\\circ}{360^\\circ}\\pi({{R}})^2={{Ar|frac}}\\pi\\text{ cm}^2$"
+  ]
+ }
+}

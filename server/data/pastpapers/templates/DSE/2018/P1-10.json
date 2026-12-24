@@ -1,0 +1,285 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     15,
+     22
+    ]
+   },
+   "g1": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "g2": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "g3": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "g4": {
+    "int": [
+     8,
+     16
+    ]
+   },
+   "RY": {
+    "int": [
+     10,
+     25
+    ]
+   },
+   "Q1": {
+    "expr": "m + g1"
+   },
+   "M": {
+    "expr": "Q1 + g2"
+   },
+   "a": {
+    "expr": "M + g3"
+   },
+   "b": {
+    "expr": "a + g4"
+   },
+   "R": {
+    "expr": "b - m"
+   },
+   "IQR": {
+    "expr": "a - Q1"
+   },
+   "out": {
+    "expr": "M - RY < m or M + RY > b"
+   }
+  },
+  "original": {
+   "m": 19,
+   "g1": 8,
+   "g2": 11,
+   "g3": 10,
+   "g4": 14,
+   "RY": 20
+  },
+  "constraints": [
+   "IQR != R"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the ages of the clerks in team $X$ of a company. It is given that the range and the inter-quartile range of this distribution are ${{R}}$ and ${{IQR}}$ respectively.",
+  "figure": {
+   "width": 420,
+   "axes": false,
+   "equal": false,
+   "view": [
+    "m - 4",
+    "b + 8",
+    -1.2,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "m - 3",
+      0
+     ],
+     "to": [
+      "b + 3",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "b + 6",
+      0
+     ],
+     "text": "Age"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "m",
+      1
+     ],
+     "to": [
+      "Q1",
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      1
+     ],
+     "to": [
+      "b",
+      1
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "Q1",
+       0.5
+      ],
+      [
+       "a",
+       0.5
+      ],
+      [
+       "a",
+       1.5
+      ],
+      [
+       "Q1",
+       1.5
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "M",
+      0.5
+     ],
+     "to": [
+      "M",
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "m",
+      0
+     ],
+     "to": [
+      "m",
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "Q1",
+      0
+     ],
+     "to": [
+      "Q1",
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "M",
+      0
+     ],
+     "to": [
+      "M",
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      0
+     ],
+     "to": [
+      "a",
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "b",
+      0
+     ],
+     "to": [
+      "b",
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "m",
+      -0.6
+     ],
+     "text": "{{m}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "Q1",
+      -0.6
+     ],
+     "text": "{{Q1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "M",
+      -0.6
+     ],
+     "text": "{{M}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a",
+      -0.6
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      "b",
+      -0.6
+     ],
+     "text": "b"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "$b-{{m}}={{R}}\\Rightarrow b={{b}}$",
+     "$a-{{Q1}}={{IQR}}\\Rightarrow a={{a}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "There are five clerks in team $Y$ of the company and three of them are of age ${{M}}$. It is given that the range of the ages of the clerks in team $Y$ is ${{RY}}$. Team $X$ and team $Y$ are now combined to form a section. The manager of the company claims that the range of the ages of the clerks in the section and the range of the ages of the clerks in team $X$ must be the same. Do you agree? Explain your answer.",
+    "answer": "{{out ? \"Disagree\" : \"Agree\"}}",
+    "steps": [
+     "Every age in team $Y$ lies between ${{M}}-{{RY}}={{M - RY}}$ and ${{M}}+{{RY}}={{M + RY}}$.",
+     "{{out ? \"This interval goes beyond the ages in team X (\" : \"This interval lies within the ages in team X (\"}}${{m}}$ to ${{b}}$){{out ? \", e.g. a clerk in team Y could be younger than the youngest or older than the oldest clerk in team X, which changes the range. So the claim is disagreed.\" : \", so combining the teams cannot change the least or the greatest age. So the claim is agreed.\"}}"
+    ]
+   }
+  ]
+ }
+}

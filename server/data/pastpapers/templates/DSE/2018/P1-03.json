@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ip": {
+    "int": [
+     101,
+     999
+    ]
+   },
+   "fp": {
+    "int": [
+     11,
+     999
+    ]
+   },
+   "X": {
+    "expr": "ip + fp/1000"
+   },
+   "up": {
+    "expr": "ceil(X)"
+   },
+   "dn": {
+    "expr": "floor(X*10)/10"
+   },
+   "s2": {
+    "expr": "round(X/10)*10"
+   }
+  },
+  "original": {
+   "ip": 265,
+   "fp": 473
+  },
+  "constraints": [
+   "mod(fp, 10) != 0",
+   "mod(fp, 100) >= 10",
+   "fp >= 100"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Round up ${{X|dp(3)}}$ to the nearest integer.",
+    "answer": "${{up}}$",
+    "steps": [
+     "${{X|dp(3)}}\\to {{up}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Round down ${{X|dp(3)}}$ to 1 decimal place.",
+    "answer": "${{dn|dp(1)}}$",
+    "steps": [
+     "Discard the digits after the 1st decimal place: ${{dn|dp(1)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Round off ${{X|dp(3)}}$ to 2 significant figures.",
+    "answer": "${{s2}}$",
+    "steps": [
+     "The 3rd significant figure decides: ${{X|dp(3)}}\\approx {{s2}}$"
+    ]
+   }
+  ]
+ }
+}

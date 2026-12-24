@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "gv": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "p": {
+    "expr": "[3,6,9,12,15,18][ti]"
+   },
+   "q": {
+    "expr": "[4,8,12,16,20,24][ti]"
+   },
+   "h": {
+    "expr": "[5,10,15,20,25,30][ti]"
+   },
+   "s": {
+    "expr": "p*q/(q - p)"
+   },
+   "DF": {
+    "expr": "h*s/q"
+   },
+   "EA": {
+    "expr": "q + s"
+   },
+   "ED": {
+    "expr": "h + DF"
+   },
+   "k": {
+    "expr": "10/(q + s)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "gv": 1
+  },
+  "stem": "In the figure, $ABCD$ is a square. $E$ is a point lying on $AB$ produced{{gv == 1 ? \" such that $BE=\" : \"\"}}{{gv == 1 ? q : \"\"}}{{gv == 1 ? \"\\\\text{ cm}$\" : \"\"}}. $BC$ and $DE$ intersect at the point $F$. If {{gv == 1 ? \"\" : \"$BF=\"}}{{gv == 1 ? \"\" : p}}{{gv == 1 ? \"\" : \"\\\\text{ cm}$ and \"}}$EF={{h}}\\text{ cm}$, then $DF=$",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     "s*k",
+     0
+    ],
+    "C": [
+     0,
+     "s*k"
+    ],
+    "D": [
+     "s*k",
+     "s*k"
+    ],
+    "E": [
+     "-q*k",
+     0
+    ],
+    "F": [
+     0,
+     "p*k"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "B",
+      "A",
+      "D",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{s}}\\text{ cm}$",
+    "value": "s"
+   },
+   {
+    "text": "${{DF}}\\text{ cm}$",
+    "value": "DF"
+   },
+   {
+    "text": "${{EA}}\\text{ cm}$",
+    "value": "EA"
+   },
+   {
+    "text": "${{ED}}\\text{ cm}$",
+    "value": "ED"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "{{gv == 1 ? \"$BF=\\\\sqrt{\" : \"$BE=\\\\sqrt{\"}}{{h}}^2-{{gv == 1 ? q : p}}^2}={{gv == 1 ? p : q}}\\text{ cm}$. Let the side of the square be $x\\text{ cm}$.",
+   "$\\triangle EBF\\sim\\triangle EAD$: $\\dfrac{BF}{AD}=\\dfrac{EB}{EA}\\Rightarrow \\dfrac{ {{p}} }{x}=\\dfrac{ {{q}} }{ {{q}}+x}\\Rightarrow x={{s}}$",
+   "$\\dfrac{DF}{FE}=\\dfrac{AB}{BE}\\Rightarrow DF={{h}}\\times\\dfrac{ {{s}} }{ {{q}} }={{DF}}\\text{ cm}$"
+  ]
+ }
+}

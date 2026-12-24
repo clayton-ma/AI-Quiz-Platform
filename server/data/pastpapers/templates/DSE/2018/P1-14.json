@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     25
+    ]
+   },
+   "r0": {
+    "expr": "[8, 3, 4, 3, 4, 9, 3, 3, 3, 3, 3, 3, 10, 7, 4, 9, 5, 11, 6, 12, 6, 6, 9, 6, 9][ti]"
+   },
+   "hc": {
+    "expr": "[64, 16, 72, 16, 72, 48, 54, 24, 24, 81, 81, 81, 80, 56, 32, 72, 40, 88, 48, 96, 64, 64, 96, 27, 96][ti]"
+   },
+   "R": {
+    "expr": "[20, 10, 18, 22, 24, 26, 30, 12, 16, 18, 20, 22, 22, 24, 26, 26, 28, 28, 30, 30, 16, 20, 22, 26, 28][ti]"
+   },
+   "m": {
+    "expr": "[3, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4][ti]"
+   },
+   "d": {
+    "expr": "[48, 12, 24, 12, 24, 36, 18, 18, 18, 27, 27, 27, 60, 42, 24, 54, 30, 66, 36, 72, 48, 48, 72, 36, 72][ti]"
+   },
+   "rho": {
+    "expr": "[14, 8, 13, 17, 19, 17, 23, 11, 15, 15, 17, 19, 12, 19, 22, 20, 26, 21, 26, 21, 14, 19, 16, 25, 26][ti]"
+   },
+   "H": {
+    "expr": "m*R"
+   },
+   "W": {
+    "expr": "r0^2*hc"
+   },
+   "cone": {
+    "expr": "R^2*H/3"
+   },
+   "sph": {
+    "expr": "4*rho^3/3"
+   },
+   "ov": {
+    "expr": "W + sph > cone"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A right circular cylindrical container of base radius ${{r0}}\\text{ cm}$ and height ${{hc}}\\text{ cm}$ and an inverted right circular conical vessel of base radius ${{R}}\\text{ cm}$ and height ${{H}}\\text{ cm}$ are held vertically. The container is fully filled with water. The water in the container is now poured into the vessel.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the volume of water in the vessel in terms of $\\pi$.",
+    "answer": "${{W}}\\pi\\text{ cm}^3$",
+    "steps": [
+     "Volume $=\\pi({{r0}})^2({{hc}})={{W}}\\pi\\text{ cm}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Find the depth of water in the vessel.",
+    "answer": "${{d}}\\text{ cm}$",
+    "steps": [
+     "Let $h\\text{ cm}$ be the depth; the radius of the water surface is $\\dfrac{ {{R}}h}{ {{H}} }=\\dfrac{h}{ {{m}} }\\text{ cm}$.",
+     "$\\dfrac13\\pi\\left(\\dfrac{h}{ {{m}} }\\right)^2h={{W}}\\pi\\Rightarrow h^3={{3*m^2*W}}\\Rightarrow h={{d}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "If a solid metal sphere of radius ${{rho}}\\text{ cm}$ is then put into the vessel and the sphere is totally immersed in the water, will the water overflow? Explain your answer.",
+    "answer": "{{ov ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Capacity of the vessel $=\\dfrac13\\pi({{R}})^2({{H}})={{cone}}\\pi\\text{ cm}^3$",
+     "Volume of sphere $=\\dfrac43\\pi({{rho}})^3={{sph|frac}}\\pi\\text{ cm}^3$",
+     "${{W}}\\pi+{{sph|frac}}\\pi\\approx {{W + sph|dp(2)}}\\pi{{ov ? \">\" : \"<\"}}{{cone}}\\pi$, so the water {{ov ? \"will\" : \"will not\"}} overflow."
+    ]
+   }
+  ]
+ }
+}

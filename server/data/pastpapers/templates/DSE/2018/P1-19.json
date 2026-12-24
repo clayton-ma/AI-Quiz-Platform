@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     25
+    ]
+   },
+   "k": {
+    "expr": "[12, 12, 12, 3, 3, 4, 4, 4, 4, 15, 6, 6, 8, 12, 12, 3, 3, 3, 4, 4, 4, 15, 6, 6, 8][ti]"
+   },
+   "q": {
+    "expr": "[5, 5, 5, 4, 4, 3, 3, 3, 3, 8, 8, 8, 6, 5, 5, 4, 4, 4, 3, 3, 3, 8, 8, 8, 6][ti]"
+   },
+   "c": {
+    "expr": "[21, 5, 37, 18, 33, 9, 18, 27, 36, 24, 10, 40, 18, 7, 33, 12, 26, 36, 9, 18, 39, 20, 12, 34, 18][ti]"
+   },
+   "h": {
+    "expr": "[8, 3, 10, 10, 9, 11, 12, 11, 11, 5, 12, 6, 11, 7, 11, 8, 3, 4, 9, 11, 12, 12, 9, 4, 9][ti]"
+   },
+   "v": {
+    "expr": "[2, 1, 1, -2, 6, 5, 0, -1, 6, 0, 4, 2, 5, 5, -1, -2, 2, 4, -1, -3, -2, 3, -1, 5, 4][ti]"
+   },
+   "xD": {
+    "expr": "[18, 15, 6, 18, 15, 18, 21, 15, 15, 24, 15, 12, 15, 6, 9, 12, 18, 24, 18, 15, 12, 12, 18, 15, 9][ti]"
+   },
+   "yD": {
+    "expr": "[39, 35, 7, 9, 3, 21, 22, 11, 8, 42, 10, 4, 17, 13, 15, 6, 7, 9, 21, 14, 3, 20, 12, 7, 9][ti]"
+   },
+   "rr": {
+    "expr": "[5, 2, 6, 4, 6, 4, 6, 4, 2, 3, 3, 2, 4, 4, 8, 4, 5, 8, 6, 7, 3, 8, 5, 5, 3][ti]"
+   },
+   "ob": {
+    "expr": "[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0][ti]"
+   },
+   "nn": {
+    "expr": "sqrt(k^2 + q^2)"
+   },
+   "yE": {
+    "expr": "-c/q"
+   },
+   "DC": {
+    "expr": "sqrt((xD - h)^2 + (yD - v)^2)"
+   },
+   "EC": {
+    "expr": "sqrt(h^2 + (yE - v)^2)"
+   },
+   "aD": {
+    "expr": "2*asind(rr/DC)"
+   },
+   "aE": {
+    "expr": "2*asind(rr/EC)"
+   },
+   "aF": {
+    "expr": "180 - aD - aE"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The coordinates of the centre of the circle $C$ are $({{h}}, {{v}})$. Denote the radius of $C$ by $r$. Let $L$ be the straight line $kx-{{q}}y-{{c}}=0$, where $k$ is a constant. It is given that $L$ is a tangent to $C$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find the equation of $C$ in terms of $r$. Hence, express $r^2$ in terms of $k$.",
+    "answer": "$(x-{{h}})^2+(y{{-v|signed}})^2=r^2$; $r^2=\\dfrac{({{h}}k{{-q*v - c|signed}})^2}{k^2+{{q^2}}}$",
+    "steps": [
+     "$C: (x-{{h}})^2+(y{{-v|signed}})^2=r^2$",
+     "$r$ = distance from $({{h}}, {{v}})$ to $L$ $=\\dfrac{|{{h}}k-{{q}}({{v}})-{{c}}|}{\\sqrt{k^2+{{q^2}}}}$, so $r^2=\\dfrac{({{h}}k{{-q*v - c|signed}})^2}{k^2+{{q^2}}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 8,
+    "text": "$L$ passes through the point $D({{xD}}, {{yD}})$.\n(i) Find $r$.\n(ii) It is given that $L$ cuts the $y$-axis at the point $E$. Let $F$ be a point such that $C$ is the inscribed circle of $\\triangle DEF$. Is $\\triangle DEF$ an obtuse-angled triangle? Explain your answer.",
+    "answer": "(i) $r={{rr}}$; (ii) {{ob ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) ${{xD}}k-{{q}}({{yD}})-{{c}}=0\\Rightarrow k={{k}}$, so $r^2=\\dfrac{({{h*k - q*v - c}})^2}{ {{k^2 + q^2}} }={{rr^2}}$ and $r={{rr}}$.",
+     "(ii) $E=(0, {{yE|frac}})$. $DC=\\sqrt{({{xD - h}})^2+({{yD - v}})^2}\\approx {{DC|dp(4)}}$ and $EC\\approx {{EC|dp(4)}}$.",
+     "The centre of the in-circle bisects each angle: $\\angle EDF=2\\sin^{-1}\\dfrac{ {{rr}} }{DC}\\approx {{aD|dp(2)}}^\\circ$ and $\\angle DEF=2\\sin^{-1}\\dfrac{ {{rr}} }{EC}\\approx {{aE|dp(2)}}^\\circ$.",
+     "$\\angle DFE\\approx 180^\\circ-{{aD|dp(2)}}^\\circ-{{aE|dp(2)}}^\\circ={{aF|dp(2)}}^\\circ$, so $\\triangle DEF$ {{ob ? \"is\" : \"is not\"}} an obtuse-angled triangle."
+    ]
+   }
+  ]
+ }
+}

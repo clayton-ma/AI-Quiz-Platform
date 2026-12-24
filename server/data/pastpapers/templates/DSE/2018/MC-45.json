@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     20,
+     60
+    ]
+   },
+   "k": {
+    "int": [
+     4,
+     10
+    ]
+   },
+   "V": {
+    "int": [
+     4,
+     16
+    ]
+   }
+  },
+  "original": {
+   "N": 49,
+   "k": 7,
+   "V": 9
+  },
+  "constraints": [
+   "N != 2*V",
+   "N != V^2",
+   "N != V",
+   "N >= 3*k"
+  ],
+  "stem": "There are ${{N}}$ terms in an arithmetic sequence. If the variance of the first ${{k}}$ terms of the sequence is ${{V}}$, then the variance of the last ${{k}}$ terms of the sequence is",
+  "choices": [
+   {
+    "text": "${{V}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{2*V}}$",
+    "value": "2*V"
+   },
+   {
+    "text": "${{N}}$",
+    "value": "N"
+   },
+   {
+    "text": "${{V^2}}$",
+    "value": "V^2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the common difference be $d$. The last ${{k}}$ terms are the first ${{k}}$ terms each increased by ${{N - k}}d$.",
+   "Adding the same number to every datum does not change the variance, so the variance is ${{V}}$."
+  ]
+ }
+}

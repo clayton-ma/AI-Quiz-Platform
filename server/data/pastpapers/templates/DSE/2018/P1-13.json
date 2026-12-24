@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     30
+    ]
+   },
+   "AB": {
+    "expr": "[15, 3, 6, 9, 12, 15, 18, 4, 8, 16, 20, 20, 24, 10, 10, 20, 12, 24, 36, 48, 8, 16, 24, 30, 30, 7, 14, 24, 48, 20][ti]"
+   },
+   "BE": {
+    "expr": "[20, 4, 8, 12, 16, 20, 24, 3, 6, 12, 15, 15, 18, 24, 24, 48, 5, 10, 15, 20, 15, 30, 45, 16, 16, 24, 48, 7, 14, 21][ti]"
+   },
+   "AE": {
+    "expr": "[25, 5, 10, 15, 20, 25, 30, 5, 10, 20, 25, 25, 30, 26, 26, 52, 13, 26, 39, 52, 17, 34, 51, 34, 34, 25, 50, 25, 50, 29][ti]"
+   },
+   "mu": {
+    "expr": "[2.4, 2, 2.5, 3, 2.5, 3, 2.5, 3, 3, 1.5, 1.2, 0.8, 3, 1.5, 3, 2, 2, 2, 2, 2.5, 3, 2.5, 3, 1.5, 3, 2, 2, 2, 2, 3][ti]"
+   },
+   "dir": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "EC": {
+    "expr": "AB*mu"
+   },
+   "CD": {
+    "expr": "BE*mu"
+   },
+   "ED": {
+    "expr": "AE*mu"
+   },
+   "AD": {
+    "expr": "sqrt(AE^2 + ED^2)"
+   },
+   "ar": {
+    "expr": "AE*ED/2"
+   },
+   "h": {
+    "expr": "AE*ED/AD"
+   },
+   "T": {
+    "expr": "dir == 1 ? ceil(h) : floor(h)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "dir": 0
+  },
+  "stem": "In Figure 2, $ABCD$ is a trapezium with $\\angle ABC=90^\\circ$ and $AB\\parallel DC$. $E$ is a point lying on $BC$ such that $\\angle AED=90^\\circ$.",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "E": [
+     "BE",
+     0
+    ],
+    "C": [
+     "BE + EC",
+     0
+    ],
+    "A": [
+     0,
+     "AB"
+    ],
+    "D": [
+     "BE + EC",
+     "CD"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(BE + EC)/2",
+      "-0.12*(BE + EC)"
+     ],
+     "text": "Figure 2"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ABE\\sim\\triangle ECD$.",
+    "answer": "",
+    "steps": [
+     "$\\angle ABE=90^\\circ=\\angle ECD$ (given; int. $\\angle$s, $AB\\parallel DC$)",
+     "$\\angle BAE=180^\\circ-90^\\circ-\\angle AEB=\\angle CED$ ($\\angle$ sum of $\\triangle$; adj. $\\angle$s on st. line)",
+     "$\\angle AEB=\\angle EDC$ ($\\angle$ sum of $\\triangle$). So $\\triangle ABE\\sim\\triangle ECD$ (AAA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 6,
+    "text": "It is given that $AB={{AB}}\\text{ cm}$, $AE={{AE}}\\text{ cm}$ and $CE={{EC}}\\text{ cm}$.\n(i) Find the length of $CD$.\n(ii) Find the area of $\\triangle ADE$.\n(iii) Is there a point $F$ lying on $AD$ such that the distance between $E$ and $F$ is less than ${{T}}\\text{ cm}$? Explain your answer.",
+    "answer": "(i) ${{CD}}\\text{ cm}$; (ii) ${{ar}}\\text{ cm}^2$; (iii) {{dir == 1 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) $BE=\\sqrt{ {{AE}}^2-{{AB}}^2}={{BE}}\\text{ cm}$. $\\dfrac{CD}{BE}=\\dfrac{CE}{AB}$ (corr. sides, $\\sim\\triangle$s), so $CD=\\dfrac{ {{BE}}\\times {{EC}} }{ {{AB}} }={{CD}}\\text{ cm}$.",
+     "(ii) $ED=\\sqrt{ {{EC}}^2+{{CD}}^2}={{ED}}\\text{ cm}$, area $=\\dfrac12({{AE}})({{ED}})={{ar}}\\text{ cm}^2$",
+     "(iii) $AD=\\sqrt{ {{AE}}^2+{{ED}}^2}\\approx {{AD|dp(4)}}\\text{ cm}$. The shortest distance from $E$ to $AD$ $=\\dfrac{2({{ar}})}{AD}\\approx {{h|dp(4)}}\\text{ cm}$.",
+     "{{dir == 1 ? \"Since this is less than \" : \"Since this is not less than \"}}${{T}}\\text{ cm}$, {{dir == 1 ? \"such a point F exists.\" : \"no such point F exists.\"}}"
+    ]
+   }
+  ]
+ }
+}

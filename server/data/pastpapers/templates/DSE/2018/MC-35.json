@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "cs": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "kk": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     17
+    ]
+   },
+   "T1": {
+    "expr": "p - q"
+   },
+   "Tk": {
+    "expr": "2*p*kk - p - q"
+   },
+   "N": {
+    "expr": "cs == 1 ? Tk : Tk + d"
+   },
+   "v": {
+    "expr": "cs == 1 ? p + q : p - q"
+   }
+  },
+  "original": {
+   "p": 6,
+   "q": 1,
+   "cs": 2,
+   "kk": 2,
+   "d": 5
+  },
+  "constraints": [
+   "q < p",
+   "d < 2*p",
+   "v > 0"
+  ],
+  "stem": "If the sum of the first $n$ terms of a sequence is ${{p}}n^2-{{q|coef}}n$, which of the following is/are true?\nI. ${{N}}$ is a term of the sequence.\nII. The 1st term of the sequence is ${{v}}$.\nIII. The sequence is a geometric sequence.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "cs == 1 ? 0 : 1",
+  "order": "fixed",
+  "steps": [
+   "$T(1)=S(1)={{T1}}$; for $n\\ge 2$, $T(n)=S(n)-S(n-1)={{p}}(2n-1)-{{q|coef}}={{2*p}}n-{{p + q}}$ (also true for $n=1$).",
+   "I: ${{2*p}}n-{{p + q}}={{N}}\\Rightarrow n={{(N + p + q)/(2*p)|frac}}$, {{cs == 1 ? \"a positive integer, so I is true.\" : \"not an integer, so I is false.\"}}",
+   "II: the 1st term is ${{T1}}$, so II is {{cs == 1 ? \"false\" : \"true\"}}.",
+   "III: the common difference is ${{2*p}}$; it is an arithmetic sequence, not geometric. III is false."
+  ]
+ }
+}

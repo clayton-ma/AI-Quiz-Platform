@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lo": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "par": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "n": {
+    "expr": "10 - lo"
+   },
+   "odd": {
+    "expr": "lo <= 1 ? 5 : 4"
+   },
+   "ev": {
+    "expr": "n - odd"
+   },
+   "w": {
+    "expr": "par == 1 ? odd : ev"
+   },
+   "A": {
+    "expr": "factorial(n)"
+   },
+   "B": {
+    "expr": "w*(w - 1)*factorial(n - 2)"
+   }
+  },
+  "original": {
+   "lo": 2,
+   "par": 1
+  },
+  "stem": "A {{[\"ten\", \"nine\", \"eight\", \"seven\"][lo + 1]}}-digit phone number is formed by a permutation of ${{lo}}$, ${{lo + 1}}$, …, $9$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "How many different {{[\"ten\", \"nine\", \"eight\", \"seven\"][lo + 1]}}-digit phone numbers can be formed?",
+    "answer": "${{A|sep}}$",
+    "steps": [
+     "${{n}}!={{A|sep}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the first digit and the last digit of a phone number are {{par == 1 ? \"odd\" : \"even\"}} numbers, how many different phone numbers can be formed?",
+    "answer": "${{B|sep}}$",
+    "steps": [
+     "There are ${{w}}$ {{par == 1 ? \"odd\" : \"even\"}} digits: ${{w}}\\times {{w - 1}}$ ways for the first and last digits, then ${{n - 2}}!$ ways for the rest.",
+     "${{w}}\\times {{w - 1}}\\times {{n - 2}}!={{B|sep}}$"
+    ]
+   }
+  ]
+ }
+}

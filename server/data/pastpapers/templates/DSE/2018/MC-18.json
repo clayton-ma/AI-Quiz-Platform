@@ -1,0 +1,143 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ang": {
+    "int": [
+     96,
+     140
+    ],
+    "step": 2
+   },
+   "t": {
+    "int": [
+     20,
+     70
+    ],
+    "step": 2
+   },
+   "X": {
+    "expr": "(ang + t)/2"
+   },
+   "D1": {
+    "expr": "180 - ang"
+   },
+   "D2": {
+    "expr": "X + 4"
+   },
+   "D3": {
+    "expr": "2*t"
+   },
+   "ac": {
+    "expr": "2*5*cosd(ang/2)"
+   },
+   "e": {
+    "expr": "ac*sind(t/2)/sind(ang/2 + t/2)"
+   }
+  },
+  "original": {
+   "ang": 110,
+   "t": 42
+  },
+  "constraints": [
+   "t < ang - 30",
+   "D1 != X",
+   "D3 != X",
+   "D3 != D1",
+   "D3 != D2",
+   "D1 != D2"
+  ],
+  "stem": "In the figure, $ABCD$ is a rhombus. $E$ and $F$ are points lying on $AB$ and $AD$ respectively such that $AE=AF$ and $\\angle ECF={{t}}^\\circ$. If $\\angle BAD={{ang}}^\\circ$, then $\\angle BEC=$",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     5,
+     0
+    ],
+    "D": [
+     "5 + 5*cosd(180 - ang)",
+     "5*sind(180 - ang)"
+    ],
+    "C": [
+     "5*cosd(180 - ang)",
+     "5*sind(180 - ang)"
+    ],
+    "E": [
+     "5 - e",
+     0
+    ],
+    "F": [
+     "5 + e*cosd(180 - ang)",
+     "e*sind(180 - ang)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "C",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}^\\circ$",
+    "value": "D1"
+   },
+   {
+    "text": "${{X}}^\\circ$",
+    "value": "X"
+   },
+   {
+    "text": "${{D2}}^\\circ$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}^\\circ$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$AE=AF$ and $AC$ bisects $\\angle BAD$, so $\\triangle ACE\\cong\\triangle ACF$ and $\\angle ACE=\\dfrac{ {{t}}^\\circ}{2}={{t/2}}^\\circ$.",
+   "$\\angle BCD=\\angle BAD={{ang}}^\\circ$, so $\\angle BCA={{ang/2}}^\\circ$ and $\\angle BCE={{ang/2 - t/2}}^\\circ$.",
+   "$\\angle ABC=180^\\circ-{{ang}}^\\circ={{D1}}^\\circ$",
+   "$\\angle BEC=180^\\circ-{{D1}}^\\circ-{{ang/2 - t/2}}^\\circ={{X}}^\\circ$"
+  ]
+ }
+}

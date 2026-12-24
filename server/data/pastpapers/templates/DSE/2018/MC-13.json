@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "gap": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "X1": {
+    "expr": "(p + m*s)/(m + q)"
+   },
+   "X2": {
+    "expr": "X1 - gap"
+   },
+   "c": {
+    "expr": "a*X2 + b"
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 2,
+   "m": 3,
+   "s": 3,
+   "a": 4,
+   "b": 9,
+   "gap": 4
+  },
+  "constraints": [
+   "abs(X1 - round(X1)) < 1e-9",
+   "X2 != 0",
+   "X1 != 0",
+   "gcd(p, q) == 1"
+  ],
+  "stem": "The solution of $\\dfrac{ {{p}}-{{q|coef}}x}{ {{m}} }\\ge x-{{s}}$ or ${{a}}x+{{b}}<{{c}}$ is",
+  "choices": [
+   "$x<{{X2}}$",
+   "$x>{{X2}}$",
+   "$x\\le {{X1}}$",
+   "$x\\ge {{X1}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{p}}-{{q|coef}}x\\ge {{m}}x-{{m*s}}\\Rightarrow {{p + m*s}}\\ge {{m + q}}x\\Rightarrow x\\le {{X1}}$",
+   "${{a}}x<{{c - b}}\\Rightarrow x<{{X2}}$",
+   "Combining with \"or\": $x\\le {{X1}}$"
+  ]
+ }
+}

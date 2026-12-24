@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "X0": {
+    "expr": "(a - 2*d)/(1 + 2*c)"
+   },
+   "g": {
+    "expr": "floor(X0)"
+   }
+  },
+  "original": {
+   "a": 3,
+   "c": 2,
+   "d": 7,
+   "e": 8
+  },
+  "constraints": [
+   "not abs(X0 - round(X0)) < 1e-9",
+   "-e < g"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range of values of $x$ which satisfy both $\\dfrac{ {{a}}-x}{2}>{{c|coef}}x+{{d}}$ and $x+{{e}}\\ge 0$.",
+    "answer": "$-{{e}}\\le x<{{X0|frac}}$",
+    "steps": [
+     "${{a}}-x>{{2*c}}x+{{2*d}}\\Rightarrow {{a - 2*d}}>{{1 + 2*c}}x\\Rightarrow x<{{X0|frac}}$",
+     "$x+{{e}}\\ge 0\\Rightarrow x\\ge -{{e}}$",
+     "So $-{{e}}\\le x<{{X0|frac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the greatest integer satisfying both inequalities in (a).",
+    "answer": "${{g}}$",
+    "steps": [
+     "${{X0|frac}}\\approx {{X0|dp(2)}}$, so the greatest integer is ${{g}}$."
+    ]
+   }
+  ]
+ }
+}

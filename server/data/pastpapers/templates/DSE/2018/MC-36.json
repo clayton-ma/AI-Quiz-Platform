@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "V": {
+    "expr": "(-c - h*b)/a + h^2"
+   },
+   "D1": {
+    "expr": "(-c + h*b)/a + h^2"
+   },
+   "D2": {
+    "expr": "(c - h*b)/a + h^2"
+   },
+   "D3": {
+    "expr": "(c + h*b)/a + h^2"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 5,
+   "c": 14,
+   "h": 2
+  },
+  "constraints": [
+   "abs(V - round(V)) < 1e-9",
+   "abs(D1 - round(D1)) < 1e-9",
+   "abs(D2 - round(D2)) < 1e-9",
+   "V != D1",
+   "V != D2",
+   "D1 != D2",
+   "D2 != D3",
+   "D1 != D3"
+  ],
+  "stem": "If $m\\ne n$ and ${{a|coef}}m^2+{{b|coef}}m={{a|coef}}n^2+{{b|coef}}n={{c}}$, then $(m+{{h}})(n+{{h}})=$",
+  "choices": [
+   {
+    "text": "${{V}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$m$ and $n$ are the roots of ${{a|coef}}x^2+{{b|coef}}x-{{c}}=0$, so $m+n=-\\dfrac{ {{b}} }{ {{a}} }$ and $mn=-\\dfrac{ {{c}} }{ {{a}} }$.",
+   "$(m+{{h}})(n+{{h}})=mn+{{h}}(m+n)+{{h^2}}={{-c/a|frac}}{{-h*b/a|frac}}+{{h^2}}={{V}}$"
+  ]
+ }
+}

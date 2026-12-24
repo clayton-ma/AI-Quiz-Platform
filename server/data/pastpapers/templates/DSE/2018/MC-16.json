@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "KK": {
+    "expr": "p*(p + q)*j"
+   },
+   "BFE": {
+    "expr": "p^2*j"
+   },
+   "AFD": {
+    "expr": "(p + q)^2*j"
+   },
+   "ABC": {
+    "expr": "(p + q)*(2*p + q)*j"
+   },
+   "X": {
+    "expr": "ABC - BFE"
+   },
+   "D2": {
+    "expr": "AFD + BFE"
+   },
+   "D4": {
+    "expr": "2*ABC - KK - BFE"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 3,
+   "j": 3
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "X != D2",
+   "D2 != ABC",
+   "KK <= 400"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$ is a point lying on $BC$ such that $BE:EC={{p}}:{{q}}$. $AE$ and $BD$ intersect at the point $F$. If the area of $\\triangle ABF$ is ${{KK}}\\text{ cm}^2$, then the area of the quadrilateral $CDFE$ is",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "A": [
+     2.5,
+     4.5
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     8,
+     0
+    ],
+    "D": [
+     10.5,
+     4.5
+    ],
+    "E": [
+     "8*p/(p + q)",
+     0
+    ],
+    "F": [
+     "10.5*p/(2*p + q)",
+     "4.5*p/(2*p + q)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{X}}\\text{ cm}^2$",
+    "value": "X"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}^2$",
+    "value": "D2"
+   },
+   {
+    "text": "${{ABC}}\\text{ cm}^2$",
+    "value": "ABC"
+   },
+   {
+    "text": "${{D4}}\\text{ cm}^2$",
+    "value": "D4"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\triangle BFE\\sim\\triangle DFA$ with $BE:DA={{p}}:{{p + q}}$, so $EF:FA={{p}}:{{p + q}}$.",
+   "Area of $\\triangle BFE={{KK}}\\times\\dfrac{ {{p}} }{ {{p + q}} }={{BFE}}\\text{ cm}^2$; area of $\\triangle ABE={{KK + BFE}}\\text{ cm}^2$.",
+   "Area of $\\triangle ABC={{KK + BFE}}\\times\\dfrac{ {{p + q}} }{ {{p}} }={{ABC}}\\text{ cm}^2$ $=$ area of $\\triangle BCD$.",
+   "Area of $CDFE={{ABC}}-{{BFE}}={{X}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractor 267 differs from the paper (307)."
+}

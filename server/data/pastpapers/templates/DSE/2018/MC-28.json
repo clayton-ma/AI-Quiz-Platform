@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n3": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n4": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "N": {
+    "expr": "n1 + n2 + n3 + n4"
+   },
+   "fav": {
+    "expr": "n1*n4 + n2*n3"
+   },
+   "tot": {
+    "expr": "combinations(N, 2)"
+   },
+   "P": {
+    "expr": "fav/tot"
+   },
+   "P2": {
+    "expr": "fav/(2*tot)"
+   },
+   "P3": {
+    "expr": "fav/N^2"
+   },
+   "P4": {
+    "expr": "2*fav/N^2"
+   }
+  },
+  "original": {
+   "n1": 3,
+   "n2": 2,
+   "n3": 1,
+   "n4": 1
+  },
+  "constraints": [
+   "P != P4",
+   "P3 != P2",
+   "N <= 10"
+  ],
+  "stem": "Two numbers are randomly drawn at the same time from {{[\"\", \"two\", \"three\", \"four\", \"five\", \"six\", \"seven\", \"eight\", \"nine\", \"ten\"][N]}} cards numbered {{n1 == 1 ? \"$1$\" : (n1 == 2 ? \"$1$, $1$\" : (n1 == 3 ? \"$1$, $1$, $1$\" : \"$1$, $1$, $1$, $1$\"))}}, {{n2 == 1 ? \"$2$\" : (n2 == 2 ? \"$2$, $2$\" : (n2 == 3 ? \"$2$, $2$, $2$\" : \"$2$, $2$, $2$, $2$\"))}}, {{n3 == 1 ? \"$3$\" : (n3 == 2 ? \"$3$, $3$\" : (n3 == 3 ? \"$3$, $3$, $3$\" : \"$3$, $3$, $3$, $3$\"))}} and {{n4 == 1 ? \"$4$\" : (n4 == 2 ? \"$4$, $4$\" : (n4 == 3 ? \"$4$, $4$, $4$\" : \"$4$, $4$, $4$, $4$\"))}} respectively. Find the probability that the sum of the numbers drawn is $5$.",
+  "choices": [
+   {
+    "text": "${{P|frac}}$",
+    "value": "P"
+   },
+   {
+    "text": "${{P2|frac}}$",
+    "value": "P2"
+   },
+   {
+    "text": "${{P3|frac}}$",
+    "value": "P3"
+   },
+   {
+    "text": "${{P4|frac}}$",
+    "value": "P4"
+   }
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "A sum of $5$ needs $\\{1, 4\\}$ or $\\{2, 3\\}$: ${{n1}}\\times {{n4}}+{{n2}}\\times {{n3}}={{fav}}$ ways.",
+   "Number of ways to draw two cards $=C^{ {{N}} }_2={{tot}}$",
+   "Probability $=\\dfrac{ {{fav}} }{ {{tot}} }={{P|frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "cv": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "T": {
+    "expr": "30 - g"
+   },
+   "Ilo": {
+    "expr": "cv == 3 ? g + 1 : g"
+   },
+   "IIhi": {
+    "expr": "cv == 2 ? 8 - g : 9 - g"
+   },
+   "lo3": {
+    "expr": "max(1, g - 4)"
+   },
+   "hi3": {
+    "expr": "cv == 1 ? g + 1 : 9"
+   }
+  },
+  "original": {
+   "g": 5,
+   "cv": 1
+  },
+  "stem": "The stem-and-leaf diagram below shows the distribution of the numbers of books read by $20$ students in a year.\n\nIf the inter-quartile range of the above distribution is at most ${{T}}$, which of the following must be true?\nI. ${{Ilo}}\\le a\\le 9$\nII. $0\\le b\\le {{IIhi}}$\nIII. ${{lo3}}\\le a-b\\le {{hi3}}$",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "2",
+     "$1\\quad 2\\quad 2\\quad 8$"
+    ],
+    [
+     "3",
+     "$a\\quad a$"
+    ],
+    [
+     "4",
+     "$0\\quad 2\\quad 4\\quad 5\\quad 5\\quad 7\\quad 8$"
+    ],
+    [
+     "5",
+     "$3$"
+    ],
+    [
+     "6",
+     "$b\\quad b\\quad 9\\quad 9$"
+    ],
+    [
+     "7",
+     "$0\\quad 8$"
+    ]
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "cv - 1",
+  "order": "fixed",
+  "steps": [
+   "Lower quartile = mean of the 5th and 6th data $=30+a$; upper quartile = mean of the 15th and 16th data $=60+b$.",
+   "$(60+b)-(30+a)\\le {{T}}\\Rightarrow a-b\\ge {{g}}$. Since $0\\le b$ and $a\\le 9$: ${{g}}\\le a\\le 9$, $0\\le b\\le {{9 - g}}$ and ${{g}}\\le a-b\\le 9$.",
+   "I: {{cv == 3 ? \"false, since $a$ can be $\" : \"true.\"}}{{cv == 3 ? g : \"\"}}{{cv == 3 ? \"$ (with $b=0$).\" : \"\"}}",
+   "II: {{cv == 2 ? \"false, since $b$ can be $\" : \"true.\"}}{{cv == 2 ? 9 - g : \"\"}}{{cv == 2 ? \"$ (with $a=9$).\" : \"\"}}",
+   "III: {{cv == 1 ? \"false, since $a-b$ can be $9$ ($a=9$, $b=0$).\" : \"true.\"}}"
+  ]
+ }
+}

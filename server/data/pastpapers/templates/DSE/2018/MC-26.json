@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "Y": {
+    "expr": "a*b*m"
+   },
+   "c": {
+    "expr": "b*Y"
+   },
+   "X1": {
+    "expr": "c/a"
+   },
+   "X2": {
+    "expr": "a*Y/b"
+   },
+   "Ar": {
+    "expr": "(X1 + X2)*Y/2"
+   },
+   "D1": {
+    "expr": "X2*Y/2"
+   },
+   "D2": {
+    "expr": "X1*Y"
+   },
+   "D3": {
+    "expr": "X2*Y"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 3,
+   "m": 1
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1",
+   "abs(D1 - round(D1)) < 1e-9",
+   "abs(Ar - round(Ar)) < 1e-9",
+   "D1 != D2",
+   "Ar != D3",
+   "D2 != Ar",
+   "D1 != Ar",
+   "Y <= 40"
+  ],
+  "stem": "The equation of the straight line $L_1$ is ${{a|coef}}x+{{b|coef}}y-{{c}}=0$. The straight line $L_2$ is perpendicular to $L_1$ and intersects $L_1$ at a point lying on the $y$-axis. Find the area of the region bounded by $L_1$, $L_2$ and the $x$-axis.",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{Ar}}$",
+    "value": "Ar"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$L_1$ meets the $y$-axis at $(0, {{Y}})$ and the $x$-axis at $({{X1}}, 0)$.",
+   "Slope of $L_2=\\dfrac{ {{b}} }{ {{a}} }$, so $L_2$: $y=\\dfrac{ {{b}} }{ {{a}} }x+{{Y}}$, which meets the $x$-axis at $({{-X2}}, 0)$.",
+   "Area $=\\dfrac12({{X1}}+{{X2}})({{Y}})={{Ar}}$"
+  ]
+ }
+}

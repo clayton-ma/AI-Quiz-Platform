@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "al": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "be": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c0": {
+    "int": [
+     100,
+     400
+    ]
+   },
+   "v1": {
+    "expr": "u*(3*al - 2*be)"
+   },
+   "v2": {
+    "expr": "u*(2*al - 3*be)"
+   },
+   "v3": {
+    "expr": "u*(-2*al + 3*be)"
+   },
+   "v4": {
+    "expr": "u*(3*al + 2*be)"
+   },
+   "mn": {
+    "expr": "min(v1, v2, v3, v4) + c0"
+   },
+   "mx": {
+    "expr": "max(v1, v2, v3, v4) + c0"
+   },
+   "D1": {
+    "expr": "2*c0 - mx"
+   },
+   "D2": {
+    "expr": "mn - 28"
+   }
+  },
+  "original": {
+   "u": 7,
+   "al": 5,
+   "be": 6,
+   "c0": 234
+  },
+  "constraints": [
+   "al != be",
+   "v2 < v1",
+   "D1 != D2",
+   "D1 != mn",
+   "D2 != D1",
+   "mn > 0",
+   "D1 > 0"
+  ],
+  "stem": "Consider the following system of inequalities:\n$\\begin{cases}x-{{3*u}}\\le 0\\\\x-y-{{5*u}}\\le 0\\\\x+5y-{{13*u}}\\le 0\\\\3x+2y\\ge 0\\end{cases}$\nLet $D$ be the region which represents the solution of the above system of inequalities. If $(x, y)$ is a point lying in $D$, then the least value of ${{al|coef}}x+{{be|coef}}y+{{c0}}$ is",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{mn}}$",
+    "value": "mn"
+   },
+   {
+    "text": "${{mx}}$",
+    "value": "mx"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The vertices of $D$ are $({{3*u}}, {{-2*u}})$, $({{2*u}}, {{-3*u}})$, $({{-2*u}}, {{3*u}})$ and $({{3*u}}, {{2*u}})$.",
+   "The values of ${{al|coef}}x+{{be|coef}}y+{{c0}}$ there are ${{v1 + c0}}$, ${{v2 + c0}}$, ${{v3 + c0}}$ and ${{v4 + c0}}$.",
+   "The least value is ${{mn}}$."
+  ]
+ },
+ "notes": "Distractor B (least value − 28) is a fixed offset matching the paper's 150."
+}

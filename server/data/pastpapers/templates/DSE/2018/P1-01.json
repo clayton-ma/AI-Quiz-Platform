@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "expr": "t*p - q*s"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 3,
+   "s": 1,
+   "t": 2
+  },
+  "constraints": [
+   "q != t",
+   "c != 0",
+   "gcd(q, gcd(t, abs(c))) == 1"
+  ],
+  "stem": "Make $b$ the subject of the formula $\\dfrac{a+{{p}}}{ {{q}} }=\\dfrac{b+{{s}}}{ {{t}} }$.",
+  "answer": "$b=\\dfrac{ {{t}}a{{c|signed}} }{ {{q}} }$",
+  "steps": [
+   "${{t}}(a+{{p}})={{q}}(b+{{s}})$",
+   "${{t}}a+{{t*p}}={{q}}b+{{q*s}}$",
+   "$b=\\dfrac{ {{t}}a{{c|signed}} }{ {{q}} }$"
+  ]
+ }
+}

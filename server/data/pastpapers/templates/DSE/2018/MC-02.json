@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "m": 1,
+   "n": 1
+  },
+  "stem": "If $\\dfrac{\\alpha}{ {{m}}-x}=\\dfrac{\\beta}{ {{n|coef}}x}$, then $x=$",
+  "choices": [
+   "$\\dfrac{ {{m|coef}}\\alpha}{ {{n|coef}}\\alpha-\\beta}$",
+   "$\\dfrac{ {{m|coef}}\\alpha}{ {{n|coef}}\\alpha+\\beta}$",
+   "$\\dfrac{ {{m|coef}}\\beta}{ {{n|coef}}\\alpha-\\beta}$",
+   "$\\dfrac{ {{m|coef}}\\beta}{ {{n|coef}}\\alpha+\\beta}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "${{n|coef}}\\alpha x=\\beta({{m}}-x)\\Rightarrow {{n|coef}}\\alpha x+\\beta x={{m|coef}}\\beta$",
+   "$x=\\dfrac{ {{m|coef}}\\beta}{ {{n|coef}}\\alpha+\\beta}$"
+  ]
+ }
+}

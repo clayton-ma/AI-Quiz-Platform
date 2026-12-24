@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "e": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "r2": {
+    "expr": "h^2 + j^2 - e/k"
+   },
+   "circ": {
+    "expr": "2*pi*sqrt(r2)"
+   },
+   "T": {
+    "expr": "ceil(circ) + 1"
+   }
+  },
+  "original": {
+   "k": 5,
+   "h": 3,
+   "j": 1,
+   "e": 6
+  },
+  "constraints": [
+   "r2 > 0.5",
+   "gcd(gcd(k, e), 2*k*j) == 1",
+   "T - circ > 0.3"
+  ],
+  "stem": "The equation of the circle $C$ is ${{k}}x^2+{{k}}y^2-{{2*k*h}}x+{{2*k*j}}y+{{e}}=0$. Which of the following is true?",
+  "choices": [
+   "The origin lies inside $C$.",
+   "$C$ lies in the second quadrant.",
+   "The circumference of $C$ is less than ${{T}}$.",
+   "The coordinates of the centre of $C$ are $({{k*h}}, {{-k*j}})$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x^2+y^2-{{2*h}}x+{{2*j}}y+{{e/k|frac}}=0$: centre $({{h}}, {{-j}})$, radius $=\\sqrt{ {{h^2}}+{{j^2}}-{{e/k|frac}} }\\approx {{sqrt(r2)|dp(3)}}$",
+   "Circumference $\\approx 2\\pi({{sqrt(r2)|dp(3)}})\\approx {{circ|dp(2)}}<{{T}}$",
+   "Putting $(0, 0)$ into the left side gives ${{e}}>0$, so the origin lies outside $C$; the centre is in the fourth quadrant."
+  ]
+ }
+}

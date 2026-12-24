@@ -1,0 +1,211 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "W": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "Ht": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "oMax": {
+    "expr": "(W + 0.5)*(Ht + 0.5)"
+   },
+   "oMin": {
+    "expr": "(W - 0.5)*(Ht - 0.5)"
+   },
+   "nMax": {
+    "expr": "(w + 0.5)*(d + 0.5)"
+   },
+   "nMin": {
+    "expr": "(w - 0.5)*(d - 0.5)"
+   },
+   "Lo": {
+    "expr": "oMin - nMax"
+   },
+   "L2": {
+    "expr": "oMin - nMin"
+   },
+   "U1": {
+    "expr": "oMax - nMax"
+   },
+   "Up": {
+    "expr": "oMax - nMin"
+   },
+   "xl": {
+    "expr": "(W - w)/2"
+   }
+  },
+  "original": {
+   "W": 6,
+   "Ht": 4,
+   "w": 2,
+   "d": 2
+  },
+  "constraints": [
+   "w <= W - 3",
+   "d <= Ht - 2",
+   "L2 < U1"
+  ],
+  "stem": "In the figure, $ABCDEFGH$ is an octagon, where all the measurements are correct to the nearest $\\text{cm}$. Let $x\\text{ cm}^2$ be the actual area of the octagon. Find the range of values of $x$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     "Ht"
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     "W",
+     0
+    ],
+    "D": [
+     "W",
+     "Ht"
+    ],
+    "E": [
+     "xl + w",
+     "Ht"
+    ],
+    "F": [
+     "xl + w",
+     "Ht - d"
+    ],
+    "G": [
+     "xl",
+     "Ht - d"
+    ],
+    "H": [
+     "xl",
+     "Ht"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B",
+     "label": "{{Ht}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "label": "{{W}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D",
+     "label": "{{Ht}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "G",
+     "label": "{{d}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "F",
+     "label": "{{w}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E",
+     "label": "{{d}} cm"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "H",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{Lo}}<x<{{U1}}$",
+   "${{Lo}}<x<{{Up}}$",
+   "${{L2}}<x<{{U1}}$",
+   "${{L2}}<x<{{Up}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The octagon is a ${{W}}\\text{ cm}\\times {{Ht}}\\text{ cm}$ rectangle with a ${{w}}\\text{ cm}\\times {{d}}\\text{ cm}$ rectangle removed.",
+   "Greatest possible area $<({{W}}+0.5)({{Ht}}+0.5)-({{w}}-0.5)({{d}}-0.5)={{oMax}}-{{nMin}}={{Up}}$",
+   "Least possible area $>({{W}}-0.5)({{Ht}}-0.5)-({{w}}+0.5)({{d}}+0.5)={{oMin}}-{{nMax}}={{Lo}}$",
+   "So ${{Lo}}<x<{{Up}}$."
+  ]
+ }
+}

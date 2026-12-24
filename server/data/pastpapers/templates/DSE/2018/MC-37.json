@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "e0": {
+    "int": [
+     9,
+     20
+    ]
+   },
+   "sg": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "re": {
+    "expr": "round(s*cosd(90*e0) + (s + 1)*cosd(90*(e0 + 1)) + (s + 2)*cosd(90*(e0 + 2)) + (s + 3)*cosd(90*(e0 + 3)) + (s + 4)*cosd(90*(e0 + 4)))"
+   },
+   "im": {
+    "expr": "round(s*sind(90*e0) + (s + 1)*sind(90*(e0 + 1)) + (s + 2)*sind(90*(e0 + 2)) + (s + 3)*sind(90*(e0 + 3)) + (s + 4)*sind(90*(e0 + 4)))"
+   },
+   "R": {
+    "expr": "(re - sg*im)/2"
+   },
+   "I": {
+    "expr": "(im + sg*re)/2"
+   }
+  },
+  "original": {
+   "s": 2,
+   "e0": 12,
+   "sg": 1
+  },
+  "constraints": [
+   "abs(R - round(R)) < 1e-9",
+   "R != 0",
+   "I != 0",
+   "abs(R) != abs(I)"
+  ],
+  "stem": "The real part of $\\dfrac{ {{s}}i^{ {{e0}} }+{{s + 1}}i^{ {{e0 + 1}} }+{{s + 2}}i^{ {{e0 + 2}} }+{{s + 3}}i^{ {{e0 + 3}} }+{{s + 4}}i^{ {{e0 + 4}} } }{1{{sg == 1 ? \"-\" : \"+\"}}i}$ is",
+  "choices": [
+   {
+    "text": "${{-abs(R)}}$",
+    "value": "-abs(R)"
+   },
+   {
+    "text": "${{-abs(I)}}$",
+    "value": "-abs(I)"
+   },
+   {
+    "text": "${{abs(I)}}$",
+    "value": "abs(I)"
+   },
+   {
+    "text": "${{abs(R)}}$",
+    "value": "abs(R)"
+   }
+  ],
+  "correct": "R > 0 ? 3 : 0",
+  "order": "sort",
+  "steps": [
+   "Using $i^4=1$: the numerator $={{re}}{{im|signed}}i$.",
+   "$\\dfrac{ {{re}}{{im|signed}}i}{1{{sg == 1 ? \"-\" : \"+\"}}i}=\\dfrac{({{re}}{{im|signed}}i)(1{{sg == 1 ? \"+\" : \"-\"}}i)}{2}={{R}}{{I|signed}}i$",
+   "The real part is ${{R}}$."
+  ]
+ }
+}

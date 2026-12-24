@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e1": {
+    "choice": [
+     6,
+     8,
+     10
+    ]
+   },
+   "e2": {
+    "choice": [
+     3,
+     5,
+     7,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "e1": 8,
+   "e2": 7,
+   "c": 1
+  },
+  "constraints": [
+   "e2 < e1"
+  ],
+  "stem": "Let $g(x)={{c|coef}}x^{ {{e1}} }+ax^{ {{e2}} }+b$, where $a$ and $b$ are constants. If $g(x)$ is divisible by $x-1$, find the remainder when $g(x)$ is divided by $x+1$.",
+  "choices": [
+   "$0$",
+   "$2a$",
+   "$-2a$",
+   "$-2a+{{2*c}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$g(1)=0\\Rightarrow {{c}}+a+b=0\\Rightarrow b=-a-{{c}}$",
+   "Remainder $=g(-1)={{c}}-a+b={{c}}-a-a-{{c}}=-2a$"
+  ]
+ }
+}

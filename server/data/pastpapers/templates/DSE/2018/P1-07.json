@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "int": [
+     10,
+     100
+    ]
+   },
+   "u": {
+    "int": [
+     10,
+     60
+    ],
+    "step": 5
+   },
+   "d": {
+    "int": [
+     20,
+     50
+    ],
+    "step": 5
+   },
+   "cost": {
+    "expr": "C*10"
+   },
+   "MP": {
+    "expr": "cost*(1 + u/100)"
+   },
+   "SP": {
+    "expr": "MP*(1 - d/100)"
+   },
+   "Ls": {
+    "expr": "cost - SP"
+   }
+  },
+  "original": {
+   "C": 40,
+   "u": 30,
+   "d": 40
+  },
+  "constraints": [
+   "Ls > 0",
+   "abs(MP - round(MP)) < 1e-9",
+   "abs(Ls - round(Ls)) < 1e-9"
+  ],
+  "stem": "The marked price of a vase is ${{u}}\\%$ above its cost. A loss of $\\${{Ls}}$ is made by selling the vase at a discount of ${{d}}\\%$ on its marked price. Find the marked price of the vase.",
+  "answer": "$\\${{MP}}$",
+  "steps": [
+   "Let $\\$x$ be the cost. Marked price $={{1 + u/100}}x$; selling price $={{1 + u/100}}x(1-{{d}}\\%)={{(1 + u/100)*(1 - d/100)}}x$.",
+   "$x-{{(1 + u/100)*(1 - d/100)}}x={{Ls}}\\Rightarrow x={{cost}}$",
+   "Marked price $={{1 + u/100}}({{cost}})=\\${{MP}}$"
+  ]
+ }
+}

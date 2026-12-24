@@ -1,0 +1,153 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     16,
+     34
+    ]
+   },
+   "e": {
+    "int": [
+     50,
+     90
+    ]
+   },
+   "z": {
+    "expr": "180 - t - e"
+   },
+   "y": {
+    "expr": "180 - 3*t + e"
+   },
+   "X": {
+    "expr": "(180 + t - e)/2"
+   },
+   "pA": {
+    "expr": "270"
+   },
+   "pB": {
+    "expr": "270 + 2*t"
+   },
+   "pC": {
+    "expr": "pB + y"
+   },
+   "pD": {
+    "expr": "pC + 2*t"
+   },
+   "tt": {
+    "expr": "(-1 - sind(pC))/(sind(pD) - sind(pC))"
+   }
+  },
+  "original": {
+   "t": 24,
+   "e": 72
+  },
+  "constraints": [
+   "abs(X - round(X)) < 1e-9",
+   "z >= 30",
+   "y >= 60"
+  ],
+  "stem": "In the figure, $TA$ is the tangent to the circle $ABCD$ at the point $A$. $CD$ produced and $TA$ produced meet at the point $E$. It is given that $AB=CD$, $\\angle BAT={{t}}^\\circ$ and $\\angle AED={{e}}^\\circ$. Find $\\angle ABC$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     -1
+    ],
+    "B": [
+     "cosd(pB)",
+     "sind(pB)"
+    ],
+    "C": [
+     "cosd(pC)",
+     "sind(pC)"
+    ],
+    "D": [
+     "cosd(pD)",
+     "sind(pD)"
+    ],
+    "E": [
+     "cosd(pC) + tt*(cosd(pD) - cosd(pC))",
+     -1
+    ],
+    "T": [
+     1.4,
+     -1
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{X - 6}}^\\circ$",
+    "value": "X - 6"
+   },
+   {
+    "text": "${{X}}^\\circ$",
+    "value": "X"
+   },
+   {
+    "text": "${{X + 6}}^\\circ$",
+    "value": "X + 6"
+   },
+   {
+    "text": "${{X + 12}}^\\circ$",
+    "value": "X + 12"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\angle ACB=\\angle BAT={{t}}^\\circ$ ($\\angle$ in alt. segment). Since $AB=CD$, $\\angle CAD=\\angle ACB={{t}}^\\circ$ (equal chords, equal $\\angle$s).",
+   "$\\angle EAD=\\angle ACD$ ($\\angle$ in alt. segment). In $\\triangle ACE$: $\\angle ACE+\\angle CAE+\\angle AEC=180^\\circ$, i.e. $\\angle ACD+({{t}}^\\circ+\\angle EAD)+{{e}}^\\circ=180^\\circ$, so $\\angle ACD={{z/2}}^\\circ$.",
+   "$\\angle ABC=180^\\circ-\\angle ADC$ and $\\angle ADC=180^\\circ-\\angle ACD-\\angle CAD$, so $\\angle ABC=\\angle ACD+\\angle CAD={{z/2}}^\\circ+{{t}}^\\circ={{X}}^\\circ$"
+  ]
+ }
+}

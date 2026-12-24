@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c1": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c2": {
+    "int": [
+     -15,
+     -1
+    ]
+   },
+   "cs": {
+    "expr": "k*c1 + c2"
+   },
+   "g": {
+    "expr": "gcd(gcd(2*k*a, 2*k*b), cs)"
+   },
+   "X": {
+    "expr": "2*k*a/g"
+   },
+   "Y": {
+    "expr": "2*k*b/g"
+   },
+   "Z": {
+    "expr": "cs/g"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 1,
+   "k": 4,
+   "c1": 7,
+   "c2": -11
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1",
+   "cs > 0",
+   "mod(c2, k) != 0"
+  ],
+  "stem": "The equations of the straight lines $L_1$ and $L_2$ are ${{a|coef}}x-{{b|coef}}y+{{c1}}=0$ and ${{k*a}}x-{{k*b}}y{{c2|signed}}=0$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $L_1$ is equal to the perpendicular distance from $P$ to $L_2$. Find the equation of the locus of $P$.",
+  "choices": [
+   "${{Y}}x-{{X}}y-{{Z}}=0$",
+   "${{Y}}x-{{X}}y+{{Z}}=0$",
+   "${{X}}x-{{Y}}y-{{Z}}=0$",
+   "${{X}}x-{{Y}}y+{{Z}}=0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$L_2$: ${{a|coef}}x-{{b|coef}}y{{c2/k|frac}}=0$ is parallel to $L_1$, so the locus is the line midway between them.",
+   "Locus: ${{a|coef}}x-{{b|coef}}y+\\dfrac12\\left({{c1}}{{c2/k|frac}}\\right)=0$, i.e. ${{X}}x-{{Y}}y+{{Z}}=0$"
+  ]
+ }
+}

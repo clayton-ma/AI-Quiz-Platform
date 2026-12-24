@@ -1,0 +1,149 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     40,
+     80
+    ]
+   },
+   "be": {
+    "int": [
+     15,
+     35
+    ]
+   },
+   "al": {
+    "int": [
+     100,
+     130
+    ]
+   },
+   "Lc": {
+    "int": [
+     10,
+     90
+    ]
+   },
+   "de": {
+    "expr": "180 - al - be"
+   },
+   "AD": {
+    "expr": "c*sind(be)/sind(de)"
+   },
+   "AP": {
+    "expr": "c*sind(be)"
+   },
+   "BP": {
+    "expr": "c*cosd(be)"
+   },
+   "BD": {
+    "expr": "c*sind(al)/sind(de)"
+   },
+   "PQ": {
+    "expr": "abs(BD - 2*BP)"
+   },
+   "ABC": {
+    "expr": "acosd((c^2 + AD^2 - Lc^2)/(2*c*AD))"
+   },
+   "AR2": {
+    "expr": "Lc^2 - PQ^2"
+   },
+   "phi": {
+    "expr": "acosd((2*AP^2 - AR2)/(2*AP^2))"
+   }
+  },
+  "original": {
+   "c": 60,
+   "be": 20,
+   "al": 120,
+   "Lc": 40
+  },
+  "constraints": [
+   "Lc > PQ + 2",
+   "Lc^2 < PQ^2 + 4*AP^2 - 20",
+   "Lc < c + AD - 2",
+   "Lc > abs(c - AD) + 2",
+   "de > 15"
+  ],
+  "stem": "In Figure 3(a), $ABCD$ is a paper card in the shape of a parallelogram. It is given that $AB={{c}}\\text{ cm}$, $\\angle ABD={{be}}^\\circ$ and $\\angle BAD={{al}}^\\circ$.",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "c",
+     0
+    ],
+    "D": [
+     "AD*cosd(al)",
+     "AD*sind(al)"
+    ],
+    "C": [
+     "c + AD*cosd(al)",
+     "AD*sind(al)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      "c/2",
+      "-0.18*AD"
+     ],
+     "text": "Figure 3(a)"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the length of $AD$.",
+    "answer": "${{AD|sf(3)}}\\text{ cm}$ (approx.)",
+    "steps": [
+     "$\\angle ADB=180^\\circ-{{al}}^\\circ-{{be}}^\\circ={{de}}^\\circ$",
+     "$\\dfrac{AD}{\\sin {{be}}^\\circ}=\\dfrac{ {{c}} }{\\sin {{de}}^\\circ}$ (sine formula), so $AD\\approx {{AD|dp(4)}}\\text{ cm}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "The paper card in Figure 3(a) is folded along $BD$ such that the distance between $A$ and $C$ is ${{Lc}}\\text{ cm}$.\n(i) Find $\\angle ABC$.\n(ii) Find the angle between the plane $ABD$ and the plane $BCD$.",
+    "answer": "(i) ${{ABC|dp(1)}}^\\circ$ (approx.); (ii) ${{phi|dp(1)}}^\\circ$ (approx.)",
+    "steps": [
+     "(i) $BC=AD\\approx {{AD|dp(4)}}\\text{ cm}$. $\\cos\\angle ABC=\\dfrac{ {{c}}^2+BC^2-{{Lc}}^2}{2({{c}})(BC)}$, so $\\angle ABC\\approx {{ABC|dp(1)}}^\\circ$.",
+     "(ii) Let $P$, $Q$ be the feet of the perpendiculars from $A$, $C$ to $BD$. $AP=CQ={{c}}\\sin {{be}}^\\circ\\approx {{AP|dp(4)}}$, $BP=DQ={{c}}\\cos {{be}}^\\circ\\approx {{BP|dp(4)}}$.",
+     "$BD=\\dfrac{ {{c}}\\sin {{al}}^\\circ}{\\sin {{de}}^\\circ}\\approx {{BD|dp(4)}}$, so $PQ=|BD-2BP|\\approx {{PQ|dp(4)}}$.",
+     "Let $R$ be the point with $PR\\parallel QC$, $PR=QC$. Then $\\angle APR$ is the required angle, $CR=PQ$ and $AR^2=AC^2-PQ^2\\approx {{AR2|dp(2)}}$.",
+     "$\\cos\\angle APR=\\dfrac{AP^2+PR^2-AR^2}{2(AP)(PR)}$, so the angle $\\approx {{phi|dp(1)}}^\\circ$."
+    ]
+   }
+  ]
+ }
+}

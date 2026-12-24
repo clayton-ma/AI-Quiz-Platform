@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "int": [
+     50,
+     80
+    ]
+   },
+   "sd": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "e1": {
+    "int": [
+     11,
+     30
+    ]
+   },
+   "e2": {
+    "int": [
+     1,
+     29
+    ]
+   },
+   "x1": {
+    "expr": "M - e1*sd/10"
+   },
+   "x2": {
+    "expr": "M - e2*sd/10"
+   },
+   "z1": {
+    "expr": "-e1/10"
+   },
+   "z2": {
+    "expr": "-e2/10"
+   },
+   "D1": {
+    "expr": "round(z1*x2/x1, 1)"
+   },
+   "D2": {
+    "expr": "(x1 - x2)/sd"
+   },
+   "D3": {
+    "expr": "e2/10"
+   }
+  },
+  "original": {
+   "M": 68,
+   "sd": 10,
+   "e1": 22,
+   "e2": 16
+  },
+  "constraints": [
+   "abs(x1 - round(x1)) < 1e-9",
+   "abs(x2 - round(x2)) < 1e-9",
+   "e2 < e1",
+   "x1 > 0",
+   "D1 != z2",
+   "D1 != D2",
+   "D2 != z2",
+   "abs(10*D2 - round(10*D2)) < 1e-9"
+  ],
+  "stem": "In a test, the mean of the test scores is ${{M}}$ marks. Peter gets ${{x1}}$ marks in the test and his standard score is ${{z1|dp(1)}}$. If Susan gets ${{x2}}$ marks in the test, then her standard score is",
+  "choices": [
+   {
+    "text": "${{D1|dp(1)}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{z2|dp(1)}}$",
+    "value": "z2"
+   },
+   {
+    "text": "${{D2|dp(1)}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3|dp(1)}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac{ {{x1}}-{{M}} }{\\sigma}={{z1|dp(1)}}\\Rightarrow \\sigma={{sd}}$",
+   "Susan's standard score $=\\dfrac{ {{x2}}-{{M}} }{ {{sd}} }={{z2|dp(1)}}$"
+  ]
+ }
+}

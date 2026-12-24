@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "V": {
+    "expr": "(q + 3*p)/(p + 3*n*q/m)"
+   },
+   "VA": {
+    "expr": "(q + 3*p)/(p + 3*m*q/n)"
+   },
+   "VC": {
+    "expr": "(p + 3*q)/(q + 3*n*p/m)"
+   },
+   "VD": {
+    "expr": "(p + 3*q)/(q + 3*m*p/n)"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 4,
+   "m": 2,
+   "n": 5
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "gcd(m, n) == 1",
+   "p != q",
+   "m != n",
+   "V != VA",
+   "V != VC",
+   "V != VD",
+   "VA != VC",
+   "VA != VD",
+   "VC != VD"
+  ],
+  "stem": "Let $a$, $b$ and $c$ be non-zero numbers. If ${{p}}a={{q}}b$ and $a:c={{m}}:{{n}}$, then $\\dfrac{a+3b}{b+3c}=$",
+  "choices": [
+   {
+    "text": "${{VA|frac}}$",
+    "value": "VA"
+   },
+   {
+    "text": "${{V|frac}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{VC|frac}}$",
+    "value": "VC"
+   },
+   {
+    "text": "${{VD|frac}}$",
+    "value": "VD"
+   }
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$a:b={{q}}:{{p}}={{q*m}}:{{p*m}}$ and $a:c={{m}}:{{n}}={{q*m}}:{{q*n}}$",
+   "Let $a={{q*m}}t$, $b={{p*m}}t$, $c={{q*n}}t$.",
+   "$\\dfrac{a+3b}{b+3c}=\\dfrac{ {{q*m}}+{{3*p*m}} }{ {{p*m}}+{{3*q*n}} }={{V|frac}}$"
+  ]
+ }
+}

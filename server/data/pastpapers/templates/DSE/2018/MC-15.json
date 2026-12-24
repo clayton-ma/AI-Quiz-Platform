@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     14
+    ]
+   },
+   "h": {
+    "expr": "[8,6,5,9,12,7,8,12,15,10,9,6,12,20][ti]"
+   },
+   "b": {
+    "expr": "[15,8,12,12,16,24,15,5,8,24,40,8,35,21][ti]"
+   },
+   "c": {
+    "expr": "[17,10,13,15,20,25,17,13,17,26,41,10,37,29][ti]"
+   },
+   "L": {
+    "expr": "[12,15,10,14,9,10,20,16,10,8,6,25,4,6][ti]"
+   },
+   "V": {
+    "expr": "b*h*L/2"
+   },
+   "S": {
+    "expr": "b*h + (b + h + c)*L"
+   },
+   "VH": {
+    "expr": "c*h*L/2"
+   },
+   "VF": {
+    "expr": "b*h*L"
+   },
+   "k": {
+    "expr": "18/max(b, h + 0.5*L)"
+   },
+   "vx": {
+    "expr": "0.3*L*k"
+   },
+   "vy": {
+    "expr": "0.22*L*k"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "S != V",
+   "S != VH",
+   "S != VF"
+  ],
+  "stem": "In the figure, the volume of the solid right triangular prism is",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "b*k",
+     0
+    ],
+    "C": [
+     "b*k",
+     "h*k"
+    ],
+    "A2": [
+     "vx",
+     "vy"
+    ],
+    "B2": [
+     "b*k + vx",
+     "vy"
+    ],
+    "C2": [
+     "b*k + vx",
+     "h*k + vy"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "A2"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "C2"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "B2",
+     "label": "{{L}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "A2",
+     "to": "C2"
+    },
+    {
+     "type": "segment",
+     "from": "B2",
+     "to": "C2",
+     "label": "{{h}} cm"
+    },
+    {
+     "type": "segment",
+     "from": "A2",
+     "to": "B2",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "label": "{{c}} cm"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{S}}\\text{ cm}^3$",
+    "value": "S"
+   },
+   {
+    "text": "${{VH}}\\text{ cm}^3$",
+    "value": "VH"
+   },
+   {
+    "text": "${{VF}}\\text{ cm}^3$",
+    "value": "VF"
+   },
+   {
+    "text": "${{V}}\\text{ cm}^3$",
+    "value": "V"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "The other side of the right-angled triangle $=\\sqrt{ {{c}}^2-{{h}}^2}={{b}}\\text{ cm}$",
+   "Volume $=\\dfrac12({{b}})({{h}})\\times {{L}}={{V}}\\text{ cm}^3$"
+  ]
+ },
+ "notes": "Distractors differ from the paper (paper: 544, 600, 660, 720)."
+}

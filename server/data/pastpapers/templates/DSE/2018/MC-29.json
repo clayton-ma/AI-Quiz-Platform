@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     8,
+     12
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "M": {
+    "int": [
+     100,
+     150
+    ]
+   },
+   "A": {
+    "int": [
+     80,
+     140
+    ]
+   },
+   "X": {
+    "expr": "(N*M - m*A)/(N - m)"
+   },
+   "D1": {
+    "expr": "X - 20"
+   },
+   "D2": {
+    "expr": "2*M - A"
+   },
+   "D3": {
+    "expr": "X + 8"
+   }
+  },
+  "original": {
+   "N": 10,
+   "m": 6,
+   "M": 132,
+   "A": 108
+  },
+  "constraints": [
+   "m <= N - 2",
+   "A < M - 5",
+   "abs(X - round(X)) < 1e-9",
+   "D2 != X",
+   "D2 != D1",
+   "D2 != D3"
+  ],
+  "stem": "The mean of the numbers of pages of ${{N}}$ magazines is ${{M}}$. If the mean of the numbers of pages of ${{m}}$ of these ${{N}}$ magazines is ${{A}}$, then the mean of the numbers of pages of the remaining ${{N - m}}$ magazines is",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{X}}$",
+    "value": "X"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Total pages $={{N}}\\times {{M}}={{N*M}}$; pages of the ${{m}}$ magazines $={{m}}\\times {{A}}={{m*A}}$",
+   "Mean of the remaining ${{N - m}}$ $=\\dfrac{ {{N*M}}-{{m*A}} }{ {{N - m}} }={{X}}$"
+  ]
+ }
+}
