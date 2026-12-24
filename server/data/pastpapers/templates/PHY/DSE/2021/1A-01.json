@@ -1,0 +1,471 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "tX": {
+    "expr": "[3, 2, 3, 2, 1, 4][ti]"
+   },
+   "tY": {
+    "expr": "[4, 3, 5, 5, 3, 5][ti]"
+   },
+   "cA": {
+    "expr": "['3 : 2', '4 : 3', '6 : 5', '4 : 5', '2 : 3', '8 : 5'][ti]"
+   },
+   "cB": {
+    "expr": "['3 : 4', '2 : 3', '3 : 5', '2 : 5', '1 : 3', '4 : 5'][ti]"
+   },
+   "cC": {
+    "expr": "['4 : 3', '3 : 2', '5 : 3', '5 : 2', '3 : 1', '5 : 4'][ti]"
+   },
+   "cD": {
+    "expr": "['2 : 3', '3 : 4', '5 : 6', '5 : 4', '3 : 2', '5 : 8'][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Solid substance X and Y of equal mass are heated by heaters of power 2P and P respectively. The graph shows how the temperature θ of each substance varies with time t (X: solid line, melting at 40 °C; Y: dashed line, melting at 50 °C). What is the ratio of the specific latent heat of fusion of X to that of Y?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1.2,
+    10.2,
+    -10,
+    72
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      7,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      0
+     ],
+     "to": [
+      9,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      9.2,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      20
+     ],
+     "to": [
+      9.2,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      30
+     ],
+     "to": [
+      9.2,
+      30
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      40
+     ],
+     "to": [
+      9.2,
+      40
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      50
+     ],
+     "to": [
+      9.2,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      60
+     ],
+     "to": [
+      9.2,
+      60
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      70
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      9.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      70
+     ],
+     "text": "θ / °C"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.9,
+      -6
+     ],
+     "text": "t / min"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -5
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -5
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -5
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -5
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -5
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -5
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -5
+     ],
+     "text": "7"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -5
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      9,
+      -5
+     ],
+     "text": "9"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      30
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      40
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      50
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      60
+     ],
+     "text": "60"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       20
+      ],
+      [
+       1,
+       40
+      ],
+      [
+       "1 + tX",
+       40
+      ],
+      [
+       "1.5 + tX",
+       50
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.4 + tX",
+      36
+     ],
+     "text": "X"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       20
+      ],
+      [
+       3,
+       50
+      ],
+      [
+       "3 + tY",
+       50
+      ],
+      [
+       "3.3 + tY",
+       55
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "3.4 + tY",
+      47
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{cA}}",
+   "{{cB}}",
+   "{{cC}}",
+   "{{cD}}"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The flat parts are melting. X melts for {{tX}} min with power 2P; Y melts for {{tY}} min with power P.",
+   "$mL = Pt$, and the masses are equal, so $\\dfrac{L_X}{L_Y} = \\dfrac{2P \\times {{tX}}}{P \\times {{tY}}} = {{cA}}$"
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following observations made by Galileo is/are consistent with the heliocentric model but not with the geocentric model of the universe?\n(1) retrograde motion of Mars\n(2) moons revolving around Jupiter\n(3) changing phases of Venus",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Retrograde motion can also be explained by epicycles in the geocentric model.",
+   "(2) Moons orbiting Jupiter show that not everything revolves around the Earth.",
+   "(3) Venus shows a full set of phases (including gibbous and full), possible only if it orbits the Sun. (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

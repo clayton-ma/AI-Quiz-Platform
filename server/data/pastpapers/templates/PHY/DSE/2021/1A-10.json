@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following can be transferred by mechanical waves from one place to another along the direction of propagation?\n(1) mass\n(2) momentum\n(3) energy",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The particles of the medium only oscillate about their equilibrium positions: no mass is transferred.",
+   "A wave carries energy, and with it momentum, along its direction of travel. (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

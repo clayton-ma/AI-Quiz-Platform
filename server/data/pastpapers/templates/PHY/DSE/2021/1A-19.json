@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Typical wavelength of X-ray and microwaves are in the ratio $10^n$ : 1. The value of n could be",
+  "choices": [
+   "−10.",
+   "−4.",
+   "+4.",
+   "+10."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "X-rays: about 10⁻¹² m to 10⁻⁸ m; microwaves: about 10⁻³ m to 10⁻¹ m.",
+   "So the ratio is between about 10⁻¹¹ and 10⁻⁵: n could be −10."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

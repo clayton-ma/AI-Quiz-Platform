@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     2,
+     1,
+     3
+    ]
+   },
+   "h": {
+    "choice": [
+     8,
+     6,
+     10,
+     5
+    ]
+   },
+   "f": {
+    "expr": "1000/(2*h)"
+   }
+  },
+  "original": {
+   "a": 2,
+   "h": 8
+  },
+  "stem": "The displacement-time graph of a particle on a travelling wave is as shown: the displacement is zero at t = {{a}} ms (moving downwards), {{a + h}} ms and {{a + 2*h}} ms. Find the frequency of the wave.",
+  "figure": {
+   "width": 330,
+   "equal": false,
+   "view": [
+    -3,
+    "a + 2*h + 6",
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      0
+     ],
+     "to": [
+      "a + 2*h + 5",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      1.45
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + 2*h + 4",
+      -0.3
+     ],
+     "text": "time / ms"
+    },
+    {
+     "type": "function",
+     "y": "-sin(pi*(x - a)/h)",
+     "domain": [
+      -2.5,
+      "a + 2*h + 4"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + 0.4",
+      -0.25
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + h + 0.6",
+      -0.25
+     ],
+     "text": "{{a + h}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + 2*h + 0.6",
+      -0.25
+     ],
+     "text": "{{a + 2*h}}"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{1000/(a + 2*h)|sf(3)}} Hz",
+   "{{f|sf(3)}} Hz",
+   "{{2000/(a + 2*h)|sf(3)}} Hz",
+   "{{1000/h|sf(3)}} Hz"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "One period is the time between $t = {{a}}$ ms and $t = {{a + 2*h}}$ ms (same displacement, same direction): $T = {{2*h}}$ ms.",
+   "$f = \\dfrac{1}{T} = \\dfrac{1}{ {{2*h}} \\times 10^{-3}} = {{f|sf(3)}}$ Hz"
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

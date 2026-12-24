@@ -1,5 +1,5 @@
 {
- "_note": "Official HKDSE Physics MC answer keys, typed from the HKEAA marking schemes. 1A = Paper 1 Section A (Q1, Q2, ...); A-D = Paper 2 elective MC (x.1 ... x.8).",
+ "_note": "Official HKDSE Physics MC answer keys, typed from the HKEAA marking schemes. 1A = Paper 1 Section A (Q1, Q2, ...); A-D = Paper 2 elective MC (x.1 ... x.8). 2021 has no marking scheme in the source folder: its keys were worked out from the questions and are unofficial.",
  "2012": {
   "1A": "CAADADACBC ACDDBDBDAA ADCBBBBBDC BACCCD",
   "A": "DAACBCDB",
@@ -47,6 +47,13 @@
   "B": "CCBDAABD",
   "C": "BADCABDA",
   "D": "DCDABCBA"
+ },
+ "2021": {
+  "1A": "AACBD DCAAC BCBDB BDCAC DABAC CBACD BDD",
+  "A": "BBDCADAD",
+  "B": "CADBCADB",
+  "C": "CDBCACBA",
+  "D": "DBACACDB"
  },
  "2022": {
   "1A": "ABDCA BBBDD ADCAB CDBCA CDCDD BACBA CAC",

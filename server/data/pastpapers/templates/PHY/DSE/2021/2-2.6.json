@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When an electron of mass m and charge e is accelerated from rest by a voltage V, its de Broglie wavelength λ is given by $\\lambda = \\dfrac{h}{\\sqrt{2meV}}$, where h is the Planck constant. If λ is expressed in nanometre (nm) and V in kilovolt (kV), then λ is approximately equal to",
+  "choices": [
+   "$\\dfrac{0.04}{\\sqrt V}$.",
+   "$\\dfrac{0.12}{\\sqrt V}$.",
+   "$\\dfrac{0.4}{\\sqrt V}$.",
+   "$\\dfrac{1.2}{\\sqrt V}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "With V in kV: $\\lambda = \\dfrac{6.63 \\times 10^{-34}}{\\sqrt{2(9.11 \\times 10^{-31})(1.6 \\times 10^{-19})(1000V)}} = \\dfrac{3.9 \\times 10^{-11}}{\\sqrt V}$ m $\\approx \\dfrac{0.04}{\\sqrt V}$ nm"
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Submarines employ ultrasound instead of microwaves to detect obstacles in the sea. This is because",
+  "choices": [
+   "wavelength of ultrasound are shorter than those of microwaves.",
+   "ultrasound travels faster than microwaves in the sea.",
+   "microwaves are easily absorbed by sea water.",
+   "microwaves diffract too much in the sea."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Electromagnetic waves such as microwaves are strongly absorbed by (conducting) sea water, while sound travels far in water. C."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

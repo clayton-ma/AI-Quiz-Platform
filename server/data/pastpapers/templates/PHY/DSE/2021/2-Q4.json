@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pu": {
+    "choice": [
+     -1,
+     -0.5,
+     -2
+    ]
+   },
+   "Pl": {
+    "choice": [
+     2,
+     1.5,
+     3
+    ]
+   },
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "tB": {
+    "expr": "[3, 3, 2.5, 3.5, 3][ti]"
+   },
+   "tC": {
+    "expr": "[7.8, 8, 8, 8.5, 8.5][ti]"
+   },
+   "fp": {
+    "expr": "-1/Pu"
+   },
+   "np": {
+    "expr": "1/(4 - Pl)"
+   },
+   "th": {
+    "expr": "1520*(tC - tB)*1e-6/2"
+   }
+  },
+  "original": {
+   "Pu": -1,
+   "Pl": 2,
+   "ti": 1
+  },
+  "stem": "(a) Roger is suffering from eye defects and he has to wear bifocal spectacles. The upper and lower halves of each lens are of powers ${{Pu|sfz(2)}}$ D and +${{Pl|sfz(2)}}$ D respectively. With the spectacles, Roger’s near point can be corrected to 25 cm from his eyes while his far point is corrected to infinity. Assume that the lenses are very close to his eyes.\n(b) An ultrasound transducer is used to scan an eye along its optic axis. The pulses reflected from interfaces A (cornea), B (front of the eye lens), C (back of the eye lens) and D (retina) are recorded in an A-scan display: the echoes from B and C arrive at about ${{tB|sfz(2)}}$ µs and ${{tC|sfz(2)}}$ µs respectively.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "State which half of the lens enables Roger to see distant objects clearly. Find the far point distance of his unaided eyes.",
+    "answer": "the upper half (${{Pu|sfz(2)}}$ D); {{fp*100|sf(3)}} cm",
+    "steps": [
+     "Distant objects need a diverging lens: the upper half.",
+     "An object at infinity must form a virtual image at the far point: $f = \\dfrac{1}{ {{Pu|sfz(2)}} } = {{1/Pu|sf(3)}}$ m, so the far point is {{fp*100|sf(3)}} cm from the eye."
+    ]
+   },
+   {
+    "label": "a(ii)(1)",
+    "marks": 2,
+    "text": "A point object O is placed at 25 cm in front of the corrective lens (lower half). Describe how the ray from O reaches the retina, and indicate the near point N of Roger’s unaided eyes. Assume that refraction in the eye is due to the eye lens only.",
+    "answer": "The ray is bent towards the axis by the converging lens so that it appears to come from N (farther away than O); the eye lens then focuses it on the retina.",
+    "steps": [
+     "The converging corrective lens bends the ray from O so that it appears to come from a point N farther from the eye (the virtual image of O).",
+     "Extend the refracted ray backwards to the axis to locate N; the eye lens then refracts the ray onto the retina."
+    ]
+   },
+   {
+    "label": "a(ii)(2)",
+    "marks": 2,
+    "text": "Calculate the distance of N from his eyes.",
+    "answer": "{{np*100|sf(3)}} cm",
+    "steps": [
+     "$\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v}$: ${{Pl|sfz(2)}} = \\dfrac{1}{0.25} + \\dfrac{1}{v}$, so $\\dfrac{1}{v} = {{Pl - 4|sf(3)}}$ and $v = {{1/(Pl - 4)|sf(3)}}$ m (virtual).",
+     "N is ${{np*100|sf(3)}}$ cm from the eye."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Estimate the thickness of the eye lens along the optic axis. Given: velocity of ultrasound in the eye lens = 1520 m s$^{-1}$.",
+    "answer": "{{th*1000|sf(2)}} mm",
+    "steps": [
+     "The pulse crosses the lens twice between the B and C echoes: $\\Delta t = {{tC|sfz(2)}} - {{tB|sfz(2)}} = {{tC - tB|sfz(2)}}$ µs.",
+     "Thickness $= \\dfrac{1520 \\times {{tC - tB|sfz(2)}} \\times 10^{-6}}{2} = {{th*1000|sf(2)}}$ mm"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Explain which frequency of ultrasound, 3 MHz or 15 MHz, is preferred for scanning the eye.",
+    "answer": "15 MHz: shorter wavelength gives better resolution; the eye is small and near the surface, so the greater attenuation is not a problem.",
+    "steps": [
+     "15 MHz: its shorter wavelength resolves finer detail, and the eye is small and shallow, so the higher attenuation at high frequency does not matter."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "Apart from forming images in a diagnostic scan, name ONE medical application of ultrasound.",
+    "answer": "e.g. physiotherapy (deep heating), breaking kidney stones (lithotripsy), Doppler blood-flow measurement.",
+    "steps": [
+     "Any one: ultrasound physiotherapy; lithotripsy to break kidney stones; Doppler measurement of blood flow; cleaning surgical instruments."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     7940,
+     8000,
+     8200
+    ]
+   },
+   "th": {
+    "choice": [
+     0.125,
+     0.12,
+     0.13
+    ]
+   },
+   "Ty": {
+    "choice": [
+     16,
+     15,
+     17
+    ]
+   },
+   "a": {
+    "expr": "th*d"
+   },
+   "M": {
+    "expr": "(th*d)^3/Ty^2"
+   },
+   "Rb": {
+    "expr": "2*1.33e20*(th*d)^3/Ty^2/(3e8)^2"
+   }
+  },
+  "original": {
+   "d": 7940,
+   "th": 0.125,
+   "Ty": 16
+  },
+  "stem": "In our galaxy, there is a strong radio wave emitting source known as Sgr A* which is located at a distance {{d}} pc away from the Earth. A star X is found orbiting around Sgr A* in an elliptical orbit with a period of ${{Ty|sfz(3)}}$ years.\n(b) An observer on Earth (on the left) is aligned with the major axis BD of the elliptical orbit ABCD of star X (B the near end, D the far end; A and C the ends of the minor axis). The radial velocity $v_r$ of X (positive for receding) rises slowly from 0 in 1994 to about +3800 km s$^{-1}$ just before 2002, drops very rapidly through zero to about −3800 km s$^{-1}$ just after 2002, then slowly returns towards 0 by 2010. The possible locations of Sgr A* are position 1 (near B) or position 2 (near D).",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "The semi-major axis of the orbit, a, of star X is known to have an angular size of {{th}}″. Determine the value of a in units of AU.",
+    "answer": "{{a|sf(3)}} AU",
+    "steps": [
+     "1 pc is the distance at which 1 AU subtends 1″, so $a = \\theta(″) \\times d(\\text{pc}) = {{th}} \\times {{d}} = {{a|sf(3)}}$ AU"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Hence use Kepler’s third law for elliptical orbits, $T^2 = \\dfrac{4\\pi^2a^3}{GM}$, to show that the mass of Sgr A* is about ${{M|sci(3)}}$ times the mass of the Sun.",
+    "answer": "${{M|sci(3)}}$ times",
+    "steps": [
+     "For the Earth (a = 1 AU, T = 1 year) about the Sun the same law gives $\\dfrac{M}{M_S} = \\dfrac{a^3}{T^2}$ (a in AU, T in years).",
+     "$\\dfrac{M}{M_S} = \\dfrac{ {{a|sf(4)}}^3}{ {{Ty|sfz(3)}}^2} = {{M|sci(3)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Give one method to determine $v_r$. State the difference in observation for positive and negative values of $v_r$ in your proposed method.",
+    "answer": "Measure the Doppler shift of the spectral (absorption) lines of X: red shift for positive v_r (receding), blue shift for negative v_r (approaching).",
+    "steps": [
+     "Compare the wavelengths of spectral lines of X with laboratory values (Doppler effect).",
+     "Positive $v_r$: lines red-shifted (longer λ); negative $v_r$: lines blue-shifted (shorter λ)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "State where star X is located, A, B, C or D, around the year 2002. Hence determine the location of Sgr A* (position 1 or position 2). Explain your choice.",
+    "answer": "D; position 2: the speed is greatest (v_r changes most rapidly) at the point nearest Sgr A*, which is D, so Sgr A* is at the focus near D.",
+    "steps": [
+     "Around 2002 the radial velocity changes most rapidly from receding (moving towards D) to approaching: the star swings round the end of the major axis at its greatest speed, at D.",
+     "The greatest speed occurs at the point of closest approach to the central mass, so Sgr A* is at the focus near D: position 2."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "For a spherical celestial body of mass M and radius R, the escape velocity from its surface is $v = \\sqrt{\\dfrac{2GM}{R}}$. Scientists believe that Sgr A* is a black hole, from whose surface even light cannot escape. Using this equation and the result of (a)(ii), estimate the radius of this black hole in units of AU. Given $GM_S = 1.33 \\times 10^{20}$ N m$^2$ kg$^{-1}$, where $M_S$ is the mass of the Sun. (1 AU = 1.50 × $10^{11}$ m)",
+    "answer": "{{Rb/1.5e11|sf(2)}} AU",
+    "steps": [
+     "Set $v = c$: $R = \\dfrac{2GM}{c^2} = \\dfrac{2(1.33 \\times 10^{20})({{M|sci(3)}})}{(3 \\times 10^8)^2} = {{Rb|sci(3)}}$ m",
+     "$R = \\dfrac{ {{Rb|sci(3)}} }{1.50 \\times 10^{11}} = {{Rb/1.5e11|sf(2)}}$ AU"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

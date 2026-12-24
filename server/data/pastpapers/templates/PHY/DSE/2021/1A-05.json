@@ -1,0 +1,268 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A block is sliding down a rough incline with constant velocity as shown. Which arrow indicates the direction of the resultant force acting on the block by the incline? Neglect air resistance.",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.2,
+    -0.3,
+    4.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       2.4
+      ],
+      [
+       2.8,
+       2.4
+      ],
+      [
+       0,
+       3.8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.8799999999999999,
+       3.31
+      ],
+      [
+       1.38,
+       3.06
+      ],
+      [
+       1.56,
+       3.4699999999999998
+      ],
+      [
+       1.06,
+       3.7199999999999998
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      3.4499999999999997
+     ],
+     "to": [
+      1.65,
+      4.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      4.1
+     ],
+     "text": "A."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.8,
+       2.4
+      ],
+      [
+       6.6,
+       2.4
+      ],
+      [
+       3.8,
+       3.8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.68,
+       3.31
+      ],
+      [
+       5.18,
+       3.06
+      ],
+      [
+       5.36,
+       3.4699999999999998
+      ],
+      [
+       4.86,
+       3.7199999999999998
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      3.4499999999999997
+     ],
+     "to": [
+      5.2,
+      4.449999999999999
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      4.1
+     ],
+     "text": "B."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2.8,
+       0
+      ],
+      [
+       0,
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.8799999999999999,
+       0.9099999999999999
+      ],
+      [
+       1.38,
+       0.6599999999999999
+      ],
+      [
+       1.56,
+       1.0699999999999998
+      ],
+      [
+       1.06,
+       1.3199999999999998
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      1.0499999999999998
+     ],
+     "to": [
+      0.19999999999999996,
+      1.5499999999999998
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      1.7
+     ],
+     "text": "C."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.8,
+       0
+      ],
+      [
+       6.6,
+       0
+      ],
+      [
+       3.8,
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.68,
+       0.9099999999999999
+      ],
+      [
+       5.18,
+       0.6599999999999999
+      ],
+      [
+       5.36,
+       1.0699999999999998
+      ],
+      [
+       4.86,
+       1.3199999999999998
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      1.0499999999999998
+     ],
+     "to": [
+      5,
+      2.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      1.7
+     ],
+     "text": "D."
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A (perpendicular to the incline)",
+   "B (between the normal and the vertical)",
+   "C (up along the incline)",
+   "D (vertically upwards)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Constant velocity: the net force on the block is zero.",
+   "Only two bodies act on the block: the Earth (weight, vertically down) and the incline (normal reaction + friction).",
+   "So the total force from the incline must be vertically upward, equal to the weight: D."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

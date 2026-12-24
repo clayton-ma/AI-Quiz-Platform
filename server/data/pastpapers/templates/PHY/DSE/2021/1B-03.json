@@ -1,0 +1,239 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "th": {
+    "expr": "[55, 50, 60, 45, 55, 50][ti]"
+   },
+   "h": {
+    "expr": "[1, 1, 1.2, 0.8, 1.2, 0.8][ti]"
+   },
+   "u": {
+    "expr": "[13.4, 13.1, 14, 13, 13.4, 13.1][ti]"
+   },
+   "u2": {
+    "expr": "[13.2, 13.6, 12.9, 14.5, 13.1, 13.8][ti]"
+   },
+   "m": {
+    "choice": [
+     0.22,
+     0.26,
+     0.27
+    ]
+   },
+   "Wd": {
+    "expr": "0.5*m*u^2"
+   },
+   "v": {
+    "expr": "sqrt(u^2 + 2*9.81*h)"
+   },
+   "ux": {
+    "expr": "u*cosd(th)"
+   },
+   "tt": {
+    "expr": "9/(u*cosd(th))"
+   },
+   "tp": {
+    "expr": "u*sind(th)/9.81"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "m": 0.22
+  },
+  "stem": "A volleyball player serves by hitting the ball from rest at a height of ${{h|sfz(2)}}$ m above the end line of the court. The initial speed of the ball is {{u}} m s$^{-1}$ making an angle of {{th}}° with the horizontal. It moves in a vertical plane perpendicular to the end line and finally reaches point C on the opposite end line. Neglect the size of the ball and air resistance. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -1.4,
+    19.6,
+    -1.6,
+    9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      19,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      0
+     ],
+     "to": [
+      9,
+      2.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      9.6,
+      2.6
+     ],
+     "text": "net"
+    },
+    {
+     "type": "function",
+     "y": "h + x*tand(th) - 9.81*x^2/(2*(u*cosd(th))^2)",
+     "domain": [
+      0,
+      18
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "h"
+     ],
+     "to": [
+      "1.2*cosd(th)",
+      "h + 1.2*sind(th)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.7
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      -0.7
+     ],
+     "text": "C"
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      "h + 9*tand(th) - 9.81*81/(2*(u*cosd(th))^2)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      9.4,
+      "h + 9*tand(th) - 9.81*81/(2*(u*cosd(th))^2) + 0.6"
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      "h"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      "h/2 + 0.6"
+     ],
+     "text": "{{h|sfz(2)}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      "h + 0.5"
+     ],
+     "text": "{{th}}°"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "The mass of the volleyball is {{m}} kg. Find the work done on the ball by the player.",
+    "answer": "{{Wd|sf(3)}} J",
+    "steps": [
+     "Work done = KE given $= \\tfrac{1}{2}mu^2 = \\tfrac{1}{2}({{m}})({{u}})^2 = {{Wd|sf(3)}}$ J"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Determine the speed v with which the ball hits point C on the ground.",
+    "answer": "{{v|sf(3)}} m s$^{-1}$",
+    "steps": [
+     "Energy conservation: $\\tfrac{1}{2}mv^2 = \\tfrac{1}{2}mu^2 + mgh$",
+     "$v = \\sqrt{ {{u}}^2 + 2(9.81)({{h|sfz(2)}}) } = {{v|sf(3)}}$ m s$^{-1}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "The length of the court AC is 18 m and the net is positioned midway between A and C. It takes time t for the ball to reach point B which is vertically above the net. State whether the ball is ascending, flying horizontally or descending at B.",
+    "answer": "descending",
+    "steps": [
+     "Time to the highest point $= \\dfrac{u\\sin\\theta}{g} = {{tp|sf(3)}}$ s, less than the time to reach the net ({{tt|sf(3)}} s), so the ball is descending at B. (It starts above the ground, so its highest point is before the midpoint.)"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find t.",
+    "answer": "{{tt|sf(3)}} s",
+    "steps": [
+     "Horizontal velocity $u_x = {{u}}\\cos {{th}}° = {{ux|sf(4)}}$ m s$^{-1}$ (constant).",
+     "$t = \\dfrac{9}{ {{ux|sf(4)}} } = {{tt|sf(3)}}$ s"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Another player suggests that the volleyball can reach point C in a shorter time if it is served with a similar initial speed but at a smaller angle with the horizontal (e.g. {{u2}} m s$^{-1}$ at an angle of {{th - 20}}°). Without doing any calculation, explain whether this suggestion is justified.",
+    "answer": "Justified: at a smaller angle the horizontal velocity component is larger, so the same 18 m is covered in a shorter time.",
+    "steps": [
+     "The horizontal distance AC is fixed and the horizontal velocity is constant.",
+     "A smaller angle with a similar speed gives a larger horizontal component u cos θ, so the time to cover 18 m is shorter: justified."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Volleyball players have to jump and land frequently in a game. Referring to principles of mechanics, explain why volleyball courts with wood rather than concrete flooring may help to protect the players from injuries.",
+    "answer": "Wood flooring deforms more, lengthening the stopping time; for the same change of momentum the impact force (F = Δp/Δt) is smaller.",
+    "steps": [
+     "When landing, the change in momentum of a player is fixed.",
+     "A wooden floor gives (deforms) more, increasing the time of impact, so the average force $F = \\dfrac{\\Delta p}{\\Delta t}$ on the player is smaller."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM6",
+  "FM4"
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "N": {
+    "expr": "[300, 400, 250, 500, 200][ti]"
+   },
+   "A2": {
+    "expr": "[40, 50, 34, 60, 26][ti]"
+   },
+   "d": {
+    "expr": "1e-3/N"
+   },
+   "lam": {
+    "expr": "1e-3/N*sind(A2/2)/2"
+   },
+   "f": {
+    "expr": "3e8/(1e-3/N*sind(A2/2)/2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "When a monochromatic light beam is incident normally on a diffraction grating with {{N}} lines per mm, a pattern of bright fringes is formed. The angle between the two second-order bright fringes is {{A2}}°. Find the frequency of the light.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -4.4,
+    4.6,
+    -1.9,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -4.2,
+      0
+     ],
+     "to": [
+      -0.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.1,
+       -0.5
+      ],
+      [
+       0.1,
+       -0.5
+      ],
+      [
+       0.1,
+       0.5
+      ],
+      [
+       -0.1,
+       0.5
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      0
+     ],
+     "to": [
+      "0.1 + 4*cosd(A2/2)",
+      "4*sind(A2/2)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      0
+     ],
+     "to": [
+      "0.1 + 4*cosd(A2/2)",
+      "-4*sind(A2/2)"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": [
+      0.1,
+      0
+     ],
+     "from": [
+      "0.1 + cosd(A2/2)",
+      "sind(A2/2)"
+     ],
+     "to": [
+      "0.1 + cosd(A2/2)",
+      "-sind(A2/2)"
+     ],
+     "radius": 22
+    },
+    {
+     "type": "text",
+     "at": [
+      1.55,
+      0
+     ],
+     "text": "{{A2}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.6,
+      0.4
+     ],
+     "text": "monochromatic light"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.9
+     ],
+     "text": "grating"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      2.15
+     ],
+     "text": "2nd order"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "${{3e8/(1e-3/N*sind(A2))|sci(2)}}$ Hz",
+   "${{3e8/(1e-3/N*sind(A2/2))|sci(2)}}$ Hz",
+   "${{2*3e8/(1e-3/N*sind(A2))|sci(2)}}$ Hz",
+   "${{f|sci(2)}}$ Hz"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$d = \\dfrac{10^{-3}}{ {{N}} } = {{d|sci(3)}}$ m; each 2nd-order fringe is at $\\theta = {{A2/2}}°$ from the centre.",
+   "$d\\sin\\theta = 2\\lambda$: $\\lambda = \\dfrac{({{d|sci(3)}})\\sin {{A2/2}}°}{2} = {{lam|sci(3)}}$ m",
+   "$f = \\dfrac{c}{\\lambda} = {{f|sci(2)}}$ Hz"
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "n1": {
+    "expr": "['plutonium-239', 'uranium-238', 'protactinium-231', 'thorium-232', 'neptunium-237', 'actinium-227'][ti]"
+   },
+   "s1": {
+    "expr": "['Pu', 'U', 'Pa', 'Th', 'Np', 'Ac'][ti]"
+   },
+   "A1": {
+    "expr": "[239, 238, 231, 232, 237, 227][ti]"
+   },
+   "Z1": {
+    "expr": "[94, 92, 91, 90, 93, 89][ti]"
+   },
+   "n2": {
+    "expr": "['lead-207', 'lead-206', 'lead-207', 'lead-208', 'bismuth-209', 'lead-207'][ti]"
+   },
+   "s2": {
+    "expr": "['Pb', 'Pb', 'Pb', 'Pb', 'Bi', 'Pb'][ti]"
+   },
+   "A2": {
+    "expr": "[207, 206, 207, 208, 209, 207][ti]"
+   },
+   "Z2": {
+    "expr": "[82, 82, 82, 82, 83, 82][ti]"
+   },
+   "na": {
+    "expr": "(A1 - A2)/4"
+   },
+   "nb": {
+    "expr": "Z2 - Z1 + 2*(A1 - A2)/4"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A radioactive nuclide {{n1}} ($^{ {{A1}} }_{ {{Z1}} }\\mathrm{ {{s1}} }$) becomes a stable {{n2}} isotope ($^{ {{A2}} }_{ {{Z2}} }\\mathrm{ {{s2}} }$) after a series of α and β decays. Find the number of β decays in the process.",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "correct": "nb - 3",
+  "order": "fixed",
+  "steps": [
+   "Only α decays change the mass number: number of α $= \\dfrac{ {{A1}} - {{A2}} }{4} = {{na}}$.",
+   "These lower Z by $2 \\times {{na}} = {{2*na}}$ to {{Z1 - 2*na}}; each β decay raises Z by 1, so β decays $= {{Z2}} - {{Z1 - 2*na}} = {{nb}}$."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

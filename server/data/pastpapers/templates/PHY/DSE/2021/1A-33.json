@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following may contain sources of ionizing radiations?\n(1) sea water\n(2) a rock sample\n(3) human body",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Sea water contains dissolved radioactive isotopes (e.g. potassium-40, uranium); rocks contain uranium, thorium and their decay products; the human body contains potassium-40 and carbon-14. All three."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

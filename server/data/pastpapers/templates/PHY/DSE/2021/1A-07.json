@@ -1,0 +1,135 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "n": 2
+  },
+  "stem": "At time t = 0, a small sphere is projected up along a smooth incline with a certain initial velocity. It travels a distance L and becomes momentarily at rest after a time {{n}}T. The velocity-time graph is a straight line from an initial velocity at t = 0 down to zero at t = {{n}}T. What is the distance travelled by the sphere from t = 0 to t = T?",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -0.6,
+    5.4,
+    -0.6,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      3.25
+     ],
+     "text": "velocity"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      -0.3
+     ],
+     "text": "time"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.5
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.35
+     ],
+     "text": "{{n}}T"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "4/n",
+      0
+     ],
+     "to": [
+      "4/n",
+      "2.5*(1 - 1/n)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "4/n",
+      -0.35
+     ],
+     "text": "T"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{1}{ {{n^2}} }L$",
+   "$\\dfrac{1}{ {{n}} }L$",
+   "$\\dfrac{ {{2*n - 1}} }{ {{n^2}} }L$",
+   "$\\dfrac{ {{n^2}} }{ {{n^2 + 1}} }L$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Area under the v-t graph is the distance. The whole triangle (base {{n}}T) is L.",
+   "The part after T is a similar triangle with base $({{n}} - 1)T$: its area is $\\left(\\dfrac{ {{n - 1}} }{ {{n}} }\\right)^2 L$.",
+   "Distance from 0 to T $= L - \\dfrac{ {{(n - 1)^2}} }{ {{n^2}} }L = \\dfrac{ {{2*n - 1}} }{ {{n^2}} }L$"
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The path of an α particle approaching a massive nucleus at N is shown below. At point P the α particle is closest to the nucleus. Which statement below is correct?",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -3.2,
+    3.2,
+    -0.8,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "0.25*x^2/1 + 0.4 - 0.05*x^2*x^2/10",
+     "domain": [
+      -2.8,
+      2.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      "0.25*5.76 + 0.4 - 0.05*33.18/10"
+     ],
+     "to": [
+      -2.2,
+      "0.25*4.84 + 0.4 - 0.05*23.43/10"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      "0.25*4.84 + 0.4 - 0.05*23.43/10"
+     ],
+     "to": [
+      2.4,
+      "0.25*5.76 + 0.4 - 0.05*33.18/10"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.15
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      0.55
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -0.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      -0.5
+     ],
+     "text": "N"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "At P the kinetic energy of the α particle is at a maximum.",
+   "At P the total energy of the α particle is at a minimum.",
+   "If the nucleus has a larger atomic number, the distance between P and N would be larger.",
+   "If the α particle has a larger initial kinetic energy, the distance between P and N would be larger."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At P the electric potential energy is largest, so the KE is smallest (A wrong); the total energy is constant (B wrong).",
+   "A larger nuclear charge repels more strongly, so the α particle is stopped farther away (C correct); a larger KE lets it come closer (D wrong)."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

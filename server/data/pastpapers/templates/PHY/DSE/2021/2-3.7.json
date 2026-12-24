@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a hydroelectric power plant, water from an upper reservoir falls through a height h (the difference between the water levels in the upper and lower reservoirs) to a turbine located a distance d below the water level of the lower reservoir. Which factors below can affect the maximum power output of the plant?\n(1) The height difference between the water levels in the upper and lower reservoirs, h.\n(2) The distance between the turbine and the water level of the lower reservoir, d.\n(3) The rate of water flowing through the turbine.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Maximum power $P = \\dfrac{m}{t}gh$: it depends on the effective head h (1) and the flow rate (3).",
+   "The depth d of the turbine below the lower water level does not change the energy released (the water pressure on both sides rises equally) (2) no."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

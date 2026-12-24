@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "expr": "[35, 35, 30, 40, 30][ti]"
+   },
+   "b": {
+    "expr": "[40, 40, 40, 50, 30][ti]"
+   },
+   "h": {
+    "expr": "[50, 50, 60, 30, 40][ti]"
+   },
+   "dT": {
+    "expr": "[10, 8, 10, 10, 12][ti]"
+   },
+   "n": {
+    "expr": "[160, 400, 172, 133, 0][ti]"
+   },
+   "At": {
+    "expr": "2*(a + b)*h + a*b"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A concrete building has dimensions {{a}} m × {{b}} m (base) × {{h}} m (height). It is given that the Overall Thermal Transfer Value (OTTV) of a building should not exceed 24 W m$^{-2}$. Find the maximum number of windows, each of size 2 m × 3 m, that can be installed on the walls of the building if the equivalent temperature difference between the interior and the exterior of the building is {{dT}} ºC. (The building envelope consists of the four walls and the roof.) Given: U-value of the concrete of the building = 2.0 W m$^{-2}$ K$^{-1}$; U-value of the glass of the windows = 5.7 W m$^{-2}$ K$^{-1}$",
+  "choices": [
+   "{{6*n}}",
+   "{{round(n*598/160)}}",
+   "{{n}}",
+   "{{round(n*0.75)}}"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Envelope area $A = 2({{a}} + {{b}})({{h}}) + ({{a}})({{b}}) = {{At}}$ m$^2$.",
+   "OTTV $= \\dfrac{[2.0(A - 6n) + 5.7(6n)]\\Delta T}{A} \\le 24$: $(2.0A + 3.7 \\times 6n)({{dT}}) \\le 24A$.",
+   "$n \\le \\dfrac{(24 - {{2*dT}})({{At}})}{3.7 \\times 6 \\times {{dT}}} = {{(24 - 2*dT)*At/(22.2*dT)|sf(4)}}$, so at most {{n}} windows."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

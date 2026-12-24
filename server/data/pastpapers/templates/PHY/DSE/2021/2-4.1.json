@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which part of the ear discerns frequency?",
+  "choices": [
+   "eardrum",
+   "semi-circular canals",
+   "ossicles",
+   "cochlea"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Different regions of the basilar membrane in the cochlea respond to different frequencies, so the cochlea discerns frequency (pitch)."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

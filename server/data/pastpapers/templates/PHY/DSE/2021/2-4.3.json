@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which descriptions about A-scan and B-scan of ultrasound imaging are correct?\n(1) B-scan is more useful for locating tumours.\n(2) B-scan is employed for viewing the movement of an organ in real time.\n(3) B-scan has a higher resolution.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) A B-scan gives a 2-D cross-sectional image, which is much more useful for locating tumours.",
+   "(2) Real-time B-scans show moving organs (e.g. the heart, a foetus).",
+   "(3) The resolution depends on the ultrasound frequency and pulse length, not on whether an A- or B-scan is used. (1) and (2) only."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

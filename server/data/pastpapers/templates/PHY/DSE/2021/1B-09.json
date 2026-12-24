@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mK": {
+    "choice": [
+     0.45,
+     0.4,
+     0.5,
+     0.36
+    ]
+   },
+   "mol": {
+    "expr": "mK*0.00012/40"
+   },
+   "N": {
+    "expr": "mK*0.00012/40*6.02e23"
+   },
+   "lam": {
+    "expr": "log(2)/(1.25e9*3.16e7)"
+   },
+   "A": {
+    "expr": "log(2)/(1.25e9*3.16e7)*mK*0.00012/40*6.02e23"
+   }
+  },
+  "original": {
+   "mK": 0.45
+  },
+  "stem": "Potassium-40 ($^{40}_{19}\\mathrm{K}$) is a natural radioisotope of potassium.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "What kind of decay does $^{40}_{19}\\mathrm{K}$ undergo if it decays to $^{40}_{20}\\mathrm{Ca}$?",
+    "answer": "β (beta-minus) decay",
+    "steps": [
+     "Mass number unchanged and atomic number up by 1: β⁻ decay."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "As banana is rich in potassium, a student claims that the radiation emitted by $^{40}_{19}\\mathrm{K}$ after eating a few bananas can be detected outside the human body. Explain whether this claim is justified.",
+    "answer": "Not justified: β particles have low penetrating power and are absorbed by the body tissues.",
+    "steps": [
+     "β particles are stopped by a few millimetres of body tissue, so they cannot be detected outside the body: not justified."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "A banana typically contains {{mK}} g potassium in which 0.012% by mass is $^{40}_{19}\\mathrm{K}$ while the rest is $^{39}_{19}\\mathrm{K}$. Given: half-life of $^{40}_{19}\\mathrm{K}$ = 1.25 × $10^9$ years; 1 year = 3.16 × $10^7$ seconds; molar mass of $^{40}_{19}\\mathrm{K}$ = 40.0 g. Estimate the number of moles of $^{40}_{19}\\mathrm{K}$ in a banana.",
+    "answer": "${{mol|sci(3)}}$ mol",
+    "steps": [
+     "Mass of K-40 $= {{mK}} \\times 0.012\\% = {{mK*0.00012|sci(3)}}$ g; moles $= \\dfrac{ {{mK*0.00012|sci(3)}} }{40.0} = {{mol|sci(3)}}$ mol"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Deduce the activity, in Bq, of a banana.",
+    "answer": "{{A|sf(3)}} Bq",
+    "steps": [
+     "$N = ({{mol|sci(3)}})(6.02 \\times 10^{23}) = {{N|sci(3)}}$; $\\lambda = \\dfrac{\\ln 2}{(1.25 \\times 10^9)(3.16 \\times 10^7)} = {{lam|sci(3)}}$ s$^{-1}$",
+     "$A = \\lambda N = {{A|sf(3)}}$ Bq"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2"
+ ]
+}

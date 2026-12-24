@@ -1,0 +1,188 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "al": {
+    "expr": "[30, 40, 35, 25, 30][ti]"
+   },
+   "be": {
+    "expr": "[53, 55, 58, 50, 57][ti]"
+   },
+   "n": {
+    "expr": "cosd(al)/cosd(be)"
+   },
+   "Cc": {
+    "expr": "asind(cosd(be)/cosd(al))"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The figure shows the cross-section of a rectangular glass block PQRS. A light ray is incident from air at M on face PS, making an angle of {{al}}° with PS, and the refracted ray, making an angle of {{be}}° with PS, strikes face PQ at N, where it is totally reflected. Find the critical angle for the glass-air interface.",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -1.6,
+    6.6,
+    -0.6,
+    3.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       3.4
+      ],
+      [
+       0,
+       3.4
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      3.6
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      3.6
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      -0.3
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.3
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      1.6
+     ],
+     "text": "M"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-1.5*sind(al)",
+      "1.6 - 1.5*cosd(al)"
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      "1.8*tand(be)",
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.8*tand(be)",
+      3.65
+     ],
+     "text": "N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "1.8*tand(be)",
+      3.4
+     ],
+     "to": [
+      "3.6*tand(be)",
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      2.35
+     ],
+     "text": "{{be}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.85
+     ],
+     "text": "{{al}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.3
+     ],
+     "text": "glass block"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{90 - be}}°",
+   "{{Cc|sf(2)}}°",
+   "{{be}}°",
+   "{{90 - al}}°"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "At M: angle of incidence $= 90° - {{al}}° = {{90 - al}}°$, angle of refraction $= 90° - {{be}}° = {{90 - be}}°$.",
+   "$n = \\dfrac{\\sin {{90 - al}}°}{\\sin {{90 - be}}°} = {{n|sf(3)}}$",
+   "$\\sin C = \\dfrac{1}{n}$, so $C = {{Cc|sf(2)}}°$"
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The radiation weighting factor of different radiations for calculating the effective dose are: α radiation 20; β radiation 1; γ radiation 1; X-rays 1. α is given a much larger radiation weighting factor because it",
+  "choices": [
+   "has a low penetrating power.",
+   "has a strong ionizing power.",
+   "has a relatively larger mass since it is a helium nucleus.",
+   "is particle in nature."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The weighting factor measures the biological damage per unit absorbed dose; α particles are strongly ionizing and damage cells densely along their short paths. B."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

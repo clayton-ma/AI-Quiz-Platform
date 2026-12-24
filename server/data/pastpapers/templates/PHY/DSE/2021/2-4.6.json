@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     25,
+     20,
+     30,
+     40
+    ]
+   },
+   "x": {
+    "choice": [
+     0.01,
+     0.02,
+     0.005
+    ]
+   },
+   "mu": {
+    "expr": "-log(1 - p/100)/x"
+   },
+   "h": {
+    "expr": "log(2)*x/(-log(1 - p/100))"
+   }
+  },
+  "original": {
+   "p": 25,
+   "x": 0.01
+  },
+  "stem": "The intensity of an X-ray beam is decreased by {{p}}% after passing through a metal plate of thickness {{x}} m. Find the corresponding half-value thickness for this X-ray beam.",
+  "choices": [
+   "{{x/2|sf(2)}} m",
+   "${{x*50/p|sfz(2)}}$ m",
+   "${{h|sfz(2)}}$ m",
+   "${{h*1.75|sfz(2)}}$ m"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$I = I_0e^{-\\mu x}$: ${{1 - p/100}} = e^{-\\mu({{x}})}$, so $\\mu = {{mu|sf(3)}}$ m$^{-1}$.",
+   "Half-value thickness $= \\dfrac{\\ln 2}{\\mu} = {{h|sfz(2)}}$ m"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

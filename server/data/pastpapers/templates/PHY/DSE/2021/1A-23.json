@@ -1,0 +1,229 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "PR": {
+    "choice": [
+     1,
+     2,
+     0.5,
+     3
+    ]
+   }
+  },
+  "original": {
+   "PR": 1
+  },
+  "stem": "Four identical resistors P, Q, R and S are connected to a battery of negligible resistance as shown: P is in series with a parallel combination of Q and (R in series with S). If the power dissipated by R is {{PR}} W, find the total power output of the battery.",
+  "figure": {
+   "width": 270,
+   "equal": true,
+   "view": [
+    -0.4,
+    6.4,
+    -1.1,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      1.8
+     ],
+     "to": [
+      2,
+      1.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      1.8
+     ],
+     "to": [
+      2.4,
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      2.6
+     ],
+     "to": [
+      2.4,
+      1.2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2.4,
+      2.6
+     ],
+     "to": [
+      5.6,
+      2.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      3.05
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2.4,
+      1.2
+     ],
+     "to": [
+      4,
+      1.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      0.75
+     ],
+     "text": "R"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      4,
+      1.2
+     ],
+     "to": [
+      5.6,
+      1.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      0.75
+     ],
+     "text": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      2.6
+     ],
+     "to": [
+      5.6,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      1.8
+     ],
+     "to": [
+      6,
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      1.8
+     ],
+     "to": [
+      6,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.8
+     ],
+     "to": [
+      0,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.6
+     ],
+     "to": [
+      2.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "battery",
+     "from": [
+      2.6,
+      -0.6
+     ],
+     "to": [
+      3.4,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      -0.6
+     ],
+     "to": [
+      6,
+      -0.6
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{11*PR}} W",
+   "{{15*PR}} W",
+   "{{19*PR}} W",
+   "{{21*PR}} W"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the current in R (and S) be I. Branch R+S has resistance 2r and Q has r, so Q carries 2I and P carries 3I.",
+   "$P = I^2r$: R and S each {{PR}} W, Q $(2I)^2r = {{4*PR}}$ W, P $(3I)^2r = {{9*PR}}$ W.",
+   "Total $= {{PR}} + {{PR}} + {{4*PR}} + {{9*PR}} = {{15*PR}}$ W"
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Each optical fibre in an endoscope consists of a core enclosed by a cladding. The core and the cladding are made of two different transparent materials. Which descriptions about an optical fibre are correct?\n(1) The refractive index of the cladding is smaller than that of the core.\n(2) The core-cladding boundary gives a smaller critical angle compared to a core-air boundary.\n(3) Without cladding, some of the light rays would pass between optical fibres at points of contact.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: total internal reflection needs the core to be optically denser.",
+   "(2) Wrong: $\\sin C = \\dfrac{n_{clad}}{n_{core}}$ is larger than $\\dfrac{1}{n_{core}}$, so the critical angle is larger.",
+   "(3) Correct: the cladding prevents light leaking between touching fibres."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

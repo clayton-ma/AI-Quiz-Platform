@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A stationary uranium nucleus $^{238}_{92}\\mathrm{U}$ decays to give a thorium nucleus $^{234}_{90}\\mathrm{Th}$ and an α particle $^4_2\\mathrm{He}$. Which of the following correctly describes the situation about the $^{234}_{90}\\mathrm{Th}$ nucleus and the α particle just after the decay?",
+  "table": {
+   "header": [
+    "",
+    "magnitude of momentum p",
+    "kinetic energy KE"
+   ],
+   "rows": [
+    [
+     "A.",
+     "p(Th) = p(α)",
+     "KE(Th) < KE(α)"
+    ],
+    [
+     "B.",
+     "p(Th) > p(α)",
+     "KE(Th) > KE(α)"
+    ],
+    [
+     "C.",
+     "p(Th) = p(α)",
+     "KE(Th) > KE(α)"
+    ],
+    [
+     "D.",
+     "p(Th) = p(α)",
+     "KE(Th) = KE(α)"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Momentum is conserved and the nucleus starts at rest, so the two momenta are equal in magnitude (opposite in direction).",
+   "$KE = \\dfrac{p^2}{2m}$: with equal p, the heavier Th has the smaller KE. A."
+  ]
+ },
+ "topics": [
+  "FM5",
+  "RN1"
+ ]
+}

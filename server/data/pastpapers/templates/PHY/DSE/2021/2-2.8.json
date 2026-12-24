@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A nano material\n(1) has a higher volume to surface area ratio than the same substance in bulk form.\n(2) has at least one dimension less than 1 nm.\n(3) is chemically more reactive than the same substance in bulk form.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Wrong: nano materials have a higher surface area to volume ratio.",
+   "(2) Wrong: at least one dimension is between 1 and 100 nm.",
+   "(3) Correct: the large surface area makes them more reactive."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

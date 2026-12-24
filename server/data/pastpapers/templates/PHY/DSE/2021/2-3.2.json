@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A wind turbine generator can extract energy from moving air. However, the kinetic energy of wind cannot be fully transformed into electrical energy because\n(1) wind velocity cannot be zero after passing through the turbine.\n(2) there is loss in transformation of energy in the generator.\n(3) wind may not always blow in the direction normal to the turbine.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) The air must keep moving away from the blades, so it keeps some KE.",
+   "(2) The generator and gears have energy losses.",
+   "(3) Wind not normal to the blades transfers less energy. All three."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

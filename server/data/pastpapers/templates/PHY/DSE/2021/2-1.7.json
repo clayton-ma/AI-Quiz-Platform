@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What information of a star can be deduced from its absorption spectrum?\n(1) its spectral class\n(2) its radial velocity\n(3) the chemical composition of its core",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The pattern of absorption lines gives the spectral class (1), and their Doppler shift gives the radial velocity (2).",
+   "The absorption lines form in the cooler outer layers (photosphere), not the core (3) incorrect."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

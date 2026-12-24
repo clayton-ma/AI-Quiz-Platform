@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A narrow beam of ultrasound of intensity $I_0$ travels through three media of different acoustic impedances $Z_1$, $Z_2$ and $Z_3$ in turn. Assume that attenuation and absorption of ultrasound are negligible. What is the intensity of the ultrasound reflected from the interface between the media of acoustic impedances $Z_2$ and $Z_3$?",
+  "choices": [
+   "$\\left[1 - \\dfrac{(Z_2 - Z_1)^2}{(Z_2 + Z_1)^2}\\right]\\dfrac{(Z_3 - Z_2)^2}{(Z_3 + Z_2)^2}I_0$",
+   "$\\dfrac{(Z_2 - Z_1)^2}{(Z_2 + Z_1)^2}\\dfrac{(Z_3 - Z_2)^2}{(Z_3 + Z_2)^2}I_0$",
+   "$\\dfrac{(Z_2 - Z_1)^2}{(Z_2 + Z_1)^2}\\left[1 - \\dfrac{(Z_3 - Z_2)^2}{(Z_3 + Z_2)^2}\\right]I_0$",
+   "$\\left[1 - \\dfrac{(Z_2 - Z_1)^2}{(Z_2 + Z_1)^2}\\right]\\left[1 - \\dfrac{(Z_3 - Z_2)^2}{(Z_3 + Z_2)^2}\\right]I_0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Transmitted into medium 2: $\\left[1 - \\dfrac{(Z_2 - Z_1)^2}{(Z_2 + Z_1)^2}\\right]I_0$.",
+   "A fraction $\\dfrac{(Z_3 - Z_2)^2}{(Z_3 + Z_2)^2}$ of this is reflected at the 2–3 interface: A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

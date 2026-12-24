@@ -1,0 +1,430 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I": {
+    "choice": [
+     8.5,
+     8,
+     7.5,
+     8.8
+    ]
+   },
+   "Is": {
+    "expr": "I/10"
+   },
+   "It": {
+    "expr": "1.1*I"
+   },
+   "Vx": {
+    "expr": "9 - I"
+   },
+   "Rx": {
+    "expr": "(9 - I)/(1.1*I)*1000"
+   }
+  },
+  "original": {
+   "I": 8.5
+  },
+  "stem": "A circuit for measuring the resistance of resistor X connected across P and Q: between junctions D and C there are two parallel branches, (i) D → A → resistor R (1 kΩ) → ammeter (0–10 mA) → B → C, and (ii) resistor S (10 kΩ) from D to C; a switch, a 9 V cell (positive terminal towards D), P, resistor X and Q are connected in series from D round to C. The internal resistance of the 9 V cell and that of the ammeter are negligible.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.8,
+    6.8,
+    -0.8,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      1.6,
+      4
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      1.6,
+      4
+     ],
+     "to": [
+      2.8,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      4.4
+     ],
+     "text": "R (1 kΩ)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.8,
+      4
+     ],
+     "to": [
+      3.4,
+      4
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      3.4,
+      4
+     ],
+     "to": [
+      4.4,
+      4
+     ],
+     "label": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      4.75
+     ],
+     "text": "0–10 mA"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      4
+     ],
+     "to": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      2.4,
+      2.4
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2.4,
+      2.4
+     ],
+     "to": [
+      3.6,
+      2.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.8
+     ],
+     "text": "S (10 kΩ)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      2.4
+     ],
+     "to": [
+      6,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      0,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      4
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.2,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      1.2,
+      0
+     ],
+     "to": [
+      1.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.45
+     ],
+     "text": "9 V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.4
+     ],
+     "text": "P"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      4.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      0.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.8,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -0.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      4.1
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      4.1
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      2.4
+     ],
+     "text": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      2.4
+     ],
+     "text": "C"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      2.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      2.4
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "When the switch is closed, the ammeter reads {{I}} mA. What is the p.d. between A and B?",
+    "answer": "${{I|sfz(2)}}$ V",
+    "steps": [
+     "The ammeter has negligible resistance, so $V_{AB} = IR = ({{I}} \\times 10^{-3})(1000) = {{I|sfz(2)}}$ V"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Find the current passing through resistor S.",
+    "answer": "{{Is|sf(3)}} mA",
+    "steps": [
+     "S is connected between D and C, which are joined by wires to A and B, so the p.d. across S is also ${{I|sfz(2)}}$ V.",
+     "$I_S = \\dfrac{ {{I|sfz(2)}} }{10000} = {{Is|sf(3)}}$ mA"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Indicate the direction of current in each of the three branches via C.",
+    "answer": "From B into C ({{I}} mA), from S into C ({{Is|sf(3)}} mA); out of C towards Q ({{It|sf(3)}} mA).",
+    "steps": [
+     "Conventional current leaves the positive terminal towards D, splits through R (via A, B) and S, and rejoins at C.",
+     "So currents flow into C from B and from S, and out of C down to Q through X: {{It|sf(3)}} mA."
+    ]
+   },
+   {
+    "label": "a(iv)",
+    "marks": 2,
+    "text": "Deduce the p.d. across resistor X. Hence, find the resistance of X.",
+    "answer": "${{Vx|sfz(2)}}$ V; {{Rx|sf(3)}} Ω",
+    "steps": [
+     "The cell’s 9 V is shared between the parallel part (${{I|sfz(2)}}$ V) and X: $V_X = 9 - {{I|sfz(2)}} = {{Vx|sfz(2)}}$ V.",
+     "Current in X $= {{I}} + {{Is|sf(3)}} = {{It|sf(3)}}$ mA, so $R_X = \\dfrac{ {{Vx|sfz(2)}} }{ {{It|sf(3)}} \\times 10^{-3} } = {{Rx|sf(3)}}$ Ω"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "State the purpose of connecting resistor R in series with the ammeter.",
+    "answer": "To limit the current through the ammeter so that it stays within its range (protect the ammeter), even when X is very small.",
+    "steps": [
+     "R limits the current through the ammeter to within its 0–10 mA range (it protects the meter when X is small)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

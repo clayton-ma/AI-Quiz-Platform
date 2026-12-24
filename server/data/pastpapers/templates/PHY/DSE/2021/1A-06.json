@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement below about a raindrop falling at a constant terminal velocity is correct?",
+  "choices": [
+   "No work is done on the raindrop by the gravitational force.",
+   "As the raindrop falls, all its gravitational potential energy loss is converted into kinetic energy gain.",
+   "The only force acting on the raindrop is its weight.",
+   "No net force is acting on the raindrop."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "At terminal velocity the air resistance balances the weight, so the net force is zero (D).",
+   "Gravity still does work (the drop moves downward); the KE is constant, so the lost PE becomes internal energy via air resistance."
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM4"
+ ]
+}

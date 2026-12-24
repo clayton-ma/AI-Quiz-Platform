@@ -1,0 +1,333 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When a point charge +Q is placed at X as shown, the strength of the electric field at Y is $E_0$ (Y is 2 squares to the right of X). If, instead, W and Z (each 2 squares to the left of Y and 2 squares above and below it respectively) are each placed with a point charge of +Q, what will be the electric field strength at Y? Note: $\\sin 45° = \\cos 45° = \\tfrac{\\sqrt 2}{2}$",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -0.9,
+    11.2,
+    -0.5,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      2
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      2
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      2.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      0
+     ],
+     "to": [
+      6.6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.6,
+      0
+     ],
+     "to": [
+      7.6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.6,
+      0
+     ],
+     "to": [
+      8.6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9.6,
+      0
+     ],
+     "to": [
+      9.6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.6,
+      0
+     ],
+     "to": [
+      10.6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      0
+     ],
+     "to": [
+      10.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      1
+     ],
+     "to": [
+      10.6,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      2
+     ],
+     "to": [
+      10.6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      3
+     ],
+     "to": [
+      10.6,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      4
+     ],
+     "to": [
+      10.6,
+      4
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.6,
+      4
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      6.1,
+      4.1
+     ],
+     "text": "W"
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.6,
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      6.1,
+      -0.1
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "point",
+     "at": [
+      8.6,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      2.3
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\tfrac{\\sqrt 2}{2}E_0$",
+   "$E_0$",
+   "$\\sqrt 2 E_0$",
+   "$2E_0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "W and Z are each $2\\sqrt 2$ squares from Y, i.e. $\\sqrt 2$ times as far as X was: each field is $\\dfrac{E_0}{2}$.",
+   "The vertical components cancel; the horizontal components add: $E = 2 \\times \\dfrac{E_0}{2}\\cos 45° = \\dfrac{\\sqrt 2}{2}E_0$"
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

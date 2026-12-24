@@ -1,0 +1,128 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "d": {
+    "expr": "[30, 36, 45, 40, 25][ti]"
+   },
+   "t": {
+    "expr": "[0.04, 0.048, 0.06, 0.055, 0.034][ti]"
+   },
+   "p1": {
+    "choice": [
+     18.5,
+     20,
+     16,
+     22
+    ]
+   },
+   "T2": {
+    "choice": [
+     20,
+     15,
+     18
+    ]
+   },
+   "Vc": {
+    "choice": [
+     0.012,
+     0.01,
+     0.015
+    ]
+   },
+   "Vb": {
+    "choice": [
+     0.015,
+     0.01,
+     0.012
+    ]
+   },
+   "v": {
+    "expr": "2*d/t"
+   },
+   "ps": {
+    "expr": "1 + d/10"
+   },
+   "p2": {
+    "expr": "p1*(T2 + 273)/300"
+   },
+   "dp": {
+    "expr": "(1 + d/10)*Vb/Vc"
+   },
+   "nb": {
+    "expr": "floor((p1*(T2 + 273)/300 - (1 + d/10))/((1 + d/10)*Vb/Vc))"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "p1": 18.5,
+   "T2": 20,
+   "Vc": 0.012,
+   "Vb": 0.015
+  },
+  "constraints": [
+   "nb >= 1 and nb <= 6"
+  ],
+  "stem": "A diver makes a sound by tapping a metal cylinder at sea level. Within a time of {{t}} s, the sound goes vertically to the seabed {{d}} m below and echoes back to the sea level.\nThe metal cylinder of volume {{Vc}} m$^3$ contains compressed gas under a pressure of ${{p1|sfz(3)}}$ atm and is initially at sea level, where the pressure is 1.0 atm and the temperature is 27 °C. The diver then brings the cylinder to the seabed where the pressure is ${{ps|sfz(2)}}$ atm and the temperature is {{T2}} °C. Assume that the volume of the cylinder remains unchanged. Given: atmospheric pressure 1.0 atm = 1.01 × $10^5$ Pa",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Estimate the speed of sound in sea water.",
+    "answer": "{{v|sf(3)}} m s$^{-1}$",
+    "steps": [
+     "The sound travels $2 \\times {{d}} = {{2*d}}$ m in {{t}} s: $v = \\dfrac{ {{2*d}} }{ {{t}} } = {{v|sf(3)}}$ m s$^{-1}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Show that at the seabed the pressure in the cylinder becomes {{p2|sf(3)}} atm.",
+    "answer": "{{p2|sf(3)}} atm",
+    "steps": [
+     "Constant volume: $\\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2}$ (kelvin): $p_2 = {{p1|sfz(3)}} \\times \\dfrac{ {{T2 + 273}} }{300} = {{p2|sf(3)}}$ atm"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Explain the pressure drop in the cylinder using the kinetic theory.",
+    "answer": "Lower temperature → lower mean KE (speed) of the molecules → they hit the walls less often and with smaller momentum change → smaller force per unit area.",
+    "steps": [
+     "The temperature falls, so the mean kinetic energy (and speed) of the gas molecules decreases.",
+     "The molecules collide with the walls less frequently and with a smaller change of momentum each time, so the force on the walls, and hence the pressure, decreases."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The diver then inflates identical balloons each to a volume of {{Vb}} m$^3$ by using the cylinder of compressed gas at the seabed. Assume that the balloons are inflated slowly so that the temperature of the gas remains unchanged and the final pressure in the balloon equals that at the seabed. Show that the gas pressure in the cylinder decreases by ${{dp|sfz(2)}}$ atm after inflating one balloon.",
+    "answer": "${{dp|sfz(2)}}$ atm",
+    "steps": [
+     "Gas moved into one balloon: $pV = {{ps|sfz(2)}} \\times {{Vb}}$ atm m$^3$ (isothermal).",
+     "In the cylinder (fixed volume {{Vc}} m$^3$): $\\Delta p \\times {{Vc}} = {{ps|sfz(2)}} \\times {{Vb}}$, so $\\Delta p = {{dp|sfz(2)}}$ atm"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Hence, find the total number of balloons that the diver can inflate completely.",
+    "answer": "{{nb}}",
+    "steps": [
+     "A balloon can be filled only while the cylinder pressure stays at least ${{ps|sfz(2)}}$ atm: ${{p2|sf(3)}} - n({{dp|sfz(2)}}) \\ge {{ps|sfz(2)}}$",
+     "$n \\le \\dfrac{ {{p2 - ps|sf(3)}} }{ {{dp|sfz(2)}} } = {{(p2 - ps)/dp|sf(3)}}$, so {{nb}} balloon{{nb == 1 ? '' : 's'}} can be inflated completely."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM1",
+  "HG4"
+ ]
+}

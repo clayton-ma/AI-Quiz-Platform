@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pw": {
+    "choice": [
+     150,
+     200,
+     250,
+     100
+    ]
+   },
+   "tm": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "mg": {
+    "choice": [
+     16,
+     20,
+     12,
+     25,
+     30
+    ]
+   },
+   "mw": {
+    "choice": [
+     100,
+     150,
+     200
+    ]
+   },
+   "T0": {
+    "choice": [
+     20,
+     18,
+     22
+    ]
+   },
+   "dT": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "l": {
+    "expr": "Pw*tm*60/(mg/1000)"
+   },
+   "Cs": {
+    "expr": "mw/1000*4200*dT/(100 - T0 - dT)"
+   }
+  },
+  "original": {
+   "Pw": 150,
+   "tm": 5,
+   "mg": 16,
+   "mw": 100,
+   "T0": 20,
+   "dT": 2
+  },
+  "constraints": [
+   "l >= 2.1e6 and l <= 3.0e6"
+  ],
+  "stem": "A {{Pw}} W immersion heater is used to keep the water in a large beaker boiling under standard atmospheric pressure. In {{tm}} minutes, {{mg}} g of water boils away. Neglect any heat loss to surroundings.\nA student puts a small metal sphere in the boiling water. After a few minutes, the sphere is quickly transferred to a polystyrene cup containing {{mw}} g of water at a temperature of {{T0}} °C. The cup of water is stirred gently and its highest temperature attained is {{T0 + dT}} °C. Given: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the specific latent heat of vaporization of water, l.",
+    "answer": "${{l|sci(3)}}$ J kg$^{-1}$",
+    "steps": [
+     "$Pt = ml$: $l = \\dfrac{ {{Pw}} \\times {{tm*60}} }{ {{mg/1000}} } = {{l|sci(3)}}$ J kg$^{-1}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Estimate the heat capacity C of the metal sphere.",
+    "answer": "{{Cs|sf(3)}} J °C$^{-1}$",
+    "steps": [
+     "The sphere starts at 100 °C (boiling water) and ends at {{T0 + dT}} °C. Heat lost by sphere = heat gained by water:",
+     "$C(100 - {{T0 + dT}}) = {{mw/1000}} \\times 4200 \\times {{dT}}$, so $C = {{Cs|sf(3)}}$ J °C$^{-1}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "In fact the sphere has carried with it some boiling water to the cup of water. Referring to this fact, explain whether the true value of C is higher or lower than the value calculated in (b).",
+    "answer": "Lower: part of the heat gained by the cup of water came from the boiling water carried over, so the sphere actually gave out less heat than assumed.",
+    "steps": [
+     "The boiling water carried over also cools down and gives heat to the water in the cup.",
+     "So the heat actually given out by the sphere is less than the value used in (b): the true C is lower."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "In order to reduce the error contributed by the polystyrene cup, another student suggests repeating the measurements using a copper cup of similar shape and size. Explain whether the suggestion is justified.",
+    "answer": "Not justified: copper is a good conductor with a larger heat capacity, so it absorbs more heat and loses more heat to the surroundings; the error increases.",
+    "steps": [
+     "Copper is a good conductor of heat, so more heat is lost to the surroundings through the cup.",
+     "A copper cup also has a larger heat capacity and absorbs more of the heat. The error would increase: not justified."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

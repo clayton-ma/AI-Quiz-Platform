@@ -1,0 +1,217 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When a copper rod PQ (P at the top) moves to the right with a constant velocity across a uniform magnetic field directed into the paper, an e.m.f. is induced across the rod. Which of the following statements is/are correct?\n(1) The magnitude of the induced e.m.f. depends on the length of the rod.\n(2) Rod PQ acts like a cell providing an e.m.f. with P being its positive terminal.\n(3) There is a force acting on the rod to oppose its motion.",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -1.4,
+    4.4,
+    -1.6,
+    1.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.4,
+       -1
+      ],
+      [
+       0.6,
+       -1
+      ],
+      [
+       0.6,
+       1
+      ],
+      [
+       0.4,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.35
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -1.4
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      0.6
+     ],
+     "to": [
+      1.6,
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      -0.6
+     ],
+     "to": [
+      1.6,
+      -0.6
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\varepsilon = Blv$ depends on the length l (1) correct.",
+   "By the right-hand rule (or Fleming’s right-hand rule) positive charges are pushed towards P, so P is the positive terminal (2) correct.",
+   "The rod is not part of a closed circuit, so no current flows and no magnetic force opposes the motion (3) incorrect."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

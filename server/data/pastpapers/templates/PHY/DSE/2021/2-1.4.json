@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about apparent magnitude and absolute magnitude is INCORRECT?",
+  "choices": [
+   "The absolute magnitude of a star can be larger than its apparent magnitude.",
+   "The absolute magnitude of a star can be smaller than its apparent magnitude.",
+   "If the absolute magnitude of a star equals the apparent magnitude of another star, the energy received per unit time per unit area from these two stars must be equal.",
+   "If the apparent magnitude of a star equals the apparent magnitude of another star, the energy received per unit time per unit area from these two stars must be equal."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "A and B: the absolute magnitude is larger or smaller than the apparent magnitude depending on whether the star is nearer or farther than 10 pc.",
+   "D: equal apparent magnitudes mean equal observed brightness (flux).",
+   "C is incorrect: the absolute magnitude refers to the star placed at 10 pc, not to the flux actually received from it."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

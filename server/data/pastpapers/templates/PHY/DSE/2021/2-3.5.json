@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Walls X and Y having the same area are made of the same material, with Y thicker than X. If the temperature difference between the two faces of each wall is the same, X and Y have the same\n(1) thermal conductivity.\n(2) thermal transmittance (U-value).\n(3) rate of heat transfer by conduction.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Thermal conductivity k is a property of the material: same (1).",
+   "$U = \\dfrac{k}{d}$ is smaller for the thicker wall Y, so (2) and the rate $UA\\Delta T$ (3) differ. (1) only."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

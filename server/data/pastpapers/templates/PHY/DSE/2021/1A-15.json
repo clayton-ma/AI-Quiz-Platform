@@ -1,0 +1,163 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the set-up below, different stationary wave patterns are formed on an elastic string by adjusting the frequency f of the vibrator. Which statements are correct when f increases?\n(1) The number of antinodes increases.\n(2) The speed of the waves on the string increases.\n(3) The frequency of the waves produced in air by the string increases.",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -1.2,
+    8.8,
+    -0.4,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       0
+      ],
+      [
+       0.3,
+       0
+      ],
+      [
+       0.3,
+       0.8
+      ],
+      [
+       -0.3,
+       0.8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.08,
+       0.8
+      ],
+      [
+       0.08,
+       0.8
+      ],
+      [
+       0.08,
+       2
+      ],
+      [
+       -0.08,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.7,
+       0
+      ],
+      [
+       8.1,
+       0
+      ],
+      [
+       8.1,
+       0.3
+      ],
+      [
+       7.7,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.82,
+       0.3
+      ],
+      [
+       7.98,
+       0.3
+      ],
+      [
+       7.98,
+       2.6
+      ],
+      [
+       7.82,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      8.6,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.9 + 0.45*sin(3*pi*x/7.8)",
+     "domain": [
+      0.08,
+      7.82
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.9 - 0.45*sin(3*pi*x/7.8)",
+     "domain": [
+      0.08,
+      7.82
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2.4
+     ],
+     "text": "vibrator"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.2,
+      2.9
+     ],
+     "text": "stand"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The wave speed on the string depends only on the tension and the string’s mass per unit length: unchanged (2) wrong.",
+   "$\\lambda = \\dfrac{v}{f}$ decreases, so more loops fit: more antinodes (1) correct.",
+   "The string vibrates at f, so the sound produced has the higher frequency (3) correct."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "l1": {
+    "expr": "[675, 600, 630, 660, 650][ti]"
+   },
+   "l2": {
+    "expr": "[450, 400, 420, 440, 420][ti]"
+   },
+   "i": {
+    "choice": [
+     30,
+     40,
+     45,
+     35
+    ]
+   },
+   "mg": {
+    "choice": [
+     9,
+     4,
+     3,
+     7
+    ]
+   },
+   "D": {
+    "choice": [
+     1,
+     1.2,
+     0.8
+    ]
+   },
+   "f": {
+    "expr": "3e8/(l1*1e-9)"
+   },
+   "n": {
+    "expr": "l1/l2"
+   },
+   "th": {
+    "expr": "asind(sind(i)*l2/l1)"
+   },
+   "u": {
+    "expr": "D/(mg + 1)"
+   },
+   "fl": {
+    "expr": "D*mg/(mg + 1)^2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "i": 30,
+   "mg": 9,
+   "D": 1
+  },
+  "stem": "(a) When red light of wavelength λ = {{l1}} nm is incident at an angle of {{i}}° from air to glass, refraction occurs such that its wavelength in glass becomes λ’ = {{l2}} nm while the angle of refraction is θ.\n(b) A system projects a transparent photographic slide O onto a screen using a convex lens L. The slide and the screen are {{D}} m apart. A beam of white light illuminates the slide. The position of lens L is adjusted until a sharp image of O magnified linearly to {{mg}} times is formed on the screen.",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -1.4,
+    11.4,
+    -1.6,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      0.6
+     ],
+     "to": [
+      -0.2,
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      0.2
+     ],
+     "to": [
+      -0.2,
+      0.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      -0.2
+     ],
+     "to": [
+      -0.2,
+      -0.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.08,
+       -0.6
+      ],
+      [
+       0.08,
+       -0.6
+      ],
+      [
+       0.08,
+       0.6
+      ],
+      [
+       -0.08,
+       0.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.95
+     ],
+     "text": "O"
+    },
+    {
+     "type": "component",
+     "kind": "lens",
+     "from": [
+      "10/(mg + 1)",
+      -0.9
+     ],
+     "to": [
+      "10/(mg + 1)",
+      0.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "10/(mg + 1)",
+      1.2
+     ],
+     "text": "L"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -1.4
+     ],
+     "to": [
+      10,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.6,
+      -1.4
+     ],
+     "text": "screen"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -1.2
+     ],
+     "to": [
+      0,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -1.2
+     ],
+     "to": [
+      10,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -1.5
+     ],
+     "text": "{{D}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      10.8,
+      0
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "What is the frequency of the red light in glass?",
+    "answer": "${{f|sci(3)}}$ Hz",
+    "steps": [
+     "The frequency does not change on refraction: $f = \\dfrac{c}{\\lambda} = \\dfrac{3 \\times 10^8}{ {{l1}} \\times 10^{-9} } = {{f|sci(3)}}$ Hz"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Find θ.",
+    "answer": "{{th|sf(3)}}°",
+    "steps": [
+     "$n = \\dfrac{\\lambda}{\\lambda'} = \\dfrac{ {{l1}} }{ {{l2}} } = {{n|sf(3)}}$",
+     "$\\sin {{i}}° = n\\sin\\theta$: $\\theta = {{th|sf(3)}}°$"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "If the red light is replaced by blue light, θ will decrease. Compare the refractive index of glass for the red light and blue light.",
+    "answer": "The refractive index for blue light is larger than for red light.",
+    "steps": [
+     "Smaller θ for the same angle of incidence means larger $n = \\dfrac{\\sin i}{\\sin\\theta}$: n(blue) > n(red)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "State the nature of this magnified image.",
+    "answer": "real (and inverted)",
+    "steps": [
+     "It is formed on a screen, so it is real (and inverted)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Find the separation between O and L.",
+    "answer": "{{u|sf(3)}} m",
+    "steps": [
+     "$v = {{mg}}u$ and $u + v = {{D}}$ m, so $u = \\dfrac{ {{D}} }{ {{mg + 1}} } = {{u|sf(3)}}$ m"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 5,
+    "text": "Draw a ray diagram to show how the image of slide O is formed on the screen. Locate the focus F of lens L on your diagram and find the focal length of L.",
+    "answer": "f = {{fl*100|sf(3)}} cm",
+    "steps": [
+     "Draw a ray from the top of O through the optical centre to the screen (undeviated), and a ray parallel to the axis refracted to meet it on the screen; it crosses the axis at F.",
+     "By the lens formula: $\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v}$ with $u = {{u|sf(3)}}$ m, $v = {{D - u|sf(3)}}$ m: $f = \\dfrac{uv}{u + v} = {{fl|sf(3)}}$ m $= {{fl*100|sf(3)}}$ cm"
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 2,
+    "text": "When a black-and-white slide is projected onto the screen, the image has colour edges. Explain briefly. (Hint: the lens is made of glass.)",
+    "answer": "Dispersion: glass has different refractive indices for different colours, so they are focused at different points (chromatic aberration).",
+    "steps": [
+     "The refractive index of glass depends on the colour (wavelength) of light, so white light is dispersed by the lens.",
+     "The colours are focused at slightly different positions, so the edges of the image are coloured (chromatic aberration)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Stars X and Y are of equal apparent brightness. Parallax of star X is {{k == 2 ? 'twice' : k + ' times'}} that of star Y. What is the ratio $\\dfrac{\\text{luminosity of star } X}{\\text{luminosity of star } Y}$?",
+  "choices": [
+   "$\\dfrac{1}{ {{k^2}} }$",
+   "$\\dfrac{1}{ {{k}} }$",
+   "{{k}}",
+   "{{k^2}}"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Distance $d \\propto \\dfrac{1}{p}$: $d_X = \\dfrac{d_Y}{ {{k}} }$.",
+   "Equal brightness $b = \\dfrac{L}{4\\pi d^2}$ means $L \\propto d^2$: $\\dfrac{L_X}{L_Y} = \\dfrac{1}{ {{k^2}} }$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "IP": {
+    "expr": "[0.3, 0.6, 0.4, 0.2, 0.6, 0.5][ti]"
+   },
+   "a": {
+    "expr": "[10, 10, 15, 5, 8, 6][ti]"
+   },
+   "b": {
+    "expr": "[5, 5, 5, 5, 4, 4][ti]"
+   },
+   "I": {
+    "expr": "IP*b/(a + b)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure below, PQR is a straight line with PQ = {{a}} cm and QR = {{b}} cm. A long straight wire carrying a current of {{IP}} A (directed into the paper) is placed at P. When another long straight wire carrying a current I is placed at Q, the resultant magnetic field at R becomes zero. Determine the direction and magnitude of I.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.8,
+    "(a + b)/5 + 0.8",
+    -1.2,
+    0.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.14,
+      -0.14
+     ],
+     "to": [
+      0.14,
+      0.14
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.14,
+      0.14
+     ],
+     "to": [
+      0.14,
+      -0.14
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      "a/5",
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "point",
+     "at": [
+      "(a + b)/5",
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0
+     ],
+     "to": [
+      "a/5 - 0.2",
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a/5 + 0.2",
+      0
+     ],
+     "to": [
+      "(a + b)/5",
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a/5",
+      0.5
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(a + b)/5",
+      0.5
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a/10",
+      -0.6
+     ],
+     "to": [
+      0,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a/10",
+      -0.6
+     ],
+     "to": [
+      "a/5",
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "a/10",
+      -0.95
+     ],
+     "text": "{{a}} cm"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a/5 + b/10",
+      -0.6
+     ],
+     "to": [
+      "a/5",
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a/5 + b/10",
+      -0.6
+     ],
+     "to": [
+      "(a + b)/5",
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "a/5 + b/10",
+      -0.95
+     ],
+     "text": "{{b}} cm"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "direction of I",
+    "magnitude of I"
+   ],
+   "rows": [
+    [
+     "A.",
+     "into the paper",
+     "{{I|sf(2)}} A"
+    ],
+    [
+     "B.",
+     "into the paper",
+     "{{IP*(a + b)/b|sf(2)}} A"
+    ],
+    [
+     "C.",
+     "out of the paper",
+     "{{I|sf(2)}} A"
+    ],
+    [
+     "D.",
+     "out of the paper",
+     "{{IP*(a + b)/b|sf(2)}} A"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$B = \\dfrac{\\mu_0 I}{2\\pi r}$. R lies outside both wires on the same side, so the fields cancel only if the currents are in opposite directions: I is out of the paper.",
+   "$\\dfrac{ {{IP}} }{ {{a + b}} } = \\dfrac{I}{ {{b}} }$, so $I = {{I|sf(2)}}$ A"
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

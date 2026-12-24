@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     5,
+     4,
+     6,
+     8
+    ]
+   },
+   "ef": {
+    "choice": [
+     15,
+     18,
+     20,
+     12
+    ]
+   },
+   "ans": {
+    "expr": "1366*(1 - 0.268)*A*ef/100"
+   }
+  },
+  "original": {
+   "A": 5,
+   "ef": 15
+  },
+  "stem": "Even on a clear day, the atmosphere absorbs at least 26.8% of solar power. Find the maximum power output of a solar panel of area {{A}} m$^2$ which has an efficiency of {{ef}}%. Given: solar constant = 1366 W m$^{-2}$",
+  "choices": [
+   "{{1366*0.268*A*ef/100|sf(3)}} W",
+   "{{ans|sf(3)}} W",
+   "{{1366*0.268*A*(1 - ef/100)|sf(3)}} W",
+   "{{1366*0.732*A*(1 - ef/100)|sf(3)}} W"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Solar intensity reaching the ground at most $1366 \\times (1 - 0.268) = {{1366*0.732|sf(4)}}$ W m$^{-2}$.",
+   "$P = {{1366*0.732|sf(4)}} \\times {{A}} \\times {{ef/100}} = {{ans|sf(3)}}$ W"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

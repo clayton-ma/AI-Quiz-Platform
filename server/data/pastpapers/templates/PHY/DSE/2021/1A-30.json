@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "a": {
+    "expr": "[720, 720, 720, 600, 600, 500, 500][ti]"
+   },
+   "b": {
+    "expr": "[480, 480, 480, 400, 400, 700, 700][ti]"
+   },
+   "c": {
+    "expr": "[40, 40, 40, 20, 20, 30, 30][ti]"
+   },
+   "d": {
+    "expr": "[30, 30, 30, 25, 25, 20, 20][ti]"
+   },
+   "k": {
+    "expr": "[3, 2, 1, 0, 3, 2, 1][ti]"
+   },
+   "V": {
+    "expr": "[6, 8, 10, 8, 6, 6, 9.6][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The figure below represents a multi-tapped transformer. The number of turns between the various ‘tapping points’ are indicated: on the primary side PQ = {{a}} turns and QR = {{b}} turns; on the secondary side XY = {{c}} turns and YZ = {{d}} turns. Which connections should be used for stepping down a voltage from 240 V to {{V}} V?",
+  "table": {
+   "header": [
+    "",
+    "primary coil",
+    "secondary coil"
+   ],
+   "rows": [
+    [
+     "A.",
+     "PQ",
+     "XY"
+    ],
+    [
+     "B.",
+     "PQ",
+     "YZ"
+    ],
+    [
+     "C.",
+     "PR",
+     "XY"
+    ],
+    [
+     "D.",
+     "PR",
+     "YZ"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{V_s}{V_p} = \\dfrac{N_s}{N_p}$, so we need $\\dfrac{N_p}{N_s} = \\dfrac{240}{ {{V}} } = {{240/V|sf(3)}}$.",
+   "PQ/XY $= {{a/c|sf(3)}}$, PQ/YZ $= {{a/d|sf(3)}}$, PR/XY $= {{(a + b)/c|sf(3)}}$, PR/YZ $= {{(a + b)/d|sf(3)}}$: choose the matching pair."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

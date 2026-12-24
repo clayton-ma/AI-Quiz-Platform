@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about the Doppler shift of the blackbody radiation from a source moving away from the Earth is/are correct? (The graph of power per unit area per wavelength against wavelength for a stationary source peaks in the visible region.)\n(1) The peak of the blackbody radiation curve observed shifts to the right.\n(2) The temperature of the source inferred from the observation is cooler than the actual value.\n(3) The colour of the source observed looks different from that of a stationary source.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A receding source is red-shifted: all wavelengths, including the peak, become longer (1).",
+   "By Wien’s law $\\lambda_{max}T = \\text{const}$ the inferred temperature is lower (2), and the light looks redder (3). All correct."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

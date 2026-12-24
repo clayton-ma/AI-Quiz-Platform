@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "tc": {
+    "choice": [
+     12,
+     10,
+     8
+    ]
+   },
+   "vB": {
+    "choice": [
+     70,
+     60,
+     80
+    ]
+   },
+   "Ic": {
+    "expr": "95000/(220*tc)"
+   },
+   "KE": {
+    "expr": "0.5*2500*(100/3.6)^2"
+   },
+   "eff": {
+    "expr": "0.5*2500*(100/3.6)^2/(300e3*5.5)"
+   },
+   "PB": {
+    "expr": "66/(414/vB)"
+   }
+  },
+  "original": {
+   "tc": 12,
+   "vB": 70
+  },
+  "stem": "Some information of electric vehicles A and B is tabulated below.",
+  "table": {
+   "header": [
+    "electric vehicle",
+    "battery capacity / kW h",
+    "maximum driving range / km",
+    "mass / kg",
+    "time from 0 to 100 km h⁻¹ / s",
+    "peak power / kW"
+   ],
+   "rows": [
+    [
+     "A",
+     "95",
+     "326",
+     "2500",
+     "5.5",
+     "300"
+    ],
+    [
+     "B",
+     "66",
+     "414",
+     "1620",
+     "6.5",
+     "150"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Although the battery capacity of A is higher, its maximum driving range is shorter than that of B. State a possible reason and explain why.",
+    "answer": "A is much heavier: more energy is needed to accelerate it (and to overcome rolling resistance) per km travelled.",
+    "steps": [
+     "A has a larger mass (2500 kg vs 1620 kg), so it needs more energy to gain the same speed and to overcome resistance (friction increases with weight); it uses more energy per km."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose a charging voltage of 220 V is provided, estimate the minimum charging current required for charging the battery of vehicle A from completely discharged to fully charged in {{tc}} hours.",
+    "answer": "{{Ic|sf(3)}} A",
+    "steps": [
+     "Power $= \\dfrac{95 \\text{ kW h}}{ {{tc}} \\text{ h}} = {{95/tc|sf(3)}}$ kW; $I = \\dfrac{P}{V} = \\dfrac{ {{95000/tc|sf(4)}} }{220} = {{Ic|sf(3)}}$ A"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Explain why in practice the charging current required is larger than that found in (b)(i).",
+    "answer": "Some energy is lost as heat in the charger, cables and battery (charging efficiency < 100%).",
+    "steps": [
+     "Charging is not 100% efficient: energy is wasted as heat in the cables, charger and battery, so more electrical energy (larger current) is needed."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Referring to all the information given, estimate the energy efficiency of vehicle A. You may assume that the vehicle is operating at its peak power.",
+    "answer": "{{eff*100|sf(3)}}%",
+    "steps": [
+     "KE gained $= \\tfrac{1}{2}(2500)\\left(\\dfrac{100}{3.6}\\right)^2 = {{KE|sci(3)}}$ J; energy supplied $= (300 \\times 10^3)(5.5) = 1.65 \\times 10^6$ J",
+     "Efficiency $= \\dfrac{ {{KE|sci(3)}} }{1.65 \\times 10^6} = {{eff*100|sf(3)}}\\%$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Estimate the average output power from the battery of vehicle B if its average speed is {{vB}} km h$^{-1}$ in the maximum driving range test.",
+    "answer": "{{PB|sf(3)}} kW",
+    "steps": [
+     "Time $= \\dfrac{414}{ {{vB}} } = {{414/vB|sf(3)}}$ h; $P = \\dfrac{66}{ {{414/vB|sf(3)}} } = {{PB|sf(3)}}$ kW"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Discuss in which of the driving modes below the regenerative braking system has the highest effectiveness: Mode 1 – driving at a few km per hour in often stop-and-go traffic conditions; Mode 2 – driving in a city with smooth traffic regulated by traffic lights; Mode 3 – driving on a highway.",
+    "answer": "Mode 2: braking is frequent and from moderate speeds, so much KE is recovered. Mode 1 has little KE (low speed); Mode 3 seldom brakes.",
+    "steps": [
+     "Regenerative braking recovers the vehicle’s KE when it brakes.",
+     "Mode 1: speeds are very low, so little KE is available; Mode 3: braking is rare. Mode 2 has frequent braking from moderate speeds, so the most energy is recovered."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A block of weight W is at rest on a horizontal ground as shown. The force acting on the block by the ground is R. Which of the following statements is/are correct?\n(1) R and W are opposite in direction.\n(2) R and W are equal in magnitude.\n(3) R and W is an action-reaction pair.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -2.4,
+    3.4,
+    -1.6,
+    2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.8,
+       0
+      ],
+      [
+       0.8,
+       0
+      ],
+      [
+       0.8,
+       1.5
+      ],
+      [
+       -0.8,
+       1.5
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      0.2
+     ],
+     "text": "ground"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.75
+     ],
+     "to": [
+      0,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      -1.25
+     ],
+     "text": "W"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The block is in equilibrium: R (upward) balances W (downward), so they are opposite and equal: (1) and (2) correct.",
+   "They act on the same body, so they are not an action-reaction pair (the reaction to W is the block’s pull on the Earth): (3) incorrect."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

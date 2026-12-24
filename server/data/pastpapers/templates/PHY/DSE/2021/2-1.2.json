@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     2,
+     3,
+     5,
+     6
+    ]
+   }
+  },
+  "original": {
+   "q": 2
+  },
+  "stem": "Planets X and Y orbit a star in different circular orbits. What is the ratio of their orbital radii $\\dfrac{\\text{radius } X}{\\text{radius } Y}$ if the ratio of their period is $\\dfrac{\\text{period } X}{\\text{period } Y} = {{q^3}}$?",
+  "choices": [
+   "$\\dfrac{1}{ {{q^2}} }$",
+   "{{q^2}}",
+   "$\\dfrac{1}{ {{q^4}}\\sqrt{ {{q}} } }$",
+   "${{q^4}}\\sqrt{ {{q}} }$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Kepler’s third law: $T^2 \\propto r^3$, so $\\dfrac{r_X}{r_Y} = \\left(\\dfrac{T_X}{T_Y}\\right)^{2/3} = {{q^3}}^{2/3} = {{q^2}}$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

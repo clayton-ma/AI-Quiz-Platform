@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     420,
+     480,
+     360,
+     540
+    ]
+   },
+   "hr": {
+    "choice": [
+     1200,
+     1000
+    ]
+   },
+   "Qc": {
+    "choice": [
+     2.54,
+     3.5,
+     2.2
+    ]
+   },
+   "cop": {
+    "expr": "Qc/(E/hr)"
+   }
+  },
+  "original": {
+   "E": 420,
+   "hr": 1200,
+   "Qc": 2.54
+  },
+  "constraints": [
+   "cop >= 4 and cop <= 10"
+  ],
+  "stem": "The energy label of a certain air-conditioner indicates an energy consumption of {{E}} kW h for {{hr}} hours operation per year, and a cooling capacity of ${{Qc|sfz(3)}}$ kW. Find the COP (coefficient of performance) of this air-conditioner.",
+  "choices": [
+   "{{cop*0.1543|sf(3)}}",
+   "{{cop*0.19|sf(3)}}",
+   "{{cop|sf(3)}}",
+   "{{cop*1.2245|sf(3)}}"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Electrical power input $= \\dfrac{ {{E}} }{ {{hr}} } = {{E/hr|sf(3)}}$ kW.",
+   "$COP = \\dfrac{\\text{cooling capacity}}{\\text{power input}} = \\dfrac{ {{Qc|sfz(3)}} }{ {{E/hr|sf(3)}} } = {{cop|sf(3)}}$"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

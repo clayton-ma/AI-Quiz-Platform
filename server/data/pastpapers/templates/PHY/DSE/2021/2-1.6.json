@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a snapshot of a group of galaxies (Galaxy 1 at the left, Galaxy 2 just below it, Galaxy 3 at the right and Galaxy 4 at the top). Which of the following statements is/are correct?\n(1) For observers in Galaxy 1, the absorption lines of Galaxy 4 shows a greater red shift than those of Galaxy 2.\n(2) For observers in Galaxy 2, Galaxy 4 is moving away at a higher speed than Galaxy 1 is.\n(3) For observers in Galaxy 3, Galaxy 1 and Galaxy 4 are moving away at roughly the same speed.",
+  "figure": {
+   "width": 180,
+   "equal": true,
+   "view": [
+    -0.6,
+    4.2,
+    -0.6,
+    4.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      3.7
+     ],
+     "text": "4"
+    },
+    {
+     "type": "point",
+     "at": [
+      0.3,
+      2.9
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.2,
+      2.8
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.1,
+      3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.6,
+      2.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      2.3
+     ],
+     "text": "3"
+    },
+    {
+     "type": "point",
+     "at": [
+      0.5,
+      1.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      1.6
+     ],
+     "text": "1"
+    },
+    {
+     "type": "point",
+     "at": [
+      0.8,
+      0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.05,
+      0.3
+     ],
+     "text": "2"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.7,
+      1.1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.4,
+      1.4
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Hubble’s law: from any galaxy, other galaxies recede with speeds proportional to their distances (greater speed → greater red shift).",
+   "(1) From 1, Galaxy 4 is farther than Galaxy 2. (2) From 2, Galaxy 4 is farther than Galaxy 1. (3) From 3, Galaxies 1 and 4 are at roughly equal distances. All correct."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

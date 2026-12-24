@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A graph shows the variation of the maximum kinetic energy K of the photoelectrons emitted from a certain metal with reciprocal of the wavelength 1/λ of the incident light: a straight line cutting the 1/λ axis at a positive intercept. How would the graph change if incident light of lower intensity is shone on another metal having a smaller work function?",
+  "table": {
+   "header": [
+    "",
+    "slope of the graph",
+    "intercept on horizontal axis"
+   ],
+   "rows": [
+    [
+     "A.",
+     "unchanged",
+     "larger"
+    ],
+    [
+     "B.",
+     "unchanged",
+     "smaller"
+    ],
+    [
+     "C.",
+     "smaller",
+     "larger"
+    ],
+    [
+     "D.",
+     "larger",
+     "smaller"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$K = hc\\left(\\dfrac{1}{\\lambda}\\right) - \\phi$: the slope hc is the same for every metal and does not depend on intensity.",
+   "The intercept $\\dfrac{\\phi}{hc}$ is smaller for a smaller work function. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

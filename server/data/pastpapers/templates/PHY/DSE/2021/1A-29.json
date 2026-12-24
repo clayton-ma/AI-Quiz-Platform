@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three mutually perpendicular coils (1), (2) and (3) are placed near a conducting wire carrying an a.c. along the z-axis direction: coil (1) is beside the wire on the x-axis, lying in the xz-plane; coil (2) is beside the wire on the y-axis, lying in the yz-plane; coil (3) is beside the wire on the y-axis, lying in the horizontal xy-plane. In which coil(s) would e.m.f. be induced?",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The magnetic field lines of a straight wire along z are circles in horizontal (xy) planes, centred on the wire.",
+   "On the x-axis the field is along ±y, perpendicular to coil (1); on the y-axis it is along ±x, perpendicular to coil (2): the changing flux induces e.m.f. in both.",
+   "Coil (3) is horizontal: the field lies in its plane, so no flux links it. (1) and (2) only."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

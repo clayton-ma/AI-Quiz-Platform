@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When diagnosing brain injuries, doctors use computed tomography (CT) scans to locate positions of internal bleeding. With reference to this context, which reasons given below for NOT using the respective imaging methods are correct?\n(1) X-ray radiography: due to its insufficient resolution.\n(2) Ultrasound scanning: as ultrasound cannot penetrate through the skull.\n(3) Endoscopy: as there is no cavity in the brain for inserting an endoscope.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Wrong reason: X-ray radiographs have good resolution; the problem is that the images of overlapping structures superpose and soft tissues show poor contrast.",
+   "(2) Correct: the skull reflects/absorbs most of the ultrasound.",
+   "(3) Correct: an endoscope must be inserted into a natural opening or cavity. (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Radionuclide imaging uses only γ radiations as\n(1) γ can be deflected by a magnetic field to incident on the patient at any angle.\n(2) γ has low ionizing power and causes less harm to cells.\n(3) γ has high penetrating power and is detectable outside the body.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "γ rays are uncharged, so they are not deflected by magnetic fields (1) wrong.",
+   "They are weakly ionizing (less harm) and very penetrating, so they leave the body and reach the gamma camera: (2) and (3)."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

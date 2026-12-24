@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pw": {
+    "choice": [
+     2000,
+     1800,
+     2200,
+     1500
+    ]
+   },
+   "tm": {
+    "choice": [
+     15,
+     20,
+     30,
+     45
+    ]
+   },
+   "pr": {
+    "choice": [
+     1.1,
+     1.2,
+     1,
+     1.3
+    ]
+   },
+   "E": {
+    "expr": "Pw/1000*tm/60"
+   }
+  },
+  "original": {
+   "Pw": 2000,
+   "tm": 15,
+   "pr": 1.1
+  },
+  "stem": "Read the following passage about eddy currents and answer the questions that follow.\nEddy currents are induced by changing magnetic fields. They flow in closed loops in conductors, perpendicular to the direction of the magnetic field. They are commonly applied in braking known as ‘eddy braking’. The heating effect of eddy currents is used in induction heating devices, such as induction cookers; however, in motors and transformers this heat is wasted, so eddy currents need to be minimized. Eddy currents can be removed by cracks or slits in the conductor, which prevent the current loops from circulating, so eddy currents can be used in detecting defects in materials.\n(a) A permanent magnet with north pole facing downwards is held stationary above a metal sheet which moves past it. Two eddy current loops are induced in the sheet, one on each side (left and right) of the region under the magnet: viewed from above, the loop on the left circulates clockwise and the loop on the right anticlockwise.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Briefly explain why eddy currents are induced and state whether the metal sheet is moving forward, backward, towards the left or towards the right.",
+    "answer": "The moving sheet cuts the magnetic field lines (the flux through parts of the sheet changes), inducing e.m.f.s and hence eddy currents; the sheet moves towards the right.",
+    "steps": [
+     "Parts of the sheet move into and out of the magnet’s field, so the magnetic flux through them changes and e.m.f.s are induced, driving eddy currents.",
+     "The clockwise loop (left) produces a downward field: it opposes a decreasing downward flux, so that part is leaving the magnet. The anticlockwise loop (right) opposes an increasing flux, so that part is approaching. The sheet moves towards the right."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "State the energy changes in the process in which the metal sheet is slowing down to stop.",
+    "answer": "Kinetic energy of the sheet → electrical energy (eddy currents) → internal (heat) energy.",
+    "steps": [
+     "KE of the sheet → electrical energy of the eddy currents → internal energy (heat) in the sheet."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "Although eddy braking has the advantage of being contactless, traditional frictional braking cannot be totally replaced by eddy braking. Why?",
+    "answer": "The braking force decreases as the speed decreases and becomes zero when the object stops, so it cannot bring it fully to rest or hold it.",
+    "steps": [
+     "The eddy current braking force depends on the relative speed: it becomes very small at low speed and zero at rest, so it cannot stop or hold the vehicle completely."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "An induction cooker of rating ‘220 V, {{Pw}} W’ operates for {{tm}} minutes. How much should be paid if 1 kW h of electrical energy costs ${{pr|sfz(2)}}$ dollars?",
+    "answer": "{{E*pr|dp(2)}} dollars",
+    "steps": [
+     "$E = Pt = {{Pw/1000}} \\text{ kW} \\times \\dfrac{ {{tm}} }{60} \\text{ h} = {{E|sf(3)}}$ kW h",
+     "Cost $= {{E|sf(3)}} \\times {{pr|sfz(2)}} = {{E*pr|dp(2)}}$ dollars"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "State a method to minimize eddy currents produced in the iron cores of motors and transformers.",
+    "answer": "Use laminated cores (thin insulated iron sheets).",
+    "steps": [
+     "Make the core from thin laminated sheets insulated from one another, which breaks up the eddy current paths."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "When there is a crack in a material, how would the magnetic field due to eddy currents change? Explain briefly.",
+    "answer": "It becomes weaker: the crack blocks the eddy current loops, so the eddy currents and their magnetic field decrease.",
+    "steps": [
+     "A crack interrupts the paths of the eddy currents, so they become smaller.",
+     "The magnetic field produced by the eddy currents therefore becomes weaker (changes), revealing the defect."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

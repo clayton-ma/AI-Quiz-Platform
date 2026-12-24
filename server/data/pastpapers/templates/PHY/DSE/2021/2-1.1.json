@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Referring to the figure below, an object at P is given a speed $v_P$ such that $v_1 < v_P < v_2$, where $v_1$ is the speed for the circular orbit passing through P and $v_2$ is the escape velocity from P. Which statement about the subsequent motion of the object is INCORRECT?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -3.4,
+    2.8,
+    -2,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.7,
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.05,
+     "fill": "#ccc"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.05
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.7
+     ],
+     "to": [
+      1.2,
+      1.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.7
+     ],
+     "text": "v_P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      1.5
+     ],
+     "text": "circular orbit"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "It will follow an elliptical flight path.",
+   "It will travel with constant speed along its flight path.",
+   "It will be farthest from the Earth at a point on the opposite side of the Earth.",
+   "Its flight path will not intersect the circular orbit except at point P."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A speed between the circular-orbit speed and the escape speed gives an ellipse with P as the nearest point (perigee); the farthest point is on the opposite side, and the ellipse lies outside the circle except at P.",
+   "Along an ellipse the speed changes (slowest at the farthest point), so B is incorrect."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

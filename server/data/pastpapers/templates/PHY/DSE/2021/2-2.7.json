@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about optical microscope and transmission electron microscope (TEM) are correct?\n(1) The higher resolving power of TEM is enabled by the much shorter wavelength of its electron beam than that of visible light employed in an optical microscope.\n(2) The current-carrying coils in a TEM provide magnetic fields for converging the electron beam, which is similar to the lenses in an optical microscope for converging light.\n(3) The angular resolution of both microscopes is limited by the Rayleigh’s criterion.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the electron wavelength is much shorter than that of light.",
+   "(2) Correct: magnetic lenses focus the electron beam.",
+   "(3) Correct: both form images with waves through an aperture, so diffraction limits them: $\\theta \\approx 1.22\\dfrac{\\lambda}{d}$."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

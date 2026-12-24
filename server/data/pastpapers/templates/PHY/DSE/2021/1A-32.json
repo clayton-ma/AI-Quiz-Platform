@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     18,
+     12,
+     25,
+     5,
+     30
+    ]
+   },
+   "n": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "original": {
+   "A": 18,
+   "n": 3
+  },
+  "stem": "The activity of a radioactive sample is measured to be {{A}} MBq. What is its activity {{n}} half-lives before?",
+  "choices": [
+   "{{A/n|sf(3)}} MBq",
+   "{{A*n}} MBq",
+   "{{A*2^(n - 1)}} MBq",
+   "{{A*2^n}} MBq"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Each half-life halves the activity, so {{n}} half-lives earlier it was $2^{ {{n}} } = {{2^n}}$ times larger: ${{A}} \\times {{2^n}} = {{A*2^n}}$ MBq"
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

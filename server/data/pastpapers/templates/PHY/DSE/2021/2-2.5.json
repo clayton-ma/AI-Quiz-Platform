@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The five lowest energy levels of a hydrogen atom are $E_1$ = −13.6 eV, $E_2$ = −3.4 eV, $E_3$ = −1.5 eV, $E_4$ = −0.85 eV and $E_5$ = −0.54 eV. If electron transition from $E_4$ to $E_2$ emits a photon of blue light, which electron transition below would emit red light? Given: the visible spectrum is about 400 nm to 750 nm",
+  "choices": [
+   "$E_5$ to $E_2$",
+   "$E_4$ to $E_3$",
+   "$E_3$ to $E_2$",
+   "$E_2$ to $E_1$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Red light has a longer wavelength (smaller photon energy) than blue ($E_4 \\to E_2$: 2.55 eV) but must still be visible (above about $\\dfrac{1240}{750} = 1.65$ eV).",
+   "$E_3 \\to E_2$: 1.9 eV $\\Rightarrow \\lambda = 656$ nm (red). $E_5 \\to E_2$ (2.86 eV) is violet, $E_4 \\to E_3$ (0.65 eV) is infra-red, $E_2 \\to E_1$ is ultraviolet."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

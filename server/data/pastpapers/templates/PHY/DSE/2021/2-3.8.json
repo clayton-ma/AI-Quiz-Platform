@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "For the fission reaction of a U-235 nucleus shown below, the mass defect is 0.1855u. $^{235}_{92}\\mathrm{U} + {}^1_0\\mathrm{n} \\rightarrow {}^{94}_{40}\\mathrm{Zr} + {}^{139}_{52}\\mathrm{Te} + 3{}^1_0\\mathrm{n}$ How much energy (in J) would be produced when 1 kg of U-235 completely undergoes such fission? Given: molar mass of U-235 = 235 g; 1.49 × $10^{-10}$ J of energy is released for a mass defect of 1u",
+  "choices": [
+   "$\\dfrac{1000}{235} \\times 6.02 \\times 10^{23} \\times 0.1855 \\times 1.49 \\times 10^{-10}$",
+   "$\\dfrac{1}{235} \\times 6.02 \\times 10^{23} \\times 0.1855 \\times 1.49 \\times 10^{-10}$",
+   "$\\dfrac{235}{1000} \\times 6.02 \\times 10^{23} \\times 0.1855 \\times 1.49 \\times 10^{-10}$",
+   "$\\dfrac{1000}{235} \\times 6.02 \\times 10^{23} \\times 1.49 \\times 10^{-10}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Number of moles in 1 kg $= \\dfrac{1000}{235}$; number of nuclei $= \\dfrac{1000}{235} \\times 6.02 \\times 10^{23}$.",
+   "Each fission releases $0.1855 \\times 1.49 \\times 10^{-10}$ J. Multiply: A."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

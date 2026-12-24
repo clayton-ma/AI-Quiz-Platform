@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "qa": {
+    "expr": "['+2Q', '+Q', '+3Q', '+5Q', '+6Q', '+2Q', '+4Q', '+Q'][ti]"
+   },
+   "qb": {
+    "expr": "['−4Q', '−7Q', '−Q', '−Q', '−4Q', '−8Q', '−6Q', '−3Q'][ti]"
+   },
+   "qc": {
+    "expr": "['+5Q', '+9Q', '+7Q', '+8Q', '+7Q', '+9Q', '+5Q', '+5Q'][ti]"
+   },
+   "qx": {
+    "expr": "['−Q', '−3Q', '+Q', '+2Q', '+Q', '−3Q', '−Q', '−Q'][ti]"
+   },
+   "qy": {
+    "expr": "['+2Q', '+3Q', '+4Q', '+5Q', '+4Q', '+3Q', '+2Q', '+2Q'][ti]"
+   },
+   "aY": {
+    "expr": "['+1.5Q', '+2.5Q', '+3.5Q', '+4.5Q', '+3.5Q', '+2.5Q', '+1.5Q', '+1.5Q'][ti]"
+   },
+   "aZ": {
+    "expr": "['+0.5Q', '+1.5Q', '+2.5Q', '+3.5Q', '+2.5Q', '+1.5Q', '+0.5Q', '+0.5Q'][ti]"
+   },
+   "bY": {
+    "expr": "['+0.5Q', '+1.5Q', '+2.5Q', '+3.5Q', '+2.5Q', '+1.5Q', '+0.5Q', '+0.5Q'][ti]"
+   },
+   "eq": {
+    "expr": "['+Q', '+Q', '+3Q', '+4Q', '+3Q', '+Q', '+Q', '+Q'][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Three isolated identical metal spheres X, Y and Z carry charges {{qa}}, {{qb}} and {{qc}} respectively. Y is first moved to touch X and then Y is brought to contact with Z. When Y and Z are separated, find the charge on each sphere.",
+  "table": {
+   "header": [
+    "",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "rows": [
+    [
+     "A.",
+     "0",
+     "{{aY}}",
+     "{{aZ}}"
+    ],
+    [
+     "B.",
+     "{{qx}}",
+     "{{bY}}",
+     "{{bY}}"
+    ],
+    [
+     "C.",
+     "{{eq}}",
+     "{{eq}}",
+     "{{eq}}"
+    ],
+    [
+     "D.",
+     "{{qx}}",
+     "{{qy}}",
+     "{{qy}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Identical spheres in contact share the total charge equally. X and Y: $\\dfrac{({{qa}}) + ({{qb}})}{2} = {{qx}}$ each.",
+   "Y and Z: $\\dfrac{({{qx}}) + ({{qc}})}{2} = {{qy}}$ each. So X: {{qx}}, Y: {{qy}}, Z: {{qy}}."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

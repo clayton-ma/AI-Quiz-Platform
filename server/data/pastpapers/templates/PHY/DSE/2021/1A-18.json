@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the figure below, PQ and OS are light rays refracted from a lens L. Both light rays come from a point object situated on the left of L. PQ emerges parallel to the principal axis; OS leaves the optical centre O travelling down to the right. Which of the following deductions is/are correct?\n(1) The image of the object must be virtual.\n(2) The object must lie along the straight line containing OS.\n(3) L must be a concave lens.",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -4.4,
+    5.4,
+    -2.2,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      0,
+      2.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      2.25
+     ],
+     "text": "L"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.2,
+      0
+     ],
+     "to": [
+      5.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      0.3
+     ],
+     "text": "principal axis"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.3
+     ],
+     "to": [
+      3.6,
+      1.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      1.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.4,
+      -1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.3
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      -1.5
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "A ray through the optical centre is undeviated, so the object lies on the line of OS (2) correct.",
+   "The emerging rays PQ and OS diverge; they only meet when extended backwards, so the image is virtual (1) correct.",
+   "Both a convex lens (object inside the focal length) and a concave lens can produce this, so (3) need not be correct."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

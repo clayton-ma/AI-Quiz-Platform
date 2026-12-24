@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Metal blocks X and Y are identical in size and shape. X is of a higher temperature than Y. Which of the following statements must be correct?\n(1) Energy will flow from X to Y if they are in thermal contact.\n(2) X is a better conductor of heat compared to Y.\n(3) The total internal energy of X is higher than that of Y.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: heat flows from the higher to the lower temperature.",
+   "(2) Temperature says nothing about thermal conductivity.",
+   "(3) Not necessarily: the blocks may be of different metals (different masses and specific heat capacities), so internal energy cannot be compared from temperature alone."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

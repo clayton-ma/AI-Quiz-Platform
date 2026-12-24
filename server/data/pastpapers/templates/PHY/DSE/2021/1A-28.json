@@ -1,0 +1,186 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "R": {
+    "choice": [
+     10,
+     20,
+     5
+    ]
+   },
+   "Ir": {
+    "expr": "V/(sqrt(2)*R)"
+   },
+   "Pw": {
+    "expr": "V^2/(2*R)"
+   }
+  },
+  "original": {
+   "V": 2,
+   "R": 10
+  },
+  "constraints": [
+   "V/R <= 0.8"
+  ],
+  "stem": "The graph shows the waveform of a sinusoidal alternating p.d. (peak {{V}} V, period 0.02 s) applied across a {{R}} Ω resistor. Find the root-mean-square current in this {{R}} Ω resistor and the average power dissipated by it.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.004,
+    0.03,
+    -1.5,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.003,
+      0
+     ],
+     "to": [
+      0.028,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "-sin(2*pi*x/0.02)",
+     "domain": [
+      0,
+      0.02
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      0.015,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.0018,
+      1
+     ],
+     "text": "{{V}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.0105,
+      0.2
+     ],
+     "text": "0.01"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.02,
+      -0.2
+     ],
+     "text": "0.02"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.0015,
+      -0.2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.026,
+      -0.3
+     ],
+     "text": "time / s"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.003,
+      1.5
+     ],
+     "text": "p.d. / V"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "root-mean-square current / A",
+    "average power / W"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{Ir|sf(2)}}",
+     "{{Pw|sf(2)}}"
+    ],
+    [
+     "B.",
+     "{{Ir|sf(2)}}",
+     "{{2*Pw|sf(2)}}"
+    ],
+    [
+     "C.",
+     "{{V/R|sf(2)}}",
+     "{{Pw|sf(2)}}"
+    ],
+    [
+     "D.",
+     "{{V/R|sf(2)}}",
+     "{{2*Pw|sf(2)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$V_{rms} = \\dfrac{ {{V}} }{\\sqrt 2} = {{V/sqrt(2)|sf(3)}}$ V; $I_{rms} = \\dfrac{V_{rms}}{R} = {{Ir|sf(2)}}$ A",
+   "$P = I_{rms}V_{rms} = \\dfrac{V_0^2}{2R} = {{Pw|sf(2)}}$ W"
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

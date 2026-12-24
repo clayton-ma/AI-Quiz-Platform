@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In Young’s double slit experiment employing monochromatic light, how will the interference pattern change if the separation a of the double slit is reduced?\n(1) The pattern will become brighter.\n(2) The number of fringes that can be observed will increase.\n(3) The fringe separation of the pattern will become larger.",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -0.8,
+    8.4,
+    -2.3,
+    2.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0.45
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.25
+     ],
+     "to": [
+      0,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.45
+     ],
+     "to": [
+      0,
+      -2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      2.2
+     ],
+     "to": [
+      8,
+      -2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.35
+     ],
+     "to": [
+      8,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.35
+     ],
+     "to": [
+      8,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      0
+     ],
+     "text": "a"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Fringe separation $\\Delta y = \\dfrac{\\lambda D}{a}$: smaller a gives larger separation (3) correct.",
+   "The same light spreads over the same diffraction envelope, so the brightness does not increase (1); with wider spacing fewer fringes are seen (2) wrong."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

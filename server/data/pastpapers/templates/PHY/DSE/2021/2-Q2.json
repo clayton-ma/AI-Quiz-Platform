@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n": {
+    "expr": "[5, 4, 6, 3][ti]"
+   },
+   "ln": {
+    "expr": "['C', 'B', 'D', 'A'][ti]"
+   },
+   "col": {
+    "expr": "['violet', 'blue-green (cyan)', 'violet', 'red'][ti]"
+   },
+   "lam": {
+    "expr": "364.6*n^2/(n^2 - 4)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The emission spectrum of hydrogen atoms only has four visible spectral lines (A to D), with A at the longest wavelength and B, C, D at successively shorter wavelengths. All these lines belong to a series that corresponds to transitions to the first excited state (n = 2). In this series there are no spectral lines beyond A. The wavelength λ (in nm) of all the spectral lines in the series are given empirically by $\\lambda = 364.6\\left(\\dfrac{n^2}{n^2 - 2^2}\\right)$, where n = 3, 4, 5, …",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Rutherford’s planetary model of the atom failed to account for the stability of atoms. Why?",
+    "answer": "An orbiting (accelerating) electron should radiate EM waves, lose energy and spiral into the nucleus.",
+    "steps": [
+     "In classical theory an electron in circular orbit is accelerating, so it should radiate electromagnetic energy continuously and spiral into the nucleus: atoms would not be stable."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Which spectral line (A, B, C or D) comes from the electron transition between energy levels n = {{n}} and n = 2?",
+    "answer": "{{ln}}",
+    "steps": [
+     "A (longest λ) is n = 3 → 2, B is n = 4 → 2, C is n = 5 → 2 and D is n = 6 → 2. So n = {{n}} gives line {{ln}}."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the wavelength of the spectral line in (b)(i) and state the colour of this line.",
+    "answer": "{{lam|sf(3)}} nm; {{col}}",
+    "steps": [
+     "$\\lambda = 364.6\\left(\\dfrac{ {{n^2}} }{ {{n^2}} - 4}\\right) = {{lam|sf(3)}}$ nm, which is {{col}}."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 3,
+    "text": "The remaining numerous invisible spectral lines in the series beyond line D are getting closer and closer until they finally converge to a limit of 364.6 nm. Suppose a photon of wavelength shorter than 364.6 nm collides with a hydrogen atom in the first excited state (n = 2). State what would happen to the incident photon, the hydrogen atom and its orbital electron.",
+    "answer": "The photon is absorbed (disappears); the atom is ionized; the electron escapes with kinetic energy = photon energy − 3.4 eV.",
+    "steps": [
+     "364.6 nm corresponds to 3.4 eV, the ionization energy from n = 2. A photon of shorter wavelength has more energy than this:",
+     "the photon is completely absorbed, the atom is ionized, and the electron is freed with KE equal to the excess energy (photon energy − 3.4 eV)."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 3,
+    "text": "Initially a group of hydrogen atoms are in the third excited state (n = 4). Illustrate with the aid of an energy level diagram ALL possible electron transitions that would produce emission lines. Mark a letter ‘V’ against the transition(s) that give(s) rise to visible spectral lines.",
+    "answer": "6 transitions: 4→3, 4→2 (V), 4→1, 3→2 (V), 3→1, 2→1.",
+    "steps": [
+     "Possible downward transitions from n = 4: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1 (six lines).",
+     "Visible lines end at n = 2: 4→2 (486 nm) and 3→2 (656 nm) are marked V."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

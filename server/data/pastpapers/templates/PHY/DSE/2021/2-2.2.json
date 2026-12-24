@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In an electron diffraction tube, electrons liberated from a heated filament F are accelerated by a high voltage $V_a$ between F and anode A. The electrons then pass through a thin graphite film G and form bright and dark concentric rings on a fluorescent screen. Which descriptions about this experiment are correct?\n(1) It demonstrates the wave nature of fast-moving electrons.\n(2) Electrons are diffracted by the graphite film.\n(3) If $V_a$ increases slightly, the radii of the rings would increase.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The rings are a diffraction pattern produced by the carbon atom layers in the graphite: (1) and (2) correct.",
+   "A larger $V_a$ gives faster electrons with a shorter de Broglie wavelength $\\lambda = h/p$, so the rings become smaller (3) wrong."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

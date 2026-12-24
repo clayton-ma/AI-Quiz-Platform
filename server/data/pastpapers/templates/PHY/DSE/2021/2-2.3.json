@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "k": {
+    "expr": "[3, 4, 6][ti]"
+   },
+   "idx": {
+    "expr": "[3, 1, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "When monochromatic lights of wavelength λ and 2λ are incident on a metal surface, the maximum kinetic energies of the photoelectrons emitted are in the ratio of {{k}}:1. Find the longest wavelength of monochromatic light that can trigger photoemission for such metal.",
+  "choices": [
+   "$\\dfrac{5\\lambda}{2}$",
+   "$3\\lambda$",
+   "$\\dfrac{7\\lambda}{2}$",
+   "$4\\lambda$"
+  ],
+  "correct": "idx",
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{hc}{\\lambda} - \\phi = {{k}}\\left(\\dfrac{hc}{2\\lambda} - \\phi\\right)$, so ${{k - 1}}\\phi = \\dfrac{hc}{\\lambda}\\left(\\dfrac{ {{k}} }{2} - 1\\right)$ and $\\phi = \\dfrac{ {{k - 2}} }{ {{2*(k - 1)}} }\\dfrac{hc}{\\lambda}$.",
+   "Threshold wavelength $\\lambda_0 = \\dfrac{hc}{\\phi} = \\dfrac{ {{2*(k - 1)}} }{ {{k - 2}} }\\lambda$"
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}
