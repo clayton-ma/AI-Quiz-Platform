@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $x_n$ be the $n$th term of a geometric sequence. If $x_6=216$ and $x_8=96$, which of the following must be true?\nI. $x_3=729$\nII. $\\dfrac{x_5}{x_7}>1$\nIII. $x_2+x_4+x_6+\\cdots+x_{2n}<2\\,015$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the common ratio be $R$. $R^2=\\dfrac{96}{216}=\\dfrac49$, so $R=\\dfrac23$ or $R=-\\dfrac23$.",
+   "$x_3=\\dfrac{x_6}{R^3}=\\pm729$, so I need not be true.",
+   "$\\dfrac{x_5}{x_7}=\\dfrac1{R^2}=\\dfrac94>1$, so II is true.",
+   "$x_2=\\dfrac{x_6}{R^4}=\\dfrac{2187}{2}$ and the even terms form a geometric sequence with ratio $R^2=\\dfrac49$. Their sum is less than $\\dfrac{2187/2}{1-4/9}=1\\,968.3<2\\,015$, so III is true."
+  ]
+ }
+}

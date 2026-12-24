@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "int": [
+     3,
+     20
+    ]
+   },
+   "th": {
+    "choice": [
+     75,
+     30,
+     36,
+     40,
+     45,
+     60,
+     72,
+     90,
+     120,
+     135,
+     150
+    ]
+   },
+   "A": {
+    "expr": "th*rr^2/360"
+   },
+   "L": {
+    "expr": "th*rr/180"
+   }
+  },
+  "original": {
+   "rr": 12,
+   "th": 75
+  },
+  "constraints": [
+   "abs(A - round(A)) < 1e-9"
+  ],
+  "stem": "The radius and the area of a sector are ${{rr}}\\text{ cm}$ and ${{A}}\\pi\\text{ cm}^2$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the angle of the sector.",
+    "answer": "${{th}}^\\circ$",
+    "steps": [
+     "$\\dfrac{\\theta}{360^\\circ}\\pi({{rr}})^2={{A}}\\pi\\Rightarrow\\theta={{th}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Express the perimeter of the sector in terms of $\\pi$.",
+    "answer": "$({{2*rr}}+{{L|frac}}\\pi)\\text{ cm}$",
+    "steps": [
+     "Arc length $=2\\pi({{rr}})\\times\\dfrac{ {{th}}^\\circ}{360^\\circ}={{L|frac}}\\pi\\text{ cm}$",
+     "Perimeter $=({{2*rr}}+{{L|frac}}\\pi)\\text{ cm}$"
+    ]
+   }
+  ]
+ }
+}

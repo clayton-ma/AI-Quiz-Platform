@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "q": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     5,
+     11
+    ]
+   },
+   "c1": {
+    "expr": "p + a*q"
+   },
+   "c2": {
+    "expr": "b*p + d*q"
+   }
+  },
+  "original": {
+   "p": -5,
+   "q": 3,
+   "a": 3,
+   "b": 5,
+   "d": 9
+  },
+  "constraints": [
+   "abs(p) != abs(q)",
+   "a*b != d"
+  ],
+  "stem": "If $p+{{a}}q={{c1}}$ and ${{b}}p+{{d}}q={{c2}}$, then $p=$",
+  "choices": [
+   {
+    "text": "${{p}}$",
+    "value": "p"
+   },
+   {
+    "text": "${{-q}}$",
+    "value": "-q"
+   },
+   {
+    "text": "${{q}}$",
+    "value": "q"
+   },
+   {
+    "text": "${{-p}}$",
+    "value": "-p"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "From the first equation, $p={{c1}}-{{a}}q$.",
+   "Substitute: ${{b}}({{c1}}-{{a}}q)+{{d}}q={{c2}}\\Rightarrow {{d - a*b}}q={{c2 - b*c1}}\\Rightarrow q={{q}}$",
+   "$p={{c1}}-{{a}}({{q}})={{p}}$"
+  ]
+ }
+}

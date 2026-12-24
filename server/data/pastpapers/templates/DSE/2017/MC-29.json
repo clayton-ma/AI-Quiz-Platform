@@ -69,6 +69,7 @@
   ],
   "stem": "The box-and-whisker diagram below shows the distribution of the numbers of online hours spent by a class of students in a certain week. Find the lower quartile of the distribution.",
   "figure": {
+   "vary": false,
    "width": 340,
    "equal": false,
    "view": [

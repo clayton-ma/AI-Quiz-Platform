@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 7,
+   "p": 1
+  },
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "$x^3+x^2y-{{k}}x^2$",
+    "answer": "$x^2(x+y-{{k}})$",
+    "steps": [
+     "$x^3+x^2y-{{k}}x^2=x^2(x+y-{{k}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "$x^3+x^2y-{{k}}x^2-{{p^2|coef}}x-{{p^2|coef}}y+{{k*p^2}}$",
+    "answer": "$(x+y-{{k}})(x-{{p}})(x+{{p}})$",
+    "steps": [
+     "$=x^2(x+y-{{k}})-{{p^2|coef}}(x+y-{{k}})$",
+     "$=(x+y-{{k}})(x^2-{{p^2}})=(x+y-{{k}})(x-{{p}})(x+{{p}})$"
+    ]
+   }
+  ]
+ }
+}

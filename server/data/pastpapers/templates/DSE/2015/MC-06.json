@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "U": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "f": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "a": {
+    "expr": "c - b*L"
+   },
+   "d": {
+    "expr": "f + e*U"
+   }
+  },
+  "original": {
+   "L": -2,
+   "U": 1,
+   "b": 7,
+   "e": 2,
+   "c": 4,
+   "f": 3
+  },
+  "constraints": [
+   "L != -U"
+  ],
+  "stem": "The solution of ${{a}}+{{b}}x>{{c}}$ or ${{d}}-{{e}}x<{{f}}$ is",
+  "choices": [
+   "$x>{{L}}$",
+   "$x>{{-U}}$",
+   "$x>{{U}}$",
+   "${{L}}<x<{{U}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{a}}+{{b}}x>{{c}}\\Rightarrow {{b}}x>{{c - a}}\\Rightarrow x>{{L}}$",
+   "${{d}}-{{e}}x<{{f}}\\Rightarrow -{{e}}x<{{f - d}}\\Rightarrow x>{{U}}$",
+   "\"or\" means the union: $x>{{L}}$ or $x>{{U}}$, i.e. $x>{{L}}$."
+  ]
+ }
+}

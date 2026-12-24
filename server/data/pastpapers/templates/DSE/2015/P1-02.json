@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     3,
+     12
+    ]
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 5,
+   "rr": 7,
+   "s": 8
+  },
+  "constraints": [
+   "s > q",
+   "s - q != 1"
+  ],
+  "stem": "Make $b$ the subject of the formula $\\dfrac{ {{p}}a+{{q}}b-{{rr}} }{b}={{s}}$.",
+  "answer": "$b=\\dfrac{ {{p}}a-{{rr}} }{ {{s - q}} }$",
+  "steps": [
+   "${{p}}a+{{q}}b-{{rr}}={{s}}b$",
+   "${{p}}a-{{rr}}={{s - q}}b$",
+   "$b=\\dfrac{ {{p}}a-{{rr}} }{ {{s - q}} }$"
+  ]
+ }
+}

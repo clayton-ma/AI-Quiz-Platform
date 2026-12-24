@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "a": {
+    "expr": "[6,3,9,12,5,8,15,12,20,15][ti]"
+   },
+   "b": {
+    "expr": "[8,4,12,16,12,15,20,9,15,8][ti]"
+   },
+   "c": {
+    "expr": "sqrt(a^2 + b^2)"
+   },
+   "EC": {
+    "expr": "c - a"
+   },
+   "ED": {
+    "expr": "EC^2/b"
+   },
+   "BD": {
+    "expr": "b - ED"
+   },
+   "rr": {
+    "expr": "BD/2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "abs((a/2) - (c/2)) > 1e-9",
+   "abs((a/2) - (BD)) > 1e-9",
+   "abs((a/2) - (b)) > 1e-9",
+   "abs((c/2) - (BD)) > 1e-9",
+   "abs((c/2) - (b)) > 1e-9",
+   "abs((BD) - (b)) > 1e-9"
+  ],
+  "stem": "In the figure, $AB$ and $AC$ are the tangents to the circle at $B$ and $C$ respectively. $BD$ is a diameter of the circle. $AC$ produced and $BD$ produced meet at $E$. If $AB={{a}}\\text{ cm}$ and $AE={{c}}\\text{ cm}$, then $BD=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     "a"
+    ],
+    "E": [
+     "-b",
+     0
+    ],
+    "D": [
+     "-BD",
+     0
+    ],
+    "O": [
+     "-rr",
+     0
+    ],
+    "C": [
+     "-b*a/c",
+     "a - a*a/c"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": "rr"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{a/2|frac}}\\text{ cm}$",
+    "value": "a/2"
+   },
+   {
+    "text": "${{c/2|frac}}\\text{ cm}$",
+    "value": "c/2"
+   },
+   {
+    "text": "${{BD|frac}}\\text{ cm}$",
+    "value": "BD"
+   },
+   {
+    "text": "${{b}}\\text{ cm}$",
+    "value": "b"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle ABE=90^\\circ$ (tangent $\\perp$ radius), so $BE=\\sqrt{ {{c}}^2-{{a}}^2}={{b}}\\text{ cm}$ (Pyth. theorem).",
+   "$AC=AB={{a}}\\text{ cm}$ (tangent properties), so $EC={{c}}-{{a}}={{EC}}\\text{ cm}$.",
+   "$EC^2=ED\\cdot EB$ (tangent-secant theorem): ${{EC^2}}=ED\\times{{b}}\\Rightarrow ED={{ED|frac}}\\text{ cm}$",
+   "$BD={{b}}-{{ED|frac}}={{BD|frac}}\\text{ cm}$"
+  ]
+ }
+}

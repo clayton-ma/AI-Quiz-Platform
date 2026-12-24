@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a shaded region (including the boundary). If $(a,b)$ is a point lying in the shaded region, which of the following are true?\nI. $a\\le4$\nII. $a\\ge b-5$\nIII. $a\\ge10-2b$",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -2.5,
+    6.5,
+    -1.2,
+    11
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       5
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       4,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      3
+     ],
+     "to": [
+      5,
+      10
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      6
+     ],
+     "to": [
+      5.5,
+      2.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.3
+     ],
+     "to": [
+      4,
+      10.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      10
+     ],
+     "text": "y = x + 5"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      1.7
+     ],
+     "text": "x + 2y = 10"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      -0.8
+     ],
+     "text": "x = 4"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The shaded region lies on the left of (or on) $x=4$: $a\\le4$. I is true.",
+   "It lies below (or on) $y=x+5$: $b\\le a+5$, i.e. $a\\ge b-5$. II is true.",
+   "It lies above (or on) $x+2y=10$: $a+2b\\ge10$, i.e. $a\\ge10-2b$. III is true."
+  ]
+ }
+}

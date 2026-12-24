@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 2
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "$\\dfrac{1}{x^2{{-2*a|sc}}x+{{a^2}}}-\\dfrac{1}{x^2{{b - a|sc}}x-{{a*b}}}=$",
+  "choices": [
+   "$\\dfrac{1}{(x-{{a}})(x+{{b}})}$",
+   "$\\dfrac{1}{(x-{{a}})^2(x+{{b}})}$",
+   "$\\dfrac{ {{a + b}} }{(x-{{a}})^2(x+{{b}})}$",
+   "$\\dfrac{2x{{b - a|signed}}}{(x-{{a}})^2(x+{{b}})}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x^2{{-2*a|sc}}x+{{a^2}}=(x-{{a}})^2$ and $x^2{{b - a|sc}}x-{{a*b}}=(x-{{a}})(x+{{b}})$",
+   "Expression $=\\dfrac{(x+{{b}})-(x-{{a}})}{(x-{{a}})^2(x+{{b}})}=\\dfrac{ {{a + b}} }{(x-{{a}})^2(x+{{b}})}$"
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "BE": {
+    "expr": "[15,5,10,13,25,17,20,25,30][ti]"
+   },
+   "EG": {
+    "expr": "[9,3,6,5,7,8,12,15,18][ti]"
+   },
+   "BG": {
+    "expr": "[12,4,8,12,24,15,16,20,24][ti]"
+   },
+   "s": {
+    "expr": "BE*BG/EG"
+   },
+   "u": {
+    "expr": "1/s"
+   },
+   "fl": {
+    "expr": "sqrt(s^2 + BE^2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In Figure 2, $ABCD$ is a square. $E$ and $F$ are points lying on $BC$ and $CD$ respectively such that $AE=BF$. $AE$ and $BF$ intersect at $G$.",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "A": [
+     0,
+     1
+    ],
+    "E": [
+     "BE*u",
+     0
+    ],
+    "F": [
+     1,
+     "BE*u"
+    ],
+    "G": [
+     "BG/fl",
+     "BG*BE/(fl*s)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    }
+   ],
+   "caption": "Figure 2"
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ABE\\cong\\triangle BCF$.",
+    "answer": "Proof (RHS)",
+    "steps": [
+     "$\\angle ABE=\\angle BCF=90^\\circ$ (property of square), $AE=BF$ (given), $AB=BC$ (property of square).",
+     "$\\therefore\\ \\triangle ABE\\cong\\triangle BCF$ (RHS)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Is $\\triangle BGE$ a right-angled triangle? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "$\\angle BAE=\\angle CBF$ (corr. $\\angle$s, $\\cong\\triangle$s).",
+     "$\\angle GBE+\\angle GEB=\\angle BAE+\\angle AEB=90^\\circ$ ($\\angle$ sum of $\\triangle ABE$).",
+     "So $\\angle BGE=180^\\circ-90^\\circ=90^\\circ$: $\\triangle BGE$ is a right-angled triangle."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If $CF={{BE}}\\text{ cm}$ and $EG={{EG}}\\text{ cm}$, find $BG$.",
+    "answer": "${{BG}}\\text{ cm}$",
+    "steps": [
+     "$BE=CF={{BE}}\\text{ cm}$ (corr. sides, $\\cong\\triangle$s).",
+     "$BG=\\sqrt{ {{BE}}^2-{{EG}}^2}={{BG}}\\text{ cm}$ (Pyth. thm.)"
+    ]
+   }
+  ]
+ }
+}

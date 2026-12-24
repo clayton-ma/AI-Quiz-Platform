@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2000,
+     9000
+    ],
+    "step": 200
+   },
+   "b": {
+    "int": [
+     100,
+     800
+    ],
+    "step": 50
+   },
+   "n1": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "n2": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "n3": {
+    "int": [
+     16,
+     30
+    ]
+   },
+   "fl": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "m": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "S1": {
+    "expr": "a + b*n1"
+   },
+   "S2": {
+    "expr": "a + b*n2"
+   },
+   "T": {
+    "expr": "fl == 1 ? a + b*m : a + b*m + b/2"
+   }
+  },
+  "original": {
+   "a": 6600,
+   "b": 400,
+   "n1": 10,
+   "n2": 6,
+   "n3": 20,
+   "fl": 0,
+   "m": 28
+  },
+  "constraints": [
+   "n1 != n2",
+   "abs(T - round(T)) < 1e-9"
+  ],
+  "stem": "When Susan sells $n$ handbags in a month, her income in that month is $\\$S$. It is given that $S$ is a sum of two parts, one part is a constant and the other part varies as $n$. When $n={{n1}}$, $S={{S1|sep}}$; when $n={{n2}}$, $S={{S2|sep}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "When Susan sells ${{n3}}$ handbags in a month, find her income in that month.",
+    "answer": "$\\${{a + b*n3|sep}}$",
+    "steps": [
+     "Let $S=c+kn$: $c+{{n1}}k={{S1}}$ and $c+{{n2}}k={{S2}}$.",
+     "So $k={{b}}$ and $c={{a}}$.",
+     "When $n={{n3}}$: $S={{a}}+{{b}}({{n3}})={{a + b*n3}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Is it possible that when Susan sells a certain number of handbags in a month, her income in that month is $\\${{T|sep}}$? Explain your answer.",
+    "answer": "{{fl == 1 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "${{a}}+{{b}}n={{T}}\\Rightarrow n={{(T - a)/b}}$",
+     "{{fl == 1 ? \"This is a positive integer, so it is possible.\" : \"This is not an integer, so it is not possible.\"}}"
+    ]
+   }
+  ]
+ }
+}

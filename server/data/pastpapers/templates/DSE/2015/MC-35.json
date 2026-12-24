@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "n": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "pe": {
+    "choice": [
+     6,
+     4,
+     8,
+     10
+    ]
+   },
+   "qo": {
+    "choice": [
+     7,
+     5,
+     9,
+     11
+    ]
+   },
+   "rp": {
+    "expr": "mod(pe, 4) == 0 ? 1 : -1"
+   },
+   "rq": {
+    "expr": "mod(qo, 4) == 1 ? 1 : -1"
+   }
+  },
+  "original": {
+   "m": 5,
+   "n": 3,
+   "pe": 6,
+   "qo": 7
+  },
+  "constraints": [
+   "m != n"
+  ],
+  "stem": "Let $z=(a+{{m}})i^{ {{pe}} }+(a-{{n}})i^{ {{qo}} }$, where $a$ is a real number. If $z$ is a real number, then $a=$",
+  "choices": [
+   {
+    "text": "${{-m}}$",
+    "value": "-m"
+   },
+   {
+    "text": "${{-n}}$",
+    "value": "-n"
+   },
+   {
+    "text": "${{n}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{m}}$",
+    "value": "m"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$i^{ {{pe}} }={{rp}}$ and $i^{ {{qo}} }={{rq == 1 ? \"\" : \"-\"}}i$",
+   "$z={{rp == 1 ? \"\" : \"-\"}}(a+{{m}}){{rq == 1 ? \"+\" : \"-\"}}(a-{{n}})i$",
+   "$z$ is real, so the imaginary part ${{rq == 1 ? \"\" : \"-\"}}(a-{{n}})=0$, i.e. $a={{n}}$."
+  ]
+ }
+}

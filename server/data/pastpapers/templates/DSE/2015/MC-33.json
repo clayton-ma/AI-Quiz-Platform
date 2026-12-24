@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e2": {
+    "int": [
+     8,
+     10
+    ]
+   },
+   "e3": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "c": {
+    "int": [
+     3,
+     15
+    ]
+   },
+   "N": {
+    "expr": "2^11 + 2^e2 + 2^e3 + c"
+   },
+   "B": {
+    "expr": "2^11 + 2^e2 + 2^(e3 + 1) + c"
+   },
+   "C": {
+    "expr": "2^12 + 2^(e2 + 1) + 2^e3 + c"
+   },
+   "D": {
+    "expr": "2^12 + 2^(e2 + 1) + 2^(e3 + 1) + c"
+   }
+  },
+  "original": {
+   "e2": 10,
+   "e3": 6,
+   "c": 11
+  },
+  "constraints": [
+   "e3 + 1 < e2"
+  ],
+  "stem": "${{c}}+2^{ {{e3}} }+2^{ {{e2}} }+2^{11}=$",
+  "choices": [
+   "${{mod(floor(N/2^11), 2)}}{{mod(floor(N/2^10), 2)}}{{mod(floor(N/2^9), 2)}}{{mod(floor(N/2^8), 2)}}{{mod(floor(N/2^7), 2)}}{{mod(floor(N/2^6), 2)}}{{mod(floor(N/2^5), 2)}}{{mod(floor(N/2^4), 2)}}{{mod(floor(N/2^3), 2)}}{{mod(floor(N/2^2), 2)}}{{mod(floor(N/2^1), 2)}}{{mod(floor(N/2^0), 2)}}_2$",
+   "${{mod(floor(B/2^11), 2)}}{{mod(floor(B/2^10), 2)}}{{mod(floor(B/2^9), 2)}}{{mod(floor(B/2^8), 2)}}{{mod(floor(B/2^7), 2)}}{{mod(floor(B/2^6), 2)}}{{mod(floor(B/2^5), 2)}}{{mod(floor(B/2^4), 2)}}{{mod(floor(B/2^3), 2)}}{{mod(floor(B/2^2), 2)}}{{mod(floor(B/2^1), 2)}}{{mod(floor(B/2^0), 2)}}_2$",
+   "${{mod(floor(C/2^12), 2)}}{{mod(floor(C/2^11), 2)}}{{mod(floor(C/2^10), 2)}}{{mod(floor(C/2^9), 2)}}{{mod(floor(C/2^8), 2)}}{{mod(floor(C/2^7), 2)}}{{mod(floor(C/2^6), 2)}}{{mod(floor(C/2^5), 2)}}{{mod(floor(C/2^4), 2)}}{{mod(floor(C/2^3), 2)}}{{mod(floor(C/2^2), 2)}}{{mod(floor(C/2^1), 2)}}{{mod(floor(C/2^0), 2)}}_2$",
+   "${{mod(floor(D/2^12), 2)}}{{mod(floor(D/2^11), 2)}}{{mod(floor(D/2^10), 2)}}{{mod(floor(D/2^9), 2)}}{{mod(floor(D/2^8), 2)}}{{mod(floor(D/2^7), 2)}}{{mod(floor(D/2^6), 2)}}{{mod(floor(D/2^5), 2)}}{{mod(floor(D/2^4), 2)}}{{mod(floor(D/2^3), 2)}}{{mod(floor(D/2^2), 2)}}{{mod(floor(D/2^1), 2)}}{{mod(floor(D/2^0), 2)}}_2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{c}}={{mod(floor(c/2^3), 2)}}{{mod(floor(c/2^2), 2)}}{{mod(floor(c/2^1), 2)}}{{mod(floor(c/2^0), 2)}}_2$",
+   "$2^{11}+2^{ {{e2}} }+2^{ {{e3}} }+{{c}}$ has the digit $1$ at the places of $2^{11}$, $2^{ {{e2}} }$ and $2^{ {{e3}} }$, and the last four digits ${{mod(floor(c/2^3), 2)}}{{mod(floor(c/2^2), 2)}}{{mod(floor(c/2^1), 2)}}{{mod(floor(c/2^0), 2)}}$.",
+   "$={{mod(floor(N/2^11), 2)}}{{mod(floor(N/2^10), 2)}}{{mod(floor(N/2^9), 2)}}{{mod(floor(N/2^8), 2)}}{{mod(floor(N/2^7), 2)}}{{mod(floor(N/2^6), 2)}}{{mod(floor(N/2^5), 2)}}{{mod(floor(N/2^4), 2)}}{{mod(floor(N/2^3), 2)}}{{mod(floor(N/2^2), 2)}}{{mod(floor(N/2^1), 2)}}{{mod(floor(N/2^0), 2)}}_2$"
+  ]
+ },
+ "notes": "Distractors B and D differ from the paper."
+}

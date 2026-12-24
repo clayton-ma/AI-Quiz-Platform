@@ -1,0 +1,191 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "EN": {
+    "expr": "[5,7,7,7,7,8,10,10,10][ti]"
+   },
+   "AN": {
+    "expr": "[12,24,24,24,24,15,24,24,24][ti]"
+   },
+   "DN": {
+    "expr": "[6,8,12,12,12,12,12,12,12][ti]"
+   },
+   "CN": {
+    "expr": "[8,6,5,5,16,5,5,5,16][ti]"
+   },
+   "CB": {
+    "expr": "[16,24,20,21,32,16,20,21,32][ti]"
+   },
+   "AB": {
+    "expr": "[12,18,21,20,24,12,21,20,24][ti]"
+   },
+   "EA": {
+    "expr": "sqrt(EN^2 + AN^2)"
+   },
+   "CD": {
+    "expr": "sqrt(DN^2 + CN^2)"
+   },
+   "AC": {
+    "expr": "AN + CN"
+   },
+   "ux": {
+    "expr": "CB/AC"
+   },
+   "uy": {
+    "expr": "AB/AC"
+   },
+   "area": {
+    "expr": "CB*AB/2"
+   },
+   "a1": {
+    "expr": "DN*CN/2"
+   },
+   "a2": {
+    "expr": "EN*AN/2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $N$ is a point lying on $AC$ and $E$ is a point lying on $DN$. If $DN={{DN}}\\text{ cm}$ and $EN={{EN}}\\text{ cm}$, then the area of $\\triangle ABC$ is",
+  "figure": {
+   "width": 270,
+   "axes": false,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "B": [
+     "CB",
+     0
+    ],
+    "A": [
+     "CB",
+     "AB"
+    ],
+    "N": [
+     "CN*ux",
+     "CN*uy"
+    ],
+    "D": [
+     "CN*ux - DN*uy",
+     "CN*uy + DN*ux"
+    ],
+    "E": [
+     "CN*ux - EN*uy",
+     "CN*uy + EN*ux"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "N"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "N"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "N",
+     "from": "A",
+     "to": "E",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "CB/2",
+      "-0.06*AC"
+     ],
+     "text": "{{CB}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(CN*ux - DN*uy)/2 - 0.08*AC",
+      "(CN*uy + DN*ux)/2"
+     ],
+     "text": "{{CD}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(CN*ux - EN*uy + CB)/2",
+      "(CN*uy + EN*ux + AB)/2 + 0.06*AC"
+     ],
+     "text": "{{EA}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{a1}}\\text{ cm}^2$",
+    "value": "a1"
+   },
+   {
+    "text": "${{a2}}\\text{ cm}^2$",
+    "value": "a2"
+   },
+   {
+    "text": "${{area}}\\text{ cm}^2$",
+    "value": "area"
+   },
+   {
+    "text": "${{2*area}}\\text{ cm}^2$",
+    "value": "2*area"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "In $\\triangle ANE$: $AN=\\sqrt{ {{EA}}^2-{{EN}}^2}={{AN}}\\text{ cm}$ (Pyth. theorem)",
+   "In $\\triangle CND$: $CN=\\sqrt{ {{CD}}^2-{{DN}}^2}={{CN}}\\text{ cm}$",
+   "$AC={{AN}}+{{CN}}={{AC}}\\text{ cm}$, so in $\\triangle ABC$: $AB=\\sqrt{ {{AC}}^2-{{CB}}^2}={{AB}}\\text{ cm}$",
+   "Area of $\\triangle ABC=\\dfrac12({{CB}})({{AB}})={{area}}\\text{ cm}^2$"
+  ]
+ }
+}

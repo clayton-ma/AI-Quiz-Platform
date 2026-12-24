@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the following integers:\n$2\\quad2\\quad3\\quad3\\quad3\\quad3\\quad3\\quad5\\quad5\\quad6\\quad8\\quad8\\quad9\\quad10\\quad m$\nLet $p$, $q$ and $r$ be the mean, the median and the mode of the above integers respectively. If $3\\le m\\le5$, which of the following must be true?\nI. $p>q$\nII. $p>r$\nIII. $q>r$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The sum of the given integers except $m$ is $70$, so $p=\\dfrac{70+m}{15}$, which lies between $\\dfrac{73}{15}$ and $5$.",
+   "The mode is $r=3$ for any $m$ ($3$ occurs at least $5$ times). The median is the 8th number: $q=m$ ($m=3,4$ or $5$).",
+   "If $m=5$: $p=5=q$, so I need not be true. $p\\ge\\dfrac{73}{15}>3=r$, so II is true. If $m=3$: $q=3=r$, so III need not be true."
+  ]
+ }
+}

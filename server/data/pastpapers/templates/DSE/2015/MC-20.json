@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     40,
+     76
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "90 - th/2"
+   }
+  },
+  "original": {
+   "th": 58
+  },
+  "constraints": [
+   "th != 45",
+   "th != 60"
+  ],
+  "stem": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $\\angle BAD={{th}}^\\circ$ and $BC=CD$, then $\\angle AEC=$",
+  "figure": {
+   "width": 250,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "B": [
+     "cosd(2*th)",
+     "sind(2*th)"
+    ],
+    "C": [
+     "cosd(th)",
+     "sind(th)"
+    ],
+    "E": [
+     "cosd(-70)",
+     "sind(-70)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "{{th}}°"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "C",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{90 - th}}^\\circ$",
+    "value": "90 - th"
+   },
+   {
+    "text": "${{th}}^\\circ$",
+    "value": "th"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{180 - 2*th}}^\\circ$",
+    "value": "180 - 2*th"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$BC=CD$, so $\\angle BAC=\\angle CAD=\\dfrac{ {{th}}^\\circ}{2}={{th/2}}^\\circ$ (equal chords, equal $\\angle$s)",
+   "$\\angle ACD=90^\\circ$ ($\\angle$ in semi-circle), so $\\angle ADC=180^\\circ-90^\\circ-{{th/2}}^\\circ={{ans}}^\\circ$",
+   "$\\angle AEC=\\angle ADC={{ans}}^\\circ$ ($\\angle$s in the same segment)"
+  ]
+ }
+}

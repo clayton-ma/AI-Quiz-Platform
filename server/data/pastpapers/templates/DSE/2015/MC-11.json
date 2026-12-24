@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "a": {
+    "expr": "p*t"
+   },
+   "b": {
+    "expr": "s*q"
+   },
+   "c": {
+    "expr": "q*t"
+   },
+   "X1": {
+    "expr": "p + t"
+   },
+   "Y1": {
+    "expr": "s + t"
+   },
+   "g1": {
+    "expr": "gcd(X1, Y1)"
+   },
+   "X2": {
+    "expr": "p + q"
+   },
+   "Y2": {
+    "expr": "s + t"
+   },
+   "g2": {
+    "expr": "gcd(X2, Y2)"
+   },
+   "X3": {
+    "expr": "a + c"
+   },
+   "Y3": {
+    "expr": "b + c"
+   },
+   "g3": {
+    "expr": "gcd(X3, Y3)"
+   },
+   "X4": {
+    "expr": "a + b"
+   },
+   "Y4": {
+    "expr": "b + c"
+   },
+   "g4": {
+    "expr": "gcd(X4, Y4)"
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 3,
+   "s": 3,
+   "t": 2
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "gcd(s, t) == 1",
+   "p != q",
+   "s != t",
+   "t != q",
+   "abs((X1/Y1) - (X2/Y2)) > 1e-9",
+   "abs((X1/Y1) - (X3/Y3)) > 1e-9",
+   "abs((X1/Y1) - (X4/Y4)) > 1e-9",
+   "abs((X2/Y2) - (X3/Y3)) > 1e-9",
+   "abs((X2/Y2) - (X4/Y4)) > 1e-9",
+   "abs((X3/Y3) - (X4/Y4)) > 1e-9"
+  ],
+  "stem": "Let $a$, $b$ and $c$ be non-zero numbers. If $a:c={{p}}:{{q}}$ and $b:c={{s}}:{{t}}$, then $(a+c):(b+c)=$",
+  "choices": [
+   "${{X1/g1}}:{{Y1/g1}}$",
+   "${{X2/g2}}:{{Y2/g2}}$",
+   "${{X3/g3}}:{{Y3/g3}}$",
+   "${{X4/g4}}:{{Y4/g4}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "$a:c={{p}}:{{q}}={{a}}:{{c}}$ and $b:c={{s}}:{{t}}={{b}}:{{c}}$, so $a:b:c={{a}}:{{b}}:{{c}}$.",
+   "Let $a={{a}}k$, $b={{b}}k$, $c={{c}}k$. Then $(a+c):(b+c)={{X3}}k:{{Y3}}k={{X3/g3}}:{{Y3/g3}}$"
+  ]
+ }
+}

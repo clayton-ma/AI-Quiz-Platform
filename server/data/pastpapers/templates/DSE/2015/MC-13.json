@@ -1,0 +1,285 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "5 + 4*(n - 1)"
+   }
+  },
+  "original": {
+   "n": 6,
+   "sh": 1
+  },
+  "stem": "In the figure, the 1st pattern consists of $5$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $4$ dots to the $n$th pattern. Find the number of dots in the ${{n}}$th pattern.",
+  "figure": {
+   "width": 380,
+   "axes": false,
+   "vary": false,
+   "view": [
+    -0.6,
+    9.9,
+    -1.2,
+    1.2
+   ],
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.32,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      -0.32,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0.32
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -0.32
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.32,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.68,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0.32
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      -0.32
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.64,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.36,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0.64
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      -0.64
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.220000000000001,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.58,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      0.32
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      -0.32
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.54,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.260000000000001,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      0.64
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      -0.64
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.86,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.94,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      0.96
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.9,
+      -0.96
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      2.1,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.1,
+      0
+     ],
+     "to": [
+      9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9.5,
+      0
+     ],
+     "text": "..."
+    }
+   ]
+  },
+  "choices": [
+   "${{ans - 4*sh}}$",
+   "${{ans + 4*(1 - sh)}}$",
+   "${{ans + 4*(2 - sh)}}$",
+   "${{ans + 4*(3 - sh)}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "The numbers of dots form an arithmetic sequence with first term $5$ and common difference $4$.",
+   "Number of dots in the ${{n}}$th pattern $=5+({{n}}-1)(4)={{ans}}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $x_1$, $y_1$ and $z_1$ be the mean, the median and the variance of a group of numbers $\\{a_1,a_2,a_3,\\ldots,a_{50}\\}$ respectively while $x_2$, $y_2$ and $z_2$ be the mean, the median and the variance of the group of numbers $\\{a_1,a_2,a_3,\\ldots,a_{49}\\}$ respectively. If $x_1=a_{50}$, which of the following must be true?\nI. $x_1=x_2$\nII. $y_1\\ge y_2$\nIII. $z_1\\le z_2$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Removing a number equal to the mean does not change the mean: $x_2=\\dfrac{50x_1-x_1}{49}=x_1$. I is true.",
+   "The median may go up or down (e.g. it depends on whether $a_{50}$ is above or below the median), so II need not be true.",
+   "The sum of squared deviations is unchanged ($a_{50}-x_1=0$) but is divided by $49$ instead of $50$: $z_2=\\dfrac{50}{49}z_1\\ge z_1$. III is true."
+  ]
+ }
+}

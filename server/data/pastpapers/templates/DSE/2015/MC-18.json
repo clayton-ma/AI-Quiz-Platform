@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\dfrac{AD}{AB}=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     4.5,
+     0
+    ],
+    "C": [
+     4.5,
+     3
+    ],
+    "D": [
+     5.8,
+     2.25
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "B",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "label": "β"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "C",
+     "label": "α"
+    }
+   ]
+  },
+  "choices": [
+   "$\\cos\\alpha\\tan\\beta$",
+   "$\\sin\\alpha\\tan\\beta$",
+   "$\\dfrac{\\cos\\alpha}{\\tan\\beta}$",
+   "$\\dfrac{\\sin\\alpha}{\\tan\\beta}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABC$: $\\tan\\beta=\\dfrac{AC}{AB}$, so $AC=AB\\tan\\beta$.",
+   "In $\\triangle ACD$: $\\cos\\alpha=\\dfrac{AD}{AC}$, so $AD=AC\\cos\\alpha=AB\\cos\\alpha\\tan\\beta$.",
+   "$\\dfrac{AD}{AB}=\\cos\\alpha\\tan\\beta$"
+  ]
+ }
+}

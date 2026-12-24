@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "W": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "w": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "n": {
+    "expr": "floor((1000*W + 500)/(w - 0.5))"
+   },
+   "D1": {
+    "expr": "ceil((1000*W - 500)/(w + 0.5))"
+   },
+   "D2": {
+    "expr": "1000*W/w"
+   }
+  },
+  "original": {
+   "W": 5,
+   "w": 10
+  },
+  "constraints": [
+   "mod(1000*W, w) == 0",
+   "D2 < n",
+   "D1 < D2"
+  ],
+  "stem": "There is a bag of white sugar. The weight of white sugar in the bag is measured as ${{W}}\\text{ kg}$ correct to the nearest $\\text{kg}$. If the bag of white sugar is packed into $n$ packets such that the weight of white sugar in each packet is measured as ${{w}}\\text{ g}$ correct to the nearest $\\text{g}$, find the greatest possible value of $n$.",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{n}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{n + 1}}$",
+    "value": "n + 1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The greatest possible weight of the sugar is ${{W}}.5\\text{ kg}={{1000*W + 500}}\\text{ g}$.",
+   "The least possible weight of each packet is ${{w - 0.5}}\\text{ g}$.",
+   "$n\\le\\dfrac{ {{1000*W + 500}} }{ {{w - 0.5}} }\\approx {{(1000*W + 500)/(w - 0.5)|dp(2)}}$, so the greatest possible value of $n$ is ${{n}}$."
+  ]
+ }
+}

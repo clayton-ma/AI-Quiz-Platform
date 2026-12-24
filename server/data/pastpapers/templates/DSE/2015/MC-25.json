@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax=1$ and $bx+cy=1$ respectively. Which of the following are true?\nI. $a<0$\nII. $a<b$\nIII. $c>0$",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -4,
+    1.2,
+    -2.6,
+    2.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      -2.4
+     ],
+     "to": [
+      -3,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.2,
+      -2.2
+     ],
+     "to": [
+      0.5,
+      2.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.1,
+      2.6
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      2.3
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$L_1$ is $x=\\dfrac1a$, which lies to the left of the $y$-axis, so $\\dfrac1a<0$ and $a<0$. I is true.",
+   "The $x$-intercept of $L_2$ is $\\dfrac1b<0$ and it lies to the right of $L_1$: $\\dfrac1a<\\dfrac1b<0$, so $a>b$. II is false.",
+   "The $y$-intercept of $L_2$ is $\\dfrac1c>0$, so $c>0$. III is true."
+  ]
+ }
+}

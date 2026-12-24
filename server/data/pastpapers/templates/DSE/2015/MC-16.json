@@ -1,0 +1,1242 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "H": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "R": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "r0": {
+    "expr": "R*(H - h)/H"
+   },
+   "V": {
+    "expr": "(R^2*H - r0^2*(H - h))/3"
+   },
+   "D1": {
+    "expr": "h*(R^2 - r0^2)/3"
+   },
+   "big": {
+    "expr": "R^2*H/3"
+   }
+  },
+  "original": {
+   "H": 12,
+   "R": 9,
+   "h": 8
+  },
+  "constraints": [
+   "h < H",
+   "abs(r0 - round(r0)) < 1e-9",
+   "abs(V - round(V)) < 1e-9",
+   "abs(big - round(big)) < 1e-9",
+   "abs(D1 - round(D1)) < 1e-9",
+   "big < 3*V",
+   "D1 < V",
+   "r0 >= 2"
+  ],
+  "stem": "The height and the base radius of a right circular cone are ${{H}}\\text{ cm}$ and ${{R}}\\text{ cm}$ respectively. The figure shows a frustum which is made by cutting off the upper part of the circular cone. The height of the frustum is ${{h}}\\text{ cm}$. Find the volume of the frustum.",
+  "figure": {
+   "width": 200,
+   "axes": false,
+   "view": [
+    -2.5,
+    2.5,
+    -0.8,
+    3.6
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.85,
+      3
+     ],
+     "to": [
+      0.84,
+      3.047
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.84,
+      3.047
+     ],
+     "to": [
+      0.808,
+      3.093
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.808,
+      3.093
+     ],
+     "to": [
+      0.757,
+      3.136
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.757,
+      3.136
+     ],
+     "to": [
+      0.688,
+      3.176
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.688,
+      3.176
+     ],
+     "to": [
+      0.601,
+      3.212
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.601,
+      3.212
+     ],
+     "to": [
+      0.5,
+      3.243
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      3.243
+     ],
+     "to": [
+      0.386,
+      3.267
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.386,
+      3.267
+     ],
+     "to": [
+      0.263,
+      3.285
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.263,
+      3.285
+     ],
+     "to": [
+      0.133,
+      3.296
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.133,
+      3.296
+     ],
+     "to": [
+      0,
+      3.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.3
+     ],
+     "to": [
+      -0.133,
+      3.296
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.133,
+      3.296
+     ],
+     "to": [
+      -0.263,
+      3.285
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.263,
+      3.285
+     ],
+     "to": [
+      -0.386,
+      3.267
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.386,
+      3.267
+     ],
+     "to": [
+      -0.5,
+      3.243
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      3.243
+     ],
+     "to": [
+      -0.601,
+      3.212
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.601,
+      3.212
+     ],
+     "to": [
+      -0.688,
+      3.176
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.688,
+      3.176
+     ],
+     "to": [
+      -0.757,
+      3.136
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.757,
+      3.136
+     ],
+     "to": [
+      -0.808,
+      3.093
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.808,
+      3.093
+     ],
+     "to": [
+      -0.84,
+      3.047
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.84,
+      3.047
+     ],
+     "to": [
+      -0.85,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.85,
+      3
+     ],
+     "to": [
+      -0.84,
+      2.953
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.84,
+      2.953
+     ],
+     "to": [
+      -0.808,
+      2.907
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.808,
+      2.907
+     ],
+     "to": [
+      -0.757,
+      2.864
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.757,
+      2.864
+     ],
+     "to": [
+      -0.688,
+      2.824
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.688,
+      2.824
+     ],
+     "to": [
+      -0.601,
+      2.788
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.601,
+      2.788
+     ],
+     "to": [
+      -0.5,
+      2.757
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      2.757
+     ],
+     "to": [
+      -0.386,
+      2.733
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.386,
+      2.733
+     ],
+     "to": [
+      -0.263,
+      2.715
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.263,
+      2.715
+     ],
+     "to": [
+      -0.133,
+      2.704
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.133,
+      2.704
+     ],
+     "to": [
+      0,
+      2.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.7
+     ],
+     "to": [
+      0.133,
+      2.704
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.133,
+      2.704
+     ],
+     "to": [
+      0.263,
+      2.715
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.263,
+      2.715
+     ],
+     "to": [
+      0.386,
+      2.733
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.386,
+      2.733
+     ],
+     "to": [
+      0.5,
+      2.757
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      2.757
+     ],
+     "to": [
+      0.601,
+      2.788
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.601,
+      2.788
+     ],
+     "to": [
+      0.688,
+      2.824
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.688,
+      2.824
+     ],
+     "to": [
+      0.757,
+      2.864
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.757,
+      2.864
+     ],
+     "to": [
+      0.808,
+      2.907
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.808,
+      2.907
+     ],
+     "to": [
+      0.84,
+      2.953
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.84,
+      2.953
+     ],
+     "to": [
+      0.85,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      0
+     ],
+     "to": [
+      -2.188,
+      -0.063
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.188,
+      -0.063
+     ],
+     "to": [
+      -2.152,
+      -0.125
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.152,
+      -0.125
+     ],
+     "to": [
+      -2.092,
+      -0.185
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.092,
+      -0.185
+     ],
+     "to": [
+      -2.01,
+      -0.244
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.01,
+      -0.244
+     ],
+     "to": [
+      -1.905,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.905,
+      -0.3
+     ],
+     "to": [
+      -1.78,
+      -0.353
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.78,
+      -0.353
+     ],
+     "to": [
+      -1.635,
+      -0.401
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.635,
+      -0.401
+     ],
+     "to": [
+      -1.472,
+      -0.446
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.472,
+      -0.446
+     ],
+     "to": [
+      -1.293,
+      -0.485
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.293,
+      -0.485
+     ],
+     "to": [
+      -1.1,
+      -0.52
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.1,
+      -0.52
+     ],
+     "to": [
+      -0.895,
+      -0.548
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.895,
+      -0.548
+     ],
+     "to": [
+      -0.68,
+      -0.571
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.68,
+      -0.571
+     ],
+     "to": [
+      -0.457,
+      -0.587
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.457,
+      -0.587
+     ],
+     "to": [
+      -0.23,
+      -0.597
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.23,
+      -0.597
+     ],
+     "to": [
+      0,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.6
+     ],
+     "to": [
+      0.23,
+      -0.597
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.23,
+      -0.597
+     ],
+     "to": [
+      0.457,
+      -0.587
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.457,
+      -0.587
+     ],
+     "to": [
+      0.68,
+      -0.571
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.68,
+      -0.571
+     ],
+     "to": [
+      0.895,
+      -0.548
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.895,
+      -0.548
+     ],
+     "to": [
+      1.1,
+      -0.52
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.1,
+      -0.52
+     ],
+     "to": [
+      1.293,
+      -0.485
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.293,
+      -0.485
+     ],
+     "to": [
+      1.472,
+      -0.446
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.472,
+      -0.446
+     ],
+     "to": [
+      1.635,
+      -0.401
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.635,
+      -0.401
+     ],
+     "to": [
+      1.78,
+      -0.353
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.78,
+      -0.353
+     ],
+     "to": [
+      1.905,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.905,
+      -0.3
+     ],
+     "to": [
+      2.01,
+      -0.244
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.01,
+      -0.244
+     ],
+     "to": [
+      2.092,
+      -0.185
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.092,
+      -0.185
+     ],
+     "to": [
+      2.152,
+      -0.125
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.152,
+      -0.125
+     ],
+     "to": [
+      2.188,
+      -0.063
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.188,
+      -0.063
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      0
+     ],
+     "to": [
+      2.188,
+      0.063
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.188,
+      0.063
+     ],
+     "to": [
+      2.152,
+      0.125
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.152,
+      0.125
+     ],
+     "to": [
+      2.092,
+      0.185
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.092,
+      0.185
+     ],
+     "to": [
+      2.01,
+      0.244
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.01,
+      0.244
+     ],
+     "to": [
+      1.905,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.905,
+      0.3
+     ],
+     "to": [
+      1.78,
+      0.353
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.78,
+      0.353
+     ],
+     "to": [
+      1.635,
+      0.401
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.635,
+      0.401
+     ],
+     "to": [
+      1.472,
+      0.446
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.472,
+      0.446
+     ],
+     "to": [
+      1.293,
+      0.485
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.293,
+      0.485
+     ],
+     "to": [
+      1.1,
+      0.52
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.1,
+      0.52
+     ],
+     "to": [
+      0.895,
+      0.548
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.895,
+      0.548
+     ],
+     "to": [
+      0.68,
+      0.571
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.68,
+      0.571
+     ],
+     "to": [
+      0.457,
+      0.587
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.457,
+      0.587
+     ],
+     "to": [
+      0.23,
+      0.597
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.23,
+      0.597
+     ],
+     "to": [
+      0,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      -0.23,
+      0.597
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.23,
+      0.597
+     ],
+     "to": [
+      -0.457,
+      0.587
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.457,
+      0.587
+     ],
+     "to": [
+      -0.68,
+      0.571
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.68,
+      0.571
+     ],
+     "to": [
+      -0.895,
+      0.548
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.895,
+      0.548
+     ],
+     "to": [
+      -1.1,
+      0.52
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.1,
+      0.52
+     ],
+     "to": [
+      -1.293,
+      0.485
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.293,
+      0.485
+     ],
+     "to": [
+      -1.472,
+      0.446
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.472,
+      0.446
+     ],
+     "to": [
+      -1.635,
+      0.401
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.635,
+      0.401
+     ],
+     "to": [
+      -1.78,
+      0.353
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.78,
+      0.353
+     ],
+     "to": [
+      -1.905,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.905,
+      0.3
+     ],
+     "to": [
+      -2.01,
+      0.244
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.01,
+      0.244
+     ],
+     "to": [
+      -2.092,
+      0.185
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.092,
+      0.185
+     ],
+     "to": [
+      -2.152,
+      0.125
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.152,
+      0.125
+     ],
+     "to": [
+      -2.188,
+      0.063
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.188,
+      0.063
+     ],
+     "to": [
+      -2.2,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.85,
+      3
+     ],
+     "to": [
+      -2.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.85,
+      3
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}\\pi\\text{ cm}^3$",
+    "value": "D1"
+   },
+   {
+    "text": "${{V}}\\pi\\text{ cm}^3$",
+    "value": "V"
+   },
+   {
+    "text": "${{big}}\\pi\\text{ cm}^3$",
+    "value": "big"
+   },
+   {
+    "text": "${{3*V}}\\pi\\text{ cm}^3$",
+    "value": "3*V"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The cut-off cone has height ${{H}}-{{h}}={{H - h}}\\text{ cm}$ and base radius ${{R}}\\times\\dfrac{ {{H - h}} }{ {{H}} }={{r0}}\\text{ cm}$ (similar cones).",
+   "Volume of the frustum $=\\dfrac13\\pi({{R}})^2({{H}})-\\dfrac13\\pi({{r0}})^2({{H - h}})={{big}}\\pi-{{r0^2*(H - h)/3}}\\pi={{V}}\\pi\\text{ cm}^3$"
+  ]
+ },
+ "notes": "Distractor A differs from the paper."
+}

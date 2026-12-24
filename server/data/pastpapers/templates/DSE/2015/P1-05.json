@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "e": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "L1": {
+    "expr": "(a - c*d*e)/(b + c*d)"
+   },
+   "L2": {
+    "expr": "q/p"
+   },
+   "n": {
+    "expr": "floor(L2) + 1"
+   }
+  },
+  "original": {
+   "a": 7,
+   "b": 3,
+   "c": 5,
+   "d": 2,
+   "e": 2,
+   "p": 4,
+   "q": 13
+  },
+  "constraints": [
+   "L2 > L1",
+   "abs(L2 - round(L2)) > 1e-9"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range of values of $x$ which satisfy both $\\dfrac{ {{a}}-{{b|coef}}x}{ {{c}} }\\le {{d|coef}}(x+{{e}})$ and ${{p}}x-{{q}}>0$.",
+    "answer": "$x>{{L2|frac}}$",
+    "steps": [
+     "${{a}}-{{b|coef}}x\\le {{c*d}}x+{{c*d*e}}\\Rightarrow {{a - c*d*e}}\\le {{b + c*d}}x\\Rightarrow x\\ge {{L1|frac}}$",
+     "${{p}}x-{{q}}>0\\Rightarrow x>{{L2|frac}}$",
+     "Both: $x>{{L2|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the least integer which satisfies both inequalities in (a).",
+    "answer": "${{n}}$",
+    "steps": [
+     "The least integer greater than ${{L2|frac}}$ is ${{n}}$."
+    ]
+   }
+  ]
+ }
+}

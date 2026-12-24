@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "y1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "z1": {
+    "int": [
+     2,
+     40
+    ]
+   },
+   "x2": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "y2": {
+    "int": [
+     -4,
+     -1
+    ]
+   },
+   "k": {
+    "expr": "z1/(x1^3*y1^2)"
+   },
+   "ans": {
+    "expr": "k*x2^3*y2^2"
+   },
+   "D": {
+    "expr": "z1/(x1^2*y1^2)*x2^2*y2^2"
+   }
+  },
+  "original": {
+   "x1": 2,
+   "y1": 1,
+   "z1": 14,
+   "x2": 3,
+   "y2": -2
+  },
+  "constraints": [
+   "x1 != x2",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(D - round(D)) < 1e-9",
+   "ans != D",
+   "ans < 3000"
+  ],
+  "stem": "It is given that $z$ varies as $x^3$ and $y^2$. When $x={{x1}}$ and $y={{y1}}$, $z={{z1}}$. When $x={{x2}}$ and $y={{y2}}$, $z=$",
+  "choices": [
+   {
+    "text": "${{-ans}}$",
+    "value": "-ans"
+   },
+   {
+    "text": "${{-D}}$",
+    "value": "-D"
+   },
+   {
+    "text": "${{D}}$",
+    "value": "D"
+   },
+   {
+    "text": "${{ans}}$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Let $z=kx^3y^2$. Then ${{z1}}=k({{x1}})^3({{y1}})^2\\Rightarrow k={{k|frac}}$",
+   "When $x={{x2}}$ and $y={{y2}}$: $z={{k|frac}}({{x2}})^3({{y2}})^2={{ans}}$"
+  ]
+ }
+}

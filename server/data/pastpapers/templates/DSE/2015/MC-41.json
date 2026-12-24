@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "j": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "d2": {
+    "expr": "(h + j + c)^2/2"
+   },
+   "k": {
+    "expr": "h^2 + j^2 - d2"
+   }
+  },
+  "original": {
+   "h": -1,
+   "j": 3,
+   "c": 4
+  },
+  "constraints": [
+   "mod(h + j + c, 2) == 0",
+   "k != 0",
+   "h != 0",
+   "j != 0",
+   "c != 0",
+   "abs(k) <= 60"
+  ],
+  "stem": "Find the constant $k$ such that the circle $x^2+y^2{{-2*h|sc}}x{{-2*j|sc}}y+k=0$ and the straight line $x+y{{c|signed}}=0$ intersect at only one point.",
+  "choices": [
+   {
+    "text": "${{-2*abs(k)}}$",
+    "value": "-2*abs(k)"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{-k}}$",
+    "value": "-k"
+   },
+   {
+    "text": "${{2*abs(k)}}$",
+    "value": "2*abs(k)"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Centre $=({{h}},{{j}})$ and radius $=\\sqrt{ {{h^2 + j^2}}-k}$.",
+   "The line is a tangent, so the distance from the centre to the line equals the radius: $\\dfrac{|{{h}}+{{j}}{{c|signed}}|}{\\sqrt2}=\\sqrt{ {{h^2 + j^2}}-k}$",
+   "${{d2}}={{h^2 + j^2}}-k\\Rightarrow k={{k}}$"
+  ]
+ }
+}

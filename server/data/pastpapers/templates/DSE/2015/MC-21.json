@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "AC": {
+    "int": [
+     8,
+     30
+    ],
+    "step": 2
+   },
+   "rr": {
+    "expr": "AC/2"
+   }
+  },
+  "original": {
+   "AC": 24
+  },
+  "stem": "The diameters $AC$ and $BD$ of the circle $ABCD$ intersect at the point $E$. If $\\angle AEB=90^\\circ$ and $AC={{AC}}\\text{ cm}$, then the area of $\\triangle AEB$ is",
+  "choices": [
+   {
+    "text": "${{rr^2/4}}\\text{ cm}^2$",
+    "value": "rr^2/4"
+   },
+   {
+    "text": "${{rr^2/2}}\\text{ cm}^2$",
+    "value": "rr^2/2"
+   },
+   {
+    "text": "${{rr^2}}\\text{ cm}^2$",
+    "value": "rr^2"
+   },
+   {
+    "text": "${{2*rr^2}}\\text{ cm}^2$",
+    "value": "2*rr^2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$E$ is the centre of the circle, so $AE=BE=\\dfrac{ {{AC}} }{2}={{rr}}\\text{ cm}$.",
+   "Area of $\\triangle AEB=\\dfrac12({{rr}})({{rr}})={{rr^2/2}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractor A differs from the paper."
+}

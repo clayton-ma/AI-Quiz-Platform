@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "k": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   }
+  },
+  "original": {
+   "h": -4,
+   "k": 3
+  },
+  "constraints": [
+   "abs(h) != abs(k)"
+  ],
+  "stem": "A circle $C$ passes through the point $(0,{{k}})$. If the coordinates of the centre of $C$ are $({{h}},{{k}})$, then the equation of $C$ is",
+  "choices": [
+   "$x^2+y^2{{2*h|sc}}x{{2*k|sc}}y+{{k^2}}=0$",
+   "$x^2+y^2{{2*h|sc}}x{{2*k|sc}}y+{{h^2}}=0$",
+   "$x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y+{{k^2}}=0$",
+   "$x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y+{{h^2}}=0$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Radius $=\\sqrt{(0-({{h}}))^2+({{k}}-{{k}})^2}={{abs(h)}}$",
+   "Equation: $(x-({{h}}))^2+(y-{{k}})^2={{h^2}}$, i.e. $x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y+{{h^2 + k^2}}-{{h^2}}=0$",
+   "$x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y+{{k^2}}=0$"
+  ]
+ }
+}

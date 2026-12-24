@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     40
+    ]
+   },
+   "cx": {
+    "expr": "[11,15,9,-1,0,4,4,12,-3,9,0,0,6,8,5,9,-2,9,4,11,9,13,8,6,9,-3,12,-5,-3,14,15,0,6,-5,14,-5,-5,1,4,7][ti]"
+   },
+   "cy": {
+    "expr": "[23,9,12,7,2,12,10,1,7,0,-3,3,12,1,14,0,6,-4,11,3,12,1,9,-1,2,6,11,7,-3,1,-1,10,10,-3,7,3,3,15,9,8][ti]"
+   },
+   "x1": {
+    "expr": "cx + [-7,20,20,-20,15,0,-24,24,-15,7,0,20,24,-15,15,20,-20,20,0,-24,15,-20,7,0,20,-24,0,-7,-24,-24,7,24,-24,24,-15,15,-24,-24,-20,-25][ti]"
+   },
+   "y1": {
+    "expr": "cy + [-24,-15,-15,15,-20,25,-7,7,20,-24,25,-15,7,-20,-20,15,-15,-15,25,7,20,-15,24,25,-15,-7,-25,24,-7,-7,-24,7,7,-7,-20,20,-7,-7,15,0][ti]"
+   },
+   "x2": {
+    "expr": "cx + [-25,-24,-7,-24,-20,-25,-15,15,25,20,15,7,25,15,0,-24,0,-25,7,-25,7,0,24,20,15,24,-20,-25,7,24,-25,-15,25,-7,-24,-25,0,-7,0,-24][ti]"
+   },
+   "y2": {
+    "expr": "cy + [0,7,-24,7,15,0,20,20,0,-15,20,24,0,20,-25,-7,-25,0,-24,0,24,-25,-7,-15,20,7,15,0,-24,7,0,-20,0,24,7,0,25,-24,-25,7][ti]"
+   },
+   "x3": {
+    "expr": "cx + [15,20,-25,-20,-24,15,0,-25,-20,-24,7,24,15,-15,24,25,15,-15,24,24,-24,-15,-15,-7,-24,-24,-15,-24,-7,15,-24,0,24,-20,0,24,0,-25,-20,-20][ti]"
+   },
+   "y3": {
+    "expr": "cy + [20,15,0,-15,-7,20,-25,0,15,-7,24,-7,-20,20,7,0,-20,-20,7,7,7,-20,20,24,7,7,20,7,24,-20,-7,-25,-7,-15,25,-7,-25,0,-15,-15][ti]"
+   },
+   "A0": {
+    "expr": "2*(x2 - x1)"
+   },
+   "B0": {
+    "expr": "2*(y2 - y1)"
+   },
+   "C0": {
+    "expr": "x1^2 + y1^2 - x2^2 - y2^2"
+   },
+   "g": {
+    "expr": "gcd(gcd(A0, B0), C0)*sign(A0)"
+   },
+   "A": {
+    "expr": "A0/g"
+   },
+   "B": {
+    "expr": "B0/g"
+   },
+   "C": {
+    "expr": "C0/g"
+   },
+   "sB": {
+    "expr": "sign(B)"
+   },
+   "M": {
+    "expr": "mod(B, 2) == 0 ? abs(B)/2 : abs(B)"
+   },
+   "t": {
+    "expr": "2*M/abs(B)"
+   },
+   "K1": {
+    "expr": "2*M*x1 - sB*t*A*y1"
+   },
+   "K0": {
+    "expr": "-M*(x1^2 + y1^2) - sB*t*C*y1"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The coordinates of the points $P$ and $Q$ are $({{x1}},{{y1}})$ and $({{x2}},{{y2}})$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 6,
+    "text": "Let $L$ be the perpendicular bisector of $PQ$.\n(i) Find the equation of $L$.\n(ii) Suppose that $G$ is a point lying on $L$. Denote the $x$-coordinate of $G$ by $h$. Let $C$ be the circle which is centred at $G$ and passes through $P$ and $Q$. Prove that the equation of $C$ is ${{M|coef}}x^2+{{M|coef}}y^2-{{2*M|coef}}hx{{sB*t > 0 ? \"+\" : \"-\"}}({{t*A|coef}}h{{t*C|signed}})y{{K1|sc}}h{{K0|signed}}=0$.",
+    "answer": "(i) ${{A|coef}}x{{B|sc}}y{{C|signed}}=0$; (ii) Proof",
+    "steps": [
+     "(i) $(x-{{x1}})^2+(y{{-y1|signed}})^2=(x{{-x2|signed}})^2+(y{{-y2|signed}})^2\\Rightarrow {{A|coef}}x{{B|sc}}y{{C|signed}}=0$",
+     "(ii) $G=\\left(h,\\dfrac{-({{A|coef}}h{{C|signed}})}{ {{B}} }\\right)$. The circle is $(x-h)^2+(y-y_G)^2=GP^2$; expanding and using that $P$ lies on it,",
+     "${{M|coef}}x^2+{{M|coef}}y^2-{{2*M|coef}}hx{{sB*t > 0 ? \"+\" : \"-\"}}({{t*A|coef}}h{{t*C|signed}})y{{K1|sc}}h{{K0|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The coordinates of the point $R$ are $({{x3}},{{y3}})$. Using (a)(ii), or otherwise, find the diameter of the circle which passes through $P$, $Q$ and $R$.",
+    "answer": "$50$",
+    "steps": [
+     "Substituting $R({{x3}},{{y3}})$ into the equation in (a)(ii) gives a linear equation in $h$, so $h={{cx}}$.",
+     "The centre is $({{cx}},{{cy}})$ and the radius $=\\sqrt{({{x1}}-{{cx}})^2+({{y1}}-{{cy}})^2}=25$.",
+     "Diameter $=50$"
+    ]
+   }
+  ]
+ }
+}

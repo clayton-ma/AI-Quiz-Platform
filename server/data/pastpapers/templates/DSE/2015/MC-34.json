@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "s": {
+    "choice": [
+     -1,
+     1
+    ]
+   }
+  },
+  "original": {
+   "c": 2,
+   "s": -1
+  },
+  "stem": "Let $k$ be a constant. If the roots of the quadratic equation $x^2+kx{{s*c|signed}}=0$ are $\\alpha$ and $\\beta$, then $\\alpha^2+\\beta^2=$",
+  "choices": [
+   "$k^2$",
+   "$k^2+{{2*c}}$",
+   "$k^2-{{2*c}}$",
+   "$k^2-{{4*c}}$"
+  ],
+  "correct": "s < 0 ? 1 : 2",
+  "order": "fixed",
+  "steps": [
+   "$\\alpha+\\beta=-k$ and $\\alpha\\beta={{s*c}}$",
+   "$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=k^2-2({{s*c}})=k^2{{-2*s*c|signed}}$"
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P1": {
+    "int": [
+     20,
+     90
+    ],
+    "step": 10
+   },
+   "P2": {
+    "int": [
+     20,
+     80
+    ],
+    "step": 10
+   },
+   "ans": {
+    "expr": "(100 + P1)*(100 - P2)/100 - 100"
+   },
+   "D1": {
+    "expr": "P1*P2/100 - 100"
+   },
+   "D2": {
+    "expr": "(100 + P1)*P2/100 - 100"
+   },
+   "D3": {
+    "expr": "P1 - P2"
+   }
+  },
+  "original": {
+   "P1": 70,
+   "P2": 60
+  },
+  "constraints": [
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "If the price of a souvenir is increased by ${{P1}}\\%$ and then decreased by ${{P2}}\\%$, find the percentage change in the price of the souvenir.",
+  "choices": [
+   {
+    "text": "${{D1}}\\%$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans}}\\%$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D2}}\\%$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}\\%$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let the original price be $\\$P$. New price $=P(1+{{P1}}\\%)(1-{{P2}}\\%)={{(100 + P1)*(100 - P2)/10000}}P$",
+   "Percentage change $=\\dfrac{ {{(100 + P1)*(100 - P2)/10000}}P-P}{P}\\times100\\%={{ans}}\\%$"
+  ]
+ }
+}

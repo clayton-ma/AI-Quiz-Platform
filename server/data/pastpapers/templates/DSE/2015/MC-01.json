@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "B2": {
+    "expr": "a + b"
+   },
+   "B1": {
+    "expr": "a*b + c"
+   },
+   "B0": {
+    "expr": "a*c"
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 1,
+   "c": 1
+  },
+  "constraints": [
+   "b != 2*a or c != a^2"
+  ],
+  "stem": "$(x+{{a}})(x^2+{{b|coef}}x+{{c}})=$",
+  "choices": [
+   "$x^3+{{B0}}$",
+   "$(x+{{a}})^3$",
+   "$x^3+{{b|coef}}x^2+{{c|coef}}x+{{B0}}$",
+   "$x^3+{{B2|coef}}x^2+{{B1|coef}}x+{{B0}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(x+{{a}})(x^2+{{b|coef}}x+{{c}})=x^3+{{b|coef}}x^2+{{c|coef}}x+{{a|coef}}x^2+{{a*b|coef}}x+{{B0}}$",
+   "$=x^3+{{B2|coef}}x^2+{{B1|coef}}x+{{B0}}$"
+  ]
+ }
+}

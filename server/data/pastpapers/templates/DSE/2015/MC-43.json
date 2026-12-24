@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "F": {
+    "expr": "factorial(b)"
+   },
+   "ans": {
+    "expr": "F*(b + 1)*b"
+   },
+   "D1": {
+    "expr": "2*F"
+   },
+   "D2": {
+    "expr": "2*factorial(b + 1)"
+   },
+   "D3": {
+    "expr": "factorial(b + 2) - factorial(b + 1)"
+   }
+  },
+  "original": {
+   "b": 6
+  },
+  "stem": "A queue is formed by ${{b}}$ boys and $2$ girls. If no girls are next to each other, how many different queues can be formed?",
+  "choices": [
+   {
+    "text": "${{D1|sep}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|sep}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D3|sep}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Arrange the boys first: ${{b}}!={{F|sep}}$ ways.",
+   "There are ${{b + 1}}$ gaps for the girls: $P^{ {{b + 1}} }_2={{(b + 1)*b}}$ ways.",
+   "Number of queues $={{F|sep}}\\times{{(b + 1)*b}}={{ans|sep}}$"
+  ]
+ }
+}

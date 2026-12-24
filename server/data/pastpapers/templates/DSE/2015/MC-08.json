@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sa": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "sb": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "A": {
+    "expr": "0.5*sa"
+   },
+   "B": {
+    "expr": "2*sb"
+   }
+  },
+  "original": {
+   "sa": 1,
+   "sb": 1
+  },
+  "stem": "The figure shows the graph of $y=a(x+b)^2$, where $a$ and $b$ are constants. Which of the following is true?",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    "sb > 0 ? -5.3 : -1.3",
+    "sb > 0 ? 1.3 : 5.3",
+    "sa > 0 ? -0.6 : -5",
+    "sa > 0 ? 5 : 0.6"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "A*(x + B)^2",
+     "domain": [
+      "-B - 3",
+      "-B + 3"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$a<0$ and $b<0$",
+   "$a<0$ and $b>0$",
+   "$a>0$ and $b<0$",
+   "$a>0$ and $b>0$"
+  ],
+  "correct": "(sa > 0 ? 2 : 0) + (sb > 0 ? 1 : 0)",
+  "order": "fixed",
+  "steps": [
+   "The graph opens {{sa > 0 ? \"upwards, so a > 0\" : \"downwards, so a < 0\"}}.",
+   "The vertex is $(-b,0)$, which lies on the {{sb > 0 ? \"negative\" : \"positive\"}} $x$-axis, so $-b{{sb > 0 ? \"<\" : \">\"}}0$, i.e. $b{{sb > 0 ? \">\" : \"<\"}}0$."
+  ]
+ }
+}

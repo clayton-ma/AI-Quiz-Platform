@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "V": {
+    "expr": "3^(p*q)"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "p != q",
+   "p*q <= 12"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $\\log_3x$ and $\\log_3y$. Which of the following must be true?",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    "-0.3*q",
+    "1.45*q",
+    "-0.3*p",
+    "1.35*p"
+   ],
+   "axes": {
+    "x": "log₃ x",
+    "y": "log₃ y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "p - p*x/q",
+     "domain": [
+      "-0.12*q",
+      "1.12*q"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.08*q",
+      "p"
+     ],
+     "text": "{{p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "q",
+      "-0.12*p"
+     ],
+     "text": "{{q}}"
+    }
+   ]
+  },
+  "choices": [
+   "$x^{ {{p}} }y^{ {{q}} }={{V|sep}}$",
+   "$x^{ {{q}} }y^{ {{p}} }={{V|sep}}$",
+   "$x^{ {{p}} }+y^{ {{q}} }={{V|sep}}$",
+   "$x^{ {{q}} }+y^{ {{p}} }={{V|sep}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The line has intercepts ${{q}}$ (on the $\\log_3x$-axis) and ${{p}}$ (on the $\\log_3y$-axis): $\\dfrac{\\log_3x}{ {{q}} }+\\dfrac{\\log_3y}{ {{p}} }=1$.",
+   "${{p}}\\log_3x+{{q}}\\log_3y={{p*q}}\\Rightarrow\\log_3(x^{ {{p}} }y^{ {{q}} })={{p*q}}\\Rightarrow x^{ {{p}} }y^{ {{q}} }=3^{ {{p*q}} }={{V|sep}}$"
+  ]
+ }
+}

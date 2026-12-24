@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "g": {
+    "int": [
+     3,
+     30
+    ]
+   },
+   "B": {
+    "expr": "2*g/(k - 1)"
+   }
+  },
+  "original": {
+   "k": 4,
+   "g": 12
+  },
+  "constraints": [
+   "abs(B - round(B)) < 1e-9"
+  ],
+  "stem": "The number of apples owned by Ada is ${{k}}$ times that owned by Billy. If Ada gives ${{g}}$ of her apples to Billy, they will have the same number of apples. Find the total number of apples owned by Ada and Billy.",
+  "answer": "${{(k + 1)*B}}$",
+  "steps": [
+   "Let Billy own $x$ apples; Ada owns ${{k}}x$.",
+   "${{k}}x-{{g}}=x+{{g}}\\Rightarrow {{k - 1}}x={{2*g}}\\Rightarrow x={{B}}$",
+   "Total $=x+{{k}}x={{(k + 1)*B}}$"
+  ]
+ }
+}

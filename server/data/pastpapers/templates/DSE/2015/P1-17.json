@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     4,
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "T": {
+    "int": [
+     1000,
+     9000
+    ],
+    "step": 500
+   },
+   "c2": {
+    "expr": "a/2"
+   },
+   "c1": {
+    "expr": "a/2 - b"
+   },
+   "nmax": {
+    "expr": "floor((-c1 + sqrt(c1^2 + 4*c2*T))/(2*c2) + 1e-9)"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 5,
+   "T": 8000
+  },
+  "constraints": [
+   "c1 != 0"
+  ],
+  "stem": "For any positive integer $n$, let $A(n)={{a}}n-{{b}}$ and $B(n)=10^{ {{a}}n-{{b}} }$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Express $A(1)+A(2)+A(3)+\\cdots+A(n)$ in terms of $n$.",
+    "answer": "${{c2|coef}}n^2{{c1|sc}}n$",
+    "steps": [
+     "This is an arithmetic series with first term ${{a - b}}$ and common difference ${{a}}$.",
+     "Sum $=\\dfrac{n}{2}[2({{a - b}})+(n-1)({{a}})]={{c2|coef}}n^2{{c1|sc}}n$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the greatest value of $n$ such that $\\log(B(1)B(2)B(3)\\cdots B(n))\\le {{T|sep}}$.",
+    "answer": "${{nmax}}$",
+    "steps": [
+     "$\\log(B(1)\\cdots B(n))=A(1)+\\cdots+A(n)={{c2|coef}}n^2{{c1|sc}}n$",
+     "${{c2|coef}}n^2{{c1|sc}}n\\le {{T}}$ gives $n\\le {{(-c1 + sqrt(c1^2 + 4*c2*T))/(2*c2)|sf(5)}}$.",
+     "The greatest value of $n$ is ${{nmax}}$."
+    ]
+   }
+  ]
+ }
+}

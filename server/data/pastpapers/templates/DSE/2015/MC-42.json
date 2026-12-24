@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     20,
+     80
+    ],
+    "step": 4
+   },
+   "u": {
+    "int": [
+     30,
+     120
+    ],
+    "step": 6
+   },
+   "v": {
+    "int": [
+     10,
+     78
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "v*(p - v)/u"
+   },
+   "xc": {
+    "expr": "(u^2 + v^2 - p*v)/(2*u)"
+   },
+   "g": {
+    "expr": "u/3"
+   }
+  },
+  "original": {
+   "p": 60,
+   "u": 96,
+   "v": 48
+  },
+  "constraints": [
+   "v < p",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(xc - round(xc)) < 1e-9",
+   "ans > 0",
+   "abs((ans) - (g)) > 1e-9",
+   "abs((ans) - (xc)) > 1e-9",
+   "abs((ans) - (u/2)) > 1e-9",
+   "abs((g) - (xc)) > 1e-9",
+   "abs((g) - (u/2)) > 1e-9",
+   "abs((xc) - (u/2)) > 1e-9"
+  ],
+  "stem": "Let $O$ be the origin. The coordinates of the points $P$ and $Q$ are $(0,{{p}})$ and $({{u}},{{v}})$ respectively. The $x$-coordinate of the orthocentre of $\\triangle OPQ$ is",
+  "choices": [
+   {
+    "text": "${{ans}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{g}}$",
+    "value": "g"
+   },
+   {
+    "text": "${{xc}}$",
+    "value": "xc"
+   },
+   {
+    "text": "${{u/2}}$",
+    "value": "u/2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$OP$ lies on the $y$-axis, so the altitude from $Q$ is the horizontal line $y={{v}}$.",
+   "The slope of $OQ$ is ${{v/u|frac}}$, so the altitude from $P$ is $y={{p}}-{{u/v|frac}}x$.",
+   "Solving: ${{v}}={{p}}-{{u/v|frac}}x\\Rightarrow x={{ans}}$"
+  ]
+ }
+}

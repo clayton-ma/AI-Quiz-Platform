@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "expr": "[40, 42, 43, 43, 43, 43, 49, 51, 51, 52, 52, 53, 57, 59, 63, 65, 68, 69, 78, 79]"
+   },
+   "mu": {
+    "expr": "mean(L)"
+   },
+   "md": {
+    "expr": "median(L)"
+   }
+  },
+  "original": {},
+  "stem": "The stem-and-leaf diagram below shows the distribution of the weights (in kg) of the students in a football club.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "4",
+     "0  2  3  3  3  3  9"
+    ],
+    [
+     "5",
+     "1  1  2  2  3  7  9"
+    ],
+    [
+     "6",
+     "3  5  8  9"
+    ],
+    [
+     "7",
+     "8  9"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the mean, the median and the range of the above distribution.",
+    "answer": "Mean $=55\\text{ kg}$, median $=52\\text{ kg}$, range $=39\\text{ kg}$",
+    "steps": [
+     "Mean $=\\dfrac{1100}{20}=55\\text{ kg}$",
+     "Median $=\\dfrac{52+52}{2}=52\\text{ kg}$",
+     "Range $=79-40=39\\text{ kg}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Two more students now join the club. It is found that both the mean and the range of the distribution of the weights are increased by $1\\text{ kg}$. Find the weight of each of these two students.",
+    "answer": "$52\\text{ kg}$ and $80\\text{ kg}$",
+    "steps": [
+     "The new mean is $56\\text{ kg}$, so the sum of the two weights $=22\\times56-1100=132\\text{ kg}$.",
+     "The new range is $40\\text{ kg}$. If the lightest becomes $39\\text{ kg}$, the other weight would be $93\\text{ kg}$ and the range would exceed $40$: impossible.",
+     "So the heaviest is $40+40=80\\text{ kg}$ and the other weight is $132-80=52\\text{ kg}$."
+    ]
+   }
+  ]
+ }
+}

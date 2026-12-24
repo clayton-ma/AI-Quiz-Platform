@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "kk": {
+    "choice": [
+     2,
+     0.5
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     -30
+    ]
+   },
+   "z1": {
+    "expr": "(180 - th)/kk"
+   },
+   "z2": {
+    "expr": "(360 - th)/kk"
+   }
+  },
+  "original": {
+   "kk": 2,
+   "th": 30
+  },
+  "stem": "Let $k$ be a positive constant and $-180^\\circ<\\theta<180^\\circ$. If the figure shows the graph of $y=\\sin(kx^\\circ+\\theta)$, then",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    "-0.3*z2",
+    "1.3*z2",
+    -1.35,
+    1.35
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "sin((kk*x + th)*pi/180)",
+     "domain": [
+      "-0.15*z2",
+      "1.12*z2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "z1",
+      -0.2
+     ],
+     "text": "{{z1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "z2",
+      -0.2
+     ],
+     "text": "{{z2}}"
+    }
+   ]
+  },
+  "choices": [
+   "$k=\\dfrac12$ and $\\theta=-30^\\circ$.",
+   "$k=\\dfrac12$ and $\\theta=30^\\circ$.",
+   "$k=2$ and $\\theta=-30^\\circ$.",
+   "$k=2$ and $\\theta=30^\\circ$."
+  ],
+  "correct": "(kk == 2 ? 2 : 0) + (th == 30 ? 1 : 0)",
+  "order": "fixed",
+  "steps": [
+   "Consecutive $x$-intercepts ${{z1}}$ and ${{z2}}$ are half a period apart, so the period is $2({{z2}}-{{z1}})={{2*(z2 - z1)}}^\\circ=\\dfrac{360^\\circ}{k}$, giving $k={{kk|frac}}$.",
+   "At $x={{z1}}$ the graph crosses the $x$-axis going down, so ${{kk|frac}}({{z1}})^\\circ+\\theta=180^\\circ$, giving $\\theta={{th}}^\\circ$."
+  ]
+ }
+}

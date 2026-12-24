@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "cs": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "n": {
+    "expr": "2*(k + 1)"
+   },
+   "tI": {
+    "expr": "cs == 0 or cs == 2"
+   },
+   "tII": {
+    "expr": "cs == 1 or cs == 3"
+   },
+   "tIII": {
+    "expr": "cs >= 2"
+   },
+   "vI": {
+    "expr": "tI ? 180 - 360/n : 360/n"
+   },
+   "vII": {
+    "expr": "tII ? n*(n - 3)/2 : n/2"
+   },
+   "vIII": {
+    "expr": "tIII ? n : n/2"
+   }
+  },
+  "original": {
+   "k": 5,
+   "cs": 0
+  },
+  "stem": "If an interior angle of a regular polygon is ${{k}}$ times an exterior angle of the polygon, which of the following is/are true?\nI. Each interior angle of the polygon is ${{vI}}^\\circ$.\nII. The number of diagonals of the polygon is ${{vII}}$.\nIII. The number of folds of rotational symmetry of the polygon is ${{vIII}}$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "cs",
+  "order": "fixed",
+  "steps": [
+   "Let each exterior angle be $x$. Then $x+{{k}}x=180^\\circ\\Rightarrow x={{180/(k + 1)|frac}}^\\circ$, so the number of sides $=\\dfrac{360^\\circ}{x}={{n}}$.",
+   "Each interior angle $={{k}}x={{180 - 360/n|frac}}^\\circ$, so I is {{tI ? \"true\" : \"false\"}}.",
+   "Number of diagonals $=\\dfrac{ {{n}}({{n}}-3)}{2}={{n*(n - 3)/2}}$, so II is {{tII ? \"true\" : \"false\"}}.",
+   "A regular ${{n}}$-sided polygon has ${{n}}$ folds of rotational symmetry, so III is {{tIII ? \"true\" : \"false\"}}."
+  ]
+ }
+}

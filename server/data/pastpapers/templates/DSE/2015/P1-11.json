@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "d": {
+    "int": [
+     -3,
+     3
+    ],
+    "not": [
+     0
+    ]
+   },
+   "b": {
+    "expr": "a + d"
+   },
+   "h": {
+    "expr": "-k/d^2 - b"
+   },
+   "p": {
+    "expr": "h - 2*a + b"
+   },
+   "c1": {
+    "expr": "a^2 - 2*a*h + b*p"
+   },
+   "D": {
+    "expr": "p^2 - 4*c1"
+   },
+   "sq": {
+    "expr": "D >= 0 and abs(sqrt(abs(D)) - round(sqrt(abs(D)))) < 1e-9"
+   }
+  },
+  "original": {
+   "a": 2,
+   "k": -5,
+   "d": 1
+  },
+  "constraints": [
+   "abs(h - round(h)) < 1e-9",
+   "abs(h) <= 12",
+   "c1 != 0"
+  ],
+  "stem": "Let $f(x)=(x-{{a}})^2(x{{h|signed}})+k$, where $h$ and $k$ are constants. When $f(x)$ is divided by $x-{{a}}$, the remainder is ${{k}}$. It is given that $f(x)$ is divisible by $x{{-b|signed}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $h$ and $k$.",
+    "answer": "$h={{h}}, k={{k}}$",
+    "steps": [
+     "By the remainder theorem, $f({{a}})=k={{k}}$.",
+     "$f({{b}})=0\\Rightarrow ({{b - a}})^2({{b}}+h){{k|signed}}=0\\Rightarrow h={{h}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Someone claims that all the roots of the equation $f(x)=0$ are integers. Do you agree? Explain your answer.",
+    "answer": "{{sq ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "$f(x)=(x{{-b|signed}})(x^2{{p|sc}}x{{c1|signed}})$",
+     "For $x^2{{p|sc}}x{{c1|signed}}=0$: $\\Delta={{D}}$.",
+     "{{sq ? \"Δ is a perfect square, so the roots are integers. I agree.\" : \"Δ is not a perfect square, so the roots are not integers. I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

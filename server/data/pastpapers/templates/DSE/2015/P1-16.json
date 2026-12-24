@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rd": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "ye": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "wh": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "N": {
+    "expr": "rd + ye + wh"
+   },
+   "T": {
+    "expr": "combinations(N, k)"
+   },
+   "P2": {
+    "expr": "combinations(rd, 2)*combinations(N - rd, k - 2)/T"
+   },
+   "P0": {
+    "expr": "combinations(N - rd, k)/T"
+   },
+   "P1": {
+    "expr": "rd*combinations(N - rd, k - 1)/T"
+   }
+  },
+  "original": {
+   "rd": 5,
+   "ye": 6,
+   "wh": 3,
+   "k": 4
+  },
+  "stem": "A box contains ${{rd}}$ red bowls, ${{ye}}$ yellow bowls and ${{wh}}$ white bowls. If ${{k}}$ bowls are randomly drawn from the box at the same time,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "find the probability that exactly $2$ red bowls are drawn;",
+    "answer": "${{P2|frac}}$",
+    "steps": [
+     "$\\dfrac{C^{ {{rd}} }_2C^{ {{N - rd}} }_{ {{k - 2}} } }{C^{ {{N}} }_{ {{k}} } }={{P2|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "find the probability that at least $2$ red bowls are drawn.",
+    "answer": "${{1 - P0 - P1|frac}}$",
+    "steps": [
+     "$P(\\text{no red})=\\dfrac{C^{ {{N - rd}} }_{ {{k}} } }{C^{ {{N}} }_{ {{k}} } }={{P0|frac}}$, $P(\\text{1 red})=\\dfrac{ {{rd}}C^{ {{N - rd}} }_{ {{k - 1}} } }{C^{ {{N}} }_{ {{k}} } }={{P1|frac}}$",
+     "Required probability $=1-{{P0|frac}}-{{P1|frac}}={{1 - P0 - P1|frac}}$"
+    ]
+   }
+  ]
+ }
+}

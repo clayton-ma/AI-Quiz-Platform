@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     0,
+     8
+    ]
+   },
+   "c": {
+    "int": [
+     0,
+     8
+    ]
+   },
+   "d": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "e": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "f": {
+    "int": [
+     0,
+     8
+    ]
+   },
+   "g": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     0,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "c": 4,
+   "d": 5,
+   "e": 6,
+   "f": 7,
+   "g": 8,
+   "h": 9
+  },
+  "stem": "$0.00{{a}}{{b}}{{c}}{{d}}{{e}}{{f}}{{g}}{{h}}=$",
+  "choices": [
+   "$0.00{{a}}{{b}}{{c + 1}}$ (correct to 6 decimal places).",
+   "$0.00{{a}}{{b}}{{c}}{{d}}$ (correct to 6 decimal places).",
+   "$0.00{{a}}{{b}}{{c}}{{d + 1}}$ (correct to 6 significant figures).",
+   "$0.00{{a}}{{b}}{{c}}{{d}}{{e}}{{f + 1}}$ (correct to 6 significant figures)."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "6 decimal places: the 7th decimal digit is ${{e}}\\ge5$, so the value is $0.00{{a}}{{b}}{{c}}{{d + 1}}$. A and B are wrong.",
+   "6 significant figures: the first significant figure is ${{a}}$; the 7th significant figure is ${{g}}\\ge5$, so the value is $0.00{{a}}{{b}}{{c}}{{d}}{{e}}{{f + 1}}$. C is wrong and D is correct."
+  ]
+ }
+}

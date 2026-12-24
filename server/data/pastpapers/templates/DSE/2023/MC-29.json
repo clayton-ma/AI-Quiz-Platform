@@ -64,6 +64,7 @@
   ],
   "stem": "The box-and-whisker diagram below shows the distribution of the numbers of training hours of some engineers in a year. Find the upper quartile of the distribution.",
   "figure": {
+   "vary": false,
    "equal": false,
    "view": [
     -6,

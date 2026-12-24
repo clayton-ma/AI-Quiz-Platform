@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "g1": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "r2": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "g2": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "ans": {
+    "expr": "(g1/(r1 + g1) + g2/(r2 + g2))/2"
+   },
+   "pool": {
+    "expr": "(g1 + g2)/(r1 + g1 + r2 + g2)"
+   }
+  },
+  "original": {
+   "r1": 2,
+   "g1": 4,
+   "r2": 1,
+   "g2": 3
+  },
+  "constraints": [
+   "r1 + g1 != r2 + g2",
+   "abs((ans) - (pool)) > 1e-9",
+   "abs((ans) - (1 - ans)) > 1e-9",
+   "abs((ans) - (1 - pool)) > 1e-9",
+   "abs((pool) - (1 - ans)) > 1e-9",
+   "abs((pool) - (1 - pool)) > 1e-9",
+   "abs((1 - ans) - (1 - pool)) > 1e-9"
+  ],
+  "stem": "Bag $P$ contains ${{r1}}$ red ball{{r1 == 1 ? \"\" : \"s\"}} and ${{g1}}$ green ball{{g1 == 1 ? \"\" : \"s\"}} while bag $Q$ contains ${{r2}}$ red ball{{r2 == 1 ? \"\" : \"s\"}} and ${{g2}}$ green ball{{g2 == 1 ? \"\" : \"s\"}}. If a bag is randomly chosen and then a ball is randomly drawn from the bag, find the probability that a green ball is drawn.",
+  "choices": [
+   "${{1 - pool|frac}}$",
+   "${{pool|frac}}$",
+   "${{1 - ans|frac}}$",
+   "${{ans|frac}}$"
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "$P(\\text{green})=\\dfrac12\\times\\dfrac{ {{g1}} }{ {{r1 + g1}} }+\\dfrac12\\times\\dfrac{ {{g2}} }{ {{r2 + g2}} }={{ans|frac}}$"
+  ]
+ }
+}

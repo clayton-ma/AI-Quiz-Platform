@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     7,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "u1": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "u2": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "w": {
+    "expr": "6 - abs(s - 7)"
+   },
+   "p": {
+    "expr": "w/36"
+   },
+   "qq": {
+    "expr": "36/gcd(w, 36)"
+   },
+   "G1": {
+    "expr": "qq*u1"
+   },
+   "G2": {
+    "expr": "qq*u2"
+   },
+   "E": {
+    "expr": "G1*p + G2*(1 - p)"
+   },
+   "D1": {
+    "expr": "G1*p + G2"
+   },
+   "D2": {
+    "expr": "G1 - G2"
+   },
+   "D3": {
+    "expr": "G1 - G2*(1 - p)"
+   }
+  },
+  "original": {
+   "s": 7,
+   "u1": 6,
+   "u2": 1
+  },
+  "constraints": [
+   "u1 > 2*u2",
+   "G1 <= 100",
+   "abs((E) - (D1)) > 1e-9",
+   "abs((E) - (D2)) > 1e-9",
+   "abs((E) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "Two fair dice are thrown in a game. If the sum of the two numbers thrown is ${{s}}$, $\\${{G1}}$ will be gained; otherwise, $\\${{G2}}$ will be gained. Find the expected gain of the game.",
+  "choices": [
+   {
+    "text": "$\\${{E}}$",
+    "value": "E"
+   },
+   {
+    "text": "$\\${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "$\\${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "$\\${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "There are ${{w}}$ outcomes (out of $36$) with sum ${{s}}$, so $P(\\text{sum}={{s}})=\\dfrac{ {{w}} }{36}={{p|frac}}$.",
+   "Expected gain $=\\${{G1}}\\times{{p|frac}}+\\${{G2}}\\times{{1 - p|frac}}=\\${{E}}$"
+  ]
+ }
+}

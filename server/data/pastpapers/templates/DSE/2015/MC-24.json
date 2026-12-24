@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a1": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "a2": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "b1": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "b2": {
+    "int": [
+     -5,
+     5
+    ]
+   }
+  },
+  "original": {
+   "a1": 2,
+   "a2": 0,
+   "b1": 1,
+   "b2": 5
+  },
+  "constraints": [
+   "a1 != b1",
+   "a2 != b2"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{a1}},{{a2}})$ and $({{b1}},{{b2}})$ respectively. If $P$ is a moving point in the rectangular coordinate plane such that $P$ is equidistant from $A$ and $B$, then the locus of $P$ is",
+  "choices": [
+   "the perpendicular bisector of $AB$.",
+   "the circle with $AB$ as a diameter.",
+   "the straight line which passes through $A$ and $B$.",
+   "the angle bisector of $\\angle AOB$, where $O$ is the origin."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The set of all points equidistant from two fixed points $A$ and $B$ is the perpendicular bisector of $AB$."
+  ]
+ }
+}

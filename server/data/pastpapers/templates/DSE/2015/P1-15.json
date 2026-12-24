@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m1": {
+    "int": [
+     50,
+     75
+    ]
+   },
+   "s1": {
+    "int": [
+     6,
+     16
+    ]
+   },
+   "z1": {
+    "choice": [
+     -0.5,
+     -1,
+     -1.5,
+     0.5,
+     1
+    ]
+   },
+   "m2": {
+    "int": [
+     40,
+     70
+    ]
+   },
+   "s2": {
+    "int": [
+     6,
+     16
+    ]
+   },
+   "d2": {
+    "int": [
+     -15,
+     15
+    ]
+   },
+   "x1": {
+    "expr": "m1 + z1*s1"
+   },
+   "x2": {
+    "expr": "m2 + d2"
+   },
+   "z2": {
+    "expr": "d2/s2"
+   }
+  },
+  "original": {
+   "m1": 66,
+   "s1": 12,
+   "z1": -0.5,
+   "m2": 52,
+   "s2": 10,
+   "d2": -3
+  },
+  "constraints": [
+   "abs(x1 - round(x1)) < 1e-9",
+   "abs(z2 - z1) > 0.05"
+  ],
+  "stem": "The table below shows the means and the standard deviations of the scores of a large group of students in a Mathematics examination and a Science examination:",
+  "table": {
+   "header": [
+    "Examination",
+    "Mean",
+    "Standard deviation"
+   ],
+   "rows": [
+    [
+     "Mathematics",
+     "${{m1}}$ marks",
+     "${{s1}}$ marks"
+    ],
+    [
+     "Science",
+     "${{m2}}$ marks",
+     "${{s2}}$ marks"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "The standard score of David in the Mathematics examination is ${{z1}}$. Find the score of David in the Mathematics examination.",
+    "answer": "${{x1}}$ marks",
+    "steps": [
+     "$\\dfrac{x-{{m1}}}{ {{s1}} }={{z1}}\\Rightarrow x={{x1}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Assume that the scores in each of the above examinations are normally distributed. David gets ${{x2}}$ marks in the Science examination. He claims that relative to other students, he performs better in the Science examination than in the Mathematics examination. Is the claim correct? Explain your answer.",
+    "answer": "{{z2 > z1 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Standard score in Science $=\\dfrac{ {{x2}}-{{m2}} }{ {{s2}} }={{z2|dp(2)}}$",
+     "{{z2 > z1 ? \"This is higher than his Mathematics standard score, so the claim is correct.\" : \"This is lower than his Mathematics standard score, so the claim is not correct.\"}}"
+    ]
+   }
+  ]
+ }
+}

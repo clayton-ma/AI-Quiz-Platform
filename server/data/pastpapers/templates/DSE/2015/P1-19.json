@@ -1,0 +1,240 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L1": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "L2": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "be": {
+    "int": [
+     70,
+     90
+    ]
+   },
+   "dl": {
+    "int": [
+     120,
+     140
+    ]
+   },
+   "AC": {
+    "expr": "sqrt(L1^2 + L2^2 - 2*L1*L2*cosd(be))"
+   },
+   "acb": {
+    "expr": "acosd((AC^2 + L2^2 - L1^2)/(2*AC*L2))"
+   },
+   "acd": {
+    "expr": "dl - acb"
+   },
+   "CD": {
+    "expr": "2*AC*cosd(acd)"
+   },
+   "ph": {
+    "expr": "asind(CD/(2*L2))"
+   },
+   "ax": {
+    "expr": "L1*cosd(be)/cosd(ph)"
+   },
+   "az": {
+    "expr": "sqrt(L1^2 - ax^2)"
+   },
+   "BCD": {
+    "expr": "L2^2*sind(2*ph)/2"
+   },
+   "V": {
+    "expr": "BCD*az/3"
+   }
+  },
+  "original": {
+   "L1": 40,
+   "L2": 24,
+   "be": 80,
+   "dl": 132
+  },
+  "constraints": [
+   "acb > 60",
+   "acb < 100",
+   "L1 > L2",
+   "CD < 2*L2",
+   "ax < L1"
+  ],
+  "stem": "In Figure 3(a), $ABCDB'$ is a pentagonal paper card. It is given that $AB=AB'={{L1}}\\text{ cm}$, $BC=B'D={{L2}}\\text{ cm}$ and $\\angle ABC=\\angle AB'D={{be}}^\\circ$.",
+  "figure": {
+   "width": 240,
+   "axes": false,
+   "points": {
+    "A": [
+     4.55,
+     12.25
+    ],
+    "B": [
+     1.3,
+     9.5
+    ],
+    "Bp": [
+     7.8,
+     9.5
+    ],
+    "C": [
+     2.9,
+     7.5
+    ],
+    "D": [
+     6.15,
+     7.5
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "Bp"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.55,
+      12.7
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      9.5
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.25,
+      9.6
+     ],
+     "text": "B′"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      7.1
+     ],
+     "text": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.25,
+      7.1
+     ],
+     "text": "D"
+    }
+   ],
+   "caption": "Figure 3(a)"
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 7,
+    "text": "Suppose that $105^\\circ\\le\\angle BCD\\le145^\\circ$.\n(i) Find the distance between $A$ and $C$.\n(ii) Find $\\angle ACB$.\n(iii) Describe how the area of the paper card varies when $\\angle BCD$ increases from $105^\\circ$ to $145^\\circ$. Explain your answer.",
+    "answer": "(i) ${{AC|sf(3)}}\\text{ cm}$; (ii) ${{acb|dp(1)}}^\\circ$; (iii) The area increases and then decreases.",
+    "steps": [
+     "(i) $AC=\\sqrt{ {{L1}}^2+{{L2}}^2-2({{L1}})({{L2}})\\cos {{be}}^\\circ}\\approx {{AC|sf(4)}}\\text{ cm}$",
+     "(ii) $\\cos\\angle ACB=\\dfrac{AC^2+{{L2}}^2-{{L1}}^2}{2(AC)({{L2}})}\\Rightarrow\\angle ACB\\approx {{acb|dp(1)}}^\\circ$",
+     "(iii) $\\triangle ABC\\cong\\triangle AB'D$, so $AD=AC$ and the area of the card $=2\\times(\\text{area of }\\triangle ABC)+\\dfrac12 AC^2\\sin\\angle CAD$.",
+     "$\\angle ACD=\\angle BCD-{{acb|dp(1)}}^\\circ$, so $\\angle CAD=180^\\circ-2\\angle ACD$ decreases from ${{180 - 2*(105 - acb)|dp(1)}}^\\circ$ to ${{180 - 2*(145 - acb)|dp(1)}}^\\circ$, passing $90^\\circ$.",
+     "So $\\sin\\angle CAD$, and hence the area, increases and then decreases."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 6,
+    "text": "Suppose that $\\angle BCD={{dl}}^\\circ$. The paper card in Figure 3(a) is folded along $AC$ and $AD$ such that $AB$ and $AB'$ join together to form a pyramid $ABCD$ as shown in Figure 3(b). Find the volume of the pyramid $ABCD$.",
+    "figure": {
+     "width": 230,
+     "axes": false,
+     "points": {
+      "B": [
+       14.05,
+       -8.68
+      ],
+      "A": [
+       9.8,
+       -11.88
+      ],
+      "C": [
+       15.15,
+       -12.48
+      ],
+      "D": [
+       16.5,
+       -11.08
+      ]
+     },
+     "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "items": [
+      {
+       "type": "segment",
+       "from": "A",
+       "to": "B"
+      },
+      {
+       "type": "segment",
+       "from": "B",
+       "to": "C"
+      },
+      {
+       "type": "segment",
+       "from": "B",
+       "to": "D"
+      },
+      {
+       "type": "segment",
+       "from": "A",
+       "to": "C"
+      },
+      {
+       "type": "segment",
+       "from": "C",
+       "to": "D"
+      },
+      {
+       "type": "segment",
+       "from": "A",
+       "to": "D",
+       "dashed": true
+      }
+     ],
+     "caption": "Figure 3(b)"
+    },
+    "answer": "$\\approx {{V|sf(3)}}\\text{ cm}^3$",
+    "steps": [
+     "$\\angle ACD={{dl}}^\\circ-{{acb|dp(2)}}^\\circ\\approx {{acd|dp(2)}}^\\circ$ and $CD=2(AC)\\cos\\angle ACD\\approx {{CD|sf(4)}}\\text{ cm}$ ($AC=AD$).",
+     "In the pyramid, $BC=BD={{L2}}\\text{ cm}$ and $\\angle ABC=\\angle ABD={{be}}^\\circ$. Area of $\\triangle BCD=\\dfrac12({{L2}})^2\\sin\\angle CBD\\approx {{BCD|sf(4)}}\\text{ cm}^2$, where $\\sin\\dfrac{\\angle CBD}{2}=\\dfrac{CD}{2({{L2}})}$.",
+     "By symmetry the foot of the perpendicular from $A$ lies on the bisector of $\\angle CBD$; its distance from $B$ is $\\dfrac{ {{L1}}\\cos {{be}}^\\circ}{\\cos(\\angle CBD/2)}\\approx {{ax|sf(4)}}\\text{ cm}$, so the height $=\\sqrt{ {{L1}}^2-{{ax|sf(4)}}^2}\\approx {{az|sf(4)}}\\text{ cm}$.",
+     "Volume $=\\dfrac13({{BCD|sf(4)}})({{az|sf(4)}})\\approx {{V|sf(3)}}\\text{ cm}^3$"
+    ]
+   }
+  ]
+ }
+}

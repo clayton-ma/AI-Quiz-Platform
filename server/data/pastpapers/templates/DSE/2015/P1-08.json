@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     50,
+     70
+    ],
+    "step": 2
+   },
+   "be": {
+    "int": [
+     15,
+     35
+    ]
+   },
+   "bdc": {
+    "expr": "180 - 2*al - be"
+   },
+   "abe": {
+    "expr": "3*al/2 + be - 90"
+   },
+   "tB": {
+    "expr": "90 + 2*al"
+   },
+   "tD": {
+    "expr": "90 - 2*al"
+   },
+   "tC": {
+    "expr": "90 - 2*al - 2*be"
+   },
+   "cx": {
+    "expr": "cosd(tC)"
+   },
+   "cy": {
+    "expr": "sind(tC)"
+   },
+   "bcl": {
+    "expr": "sqrt((cosd(tB) - cx)^2 + (sind(tB) - cy)^2)"
+   },
+   "acl": {
+    "expr": "sqrt(cx^2 + (1 - cy)^2)"
+   }
+  },
+  "original": {
+   "al": 58,
+   "be": 25
+  },
+  "constraints": [
+   "bdc > 5",
+   "abe > 5",
+   "tC > -260",
+   "bcl < acl"
+  ],
+  "stem": "In Figure 1, $ABCD$ is a circle. $E$ is a point lying on $AC$ such that $BC=CE$. It is given that $AB=AD$, $\\angle ADB={{al}}^\\circ$ and $\\angle CBD={{be}}^\\circ$. Find $\\angle BDC$ and $\\angle ABE$.",
+  "figure": {
+   "width": 280,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ],
+    "C": [
+     "cx",
+     "cy"
+    ],
+    "E": [
+     "cx - bcl*cx/acl",
+     "cy + bcl*(1 - cy)/acl"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "B",
+     "label": "{{al}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "C",
+     "label": "{{be}}°"
+    }
+   ],
+   "caption": "Figure 1"
+  },
+  "answer": "$\\angle BDC={{bdc}}^\\circ$, $\\angle ABE={{abe}}^\\circ$",
+  "steps": [
+   "$\\angle ABD=\\angle ADB={{al}}^\\circ$ (base $\\angle$s, isos. $\\triangle$), so $\\angle BAD=180^\\circ-2({{al}}^\\circ)={{180 - 2*al}}^\\circ$.",
+   "$\\angle BCD=180^\\circ-\\angle BAD={{2*al}}^\\circ$ (opp. $\\angle$s, cyclic quad.), so $\\angle BDC=180^\\circ-{{2*al}}^\\circ-{{be}}^\\circ={{bdc}}^\\circ$.",
+   "$\\angle BCE=\\angle BDA={{al}}^\\circ$ ($\\angle$s in the same segment). Since $BC=CE$, $\\angle CBE=\\dfrac{180^\\circ-{{al}}^\\circ}{2}={{(180 - al)/2}}^\\circ$.",
+   "$\\angle ABE=\\angle ABD+\\angle DBC-\\angle CBE={{al}}^\\circ+{{be}}^\\circ-{{(180 - al)/2}}^\\circ={{abe}}^\\circ$"
+  ]
+ }
+}

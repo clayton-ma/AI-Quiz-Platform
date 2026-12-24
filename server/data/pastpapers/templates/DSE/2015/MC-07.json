@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "k - m*rr"
+   },
+   "d": {
+    "expr": "m*rr"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 5,
+   "rr": 1,
+   "m": 2,
+   "k": 7,
+   "sh": 0
+  },
+  "constraints": [
+   "gcd(gcd(p, q), rr) == 1"
+  ],
+  "stem": "If $\\beta$ is a root of the equation ${{p}}x^2-{{q|coef}}x-{{rr}}=0$, then ${{k}}+{{m*q}}\\beta-{{m*p}}\\beta^2=$",
+  "choices": [
+   "${{ans - d*sh}}$",
+   "${{ans + d*(1 - sh)}}$",
+   "${{ans + d*(2 - sh)}}$",
+   "${{ans + d*(3 - sh)}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\beta$ is a root, so ${{p}}\\beta^2-{{q|coef}}\\beta-{{rr}}=0$, i.e. ${{p}}\\beta^2-{{q|coef}}\\beta={{rr}}$.",
+   "${{k}}+{{m*q}}\\beta-{{m*p}}\\beta^2={{k}}-{{m}}({{p}}\\beta^2-{{q|coef}}\\beta)={{k}}-{{m}}({{rr}})={{ans}}$"
+  ]
+ }
+}
