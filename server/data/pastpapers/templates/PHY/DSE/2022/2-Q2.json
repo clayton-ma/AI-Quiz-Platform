@@ -1,0 +1,490 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "l0": {
+    "choice": [
+     6.6,
+     6,
+     7,
+     5.6
+    ]
+   },
+   "lb": {
+    "choice": [
+     4,
+     3.5,
+     4.5,
+     5
+    ]
+   },
+   "I": {
+    "choice": [
+     0.05,
+     0.02,
+     0.1,
+     0.08
+    ]
+   },
+   "A": {
+    "choice": [
+     0.0001,
+     0.0002,
+     0.00005
+    ]
+   },
+   "W": {
+    "expr": "6.63e-34*3e8/(l0*1e-7)"
+   },
+   "KEb": {
+    "expr": "floor((6.63e-34*3e8/(lb*1e-7) - W)/1e-20)/10"
+   },
+   "N": {
+    "expr": "I*A/4.97e-19"
+   },
+   "Vs": {
+    "expr": "KEb*1e-19/1.6e-19"
+   },
+   "We": {
+    "expr": "W/1.6e-19"
+   }
+  },
+  "original": {
+   "l0": 6.6,
+   "lb": 4,
+   "I": 0.05,
+   "A": 0.0001
+  },
+  "constraints": [
+   "l0 - lb >= 1.2",
+   "KEb >= 0.5"
+  ],
+  "stem": "When monochromatic light is incident on a metal surface, electrons within a certain range of energies are emitted. Each photon of the monochromatic light carries 4.97 × $10^{-19}$ J of energy.\nThe metal surface is then illuminated by monochromatic lights of different wavelengths λ in turns. The corresponding maximum kinetic energy of the emitted electrons $KE_{max}$ are obtained by measuring the stopping potential $V_s$. A graph of $KE_{max}$ against λ is plotted in Figure 2.1. (h = 6.63 × $10^{-34}$ J s, c = 3.00 × $10^8$ m s$^{-1}$, e = 1.60 × $10^{-19}$ C)",
+  "figure": {
+   "caption": "Figure 2.1",
+   "width": 380,
+   "equal": false,
+   "view": [
+    2.3,
+    9.2,
+    -0.45,
+    4.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      4.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      8.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      0
+     ],
+     "to": [
+      3.5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      0
+     ],
+     "to": [
+      4.5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.5,
+      0
+     ],
+     "to": [
+      5.5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      0
+     ],
+     "to": [
+      6.5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      7,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.5,
+      0
+     ],
+     "to": [
+      7.5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.5
+     ],
+     "to": [
+      8,
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      1
+     ],
+     "to": [
+      8,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      1.5
+     ],
+     "to": [
+      8,
+      1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      2
+     ],
+     "to": [
+      8,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      2.5
+     ],
+     "to": [
+      8,
+      2.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      3
+     ],
+     "to": [
+      8,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      3.5
+     ],
+     "to": [
+      8,
+      3.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      4
+     ],
+     "to": [
+      8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      4.35
+     ],
+     "text": "KEmax / 10⁻¹⁹ J"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.75,
+      -0.3
+     ],
+     "text": "λ / 10⁻⁷ m"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.22
+     ],
+     "text": "3.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.22
+     ],
+     "text": "4.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.22
+     ],
+     "text": "5.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.22
+     ],
+     "text": "6.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -0.22
+     ],
+     "text": "7.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -0.22
+     ],
+     "text": "8.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.65,
+      1
+     ],
+     "text": "1.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.65,
+      2
+     ],
+     "text": "2.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.65,
+      3
+     ],
+     "text": "3.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.65,
+      4
+     ],
+     "text": "4.0"
+    },
+    {
+     "type": "function",
+     "y": "19.89/x - 19.89/l0",
+     "domain": [
+      3,
+      "l0"
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Explain whether the range mentioned above would be affected if the intensity of this monochromatic light is increased.",
+    "answer": "Unchanged: the photon energy (frequency) is unchanged, so the maximum KE of the electrons is the same; intensity only changes the number of photons.",
+    "steps": [
+     "The wavelength / frequency / energy of each photon is unchanged, so the maximum kinetic energy of the emitted electrons is the same.",
+     "So the range of energies does not depend on the intensity; it remains unchanged (only more electrons are emitted)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Given that the light intensity is {{I|sfz(2)}} W m$^{-2}$ and the area of the metal surface is {{A|sci(2)}} m$^2$, estimate the maximum number of electrons emitted per second.",
+    "answer": "{{N|sci(3)}}",
+    "steps": [
+     "Energy per second $= IA = ({{I}})({{A|sci(2)}}) = {{I*A|sci(3)}}$ W.",
+     "Assuming every photon emits one electron: $N = \\dfrac{ {{I*A|sci(3)}} }{4.97 \\times 10^{-19}} = {{N|sci(3)}}$ per second."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If monochromatic light of wavelength {{lb|sfz(2)}} × $10^{-7}$ m is used, find the corresponding stopping potential.",
+    "answer": "{{Vs|sf(3)}} V",
+    "steps": [
+     "From the graph, at $\\lambda = {{lb|sfz(2)}} \\times 10^{-7}$ m, $KE_{max} \\approx {{KEb|sfz(2)}} \\times 10^{-19}$ J.",
+     "$KE_{max} = eV_s$: $V_s = \\dfrac{ {{KEb}} \\times 10^{-19} }{1.60 \\times 10^{-19}} = {{Vs|sf(3)}}$ V"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find the work function, in eV, of the metal.",
+    "answer": "{{We|sf(3)}} eV",
+    "steps": [
+     "Threshold wavelength (where $KE_{max} = 0$) from the graph: $\\lambda_0 = {{l0|sfz(2)}} \\times 10^{-7}$ m.",
+     "Work function $= \\dfrac{hc}{\\lambda_0} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^8)}{ {{l0}} \\times 10^{-7} } = {{W|sci(3)}}$ J",
+     "$= \\dfrac{ {{W|sci(4)}} }{1.60 \\times 10^{-19}} = {{We|sf(3)}}$ eV"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 1,
+    "text": "If another metal with a larger work function is used, would the intercept on the vertical axis increase, decrease or remain unchanged?",
+    "answer": "Decrease",
+    "steps": [
+     "$KE_{max} = \\dfrac{hc}{\\lambda} - \\phi$: at a given λ (e.g. the left edge of the graph), a larger φ gives a smaller $KE_{max}$, so the curve shifts down and the vertical intercept decreases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

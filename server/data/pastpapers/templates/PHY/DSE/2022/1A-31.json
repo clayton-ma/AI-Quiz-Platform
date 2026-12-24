@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about X-rays is INCORRECT?",
+  "choices": [
+   "X-rays can be produced by high-speed electrons hitting a metal target.",
+   "X-rays are a kind of electromagnetic waves.",
+   "X-rays can be deflected by an electric field.",
+   "Although X-rays do not carry charges, they can cause ionization."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "X-rays are uncharged electromagnetic waves, so they are not deflected by electric (or magnetic) fields: C is incorrect. The other statements are true."
+  ]
+ },
+ "topics": [
+  "RN1",
+  "WM3"
+ ]
+}

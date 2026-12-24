@@ -1,0 +1,158 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "va": {
+    "choice": [
+     20,
+     15,
+     25,
+     30,
+     10
+    ]
+   }
+  },
+  "original": {
+   "va": 20
+  },
+  "stem": "A car travels with constant speed v along a horizontal road PQRST with four sections of equal length as shown (P to Q north, Q to R east, R to S south, S to T east). Determine v if the car’s average velocity for the journey PQRST is {{va}} km h$^{-1}$ in magnitude.",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -0.8,
+    3.6,
+    -0.5,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      1,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      1.15
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      1.15
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.25
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.25
+     ],
+     "text": "T"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      0.7
+     ],
+     "text": "Top view"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{va/2}} km h$^{-1}$",
+   "{{va}} km h$^{-1}$",
+   "{{2*va}} km h$^{-1}$",
+   "It cannot be found as the length of each section is unknown."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let each section be L. The path length is 4L, travelled in time 4L/v.",
+   "The displacement from P to T is 2L (east).",
+   "Average velocity $= \\dfrac{2L}{4L/v} = \\dfrac{v}{2} = {{va}}$, so $v = {{2*va}}$ km h$^{-1}$."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

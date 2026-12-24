@@ -1,0 +1,221 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     50,
+     45,
+     55,
+     60,
+     40
+    ]
+   },
+   "h": {
+    "choice": [
+     1.5,
+     1.2,
+     2,
+     1.8,
+     1
+    ]
+   },
+   "d": {
+    "choice": [
+     0.4,
+     0.35,
+     0.5,
+     0.3,
+     0.45
+    ]
+   },
+   "KE": {
+    "expr": "m*9.81*h"
+   },
+   "F": {
+    "expr": "m*9.81*(h + d)/d"
+   }
+  },
+  "original": {
+   "m": 50,
+   "h": 1.5,
+   "d": 0.4
+  },
+  "stem": "A trampoline gymnast of mass {{m}} kg performs a straight jump. Her feet are {{h}} m above the trampoline at the maximum height. Neglect air resistance and assume that the gymnast maintains this posture throughout the jump. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "caption": "Figure 4.1",
+   "width": 200,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.8,
+    -0.7,
+    "h + 2.2"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      -1.1,
+      -0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0
+     ],
+     "to": [
+      1.1,
+      -0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1,
+      "h"
+     ],
+     "to": [
+      0.1,
+      "h"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      "h + 1.7"
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "h + 1.58"
+     ],
+     "to": [
+      0,
+      "h + 0.8"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "h + 0.8"
+     ],
+     "to": [
+      -0.08,
+      "h"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "h + 0.8"
+     ],
+     "to": [
+      0.08,
+      "h"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.35,
+      "h/2"
+     ],
+     "to": [
+      0.35,
+      "h - 0.02"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.35,
+      "h/2"
+     ],
+     "to": [
+      0.35,
+      0.02
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      "h/2"
+     ],
+     "text": "{{h}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      0.25
+     ],
+     "text": "trampoline"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the kinetic energy of the gymnast just as her feet touch the trampoline on the way down from her jump.",
+    "answer": "{{KE|sf(3)}} J",
+    "steps": [
+     "Loss in PE = gain in KE: $KE = mgh = ({{m}})(9.81)({{h}})$",
+     "$KE = {{KE|sf(3)}}$ J"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "After touching the trampoline, the gymnast keeps on moving downward for {{d}} m further before she stops. Describe the energy transfer to the trampoline by the gymnast after touching the trampoline.",
+    "answer": "Her kinetic energy and her further loss of gravitational PE are converted into elastic potential energy of the trampoline.",
+    "steps": [
+     "After touching, the gymnast loses kinetic energy and also gravitational potential energy (she moves down a further {{d}} m).",
+     "These are transferred to elastic potential energy stored in the stretched trampoline."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Estimate the average force exerted by the gymnast on the trampoline.",
+    "answer": "{{F|sf(3)}} N",
+    "steps": [
+     "Work done on the trampoline = KE + further loss of PE: $F({{d}}) = {{KE|sf(4)}} + ({{m}})(9.81)({{d}})$ (i.e. $mg(h + d)$)",
+     "$F = \\dfrac{({{m}})(9.81)({{h + d}})}{ {{d}} } = {{F|sf(3)}}$ N"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

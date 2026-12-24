@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "pP": {
+    "expr": "[6, 6, 9, 10, 6][ti]"
+   },
+   "eP": {
+    "expr": "[100, 100, 100, 80, 120][ti]"
+   },
+   "pQ": {
+    "expr": "[8, 8, 8, 8, 9][ti]"
+   },
+   "eQ": {
+    "expr": "[110, 90, 110, 120, 100][ti]"
+   },
+   "pR": {
+    "expr": "[10, 10, 10, 9, 10][ti]"
+   },
+   "eR": {
+    "expr": "[85, 85, 95, 100, 85][ti]"
+   },
+   "k": {
+    "expr": "[0, 2, 3, 1, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Three types of lamps, P, Q and R, are available. When they operate at their respective ratings under the same conditions, which one is the brightest? Which one consumes the least amount of energy?",
+  "table": {
+   "header": [
+    "lamp",
+    "power rating / W",
+    "efficacy / lm W⁻¹"
+   ],
+   "rows": [
+    [
+     "P",
+     "{{pP}}",
+     "{{eP}}"
+    ],
+    [
+     "Q",
+     "{{pQ}}",
+     "{{eQ}}"
+    ],
+    [
+     "R",
+     "{{pR}}",
+     "{{eR}}"
+    ]
+   ]
+  },
+  "choices": [
+   "brightest Q; least energy P",
+   "brightest Q; least energy Q",
+   "brightest R; least energy P",
+   "brightest R; least energy Q"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Luminous flux = power × efficacy: P {{pP*eP}} lm, Q {{pQ*eQ}} lm, R {{pR*eR}} lm.",
+   "The brightest has the largest flux; the least energy (per unit time) is used by the lamp of lowest power rating."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

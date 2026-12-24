@@ -1,0 +1,477 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     4,
+     5,
+     3
+    ]
+   },
+   "s": {
+    "choice": [
+     0.5,
+     0.4,
+     0.6,
+     0.3
+    ]
+   },
+   "D": {
+    "choice": [
+     200,
+     150,
+     300,
+     100,
+     250
+    ]
+   },
+   "hi": {
+    "expr": "f*s"
+   },
+   "ratio": {
+    "expr": "s/20"
+   },
+   "H": {
+    "expr": "s/20*D"
+   }
+  },
+  "original": {
+   "f": 4,
+   "s": 0.5,
+   "D": 200
+  },
+  "constraints": [
+   "f*s >= 1.2 and f*s <= 3"
+  ],
+  "stem": "In the figure below, XY is the horizontal principal axis of a convex lens L with principal foci F and F′ ({{f}} cm from L on the grid). p, q are parallel rays coming from point A of a distant object AB. (The object can be represented by a vertical arrow but it is not shown on the figure and its end B is on the principal axis.) Ray p passes through the optical centre of L; ray q is parallel to p and reaches L 1 cm above the principal axis. Scales: horizontal 1 cm representing 20 cm; vertical 1 cm representing 1 cm.",
+  "figure": {
+   "width": 380,
+   "equal": true,
+   "view": [
+    -11,
+    11.5,
+    -4.2,
+    6.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -10.5,
+      0
+     ],
+     "to": [
+      10.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -10,
+      -0.12
+     ],
+     "to": [
+      -10,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -9,
+      -0.12
+     ],
+     "to": [
+      -9,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -8,
+      -0.12
+     ],
+     "to": [
+      -8,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -7,
+      -0.12
+     ],
+     "to": [
+      -7,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -6,
+      -0.12
+     ],
+     "to": [
+      -6,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      -0.12
+     ],
+     "to": [
+      -5,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      -0.12
+     ],
+     "to": [
+      -4,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      -0.12
+     ],
+     "to": [
+      -3,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.12
+     ],
+     "to": [
+      -2,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.12
+     ],
+     "to": [
+      -1,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.12
+     ],
+     "to": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.12
+     ],
+     "to": [
+      1,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.12
+     ],
+     "to": [
+      2,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -0.12
+     ],
+     "to": [
+      3,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.12
+     ],
+     "to": [
+      4,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -0.12
+     ],
+     "to": [
+      5,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.12
+     ],
+     "to": [
+      6,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      -0.12
+     ],
+     "to": [
+      7,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -0.12
+     ],
+     "to": [
+      8,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      -0.12
+     ],
+     "to": [
+      9,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -0.12
+     ],
+     "to": [
+      10,
+      0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -4
+     ],
+     "to": [
+      0,
+      5.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      5.9
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      -10.8,
+      0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.8,
+      0.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "point",
+     "at": [
+      "-f",
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "f",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-f",
+      -0.55
+     ],
+     "text": "F′"
+    },
+    {
+     "type": "text",
+     "at": [
+      "f",
+      -0.55
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -9.5,
+      "9.5*s"
+     ],
+     "to": [
+      "-4.75",
+      "4.75*s"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-4.75",
+      "4.75*s"
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -9.5,
+      "9.5*s + 1"
+     ],
+     "to": [
+      "-4.75",
+      "4.75*s + 1"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-4.75",
+      "4.75*s + 1"
+     ],
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -9.6,
+      "9.5*s + 1.5"
+     ],
+     "text": "q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -9.6,
+      "9.5*s - 0.5"
+     ],
+     "text": "p"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Draw the refracted rays of p and q so as to locate the image of A (denoted as A′). Hence mark the image A′B′ of object AB.",
+    "answer": "Ray p passes straight through the centre; ray q is refracted to meet p in the focal plane (through F, perpendicular to XY). A′ is {{hi|sf(2)}} cm below F; A′B′ is an inverted image at F, {{hi|sf(2)}} cm long.",
+    "steps": [
+     "Ray p passes through the optical centre undeviated.",
+     "Parallel rays converge at a point in the focal plane: draw the focal plane through F perpendicular to XY; ray q, after refraction, passes through the point where ray p meets the focal plane.",
+     "That point is A′, {{f}} cm from L and {{hi|sf(2)}} cm below the axis; B′ is at F. A′B′ is real and inverted."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Suggest an experiment to verify whether a real image is formed in the above situation.",
+    "answer": "Place a screen at the focal plane on the other side of the lens; a sharp (inverted) image is captured on the screen.",
+    "steps": [
+     "Place a white screen on the other side of the lens and move it until a sharp image is formed (at about F).",
+     "A real image can be captured on the screen; a virtual image cannot."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Use the ray diagram drawn to estimate the ratio $\\dfrac{\\text{height of object } AB}{\\text{distance of } AB \\text{ from } L}$. The horizontal and vertical scales are 1:20 and 1:1 respectively.",
+    "answer": "{{ratio|sf(2)}}",
+    "steps": [
+     "The ray through the centre is undeviated, so $\\dfrac{\\text{height of } AB}{\\text{distance of } AB} = \\dfrac{A'B'}{\\text{distance of } A'B'}$.",
+     "$= \\dfrac{ {{hi|sf(2)}} \\text{ cm} }{ {{f}} \\times 20 \\text{ cm} } = {{ratio|sf(2)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Hence, estimate the height of object AB which is a lamp post at a distance of {{D}} m from lens L.",
+    "answer": "{{H|sf(2)}} m",
+    "steps": [
+     "Height $= {{ratio|sf(2)}} \\times {{D}} = {{H|sf(2)}}$ m"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

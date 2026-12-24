@@ -1,0 +1,158 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     2,
+     1,
+     4,
+     3
+    ]
+   },
+   "F0": {
+    "choice": [
+     2,
+     4,
+     3,
+     6
+    ]
+   },
+   "t0": {
+    "choice": [
+     3,
+     2,
+     4
+    ]
+   },
+   "u": {
+    "choice": [
+     1,
+     2,
+     0.5,
+     1.5
+    ]
+   },
+   "dv": {
+    "expr": "F0*t0/(2*m)"
+   },
+   "v": {
+    "expr": "u + dv"
+   }
+  },
+  "original": {
+   "m": 2,
+   "F0": 2,
+   "t0": 3,
+   "u": 1
+  },
+  "constraints": [
+   "dv >= 0.5 and dv <= 4"
+  ],
+  "stem": "An object of mass {{m}} kg moves with velocity {{u}} m s$^{-1}$ initially. It is acted upon by a force F which varies with time t as shown in the graph: F decreases uniformly from {{F0}} N at t = 0 to zero at t = {{t0}} s. The force and the object’s velocity are in the same direction. Find the speed of the object at t = {{t0}} s.",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -1,
+    6,
+    -0.9,
+    "F0 + 1"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      "F0 + 0.6"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      0
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      "F0 + 0.8"
+     ],
+     "text": "F / N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "F0"
+     ],
+     "to": [
+      "t0",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      "F0"
+     ],
+     "text": "{{F0}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t0",
+      -0.4
+     ],
+     "text": "{{t0}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.35
+     ],
+     "text": "0"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{dv|sf(2)}} m s$^{-1}$",
+   "{{v|sf(2)}} m s$^{-1}$",
+   "{{v + 1|sf(2)}} m s$^{-1}$",
+   "{{v + 2|sf(2)}} m s$^{-1}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Impulse = area under the F–t graph $= \\tfrac{1}{2} \\times {{F0}} \\times {{t0}} = {{F0*t0/2}}$ N s.",
+   "$\\Delta v = \\dfrac{ {{F0*t0/2}} }{ {{m}} } = {{dv|sf(3)}}$ m s$^{-1}$, so $v = {{u}} + {{dv|sf(3)}} = {{v|sf(3)}}$ m s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

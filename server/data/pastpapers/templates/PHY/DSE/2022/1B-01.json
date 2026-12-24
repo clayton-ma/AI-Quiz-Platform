@@ -1,0 +1,321 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T0": {
+    "choice": [
+     90,
+     85,
+     80,
+     95
+    ]
+   },
+   "Vw": {
+    "choice": [
+     250,
+     200,
+     300,
+     220
+    ]
+   },
+   "Tr": {
+    "expr": "25"
+   }
+  },
+  "original": {
+   "T0": 90,
+   "Vw": 250
+  },
+  "stem": "A student conducts an experiment to study how to best retain the warmth of water by using identical paper cups X, Y and Z. Each cup is filled with {{Vw}} cm$^3$ of hot water and cup X serves as a control. Cup X: no wrapping, with a lid. Cup Y: aluminium wrapping, with a lid. Cup Z: no wrapping, without a lid. A thermometer passes through the lid (or the open top) into each cup.\nWhen the water temperature is {{T0}} °C, the student starts taking thermometer readings every minute. Figure 1.2 shows the variation of temperature (T) of water in the cups with time (t) elapsed; the middle curve is cup X.",
+  "figure": {
+   "caption": "Figure 1.2",
+   "width": 380,
+   "equal": false,
+   "view": [
+    -3.5,
+    31,
+    38,
+    104
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      45
+     ],
+     "to": [
+      0,
+      102
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      45
+     ],
+     "to": [
+      29,
+      45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      101
+     ],
+     "text": "T / °C"
+    },
+    {
+     "type": "text",
+     "at": [
+      28.5,
+      41.5
+     ],
+     "text": "t / min"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      41.5
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      41.5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      41.5
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      41.5
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      41.5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      41.5
+     ],
+     "text": "25"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      55
+     ],
+     "text": "55"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      65
+     ],
+     "text": "65"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      75
+     ],
+     "text": "75"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      85
+     ],
+     "text": "85"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      95
+     ],
+     "text": "95"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      55
+     ],
+     "to": [
+      26,
+      55
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      65
+     ],
+     "to": [
+      26,
+      65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      75
+     ],
+     "to": [
+      26,
+      75
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      85
+     ],
+     "to": [
+      26,
+      85
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      95
+     ],
+     "to": [
+      26,
+      95
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "Tr + (T0 - Tr)*exp(-0.0105*x)",
+     "domain": [
+      0,
+      25
+     ]
+    },
+    {
+     "type": "function",
+     "y": "Tr + (T0 - Tr)*exp(-0.0138*x)",
+     "domain": [
+      0,
+      25
+     ]
+    },
+    {
+     "type": "function",
+     "y": "Tr + (T0 - Tr)*exp(-0.0284*x)",
+     "domain": [
+      0,
+      25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      27.2,
+      "25 + (T0 - 25)*exp(-0.0138*25)"
+     ],
+     "text": "cup X"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Suggest a reason why this experiment begins with the same initial water temperature ({{T0}} °C).",
+    "answer": "To ensure a fair test: the rate of heat loss depends on the temperature difference with the surroundings.",
+    "steps": [
+     "The rate of heat loss depends on the temperature difference between the water and the surroundings.",
+     "Starting at the same temperature makes it a fair test, so only the wrapping / lid affects the results."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Explain why all the curves become less steep as time elapses.",
+    "answer": "As the water cools, its temperature difference with the surroundings decreases, so the rate of heat loss (rate of fall of temperature) decreases.",
+    "steps": [
+     "As time elapses the water temperature falls, so the temperature difference between the water and the surroundings decreases.",
+     "Hence the rate of heat loss decreases and the temperature falls more slowly (the slope decreases)."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "On Figure 1.2, indicate the respective curves that correspond to the results of cup Y and cup Z.",
+    "answer": "Cup Y: the top curve (slowest cooling); cup Z: the bottom curve (fastest cooling).",
+    "steps": [
+     "Cup Y loses heat most slowly, so it is the top curve.",
+     "Cup Z loses heat fastest, so it is the bottom curve."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Explain your answer by referring respectively to the main heat transfer process.",
+    "answer": "Y: shiny aluminium foil is a poor emitter of radiation, so less heat is lost by radiation. Z: without a lid, hot air rises and escapes by convection (and evaporation), so heat is lost fastest.",
+    "steps": [
+     "Cup Y: the shiny aluminium wrapping is a poor emitter (good reflector) of radiation, so less heat is lost by radiation than from cup X.",
+     "Cup Z: without a lid, warm air above the water rises and is replaced by cooler air (convection); evaporation also takes energy away.",
+     "So Z loses heat fastest and Y slowest."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 1,
+    "text": "Suggest a material for making cups so that heat loss via conduction can be reduced.",
+    "answer": "e.g. polystyrene (foam) or wood: a poor conductor of heat",
+    "steps": [
+     "Use a poor conductor of heat (a good insulator), e.g. expanded polystyrene / foam, or wood."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "nm": {
+    "choice": [
+     1,
+     2,
+     0.5,
+     3,
+     5
+    ]
+   },
+   "dm": {
+    "expr": "2*2.014102 - (3.016029 + 1.008665)"
+   },
+   "E": {
+    "expr": "nm*6.02e23/(6420*2)*dm*931"
+   }
+  },
+  "original": {
+   "nm": 1
+  },
+  "stem": "Deuterium ($^2_1\\mathrm{H}$) and tritium ($^3_1\\mathrm{H}$) are isotopes of hydrogen. The fusion of two deuterium nuclides can be represented by the following equation:\n$^2_1\\mathrm{H} + {}^2_1\\mathrm{H} \\rightarrow {}^3_2\\mathrm{He} + {}^1_0\\mathrm{n}$\nGiven: mass of $^2_1\\mathrm{H}$ = 2.014102 u; mass of $^3_2\\mathrm{He}$ = 3.016029 u; mass of $^1_0\\mathrm{n}$ = 1.008665 u. (1 u = 931 MeV; $N_A$ = 6.02 × $10^{23}$ mol$^{-1}$)",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "1 in 6420 atoms of hydrogen in nature is a deuterium. Estimate the maximum energy, in MeV, that could be produced from this fusion reaction with {{nm}} mole of hydrogen nuclides.",
+    "answer": "{{E|sci(3)}} MeV",
+    "steps": [
+     "Mass defect per reaction: $\\Delta m = 2(2.014102) - (3.016029 + 1.008665) = 0.003510$ u",
+     "Number of reactions $= \\dfrac{ {{nm}} \\times 6.02 \\times 10^{23} }{6420 \\times 2}$ (two deuterium nuclides per reaction)",
+     "Energy $= \\dfrac{ {{nm}} \\times 6.02 \\times 10^{23} }{6420 \\times 2} \\times 0.003510 \\times 931 = {{E|sci(3)}}$ MeV"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "If conditions are altered, the fusion of two deuterium nuclides may not produce a helium (He) nucleus. Complete the equation for such a possible fusion reaction: $^2_1\\mathrm{H} + {}^2_1\\mathrm{H} \\rightarrow$ ____ + ____",
+    "answer": "²₁H + ²₁H → ³₁H + ¹₁H (a tritium nucleus and a proton)",
+    "steps": [
+     "Conserve nucleon number (4) and atomic number (2): $^2_1\\mathrm{H} + {}^2_1\\mathrm{H} \\rightarrow {}^3_1\\mathrm{H} + {}^1_1\\mathrm{H}$ (or ${}^1_1\\mathrm{p}$)."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Both fission and fusion produce energy. State TWO advantages of using fusion as an energy source over fission.",
+    "answer": "Any two: fuel (hydrogen) is abundant; products are not radioactive; more energy per unit mass of fuel.",
+    "steps": [
+     "Any two:",
+     "The fuel for fusion (hydrogen / deuterium from water) is abundant and widely available.",
+     "The products of fusion are not radioactive, so there is little radioactive waste.",
+     "Fusion releases much more energy per unit mass of fuel."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

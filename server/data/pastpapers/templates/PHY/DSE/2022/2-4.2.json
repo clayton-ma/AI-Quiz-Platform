@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A fibre optic endoscope has two bundles of optical fibres X and Y in its shaft. The coherent bundle X is for image transmission while the incoherent bundle Y is for transmitting light from a light source to illuminate the target. Z is a channel through the shaft of the endoscope. Which of the following statements is/are correct?\n(1) Bundle X cannot be used to transmit light for illumination.\n(2) Bundle Y cannot be used to transmit images.\n(3) Tools can be inserted through channel Z to take tissue samples for medical testing.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: a coherent bundle can carry light too (it is just more expensive).",
+   "(2) Correct: in an incoherent bundle the fibres are not arranged in the same order at both ends, so the image is scrambled.",
+   "(3) Correct: instruments such as forceps can pass through the channel to take biopsies."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

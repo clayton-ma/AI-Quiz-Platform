@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "l1": {
+    "expr": "[0.01, 0.006, 0.004, 0.01][ti]"
+   },
+   "f": {
+    "expr": "[2, 3, 2, 4][ti]"
+   },
+   "l2": {
+    "expr": "l1/f"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A voltage $V_0$ is applied to the anode of a transmission electron microscope (TEM) in order to produce an electron beam of de Broglie wavelength {{l1}} nm. What should the anode voltage be for reducing the wavelength to {{l2|sf(3)}} nm?",
+  "choices": [
+   "$\\dfrac{V_0}{ {{f^2}} }$",
+   "$\\dfrac{V_0}{ {{f}} }$",
+   "${{f}}V_0$",
+   "${{f^2}}V_0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$eV = \\dfrac{p^2}{2m}$ and $\\lambda = \\dfrac{h}{p}$, so $\\lambda = \\dfrac{h}{\\sqrt{2meV}}$, i.e. $V \\propto \\dfrac{1}{\\lambda^2}$.",
+   "The wavelength is divided by {{f}}, so the voltage is multiplied by ${{f}}^2 = {{f^2}}$: ${{f^2}}V_0$."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

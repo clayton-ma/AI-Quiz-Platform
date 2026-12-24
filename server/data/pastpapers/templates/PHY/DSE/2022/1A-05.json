@@ -1,0 +1,323 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "d1": {
+    "expr": "[-0.4, 0.4, -0.4, 0.4, -0.4][ti]"
+   },
+   "d2": {
+    "expr": "[0, 0, -0.4, -0.4, 0][ti]"
+   },
+   "d3": {
+    "expr": "[0.4, -0.4, 0.4, -0.4, 0.4][ti]"
+   },
+   "dir": {
+    "expr": "['right', 'right', 'right', 'right', 'left'][ti]"
+   },
+   "k": {
+    "expr": "[0, 1, 2, 3, 1][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In each figure below, a uniform rod PQ has its upper end P attached to point O on the ceiling by a light inextensible string. The rod’s lower end Q rests on a rough horizontal ground as shown. In which figure is the frictional force acting on the rod due to the ground towards the {{dir}}?",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -0.4,
+    9.6,
+    -0.3,
+    3.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.2,
+       2.6
+      ],
+      [
+       2.2,
+       2.6
+      ],
+      [
+       2.2,
+       2.75
+      ],
+      [
+       -0.2,
+       2.75
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0
+     ],
+     "to": [
+      1.4,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      1.6
+     ],
+     "to": [
+      "1.4 + d1",
+      2.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.6 + d1",
+      2.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      1.75
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      0.25
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      3.05
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3,
+       2.6
+      ],
+      [
+       5.4,
+       2.6
+      ],
+      [
+       5.4,
+       2.75
+      ],
+      [
+       3,
+       2.75
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4000000000000004,
+      0
+     ],
+     "to": [
+      4.6,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      1.6
+     ],
+     "to": [
+      "4.6 + d2",
+      2.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "4.800000000000001 + d2",
+      2.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.35,
+      1.75
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1500000000000004,
+      0.25
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      3.05
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.2,
+       2.6
+      ],
+      [
+       8.600000000000001,
+       2.6
+      ],
+      [
+       8.600000000000001,
+       2.75
+      ],
+      [
+       6.2,
+       2.75
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.4,
+      0
+     ],
+     "to": [
+      8.200000000000001,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6000000000000005,
+      0
+     ],
+     "to": [
+      7.800000000000001,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.800000000000001,
+      1.6
+     ],
+     "to": [
+      "7.800000000000001 + d3",
+      2.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "8 + d3",
+      2.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.550000000000001,
+      1.75
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3500000000000005,
+      0.25
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.300000000000001,
+      3.05
+     ],
+     "text": "(3)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "The only horizontal forces on the rod are the horizontal component of the tension at P and the friction at Q, so friction must balance the horizontal pull of the string.",
+   "Where the string slopes up to the left (O to the left of P), the tension pulls left and friction acts to the right; where O is to the right of P, friction acts to the left; a vertical string needs no friction.",
+   "So friction is towards the {{dir}} in {{['(1) only', '(3) only', '(1) and (2) only', '(2) and (3) only'][k + 1]}}."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

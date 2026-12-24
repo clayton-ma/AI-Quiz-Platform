@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     4,
+     9,
+     16
+    ]
+   }
+  },
+  "original": {
+   "b": 4
+  },
+  "stem": "Two distant stars X and Y have the same absolute magnitude but X appears {{b}} times as bright as Y to the naked eye. What is the ratio of the stellar parallax of X to that of Y?",
+  "choices": [
+   "1 : {{b}}",
+   "1 : {{sqrt(b)}}",
+   "{{sqrt(b)}} : 1",
+   "{{b}} : 1"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Same luminosity: brightness $\\propto \\dfrac{1}{d^2}$, so $\\dfrac{d_X}{d_Y} = \\dfrac{1}{\\sqrt{ {{b}} }} = \\dfrac{1}{ {{sqrt(b)}} }$.",
+   "Parallax $p \\propto \\dfrac{1}{d}$, so $p_X : p_Y = {{sqrt(b)}} : 1$."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

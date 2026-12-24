@@ -1,0 +1,494 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "E": {
+    "expr": "[20, 20, 20, 16, 18, 12, 15, 20, 16, 20][ti]"
+   },
+   "R": {
+    "expr": "[40, 50, 25, 40, 40, 20, 25, 80, 20, 20][ti]"
+   },
+   "Vx": {
+    "expr": "[8, 6.5, 11, 5.8, 6.9, 6.6, 7.6, 3.8, 9.4, 12.3][ti]"
+   },
+   "Ix": {
+    "expr": "[0.3, 0.27, 0.36, 0.26, 0.28, 0.27, 0.3, 0.2, 0.33, 0.38][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "(a) A student sets up a circuit (Figure 8.1) to find the current-voltage (I-V) characteristic of a filament light bulb. A battery is connected across the whole of a variable resistor PQ (a potential divider) with sliding contact S at the side. A wire from P leads through a low-resistance ammeter to a gap, and a wire from S leads to the same gap. The bulb and a high-resistance voltmeter are missing in the circuit.\n(b) Figure 8.2 represents the I-V characteristic of this light bulb which has a rated voltage of 20 V; it passes through about (2 V, 0.15 A), (8 V, 0.30 A) and (20 V, 0.50 A).\n(c) The bulb L in (b) and a {{R}} Ω resistor are connected in series with a {{E}} V battery of negligible internal resistance (Figure 8.3). The current I in the circuit and the voltage V across the bulb are related by I = {{E/R|sf(3)}} − {{1/R|sf(3)}}V.",
+  "figure": {
+   "caption": "Figure 8.2",
+   "width": 360,
+   "equal": false,
+   "view": [
+    -2.6,
+    25,
+    -0.08,
+    0.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      0.67
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      24,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.67
+     ],
+     "text": "I / A"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      -0.045
+     ],
+     "text": "V / V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      12,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14,
+      0
+     ],
+     "to": [
+      14,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      16,
+      0
+     ],
+     "to": [
+      16,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      18,
+      0
+     ],
+     "to": [
+      18,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      22,
+      0
+     ],
+     "to": [
+      22,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.1
+     ],
+     "to": [
+      22,
+      0.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.2
+     ],
+     "to": [
+      22,
+      0.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.3
+     ],
+     "to": [
+      22,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.4
+     ],
+     "to": [
+      22,
+      0.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      22,
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      22,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.035
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.035
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.035
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.035
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -0.035
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -0.035
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      -0.035
+     ],
+     "text": "12"
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      -0.035
+     ],
+     "text": "14"
+    },
+    {
+     "type": "text",
+     "at": [
+      16,
+      -0.035
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      -0.035
+     ],
+     "text": "18"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -0.035
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.1
+     ],
+     "text": "0.1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.2
+     ],
+     "text": "0.2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.3
+     ],
+     "text": "0.3"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "text": "0.4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.5
+     ],
+     "text": "0.5"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.6
+     ],
+     "text": "0.6"
+    },
+    {
+     "type": "function",
+     "y": "0.5*(x/20)^0.55",
+     "domain": [
+      0,
+      20
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Use suitable circuit symbols to complete the circuit.",
+    "answer": "The bulb is connected across the gap (between the ammeter and S), with the voltmeter connected in parallel with the bulb.",
+    "steps": [
+     "Connect the bulb across the gap, so the ammeter is in series with the bulb.",
+     "Connect the voltmeter directly across the bulb (in parallel)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "How would the brightness of the light bulb change when contact S is adjusted from P to Q?",
+    "answer": "Brightness increases.",
+    "steps": [
+     "The voltage across the bulb is that across PS, which increases from 0 as S moves from P to Q, so the bulb becomes brighter."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Find the resistance of the bulb when working under its rated voltage.",
+    "answer": "40 Ω",
+    "steps": [
+     "At 20 V, I = 0.50 A: $R = \\dfrac{V}{I} = \\dfrac{20}{0.5} = 40$ Ω"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Explain why the resistance of the bulb varies with the applied voltage V.",
+    "answer": "As V increases, the current and electrical power increase, raising the filament temperature; the resistance of the filament increases with temperature.",
+    "steps": [
+     "As V increases, the current / power in the filament increases, so the filament temperature rises.",
+     "The lattice ions vibrate more and impede the electrons more, so the resistance increases."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Add a straight line on Figure 8.2 to determine the current I.",
+    "answer": "{{Ix|sfz(2)}} A (at V = {{Vx}} V)",
+    "steps": [
+     "Draw the line $I = {{E/R|sf(3)}} - {{1/R|sf(3)}}V$ from ({{E}} V, 0) to (0, {{E/R|sf(3)}} A).",
+     "It intersects the curve at about ({{Vx}} V, {{Ix|sfz(2)}} A), so I ≈ {{Ix|sfz(2)}} A."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Hence estimate the power consumed by bulb L.",
+    "answer": "{{Ix*Vx|sf(2)}} W",
+    "steps": [
+     "$P = IV = ({{Ix|sfz(2)}})({{Vx}}) = {{Ix*Vx|sf(2)}}$ W"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

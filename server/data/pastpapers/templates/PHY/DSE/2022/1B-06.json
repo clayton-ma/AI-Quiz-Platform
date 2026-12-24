@@ -1,0 +1,328 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "f": {
+    "expr": "[1200, 1000, 1500, 800, 1100, 1300, 900, 1400, 1250, 1000][ti]"
+   },
+   "d": {
+    "expr": "[0.8, 1, 0.6, 1.1, 0.85, 0.7, 1, 0.65, 0.75, 0.9][ti]"
+   },
+   "AQ": {
+    "expr": "[2.17, 2.69, 2.25, 3.39, 2.43, 2.72, 3.16, 2.01, 2.93, 2.19][ti]"
+   },
+   "BQ": {
+    "expr": "[2.58, 3.2, 2.58, 4.02, 2.89, 3.11, 3.73, 2.37, 3.35, 2.68][ti]"
+   },
+   "lam": {
+    "expr": "(BQ - AQ)/1.5"
+   },
+   "v": {
+    "expr": "f*(BQ - AQ)/1.5"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In Figure 6.1, two small identical loudspeakers A and B, connected to a signal generator, produce coherent sound waves. X is the mid-point of AB, and line XO is perpendicular to AB. A microphone M connected to a CRO is moved along OY (perpendicular to XO) to detect the loudness of the sound, with CRO trace of a larger amplitude representing a greater loudness. Figure 6.2 shows the result: the amplitude is a maximum at O, a minimum at P, a maximum, a minimum at Q and then a maximum at R.",
+  "figure": {
+   "caption": "Figure 6.1 (not to scale)",
+   "width": 330,
+   "equal": true,
+   "view": [
+    -1.2,
+    5.2,
+    -1.6,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.15,
+       0.55
+      ],
+      [
+       0.05,
+       0.55
+      ],
+      [
+       0.05,
+       0.85
+      ],
+      [
+       -0.15,
+       0.85
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.15,
+       -0.85
+      ],
+      [
+       0.05,
+       -0.85
+      ],
+      [
+       0.05,
+       -0.55
+      ],
+      [
+       -0.15,
+       -0.55
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      0.7
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      -0.7
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.7
+     ],
+     "to": [
+      0,
+      -0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      0
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -1.2
+     ],
+     "to": [
+      3,
+      3.9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.35,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.35,
+      4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.35,
+      0.9
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      2.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.35,
+      2.4
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      3.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.35,
+      3.2
+     ],
+     "text": "R"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      0.45
+     ],
+     "r": 0.14,
+     "fill": "#444"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      0.5
+     ],
+     "text": "M"
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      4.2,
+      1.2
+     ],
+     "to": [
+      4.2,
+      2
+     ],
+     "text": "CRO"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.14,
+      0.45
+     ],
+     "to": [
+      4.2,
+      1.2
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Explain what is meant by coherent sound waves.",
+    "answer": "Waves of the same frequency with a constant phase difference.",
+    "steps": [
+     "Coherent sources emit waves of the same frequency and with a constant phase difference."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Explain why sound of alternate maximum and minimum loudness is detected along OY.",
+    "answer": "Interference: where the two waves arrive in phase (path difference nλ) they interfere constructively (loud); where they arrive in antiphase (path difference (n + ½)λ) they interfere destructively (soft).",
+    "steps": [
+     "The sound waves from A and B superpose (interfere) along OY.",
+     "Where the path difference is a whole number of wavelengths, they arrive in phase: constructive interference, maximum loudness.",
+     "Where the path difference is an odd number of half wavelengths, they arrive in antiphase: destructive interference, minimum loudness."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "The amplitude of the CRO trace at P is not zero. Suggest a possible reason.",
+    "answer": "e.g. The amplitudes of the two waves at P are not equal (different distances), or sound reflected from walls / background noise.",
+    "steps": [
+     "Any one: the two waves reaching P have different amplitudes (P is at different distances from A and B); reflected sound from the surroundings; background noise."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Given: AQ = {{AQ|sfz(3)}} m, BQ = {{BQ|sfz(3)}} m. Find the speed of sound in air if the frequency of the signal generator is {{f}} Hz.",
+    "answer": "{{v|sf(3)}} m s⁻¹",
+    "steps": [
+     "Q is the second minimum: $BQ - AQ = \\tfrac{3}{2}\\lambda$, so ${{BQ}} - {{AQ}} = {{BQ - AQ|sf(3)}} = 1.5\\lambda$ and $\\lambda = {{lam|sf(3)}}$ m.",
+     "$v = f\\lambda = ({{f}})({{lam|sf(4)}}) = {{v|sf(3)}}$ m s$^{-1}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Given that the separation of A and B is {{d|sfz(2)}} m, explain why no more maximum can be detected when the microphone is moved beyond position R along OY.",
+    "answer": "The path difference can never exceed AB = {{d|sfz(2)}} m = {{d/lam|sf(3)}}λ < 3λ, so after R (path difference 2λ) no further maximum is possible.",
+    "steps": [
+     "At R the path difference is 2λ. The next maximum would need a path difference of 3λ.",
+     "The path difference is always less than AB: $\\dfrac{ {{d}} }{ {{lam|sf(3)}} } = {{d/lam|sf(3)}}\\lambda < 3\\lambda$.",
+     "So the path difference 3λ can never be reached and there is no further maximum."
+    ]
+   },
+   {
+    "label": "e",
+    "marks": 1,
+    "text": "The microphone is now moved from O to X along the line OX. State whether the amplitude of the CRO trace increases, decreases, remains the same, or varies periodically.",
+    "answer": "It increases.",
+    "steps": [
+     "Along OX the path difference is always zero, so there is always constructive interference; as M gets nearer to the speakers the sound gets louder, so the amplitude increases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3",
+  "WM4"
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A positively charged sphere X of mass m is suspended from a fixed point O by a nylon thread, which hangs at an angle to the right of the vertical. Another negatively charged sphere Y at the end of an insulating rod is held in various positions: (1) above X and to its right, (2) to the right of X and slightly below it, (3) on the extension of the thread OX beyond X. O, X and Y are in the same vertical plane. In which situation(s) could X be kept at rest as shown?",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -0.6,
+    9.4,
+    -2.6,
+    0.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       0
+      ],
+      [
+       1.2,
+       0
+      ],
+      [
+       1.2,
+       0.15
+      ],
+      [
+       -0.4,
+       0.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.45
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.7,
+      -1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      -1.4
+     ],
+     "to": [
+      1.15,
+      -2.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.7,
+      -1.4
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -1.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.8000000000000003,
+       0
+      ],
+      [
+       4.4,
+       0
+      ],
+      [
+       4.4,
+       0.15
+      ],
+      [
+       2.8000000000000003,
+       0.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9000000000000004,
+      0.45
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      3.9000000000000004,
+      -1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9000000000000004,
+      -1.4
+     ],
+     "to": [
+      4.35,
+      -2.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.9000000000000004,
+      -1.4
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      -1.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6,
+       0
+      ],
+      [
+       7.6000000000000005,
+       0
+      ],
+      [
+       7.6000000000000005,
+       0.15
+      ],
+      [
+       6,
+       0.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.1000000000000005,
+      0.45
+     ],
+     "text": "(3)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.4,
+      0
+     ],
+     "to": [
+      7.1000000000000005,
+      -1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.1000000000000005,
+      -1.4
+     ],
+     "to": [
+      7.550000000000001,
+      -2.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.1000000000000005,
+      -1.4
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "text",
+     "at": [
+      6.800000000000001,
+      -1.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.5,
+      -0.8
+     ],
+     "r": 0.12,
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.5
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.1,
+      -1.6
+     ],
+     "r": 0.12,
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.1,
+      -1.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "circle",
+     "center": [
+      8.25,
+      -2.2
+     ],
+     "r": 0.12,
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      -2.2
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "X is acted on by its weight (down), the tension (along XO) and the attraction towards Y.",
+   "For equilibrium, the resultant of weight and attraction must point along OX extended (away from O).",
+   "In (1) and (2) the attraction has a component to the right, which combined with the weight can lie along the thread line. In (3) the attraction is along the thread line itself, so adding the weight cannot give a resultant along the line: X cannot be at rest."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

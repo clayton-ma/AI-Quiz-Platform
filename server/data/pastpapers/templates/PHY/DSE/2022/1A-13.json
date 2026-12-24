@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A marble leaves the edge of a table at point X with a horizontal speed v and hits the ground at a certain point. If the marble leaves the table at a higher speed, which of the following would remain unchanged? Neglect air resistance.\n(1) the time of flight of the marble in the air\n(2) the acceleration of the marble during its flight in air\n(3) the horizontal distance between X and the landing point",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.3,
+    4.6,
+    -0.3,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      0
+     ],
+     "to": [
+      4.4,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       1
+      ],
+      [
+       2.2,
+       1
+      ],
+      [
+       2.2,
+       1.1
+      ],
+      [
+       0,
+       1.1
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0
+     ],
+     "to": [
+      0.2,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.1 - 1.1*((x - 2.2)/1.6)^2",
+     "domain": [
+      2.2,
+      3.8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      2.2,
+      1.15
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      1.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.3,
+      1.15
+     ],
+     "to": [
+      2.7,
+      1.15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.85,
+      1.35
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      0.25
+     ],
+     "text": "ground"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The vertical motion is independent of v: time of flight $t = \\sqrt{2h/g}$ is unchanged: (1) correct.",
+   "The acceleration is g throughout: (2) correct.",
+   "The horizontal distance vt increases with v: (3) wrong."
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

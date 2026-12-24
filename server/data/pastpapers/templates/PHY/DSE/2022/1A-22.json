@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about ultrasound are correct?\n(1) Ultrasound is longitudinal waves.\n(2) Ultrasound needs media to propagate.\n(3) The speed of ultrasound in glass is higher than that in air.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Ultrasound is sound of very high frequency: a longitudinal mechanical wave that needs a medium, and like all sound it travels faster in solids than in air. All three are correct."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "L1": {
+    "expr": "[9, 16, 8, 12, 18, 25][ti]"
+   },
+   "L2": {
+    "expr": "[1, 1, 2, 3, 2, 4][ti]"
+   },
+   "h": {
+    "expr": "sqrt(L1*L2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In a set-up, the separation between a bright object and a translucent screen is fixed. A convex lens is moved from the object towards the screen. The first sharp image formed is inverted and its length is {{L1}} cm. When the lens is moved further towards the screen, a second sharp image of length {{L2}} cm is observed. Which of the following statements is/are correct?\n(1) The second image is erect.\n(2) The length of the object is {{h}} cm.\n(3) There are at most two positions of the lens that can give a sharp image on the screen when the lens is moved.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Both images on the screen are real, so both are inverted: (1) wrong.",
+   "The two lens positions are symmetrical (u and v swap), so the magnifications are $m$ and $1/m$: $\\dfrac{ {{L1}} }{h} \\times \\dfrac{ {{L2}} }{h} = 1$, $h = \\sqrt{ {{L1}} \\times {{L2}} } = {{h}}$ cm: (2) correct.",
+   "For a fixed object–screen distance, 1/u + 1/v = 1/f with u + v fixed has at most two solutions: (3) correct."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

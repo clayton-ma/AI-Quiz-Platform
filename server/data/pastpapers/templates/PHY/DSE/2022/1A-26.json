@@ -1,0 +1,218 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     6,
+     12,
+     9,
+     4.5,
+     3
+    ]
+   }
+  },
+  "original": {
+   "E": 6
+  },
+  "stem": "In the circuit, the resistors are identical and the {{E}} V battery has negligible internal resistance. Which of the following is the set of readings on the voltmeter when (1) S is open; (2) S is closed?",
+  "figure": {
+   "width": 250,
+   "equal": true,
+   "view": [
+    -0.8,
+    6.3,
+    -0.4,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      2.6,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "battery",
+     "from": [
+      2.6,
+      2
+     ],
+     "to": [
+      3.4,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.4
+     ],
+     "text": "{{E}} V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      2
+     ],
+     "to": [
+      5.5,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "text": "V"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2,
+      2
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      4,
+      2
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      5.5,
+      2
+     ],
+     "to": [
+      5.5,
+      0
+     ],
+     "open": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.85,
+      1
+     ],
+     "text": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.5,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "S open",
+    "S closed"
+   ],
+   "rows": [
+    [
+     "A.",
+     "0 V",
+     "{{E}} V"
+    ],
+    [
+     "B.",
+     "{{E/2}} V",
+     "{{E}} V"
+    ],
+    [
+     "C.",
+     "{{E}} V",
+     "0 V"
+    ],
+    [
+     "D.",
+     "{{E}} V",
+     "{{E/2}} V"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The voltmeter is across the left resistor; the battery, the left resistor and the right resistor form a series loop.",
+   "S open: the two equal resistors share the e.m.f., so the reading is {{E/2}} V.",
+   "S closed: the switch short-circuits the right resistor, so the whole {{E}} V is across the left resistor."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements below about the absorption spectrum of helium are correct?\n(1) Helium atoms can only absorb photons with energy that equals the difference between two energy levels of helium.\n(2) The dark lines in the absorption spectrum of helium match those in its emission spectrum.\n(3) The dark lines in the spectrum correspond to the wavelength of photons being absorbed by helium atoms.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: an electron can only jump between allowed energy levels, so only photons with energy equal to a level difference are absorbed.",
+   "(2) Correct: the same level differences give the emission lines, so the dark lines are at the same wavelengths as the bright emission lines.",
+   "(3) Correct: the dark lines are missing wavelengths, absorbed by the helium atoms."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

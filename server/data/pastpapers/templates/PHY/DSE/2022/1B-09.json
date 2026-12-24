@@ -1,0 +1,430 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.1,
+     0.12,
+     0.08,
+     0.15,
+     0.2
+    ]
+   },
+   "B": {
+    "choice": [
+     0.03,
+     0.05,
+     0.04,
+     0.02
+    ]
+   },
+   "Rs": {
+    "choice": [
+     0.15,
+     0.1,
+     0.2,
+     0.25
+    ]
+   },
+   "I": {
+    "choice": [
+     0.01,
+     0.02,
+     0.015
+    ]
+   },
+   "v": {
+    "expr": "I*4*Rs/(B*a)"
+   },
+   "Vyz": {
+    "expr": "3*I*Rs"
+   },
+   "emf": {
+    "expr": "B*a*I*4*Rs/(B*a)"
+   }
+  },
+  "original": {
+   "a": 0.1,
+   "B": 0.03,
+   "Rs": 0.15,
+   "I": 0.01
+  },
+  "constraints": [
+   "v >= 0.5 and v <= 8"
+  ],
+  "stem": "A square metal loop WXYZ of side length {{a}} m is inserted with a constant velocity v into a uniform magnetic field of flux density {{B}} T. The magnetic field is perpendicular to the plane of the loop and into the paper as shown in Figure 9.1; side WX is at the top and side ZY (Z on the left) has already entered the field, moving downwards. The resistance of each side of the metal loop is {{Rs}} Ω.\nWhen the metal loop is entering the magnetic field, a current of {{I}} A flows in the loop.",
+  "figure": {
+   "caption": "Figure 9.1",
+   "width": 260,
+   "equal": true,
+   "view": [
+    -1.6,
+    3,
+    -2.2,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      0.2
+     ],
+     "to": [
+      1.3,
+      0.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      -2
+     ],
+     "to": [
+      1.3,
+      -2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      0.2
+     ],
+     "to": [
+      -1.3,
+      -2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.3,
+      0.2
+     ],
+     "to": [
+      1.3,
+      -2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -0.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -0.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -1.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -1.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -0.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -0.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -1.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -1.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -1.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -1.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      1
+     ],
+     "to": [
+      0.6,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      1
+     ],
+     "to": [
+      0.6,
+      -0.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      -0.4
+     ],
+     "to": [
+      -0.6,
+      -0.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      -0.4
+     ],
+     "to": [
+      -0.6,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      1.2
+     ],
+     "text": "W"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      1.2
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.85,
+      -0.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.85,
+      -0.4
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.5
+     ],
+     "to": [
+      0,
+      -1.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      -0.9
+     ],
+     "text": "B into paper"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "On Figure 9.1, indicate the direction of this current.",
+    "answer": "Anticlockwise, i.e. in the direction Z → Y → X → W.",
+    "steps": [
+     "The magnetic flux into the paper through the loop increases as it enters the field.",
+     "By Lenz’s law the induced current produces a field out of the paper inside the loop, so the current is anticlockwise (ZYXW). (Or by Fleming’s right-hand rule on side YZ moving downwards: current from Z to Y.)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find v.",
+    "answer": "{{v|sfz(2)}} m s⁻¹",
+    "steps": [
+     "Only side YZ cuts the field: $\\varepsilon = Bav$, and $I = \\dfrac{\\varepsilon}{R} = \\dfrac{Bav}{4R_s}$.",
+     "${{I}} = \\dfrac{({{B}})({{a}})v}{4 \\times {{Rs}}}$, so $v = {{v|sf(2)}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Find the potential difference $V_{YZ}$ between Y and Z.",
+    "answer": "{{Vyz|sf(2)}} V",
+    "steps": [
+     "$V_{YZ}$ is the p.d. across the other three sides: $V_{YZ} = I(R_{ZW} + R_{WX} + R_{XY}) = {{I}} \\times 3 \\times {{Rs}}$",
+     "$V_{YZ} = {{Vyz|sf(2)}}$ V (or $\\varepsilon - IR_{YZ} = {{emf|sf(2)}} - {{I*Rs|sf(2)}}$)"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "Explain whether $V_{YZ}$ is equal to the induced e.m.f. across YZ.",
+    "answer": "No. There is a voltage drop IR across the resistance of YZ itself, so V_YZ ({{Vyz|sf(2)}} V) is less than the e.m.f. ({{emf|sf(2)}} V).",
+    "steps": [
+     "Side YZ has resistance, so there is a voltage drop $IR_{YZ}$ across it.",
+     "Hence $V_{YZ} = \\varepsilon - IR_{YZ}$ is less than $\\varepsilon = Bav = {{emf|sf(2)}}$ V."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

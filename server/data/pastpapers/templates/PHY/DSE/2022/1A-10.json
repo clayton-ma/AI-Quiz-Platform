@@ -1,0 +1,214 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "choice": [
+     30,
+     20,
+     40,
+     25,
+     35
+    ]
+   },
+   "f": {
+    "choice": [
+     10,
+     8,
+     15,
+     5
+    ]
+   },
+   "d": {
+    "choice": [
+     4,
+     2,
+     6,
+     3,
+     8
+    ]
+   }
+  },
+  "original": {
+   "F": 30,
+   "f": 10,
+   "d": 4
+  },
+  "constraints": [
+   "f < F"
+  ],
+  "stem": "On a horizontal ground there is a block attached with a smooth light pulley as shown. A light and inextensible horizontal string, with one end fixed to a wall, passes round the pulley. A man exerts a horizontal force of {{F}} N at the other end of the string and pulls it a distance of {{d}} m. Find the work done by the man if the ground exerts a frictional force of {{f}} N on the block.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.4,
+    5.2,
+    -0.4,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.5,
+       0
+      ],
+      [
+       1.5,
+       0
+      ],
+      [
+       1.5,
+       0.9
+      ],
+      [
+       0.5,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.75,
+      0.45
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0.45
+     ],
+     "to": [
+      1.55,
+      0.45
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.75,
+      0.65
+     ],
+     "to": [
+      4.6,
+      0.65
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.75,
+      0.25
+     ],
+     "to": [
+      3.4,
+      0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      0.25
+     ],
+     "to": [
+      3.9,
+      0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      0.25
+     ],
+     "text": "{{F}} N"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.6,
+       0
+      ],
+      [
+       4.75,
+       0
+      ],
+      [
+       4.75,
+       1.4
+      ],
+      [
+       4.6,
+       1.4
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      1.6
+     ],
+     "text": "wall"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      1.15
+     ],
+     "to": [
+      1.3,
+      1.15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      0.2
+     ],
+     "text": "ground"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{(F - f)*d/4}} J",
+   "{{(F - f)*d}} J",
+   "{{(2*F - f)*d/2}} J",
+   "{{F*d}} J"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Work done by the man = force he applies × distance his end of the string moves.",
+   "$W = {{F}} \\times {{d}} = {{F*d}}$ J. (The block moves only {{d/2}} m, but with a force of 2 × {{F}} N from the two strands; friction does not change the man’s work.)"
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

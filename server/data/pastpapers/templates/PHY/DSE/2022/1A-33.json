@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "A1": {
+    "expr": "[92, 89, 94, 93, 95][ti]"
+   },
+   "Z1": {
+    "expr": "[36, 36, 38, 36, 38][ti]"
+   },
+   "E1": {
+    "expr": "['Kr', 'Kr', 'Sr', 'Kr', 'Sr'][ti]"
+   },
+   "A2": {
+    "expr": "[141, 144, 140, 140, 139][ti]"
+   },
+   "Z2": {
+    "expr": "[56, 56, 54, 56, 54][ti]"
+   },
+   "E2": {
+    "expr": "['Ba', 'Ba', 'Xe', 'Ba', 'Xe'][ti]"
+   },
+   "x": {
+    "expr": "236 - A1 - A2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "What is the value of x for the fission reaction below?\n$^{235}_{92}mathrm{U} + ^{1}_{0}mathrm{n} \rightarrow ^{ {{A1}} }_{ {{Z1}} }mathrm{ {{E1}} } + ^{ {{A2}} }_{ {{Z2}} }mathrm{ {{E2}} } + x,^{1}_{0}mathrm{n}$",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": "x - 1",
+  "order": "fixed",
+  "steps": [
+   "Mass numbers balance: $235 + 1 = {{A1}} + {{A2}} + x$, so $x = {{x}}$."
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

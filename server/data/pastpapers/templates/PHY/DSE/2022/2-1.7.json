@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "lo": {
+    "expr": "[395.8, 395.5, 397.6, 396.2, 398, 395][ti]"
+   },
+   "dl": {
+    "expr": "abs(lo - 396.8)"
+   },
+   "v": {
+    "expr": "3e5*dl/396.8"
+   },
+   "tw": {
+    "expr": "lo < 396.8 ? 1 : 0"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The calcium H line (396.8 nm) from a distant object appears to be at {{lo}} nm in the absorption spectrum observed. From this information, one can conclude that the object moves",
+  "choices": [
+   "towards the Earth at a speed of {{v|sf(3)}} km s$^{-1}$.",
+   "away from the Earth at a speed of {{v|sf(3)}} km s$^{-1}$.",
+   "towards the Earth at a speed of at least {{v|sf(3)}} km s$^{-1}$.",
+   "away from the Earth at a speed of at least {{v|sf(3)}} km s$^{-1}$."
+  ],
+  "correct": "tw == 1 ? 2 : 3",
+  "order": "fixed",
+  "steps": [
+   "The line is shifted to a {{tw == 1 ? 'shorter wavelength (blueshift): the object moves towards the Earth' : 'longer wavelength (redshift): the object moves away from the Earth'}}.",
+   "Radial speed $v_r = \\dfrac{\\Delta\\lambda}{\\lambda}c = \\dfrac{ {{dl|sf(2)}} }{396.8}(3 \\times 10^5) = {{v|sf(3)}}$ km s$^{-1}$.",
+   "The Doppler shift gives only the radial component of velocity; the object may also move across the line of sight, so its speed is at least this value."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

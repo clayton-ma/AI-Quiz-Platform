@@ -1,0 +1,151 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     1.934,
+     1.7,
+     2,
+     1.6
+    ]
+   },
+   "V": {
+    "choice": [
+     38,
+     36,
+     40,
+     32
+    ]
+   },
+   "I": {
+    "choice": [
+     10,
+     9,
+     8.5,
+     11
+    ]
+   },
+   "hs": {
+    "choice": [
+     4.5,
+     4,
+     5
+    ]
+   },
+   "cost": {
+    "choice": [
+     200000,
+     180000,
+     250000,
+     220000
+    ]
+   },
+   "mt": {
+    "choice": [
+     5000,
+     4000,
+     6000
+    ]
+   },
+   "Po": {
+    "expr": "V*I"
+   },
+   "eff": {
+    "expr": "V*I/(1000*A)*100"
+   },
+   "n": {
+    "expr": "floor(10000/(V*I))"
+   },
+   "Ey": {
+    "expr": "10*hs*365"
+   },
+   "yr": {
+    "expr": "cost/(5*10000 - mt)"
+   }
+  },
+  "original": {
+   "A": 1.934,
+   "V": 38,
+   "I": 10,
+   "hs": 4.5,
+   "cost": 200000,
+   "mt": 5000
+  },
+  "constraints": [
+   "eff >= 14 and eff <= 25"
+  ],
+  "stem": "Mr. Chan plans to install a solar photovoltaic system on the roof of his house for generating electricity domestically.\n(a) Each solar panel in the system has an area of {{A|sfz(3)}} m$^2$. When it is normal to the Sun, the output voltage and current are {{V}} V and {{I}} A respectively on a clear day. Given: the maximum solar power per unit area reaching the Earth’s surface is 1000 W m$^{-2}$.\n(b) Mr. Chan can take part in the ‘Feed-in Tariff (FiT) Scheme’ by connecting his solar photovoltaic system to the power grid of the power company via an inverter and a meter. The renewable energy generated can then be sold to the power company.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the output power of the solar panel and estimate its efficiency.",
+    "answer": "{{Po}} W; {{eff|sf(3)}}%",
+    "steps": [
+     "Output power $= VI = ({{V}})({{I}}) = {{Po}}$ W.",
+     "Input power $= 1000 \\times {{A}} = {{1000*A}}$ W; efficiency $= \\dfrac{ {{Po}} }{ {{1000*A}} } \\times 100\\% = {{eff|sf(3)}}\\%$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "In order to achieve a generation capacity of about 10 kW but not exceeding it, find the number of such solar panels to be installed and the corresponding minimum roof area required.",
+    "answer": "{{n}} panels; {{n*A|sf(3)}} m²",
+    "steps": [
+     "$\\dfrac{10000}{ {{Po}} } = {{10000/Po|sf(4)}}$, so {{n}} panels (not exceeding 10 kW).",
+     "Minimum area $= {{n}} \\times {{A}} = {{n*A|sf(3)}}$ m$^2$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Why an inverter is needed to be installed between the solar panels and the AC power grid?",
+    "answer": "It converts the direct current (DC) from the solar panels to alternating current (AC).",
+    "steps": [
+     "Solar panels give d.c.; the grid is a.c., so the inverter converts DC to AC."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Throughout a year, Hong Kong has a daily average of {{hs}} effective sunshine hours. Estimate the maximum energy, in kW h, that a solar photovoltaic system of 10 kW generation capacity can deliver in one year.",
+    "answer": "{{Ey}} kW h",
+    "steps": [
+     "$E = 10 \\text{ kW} \\times {{hs}} \\text{ h} \\times 365 = {{Ey}}$ kW h"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "Suggest the main reason why the actual amount of electrical energy generated is far less than the value estimated in (b)(ii).",
+    "answer": "e.g. The solar panels are not always facing (normal to) the Sun.",
+    "steps": [
+     "Any one: the panels are not always normal to the Sun; sunlight may be blocked by nearby objects / clouds; the inverter efficiency is not 100%."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 2,
+    "text": "Given: the FiT Scheme offers a rate of $5 per kW h for a renewable energy system of capacity which does not exceed 10 kW and at most 10000 kW h of the renewable energy generated can be sold to the power company per year. If the initial construction cost of such a system is ${{cost}} and the maintenance cost is ${{mt}} per year, estimate the number of years it would take to recover the investment capital.",
+    "answer": "{{yr|sf(3)}} years",
+    "steps": [
+     "{{Ey}} kW h > 10000 kW h, so only 10000 kW h can be sold each year: income $= 5 \\times 10000 = \\$50000$ per year.",
+     "${{cost}} + {{mt}}t = 50000t$, so $t = \\dfrac{ {{cost}} }{ {{50000 - mt}} } = {{yr|sf(3)}}$ years."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "State one advantage of solar photovoltaic systems over wind power systems for domestic generation.",
+    "answer": "e.g. Solar panels are silent during operation.",
+    "steps": [
+     "Any one: silent during operation; lower maintenance / installation cost; safer as there are no moving parts."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "In the same star cluster, a blue star and a red star have the same apparent magnitude. What is the ratio $\\dfrac{\\text{radius of blue star}}{\\text{radius of red star}}$ if the surface temperature of the blue star is {{k == 2 ? 'twice' : (k == 3 ? 'three times' : 'four times')}} that of the red star?",
+  "choices": [
+   "1 : {{k^2}}",
+   "1 : {{k}}",
+   "{{k}} : 1",
+   "{{k^2}} : 1"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The stars are in the same cluster, so they are at the same distance; the same apparent magnitude means the same luminosity.",
+   "$L = 4\\pi R^2\\sigma T^4$: $R \\propto \\dfrac{1}{T^2}$.",
+   "$\\dfrac{R_b}{R_r} = \\left(\\dfrac{1}{ {{k}} }\\right)^2 = 1 : {{k^2}}$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

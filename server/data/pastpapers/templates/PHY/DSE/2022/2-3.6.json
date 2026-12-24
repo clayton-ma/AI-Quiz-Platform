@@ -1,0 +1,227 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tw": {
+    "choice": [
+     20,
+     15,
+     25
+    ]
+   },
+   "Tl": {
+    "choice": [
+     50,
+     60,
+     45,
+     55
+    ]
+   },
+   "Tm": {
+    "choice": [
+     30,
+     35,
+     40
+    ]
+   },
+   "U": {
+    "choice": [
+     10,
+     8,
+     12
+    ]
+   },
+   "a1": {
+    "expr": "U*(Tl - Tw)"
+   },
+   "a2": {
+    "expr": "U*(Tl - Tm)"
+   },
+   "ans": {
+    "expr": "5*a1 + a2"
+   }
+  },
+  "original": {
+   "Tw": 20,
+   "Tl": 50,
+   "Tm": 30,
+   "U": 10
+  },
+  "constraints": [
+   "Tl - Tm >= 10",
+   "Tm > Tw"
+  ],
+  "stem": "The figure shows a cubical container of side length 1 m submerged in water of temperature {{Tw}} °C and its base rested on a metal surface at {{Tm}} °C. The container is filled with a certain liquid at {{Tl}} °C. The U-value of the walls of the container is {{U}} W m$^{-2}$ K$^{-1}$. Find the rate of thermal energy transferred away from the container at the instant shown.",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -2.4,
+    3.6,
+    -0.9,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.2,
+       0
+      ],
+      [
+       3.4,
+       0
+      ],
+      [
+       3.4,
+       1.7
+      ],
+      [
+       -2.2,
+       1.7
+      ]
+     ],
+     "fill": "#dde"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "fill": "#bbb"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.1,
+       0.1
+      ],
+      [
+       0.9,
+       0.1
+      ],
+      [
+       0.9,
+       0.9
+      ],
+      [
+       0.1,
+       0.9
+      ]
+     ],
+     "fill": "#eee"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.5
+     ],
+     "text": "{{Tl}} °C"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      1.2
+     ],
+     "text": "water {{Tw}} °C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      0
+     ],
+     "to": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.25
+     ],
+     "text": "{{Tm}} °C"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      -0.25
+     ],
+     "text": "metal surface"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      -0.6
+     ],
+     "to": [
+      0,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      -0.6
+     ],
+     "to": [
+      1,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.8
+     ],
+     "text": "1 m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{3*a1}} W",
+   "{{3*a1 + a2}} W",
+   "{{5*a1 - a2}} W",
+   "{{ans}} W"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Top and 4 sides (5 m$^2$) are in contact with water: $P_1 = UA\\Delta T = {{U}} \\times 5 \\times ({{Tl}} - {{Tw}}) = {{5*a1}}$ W.",
+   "Base (1 m$^2$) on the metal surface: $P_2 = {{U}} \\times 1 \\times ({{Tl}} - {{Tm}}) = {{a2}}$ W.",
+   "Total $= {{5*a1}} + {{a2}} = {{ans}}$ W."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

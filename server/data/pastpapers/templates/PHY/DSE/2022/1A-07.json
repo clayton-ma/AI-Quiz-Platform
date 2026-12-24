@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An egg is released from a height and falls towards a cushion without breaking. Which of the following is the most probable explanation?",
+  "choices": [
+   "The cushion makes the egg stop at a shorter distance.",
+   "The cushion helps lengthen the time of impact.",
+   "The cushion helps reduce part of the gravitational force acting on the egg.",
+   "The cushion increases the reaction force acting on the egg during impact."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The change in momentum of the egg is fixed; $F = \\dfrac{\\Delta p}{\\Delta t}$.",
+   "The soft cushion increases the time of impact, so the average force on the egg is smaller and it does not break."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

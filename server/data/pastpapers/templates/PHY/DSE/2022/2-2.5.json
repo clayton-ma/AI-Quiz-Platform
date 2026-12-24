@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "s": {
+    "expr": "[3, 2, 2.5, 3, 1.5][ti]"
+   },
+   "D": {
+    "expr": "[10, 10, 10, 15, 10][ti]"
+   },
+   "k": {
+    "expr": "[1, 0, 2, 3, 3][ti]"
+   },
+   "lam": {
+    "expr": "[615, 410, 410, 615, 410][ti]"
+   },
+   "L1": {
+    "expr": "[5, 4, 6, 8, 3][ti]"
+   },
+   "w1": {
+    "expr": "[410, 410, 410, 410, 615][ti]"
+   },
+   "L2": {
+    "expr": "[4, 5, 4, 5, 2][ti]"
+   },
+   "w2": {
+    "expr": "[615, 615, 615, 615, 410][ti]"
+   },
+   "L3": {
+    "expr": "[3, 3, 5, 4, 4][ti]"
+   },
+   "w3": {
+    "expr": "[410, 410, 410, 410, 615][ti]"
+   },
+   "L4": {
+    "expr": "[2, 2, 3, 6, 3][ti]"
+   },
+   "w4": {
+    "expr": "[615, 615, 615, 615, 410][ti]"
+   },
+   "Lt": {
+    "expr": "s*1e-6*D*1e-3/(1.22*lam*1e-9)*100"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An optical microscope is employed to view a specimen such that two points of separation {{s}} × $10^{-6}$ m can just be resolved. If the diameter of the objective lens is {{D}} mm, deduce a probable combination of objective-to-specimen separation L and wavelength λ of the light used.",
+  "table": {
+   "header": [
+    "",
+    "L / cm",
+    "λ / nm"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{L1}}",
+     "{{w1}}"
+    ],
+    [
+     "B.",
+     "{{L2}}",
+     "{{w2}}"
+    ],
+    [
+     "C.",
+     "{{L3}}",
+     "{{w3}}"
+    ],
+    [
+     "D.",
+     "{{L4}}",
+     "{{w4}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Just resolved: $\\theta = \\dfrac{s}{L} = \\dfrac{1.22\\lambda}{d}$, so $L = \\dfrac{sd}{1.22\\lambda}$.",
+   "For 410 nm: $L = \\dfrac{({{s}} \\times 10^{-6})({{D}} \\times 10^{-3})}{1.22(410 \\times 10^{-9})} = {{s*D*1e-9/(1.22*410e-9)*100|sf(3)}}$ cm; for 615 nm: $L = {{s*D*1e-9/(1.22*615e-9)*100|sf(3)}}$ cm.",
+   "Only the option with L = {{[L1, L2, L3, L4][k + 1]}} cm and λ = {{lam}} nm matches."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

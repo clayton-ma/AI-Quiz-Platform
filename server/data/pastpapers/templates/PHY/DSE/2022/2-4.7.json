@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "choice": [
+     20,
+     15,
+     10,
+     25
+    ]
+   },
+   "ans": {
+    "expr": "exp(-(0.77 - 0.21)*x)"
+   }
+  },
+  "original": {
+   "x": 20
+  },
+  "stem": "The linear attenuation coefficients of soft tissue for X-rays of 20 keV and 60 keV are 0.77 cm$^{-1}$ and 0.21 cm$^{-1}$ respectively. Determine the intensity ratio of 20 keV to 60 keV X-ray beams transmitted respectively through soft tissue of thickness {{x}} cm. Assume that both X-ray beams have the same initial intensity.",
+  "choices": [
+   "{{exp(-0.77*x)|sci(2)}}",
+   "{{ans*0.518|sci(2)}}",
+   "{{ans|sci(2)}}",
+   "{{exp(-0.21*x)|sci(2)}}"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$I = I_0e^{-\\mu x}$: $\\dfrac{I_{20}}{I_{60}} = \\dfrac{e^{-0.77({{x}})}}{e^{-0.21({{x}})}} = e^{-(0.77 - 0.21)({{x}})} = e^{ {{-0.56*x}} }$",
+   "$= {{ans|sci(2)}}$"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "fc": {
+    "expr": "[20, 25, 60, 100, 150, 180][ti]"
+   },
+   "lc": {
+    "expr": "3e8/(fc*1e6)"
+   },
+   "pd": {
+    "expr": "['I', 'I', 'II', 'III', 'IV', 'V'][ti]"
+   },
+   "dU": {
+    "choice": [
+     61200000,
+     60000000,
+     62000000
+    ]
+   },
+   "gr": {
+    "expr": "0.0123/0.273^2"
+   },
+   "rN": {
+    "expr": "1/(1 + sqrt(0.0123))"
+   },
+   "vl": {
+    "expr": "sqrt(2*dU)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "dU": 61200000
+  },
+  "stem": "Given: mass of the Moon = 0.0123 × mass of the Earth; radius of the Moon = 0.273 × radius of the Earth.\n(b) Scientists plan to deploy robots to the far side of the Moon to build radio telescopes for observing electromagnetic waves (EM waves). Robots are to be launched from point A on the Earth’s surface to point B on the far side of the Moon; D is the average Earth-Moon separation (centre to centre).\n(c) Our universe is estimated to be 14 billion (i.e. 14000 million) years old. Scientists discovered that hydrogen atoms in the early universe (i.e. 0.4 to 1000 million years since its birth) have been emitting EM waves of wavelength 21 cm. As the universe has been expanding over time, these residual EM waves that we observe nowadays have their wavelengths stretched to different extents depending on when the EM waves were produced (Figure 1.2).",
+  "table": {
+   "header": [
+    "Period",
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "rows": [
+    [
+     "Time after birth (million years)",
+     "10 – 100",
+     "100 – 250",
+     "250 – 500",
+     "500 – 750",
+     "750 – 1000"
+    ],
+    [
+     "Wavelength observed nowadays (m)",
+     "20 – 6.4",
+     "6.4 – 3.4",
+     "3.4 – 2.2",
+     "2.2 – 1.8",
+     "1.8 – 1.5"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Based on Newton’s universal law of gravitation, estimate the ratio of gravitational acceleration on the Moon’s surface, $g_M$, to that on the Earth’s surface, $g_E$. Give your answer correct to 3 significant figures.",
+    "answer": "{{gr|sf(3)}}",
+    "steps": [
+     "$g = \\dfrac{GM}{R^2}$, so $\\dfrac{g_M}{g_E} = \\dfrac{M_{Moon}}{M_{Earth}}\\left(\\dfrac{R_{Earth}}{R_{Moon}}\\right)^2$",
+     "$= (0.0123)\\left(\\dfrac{1}{0.273}\\right)^2 = {{gr|sf(3)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "At a certain point N between the Earth and the Moon, the gravitational forces due to the Earth and the Moon balance each other. Estimate the distance of N from the Earth’s centre in terms of the average Earth-Moon separation D.",
+    "answer": "{{rN|sfz(2)}}D",
+    "steps": [
+     "$\\dfrac{GM_{Earth}m}{r^2} = \\dfrac{GM_{Moon}m}{(D - r)^2}$, so $\\dfrac{D - r}{r} = \\sqrt{0.0123}$.",
+     "$r = \\dfrac{D}{1 + \\sqrt{0.0123}} = {{rN|sf(3)}}D \\approx {{rN|sfz(2)}}D$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "For launching an object from point A on the Earth’s surface so that it eventually reaches the Moon, the object must possess enough energy to reach point N. Estimate the minimum launching velocity of the robot. Given: the change in gravitational potential energy of an object from A to N in the Earth-Moon system is {{dU|sci(3)}} J kg$^{-1}$.",
+    "answer": "{{vl/1000|sf(3)}} km s⁻¹",
+    "steps": [
+     "Required KE = increase in gravitational PE: $\\tfrac{1}{2}mv^2 = m({{dU|sci(3)}})$",
+     "$v = \\sqrt{2 \\times {{dU|sci(3)}}} = {{vl|sf(4)}}$ m s$^{-1}$ $\\approx {{vl/1000|sf(3)}}$ km s$^{-1}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "Name the phenomenon of the ‘stretching’ of wavelengths as mentioned above.",
+    "answer": "Redshift (cosmological redshift)",
+    "steps": [
+     "The wavelengths are stretched by the expansion of the universe: redshift."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "The radio telescope in (b) for observing these residual EM waves covers a range of frequencies including $f_c$ = {{fc}} MHz. Determine the wavelength $\\lambda_c$ of the EM waves corresponding to $f_c$ and name this kind of EM waves.",
+    "answer": "{{lc|sf(3)}} m; radio waves",
+    "steps": [
+     "$c = f\\lambda$: $3 \\times 10^8 = ({{fc}} \\times 10^6)\\lambda_c$",
+     "$\\lambda_c = {{lc|sf(3)}}$ m: radio waves."
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 1,
+    "text": "Referring to Figure 1.2, identify the period (I to V) that the EM waves in (c)(ii) comes from.",
+    "answer": "Period {{pd}}",
+    "steps": [
+     "{{lc|sf(3)}} m lies in the wavelength range of period {{pd}}."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

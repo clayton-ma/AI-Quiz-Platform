@@ -1,0 +1,392 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In each of the schematic diagrams below, the arrows represent the directions of power flow in an electric vehicle’s power system. Which diagram most probably corresponds to the situation when the vehicle is (i) accelerating and (ii) braking?",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -1.1,
+    8.9,
+    -3.7,
+    0.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -0.35
+      ],
+      [
+       2,
+       -0.35
+      ],
+      [
+       2,
+       0.35
+      ],
+      [
+       0,
+       0.35
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0
+     ],
+     "text": "wheels"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.2,
+       -0.4
+      ],
+      [
+       5.4,
+       -0.4
+      ],
+      [
+       5.4,
+       0.4
+      ],
+      [
+       3.2,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      0
+     ],
+     "text": "motor/generator"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.6,
+       -0.35
+      ],
+      [
+       8.6,
+       -0.35
+      ],
+      [
+       8.6,
+       0.35
+      ],
+      [
+       6.6,
+       0.35
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      0
+     ],
+     "text": "battery"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      0
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      0
+     ],
+     "to": [
+      6.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -1.85
+      ],
+      [
+       2,
+       -1.85
+      ],
+      [
+       2,
+       -1.15
+      ],
+      [
+       0,
+       -1.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1.5
+     ],
+     "text": "wheels"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.2,
+       -1.9
+      ],
+      [
+       5.4,
+       -1.9
+      ],
+      [
+       5.4,
+       -1.1
+      ],
+      [
+       3.2,
+       -1.1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      -1.5
+     ],
+     "text": "motor/generator"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.6,
+       -1.85
+      ],
+      [
+       8.6,
+       -1.85
+      ],
+      [
+       8.6,
+       -1.15
+      ],
+      [
+       6.6,
+       -1.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      -1.5
+     ],
+     "text": "battery"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -1.5
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -1.5
+     ],
+     "to": [
+      3.2,
+      -1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      -1.5
+     ],
+     "to": [
+      5.4,
+      -1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -3.35
+      ],
+      [
+       2,
+       -3.35
+      ],
+      [
+       2,
+       -2.65
+      ],
+      [
+       0,
+       -2.65
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -3
+     ],
+     "text": "wheels"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.2,
+       -3.4
+      ],
+      [
+       5.4,
+       -3.4
+      ],
+      [
+       5.4,
+       -2.6
+      ],
+      [
+       3.2,
+       -2.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      -3
+     ],
+     "text": "motor/generator"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.6,
+       -3.35
+      ],
+      [
+       8.6,
+       -3.35
+      ],
+      [
+       8.6,
+       -2.65
+      ],
+      [
+       6.6,
+       -2.65
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      -3
+     ],
+     "text": "battery"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -3
+     ],
+     "text": "(3)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      -3
+     ],
+     "to": [
+      2,
+      -3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      -3
+     ],
+     "to": [
+      5.4,
+      -3
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "accelerating (3); braking (2)",
+   "accelerating (3); braking (1)",
+   "accelerating (1); braking (2)",
+   "accelerating (1); braking (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Accelerating: the battery supplies power to the motor, which drives the wheels: battery → motor → wheels, diagram (3).",
+   "Braking (regenerative): the wheels turn the generator, which charges the battery: wheels → generator → battery, diagram (1)."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P1": {
+    "choice": [
+     -1.5,
+     -2,
+     -2.5,
+     -1
+    ]
+   },
+   "dl": {
+    "choice": [
+     0.25,
+     0.5
+    ]
+   },
+   "P2": {
+    "expr": "P1 + dl"
+   },
+   "ans": {
+    "expr": "1/dl"
+   }
+  },
+  "original": {
+   "P1": -1.5,
+   "dl": 0.25
+  },
+  "constraints": [
+   "P2 < 0"
+  ],
+  "stem": "Sam suffers from short sight and needs a pair of spectacles of {{P1}} D to correct his far point to the normal position. One day he breaks his spectacles. He finds a pair of spectacles of {{P2}} D that he used to wear. How far is he able to see clearly with this pair of spectacles?",
+  "choices": [
+   "{{dl}} m from the eyes",
+   "{{1.02/abs(P1)|sf(2)}} m from the eyes",
+   "{{ans|sf(2)}} m from the eyes",
+   "{{ans*1.875|sf(2)}} m from the eyes"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Far point: the {{P1}} D lens forms a virtual image at the far point of an object at infinity, so far point $= \\dfrac{1}{ {{abs(P1)}} } = {{1/abs(P1)|sf(3)}}$ m.",
+   "With the {{P2}} D lens, the image must be at the far point ($v = -{{1/abs(P1)|sf(3)}}$ m): $\\dfrac{1}{u} + \\dfrac{1}{v} = P$, $\\dfrac{1}{u} = {{P2}} + {{abs(P1)}} = {{dl}}$.",
+   "$u = {{ans|sf(2)}}$ m: he can see clearly up to {{ans|sf(2)}} m."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

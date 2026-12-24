@@ -1,0 +1,199 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Iron filings are tiny pieces of iron nearly in powder form. Since iron is ferromagnetic, a magnetic field would induce each piece of iron filings to become a ‘tiny bar magnet’. The south pole of each of these ‘tiny bar magnets’ attracts the north poles of neighbouring iron filings. The magnetic field pattern is displayed as iron filings align themselves with the field lines.\nThe figure shows such a pattern displayed on a cardboard with two identical bar magnets placed underneath, with poles A and B facing each other. The filings between A and B curve away from each other (a neutral point lies midway between the poles). A plotting compass placed at the bottom of the figure, midway between A and B, points to the {{ti == 1 ? 'top' : 'bottom'}} as shown. P is midway between A and B at the top of the figure.",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -4.4,
+    4.4,
+    -2.4,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -4.2,
+       -0.6
+      ],
+      [
+       -1.6,
+       -0.6
+      ],
+      [
+       -1.6,
+       0.6
+      ],
+      [
+       -4.2,
+       0.6
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.6,
+       -0.6
+      ],
+      [
+       4.2,
+       -0.6
+      ],
+      [
+       4.2,
+       0.6
+      ],
+      [
+       1.6,
+       0.6
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.9,
+      0
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      0
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2
+     ],
+     "text": "P"
+    },
+    {
+     "type": "function",
+     "y": "0.6 + 0.4*(x/1.6)^2",
+     "domain": [
+      -1.5,
+      1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "-0.6 - 0.4*(x/1.6)^2",
+     "domain": [
+      -1.5,
+      1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -1.7
+     ],
+     "r": 0.4
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "ti == 1 ? -2.0 : -1.4"
+     ],
+     "to": [
+      0,
+      "ti == 1 ? -1.4 : -2.0"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      -1.8
+     ],
+     "text": "plotting compass"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "State the polarity of the respective poles at A and B of the bar magnets.",
+    "answer": "{{ti == 1 ? 'A: S; B: S' : 'A: N; B: N'}}",
+    "steps": [
+     "The pattern between A and B shows a neutral point, so A and B are like poles.",
+     "{{ti == 1 ? 'The compass at the bottom points towards the top, i.e. towards the region between the poles: field lines go into A and B, so both are south poles.' : 'The compass at the bottom points away from the region between the poles: field lines come out of A and B, so both are north poles.'}}"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "If the compass is moved to P, towards what direction (top, bottom, left or right) would it be pointing?",
+    "answer": "{{ti == 1 ? 'Bottom' : 'Top'}}",
+    "steps": [
+     "By symmetry, the field at P is the mirror image of that at the bottom position.",
+     "{{ti == 1 ? 'Field lines run towards the region between the two S poles, so at P the compass points to the bottom.' : 'Field lines run away from the region between the two N poles, so at P the compass points to the top.'}}"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "In obtaining such field patterns experimentally, one is advised to place the magnets underneath the cardboard. Why?",
+    "answer": "Otherwise the iron filings would stick to the magnets (and be hard to remove), disturbing the pattern.",
+    "steps": [
+     "If the magnets were on top, the iron filings would be attracted and stick onto the magnets, spoiling the pattern and being hard to remove."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Describe how a plotting compass can be used to plot a magnetic field line of the bar magnets on a sheet of paper.",
+    "answer": "Place the compass near a pole, mark the positions of its tip and tail; move the compass so its tail is at the previous tip mark and repeat; join the dots and show the direction with an arrow.",
+    "steps": [
+     "Place the plotting compass near one pole and mark dots at both ends of the needle.",
+     "Move the compass so that its tail is at the dot marking the previous tip, and mark the new tip; repeat.",
+     "Join the dots with a smooth curve and add an arrow in the direction the needle points (N)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "State ONE advantage of using a plotting compass over iron filings in displaying a magnetic field pattern.",
+    "answer": "e.g. A compass shows the direction of the field (iron filings do not).",
+    "steps": [
+     "Any one: it shows the direction of the field lines; it works in a weak field where filings do not move."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

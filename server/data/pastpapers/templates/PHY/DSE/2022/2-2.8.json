@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following is/are in nanoscale?\n(1) the diameter of a human hair\n(2) the size of a gold nucleus\n(3) the size of a coronavirus (e.g. COVID-19) particle",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Nanoscale: about 1 nm to 100 nm.",
+   "(1) A human hair is about 10⁻⁴ m (100 µm): too large.",
+   "(2) A gold nucleus is about 10⁻¹⁴ m: far too small.",
+   "(3) A coronavirus is about 100 nm: nanoscale. So (3) only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

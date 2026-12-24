@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A simple generator has a coil ABCD rotating between the poles S (left) and N (right) of a magnet, connected to a load through a split-ring commutator. At the instant shown the coil is horizontal and side AB (nearest the N pole) is moving upward. Which of the following statements is/are correct?\n(1) The magnetic force acting on side AB of the coil is upward at the instant shown.\n(2) The commutator would reverse the direction of current in the coil whenever the coil passes its vertical position.\n(3) The current flowing through the load is an unsteady d.c.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(3) only",
+   "(1) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "By Lenz’s law the magnetic force on the induced current in AB opposes its upward motion, so it is downward: (1) wrong.",
+   "The current induced in the coil reverses by itself every half turn; the commutator does not reverse the coil current but reverses the coil’s connections to the external circuit at the vertical position: (2) wrong.",
+   "So the current in the load always flows the same way but its size varies: an unsteady d.c.: (3) correct."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "According to the Bohr model of the hydrogen atom, which of the following physical quantities about the electron of the atom will decrease when a photon is emitted from the hydrogen atom?\n(1) the orbital radius of the electron\n(2) the angular momentum of the electron\n(3) the kinetic energy of the electron",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "When a photon is emitted the electron drops to a lower level n.",
+   "(1) $r \\propto n^2$ decreases. (2) $L = \\dfrac{nh}{2\\pi}$ decreases.",
+   "(3) $KE = \\dfrac{ke^2}{2r}$ increases as r decreases. So (1) and (2) only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

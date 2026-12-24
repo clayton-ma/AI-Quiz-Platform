@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "According to the Energy Efficiency Labelling Scheme (EELS), which statement below about an air-conditioner of grade 1 is correct?",
+  "choices": [
+   "It is more energy efficient than a refrigerator of grade 5.",
+   "Its electric power consumption must be less than that of an air-conditioner of grade 5.",
+   "Its energy efficiency must be above the average energy efficiency of air-conditioners in the same category of cooling capacity.",
+   "Its energy efficiency must be below the average energy efficiency of air-conditioners in the same category of cooling capacity."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Grades compare appliances only within the same type and the same category (cooling capacity), so A is wrong.",
+   "Grade 1 means the highest energy efficiency, not necessarily a lower power (a larger unit may use more power), so B is wrong.",
+   "A grade 1 air-conditioner is well above the average efficiency of its category: C."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

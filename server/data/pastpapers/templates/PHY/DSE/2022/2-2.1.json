@@ -1,0 +1,306 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Each of the figures shows the path of an α particle scattered by a fixed charged particle P (NOT shown in the figure but inside the dotted region). In (1) the path bends gently to one side; in (2) the path turns sharply back at an angle; in (3) the particle moves straight towards the region and returns straight back along its incoming path. If electrostatic force is the only interaction between the two particles, from which figure can one deduce that P must be positively charged?",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -0.4,
+    9.8,
+    -1.6,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      2.6,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      1
+     ],
+     "to": [
+      2.6,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -1
+     ],
+     "to": [
+      2.6,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      1,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      1
+     ],
+     "to": [
+      6,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      1
+     ],
+     "to": [
+      6,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      -1
+     ],
+     "to": [
+      6,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      1
+     ],
+     "to": [
+      4.4,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.8,
+      1
+     ],
+     "to": [
+      9.4,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9.4,
+      1
+     ],
+     "to": [
+      9.4,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.8,
+      -1
+     ],
+     "to": [
+      9.4,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.8,
+      1
+     ],
+     "to": [
+      7.8,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      1,
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "0.6 - 0.9*((x - 1)/1.6)^2",
+     "domain": [
+      1,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      -0.3
+     ],
+     "to": [
+      2.8,
+      -0.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -1.4
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      0.6
+     ],
+     "to": [
+      4.4,
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0.6
+     ],
+     "to": [
+      5.9,
+      0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.9,
+      0.6
+     ],
+     "to": [
+      4.6,
+      -0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      -0.8
+     ],
+     "to": [
+      4.2,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      -1.4
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.8,
+      0.15
+     ],
+     "to": [
+      8.6,
+      0.15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.6,
+      -0.05
+     ],
+     "to": [
+      6.8,
+      -0.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      -1.4
+     ],
+     "text": "(3)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In (1) and (2) the bending could be caused by either attraction (P on the inner side of the curve) or repulsion (P on the other side), depending on where P is.",
+   "In (3) the α particle moves straight towards P, stops and returns along the same line: only a repulsive force along the line of motion can do this, so P must be positive.",
+   "Answer: (3) only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

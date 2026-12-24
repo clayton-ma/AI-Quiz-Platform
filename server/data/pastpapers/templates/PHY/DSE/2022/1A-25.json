@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I": {
+    "choice": [
+     60,
+     50,
+     80,
+     120,
+     40
+    ]
+   },
+   "t": {
+    "choice": [
+     30,
+     20,
+     45,
+     60,
+     15
+    ]
+   },
+   "Q": {
+    "expr": "I/1000*t*60"
+   }
+  },
+  "original": {
+   "I": 60,
+   "t": 30
+  },
+  "stem": "An electrical device is charged with a steady d.c. of {{I}} mA for {{t}} minutes. Find the number of electrons that pass through the device during charging.",
+  "choices": [
+   "{{Q|sf(3)}}",
+   "{{t*60}}",
+   "{{I/1000/1.6e-19|sci(3)}}",
+   "{{Q/1.6e-19|sci(3)}}"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$Q = It = {{I/1000}} \\times {{t*60}} = {{Q|sf(3)}}$ C.",
+   "$N = \\dfrac{Q}{e} = \\dfrac{ {{Q|sf(3)}} }{1.6 \\times 10^{-19}} = {{Q/1.6e-19|sci(3)}}$."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c1": {
+    "choice": [
+     4,
+     3,
+     2.5,
+     3.5
+    ]
+   },
+   "c2": {
+    "choice": [
+     6,
+     5,
+     4.5,
+     4
+    ]
+   },
+   "ans": {
+    "expr": "(c2 - c1)/(1 + c1)*100"
+   }
+  },
+  "original": {
+   "c1": 4,
+   "c2": 6
+  },
+  "constraints": [
+   "c2 - c1 >= 1"
+  ],
+  "stem": "The COP (coefficient of performance) of an air-conditioner is {{c1|sfz(2)}}. If it is replaced by another one with the same input power and of COP {{c2|sfz(2)}}, the percentage increase in the rate of total thermal energy released to the environment outside is",
+  "choices": [
+   "{{(c2 - c1)/(1 + c2)*100|sf(2)}}%.",
+   "{{(c2 - c1)/c2*100|sf(2)}}%.",
+   "{{ans|sf(2)}}%.",
+   "{{(c2 - c1)/c1*100|sf(2)}}%."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Heat released outside per second $= Q_c + W = (\\text{COP} + 1)W$.",
+   "Old: ${{1 + c1}}W$; new: ${{1 + c2}}W$.",
+   "Percentage increase $= \\dfrac{ {{1 + c2}} - {{1 + c1}} }{ {{1 + c1}} } \\times 100\\% = {{ans|sf(2)}}\\%$"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

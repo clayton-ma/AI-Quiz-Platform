@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The diagram represents the energy levels drawn to scale for an electron in a certain atom. The electron transition from $E_3$ to $E_1$ produces a green line. What electron transition would give rise to a red line? Given: the visible spectrum is about 400 nm to 750 nm.",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -1.5,
+    6,
+    -0.4,
+    10.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      0,
+      9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      5
+     ],
+     "text": "Energy"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      7.4
+     ],
+     "to": [
+      5,
+      7.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      9.1
+     ],
+     "to": [
+      5,
+      9.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      9.8
+     ],
+     "to": [
+      5,
+      9.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      1
+     ],
+     "text": "E1"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      7.4
+     ],
+     "text": "E2"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      9.1
+     ],
+     "text": "E3"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      9.8
+     ],
+     "text": "E4"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$E_3$ to $E_2$",
+   "$E_4$ to $E_2$",
+   "$E_2$ to $E_1$",
+   "$E_4$ to $E_1$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Green light (about 530 nm) comes from $E_3 - E_1$. Red light (about 650–700 nm) has photon energy about 0.75–0.8 of that of green.",
+   "From the scale, $E_2 - E_1 \\approx 0.79(E_3 - E_1)$: a red photon.",
+   "$E_3 - E_2$ and $E_4 - E_2$ are far too small (infrared); $E_4 - E_1$ is larger than green (blue/violet). So $E_2 \\to E_1$."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

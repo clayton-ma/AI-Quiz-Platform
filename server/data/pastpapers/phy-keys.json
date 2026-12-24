@@ -40,5 +40,12 @@
   "B": "CDABADBA",
   "C": "BBADDACC",
   "D": "CBADACDB"
+ },
+ "2022": {
+  "1A": "ABDCA BBBDD ADCAB CDBCA CDCDD BACBA CAC",
+  "A": "BACDACCB",
+  "B": "ADCABDCB",
+  "C": "AADCCDBD",
+  "D": "CDBBAACD"
  }
 }

@@ -1,0 +1,240 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The Hertzsprung-Russell (H-R) diagram shows a series of main sequence stars, running from about absolute magnitude −8 at spectral class O, through about −2 at B, +1 at A, +3 at F, +5 at G and +7 at K, to about +13 at M. The properties of three main sequence stars X, Y and Z are tabulated below. Which of them is/are farther than 10 pc from the Earth?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1.2,
+    8,
+    -16.5,
+    11.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.3,
+       -15
+      ],
+      [
+       7.6,
+       -15
+      ],
+      [
+       7.6,
+       10.5
+      ],
+      [
+       0.3,
+       10.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -16
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -16
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -16
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -16
+     ],
+     "text": "F"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -16
+     ],
+     "text": "G"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -16
+     ],
+     "text": "K"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -16
+     ],
+     "text": "M"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      10
+     ],
+     "text": "-10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      5
+     ],
+     "text": "-5"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      -5
+     ],
+     "text": "+5"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      -10
+     ],
+     "text": "+10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      -15
+     ],
+     "text": "+15"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0.6,
+       9.5
+      ],
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       -1
+      ],
+      [
+       4,
+       -3
+      ],
+      [
+       5,
+       -5
+      ],
+      [
+       6,
+       -7
+      ],
+      [
+       6.5,
+       -8.5
+      ],
+      [
+       7,
+       -12
+      ],
+      [
+       7.4,
+       -14
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      11.2
+     ],
+     "text": "absolute magnitude (upwards brighter)"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "star",
+    "apparent magnitude",
+    "spectral class"
+   ],
+   "rows": [
+    [
+     "X",
+     "0",
+     "F"
+    ],
+    [
+     "Y",
+     "5",
+     "B"
+    ],
+    [
+     "Z",
+     "4",
+     "K"
+    ]
+   ]
+  },
+  "choices": [
+   "X only",
+   "Y only",
+   "X and Z only",
+   "Y and Z only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "At 10 pc the apparent magnitude equals the absolute magnitude; a star farther than 10 pc has m > M (appears fainter).",
+   "X (F): M ≈ +3, m = 0 < M, so nearer than 10 pc.",
+   "Y (B): M ≈ −2, m = 5 > M, so farther than 10 pc.",
+   "Z (K): M ≈ +7, m = 4 < M, so nearer than 10 pc. Answer: Y only."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

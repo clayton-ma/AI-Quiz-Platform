@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A scanning tunnelling microscope (STM) consists of a probe with a sharp tip held just above a specimen, with a voltage applied between them. Which of the following statements about its operation is/are correct?\n(1) The tunnelling current increases with the conductivity of the specimen’s surface.\n(2) The tunnelling current is independent of the medium between the tip and the specimen.\n(3) When scanning in the constant height mode, the change in distance between the tip and the specimen’s surface is in atomic scale.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: a more conductive surface gives a larger tunnelling current.",
+   "(2) Incorrect: the probability of tunnelling depends on the potential barrier, i.e. on the medium (vacuum, air, liquid) between tip and specimen.",
+   "(3) Correct: in constant height mode the tip stays at a fixed height and the gap changes by atomic-scale amounts as the surface atoms pass under it."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

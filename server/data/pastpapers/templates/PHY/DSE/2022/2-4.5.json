@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement below about acoustic impedance of a material to ultrasound is correct?",
+  "choices": [
+   "It represents how much resistance an ultrasound beam encounters as the beam passes through the material.",
+   "Its value increases with the mass of the material.",
+   "Its value depends on the frequency of the ultrasound.",
+   "A perfect reflection occurs at a boundary with two tissues having the same acoustic impedance."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$Z = \\rho c$: it measures the opposition of the medium to the passage of ultrasound (A).",
+   "It depends on density (not mass) and on the speed of sound; it is independent of frequency.",
+   "With equal impedances there is no reflection at all, so D is wrong."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

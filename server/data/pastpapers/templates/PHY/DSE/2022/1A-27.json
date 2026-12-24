@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three parallel wires X, Y and Z (from left to right, X and Y closer together) carry currents: X and Y upwards, Z downwards. If one of the wires experiences zero resultant magnetic force, that wire",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -0.6,
+    3.2,
+    -1.5,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.2
+     ],
+     "to": [
+      0,
+      1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.1,
+      -1.2
+     ],
+     "to": [
+      1.1,
+      1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      1.2
+     ],
+     "to": [
+      2.4,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1.35
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.35,
+      -1.35
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.65,
+      -1.35
+     ],
+     "text": "Z"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "must be X.",
+   "must be Y.",
+   "must be Z.",
+   "may be Y or Z."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Like currents attract, unlike currents repel.",
+   "X: attracted to the right by Y, repelled to the left by Z: these can cancel.",
+   "Y: attracted left by X and repelled left by Z: both to the left, cannot be zero. Z: repelled right by both X and Y: cannot be zero. So it must be X."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "th": {
+    "choice": [
+     5,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "tis": {
+    "expr": "['muscle', 'skin'][ti]"
+   },
+   "Z": {
+    "expr": "[1040*1630, 1000*1520][ti]"
+   },
+   "rho": {
+    "expr": "[1040, 1000][ti]"
+   },
+   "c": {
+    "expr": "[1630, 1520][ti]"
+   },
+   "tr": {
+    "expr": "asind(1520/340*sind(th))"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "th": 5
+  },
+  "stem": "(a) The table below shows some information of air, skin and muscle.\n(b) Figure 4.1(a) is a radionuclide image showing the bone scan of a patient (front and back views). Figure 4.1(b) shows a chest X-ray image of a person.",
+  "table": {
+   "header": [
+    "",
+    "density (kg m⁻³)",
+    "speed of sound (m s⁻¹)"
+   ],
+   "rows": [
+    [
+     "air",
+     "1.20",
+     "340"
+    ],
+    [
+     "skin",
+     "1000",
+     "1520"
+    ],
+    [
+     "muscle",
+     "1040",
+     "1630"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find the acoustic impedance of {{tis}}.",
+    "answer": "{{Z|sci(3)}} kg m⁻² s⁻¹",
+    "steps": [
+     "$Z = \\rho c = ({{rho}})({{c}}) = {{Z|sci(3)}}$ kg m$^{-2}$ s$^{-1}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "An ultrasound transducer is inclined at {{th}}° to the normal of the skin surface when it is used for a scan. Find the angle of refraction of the ultrasound beam after it enters the skin from the air.",
+    "answer": "{{tr|sf(3)}}°",
+    "steps": [
+     "$\\dfrac{\\sin\\theta_{air}}{\\sin\\theta_{skin}} = \\dfrac{v_{air}}{v_{skin}} = \\dfrac{340}{1520}$",
+     "$\\sin\\theta_{skin} = \\dfrac{1520}{340}\\sin {{th}}° = {{1520/340*sind(th)|sf(3)}}$, $\\theta_{skin} = {{tr|sf(3)}}°$"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Hence explain why an ultrasound transducer should be held perpendicular to the skin surface during a scan.",
+    "answer": "Otherwise the beam is refracted (bent) at the boundary, but the scanner assumes it travels straight, so echoes are displayed at wrong positions / brightness (refraction distortion).",
+    "steps": [
+     "If the beam is not normal, it is bent from its original direction on entering tissues with different sound speeds (refraction).",
+     "The scanner assumes the beam travels in a straight line, so echoes are displayed in improper positions and/or with wrong brightness."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "In terms of nature of radiation source and image production mechanism, compare how the images in Figure 4.1(a) and Figure 4.1(b) are produced. No need to mention the instruments for detection and their detecting mechanisms.",
+    "answer": "RNI: a radioactive γ source (radiopharmaceutical) is injected and carried to target organs; different concentrations give different brightness. X-ray: X-rays from an X-ray tube pass through the body from outside; different attenuation by different tissues gives different brightness.",
+    "steps": [
+     "Radionuclide image: a γ-emitting radiopharmaceutical is injected into the body and carried to the target organs (inside the body).",
+     "Different concentrations of the γ source give different brightness in the image.",
+     "X-ray image: X-rays produced by an X-ray tube outside the body pass through it; different tissues absorb (attenuate) them differently, giving different brightness."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Radionuclide imaging is able to provide information that X-ray radiographic imaging cannot. Explain briefly.",
+    "answer": "The radiopharmaceutical is taken up selectively by active (e.g. bone) tissue, so RNI shows function / physiology (hot spots), e.g. where cancer has spread, not just anatomy.",
+    "steps": [
+     "The radiopharmaceutical targets the bone / organ by selective (metabolic) uptake, showing hot spots.",
+     "So RNI shows the function (physiology) of organs rather than only their anatomy as in X-rays; e.g. it helps locate where cancer has spread."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

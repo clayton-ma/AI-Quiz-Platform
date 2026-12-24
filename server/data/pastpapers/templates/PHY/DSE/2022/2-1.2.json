@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three identical stars X, Y and Z are situated at the vertices of an equilateral triangle of side length L. They perform uniform circular motions with angular velocity ω about the centre O of the triangle. Which of the following is the relationship between ω and L?",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -1.4,
+    1.4,
+    -0.9,
+    1.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      "-cosd(30)",
+      -0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      "cosd(30)",
+      -0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-cosd(30)",
+      -0.5
+     ],
+     "to": [
+      "cosd(30)",
+      -0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      1
+     ],
+     "r": 0.06,
+     "fill": "#444"
+    },
+    {
+     "type": "circle",
+     "center": [
+      "-cosd(30)",
+      -0.5
+     ],
+     "r": 0.06,
+     "fill": "#444"
+    },
+    {
+     "type": "circle",
+     "center": [
+      "cosd(30)",
+      -0.5
+     ],
+     "r": 0.06,
+     "fill": "#444"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.18
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.05,
+      -0.6
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.05,
+      -0.6
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -0.1
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.7
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      0.35
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.55,
+      0.35
+     ],
+     "text": "L"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\omega \\propto \\sqrt{\\dfrac{1}{L^3}}$",
+   "$\\omega \\propto \\sqrt{L^3}$",
+   "$\\omega \\propto \\sqrt{\\dfrac{1}{L}}$",
+   "$\\omega \\propto \\sqrt{L}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Radius of each orbit $r = \\dfrac{L}{\\sqrt{3}}$. Each star is pulled by the other two, each force $\\dfrac{GM^2}{L^2}$ at 30° to the line to O.",
+   "Net force towards O $= 2\\dfrac{GM^2}{L^2}\\cos 30° = \\dfrac{\\sqrt{3}GM^2}{L^2} = M\\omega^2 \\dfrac{L}{\\sqrt{3}}$.",
+   "So $\\omega^2 = \\dfrac{3GM}{L^3}$, i.e. $\\omega \\propto \\sqrt{1/L^3}$."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

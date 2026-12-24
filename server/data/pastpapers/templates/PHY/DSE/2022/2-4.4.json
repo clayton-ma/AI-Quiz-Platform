@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     90,
+     85,
+     95,
+     100
+    ]
+   },
+   "hr": {
+    "choice": [
+     8,
+     4,
+     2,
+     6
+    ]
+   },
+   "A": {
+    "choice": [
+     0.503,
+     0.6,
+     0.45
+    ]
+   },
+   "Iw": {
+    "expr": "1e-12*10^(b/10)"
+   },
+   "ans": {
+    "expr": "Iw*A*1e-4*hr*3600"
+   }
+  },
+  "original": {
+   "b": 90,
+   "hr": 8,
+   "A": 0.503
+  },
+  "stem": "A {{hr}}-hour exposure to a sound intensity level of {{b|sfz(3)}} dB may cause hearing loss. How much energy falls on an eardrum of area {{A|sfz(3)}} cm$^2$ for such exposure? Given: intensity of threshold of hearing is $10^{-12}$ W m$^{-2}$.",
+  "choices": [
+   "{{ans*1000|sf(3)}} J",
+   "{{ans|sci(3)}} J",
+   "{{ans/hr|sci(3)}} J",
+   "{{ans/59.9|sci(3)}} J"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\beta = 10\\log\\dfrac{I}{I_0}$: $I = 10^{-12} \\times 10^{ {{b/10}} } = {{Iw|sci(2)}}$ W m$^{-2}$.",
+   "$E = IAt = ({{Iw|sci(2)}})({{A}} \\times 10^{-4})({{hr}} \\times 3600) = {{ans|sci(3)}}$ J"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     21,
+     18,
+     24,
+     15,
+     20
+    ]
+   },
+   "V": {
+    "choice": [
+     120,
+     100,
+     110,
+     150,
+     130
+    ]
+   },
+   "T": {
+    "choice": [
+     27,
+     20,
+     15,
+     25,
+     30
+    ]
+   },
+   "n": {
+    "expr": "m/4e-3"
+   },
+   "p": {
+    "expr": "n*8.31*(T + 273)/V"
+   }
+  },
+  "original": {
+   "m": 21,
+   "V": 120,
+   "T": 27
+  },
+  "constraints": [
+   "p > 7e4 and p < 1.3e5"
+  ],
+  "stem": "A weather balloon filled with {{m}} kg of helium gas has a volume of {{V}} m$^3$ at {{T}} °C. Find the gas pressure in the balloon. Given: mass of one mole of helium gas = 4 × $10^{-3}$ kg",
+  "choices": [
+   "{{n*8.31*273/V|sci(3)}} Pa",
+   "{{p*0.917|sci(3)}} Pa",
+   "{{p*0.963|sci(3)}} Pa",
+   "{{p|sci(3)}} Pa"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$n = \\dfrac{ {{m}} }{4 \\times 10^{-3}} = {{n}}$ mol.",
+   "$p = \\dfrac{nRT}{V} = \\dfrac{ {{n}} \\times 8.31 \\times {{T + 273}} }{ {{V}} } = {{p|sci(3)}}$ Pa."
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A trolley with a spring-loaded launcher can project a ball vertically upward relative to the trolley. The trolley travels on the ground at a constant speed in a horizontal circle (with centre O) as shown in the top view. The ball is projected when the trolley is at point P. After some time, the ball falls back to the ground as the trolley just reaches point Q. R lies on the tangent to the circle at P. Neglecting air resistance, where would the ball land?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -1.8,
+    2.8,
+    -1.8,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.4,
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      0.2
+     ],
+     "text": "O"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.2,
+       -1.55
+      ],
+      [
+       0.2,
+       -1.55
+      ],
+      [
+       0.2,
+       -1.25
+      ],
+      [
+       -0.2,
+       -1.25
+      ]
+     ],
+     "fill": "#444"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      -1.45
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.2,
+      -0.72
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.45,
+      -0.6
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.5,
+      -1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      -1.4
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      -1.4
+     ],
+     "to": [
+      0.8,
+      -1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.7
+     ],
+     "text": "Top view"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "O",
+   "P",
+   "Q",
+   "R"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "At the moment of projection the ball has the trolley’s velocity, tangent to the circle at P.",
+   "In the air no horizontal force acts on the ball, so its horizontal motion continues in a straight line along the tangent at P.",
+   "It therefore lands at R, on the tangent, not on the circle."
+  ]
+ },
+ "topics": [
+  "FM6",
+  "FM7"
+ ]
+}

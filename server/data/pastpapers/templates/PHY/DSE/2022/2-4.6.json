@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When an ultrasound scanner is used to examine a large organ, the ultrasound must be able to reach locations deep inside the body. Which of the following can help achieve this purpose?\n(1) applying a layer of coupling gel to the skin to fill up the air gap between the transducer and the skin\n(2) using a transducer employing ultrasound of a lower frequency\n(3) using a transducer with a higher resolving power",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: gel removes the air gap, so much less ultrasound is reflected at the skin and more enters the body.",
+   "(2) Correct: lower-frequency ultrasound is attenuated less, so it penetrates deeper.",
+   "(3) Incorrect: a higher resolving power needs a higher frequency, which is attenuated more."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

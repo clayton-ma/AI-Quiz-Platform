@@ -1,0 +1,533 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Plane water waves travel from shallow water (above a rectangular glass block in the ripple tank) to deep water, meeting the boundary obliquely. Which diagram correctly shows the top view of the wavefronts in the ripple tank? (The wavefronts above the line are in the shallow region.)",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.8,
+      1.8,
+      -1.9,
+      1.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1.7,
+        0
+       ],
+       "to": [
+        1.7,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.592,
+        -0.201
+       ],
+       "to": [
+        0.391,
+        0.487
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.793,
+        0.086
+       ],
+       "to": [
+        0.19,
+        0.774
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.993,
+        0.373
+       ],
+       "to": [
+        -0.01,
+        1.061
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.194,
+        0.659
+       ],
+       "to": [
+        -0.211,
+        1.348
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.521,
+        -0.323
+       ],
+       "to": [
+        0.607,
+        0.088
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.436,
+        -0.558
+       ],
+       "to": [
+        0.692,
+        -0.147
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.35,
+        -0.793
+       ],
+       "to": [
+        0.778,
+        -0.382
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.9,
+        1.29
+       ],
+       "to": [
+        -0.35,
+        0.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.05,
+        -0.08
+       ],
+       "to": [
+        "0.05 + 0.6*sind(20)",
+        "-0.08 - 0.6*cosd(20)"
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.8,
+      1.8,
+      -1.9,
+      1.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1.7,
+        0
+       ],
+       "to": [
+        1.7,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.592,
+        -0.201
+       ],
+       "to": [
+        0.391,
+        0.487
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.793,
+        0.086
+       ],
+       "to": [
+        0.19,
+        0.774
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.993,
+        0.373
+       ],
+       "to": [
+        -0.01,
+        1.061
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.194,
+        0.659
+       ],
+       "to": [
+        -0.211,
+        1.348
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.478,
+        -0.44
+       ],
+       "to": [
+        0.649,
+        -0.03
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.307,
+        -0.91
+       ],
+       "to": [
+        0.82,
+        -0.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.136,
+        -1.38
+       ],
+       "to": [
+        0.991,
+        -0.969
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.9,
+        1.29
+       ],
+       "to": [
+        -0.35,
+        0.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.05,
+        -0.08
+       ],
+       "to": [
+        "0.05 + 0.6*sind(20)",
+        "-0.08 - 0.6*cosd(20)"
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.8,
+      1.8,
+      -1.9,
+      1.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1.7,
+        0
+       ],
+       "to": [
+        1.7,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.592,
+        -0.201
+       ],
+       "to": [
+        0.391,
+        0.487
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.793,
+        0.086
+       ],
+       "to": [
+        0.19,
+        0.774
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.993,
+        0.373
+       ],
+       "to": [
+        -0.01,
+        1.061
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.194,
+        0.659
+       ],
+       "to": [
+        -0.211,
+        1.348
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.242,
+        -0.563
+       ],
+       "to": [
+        0.447,
+        0.42
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.037,
+        -0.707
+       ],
+       "to": [
+        0.651,
+        0.276
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.168,
+        -0.85
+       ],
+       "to": [
+        0.856,
+        0.133
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.9,
+        1.29
+       ],
+       "to": [
+        -0.35,
+        0.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.05,
+        -0.08
+       ],
+       "to": [
+        "0.05 + 0.6*sind(55)",
+        "-0.08 - 0.6*cosd(55)"
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.8,
+      1.8,
+      -1.9,
+      1.9
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1.7,
+        0
+       ],
+       "to": [
+        1.7,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.592,
+        -0.201
+       ],
+       "to": [
+        0.391,
+        0.487
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.793,
+        0.086
+       ],
+       "to": [
+        0.19,
+        0.774
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.993,
+        0.373
+       ],
+       "to": [
+        -0.01,
+        1.061
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.194,
+        0.659
+       ],
+       "to": [
+        -0.211,
+        1.348
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.139,
+        -0.635
+       ],
+       "to": [
+        0.549,
+        0.348
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.27,
+        -0.922
+       ],
+       "to": [
+        0.959,
+        0.061
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.68,
+        -1.208
+       ],
+       "to": [
+        1.368,
+        -0.225
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.9,
+        1.29
+       ],
+       "to": [
+        -0.35,
+        0.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.05,
+        -0.08
+       ],
+       "to": [
+        "0.05 + 0.6*sind(55)",
+        "-0.08 - 0.6*cosd(55)"
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Going from shallow to deep water the wave speeds up; the frequency is unchanged, so the wavelength becomes longer.",
+   "The wave also bends away from the normal (larger angle), so the wavefronts in the deep region are more widely spaced and turned further: D."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

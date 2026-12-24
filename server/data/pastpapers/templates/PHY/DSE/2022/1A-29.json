@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Charged particles P and Q are moving to the right in a region with mutually perpendicular uniform electric (between parallel metal plates, upper plate +) and magnetic fields (into the paper). If both particles are not deflected by the fields, which of the following statements must be correct? Neglect the effects of gravity.\n(1) They are positively charged.\n(2) They are moving with the same velocity.\n(3) They have the same charge to mass ratio.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Undeflected means $qE = qvB$, so $v = E/B$ for any charge: both must have the same velocity: (2) correct.",
+   "The condition does not depend on the sign of q or on q/m: (1) and (3) need not be true."
+  ]
+ },
+ "topics": [
+  "EM3",
+  "EM1"
+ ]
+}

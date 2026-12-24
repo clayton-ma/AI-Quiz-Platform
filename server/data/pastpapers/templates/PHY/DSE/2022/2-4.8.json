@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The typical total scan and image processing time for computed tomography (CT), radionuclide image (RNI) and X-ray radiography (XP) in ascending order is",
+  "choices": [
+   "RNI < CT < XP.",
+   "XP < RNI < CT.",
+   "CT < XP < RNI.",
+   "XP < CT < RNI."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "XP: a single exposure, taking well under a second plus quick processing.",
+   "CT: a few seconds to minutes of scanning plus computer reconstruction.",
+   "RNI: the radiopharmaceutical needs time to be taken up and the gamma camera scan takes tens of minutes or more. So XP < CT < RNI."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

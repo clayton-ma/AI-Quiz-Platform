@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "X is an object resting on the Earth’s equator. Y is a geostationary satellite moving in a circular orbit above the equator such that it always appears stationary to an observer on Earth. Which descriptions about the motion of X and Y are correct?\n(1) The motion of X and Y takes the same period.\n(2) X is moving with a slower speed.\n(3) X has a greater acceleration.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Y stays above the same point, so X and Y have the same period (one day) and the same angular velocity: (1) correct.",
+   "$v = \\omega r$ and X has the smaller radius, so X moves more slowly: (2) correct.",
+   "$a = \\omega^2 r$, so X has the smaller acceleration: (3) wrong."
+  ]
+ },
+ "topics": [
+  "FM7",
+  "FM8"
+ ]
+}

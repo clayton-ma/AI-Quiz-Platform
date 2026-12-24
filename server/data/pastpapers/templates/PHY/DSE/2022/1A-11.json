@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the figure, the straight path (1) and the curved path (2) in a vertical plane are smooth. Path (2) dips below the straight line at first and then rejoins it at the bottom. A small block slides from rest at X along the respective paths to Y. Which of the following about the speed of the block at Y and the time taken to reach Y is correct? Neglect air resistance.",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -0.4,
+    4.4,
+    -0.3,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1.6
+      ],
+      [
+       4,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.6 - 0.4*x - 0.35*sin(pi*x/4)",
+     "domain": [
+      0,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      1.7
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      0
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.35
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.7
+     ],
+     "text": "(2)"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "speed at Y",
+    "time taken to reach Y"
+   ],
+   "rows": [
+    [
+     "A.",
+     "the same",
+     "different"
+    ],
+    [
+     "B.",
+     "the same",
+     "the same"
+    ],
+    [
+     "C.",
+     "different",
+     "the same"
+    ],
+    [
+     "D.",
+     "different",
+     "different"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Both paths are smooth and drop the same height, so by conservation of energy the speed at Y is the same.",
+   "The block on path (2) gains speed faster at the start and so takes a different (shorter) time; the times are different."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

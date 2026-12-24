@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tw": {
+    "choice": [
+     45,
+     50,
+     60,
+     40,
+     55
+    ]
+   },
+   "d": {
+    "choice": [
+     5,
+     10,
+     4,
+     8
+    ]
+   },
+   "M": {
+    "choice": [
+     50,
+     40,
+     100,
+     25,
+     60
+    ]
+   },
+   "m": {
+    "expr": "M*(Tw - d)/d"
+   }
+  },
+  "original": {
+   "Tw": 45,
+   "d": 5,
+   "M": 50
+  },
+  "constraints": [
+   "m == round(m)",
+   "m >= 100 and m <= 1500"
+  ],
+  "stem": "A well-insulated vessel with negligible heat capacity contains warm water at {{Tw}} °C. The temperature of warm water drops by {{d}} °C after mixing with {{M}} g water at temperature 0 °C added to the vessel. Find the original mass of warm water in the vessel.",
+  "choices": [
+   "{{m}} g",
+   "{{m + M}} g",
+   "{{m + 2*M}} g",
+   "{{m + 3*M}} g"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Final temperature = {{Tw}} − {{d}} = {{Tw - d}} °C.",
+   "Energy lost by warm water = energy gained by cold water: $m c ({{d}}) = {{M}} c ({{Tw - d}})$.",
+   "$m = \\dfrac{ {{M}} \\times {{Tw - d}} }{ {{d}} } = {{m}}$ g."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

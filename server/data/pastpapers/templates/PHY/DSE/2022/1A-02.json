@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When ice melts into water at 0 °C, what happens to the molecules during the melting process?\n(1) their average separation increases\n(2) their average kinetic energy increases\n(3) their average potential energy increases",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The temperature stays at 0 °C, so the average KE is unchanged: (2) wrong.",
+   "The latent heat absorbed breaks the bonds of the solid, increasing the molecular potential energy: (3) correct.",
+   "Ice is less dense than water, so on melting the average separation actually decreases slightly: (1) wrong."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

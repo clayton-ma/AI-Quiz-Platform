@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A string stretched over two bridges is kept taut by a hanging weight. Which of the following combinations would give the highest speed of wave propagation along the string when the string is plucked? (The strings are of the same material.)",
+  "table": {
+   "header": [
+    "",
+    "tension of the string",
+    "radius of the cross-section of the string"
+   ],
+   "rows": [
+    [
+     "A.",
+     "T",
+     "r"
+    ],
+    [
+     "B.",
+     "T",
+     "2r"
+    ],
+    [
+     "C.",
+     "2T",
+     "r"
+    ],
+    [
+     "D.",
+     "2T",
+     "2r"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$v = \\sqrt{T/\\mu}$, where the mass per unit length $\\mu \\propto r^2$ for the same material.",
+   "The highest speed comes from the larger tension and the smaller radius: 2T and r."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

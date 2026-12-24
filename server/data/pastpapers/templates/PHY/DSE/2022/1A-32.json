@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "X0": {
+    "choice": [
+     100,
+     120,
+     80,
+     150,
+     200
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     3,
+     1.5
+    ]
+   },
+   "f": {
+    "choice": [
+     0.8,
+     0.6,
+     0.7,
+     0.9
+    ]
+   },
+   "Y0": {
+    "expr": "k*X0"
+   },
+   "X2": {
+    "expr": "f*X0"
+   },
+   "A1": {
+    "expr": "X0*sqrt(f)"
+   },
+   "Y2": {
+    "expr": "A1^2/Y0"
+   }
+  },
+  "original": {
+   "X0": 100,
+   "k": 2,
+   "f": 0.8
+  },
+  "stem": "Radioactive sources X and Y have initial activities {{X0}} kBq and {{Y0}} kBq respectively. One day later, their activities are found to be equal. After another day, the activity of X becomes {{X2}} kBq. Deduce the corresponding activity of Y.",
+  "choices": [
+   "{{Y2|sf(2)}} kBq",
+   "{{Y0/4|sf(3)}} kBq",
+   "{{A1|sf(2)}} kBq",
+   "{{k*X2|sf(3)}} kBq"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Each day the activity of X is multiplied by the same factor: after one day $A_1 = \\sqrt{ {{X0}} \\times {{X2}} } = {{A1|sf(3)}}$ kBq.",
+   "Y falls from {{Y0}} to {{A1|sf(3)}} kBq in one day, a factor of ${{A1/Y0|sf(3)}}$.",
+   "After another day: ${{A1|sf(3)}} \\times {{A1/Y0|sf(3)}} = {{Y2|sf(2)}}$ kBq."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

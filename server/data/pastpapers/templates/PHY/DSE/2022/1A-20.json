@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A periscope is formed by two parallel plane mirrors, each at 45° to the vertical: light from a picture travels horizontally to the upper mirror, down to the lower mirror and then horizontally to the observer. The picture shows an upright stick figure holding a flag in its right hand (as seen from the front). Which image will the observer see?",
+  "choices": [
+   "upright, and not laterally inverted (the same as the picture)",
+   "upside down and laterally inverted",
+   "upright but laterally inverted",
+   "upside down but not laterally inverted"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Each plane mirror reverses the image once; two reflections reverse it twice, so the final image has the same orientation as the picture.",
+   "With parallel mirrors the image is also upright, so the observer sees the picture as it is."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

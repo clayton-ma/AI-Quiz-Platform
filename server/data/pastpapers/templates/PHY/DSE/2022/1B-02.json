@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     0.0006,
+     0.0005,
+     0.0008,
+     0.0004,
+     0.001
+    ]
+   },
+   "Tk": {
+    "choice": [
+     300,
+     290,
+     310,
+     280,
+     320
+    ]
+   },
+   "n": {
+    "choice": [
+     5,
+     4,
+     9,
+     2,
+     3
+    ]
+   },
+   "cA": {
+    "choice": [
+     600,
+     500,
+     700,
+     450
+    ]
+   },
+   "cC": {
+    "choice": [
+     200,
+     250,
+     300,
+     180
+    ]
+   },
+   "N": {
+    "expr": "1.0e5*V/(1.38e-23*Tk)"
+   },
+   "Ek": {
+    "expr": "1.5*1.38e-23*Tk"
+   },
+   "cB": {
+    "expr": "cA*sqrt(n)"
+   }
+  },
+  "original": {
+   "V": 0.0006,
+   "Tk": 300,
+   "n": 5,
+   "cA": 600,
+   "cC": 200
+  },
+  "stem": "(a)(i) Figure 2.1 shows a sealed tank of volume {{V|sci(1)}} m$^3$ containing a monatomic gas A at a pressure of 1.0 × $10^5$ Pa and at a temperature of {{Tk}} K. (Boltzmann constant k = 1.38 × $10^{-23}$ J K$^{-1}$)\n(a)(ii) Figure 2.2 shows another identical tank containing monatomic gas B under the same pressure and temperature. A molecule of gas B has $\\frac{1}{ {{n}} }$ the mass of a molecule of gas A.\n(b) Figure 2.3 shows two glass jars, the upper one containing air and the lower one containing gas C, separated by a glass plate. Both are at the same pressure and temperature. Gas C is red in colour.",
+  "parts": [
+   {
+    "label": "a(i)(I)",
+    "marks": 2,
+    "text": "Estimate the number of gas molecules in the tank, N.",
+    "answer": "{{N|sci(3)}}",
+    "steps": [
+     "$pV = NkT$: $N = \\dfrac{pV}{kT} = \\dfrac{(1.0 \\times 10^5)({{V|sci(1)}})}{(1.38 \\times 10^{-23})({{Tk}})}$",
+     "$N = {{N|sci(3)}}$"
+    ]
+   },
+   {
+    "label": "a(i)(II)",
+    "marks": 2,
+    "text": "Estimate the average kinetic energy of the gas molecules, $E_K$.",
+    "answer": "{{Ek|sci(3)}} J",
+    "steps": [
+     "$E_K = \\tfrac{3}{2}kT = \\tfrac{3}{2}(1.38 \\times 10^{-23})({{Tk}})$",
+     "$E_K = {{Ek|sci(3)}}$ J"
+    ]
+   },
+   {
+    "label": "a(ii)(I)",
+    "marks": 2,
+    "text": "State whether N and $E_K$ of gas B are larger than, smaller than or the same as the corresponding values of those of gas A found in (a)(i).",
+    "answer": "Both N and E_K are the same.",
+    "steps": [
+     "$N = pV/kT$: p, V and T are the same, so N is the same.",
+     "$E_K = \\tfrac{3}{2}kT$ depends only on T, so $E_K$ is the same."
+    ]
+   },
+   {
+    "label": "a(ii)(II)",
+    "marks": 2,
+    "text": "Given that the root-mean-square speed ($c_{rms}$) of the molecules of gas A is {{cA}} m s$^{-1}$, estimate $c_{rms}$ of the molecules of gas B.",
+    "answer": "{{cB|sf(3)}} m s⁻¹",
+    "steps": [
+     "$E_K = \\tfrac{1}{2}mc_{rms}^2$ is the same for both gases, so $c_{rms} \\propto \\dfrac{1}{\\sqrt{m}}$.",
+     "$c_B = {{cA}} \\times \\sqrt{ {{n}} } = {{cB|sf(3)}}$ m s$^{-1}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "After removing the glass plate, it takes a few minutes for gas C to diffuse several centimetres into the upper jar despite its molecules having a root-mean-square speed of {{cC}} m s$^{-1}$. Explain this observation.",
+    "answer": "The gas C molecules collide very frequently with air molecules, so they follow random zig-zag paths and their net displacement is small.",
+    "steps": [
+     "The molecules of gas C keep colliding with the air molecules (and with each other).",
+     "Their paths are random zig-zags, so although they move fast, their net displacement in a given direction is small and diffusion is slow."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

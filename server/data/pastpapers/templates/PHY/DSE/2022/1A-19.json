@@ -1,0 +1,175 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     20,
+     30,
+     15,
+     24,
+     40
+    ]
+   },
+   "d1": {
+    "choice": [
+     15,
+     18,
+     20,
+     12,
+     16
+    ]
+   },
+   "d2": {
+    "choice": [
+     10,
+     12,
+     14,
+     8,
+     9
+    ]
+   },
+   "pd": {
+    "expr": "d1 - d2"
+   },
+   "b": {
+    "expr": "v/(2*pd)"
+   }
+  },
+  "original": {
+   "v": 20,
+   "d1": 15,
+   "d2": 10
+  },
+  "constraints": [
+   "pd >= 3 and pd <= 8",
+   "b*8 == round(b*8)",
+   "b >= 1"
+  ],
+  "stem": "In a ripple tank, dippers $S_1$ and $S_2$ are vibrating in phase with frequency f and generate two sets of waves towards each other at a speed of {{v}} cm s$^{-1}$. Destructive interference occurs at point P on the straight line $S_1S_2$, where $PS_1$ = {{d1}} cm and $PS_2$ = {{d2}} cm. Which of the following is a possible value of f?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.2,
+    -1,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       -0.8
+      ],
+      [
+       7,
+       -0.8
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       -0.4,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      0.3
+     ],
+     "text": "S₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.3 + 0.25*d1",
+      0.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.3 + 0.25*(d1 + d2)",
+      0.3
+     ],
+     "text": "S₂"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0
+     ],
+     "to": [
+      "0.3 + 0.25*(d1 + d2)",
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0.3,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "0.3 + 0.25*d1",
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "0.3 + 0.25*(d1 + d2)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.3 + 0.125*d1",
+      -0.4
+     ],
+     "text": "{{d1}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.3 + 0.25*d1 + 0.125*d2",
+      -0.4
+     ],
+     "text": "{{d2}} cm"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{12*b|sf(3)}} Hz",
+   "{{10*b|sf(3)}} Hz",
+   "{{9*b|sf(3)}} Hz",
+   "{{8*b|sf(3)}} Hz"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Path difference at P = {{d1}} − {{d2}} = {{pd}} cm.",
+   "Destructive interference: ${{pd}} = (n + \\tfrac{1}{2})\\lambda$, so $\\lambda = \\dfrac{ {{2*pd}} }{2n + 1}$ cm.",
+   "$f = \\dfrac{v}{\\lambda} = (2n + 1)\\dfrac{ {{v}} }{ {{2*pd}} } = (2n + 1) \\times {{b|sf(3)}}$ Hz: only odd multiples of {{b|sf(3)}} Hz are possible, so {{9*b|sf(3)}} Hz (n = 4)."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "choice": [
+     1.38,
+     1.2,
+     1.5,
+     1,
+     1.6
+    ]
+   },
+   "A": {
+    "choice": [
+     0.284,
+     0.25,
+     0.3,
+     0.32
+    ]
+   },
+   "R": {
+    "choice": [
+     50,
+     40,
+     60,
+     30,
+     45
+    ]
+   },
+   "u": {
+    "choice": [
+     15,
+     12,
+     10,
+     18,
+     14
+    ]
+   },
+   "ma": {
+    "expr": "1.20*A"
+   },
+   "v": {
+    "expr": "sqrt(M*9.81/(1.20*A))"
+   },
+   "Fc": {
+    "expr": "M*u^2/R"
+   },
+   "th": {
+    "expr": "atand(u^2/(R*9.81))"
+   }
+  },
+  "original": {
+   "M": 1.38,
+   "A": 0.284,
+   "R": 50,
+   "u": 15
+  },
+  "constraints": [
+   "th >= 10 and th <= 40"
+  ],
+  "stem": "A quadcopter has four propellers. When the four propellers are operating to propel air streams vertically downwards, the quadcopter can hover in the air in a fixed position. (g = 9.81 m s$^{-2}$)\nGiven: mass of the quadcopter = {{M}} kg; total area swept by the four propellers = {{A}} m$^2$; density of air = 1.20 kg m$^{-3}$.\n(c) The quadcopter can be adjusted to tilt at an angle θ to the vertical (Figure 3.2(a), front view) and fly along a horizontal circular path of radius r about a centre O (Figure 3.2(b), top view). Neglect the size of the quadcopter and air resistance in your calculation.",
+  "figure": {
+   "caption": "Figure 3.2(a): front view",
+   "width": 220,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.8,
+    -0.9,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.8
+     ],
+     "to": [
+      0,
+      1.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-1.0*cosd(20)",
+      "1.0*sind(20)"
+     ],
+     "to": [
+      "1.0*cosd(20)",
+      "-1.0*sind(20)"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.35,
+       -0.12
+      ],
+      [
+       0.35,
+       -0.12
+      ],
+      [
+       0.35,
+       0.08
+      ],
+      [
+       -0.35,
+       0.08
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "0.9*sind(20)",
+      "0.9*cosd(20)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.6,
+     "from": 70,
+     "to": 90
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      0.85
+     ],
+     "text": "θ"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Referring to Newton’s laws of motion, explain why the quadcopter can hover in the air.",
+    "answer": "The propellers push air downwards; by Newton’s third law the air pushes the quadcopter upwards. This upward thrust balances the weight, so the net force is zero (Newton’s first law) and it stays at rest.",
+    "steps": [
+     "The propellers exert a downward force on the air; by Newton’s third law, the air exerts an equal upward force (thrust) on the quadcopter.",
+     "When the thrust equals the weight, the net force is zero, so by Newton’s first law the quadcopter remains at rest (hovers)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose the speed of the air streams produced is v. Considering the total volume of air being propelled downwards in 1 second, express the mass of air $m_a$ propelled by the quadcopter per second in terms of v.",
+    "answer": "m_a = {{ma|sf(4)}}v (kg)",
+    "steps": [
+     "Volume of air per second $= Av = {{A}}v$ m$^3$.",
+     "$m_a = \\rho A v = (1.20)({{A}})v = {{ma|sf(4)}}v$ kg."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Hence, find the speed v that enables the quadcopter to hover.",
+    "answer": "{{v|sfz(3)}} m s⁻¹",
+    "steps": [
+     "Thrust = rate of change of momentum of air $= m_a v = {{ma|sf(4)}}v^2$.",
+     "Hovering: ${{ma|sf(4)}}v^2 = ({{M}})(9.81)$, so $v = {{v|sf(3)}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "On Figure 3.2(a), indicate and label the force(s) acting on the quadcopter.",
+    "answer": "Thrust (lift) from the air along the tilted axis, at θ to the vertical; weight mg vertically downwards.",
+    "steps": [
+     "Thrust F from the air, perpendicular to the plane of the propellers (at θ to the vertical).",
+     "Weight mg acting vertically downwards."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Find the centripetal force required for the quadcopter to follow such a circular path with a radius of {{R}} m and a speed of {{u}} m s$^{-1}$.",
+    "answer": "{{Fc|sf(3)}} N",
+    "steps": [
+     "$F_c = \\dfrac{mv^2}{r} = \\dfrac{({{M}})({{u}})^2}{ {{R}} }$",
+     "$F_c = {{Fc|sf(3)}}$ N"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "Hence, calculate the angle θ to attain such centripetal force for the quadcopter.",
+    "answer": "{{th|sf(3)}}°",
+    "steps": [
+     "Vertical: $F\\cos\\theta = mg$; horizontal: $F\\sin\\theta = F_c$.",
+     "$\\tan\\theta = \\dfrac{F_c}{mg} = \\dfrac{ {{Fc|sf(4)}} }{({{M}})(9.81)} = {{u^2/(R*9.81)|sf(4)}}$, so $\\theta = {{th|sf(3)}}°$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM3",
+  "FM7"
+ ]
+}
