@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about a scanning tunneling microscope (STM) is/are correct?\n(1) STM can reveal the internal structure of a specimen as three-dimensional images are produced.\n(2) In STM imaging, the surface of the specimen must be electrically conducting.\n(3) The resolving power of STM is limited by Rayleigh criterion.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: the STM only maps the surface.",
+   "(2) Correct: a tunnelling current must flow between the tip and the surface.",
+   "(3) Incorrect: STM does not form an image with waves through an aperture, so it is not limited by the Rayleigh criterion."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

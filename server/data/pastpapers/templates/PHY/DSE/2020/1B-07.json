@@ -1,0 +1,267 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "choice": [
+     30,
+     25,
+     35,
+     20
+    ]
+   },
+   "iA": {
+    "expr": "90 - th"
+   },
+   "k": {
+    "expr": "1/sind(90 - th)"
+   }
+  },
+  "original": {
+   "th": 30
+  },
+  "stem": "An optical fibre consists of a cylindrical glass core of refractive index $n_g$ enclosed by a transparent cladding of refractive index $n_c$. A point light source at O (on the axis at the left end) emits monochromatic light in all directions. Inside the fibre, light can reach the right end of the fibre through many different paths making angles θ with the axis OD. Two of these paths, OD and OABC, have been drawn for reference. Light ray OA makes an angle of {{th}}° with the axis OD and is incident at the core-cladding boundary at A with an angle of incidence $i_A$.",
+  "figure": {
+   "caption": "Figure 7.1",
+   "width": 380,
+   "equal": true,
+   "view": [
+    -0.4,
+    9.6,
+    -1.5,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.3
+     ],
+     "to": [
+      9.2,
+      1.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.3
+     ],
+     "to": [
+      9.2,
+      -1.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.9
+     ],
+     "to": [
+      9.2,
+      0.9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.9
+     ],
+     "to": [
+      9.2,
+      -0.9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      1.1
+     ],
+     "text": "cladding"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      0.6
+     ],
+     "text": "core"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      0
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      9.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9.4,
+      0
+     ],
+     "text": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "0.9/tand(th)",
+      0.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "0.9/tand(th)",
+      0.9
+     ],
+     "to": [
+      "2.7/tand(th)",
+      -0.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.7/tand(th)",
+      -0.9
+     ],
+     "to": [
+      "3.6/tand(th)",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.9/tand(th)",
+      1.1
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.7/tand(th)",
+      -1.1
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      "3.6/tand(th) + 0.25",
+      0.25
+     ],
+     "text": "C"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.9,
+     "from": 0,
+     "to": "th"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      0.28
+     ],
+     "text": "{{th}}°"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find $i_A$.",
+    "answer": "{{iA}}°",
+    "steps": [
+     "$i_A = 90° - {{th}}° = {{iA}}°$ (the boundary is parallel to the axis)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "If $i_A$ is just greater than the critical angle of that boundary, estimate $\\dfrac{n_g}{n_c}$.",
+    "answer": "{{k|sf(3)}}",
+    "steps": [
+     "At the critical angle c: $n_g\\sin c = n_c\\sin 90°$, so $\\dfrac{n_g}{n_c} = \\dfrac{1}{\\sin c}$.",
+     "With $c \\approx {{iA}}°$: $\\dfrac{n_g}{n_c} = \\dfrac{1}{\\sin {{iA}}°} = {{k|sf(3)}}$"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "What phenomenon occurs at point A? State the condition needs to be satisfied by θ such that this phenomenon fails to occur.",
+    "answer": "Total internal reflection; it fails for θ > {{th}}°.",
+    "steps": [
+     "Total internal reflection occurs at A.",
+     "For θ > {{th}}° the angle of incidence is less than the critical angle, so total internal reflection does not occur (light escapes into the cladding)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "A narrow monochromatic light pulse (i.e. of a short duration) emitted at point O propagates with its energy within θ = {{th}}° towards a light sensor located at the right end of the optical fibre. The detected light pulse is broader and lower than the emitted pulse (same scales). Explain why the light pulse detected is broader (i.e. of a longer duration) and with lower intensity. Assume that the loss of energy of the light pulse due to absorption by glass is negligible.",
+    "answer": "Light takes different paths: light along the axis (shortest path) arrives first, light on zig-zag paths arrives later, so the pulse spreads out and (with the same energy) its peak is lower.",
+    "steps": [
+     "Parts of the pulse take different paths: the shortest path OD arrives first, longer zig-zag paths arrive later.",
+     "So the pulse is spread over a longer time; with the same total energy its height (intensity) is lower."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "An engineer suggests changing the refractive index $n_c$ of the cladding in order to reduce the width of the light pulse received. Should $n_c$ be increased or decreased? Or, will a change in $n_c$ have no effect on the pulse width? Explain your choice.",
+    "answer": "Increase n_c: the critical angle becomes larger, so only rays close to the axis (smaller θ) are totally reflected and the spread of path lengths is smaller.",
+    "steps": [
+     "Increase $n_c$. Since $\\dfrac{n_g}{n_c} = \\dfrac{1}{\\sin c}$, a larger $n_c$ gives a larger critical angle c.",
+     "Then only rays within a smaller θ of the axis are totally internally reflected; the path lengths differ less, so the pulse is narrower."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

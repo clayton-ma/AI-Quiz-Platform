@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A doctor suspects that a patient has tumours in the liver. Which method(s) below can be used to detect the tumours and measure their size?\n(1) examining with an endoscope\n(2) taking an ultrasound B-scan\n(3) taking a computed tomography (CT) scan",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) An endoscope views the inside surfaces of hollow organs (e.g. stomach); it cannot see inside the liver.",
+   "(2) A B-scan and (3) a CT scan give cross-sectional images of internal organs, showing the tumours and their size. (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

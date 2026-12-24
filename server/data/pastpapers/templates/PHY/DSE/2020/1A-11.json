@@ -1,0 +1,613 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     2.4,
+     1.6,
+     2,
+     2.8
+    ]
+   },
+   "f": {
+    "choice": [
+     5,
+     4,
+     10,
+     2.5,
+     8
+    ]
+   },
+   "v": {
+    "expr": "f*16"
+   }
+  },
+  "original": {
+   "A": 2.4,
+   "f": 5
+  },
+  "stem": "Figure (1) shows the equilibrium positions of particles a to k in a medium. The particles are separated by 2 cm from each other. A longitudinal wave of frequency {{f}} Hz is travelling from left to right. At a certain instant, the positions of the particles are shown in Figure (2) (grid lines every 2 cm). Determine the amplitude and speed of the wave.",
+  "figure": {
+   "width": 400,
+   "equal": true,
+   "view": [
+    -5.5,
+    23,
+    -1.6,
+    4.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.6
+     ],
+     "to": [
+      -2,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.6
+     ],
+     "to": [
+      0,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.6
+     ],
+     "to": [
+      2,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.6
+     ],
+     "to": [
+      4,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.6
+     ],
+     "to": [
+      6,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -0.6
+     ],
+     "to": [
+      8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -0.6
+     ],
+     "to": [
+      10,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      -0.6
+     ],
+     "to": [
+      12,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14,
+      -0.6
+     ],
+     "to": [
+      14,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      16,
+      -0.6
+     ],
+     "to": [
+      16,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      18,
+      -0.6
+     ],
+     "to": [
+      18,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -0.6
+     ],
+     "to": [
+      20,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      22,
+      -0.6
+     ],
+     "to": [
+      22,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.6
+     ],
+     "text": "a"
+    },
+    {
+     "type": "point",
+     "at": [
+      "0 + A*sin(2*pi*(10 - 0)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "0 + A*sin(2*pi*(10 - 0)/16)",
+      0.6
+     ],
+     "text": "a"
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      3.6
+     ],
+     "text": "b"
+    },
+    {
+     "type": "point",
+     "at": [
+      "2 + A*sin(2*pi*(10 - 2)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "2 + A*sin(2*pi*(10 - 2)/16)",
+      0.6
+     ],
+     "text": "b"
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      3.6
+     ],
+     "text": "c"
+    },
+    {
+     "type": "point",
+     "at": [
+      "4 + A*sin(2*pi*(10 - 4)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "4 + A*sin(2*pi*(10 - 4)/16)",
+      0.6
+     ],
+     "text": "c"
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      3.6
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      "6 + A*sin(2*pi*(10 - 6)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "6 + A*sin(2*pi*(10 - 6)/16)",
+      0.6
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      8,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      3.6
+     ],
+     "text": "e"
+    },
+    {
+     "type": "point",
+     "at": [
+      "8 + A*sin(2*pi*(10 - 8)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "8 + A*sin(2*pi*(10 - 8)/16)",
+      0.6
+     ],
+     "text": "e"
+    },
+    {
+     "type": "point",
+     "at": [
+      10,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      3.6
+     ],
+     "text": "f"
+    },
+    {
+     "type": "point",
+     "at": [
+      "10 + A*sin(2*pi*(10 - 10)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "10 + A*sin(2*pi*(10 - 10)/16)",
+      0.6
+     ],
+     "text": "f"
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      3.6
+     ],
+     "text": "g"
+    },
+    {
+     "type": "point",
+     "at": [
+      "12 + A*sin(2*pi*(10 - 12)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "12 + A*sin(2*pi*(10 - 12)/16)",
+      0.6
+     ],
+     "text": "g"
+    },
+    {
+     "type": "point",
+     "at": [
+      14,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      3.6
+     ],
+     "text": "h"
+    },
+    {
+     "type": "point",
+     "at": [
+      "14 + A*sin(2*pi*(10 - 14)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "14 + A*sin(2*pi*(10 - 14)/16)",
+      0.6
+     ],
+     "text": "h"
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      16,
+      3.6
+     ],
+     "text": "i"
+    },
+    {
+     "type": "point",
+     "at": [
+      "16 + A*sin(2*pi*(10 - 16)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "16 + A*sin(2*pi*(10 - 16)/16)",
+      0.6
+     ],
+     "text": "i"
+    },
+    {
+     "type": "point",
+     "at": [
+      18,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      3.6
+     ],
+     "text": "j"
+    },
+    {
+     "type": "point",
+     "at": [
+      "18 + A*sin(2*pi*(10 - 18)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "18 + A*sin(2*pi*(10 - 18)/16)",
+      0.6
+     ],
+     "text": "j"
+    },
+    {
+     "type": "point",
+     "at": [
+      20,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      3.6
+     ],
+     "text": "k"
+    },
+    {
+     "type": "point",
+     "at": [
+      "20 + A*sin(2*pi*(10 - 20)/16)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "20 + A*sin(2*pi*(10 - 20)/16)",
+      0.6
+     ],
+     "text": "k"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      3
+     ],
+     "text": "Figure (1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      0
+     ],
+     "text": "Figure (2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -1.1
+     ],
+     "to": [
+      14,
+      -1.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      11,
+      -1.45
+     ],
+     "text": "travelling direction"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "amplitude",
+    "speed"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{1.5*A|sf(2)}} cm",
+     "{{v/2}} cm s⁻¹"
+    ],
+    [
+     "B.",
+     "{{1.5*A|sf(2)}} cm",
+     "{{v}} cm s⁻¹"
+    ],
+    [
+     "C.",
+     "{{A}} cm",
+     "{{v/2}} cm s⁻¹"
+    ],
+    [
+     "D.",
+     "{{A}} cm",
+     "{{v}} cm s⁻¹"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Particle f is at its equilibrium position at the centre of a compression; d and h have the largest displacements, {{A}} cm (to the right and to the left respectively). So the amplitude is {{A}} cm.",
+   "Particles a and k (and b, j) are at rarefactions/equivalent phases: one wavelength spans 8 spacings, λ = 16 cm.",
+   "$v = f\\lambda = {{f}} \\times 16 = {{v}}$ cm s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

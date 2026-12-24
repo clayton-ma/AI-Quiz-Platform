@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     1.3e+30,
+     1e+30,
+     1.5e+30
+    ]
+   },
+   "Pm": {
+    "choice": [
+     500,
+     600,
+     400
+    ]
+   },
+   "ef": {
+    "choice": [
+     40,
+     35,
+     33
+    ]
+   },
+   "Er": {
+    "expr": "8.27*144 + 8.59*90 - 1783"
+   },
+   "yr": {
+    "expr": "E*1e6*1.6e-19*ef/100/(Pm*1e6)/3.15e7"
+   }
+  },
+  "original": {
+   "E": 1.3e+30,
+   "Pm": 500,
+   "ef": 40
+  },
+  "stem": "Pressurized water reactors constitute the majority of the world’s nuclear power plants. In the reactor, energy is produced by the fission of uranium-235 nuclei. A typical fission reaction is as follows: $^{235}_{92}\\mathrm{U} + {}^1_0\\mathrm{n} \\rightarrow {}^{144}_{56}\\mathrm{Ba} + {}^{90}_{36}\\mathrm{Kr} + 2{}^1_0\\mathrm{n}$\nThe binding energy curve (binding energy per nucleon against nucleon number) rises to a maximum near iron (A ≈ 56) and falls gradually for heavier nuclei. (1 MeV = 1.6 × $10^{-13}$ J)",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Referring to the binding energy curve, explain why uranium-235 nuclei tend to undergo fission.",
+    "answer": "The fission products have a higher binding energy per nucleon than U-235, so energy is released and the products are more stable.",
+    "steps": [
+     "U-235 lies on the falling part of the curve; the middle-mass fission products have a higher binding energy per nucleon.",
+     "So fission releases energy and the resulting nuclides are more stable."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "The binding energy of a uranium-235 nucleus is 1783 MeV. What does the above statement mean?",
+    "answer": "1783 MeV is the energy required to separate all the nucleons of a U-235 nucleus completely.",
+    "steps": [
+     "It is the energy needed to separate all 235 nucleons (protons and neutrons) of the nucleus to infinity (equivalently, the energy released when they come together)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the energy released, in MeV, in the fission of a uranium-235 nucleus. Given: binding energy per nucleon of Ba-144 = 8.27 MeV per nucleon; of Kr-90 = 8.59 MeV per nucleon.",
+    "answer": "{{Er|sf(3)}} MeV",
+    "steps": [
+     "B.E. of Ba-144 $= 8.27 \\times 144 = 1190.88$ MeV; B.E. of Kr-90 $= 8.59 \\times 90 = 773.1$ MeV.",
+     "Energy released $= (1190.88 + 773.1) - 1783 = {{Er|sf(3)}}$ MeV"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "In the reactor of a nuclear power plant, a total energy of ${{E|sci(3)}}$ MeV would be released if all uranium-235 nuclei in the fuel rods have undergone fission. Given that the mean power output of the power plant is {{Pm}} MW and the efficiency in converting nuclear energy to electrical energy is {{ef}}%, estimate the time, in years, for which the fuel rods can be used. (Take 1 year = 3.15 × $10^7$ s)",
+    "answer": "{{yr|sf(3)}} years",
+    "steps": [
+     "Useful energy $= ({{E|sci(3)}} \\times 10^6)(1.6 \\times 10^{-19})({{ef/100}}) = {{E*1e6*1.6e-19*ef/100|sci(3)}}$ J",
+     "$t = \\dfrac{ {{E*1e6*1.6e-19*ef/100|sci(3)}} }{ {{Pm}} \\times 10^6 } = {{E*1e6*1.6e-19*ef/100/(Pm*1e6)|sci(3)}}$ s $= {{yr|sf(3)}}$ years"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "State a reason why the fuel rods are usually replaced before the time estimated in (c)(i) has elapsed.",
+    "answer": "The concentration of U-235 falls with time and the chain reaction cannot be maintained when it is too low.",
+    "steps": [
+     "As U-235 is used up its concentration decreases; below a certain level a chain reaction cannot be sustained."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Explain the role of the following in a fission reactor: (i) moderator (ii) control rods",
+    "answer": "(i) slows down fast neutrons; (ii) absorb neutrons to control the rate of fission (or shut down the reactor).",
+    "steps": [
+     "(i) Moderator: slows down the fast neutrons produced in fission so they can cause further fission.",
+     "(ii) Control rods: absorb neutrons to control the rate of the chain reaction, or shut the reactor down in an emergency."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

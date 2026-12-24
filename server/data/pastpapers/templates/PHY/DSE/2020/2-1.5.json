@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dl": {
+    "choice": [
+     0.3,
+     0.2,
+     0.4,
+     0.25
+    ]
+   },
+   "Th": {
+    "choice": [
+     69,
+     48,
+     96,
+     120
+    ]
+   },
+   "v": {
+    "expr": "3e8*dl/393.4"
+   },
+   "ans": {
+    "expr": "3e8*dl/393.4*Th*3600/(2*pi)"
+   }
+  },
+  "original": {
+   "dl": 0.3,
+   "Th": 69
+  },
+  "stem": "The edge-on view of a binary system shows that the wavelength of the calcium K spectral line of one of the stars changes by ±{{dl}} nm from the same line (λ = 393.4 nm) obtained in a laboratory. The period of the star is {{Th}} hours. Find the radius of its orbit.",
+  "choices": [
+   "${{ans/3600|sci(2)}}$ m",
+   "${{ans/60|sci(2)}}$ m",
+   "${{ans|sci(2)}}$ m",
+   "${{ans*2*pi|sci(2)}}$ m"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Orbital speed $v = \\dfrac{\\Delta\\lambda}{\\lambda}c = \\dfrac{ {{dl}} }{393.4}(3 \\times 10^8) = {{v|sci(3)}}$ m s$^{-1}$.",
+   "$r = \\dfrac{vT}{2\\pi} = \\dfrac{({{v|sci(3)}})({{Th}} \\times 3600)}{2\\pi} = {{ans|sci(2)}}$ m"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

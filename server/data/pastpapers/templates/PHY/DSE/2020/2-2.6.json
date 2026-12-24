@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "An electron beam accelerated through a potential difference of V is directed to a thin crystal layer. The diffraction pattern obtained is similar to that produced by X-rays of wavelength λ. What potential difference should be used for accelerating the electron beam so as to give a diffraction pattern similar to that produced by X-rays of wavelength {{k}}λ?",
+  "choices": [
+   "$\\dfrac{V}{ {{k^2}} }$",
+   "$\\dfrac{V}{ {{k}} }$",
+   "${{k}}V$",
+   "${{k^2}}V$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{h}{p} = \\dfrac{h}{\\sqrt{2meV}}$, so $V \\propto \\dfrac{1}{\\lambda^2}$.",
+   "Wavelength ×{{k}} gives voltage $\\div {{k^2}}$: $\\dfrac{V}{ {{k^2}} }$."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

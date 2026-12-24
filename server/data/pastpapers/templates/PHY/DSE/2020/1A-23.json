@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Va": {
+    "choice": [
+     8,
+     6,
+     10,
+     4,
+     12
+    ]
+   },
+   "E": {
+    "expr": "1.5*Va"
+   }
+  },
+  "original": {
+   "Va": 8
+  },
+  "stem": "Three identical resistors, a battery of negligible internal resistance and an ideal voltmeter are connected to form Circuits (a) and (b). In Circuit (a), the top resistor is connected in parallel with the left resistor of the lower row, and this combination is in series with the right resistor of the lower row; the voltmeter is connected across that right resistor. In Circuit (b), the top resistor is connected directly across the battery and the two lower resistors are in series across the battery; the voltmeter is connected between the right-hand battery terminal (the right end of the top resistor) and the junction of the two lower resistors. Given that the voltmeter reading is {{Va}} V in Circuit (a), what is the voltmeter reading in Circuit (b)?",
+  "choices": [
+   "{{Va/2}} V",
+   "{{E/2}} V",
+   "{{Va}} V",
+   "{{E}} V"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Circuit (a): the parallel pair has resistance R/2, in series with R. The voltmeter reading across R is $\\dfrac{R}{R + R/2}E = \\dfrac{2}{3}E = {{Va}}$ V, so $E = {{E}}$ V.",
+   "Circuit (b): the voltmeter is between one battery terminal and the midpoint of two equal resistors in series, so it reads $\\dfrac{E}{2} = {{E/2}}$ V."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two satellites X and Y are revolving in clockwise direction about the Earth. X moves in a circular orbit centred on the Earth; Y moves in an elliptical orbit with the Earth at one focus. The diameter of the circular orbit of X equals the length of the major axis of the elliptical orbit of Y. The two orbits intersect at P and Q. At the instant shown, the two satellites and the Earth are on a straight line (the major axis of Y’s orbit), with X on one side of the Earth and Y at the far end of its ellipse (its farthest point from the Earth) on the other side. Which deductions are correct?\n(1) X and Y have the same acceleration when they pass P.\n(2) The speed of X is greater than that of Y at the instant shown.\n(3) The satellites will not meet each other at P or at Q.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.8,
+    3.4,
+    -2.1,
+    2.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.8,
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.795,
+       0
+      ],
+      [
+       2.768,
+       0.26
+      ],
+      [
+       2.686,
+       0.513
+      ],
+      [
+       2.554,
+       0.75
+      ],
+      [
+       2.374,
+       0.964
+      ],
+      [
+       2.152,
+       1.149
+      ],
+      [
+       1.895,
+       1.299
+      ],
+      [
+       1.611,
+       1.41
+      ],
+      [
+       1.308,
+       1.477
+      ],
+      [
+       0.995,
+       1.5
+      ],
+      [
+       0.682,
+       1.477
+      ],
+      [
+       0.379,
+       1.41
+      ],
+      [
+       0.095,
+       1.299
+      ],
+      [
+       -0.162,
+       1.149
+      ],
+      [
+       -0.384,
+       0.964
+      ],
+      [
+       -0.564,
+       0.75
+      ],
+      [
+       -0.696,
+       0.513
+      ],
+      [
+       -0.778,
+       0.26
+      ],
+      [
+       -0.805,
+       0
+      ],
+      [
+       -0.778,
+       -0.26
+      ],
+      [
+       -0.696,
+       -0.513
+      ],
+      [
+       -0.564,
+       -0.75
+      ],
+      [
+       -0.384,
+       -0.964
+      ],
+      [
+       -0.162,
+       -1.149
+      ],
+      [
+       0.095,
+       -1.299
+      ],
+      [
+       0.379,
+       -1.41
+      ],
+      [
+       0.682,
+       -1.477
+      ],
+      [
+       0.995,
+       -1.5
+      ],
+      [
+       1.308,
+       -1.477
+      ],
+      [
+       1.611,
+       -1.41
+      ],
+      [
+       1.895,
+       -1.299
+      ],
+      [
+       2.152,
+       -1.149
+      ],
+      [
+       2.374,
+       -0.964
+      ],
+      [
+       2.554,
+       -0.75
+      ],
+      [
+       2.686,
+       -0.513
+      ],
+      [
+       2.768,
+       -0.26
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.4
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "point",
+     "at": [
+      -1.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.1,
+      0
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.795,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.15,
+      0.2
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      0
+     ],
+     "to": [
+      -1.8,
+      0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.795,
+      0
+     ],
+     "to": [
+      2.795,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      0
+     ],
+     "to": [
+      2.795,
+      0
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) At P both are at the same distance from the Earth: $a = \\dfrac{GM}{r^2}$ is the same. Correct.",
+   "(2) Y is at its farthest point (apogee), beyond X’s orbit radius, where it moves slowest; X moves at the circular speed for radius r, which is greater. Correct.",
+   "(3) By Kepler’s third law both have the same period (same semi-major axis); since they are not together now, they will never reach P or Q at the same time. Correct."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

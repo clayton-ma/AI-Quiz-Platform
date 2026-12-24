@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     9,
+     6,
+     12
+    ]
+   },
+   "m": {
+    "choice": [
+     2,
+     3,
+     1.5
+    ]
+   },
+   "T2": {
+    "choice": [
+     90,
+     80,
+     110,
+     70
+    ]
+   },
+   "ans": {
+    "expr": "m*450*(T2 - 30)/(A*1000*0.5)"
+   }
+  },
+  "original": {
+   "A": 9,
+   "m": 2,
+   "T2": 90
+  },
+  "stem": "A solar furnace uses a reflector of area {{A}} m$^2$ to collect sunlight so as to heat up a piece of iron of mass {{m}} kg. The efficiency of the furnace is 50%. Estimate the time taken to heat up the piece of iron from 30 °C to {{T2}} °C. Given: specific heat capacity of iron = 450 J kg$^{-1}$ °C$^{-1}$; solar power per unit area received on the Earth’s surface = 1000 W m$^{-2}$",
+  "choices": [
+   "{{ans|sf(2)}} s",
+   "{{2*ans|sf(2)}} s",
+   "{{4*ans|sf(2)}} s",
+   "{{8*ans|sf(2)}} s"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Useful power $= 0.5 \\times {{A}} \\times 1000 = {{A*500}}$ W.",
+   "$Pt = mc\\Delta T$: $t = \\dfrac{ {{m}} \\times 450 \\times {{T2 - 30}} }{ {{A*500}} } = {{ans|sf(2)}}$ s"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

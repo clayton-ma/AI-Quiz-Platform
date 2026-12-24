@@ -1,0 +1,227 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Referring to the ray diagram, two rays converging towards a point M on the principal axis (M being 1.0 unit to the right of lens L) are refracted by L and meet at a point 3.0 units to the right of L. Point Q is 0.5 unit and point P is 1.5 units to the right of L. What kind of lens is represented by L? Which point, P or Q, can be its focus?",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -1.6,
+    4.4,
+    -1.4,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      4.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.3
+     ],
+     "to": [
+      0,
+      1.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      1.3
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      0.2
+     ],
+     "text": "principal axis"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      1.1
+     ],
+     "to": [
+      0,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      1.5,
+      0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0.25
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      -1.1
+     ],
+     "to": [
+      0,
+      -0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.5
+     ],
+     "to": [
+      1.5,
+      -0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      -0.25
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.5
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      0.22
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.55,
+      0.22
+     ],
+     "text": "P"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "lens L",
+    "focus"
+   ],
+   "rows": [
+    [
+     "A.",
+     "concave",
+     "P"
+    ],
+    [
+     "B.",
+     "convex",
+     "P"
+    ],
+    [
+     "C.",
+     "concave",
+     "Q"
+    ],
+    [
+     "D.",
+     "convex",
+     "Q"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Without the lens the rays would meet at M; after the lens they meet farther away, so the lens makes them diverge: L is concave.",
+   "For a concave lens with a virtual object at distance u = 1.0 (rays converging to M): $\\dfrac{1}{v} = \\dfrac{1}{u} + \\dfrac{1}{f}$ (f negative); the rays still converge only if the object is nearer than the focus, so |f| > 1.0.",
+   "With $|f| = 1.5$: $\\dfrac{1}{v} = 1 - \\dfrac{1}{1.5}$, v = 3.0, as drawn. So P (1.5 units) can be the focus; Q (0.5 unit) cannot."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

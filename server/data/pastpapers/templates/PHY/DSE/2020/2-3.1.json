@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "kf": {
+    "expr": "[2, 3, 4, 6, 2, 3][ti]"
+   },
+   "d1": {
+    "expr": "[0.5, 0.5, 0.5, 0.5, 0.4, 0.4][ti]"
+   },
+   "d2": {
+    "expr": "[1, 1, 1, 1, 0.8, 0.8][ti]"
+   },
+   "k": {
+    "expr": "[1, 0, 2, 3, 1, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An illuminance meter is placed {{d1}} m directly underneath a point light source S emitting a certain luminous flux. If the luminous flux emitted by S is {{kf == 2 ? 'doubled' : (kf == 3 ? 'tripled' : kf + ' times as large')}} and the meter is lowered to a position {{d2}} m underneath S, what would be the change in the meter reading?",
+  "choices": [
+   "decreases by 25%",
+   "decreases by 50%",
+   "remains unchanged",
+   "increases by 50%"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "$E = \\dfrac{\\Phi}{4\\pi d^2}$, so $\\dfrac{E_2}{E_1} = {{kf}} \\times \\left(\\dfrac{ {{d1}} }{ {{d2}} }\\right)^2 = {{kf*(d1/d2)^2}}$.",
+   "So the reading changes to {{kf*(d1/d2)^2*100}}% of the original."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

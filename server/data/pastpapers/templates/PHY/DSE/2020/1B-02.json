@@ -1,0 +1,265 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     3100000,
+     2800000,
+     3500000
+    ]
+   },
+   "Tc": {
+    "choice": [
+     237,
+     250,
+     220
+    ]
+   },
+   "A": {
+    "choice": [
+     0.67,
+     0.6,
+     0.75
+    ]
+   },
+   "ms": {
+    "choice": [
+     570,
+     500,
+     650
+    ]
+   },
+   "v": {
+    "choice": [
+     54,
+     50,
+     60,
+     58
+    ]
+   },
+   "t": {
+    "choice": [
+     1.5,
+     1.8,
+     2
+    ]
+   },
+   "M": {
+    "choice": [
+     26000,
+     22000,
+     30000
+    ]
+   },
+   "Fp": {
+    "expr": "(p - 1.0e5)*A"
+   },
+   "V": {
+    "expr": "(ms/0.018)*8.31*(Tc + 273)/p"
+   },
+   "Wd": {
+    "expr": "0.5*M*v^2"
+   },
+   "a": {
+    "expr": "v/t"
+   }
+  },
+  "original": {
+   "p": 3100000,
+   "Tc": 237,
+   "A": 0.67,
+   "ms": 570,
+   "v": 54,
+   "t": 1.5,
+   "M": 26000
+  },
+  "stem": "Figure 2.1 shows a large gas tank connected with a cylindrical pipe open to the atmosphere. The pipe is fitted with a smooth piston AB (face A towards the tank, face B towards the open end). This well-insulated gas tank is filled with high-pressure steam at a temperature of {{Tc}} °C under a pressure of ${{p|sci(3)}}$ Pa while the movable piston is held stationary by a force $F_P$. Given: atmospheric pressure = 1.0 × $10^5$ Pa.\n(b) This set-up can be used as a ‘steam catapult’ to launch jet fighters from an aircraft carrier. A jet fighter is connected to the piston via an inextensible cable. When the holdback behind the jet fighter is released, the high-pressure steam in the gas tank expands and pushes the piston which in turn helps to accelerate the jet fighter. In a trial run, a jet fighter (with its engine shut down) acquires a final speed of {{v}} m s$^{-1}$ in {{t}} s after running a distance horizontally on the deck. The mass of the jet fighter is ${{M|sci(2)}}$ kg.",
+  "figure": {
+   "caption": "Figure 2.1",
+   "width": 320,
+   "equal": true,
+   "view": [
+    -0.3,
+    7.2,
+    -0.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       2.2
+      ],
+      [
+       0,
+       2.2
+      ]
+     ],
+     "fill": "#eef"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1.1
+     ],
+     "text": "high-pressure steam"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.3
+     ],
+     "to": [
+      7,
+      1.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0.9
+     ],
+     "to": [
+      7,
+      0.9
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.4,
+       0.9
+      ],
+      [
+       4.8,
+       0.9
+      ],
+      [
+       4.8,
+       1.3
+      ],
+      [
+       4.4,
+       1.3
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      1.55
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      1.55
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      1.6
+     ],
+     "text": "cylindrical pipe"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      0.5
+     ],
+     "text": "to atmosphere →"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "On Figure 2.1 indicate the force $F_P$.",
+    "answer": "F_P acts on the piston towards the tank (on face B, pointing from B to A).",
+    "steps": [
+     "The steam pressure (greater than atmospheric) pushes the piston outwards, so F_P must push the piston towards the tank to hold it."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "By considering the force acting on the piston due to the difference in pressure, find the value of $F_P$. The piston has a cross-sectional area of {{A}} m$^2$.",
+    "answer": "${{Fp|sci(3)}}$ N",
+    "steps": [
+     "$F_P = (p - p_{atm})A = ({{p|sci(3)}} - 1.0 \\times 10^5)({{A}})$",
+     "$F_P = {{Fp|sci(3)}}$ N"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 3,
+    "text": "Estimate the volume of the gas tank which contains {{ms}} kg steam. You may treat the steam as an ideal gas. Given: mass of one mole of steam = 0.018 kg.",
+    "answer": "{{V|sf(3)}} m³",
+    "steps": [
+     "$n = \\dfrac{ {{ms}} }{0.018} = {{ms/0.018|sf(4)}}$ mol",
+     "$V = \\dfrac{nRT}{p} = \\dfrac{({{ms/0.018|sf(4)}})(8.31)({{Tc}} + 273)}{ {{p|sci(3)}} } = {{V|sf(3)}}$ m$^3$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Find the work done by the net force on the jet fighter during launch.",
+    "answer": "{{Wd/1e6|sf(3)}} MJ",
+    "steps": [
+     "Work done by the net force = KE gained $= \\tfrac{1}{2}({{M|sci(2)}})({{v}})^2 = {{Wd|sci(3)}}$ J $= {{Wd/1e6|sf(3)}}$ MJ"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Calculate the average acceleration of the jet fighter during launch.",
+    "answer": "{{a|sf(3)}} m s⁻²",
+    "steps": [
+     "$a = \\dfrac{v - u}{t} = \\dfrac{ {{v}} - 0}{ {{t}} } = {{a|sf(3)}}$ m s$^{-2}$"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 3,
+    "text": "State whether the acceleration of the jet fighter is increasing, decreasing or uniform during launch. Explain your answer.",
+    "answer": "Decreasing: as the steam expands its volume increases and its pressure falls, so the force on the piston (and the acceleration) decreases.",
+    "steps": [
+     "The acceleration is decreasing (maximum at first).",
+     "As the steam expands, its volume increases, so its pressure decreases (kinetic theory: fewer collisions per unit area per second).",
+     "So the pressure force on the piston at A decreases, giving a smaller acceleration."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4",
+  "FM3",
+  "FM4"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dm": {
+    "expr": "(16.9947 + 1.0073) - (13.9993 + 4.0015)"
+   }
+  },
+  "stem": "Given: mass of proton = 1.0073 u; mass of α particle = 4.0015 u; mass of $^{14}_7\\mathrm{N}$ nucleus = 13.9993 u; mass of $^{17}_8\\mathrm{O}$ nucleus = 16.9947 u. (1 u = 931 MeV)\nWhen a stationary $^{14}_7\\mathrm{N}$ nucleus is bombarded by an α particle, the following nuclear reaction can be triggered with products $^{17}_8\\mathrm{O}$ and X fly off: $^{14}_7\\mathrm{N} + \\alpha \\rightarrow {}^{17}_8\\mathrm{O} + X$",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "What is X?",
+    "answer": "A proton (¹₁H)",
+    "steps": [
+     "Nucleon number: 14 + 4 = 17 + 1; atomic number: 7 + 2 = 8 + 1. X is $^1_1\\mathrm{H}$, a proton."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Based on energy consideration, estimate the minimum kinetic energy, in MeV, of the α particle required for such a nuclear reaction to occur.",
+    "answer": "{{dm*931|sf(3)}} MeV",
+    "steps": [
+     "$\\Delta m = (16.9947 + 1.0073) - (13.9993 + 4.0015) = {{dm|sf(2)}}$ u (mass increases).",
+     "Energy required $= {{dm|sf(2)}} \\times 931 = {{dm*931|sf(3)}}$ MeV"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "However, when conservation of momentum is also taken into account, the α particle must possess a kinetic energy greater than that found in (b) to bring about such a reaction. Explain.",
+    "answer": "The α particle has momentum, so the products must also have the same total momentum and hence some KE; the α must supply this KE in addition to the energy in (b).",
+    "steps": [
+     "Before the reaction the α particle has momentum; by conservation of momentum the products must have the same non-zero total momentum.",
+     "So the products must have kinetic energy, and the α particle needs the energy in (b) plus this KE."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

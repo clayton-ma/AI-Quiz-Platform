@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "pl": {
+    "expr": "['Neptune', 'Uranus', 'Saturn', 'Jupiter'][ti]"
+   },
+   "D": {
+    "expr": "[4, 4, 9.4, 11.2][ti]"
+   },
+   "M": {
+    "expr": "[17, 14.5, 95, 318][ti]"
+   },
+   "ans": {
+    "expr": "9.81*M/D^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The diameter of {{pl}} is about {{D}} times that of the Earth and its mass is about {{M}} times that of the Earth. Estimate the acceleration due to gravity on {{pl}}’s surface. Given: acceleration due to gravity on Earth’s surface g = 9.81 m s$^{-2}$",
+  "choices": [
+   "{{9.81*D/M|sf(2)}} m s⁻²",
+   "{{9.81*D^2/M|sf(2)}} m s⁻²",
+   "{{ans|sf(3)}} m s⁻²",
+   "{{9.81*M/D|sf(3)}} m s⁻²"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$g = \\dfrac{GM}{R^2}$, so $\\dfrac{g_{planet}}{g} = \\dfrac{M_p/M_E}{(R_p/R_E)^2} = \\dfrac{ {{M}} }{ {{D}}^2 }$.",
+   "$g_{planet} = 9.81 \\times \\dfrac{ {{M}} }{ {{D^2}} } = {{ans|sf(3)}}$ m s$^{-2}$"
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

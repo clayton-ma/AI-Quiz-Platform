@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "choice": [
+     5.6,
+     4,
+     8,
+     6.5
+    ]
+   },
+   "tb": {
+    "expr": "0.51*x/2.46"
+   }
+  },
+  "original": {
+   "x": 5.6
+  },
+  "stem": "(b) The linear attenuation coefficients of soft tissue and bone for an X-ray beam are $\\mu_s$ = 0.51 cm$^{-1}$ and $\\mu_b$ = 2.46 cm$^{-1}$ respectively.\n(c) People are often concerned about the radiation exposure during medical examinations. Equivalent dose: taking an X-ray radiographic image 0.1 – 0.2 mSv; a CT scan 1 – 10 mSv; average weekly natural background dose for a person about 0.05 mSv.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "State briefly how X-rays are produced.",
+    "answer": "High-speed electrons strike a heavy metal target (e.g. tungsten).",
+    "steps": [
+     "In an X-ray tube, electrons accelerated by a high voltage strike a heavy metal target such as tungsten and decelerate, emitting X-rays."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "State one factor contributing to a higher linear attenuation coefficient of bone compared to soft tissue.",
+    "answer": "Bone is denser / contains elements of higher atomic number (e.g. calcium).",
+    "steps": [
+     "Bone has a higher density and contains elements of high atomic number such as calcium."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "An X-ray beam of intensity $I_0$ passes through soft tissue that is {{x}} cm in thickness and is attenuated to intensity I. What thickness of bone would yield the same degree of attenuation of the same X-ray beam? Show your calculation.",
+    "answer": "{{tb|sf(2)}} cm",
+    "steps": [
+     "$I = I_0e^{-\\mu_s x_s} = I_0e^{-\\mu_b x_b}$, so $0.51 \\times {{x}} = 2.46x_b$.",
+     "$x_b = {{tb|sf(3)}} \\approx {{tb|sf(2)}}$ cm"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Explain why X-ray radiographic imaging of the breast usually employs X-rays of lower energy (~20 keV) while examination of bony structures employs X-rays of energy around 100 keV.",
+    "answer": "The breast has only soft tissue: low-energy (less penetrating) X-rays give better contrast of small density differences; bone needs more penetrating, higher-energy X-rays.",
+    "steps": [
+     "Breast imaging involves soft tissues only: lower-energy X-rays are attenuated more by small differences in soft tissue, giving better contrast.",
+     "Bony structures absorb strongly, so more penetrating (higher-energy) X-rays are needed to pass through."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "State one potential hazard of exposure to ionizing radiation on human bodies.",
+    "answer": "It can cause cancer (or genetic mutations).",
+    "steps": [
+     "Ionising radiation can damage DNA, causing cancer or heritable mutations."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Explain why the equivalent dose of a CT scan is higher than that of taking an X-ray radiographic image.",
+    "answer": "A CT scan takes many exposures from different directions (rotating X-ray source) over a longer time to build cross-sectional images.",
+    "steps": [
+     "A CT scan builds 2-D cross-sectional images from many exposures with a rotating X-ray source.",
+     "The body is exposed many times for a relatively long time, so the dose is larger."
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 1,
+    "text": "Name one source contributing to the natural background dose.",
+    "answer": "e.g. cosmic rays / radon gas / radioactive substances in rocks, soil or food.",
+    "steps": [
+     "Any one: cosmic rays; radon gas from buildings; radioactive substances in soil, rocks, food or water."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

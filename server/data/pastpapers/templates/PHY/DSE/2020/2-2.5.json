@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An atom has three energy levels: X, Y, and Z. When the atom transits from X to Y, it emits a photon of wavelength $\\lambda_1$. The atom transits from Y to Z when it absorbs a photon of wavelength $\\lambda_2$, with $\\lambda_1 > \\lambda_2$. These energy levels arranged in descending order is",
+  "choices": [
+   "Z X Y.",
+   "Z Y X.",
+   "X Z Y.",
+   "X Y Z."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Emission X → Y: X is above Y by hc/λ₁.",
+   "Absorption Y → Z: Z is above Y by hc/λ₂, which is larger since λ₂ < λ₁.",
+   "So Z is highest, then X, then Y: Z X Y."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

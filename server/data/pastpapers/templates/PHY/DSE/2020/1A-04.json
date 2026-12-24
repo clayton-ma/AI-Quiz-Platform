@@ -1,0 +1,182 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     2,
+     3,
+     1.5,
+     2.5
+    ]
+   },
+   "b": {
+    "choice": [
+     2,
+     1.5,
+     3,
+     2.5
+    ]
+   },
+   "tm": {
+    "choice": [
+     8,
+     6,
+     10,
+     12
+    ]
+   },
+   "ans": {
+    "expr": "(a + b)/(tm/60)"
+   },
+   "dist": {
+    "expr": "(a + b + b*sqrt(2))/(tm/60)"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 2,
+   "tm": 8
+  },
+  "stem": "A car takes {{tm}} minutes to travel along a path OPQR on a horizontal surface (top view): from O it travels {{a}} km east to P, then {{b}} km north to Q, then along a straight line from Q to R, where R is due east of P and angle PQR = 45°. Find the magnitude of the average velocity of the car in this journey.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.8,
+    "a + b + 1.2",
+    -0.7,
+    "b + 0.7"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "a",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      0
+     ],
+     "to": [
+      "a",
+      "b"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      "b"
+     ],
+     "to": [
+      "a + b",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a + b",
+      0
+     ],
+     "to": [
+      "a + b + 0.8",
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a",
+      -0.35
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a",
+      "b + 0.3"
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + b",
+      -0.35
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + 0.3",
+      "b - 0.55"
+     ],
+     "text": "45°"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "a",
+       0
+      ],
+      [
+       "a + 0.15",
+       0
+      ],
+      [
+       "a + 0.15",
+       0.15
+      ],
+      [
+       "a",
+       0.15
+      ]
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{ans|sf(2)}} km h⁻¹",
+   "{{ans*1.2|sf(2)}} km h⁻¹",
+   "{{ans*1.366|sf(2)}} km h⁻¹",
+   "{{dist|sf(2)}} km h⁻¹"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Angle PQR = 45° and angle QPR = 90°, so $PR = PQ = {{b}}$ km and the displacement $OR = {{a}} + {{b}} = {{a + b}}$ km.",
+   "Average velocity $= \\dfrac{ {{a + b}} }{ {{tm}}/60 } = {{ans|sf(3)}}$ km h$^{-1}$.",
+   "(Using the path length gives the average speed, {{dist|sf(2)}} km h⁻¹, instead.)"
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

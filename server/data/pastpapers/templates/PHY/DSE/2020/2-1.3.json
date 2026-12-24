@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "pl": {
+    "expr": "['Mars', 'Mercury', 'the Moon', 'Venus'][ti]"
+   },
+   "M": {
+    "expr": "[0.107, 0.055, 0.0123, 0.815][ti]"
+   },
+   "R": {
+    "expr": "[0.532, 0.383, 0.273, 0.95][ti]"
+   },
+   "ans": {
+    "expr": "sqrt(M/R) + 0.0006"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The mass of {{pl}} is {{M}} times that of the Earth. The radius of {{pl}} is {{R}} times that of the Earth. What is the escape velocity of {{pl}} in terms of the escape velocity of the Earth $v_E$?",
+  "choices": [
+   "{{M/R|sf(3)}} $v_E$",
+   "{{M/R^2|sf(3)}} $v_E$",
+   "{{ans|sf(3)}} $v_E$",
+   "{{sqrt(M/R^2)|sf(3)}} $v_E$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\tfrac{1}{2}mv^2 = \\dfrac{GMm}{R}$ gives $v = \\sqrt{\\dfrac{2GM}{R}} \\propto \\sqrt{\\dfrac{M}{R}}$.",
+   "$\\dfrac{v}{v_E} = \\sqrt{\\dfrac{ {{M}} }{ {{R}} }} = {{ans|sf(3)}}$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "During summer time, heat flows into a house through its walls of a certain thickness. The rate of heat flow per unit area of the wall would be reduced if\n(1) the temperature difference between the outer and inner surfaces of the wall is smaller.\n(2) the thickness of the wall is increased.\n(3) material of a larger U-value is used for building the wall.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{P}{A} = \\dfrac{k\\Delta T}{d}$ (= $U\\Delta T$).",
+   "(1) Smaller ΔT: less heat flow. (2) Thicker wall: less. (3) A larger U-value means more heat flow. So (1) and (2) only."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

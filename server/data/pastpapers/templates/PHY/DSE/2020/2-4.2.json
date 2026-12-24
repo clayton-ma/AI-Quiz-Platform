@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Equal-loudness curves (0, 30, 60, 90 and 120 phons) show the sound intensity level (in dB) needed at each frequency (40 Hz to 10000 Hz) for persons with normal hearing: each curve is high at low frequencies, falls to a minimum between about 2000 Hz and 5000 Hz, and rises again above about 5000 Hz; at 1000 Hz each curve’s dB value equals its phon value. Which statement CANNOT be deduced from this figure?",
+  "choices": [
+   "The ear is most sensitive to sounds of frequencies between 2000 Hz and 5000 Hz.",
+   "A sound of 60 Hz at 40 dB is inaudible.",
+   "Hearing sensitivity always increases with the increase of frequency of sound.",
+   "For sounds at frequencies below 1000 Hz, the numerical value of sound intensity level (in dB) is not smaller than its loudness (in phons)."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The curves are lowest at 2000–5000 Hz (A can be deduced). At 60 Hz the 0-phon threshold is above 40 dB (B can be deduced). Below 1000 Hz the curves lie above their phon values (D can be deduced).",
+   "Above about 5000 Hz the curves rise again, so sensitivity does not always increase with frequency: C cannot be deduced."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

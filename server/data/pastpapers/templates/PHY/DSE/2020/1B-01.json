@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "ms": {
+    "choice": [
+     0.6,
+     0.5,
+     0.8
+    ]
+   },
+   "Tw": {
+    "choice": [
+     4,
+     5,
+     3
+    ]
+   },
+   "M": {
+    "choice": [
+     16,
+     12,
+     20
+    ]
+   },
+   "tm": {
+    "choice": [
+     10,
+     5,
+     15
+    ]
+   },
+   "dT": {
+    "choice": [
+     9,
+     6,
+     5,
+     8
+    ]
+   },
+   "Tf": {
+    "expr": "(n*0.02*3300*Tw + ms*4200*96)/(n*0.02*3300 + ms*4200)"
+   },
+   "Pw": {
+    "expr": "(2000*dT + M*4200*dT)/(tm*60)"
+   }
+  },
+  "original": {
+   "n": 5,
+   "ms": 0.6,
+   "Tw": 4,
+   "M": 16,
+   "tm": 10,
+   "dT": 9
+  },
+  "constraints": [
+   "Pw >= 500 and Pw <= 3000"
+  ],
+  "stem": "In a restaurant, ‘wontons in soup’ is prepared by putting {{n}} pieces of cooked wonton at {{Tw}} °C into a bowl with ${{ms|sfz(2)}}$ kg of soup at temperature 96 °C.\nGiven: average mass of each piece of wonton = 0.02 kg; specific heat capacity of wonton = 3300 J kg$^{-1}$ °C$^{-1}$; specific heat capacity of soup = 4200 J kg$^{-1}$ °C$^{-1}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the final temperature of the mixture. Assume that the heat capacity of the bowl and the heat loss to the surroundings are negligible.",
+    "answer": "{{Tf|sf(3)}} °C",
+    "steps": [
+     "Heat gained by wontons = heat lost by soup: $({{n}} \\times 0.02)(3300)(T - {{Tw}}) = ({{ms}})(4200)(96 - T)$",
+     "$T = {{Tf|sf(3)}}$ °C"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "The soup in (a) is taken from a metallic container of heat capacity 2000 J °C$^{-1}$ containing {{M}} kg of soup maintained at 96 °C by an immersion heater. Why does energy have to be supplied by the heater to keep the soup at 96 °C?",
+    "answer": "To compensate for (balance) the heat lost by the container and soup to the surroundings.",
+    "steps": [
+     "The hot container and soup keep losing heat to the cooler surroundings; the heater replaces this energy so the temperature stays constant."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "A student used the following method to find the heater’s operating power P: remove the heater from the container and record the temperature of the {{M}} kg of soup after {{tm}} minutes. It is found that the temperature has dropped {{dT}} °C. Estimate P.",
+    "answer": "{{Pw|sf(3)}} W",
+    "steps": [
+     "Assume the heater power equals the rate of heat loss of the container and soup at 96 °C.",
+     "$P \\times {{tm}} \\times 60 = 2000 \\times {{dT}} + {{M}} \\times 4200 \\times {{dT}}$",
+     "$P = {{Pw|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "If the student repeats the measurement after another {{tm}} minutes, would the corresponding temperature drop be larger than, equal to or smaller than {{dT}} °C? Explain.",
+    "answer": "Smaller: the temperature difference with the surroundings is smaller, so the rate of heat loss is lower.",
+    "steps": [
+     "Smaller than {{dT}} °C.",
+     "As the soup cools, its temperature difference with the surroundings decreases, so the rate of heat loss decreases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

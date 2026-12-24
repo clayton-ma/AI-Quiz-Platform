@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "nP": {
+    "expr": "[4, 3, 2, 3, 4, 2][ti]"
+   },
+   "nQ": {
+    "expr": "[6, 5, 6, 6, 5, 5][ti]"
+   },
+   "g": {
+    "expr": "[2, 1, 2, 3, 1, 1][ti]"
+   },
+   "fP": {
+    "expr": "2^nP"
+   },
+   "fQ": {
+    "expr": "2^nQ"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Two radioactive samples P and Q are freshly prepared. It is found that when $\\dfrac{ {{fP - 1}} }{ {{fP}} }$ of all the nuclei of P have decayed, $\\dfrac{ {{fQ - 1}} }{ {{fQ}} }$ of all the nuclei of Q have also decayed. Find the ratio $\\dfrac{\\text{half-life of P}}{\\text{half-life of Q}}$.",
+  "choices": [
+   "1 : {{2^(nQ - nP)}}",
+   "{{nP/g}} : {{nQ/g}}",
+   "{{nQ/g}} : {{nP/g}}",
+   "{{2^(nQ - nP)}} : 1"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "P: $\\dfrac{1}{ {{fP}} } = \\left(\\dfrac{1}{2}\\right)^{ {{nP}} }$ remains, so {{nP}} half-lives have passed. Q: $\\dfrac{1}{ {{fQ}} }$ remains, {{nQ}} half-lives.",
+   "Same time: ${{nP}}T_P = {{nQ}}T_Q$, so $T_P : T_Q = {{nQ/g}} : {{nP/g}}$."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

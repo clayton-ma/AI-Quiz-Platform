@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about the piezoelectric crystal inside an ultrasound transducer is/are correct?\n(1) The piezoelectric crystal converts electrical signals into mechanical vibrations and vice versa.\n(2) The thickness of the piezoelectric crystal is arbitrary.",
+  "choices": [
+   "Only (1) is correct.",
+   "Only (2) is correct.",
+   "(1) and (2) are correct.",
+   "(1) and (2) are incorrect."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the crystal works as both transmitter and receiver.",
+   "(2) Incorrect: the thickness determines the resonant frequency (thickness = half a wavelength in the crystal)."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

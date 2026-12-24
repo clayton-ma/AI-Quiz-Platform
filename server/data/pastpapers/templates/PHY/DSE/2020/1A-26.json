@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The magnetic field pattern on a horizontal surface around a long vertical straight wire carrying a steady current I pointing out of the paper (top view) shows closed loops around the wire, stretched downwards, with a neutral point directly below the wire; far above and below the wire the field lines run straight across the page. The Earth’s magnetic field is NOT neglected. What are the directions of the following?",
+  "table": {
+   "header": [
+    "",
+    "horizontal component of the Earth’s magnetic field",
+    "magnetic force on the current-carrying wire"
+   ],
+   "rows": [
+    [
+     "A.",
+     "←",
+     "↓"
+    ],
+    [
+     "B.",
+     "←",
+     "↑"
+    ],
+    [
+     "C.",
+     "→",
+     "↓"
+    ],
+    [
+     "D.",
+     "→",
+     "↑"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "For current out of the paper, the wire’s field is anticlockwise: below the wire it points to the right (→).",
+   "At the neutral point below the wire the fields cancel, so the Earth’s horizontal field points to the left (←).",
+   "Force on the wire F = IL × B: current out of the paper, B to the left gives a force downwards (↓) (Fleming’s left-hand rule). A."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

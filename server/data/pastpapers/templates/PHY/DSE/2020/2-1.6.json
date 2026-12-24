@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The motion of Mars against the background night sky over a period of about 7 months is recorded, from bottom right (west) to top left (east). Mars first moves eastwards (from ① ), stops at turning point ③, moves backwards (westwards) to turning point ②, then turns again and moves eastwards towards ④. At which point along the path was Mars closest to the Earth?",
+  "choices": [
+   "somewhere between ① and ②",
+   "somewhere between ② and ③",
+   "somewhere between ③ and ④",
+   "either at turning point ② or at turning point ③"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The backward (retrograde) motion from ③ to ② happens when the Earth overtakes Mars on its inside orbit.",
+   "Mars is closest to the Earth (at opposition) in the middle of the retrograde motion: between ② and ③."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Monochromatic light travels with the same incident angle from media X and Y respectively to another medium Z (Z above the horizontal boundary in both cases). The corresponding refracted rays in Z make angles α and β respectively with the boundary plane (with α > β). Which medium, X or Y, has a greater refractive index? In which medium, X or Y, does light travel faster?",
+  "table": {
+   "header": [
+    "",
+    "medium with a greater refractive index",
+    "medium in which light travels faster"
+   ],
+   "rows": [
+    [
+     "A.",
+     "X",
+     "X"
+    ],
+    [
+     "B.",
+     "X",
+     "Y"
+    ],
+    [
+     "C.",
+     "Y",
+     "X"
+    ],
+    [
+     "D.",
+     "Y",
+     "Y"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The angles of refraction (to the normal) are $90° - \\alpha$ and $90° - \\beta$; since α > β, the ray from Y is bent further from the normal.",
+   "$n\\sin i = n_Z \\sin r$ with the same i: the larger r goes with the larger n, so Y has the greater refractive index.",
+   "Light travels faster in the medium of smaller refractive index: X."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

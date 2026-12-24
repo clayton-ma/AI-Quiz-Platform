@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     4.2,
+     8.6,
+     11.4,
+     6
+    ]
+   },
+   "dp": {
+    "expr": "d/3.26"
+   },
+   "p": {
+    "expr": "3.26/d"
+   }
+  },
+  "original": {
+   "d": 4.2
+  },
+  "stem": "A star, which is {{d}} light years from the Sun, is observed from the Earth 6 months apart. Estimate the maximum angular difference in the observed positions of this star.",
+  "choices": [
+   "{{p|sf(2)}} arc seconds",
+   "{{dp|sf(2)}} arc seconds",
+   "{{2*p|sf(2)}} arc seconds",
+   "{{2*dp|sf(2)}} arc seconds"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$d = \\dfrac{ {{d}} }{3.26} = {{dp|sf(3)}}$ pc, so the parallax $p = \\dfrac{1}{d} = {{p|sf(3)}}''$.",
+   "Six months apart the Earth is at opposite ends of its orbit: the maximum angular difference is $2p = {{2*p|sf(2)}}''$."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

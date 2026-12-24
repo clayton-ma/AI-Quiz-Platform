@@ -1,0 +1,291 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A transverse wave propagates along a stretched string. Which graph below correctly shows the variation of the speed v of the wave with its frequency f?",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -1,
+    11,
+    -4.2,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2.4
+     ],
+     "text": "A."
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2.5
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      -0.2
+     ],
+     "text": "f"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "0 + 2*(0.8)/1.2",
+     "domain": [
+      0.02,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      10.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      2.4
+     ],
+     "text": "B."
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      2.5
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.8,
+      -0.2
+     ],
+     "text": "f"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "0 + 2*(0.06*(x - 6)^2)/1.2",
+     "domain": [
+      6.02,
+      10
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4
+     ],
+     "to": [
+      4.6,
+      -3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -1
+     ],
+     "text": "C."
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -0.8999999999999999
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      -3.6
+     ],
+     "text": "f"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -3.65
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 2*(0.28*(x - 0))/1.2",
+     "domain": [
+      0.02,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.4
+     ],
+     "to": [
+      6,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.4
+     ],
+     "to": [
+      10.6,
+      -3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      -1
+     ],
+     "text": "D."
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      -0.8999999999999999
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.8,
+      -3.6
+     ],
+     "text": "f"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      -3.65
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 2*(1.1*(1 - exp(-(x - 6))))/1.2",
+     "domain": [
+      6.02,
+      10
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The speed of a wave on a string depends only on the string (its tension and mass per unit length), not on the frequency.",
+   "Increasing f just decreases λ ($v = f\\lambda$ stays constant). So v is constant: graph A."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

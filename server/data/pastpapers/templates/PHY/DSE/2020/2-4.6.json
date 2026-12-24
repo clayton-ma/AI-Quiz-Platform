@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which sequence about the procedure of radionuclide imaging (RNI) is correct?\n(1) The drug is moved through bloodstream to the target organ.\n(2) Inject the drug into the patient’s body.\n(3) Label the drug with a radioactive isotope.\n(4) Reconstruct the image by a computer.\n(5) Scan the patient with a gamma camera.",
+  "choices": [
+   "(2) → (3) → (1) → (5) → (4)",
+   "(2) → (3) → (1) → (4) → (5)",
+   "(3) → (2) → (1) → (5) → (4)",
+   "(3) → (2) → (1) → (4) → (5)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The drug is labelled first, then injected; it travels to the organ; the gamma camera scans; finally the computer forms the image: (3) → (2) → (1) → (5) → (4)."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

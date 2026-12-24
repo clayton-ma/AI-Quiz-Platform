@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Radionuclide imaging can be used to study kidney diseases. Which radioactive isotope below would be the most suitable?",
+  "table": {
+   "header": [
+    "radioactive isotope",
+    "radiation emitted",
+    "half-life"
+   ],
+   "rows": [
+    [
+     "A.",
+     "γ",
+     "20.3 minutes"
+    ],
+    [
+     "B.",
+     "γ",
+     "6.0 hours"
+    ],
+    [
+     "C.",
+     "β, γ",
+     "2.7 days"
+    ],
+    [
+     "D.",
+     "β",
+     "3.3 hours"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The tracer should emit only γ rays (which leave the body to reach the gamma camera; β only harms tissue).",
+   "The half-life should be long enough for the procedure (hours) but short enough to limit the dose: 6.0 hours (like Tc-99m). B."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

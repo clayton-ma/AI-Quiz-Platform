@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "k": {
+    "expr": "[1, 1, 3][ti]"
+   },
+   "l0": {
+    "expr": "[1, 2, 3][ti]"
+   },
+   "d0": {
+    "expr": "[1, 1, 2][ti]"
+   },
+   "l1": {
+    "expr": "[1, 1, 2][ti]"
+   },
+   "d1": {
+    "expr": "[2, 2, 1][ti]"
+   },
+   "l2": {
+    "expr": "[3, 2, 1][ti]"
+   },
+   "d2": {
+    "expr": "[1, 2, 1][ti]"
+   },
+   "l3": {
+    "expr": "[3, 1, 1][ti]"
+   },
+   "d3": {
+    "expr": "[2, 1, 2][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The cylindrical resistors below are made from the same metal. Their lengths and diameters (in arbitrary units) are given in the table. Which one would produce the most power when the same voltage is applied in turns across the two ends of each resistor?",
+  "table": {
+   "header": [
+    "resistor",
+    "length",
+    "diameter"
+   ],
+   "rows": [
+    [
+     "A",
+     "{{l0}}",
+     "{{d0}}"
+    ],
+    [
+     "B",
+     "{{l1}}",
+     "{{d1}}"
+    ],
+    [
+     "C",
+     "{{l2}}",
+     "{{d2}}"
+    ],
+    [
+     "D",
+     "{{l3}}",
+     "{{d3}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "$R = \\dfrac{\\rho l}{A} \\propto \\dfrac{l}{d^2}$ and $P = \\dfrac{V^2}{R} \\propto \\dfrac{d^2}{l}$.",
+   "$d^2/l$: A {{d0^2/l0|sf(3)}}, B {{d1^2/l1|sf(3)}}, C {{d2^2/l2|sf(3)}}, D {{d3^2/l3|sf(3)}}. The largest gives the most power: {{['A','B','C','D'][k + 1]}} (short and thick)."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

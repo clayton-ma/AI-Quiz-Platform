@@ -1,0 +1,241 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "hA": {
+    "choice": [
+     2.2,
+     2,
+     2.5,
+     1.8
+    ]
+   },
+   "hC": {
+    "choice": [
+     1,
+     0.8,
+     1.2
+    ]
+   },
+   "v": {
+    "expr": "sqrt(2*9.81*(hA - hC))"
+   },
+   "vx": {
+    "expr": "sqrt(2*9.81*(hA - hC))*cosd(60)"
+   },
+   "vy": {
+    "expr": "sqrt(2*9.81*(hA - hC))*sind(60)"
+   },
+   "tf": {
+    "expr": "(vy + sqrt(vy^2 + 2*9.81*hC))/9.81"
+   },
+   "CE": {
+    "expr": "round(vx*tf*100)/100"
+   }
+  },
+  "original": {
+   "hA": 2.2,
+   "hC": 1
+  },
+  "constraints": [
+   "hA - hC >= 0.8"
+  ],
+  "stem": "A small sphere is released from rest at point A, {{hA}} m above the ground, and runs along a smooth track ABC. The track around the lowest point B (on the ground) is approximately circular in shape. The sphere leaves the track at point C, {{hC}} m above the ground, where the track makes an angle of 60° with the horizontal. It moves through the highest point D of its flight and finally reaches point E on the ground. Neglect air resistance. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "caption": "Figure 4.1",
+   "width": 360,
+   "equal": true,
+   "view": [
+    -0.8,
+    6.2,
+    -0.4,
+    "hA + 0.6"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "x < 1.5 ? hA*(1.5 - x)^2/2.25 : hC*((x - 1.5)/0.9)^2",
+     "domain": [
+      0,
+      2.4
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      "hA"
+     ],
+     "r": 0.07
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      "hA + 0.25"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.25
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      "hC"
+     ],
+     "text": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0
+     ],
+     "to": [
+      0.3,
+      "hA"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      "hA/2"
+     ],
+     "text": "{{hA}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      2.4,
+      "hC"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.85,
+      "hC/2"
+     ],
+     "text": "{{hC}} m"
+    },
+    {
+     "type": "function",
+     "y": "hC + 1.732*(x - 2.4) - 9.81*(x - 2.4)^2/(2*vx^2)",
+     "domain": [
+      2.4,
+      "2.4 + vx*tf"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.4 + vx*vy/9.81",
+      "hC + vy^2/(2*9.81) + 0.25"
+     ],
+     "text": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.4 + vx*tf",
+      -0.25
+     ],
+     "text": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      0.2
+     ],
+     "text": "ground"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Arrange the speeds of the sphere at points A, B, C and D respectively in descending order.",
+    "answer": "v_B > v_C > v_D > v_A",
+    "steps": [
+     "A: at rest (highest). B: lowest point, greatest speed. C: higher than B. D: highest point of the flight, only horizontal velocity, slower than C but still moving.",
+     "So v_B > v_C > v_D > v_A."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "On Figure 4.1, use arrows to indicate the acceleration of the sphere, if any, at point B and at point D respectively.",
+    "answer": "At B: vertically upwards (centripetal, towards the centre of the circular part). At D: vertically downwards (g).",
+    "steps": [
+     "At B the sphere moves in a circle: acceleration towards the centre, vertically upwards.",
+     "At D it is a projectile: acceleration g vertically downwards."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Describe the energy conversion of the sphere when it goes along the track ABC.",
+    "answer": "From A to B, gravitational PE changes to KE; from B to C, some KE changes back to gravitational PE.",
+    "steps": [
+     "A to B: gravitational potential energy → kinetic energy.",
+     "B to C: some kinetic energy → gravitational potential energy."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Hence find the speed of the sphere at point C.",
+    "answer": "{{v|sf(3)}} m s⁻¹",
+    "steps": [
+     "$\\tfrac{1}{2}mv^2 = mg(h_A - h_C)$: $v^2 = 2(9.81)({{hA}} - {{hC}})$",
+     "$v = {{v|sf(3)}}$ m s$^{-1}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "If the horizontal distance between points C and E is ${{CE|sfz(3)}}$ m, calculate the time of flight of the sphere before reaching point E.",
+    "answer": "{{CE/vx|sf(3)}} s",
+    "steps": [
+     "Horizontal speed at C $= {{v|sf(3)}}\\cos 60° = {{vx|sf(3)}}$ m s$^{-1}$ (constant).",
+     "$t = \\dfrac{ {{CE}} }{ {{vx|sf(4)}} } = {{CE/vx|sf(3)}}$ s"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM4",
+  "FM7"
+ ]
+}

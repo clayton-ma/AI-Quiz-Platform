@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following phenomena provides conclusive evidence that sound is a wave?\n(1) reflection of sound from a wall\n(2) refraction of sound at the boundary between two media\n(3) interference of sound",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Reflection and refraction can also be explained by a stream of particles.",
+   "Interference (alternate loud and soft regions from two sources) can only be explained by waves superposing. So (3) only."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

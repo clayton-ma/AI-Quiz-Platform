@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following is/are ‘renewable energy source(s)’?\n(1) wind power\n(2) natural gas\n(3) nuclear power",
+  "choices": [
+   "(1) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Wind is naturally replenished: renewable.",
+   "Natural gas (fossil fuel) and nuclear fuel (uranium) are finite resources: non-renewable. (1) only."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Particles P and Q are fixed on the surface of a sphere rotating about a vertical axis passing through the centre O of the sphere. The horizontal (equatorial) region X divides the sphere into two halves. P is at the edge of region X while Q is at an angle of elevation θ above region X (measured at O). Find the ratio of the centripetal acceleration of P to that of Q.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -1.4,
+    1.6,
+    -1.3,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.25
+     ],
+     "to": [
+      0,
+      1.35
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      -1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      "-cosd(50)",
+      "sind(50)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-cosd(50) - 0.15",
+      "sind(50) + 0.15"
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "-cosd(50)",
+      "sind(50)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -0.15
+     ],
+     "text": "O"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.3,
+     "from": 130,
+     "to": 180
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.2
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0.15
+     ],
+     "text": "region X"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$1 : \\cos\\theta$",
+   "$1 : \\sin\\theta$",
+   "$\\cos\\theta : 1$",
+   "$\\sin\\theta : 1$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Both particles have the same angular velocity ω, and $a = \\omega^2 r$, where r is the distance from the axis.",
+   "$r_P = R$ and $r_Q = R\\cos\\theta$, so $a_P : a_Q = R : R\\cos\\theta = 1 : \\cos\\theta$."
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

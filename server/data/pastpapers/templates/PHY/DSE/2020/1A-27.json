@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A negatively charged particle goes undeflected through a region in which a uniform electric field and a uniform magnetic field are set up: the upper plate is positive and the lower plate negative, the magnetic field points into the paper and the particle enters from the left, moving to the right. The electric field is set up by the potential difference across the two parallel metal plates. Which of the following changes may cause the charged particle to deflect downward? Neglect the effects of gravity.\n(1) increasing the potential difference across the plates\n(2) increasing the magnitude of the charge on the particle\n(3) increasing the particle’s speed entering the region",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Electric force on the negative charge: upwards (towards the + plate), qE. Magnetic force: by the left-hand rule (reversed for negative charge) downwards, qvB. Undeflected: qE = qvB.",
+   "(1) Larger E: upward force increases, deflects upwards.",
+   "(2) Both forces scale with q: still balanced.",
+   "(3) Larger v: qvB > qE, so it deflects downwards. (3) only."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

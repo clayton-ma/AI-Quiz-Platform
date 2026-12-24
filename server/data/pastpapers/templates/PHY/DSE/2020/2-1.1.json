@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following represents the arrangement in descending order of size?",
+  "choices": [
+   "star cluster > galaxy > planetary system",
+   "star cluster > planetary system > galaxy",
+   "galaxy > planetary system > star cluster",
+   "galaxy > star cluster > planetary system"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A galaxy (~10⁴–10⁵ ly across) contains many star clusters (~10–100 ly); a star cluster contains many stars, each with possibly a planetary system (~10⁻³ ly).",
+   "So galaxy > star cluster > planetary system."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

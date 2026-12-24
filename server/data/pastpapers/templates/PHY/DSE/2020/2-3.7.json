@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A simplified schematic diagram of a refrigerator shows coiled pipes X inside the refrigerator compartment and coiled pipes Y outside it at the back, joined at the top through an expansion valve V and at the bottom through a compressor C. What is the direction of flow of the refrigerant through the expansion valve V? Which component, X or Y, contains refrigerant at a higher temperature?",
+  "table": {
+   "header": [
+    "",
+    "direction of flow through the expansion valve",
+    "component with refrigerant at a higher temperature"
+   ],
+   "rows": [
+    [
+     "A.",
+     "X → V → Y",
+     "X"
+    ],
+    [
+     "B.",
+     "X → V → Y",
+     "Y"
+    ],
+    [
+     "C.",
+     "Y → V → X",
+     "X"
+    ],
+    [
+     "D.",
+     "Y → V → X",
+     "Y"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The compressor pumps hot, high-pressure vapour into Y (the condenser outside), where it gives out heat and condenses: Y is at the higher temperature.",
+   "The liquid then passes through the expansion valve into X (the evaporator inside), where it evaporates and absorbs heat: flow Y → V → X. D."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

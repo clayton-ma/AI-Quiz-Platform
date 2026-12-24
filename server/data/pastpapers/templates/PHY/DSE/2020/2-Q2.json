@@ -1,0 +1,119 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     300,
+     250,
+     280,
+     320
+    ]
+   },
+   "Vs": {
+    "choice": [
+     1.7,
+     2,
+     1.5,
+     1.8
+    ]
+   },
+   "V2": {
+    "choice": [
+     0.8,
+     0.5,
+     1
+    ]
+   },
+   "I": {
+    "choice": [
+     0.4,
+     0.6,
+     0.3
+    ]
+   },
+   "Eph": {
+    "expr": "6.63e-34*3e8/(lam*1e-9)/1.6e-19"
+   },
+   "phi": {
+    "expr": "6.63e-34*3e8/(lam*1e-9)/1.6e-19 - Vs"
+   },
+   "N": {
+    "expr": "I*1e-6/1.6e-19"
+   }
+  },
+  "original": {
+   "lam": 300,
+   "Vs": 1.7,
+   "V2": 0.8,
+   "I": 0.4
+  },
+  "constraints": [
+   "phi >= 1.8 and phi <= 3.2",
+   "V2 < Vs - 0.3"
+  ],
+  "stem": "In order to demonstrate photoelectric effect, the electrodes A (anode) and C (cathode) of a photocell are connected to a potential difference V which can be read from a high-resistance voltmeter, with A at a lower potential than C (a reverse, stopping p.d.). This potential difference can vary from 0 V to 2.5 V. When monochromatic light of wavelength {{lam}} nm is incident on electrode C, a microammeter of negligible internal resistance shows a reading. (h = 6.63 × $10^{-34}$ J s, c = 3 × $10^8$ m s$^{-1}$, e = 1.6 × $10^{-19}$ C)",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "State the part of the electromagnetic spectrum (ultra-violet, blue, green, red or infra-red) that the incident light belongs to.",
+    "answer": "ultra-violet (UV)",
+    "steps": [
+     "{{lam}} nm is shorter than 400 nm (violet end of the visible spectrum): ultra-violet."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "According to wave theory, there should be a ‘time delay’ for photoelectric emission to occur. However, the experimental result shows that photoelectric emission is immediate. State the implication of such an experimental result.",
+    "answer": "Light energy is transferred in packets (quanta) called photons, each absorbed at once by one electron.",
+    "steps": [
+     "Light energy is not spread out continuously; it comes in packets (quanta) called photons, each giving all its energy to one electron at once."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The applied potential difference is adjusted until the microammeter reading just falls to zero when V = {{Vs}} V. State and explain whether the microammeter reading would change if an incident light of the same wavelength but higher intensity is used.",
+    "answer": "Remains zero: the photon energy is unchanged, so the maximum KE of the electrons is unchanged; more photons only means more electrons, still all stopped.",
+    "steps": [
+     "The reading remains zero.",
+     "The photon energy depends only on the wavelength, so the maximum KE of the photoelectrons is unchanged; a higher intensity gives more electrons but they are still all stopped by the same p.d."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Calculate the work function, in eV, of electrode C.",
+    "answer": "{{phi|sf(3)}} eV",
+    "steps": [
+     "Photon energy $= \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^8)}{ {{lam}} \\times 10^{-9} } = {{Eph*1.6e-19|sci(3)}}$ J $= {{Eph|sf(3)}}$ eV",
+     "$KE_{max} = eV_s = {{Vs}}$ eV, so $\\phi = {{Eph|sf(3)}} - {{Vs}} = {{phi|sf(3)}}$ eV"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "Now the applied potential difference is adjusted until V = {{V2}} V and the microammeter registers {{I}} µA. Estimate the number of photoelectrons reaching electrode A in one second.",
+    "answer": "${{N|sci(2)}}$",
+    "steps": [
+     "$N = \\dfrac{I}{e} = \\dfrac{ {{I}} \\times 10^{-6} }{1.6 \\times 10^{-19}} = {{N|sci(2)}}$ per second"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "State the maximum kinetic energy, in eV, of the photoelectrons reaching A. Explain why not all photoelectrons reaching A possess this amount of kinetic energy.",
+    "answer": "{{Vs - V2|sf(2)}} eV; electrons from inside the cathode need more energy than the work function to escape, so they come out with less KE.",
+    "steps": [
+     "$KE_{max}$ at A $= {{Vs}} - {{V2}} = {{Vs - V2|sf(2)}}$ eV (the p.d. removes {{V2}} eV).",
+     "Electrons below the surface of C lose extra energy in escaping (they need more than the work function), so they reach A with less KE."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

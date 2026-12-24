@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about the Bohr atom model are correct?\n(1) It can explain why α particles can be rebounded by a thin gold foil.\n(2) It can give the atomic spectra of a singly ionized helium atom (He⁺).\n(3) A postulate of this model is that the angular momentum of the electron in an hydrogen atom is quantized.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) The Bohr model keeps Rutherford’s small massive nucleus, which explains the rebound of α particles.",
+   "(2) He⁺ has one electron, so the Bohr model applies (with nuclear charge 2e).",
+   "(3) Bohr postulated L = nh/2π. All correct (official key D)."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

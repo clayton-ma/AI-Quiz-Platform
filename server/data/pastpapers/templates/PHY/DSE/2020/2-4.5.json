@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "tis": {
+    "expr": "['soft tissue', 'muscle', 'fat'][ti]"
+   },
+   "Z2": {
+    "expr": "[1500000, 1700000, 1380000][ti]"
+   },
+   "ans": {
+    "expr": "4*430*Z2/(430 + Z2)^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Using the information given below, find the proportion of energy transmitted when ultrasound is incident from air to {{tis}}.",
+  "table": {
+   "header": [
+    "",
+    "acoustic impedance / kg m⁻² s⁻¹"
+   ],
+   "rows": [
+    [
+     "air",
+     "430"
+    ],
+    [
+     "{{tis}}",
+     "${{Z2|sci(2)}}$"
+    ]
+   ]
+  },
+  "choices": [
+   "${{ans/2|sci(2)}}$",
+   "${{ans|sci(2)}}$",
+   "${{ans*2.43|sci(2)}}$",
+   "${{ans*0.87|sci(2)}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Reflected fraction $= \\left(\\dfrac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$, so transmitted fraction $= \\dfrac{4Z_1Z_2}{(Z_1 + Z_2)^2}$.",
+   "$= \\dfrac{4(430)({{Z2|sci(2)}})}{(430 + {{Z2|sci(2)}})^2} = {{ans|sci(2)}}$"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

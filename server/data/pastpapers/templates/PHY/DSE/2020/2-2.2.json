@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "White light from a source passes through a diffuse vapour at low temperature and then through a grating to an observer. Dark lines are observed on a colour background. Which explanation is correct?",
+  "choices": [
+   "No photons corresponding to the dark lines were emitted from the source.",
+   "No photons corresponding to the dark lines were emitted from the vapour.",
+   "Photons corresponding to the dark lines from the source were absorbed by the vapour.",
+   "Photons corresponding to the dark lines from the source were scattered back to the source by the vapour."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The white light source emits all wavelengths.",
+   "Atoms in the cool vapour absorb photons whose energies match their energy level differences; they re-emit in all directions, so these wavelengths are much weaker in the beam: an absorption spectrum. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

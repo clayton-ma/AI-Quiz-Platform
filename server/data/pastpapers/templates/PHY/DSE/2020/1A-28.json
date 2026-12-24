@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When a small strong magnet falls (with its N pole on top and S pole at the bottom) through a vertical hollow aluminium tube, eddy currents are induced. Which of the following correctly describes the direction of current induced in the tube when viewed by an observer from above?",
+  "choices": [
+   "clockwise both above and below the magnet",
+   "anti-clockwise both above and below the magnet",
+   "clockwise above the magnet and anti-clockwise below the magnet",
+   "anti-clockwise above the magnet and clockwise below the magnet"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Above the magnet: the N pole moves away, the upward flux there decreases; the induced current opposes this by making an upward field (N pole on top): anti-clockwise viewed from above.",
+   "Below the magnet: the S pole approaches, the flux (upwards into S) increases; the induced current makes a downward field: clockwise viewed from above. D."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

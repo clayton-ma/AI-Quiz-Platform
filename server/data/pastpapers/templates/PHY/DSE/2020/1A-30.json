@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The background count rate in an experiment is determined using a GM counter. Four readings of the count rate in each minute are taken. Which set of readings below is the most probable?",
+  "table": {
+   "header": [
+    "",
+    "1st minute",
+    "2nd minute",
+    "3rd minute",
+    "4th minute"
+   ],
+   "rows": [
+    [
+     "A.",
+     "5",
+     "62",
+     "8",
+     "69"
+    ],
+    [
+     "B.",
+     "40",
+     "40",
+     "40",
+     "40"
+    ],
+    [
+     "C.",
+     "60",
+     "50",
+     "30",
+     "20"
+    ],
+    [
+     "D.",
+     "29",
+     "26",
+     "31",
+     "35"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Background radiation is random, so readings fluctuate about a steady mean (typically about 20–40 counts per minute).",
+   "A fluctuates far too wildly; B is exactly constant (not random); C decreases steadily, like a decaying source. D."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

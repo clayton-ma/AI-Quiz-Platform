@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "D": {
+    "expr": "[0.28, 0.3, 0.25, 0.35, 0.32][ti]"
+   },
+   "t1": {
+    "expr": "[801, 859, 713, 1006, 918][ti]"
+   },
+   "t2": {
+    "expr": "[838, 896, 750, 1043, 955][ti]"
+   },
+   "t3": {
+    "expr": "[539, 577, 481, 673, 616][ti]"
+   },
+   "t4": {
+    "expr": "[821, 879, 733, 1026, 938][ti]"
+   },
+   "tm": {
+    "expr": "(t1 + t2 + t4)/3"
+   },
+   "v": {
+    "expr": "D/((t1 + t2 + t4)/3*1e-6)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A set-up is used to find the speed of sound in air. Two identical microphones A and B are connected to a timer and placed on a bench top, along a straight line. The timer can be triggered to ‘start’ and ‘stop’ timing using the respective microphones (A to START, B to STOP) to feed signals to the timer.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "You are given a hammer and a metal plate. Indicate a suitable location where the hammer should hit the plate so as to generate a sharp loud sound to be received by the microphones in this experiment. State an additional piece of apparatus needed and the measurements to be made in this experiment.",
+    "answer": "On the line AB, beyond A (on the START side). A metre rule: measure the separation D of A and B; record the timer reading Δt.",
+    "steps": [
+     "Hit the plate on the line through A and B, close to the axis, on the side of the START microphone A (beyond A).",
+     "Use a metre rule to measure the separation D between the microphones.",
+     "Record the timer reading Δt, the time for the sound to travel from A to B."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The separation between A and B is set at ${{D|sfz(3)}}$ m. The experiment is repeated to obtain a few readings of the timer as follows: {{t1}} µs, {{t2}} µs, {{t3}} µs, {{t4}} µs. Find the speed of sound in air. Show how you would treat the data obtained in the calculation.",
+    "answer": "{{v|sf(3)}} m s⁻¹",
+    "steps": [
+     "Discard the anomalous reading {{t3}} µs; $\\Delta t = \\dfrac{ {{t1}} + {{t2}} + {{t4}} }{3} = {{tm|sf(3)}}$ µs.",
+     "$v = \\dfrac{D}{\\Delta t} = \\dfrac{ {{D}} }{ {{tm|sf(4)}} \\times 10^{-6} } = {{v|sf(3)}}$ m s$^{-1}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Suggest one adjustment to the experimental setting so as to obtain a more accurate result.",
+    "answer": "Increase the separation D between the microphones.",
+    "steps": [
+     "Increase D, so that Δt is longer and its percentage error smaller."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about ultrasound is/are correct?\n(1) Ultrasound has a shorter wavelength than audible sound.\n(2) Ultrasound cannot be produced by vibrating objects.\n(3) Ultrasound cannot be heard as it cannot travel through air.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: higher frequency at the same speed gives a shorter wavelength.",
+   "(2) Incorrect: ultrasound is produced by vibrating objects (e.g. piezoelectric crystals).",
+   "(3) Incorrect: it travels through air; it cannot be heard because its frequency is above 20 kHz."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

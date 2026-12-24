@@ -1,0 +1,238 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "px": {
+    "expr": "[3, 2, 4, 3][ti]"
+   },
+   "vy": {
+    "expr": "[2, 3, 2, 3][ti]"
+   },
+   "Ty": {
+    "choice": [
+     25,
+     27,
+     20,
+     30
+    ]
+   },
+   "k": {
+    "expr": "px/vy"
+   },
+   "ans": {
+    "expr": "(Ty + 273)*px/vy - 273"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "Ty": 25
+  },
+  "stem": "A fixed mass of an ideal gas expands from state X to state Y through a process as represented in the pressure-volume graph: X is at pressure {{px}}P and volume V, Y is at pressure P and volume {{vy}}V, joined by a straight line. If the temperature of the gas at state Y is {{Ty}} °C, what is its temperature at state X?",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -1.2,
+    4.6,
+    -0.7,
+    5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      4.75
+     ],
+     "text": "pressure"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      -0.4
+     ],
+     "text": "volume"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "px"
+     ],
+     "to": [
+      1,
+      "px"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      "px"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      "vy",
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "vy",
+      0
+     ],
+     "to": [
+      "vy",
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      "px"
+     ],
+     "to": [
+      "vy",
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      "px"
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "vy",
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      "px + 0.25"
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      "vy + 0.25",
+      1.25
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "px"
+     ],
+     "text": "{{px}}P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.35
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      "vy",
+      -0.35
+     ],
+     "text": "{{vy}}V"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{(Ty + 273)/k - 273|sf(3)}} °C",
+   "{{Ty/k|sf(3)}} °C",
+   "{{Ty*k|sf(3)}} °C",
+   "{{ans|sf(3)}} °C"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{pV}{T}$ is constant: $\\dfrac{({{px}}P)(V)}{T_X} = \\dfrac{(P)({{vy}}V)}{T_Y}$, so $T_X = \\dfrac{ {{px}} }{ {{vy}} }T_Y$.",
+   "$T_Y = {{Ty}} + 273 = {{Ty + 273}}$ K, so $T_X = {{(Ty + 273)*k|sf(4)}}$ K $= {{ans|sf(3)}}$ °C.",
+   "(Use kelvin, not °C, and do not invert the ratio.)"
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

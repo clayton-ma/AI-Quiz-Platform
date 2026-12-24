@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A particle is thrown vertically upward from the ground. H is the highest point that the particle reached; M is a point on the way up and N a point on the way down (at about the same height). Which of the following statements about the particle is/are correct? Neglect air resistance.\n(1) Its acceleration at M is upward.\n(2) Its acceleration at H is zero.\n(3) Its acceleration at N is downward.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Neglecting air resistance the only force is the weight, so the acceleration is g downwards at every point, including M and H.",
+   "(1) and (2) are incorrect; (3) is correct."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

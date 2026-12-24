@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ti": {
+    "choice": [
+     27,
+     26,
+     25
+    ]
+   },
+   "To": {
+    "choice": [
+     31,
+     30,
+     32
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     3
+    ]
+   },
+   "dT": {
+    "expr": "(2*n + 1)*(To - Ti)/n"
+   },
+   "ans": {
+    "expr": "To - (2*n + 1)*(To - Ti)/n"
+   }
+  },
+  "original": {
+   "Ti": 27,
+   "To": 31,
+   "n": 4
+  },
+  "constraints": [
+   "To - Ti >= 4 and To - Ti <= 5"
+  ],
+  "stem": "A room is kept cool by an air-conditioner of cooling capacity P. The temperature inside and outside the room are {{Ti}} °C and {{To}} °C respectively. The rate of heat flowing into the room by radiation through windows and that by conduction are in the ratio 1:{{n}}. If the cooling capacity is raised to 2P while the temperature outside the room is still {{To}} °C, estimate the temperature inside the room. Assume that the rate of heat flowing into the room by radiation is unchanged.",
+  "choices": [
+   "{{ans - 1|sf(2)}} °C",
+   "{{ans|sf(2)}} °C",
+   "{{To - 2*(To - Ti)|sf(2)}} °C",
+   "{{ans + 3|sf(2)}} °C"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Steady state: $P = P_{rad} + P_{cond}$ with $P_{rad} = \\dfrac{P}{ {{n + 1}} }$ and $P_{cond} = \\dfrac{ {{n}}P}{ {{n + 1}} } = k({{To}} - {{Ti}})$.",
+   "New: $2P - \\dfrac{P}{ {{n + 1}} } = k({{To}} - T)$, so $\\dfrac{({{To}} - T)}{({{To}} - {{Ti}})} = \\dfrac{ {{2*n + 1}} }{ {{n}} }$ and ${{To}} - T = {{dT|sf(3)}}$.",
+   "$T = {{ans|sf(2)}}$ °C"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

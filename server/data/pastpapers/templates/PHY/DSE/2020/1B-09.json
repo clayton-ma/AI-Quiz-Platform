@@ -1,0 +1,219 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "l": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "ang": {
+    "choice": [
+     20,
+     15,
+     25,
+     30
+    ]
+   },
+   "V": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "d": {
+    "choice": [
+     10,
+     8,
+     12
+    ]
+   },
+   "F": {
+    "choice": [
+     0.00002,
+     0.000015,
+     0.00003
+    ]
+   },
+   "M": {
+    "expr": "F*l/100*cosd(ang)"
+   },
+   "E": {
+    "expr": "V*1000/(d/100)"
+   },
+   "Q": {
+    "expr": "F/(V*1000/(d/100))"
+   }
+  },
+  "original": {
+   "l": 5,
+   "ang": 20,
+   "V": 5,
+   "d": 10,
+   "F": 0.00002
+  },
+  "stem": "Two small metal spheres are attached to the ends of an insulating rod of length ${{l|sfz(2)}}$ cm. They carry charges +Q and −Q respectively of equal magnitude. The insulating rod is suspended horizontally (by its centre) between two vertical parallel metal plates, A and B, which are connected to an E.H.T. (extra high tension) supply. The rod is parallel to the metal plates when the E.H.T. is off. After the E.H.T. is switched on, an electric field is set up between the plates and the rod is twisted by an angle of {{ang}}° (top view).",
+  "figure": {
+   "caption": "Figure 9.2 (top view)",
+   "width": 240,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -1.8,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      -1.6
+     ],
+     "to": [
+      -1.6,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      -1.6
+     ],
+     "to": [
+      1.6,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.9,
+      0
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      0
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.6
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-sind(ang)",
+      "-cosd(ang)"
+     ],
+     "to": [
+      "sind(ang)",
+      "cosd(ang)"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      "sind(ang)",
+      "cosd(ang)"
+     ],
+     "r": 0.1
+    },
+    {
+     "type": "circle",
+     "center": [
+      "-sind(ang)",
+      "-cosd(ang)"
+     ],
+     "r": 0.1
+    },
+    {
+     "type": "text",
+     "at": [
+      "sind(ang) + 0.35",
+      "cosd(ang)"
+     ],
+     "text": "+Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-sind(ang) - 0.35",
+      "-cosd(ang)"
+     ],
+     "text": "−Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      1.45
+     ],
+     "text": "{{ang}}°"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "On Figure 9.2, sketch the electric field lines due to the potential difference across the plates.",
+    "answer": "Parallel, evenly spaced lines perpendicular to the plates, pointing from A to B.",
+    "steps": [
+     "The field between parallel plates is uniform: straight, parallel, evenly spaced lines perpendicular to the plates.",
+     "+Q is pushed towards B and −Q towards A, so the field points from A to B."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The potential difference across A and B is ${{V|sfz(2)}}$ kV and the separation between the metal plates is {{d}} cm. The force due to the electric field acting on each sphere is ${{F|sci(2)}}$ N. Find the moment acting on the rod due to the electric forces on the charged spheres.",
+    "answer": "${{M|sci(3)}}$ N m",
+    "steps": [
+     "The two forces form a couple; perpendicular distance between their lines of action $= {{l/100}}\\cos {{ang}}°$ m.",
+     "Moment $= ({{F|sci(2)}})({{l/100}}\\cos {{ang}}°) = {{M|sci(3)}}$ N m"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the strength of the electric field E due to the potential difference across the metal plates.",
+    "answer": "${{E|sci(2)}}$ V m⁻¹",
+    "steps": [
+     "$E = \\dfrac{V}{d} = \\dfrac{ {{V*1000}} }{ {{d/100}} } = {{E|sci(2)}}$ V m$^{-1}$"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Find the magnitude of the charge Q on the spheres.",
+    "answer": "${{Q|sci(2)}}$ C",
+    "steps": [
+     "$Q = \\dfrac{F}{E} = \\dfrac{ {{F|sci(2)}} }{ {{E|sci(2)}} } = {{Q|sci(2)}}$ C"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m1": {
+    "expr": "[3, 2, 4, 3, 2][ti]"
+   },
+   "m2": {
+    "expr": "[4, 3, 5, 4, 3][ti]"
+   },
+   "l1": {
+    "expr": "[680, 600, 720, 640, 690][ti]"
+   },
+   "ans": {
+    "expr": "m1*l1/m2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A light beam consisting of wavelength $\\lambda_1$ and $\\lambda_2$ is incident normally on a diffraction grating. The {{m1 == 2 ? 'second' : (m1 == 3 ? 'third' : 'fourth')}}-order diffraction of wavelength $\\lambda_1$ coincides with the {{m2 == 3 ? 'third' : (m2 == 4 ? 'fourth' : 'fifth')}}-order diffraction of wavelength $\\lambda_2$ in the resulting pattern. If $\\lambda_1$ is {{l1}} nm, find $\\lambda_2$.",
+  "choices": [
+   "{{ans|sf(3)}} nm",
+   "{{l1}} nm",
+   "{{l1*m2/m1|sf(3)}} nm",
+   "It cannot be determined because the grating spacing is unknown."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$d\\sin\\theta = n\\lambda$; the same θ for both: ${{m1}}\\lambda_1 = {{m2}}\\lambda_2$ (d cancels).",
+   "$\\lambda_2 = \\dfrac{ {{m1}} \\times {{l1}} }{ {{m2}} } = {{ans|sf(3)}}$ nm"
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ly": {
+    "expr": "50000*3.26"
+   },
+   "Rr": {
+    "expr": "sqrt(40000)/3.1^2"
+   }
+  },
+  "stem": "A certain star X at a distance of about 50 kpc from the Earth exploded a very long time ago and became Supernova 1987A (SN 1987A). The light from this supernova first reached the Earth in 1987.\nBefore the explosion of star X, its luminosity was about 40000 times that of the Sun and its surface temperature was 3.1 times that of the Sun. On an H-R diagram (luminosity against surface temperature, temperature decreasing to the right) the Sun is at the centre; region A is high luminosity and high temperature, region B high luminosity and low temperature, region C low luminosity and high temperature, region D low luminosity and low temperature.\n(d) A circular ring of gas surrounds the supernova S. Each point on this ring is expanding outwards at a constant speed from the supernova. A distant observer lies in the plane of the ring; P is the point of the ring nearest the observer and R the farthest, while Q (and the opposite point) are at the sides, where the motion is perpendicular to the line of sight. A spectral line from the ring covers wavelengths between the limits $L_1$ (towards red) and $L_2$ (towards violet), and $L_0$, between them, is the wavelength of that line observed in the laboratory.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Estimate how long ago the above explosion took place. (Give your answer in years to 3 sig. fig.)",
+    "answer": "{{ly|sf(3)}} years",
+    "steps": [
+     "$50 \\text{ kpc} = 50000 \\times 3.26 = {{ly|sf(3)}}$ ly: the light took {{ly|sf(3)}} years, so the explosion happened about {{ly|sf(3)}} years ago."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "At maximum brightness, SN 1987A has an apparent magnitude of +2.9. Is the absolute magnitude of SN 1987A at maximum brightness smaller than, larger than or equal to +2.9? Explain your answer.",
+    "answer": "Smaller: it is much farther than 10 pc, so at 10 pc it would appear much brighter (smaller magnitude).",
+    "steps": [
+     "The absolute magnitude is the apparent magnitude the object would have at 10 pc.",
+     "SN 1987A (50 kpc) is much farther than 10 pc, so at 10 pc it would be much brighter: its absolute magnitude is much smaller than +2.9."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Use Stefan’s law to show that the radius of the star X is about 20 times the Sun’s radius.",
+    "answer": "R_X/R_S = {{Rr|sf(3)}} ≈ 20",
+    "steps": [
+     "$L = 4\\pi R^2\\sigma T^4$: $\\dfrac{L_X}{L_S} = \\left(\\dfrac{R_X}{R_S}\\right)^2\\left(\\dfrac{T_X}{T_S}\\right)^4$",
+     "$40000 = \\left(\\dfrac{R_X}{R_S}\\right)^2(3.1)^4$, so $\\dfrac{R_X}{R_S} = {{Rr|sf(3)}} \\approx 20$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "In which region, A, B, C or D, on the Hertzsprung-Russell diagram was star X located? Explain whether or not this star can be classified as a ‘red giant’.",
+    "answer": "Region A; not a red giant, because its temperature is much higher than the Sun’s (red giants are in region B).",
+    "steps": [
+     "Luminosity 40000 > 1 and temperature 3.1 times the Sun’s: high luminosity, high temperature, region A.",
+     "A red giant has a low surface temperature (region B), so star X is not a red giant (it is a blue supergiant)."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "State the respective wavelengths that originate from point Q and point R on the ring. Explain your answer.",
+    "answer": "Q: L₀; R: L₁. Gas at R recedes from the observer (redshift, longer wavelength); gas at Q moves perpendicular to the line of sight (no Doppler shift).",
+    "steps": [
+     "Gas at R (far side) moves away from the observer: redshift to the longest wavelength L₁ (gas at P approaches: blueshift to L₂).",
+     "Gas at Q has no velocity component along the line of sight: no Doppler shift, wavelength L₀."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

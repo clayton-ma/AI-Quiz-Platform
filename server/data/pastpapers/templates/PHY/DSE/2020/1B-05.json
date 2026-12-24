@@ -1,0 +1,186 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     10,
+     8,
+     12,
+     5
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     25,
+     35,
+     20
+    ]
+   },
+   "F": {
+    "expr": "m*9.81*tand(th)"
+   },
+   "R": {
+    "expr": "m*9.81/cosd(th)"
+   },
+   "a": {
+    "expr": "9.81*sind(th) + 1e-9"
+   }
+  },
+  "original": {
+   "m": 10,
+   "th": 30
+  },
+  "stem": "A block P of mass {{m}} kg is kept stationary on a smooth incline by a horizontal force F (pushing towards the incline). The incline makes an angle of {{th}}° with the horizontal. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "caption": "Figure 5.1",
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.4,
+    5.4,
+    -0.4,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "5*cosd(th)",
+      "5*sind(th)"
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.8,
+     "from": 0,
+     "to": "th"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      0.2
+     ],
+     "text": "{{th}}°"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "2.5*cosd(th)",
+       "2.5*sind(th)"
+      ],
+      [
+       "2.5*cosd(th) + 0.5*cosd(th)",
+       "2.5*sind(th) + 0.5*sind(th)"
+      ],
+      [
+       "3*cosd(th) - 0.5*sind(th)",
+       "3*sind(th) + 0.5*cosd(th)"
+      ],
+      [
+       "2.5*cosd(th) - 0.5*sind(th)",
+       "2.5*sind(th) + 0.5*cosd(th)"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.75*cosd(th) - 0.25*sind(th)",
+      "2.75*sind(th) + 0.25*cosd(th)"
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.5*cosd(th) - 1.6",
+      "2.75*sind(th) + 0.25*cosd(th)"
+     ],
+     "to": [
+      "2.5*cosd(th) - 0.3*sind(th) - 0.05",
+      "2.75*sind(th) + 0.25*cosd(th)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.5*cosd(th) - 1.8",
+      "2.75*sind(th) + 0.25*cosd(th)"
+     ],
+     "text": "F"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "On Figure 5.1, indicate and label all other forces acting on P.",
+    "answer": "Weight W (mg) vertically downwards; normal reaction R perpendicular to the incline (away from it).",
+    "steps": [
+     "Weight W = mg acting vertically downwards.",
+     "Normal reaction R perpendicular to the incline surface (no friction since the incline is smooth)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the magnitudes of the force F and the force exerted by the block on the incline respectively.",
+    "answer": "F = {{F|sf(3)}} N; {{R|sf(3)}} N",
+    "steps": [
+     "Vertical: $R\\cos {{th}}° = mg = {{m*9.81|sf(3)}}$ N; horizontal: $R\\sin {{th}}° = F$.",
+     "$F = mg\\tan {{th}}° = {{F|sf(3)}}$ N",
+     "$R = \\dfrac{mg}{\\cos {{th}}°} = {{R|sf(3)}}$ N; by Newton’s third law the block presses on the incline with {{R|sf(3)}} N."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Now F is removed and neglect air resistance. What is the magnitude of the acceleration of the block?",
+    "answer": "{{a|sf(3)}} m s⁻²",
+    "steps": [
+     "$a = g\\sin\\theta = 9.81\\sin {{th}}° = {{a|sf(3)}}$ m s$^{-2}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Explain whether the force exerted by the block on the incline would increase, decrease or remain unchanged when compared with that in (a)(ii).",
+    "answer": "Decrease: the component of F perpendicular to the incline no longer presses the block on it (R = mg cos θ = {{m*9.81*cosd(th)|sf(3)}} N).",
+    "steps": [
+     "Decrease.",
+     "With F removed, only the weight’s component presses the block onto the incline: $R = mg\\cos\\theta = {{m*9.81*cosd(th)|sf(3)}}$ N, less than before."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

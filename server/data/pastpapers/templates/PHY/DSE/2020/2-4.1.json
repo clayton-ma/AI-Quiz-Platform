@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When the accommodation of an eye changes from looking at a distant object to a near object, which of the following statements is/are correct?\n(1) The eye lens becomes less ‘convex’.\n(2) The optical power of the eye lens increases.\n(3) The ciliary muscles around the lens contract.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "For a near object the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes more convex (fatter).",
+   "Its focal length decreases, so its power increases. (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

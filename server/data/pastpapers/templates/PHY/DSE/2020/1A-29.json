@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "V1": {
+    "expr": "[6, 6, 9, 12, 6][ti]"
+   },
+   "I1": {
+    "expr": "[0.5, 1, 0.5, 0.5, 0.25][ti]"
+   },
+   "V2": {
+    "expr": "[3, 3, 3, 6, 4][ti]"
+   },
+   "I2": {
+    "expr": "[1, 0.5, 1, 1, 0.5][ti]"
+   },
+   "Vp": {
+    "expr": "[12, 12, 12, 24, 12][ti]"
+   },
+   "ans": {
+    "expr": "(V1*I1 + V2*I2)/Vp"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An ideal transformer has two secondary coils connected to two light bulbs marked ‘{{V1}} V, {{I1}} A’ and ‘{{V2}} V, {{I2}} A’ respectively. When a {{Vp}} V a.c. supply is connected to the primary coil, the bulbs work at their respective rated values. Estimate the current in the primary coil.",
+  "choices": [
+   "${{ans/2|sfz(2)}}$ A",
+   "${{ans|sfz(2)}}$ A",
+   "${{(I1 + I2)/2|sfz(2)}}$ A",
+   "${{2*ans|sfz(2)}}$ A"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Ideal transformer: input power = total output power $= ({{V1}})({{I1}}) + ({{V2}})({{I2}}) = {{V1*I1 + V2*I2}}$ W.",
+   "$I_p = \\dfrac{ {{V1*I1 + V2*I2}} }{ {{Vp}} } = {{ans|sf(2)}}$ A"
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

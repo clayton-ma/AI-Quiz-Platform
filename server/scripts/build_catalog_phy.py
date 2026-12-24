@@ -82,7 +82,7 @@ FOOTER = re.compile(
 STOP = re.compile(r"END OF (SECTION|PAPER)|List of data, formulae|^\s*Section B\s*$", re.I)
 MC_START = re.compile(r"^\s*\*?\s*(\d{1,2})\s*[.,](?!\d)\s*(\S|$)")
 P2_MC_START = re.compile(r"^\s*\*?\s*([1-4])\s*\.\s*([1-9])\b(?!\.\d)")
-P2_SQ_START = re.compile(r"^\s*Q\s*\.?\s*([1-4])\s*[:：]", re.I)
+P2_SQ_START = re.compile(r"^\s*Q\s*\.?\s*([1-4])\s*[:：.]", re.I)
 MARKS = re.compile(r"\((\d{1,2})\s*marks?\)", re.I)
 
 DPI = 150
@@ -211,6 +211,8 @@ def find_starts(pages, part):
     p2_expect = (1, 1)
     for pno, (w, h, lines) in enumerate(pages):
         for (x0, y0, x1, y1, text) in lines:
+            # retyped papers (2020, 2021) number questions "20-07." / "20-1.1"
+            text = re.sub(r"^(\s*\*?\s*)\d\d\s*-\s*(?=\d|Q)", r"\g<1>", text)
             if starts and STOP.search(text) and not re.search(r"Section B", text, re.I):
                 return starts
             if x0 > w * 0.22:

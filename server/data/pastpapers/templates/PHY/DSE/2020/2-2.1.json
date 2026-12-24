@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about Rutherford’s scattering experiment is/are correct?\n(1) Thin gold foil was used so that each α particle would most likely be scattered by one gold nucleus only.\n(2) If β particles were directed towards the gold foil instead of α particles, they could be deflected by both the gold nuclei and the electrons in the foil.\n(3) Gold foil was used because gold contains free electrons.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: a thin foil makes multiple scattering unlikely.",
+   "(2) Correct: β particles (electrons) are light, so they are deflected by both nuclei and electrons.",
+   "(3) Incorrect: gold was used because it can be beaten into very thin foil (and has a large nuclear charge)."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

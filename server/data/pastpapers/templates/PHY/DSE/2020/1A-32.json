@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The decay constant of a radioisotope of an element",
+  "choices": [
+   "is random.",
+   "depends on pressure and temperature.",
+   "is directly proportional to the number of nucleons in the isotope.",
+   "is an identifying characteristic of that isotope."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The decay of an individual nucleus is random, but the decay constant (probability of decay per unit time) is a fixed value for each isotope.",
+   "It is unaffected by physical conditions such as pressure and temperature, and is not proportional to the nucleon number.",
+   "So it identifies the isotope: D."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

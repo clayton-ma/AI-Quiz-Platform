@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An object O, a convex lens L and a screen S are arranged so that an enlarged sharp image of O is formed on S (O is closer to L than S is). Which of the following can give a diminished sharp image on the screen?\n(1) Keeping the positions of O and L unchanged, move S suitably closer to L.\n(2) Keeping the positions of L and S unchanged, move O suitably farther away from L.\n(3) Keeping the positions of O and S unchanged, move L suitably closer to S.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) With u fixed, the image distance v is fixed, so the image is no longer sharp. Incorrect.",
+   "(2) With v fixed, u is also fixed by the lens formula, so moving O only blurs the image. Incorrect.",
+   "(3) By the reversibility of light, interchanging u and v (moving L closer to S so that the new u equals the old v) gives another sharp image, now diminished. Correct."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

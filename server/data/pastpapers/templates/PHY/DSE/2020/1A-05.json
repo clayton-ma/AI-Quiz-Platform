@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "For a car travelling on a highway, which of the following statements about the safety design of the headrest is/are correct?\n(1) As the headrest is soft, it can reduce the force exerted on the passenger’s head during impact.\n(2) It can minimise injury of the passenger when the car is struck by another one from behind.\n(3) It can minimize injury of the passenger when the car brakes suddenly.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the soft headrest lengthens the stopping time of the head, reducing the force.",
+   "(2) Correct: when hit from behind, the seat pushes the body forward while the head tends to stay behind (inertia); the headrest pushes the head forward with the body, preventing whiplash.",
+   "(3) Incorrect: in sudden braking the head moves forward, away from the headrest (the seat belt protects then)."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A simplified diagram of the cross-section of a human arm shows a circular ring of bone surrounded by muscle; the medullary cavity at the centre of the bone is filled with bone marrow. The linear attenuation coefficient of bone marrow is roughly the same as that of muscle. X-rays pass through the arm from above. Which figure below best represents the X-ray radiographic image of the arm (white = little X-ray reaches the film)?",
+  "figure": {
+   "width": 380,
+   "equal": true,
+   "view": [
+    -0.8,
+    10.4,
+    -2.3,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.6,
+       0
+      ],
+      [
+       0.6,
+       1.6
+      ],
+      [
+       0,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.6,
+       0
+      ],
+      [
+       1.2,
+       0
+      ],
+      [
+       1.2,
+       1.6
+      ],
+      [
+       0.6,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.2,
+       0
+      ],
+      [
+       1.7999999999999998,
+       0
+      ],
+      [
+       1.7999999999999998,
+       1.6
+      ],
+      [
+       1.2,
+       1.6
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.7999999999999998,
+       0
+      ],
+      [
+       2.4,
+       0
+      ],
+      [
+       2.4,
+       1.6
+      ],
+      [
+       1.7999999999999998,
+       1.6
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.4,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1.6
+      ],
+      [
+       2.4,
+       1.6
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3,
+       0
+      ],
+      [
+       3.5999999999999996,
+       0
+      ],
+      [
+       3.5999999999999996,
+       1.6
+      ],
+      [
+       3,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.5999999999999996,
+       0
+      ],
+      [
+       4.2,
+       0
+      ],
+      [
+       4.2,
+       1.6
+      ],
+      [
+       3.5999999999999996,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      0.8
+     ],
+     "text": "A."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.6,
+       0
+      ],
+      [
+       6.199999999999999,
+       0
+      ],
+      [
+       6.199999999999999,
+       1.6
+      ],
+      [
+       5.6,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.199999999999999,
+       0
+      ],
+      [
+       6.8,
+       0
+      ],
+      [
+       6.8,
+       1.6
+      ],
+      [
+       6.199999999999999,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.8,
+       0
+      ],
+      [
+       7.3999999999999995,
+       0
+      ],
+      [
+       7.3999999999999995,
+       1.6
+      ],
+      [
+       6.8,
+       1.6
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.3999999999999995,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       8,
+       1.6
+      ],
+      [
+       7.3999999999999995,
+       1.6
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8,
+       0
+      ],
+      [
+       8.6,
+       0
+      ],
+      [
+       8.6,
+       1.6
+      ],
+      [
+       8,
+       1.6
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8.6,
+       0
+      ],
+      [
+       9.2,
+       0
+      ],
+      [
+       9.2,
+       1.6
+      ],
+      [
+       8.6,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       9.2,
+       0
+      ],
+      [
+       9.8,
+       0
+      ],
+      [
+       9.8,
+       1.6
+      ],
+      [
+       9.2,
+       1.6
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.199999999999999,
+      0.8
+     ],
+     "text": "B."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -2.1
+      ],
+      [
+       0.6,
+       -2.1
+      ],
+      [
+       0.6,
+       -0.5
+      ],
+      [
+       0,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.6,
+       -2.1
+      ],
+      [
+       1.2,
+       -2.1
+      ],
+      [
+       1.2,
+       -0.5
+      ],
+      [
+       0.6,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.2,
+       -2.1
+      ],
+      [
+       1.7999999999999998,
+       -2.1
+      ],
+      [
+       1.7999999999999998,
+       -0.5
+      ],
+      [
+       1.2,
+       -0.5
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.7999999999999998,
+       -2.1
+      ],
+      [
+       2.4,
+       -2.1
+      ],
+      [
+       2.4,
+       -0.5
+      ],
+      [
+       1.7999999999999998,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.4,
+       -2.1
+      ],
+      [
+       3,
+       -2.1
+      ],
+      [
+       3,
+       -0.5
+      ],
+      [
+       2.4,
+       -0.5
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3,
+       -2.1
+      ],
+      [
+       3.5999999999999996,
+       -2.1
+      ],
+      [
+       3.5999999999999996,
+       -0.5
+      ],
+      [
+       3,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.5999999999999996,
+       -2.1
+      ],
+      [
+       4.2,
+       -2.1
+      ],
+      [
+       4.2,
+       -0.5
+      ],
+      [
+       3.5999999999999996,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      -1.3
+     ],
+     "text": "C."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.6,
+       -2.1
+      ],
+      [
+       6.199999999999999,
+       -2.1
+      ],
+      [
+       6.199999999999999,
+       -0.5
+      ],
+      [
+       5.6,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.199999999999999,
+       -2.1
+      ],
+      [
+       6.8,
+       -2.1
+      ],
+      [
+       6.8,
+       -0.5
+      ],
+      [
+       6.199999999999999,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.8,
+       -2.1
+      ],
+      [
+       7.3999999999999995,
+       -2.1
+      ],
+      [
+       7.3999999999999995,
+       -0.5
+      ],
+      [
+       6.8,
+       -0.5
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.3999999999999995,
+       -2.1
+      ],
+      [
+       8,
+       -2.1
+      ],
+      [
+       8,
+       -0.5
+      ],
+      [
+       7.3999999999999995,
+       -0.5
+      ]
+     ],
+     "fill": "#fff"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8,
+       -2.1
+      ],
+      [
+       8.6,
+       -2.1
+      ],
+      [
+       8.6,
+       -0.5
+      ],
+      [
+       8,
+       -0.5
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8.6,
+       -2.1
+      ],
+      [
+       9.2,
+       -2.1
+      ],
+      [
+       9.2,
+       -0.5
+      ],
+      [
+       8.6,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       9.2,
+       -2.1
+      ],
+      [
+       9.8,
+       -2.1
+      ],
+      [
+       9.8,
+       -0.5
+      ],
+      [
+       9.2,
+       -0.5
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.199999999999999,
+      -1.3
+     ],
+     "text": "D."
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "X-rays through the edges of the bone pass through a long path in bone: most attenuated, whitest strips.",
+   "X-rays through the centre pass through marrow plus two thin bone walls: more attenuation than muscle alone but less than the bone edges, so a lighter grey than the muscle.",
+   "So the pattern is: grey muscle, white bone, light grey centre, white bone, grey muscle: A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

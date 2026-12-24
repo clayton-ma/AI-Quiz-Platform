@@ -1,0 +1,292 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows part of the displacement-distance graph of a travelling wave of period T at time t = 0. P is a particle on the wave, at its equilibrium position (zero displacement) at t = 0. Which graph below correctly shows the variation of the particle’s kinetic energy E within a period starting from t = 0? (In each graph t runs from 0 to T, marked at the right end.)",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -1,
+    11,
+    -4.2,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2.4
+     ],
+     "text": "A."
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2.5
+     ],
+     "text": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      -0.2
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "0 + 2*(0.5 - 0.5*cos(2*pi*(x - 0)/2))/1.2",
+     "domain": [
+      0.02,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      10.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      2.4
+     ],
+     "text": "B."
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      2.5
+     ],
+     "text": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.8,
+      -0.2
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "0 + 2*((x - 6) < 1 ? (x - 6) : ((x - 6) < 2 ? 2 - (x - 6) : ((x - 6) < 3 ? (x - 6) - 2 : 4 - (x - 6))))/1.2",
+     "domain": [
+      6.02,
+      10
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4
+     ],
+     "to": [
+      4.6,
+      -3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -1
+     ],
+     "text": "C."
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -0.8999999999999999
+     ],
+     "text": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      -3.6
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -3.65
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 2*(0.5 + 0.5*cos(2*pi*(x - 0)/2))/1.2",
+     "domain": [
+      0.02,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.4
+     ],
+     "to": [
+      6,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.4
+     ],
+     "to": [
+      10.6,
+      -3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      -1
+     ],
+     "text": "D."
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      -0.8999999999999999
+     ],
+     "text": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.8,
+      -3.6
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      -3.65
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 2*(0.5 + 0.5*cos(2*pi*(x - 6)/4))/1.2",
+     "domain": [
+      6.02,
+      10
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At t = 0, P is at its equilibrium position, where its speed and kinetic energy are maximum.",
+   "E falls to zero when P reaches maximum displacement (t = T/4) and is maximum again at T/2: E varies with period T/2, smoothly (as cos²).",
+   "So the graph starts at a maximum and has two cycles in T: graph C."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

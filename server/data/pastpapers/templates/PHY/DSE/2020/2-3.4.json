@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What are the reasons for a microwave oven having an ‘end-use-energy efficiency’ of less than 100%?\n(1) Some energy is lost during the transmission of electrical energy from the power plant to the oven.\n(2) The microwave oven cannot convert all the electrical energy to the energy of microwave.\n(3) Some microwaves are absorbed by the oven’s body and does not reach the food.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "End-use energy efficiency compares the useful energy output with the electrical energy supplied to the appliance itself.",
+   "(1) Transmission losses happen before the energy reaches the oven: not included.",
+   "(2) and (3) are losses inside the oven. So (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

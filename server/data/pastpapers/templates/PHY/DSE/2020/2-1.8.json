@@ -1,0 +1,356 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Star P has a higher surface temperature than star Q. However, star Q has a larger radius. Which graph shows the distribution of spectral intensity I (in W m$^{-2}$ per nm) with the wavelength λ (in nm) of the electromagnetic radiation emitted from the surfaces of P and Q? Blackbody radiation is assumed for both stars.",
+  "figure": {
+   "width": 380,
+   "equal": true,
+   "view": [
+    -0.8,
+    11,
+    -3.8,
+    2.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2.3
+     ],
+     "text": "A."
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      2.5
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      -0.2
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "function",
+     "y": "0 + 2.1*((x - 0)/1)^(-5)/(exp(4.965*1/(x - 0)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      0.05,
+      4.2
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + 0.9*((x - 0)/1.6)^(-5)/(exp(4.965*1.6/(x - 0)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      0.05,
+      4.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      2.2
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      10.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      2.3
+     ],
+     "text": "B."
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      2.5
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.6,
+      -0.2
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "function",
+     "y": "0 + 0.9*((x - 6)/1)^(-5)/(exp(4.965*1/(x - 6)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      6.05,
+      10.2
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + 2.1*((x - 6)/1.6)^(-5)/(exp(4.965*1.6/(x - 6)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      6.05,
+      10.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.1,
+      1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.7,
+      2.2
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4
+     ],
+     "to": [
+      4.4,
+      -3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -1.1
+     ],
+     "text": "C."
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      -0.8999999999999999
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      -3.6
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 1.8*((x - 0)/1)^(-5)/(exp(4.965*1/(x - 0)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      0.05,
+      4.2
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 1.8*((x - 0)/2.6)^(-5)/(exp(4.965*2.6/(x - 0)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      0.05,
+      4.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      -1.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -1.5
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.4
+     ],
+     "to": [
+      6,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.4
+     ],
+     "to": [
+      10.4,
+      -3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      -1.1
+     ],
+     "text": "D."
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -0.8999999999999999
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.6,
+      -3.6
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 1.8*((x - 6)/2.6)^(-5)/(exp(4.965*2.6/(x - 6)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      6.05,
+      10.2
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-3.4 + 1.8*((x - 6)/1)^(-5)/(exp(4.965*1/(x - 6)) - 1)*(exp(4.965) - 1)",
+     "domain": [
+      6.05,
+      10.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.8,
+      -1.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -1.5
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The spectral intensity per unit area of the surface depends only on the surface temperature (not on the radius).",
+   "The hotter star P emits more strongly at every wavelength and its peak is at a shorter wavelength (Wien’s law).",
+   "So P’s curve is higher everywhere with its peak to the left: graph A."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

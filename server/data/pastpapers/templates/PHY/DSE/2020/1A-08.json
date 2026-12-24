@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     4,
+     6,
+     3,
+     5,
+     8
+    ]
+   }
+  },
+  "original": {
+   "v": 4
+  },
+  "stem": "On a smooth horizontal surface, two identical blocks P and Q are connected by a light inextensible string. The blocks are at rest and the string is loose initially. Q is given a speed of {{v}} m s$^{-1}$ and moves to the right. Find the speeds of the blocks when the string just becomes taut and P starts to move.",
+  "table": {
+   "header": [
+    "",
+    "block P",
+    "block Q"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{v/4}} m s⁻¹",
+     "{{v/4}} m s⁻¹"
+    ],
+    [
+     "B.",
+     "{{v/2}} m s⁻¹",
+     "{{v/4}} m s⁻¹"
+    ],
+    [
+     "C.",
+     "{{v/2}} m s⁻¹",
+     "{{v/2}} m s⁻¹"
+    ],
+    [
+     "D.",
+     "{{v}} m s⁻¹",
+     "{{v/2}} m s⁻¹"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "When the string becomes taut, the inextensible string makes the blocks move with the same speed.",
+   "Momentum is conserved: $m({{v}}) = 2mv'$, so $v' = {{v/2}}$ m s$^{-1}$ for both."
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

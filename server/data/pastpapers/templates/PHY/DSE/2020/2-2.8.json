@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about materials in bulk form and in nano size are correct?\n(1) Most materials exhibit different colour in the states mentioned above.\n(2) Most materials in nano size have lower melting point.\n(3) Materials in nano size are usually more efficient in serving as catalyst.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: e.g. gold nanoparticles look red or purple.",
+   "(2) Correct: a larger fraction of surface atoms lowers the melting point.",
+   "(3) Correct: the large surface area to volume ratio makes nanoparticles better catalysts."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

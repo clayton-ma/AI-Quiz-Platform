@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     1,
+     1.5,
+     0.8,
+     1.2
+    ]
+   },
+   "Pw": {
+    "choice": [
+     2000,
+     2200,
+     1800,
+     2400
+    ]
+   },
+   "T0": {
+    "choice": [
+     20,
+     25,
+     15,
+     30
+    ]
+   },
+   "t": {
+    "expr": "m*4200*(100 - T0)/Pw"
+   },
+   "R": {
+    "expr": "220^2/Pw"
+   }
+  },
+  "original": {
+   "m": 1,
+   "Pw": 2000,
+   "T0": 20
+  },
+  "stem": "An electric kettle which contains {{m}} kg of water at room temperature takes {{t|sf(3)}} s to heat up the water to boiling point. The kettle’s rated value is ‘220 V, {{Pw}} W’. Assume that all the electrical energy consumed by the kettle is transferred to the water. Which of the following statements is/are correct? Given: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$\n(1) The initial temperature of the water is {{T0}} °C.\n(2) The resistance of the kettle’s heating element is about {{R|sf(2)}} Ω.\n(3) If the electric kettle is operated with 110 V, the time taken to heat up the water to boiling point will be doubled.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) $Pt = mc\\Delta T$: ${{Pw}} \\times {{t|sf(3)}} = {{m}}(4200)\\Delta T$, $\\Delta T = {{100 - T0}}$ °C, so the initial temperature is {{T0}} °C. Correct.",
+   "(2) $R = \\dfrac{V^2}{P} = \\dfrac{220^2}{ {{Pw}} } = {{R|sf(3)}}$ Ω. Correct.",
+   "(3) At 110 V, $P = V^2/R$ is one quarter, so the time is four times, not doubled. Incorrect."
+  ]
+ },
+ "topics": [
+  "HG2",
+  "EM2"
+ ]
+}

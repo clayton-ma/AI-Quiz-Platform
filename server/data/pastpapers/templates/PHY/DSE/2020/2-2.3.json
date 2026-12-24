@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The emission lines of the hydrogen spectrum associated with electron transitions from excited energy levels to the ground state (n = 1) are shown on a wavelength scale; line X is the isolated line at the long-wavelength end, and the lines crowd together towards the short-wavelength end. It is known that the energy level of the ground state is $E_1$ = −13.6 eV. Which statement is correct?",
+  "choices": [
+   "Spectral line X has the highest frequency.",
+   "The shortest wavelength of the lines in this spectral series is about 90 nm.",
+   "These spectral lines are in the infra-red region.",
+   "Some of these lines also appear in other spectral series of the hydrogen spectrum."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "X (n = 2 → 1) has the smallest energy difference, so the lowest frequency: A wrong.",
+   "The series limit (n = ∞ → 1) has photon energy 13.6 eV: $\\lambda = \\dfrac{hc}{E} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^8)}{13.6 \\times 1.6 \\times 10^{-19}} = 91$ nm. B correct.",
+   "These are ultraviolet (Lyman series), and each line belongs to one series only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

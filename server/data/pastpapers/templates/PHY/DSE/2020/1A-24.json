@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Part of a domestic lighting circuit: from point a on the live wire, a branch goes through switch S to point b, then through bulb L to point c, and from c back to point d on the neutral wire. The bulb L does not light up when switch S is closed. The circuit is then checked with switch S closed. Using a voltage tester to touch points b and c in turns, the tester indicates that both points are at high voltage. When touching points a and d in turns, the tester indicates only point a is at high voltage. Which of the following can be a reason for the fault?",
+  "choices": [
+   "The switch S has been damaged.",
+   "The filament of bulb L has been burnt out and becomes an open circuit.",
+   "There is a short circuit between a and d.",
+   "There is an open circuit between c and d."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "b is at high voltage, so the switch works (A wrong). c is also at high voltage, so current can reach c through the filament (B wrong).",
+   "A short circuit between a and d would blow the fuse and a would not be live (C wrong).",
+   "c is live but d is not: the wire between c and the neutral is broken, so no current flows. D."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

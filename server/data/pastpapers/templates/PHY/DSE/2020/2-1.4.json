@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "lr": {
+    "expr": "[2, 8, 2, 32, 3, 4][ti]"
+   },
+   "br": {
+    "expr": "[8, 2, 32, 2, 12, 1][ti]"
+   },
+   "k": {
+    "expr": "[1, 0, 3, 2, 1, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The luminosity of star P is {{lr}} times that of star Q. The brightness of P is {{br}} times that of Q. What can be deduced about the respective distance of stars P and Q from the Earth?",
+  "choices": [
+   "P’s distance from the Earth is 2 times that of Q.",
+   "Q’s distance from the Earth is 2 times that of P.",
+   "P’s distance from the Earth is 4 times that of Q.",
+   "Q’s distance from the Earth is 4 times that of P."
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Brightness $b = \\dfrac{L}{4\\pi d^2}$, so $d \\propto \\sqrt{\\dfrac{L}{b}}$.",
+   "$\\dfrac{d_P}{d_Q} = \\sqrt{\\dfrac{ {{lr}} }{ {{br}} }} = {{sqrt(lr/br)}}$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A heater is installed at the centre of a fully filled cubic water tank. Temperature sensors P, Q, R and S are fixed at the respective centres of the top, left, right and bottom surfaces of the tank. After the heater is switched on for a short duration, which pair of sensors below would indicate the largest temperature difference?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.4,
+    3.4,
+    -0.4,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2.4,
+       0
+      ],
+      [
+       2.4,
+       2.4
+      ],
+      [
+       0,
+       2.4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      0.8,
+      3.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      2.4
+     ],
+     "to": [
+      3.2,
+      3.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      3.1
+     ],
+     "to": [
+      3.2,
+      3.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      3.2,
+      0.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0.7
+     ],
+     "to": [
+      3.2,
+      3.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0.7
+     ],
+     "to": [
+      0.8,
+      3.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.8,
+      0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0.7
+     ],
+     "to": [
+      3.2,
+      0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.6,
+      1.55
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      1.15
+     ],
+     "text": "heater"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.6,
+      2.75
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      2.8
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      0.4,
+      1.55
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      1.55
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      1.55
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.05,
+      1.55
+     ],
+     "text": "R"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.6,
+      0.35
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      0.35
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Q and R",
+   "R and S",
+   "Q and S",
+   "P and R"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The water heated at the centre becomes less dense and rises by convection, so hot water collects at the top first: P warms up most.",
+   "Q and R (at the sides) and S (at the bottom) hardly change in a short time.",
+   "The largest difference among the choices is between P and a side sensor: P and R."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

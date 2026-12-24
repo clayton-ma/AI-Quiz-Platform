@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I": {
+    "choice": [
+     250,
+     200,
+     300,
+     500,
+     400
+    ]
+   },
+   "cap": {
+    "choice": [
+     1100,
+     1500,
+     2000,
+     1800
+    ]
+   },
+   "V": {
+    "choice": [
+     3.7,
+     3.8,
+     3.6
+    ]
+   }
+  },
+  "original": {
+   "I": 250,
+   "cap": 1100,
+   "V": 3.7
+  },
+  "stem": "A lithium ion battery (labelled {{V}} V) has a capacity of {{cap}} mA h. How much energy is delivered when the battery operates normally at a current of {{I}} mA for one hour? Assume that the battery’s operating voltage remains at {{V}} V during that period.",
+  "choices": [
+   "$\\left({{V}} \\times \\dfrac{ {{I}} }{1000} \\times 3600\\right)$ J",
+   "$\\left({{V}} \\times \\dfrac{ {{cap}} }{1000} \\times 3600\\right)$ J",
+   "$\\left({{V}} \\times \\dfrac{ {{I}} }{1000} \\times 1\\right)$ J",
+   "$\\left({{V}} \\times \\dfrac{ {{cap}} }{1000} \\times 1\\right)$ J"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$E = VIt$ with I = {{I}} mA $= \\dfrac{ {{I}} }{1000}$ A and t = 1 h = 3600 s.",
+   "$E = {{V}} \\times \\dfrac{ {{I}} }{1000} \\times 3600 = {{V*I*3.6|sf(4)}}$ J. (The capacity is not needed: the battery runs for only 1 h.)"
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

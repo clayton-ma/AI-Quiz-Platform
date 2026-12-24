@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A student designs a periscope with two plane mirrors, each at 45° to the vertical, in a vertical tube: light from an object (the figure ‘4’ printed on a card facing the periscope) travels horizontally to the top mirror, is reflected vertically downwards to the bottom mirror and then horizontally back towards the observer, on the same side as the object (the mirrors are at 90° to each other). Which image will the observer see?",
+  "choices": [
+   "‘4’ exactly as printed",
+   "‘4’ upside down only (top and bottom interchanged)",
+   "‘4’ laterally inverted only (left and right interchanged)",
+   "‘4’ rotated through 180° (upside down and laterally inverted)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Two reflections by mirrors at 90° to each other in the vertical plane of the figure are equivalent to a rotation of 180° in that plane: top and bottom are interchanged.",
+   "The light returns towards the observer on the same side as the object, so the observer views the face of the card as if from behind it relative to a direct view: left and right are also interchanged.",
+   "So the image is the ‘4’ rotated through 180°: D."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

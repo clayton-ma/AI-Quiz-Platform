@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Nuclide P can decay into nuclide T through either process P – Q – R – T or process P – Q – S – T: P decays to Q by β decay; Q decays to R by α decay and R decays to T by β decay; alternatively Q decays to S by β decay and S decays to T by α decay. Which deductions below are correct?\n(1) P and T are isotopes of the same element.\n(2) Q and S have the same number of protons.\n(3) S has one more neutron than R.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "β decay: Z + 1, N − 1. α decay: Z − 2, N − 2.",
+   "(1) P → T: two β and one α, so Z changes by +1 + 1 − 2 = 0: isotopes. Correct.",
+   "(2) S is formed from Q by β decay, so S has one more proton. Incorrect.",
+   "(3) R = Q − α has N_Q − 2 neutrons; S = Q after β has N_Q − 1 neutrons: S has one more. Correct."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

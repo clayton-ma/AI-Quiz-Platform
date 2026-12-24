@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Read the following passage about a magnetically levitated (maglev) train and answer the questions that follow.\nA maglev train car is essentially a box with magnets on the four corners. The electromagnets employed have superconducting coils (i.e. coils with extremely low resistance). They therefore can generate magnetic fields 10 times stronger than ordinary electromagnets, enough to levitate and propel a train.\nTwo sets of magnetic fields are set up for different functions. One is to make the train float a few centimetres above magnetic poles P and Q on the guideway (below the N poles of the train’s magnets), while the other is a propulsion system run by an alternating current for moving the train car along the guideway by magnetic attraction and repulsion. This floating design enables a smooth movement of the train. Even when the train travels up to 600 km per hour, passengers inside experience less vibration than travelling on traditional trains.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Explain why electromagnets employing superconducting coils can produce much stronger magnetic fields.",
+    "answer": "With (nearly) zero resistance, a much larger current can flow in the coils (without overheating), producing a stronger field.",
+    "steps": [
+     "Superconducting coils have extremely low (nearly zero) resistance.",
+     "So a much larger current can flow (with little heating), and the field strength increases with the current."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "State the polarities of the magnetic poles P and Q and explain how this arrangement enables the train to float.",
+    "answer": "P and Q are N poles; like poles repel, so the upward repulsive force balances the weight of the train.",
+    "steps": [
+     "P and Q are north poles (the same as the poles of the train’s magnets above them).",
+     "Like poles repel: the upward repulsive force supports the weight of the train."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Referring to the resistive forces experienced by the train, explain why a maglev train ride is (i) smoother and (ii) faster.",
+    "answer": "(i) No contact with the rail, so no friction and less vibration. (ii) The propulsion only works against air resistance, so it can go much faster.",
+    "steps": [
+     "(i) The train does not touch the rail, so there is no friction / interaction with the rail: less vibration, smoother.",
+     "(ii) With no friction from the rail, the propulsion only needs to overcome air resistance, so the train can travel much faster."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3",
+  "FM3"
+ ]
+}
