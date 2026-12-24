@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=f(x)$, where $f(x)$ is a quadratic function. The solution of $f(x)<3$ is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.8,
+    10.5,
+    -2.2,
+    7.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "0.3*(x-3)*(x-7)",
+     "domain": [
+      0,
+      9.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      8.7417,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2583,
+      0
+     ],
+     "to": [
+      1.2583,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.7417,
+      0
+     ],
+     "to": [
+      8.7417,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      3
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2583,
+      -0.6
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.6
+     ],
+     "text": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -0.6
+     ],
+     "text": "c"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.7417,
+      -0.6
+     ],
+     "text": "d"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      6.4
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   "$a<x<d$.",
+   "$b<x<c$.",
+   "$x<a$ or $x>d$.",
+   "$x<b$ or $x>c$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The line $y=3$ meets the curve at $x=a$ and $x=d$.",
+   "The curve is below $y=3$ between these points, so $f(x)<3$ for $a<x<d$."
+  ]
+ }
+}

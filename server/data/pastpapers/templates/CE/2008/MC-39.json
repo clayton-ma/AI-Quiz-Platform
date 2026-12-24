@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     8
+    ]
+   }
+  },
+  "original": {
+   "p": 7,
+   "q": 5
+  },
+  "constraints": [
+   "q < p",
+   "p - q != 1"
+  ],
+  "stem": "If $a>0$, then $\\sqrt{ {{p^2}}a}-\\sqrt{ {{q^2}}a}=$",
+  "choices": [
+   "${{p - q}}\\sqrt a$.",
+   "${{p + q}}\\sqrt a$.",
+   "$\\sqrt{ {{p^2 - q^2}}a}$.",
+   "$\\sqrt{ {{p^2 + q^2}}a}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt{ {{p^2}}a}={{p}}\\sqrt a$ and $\\sqrt{ {{q^2}}a}={{q}}\\sqrt a$",
+   "${{p}}\\sqrt a-{{q}}\\sqrt a={{p - q}}\\sqrt a$"
+  ]
+ }
+}

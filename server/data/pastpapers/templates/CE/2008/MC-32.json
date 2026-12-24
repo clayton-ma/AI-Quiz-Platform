@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $L_1$, $L_2$, $L_3$ and $L_4$ are straight lines. If $m_1$, $m_2$, $m_3$ and $m_4$ are the slopes of $L_1$, $L_2$, $L_3$ and $L_4$ respectively, which of the following must be true?",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    -0.5,
+    7.5,
+    -0.7,
+    6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.8
+     ],
+     "to": [
+      5.2,
+      -0.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4.2
+     ],
+     "to": [
+      2.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      -0.6
+     ],
+     "to": [
+      3.9,
+      5.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      6.2,
+      3.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      2.9
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      4.4
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      5.9
+     ],
+     "text": "L₃"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      3.9
+     ],
+     "text": "L₄"
+    }
+   ]
+  },
+  "choices": [
+   "$m_1<m_2<m_3<m_4$",
+   "$m_1<m_2<m_4<m_3$",
+   "$m_2<m_1<m_3<m_4$",
+   "$m_2<m_1<m_4<m_3$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$L_1$ and $L_2$ slope downwards (negative slopes) and $L_2$ is steeper, so $m_2<m_1<0$.",
+   "$L_3$ and $L_4$ slope upwards (positive slopes) and $L_3$ is steeper, so $0<m_4<m_3$.",
+   "$m_2<m_1<m_4<m_3$"
+  ]
+ }
+}

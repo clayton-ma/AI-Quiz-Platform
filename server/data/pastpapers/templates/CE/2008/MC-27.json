@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     10,
+     20,
+     30
+    ]
+   },
+   "q": {
+    "int": [
+     60,
+     100
+    ],
+    "step": 10
+   },
+   "x": {
+    "expr": "(180 - p - q)/2"
+   },
+   "AD": {
+    "expr": "sind(p + x)/sind(q)"
+   }
+  },
+  "original": {
+   "p": 20,
+   "q": 80
+  },
+  "constraints": [
+   "x > 15"
+  ],
+  "stem": "In the figure, $AB\\parallel CD$ and $AC=BD$. If $\\angle CAD={{p}}^\\circ$ and $\\angle ADB={{q}}^\\circ$, then $\\angle ADC=$",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "D": [
+     "AD*cosd(x)",
+     "AD*sind(x)"
+    ],
+    "C": [
+     "1 - AD*cosd(x)",
+     "AD*sind(x)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "D",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "C",
+     "label": "{{p}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "A",
+     "label": "{{q}}°"
+    }
+   ]
+  },
+  "choices": [
+   "${{x - 10}}^\\circ$.",
+   "${{x}}^\\circ$.",
+   "${{x + 10}}^\\circ$.",
+   "${{x + 20}}^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle ADC=x$. Then $\\angle DAB=x$ (alt. ∠s, $AB\\parallel CD$).",
+   "$ABDC$ is an isosceles trapezium ($AC=BD$), so $\\angle DBA=\\angle CAB={{p}}^\\circ+x$.",
+   "In $\\triangle ABD$: $x+({{p}}^\\circ+x)+{{q}}^\\circ=180^\\circ\\Rightarrow x={{x}}^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$, $b$ and $c$ be positive integers. Which of the following must be arithmetic sequences?\nI. $a+10,\\ 2a+7,\\ 3a+4,\\ 4a+1$\nII. $8^b-1,\\ 8^{2b}-2,\\ 8^{3b}-3,\\ 8^{4b}-4$\nIII. $\\log c^3,\\ \\log c^8,\\ \\log c^{13},\\ \\log c^{18}$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: each term exceeds the previous one by $a-3$ ✓",
+   "II: the differences $8^{2b}-8^b-1$ and $8^{3b}-8^{2b}-1$ are not equal ✗",
+   "III: the terms are $3\\log c,8\\log c,13\\log c,18\\log c$, common difference $5\\log c$ ✓"
+  ]
+ }
+}

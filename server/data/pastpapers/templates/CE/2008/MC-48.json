@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB\\parallel CD$, $AB=150\\text{ cm}$ and $CD=80\\text{ cm}$. Find $BD$ correct to the nearest $\\text{cm}$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     15,
+     0
+    ],
+    "C": [
+     2.8532,
+     4.9419
+    ],
+    "D": [
+     10.8532,
+     4.9419
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "D",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "D",
+     "label": "120°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "B",
+     "label": "130°"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.5,
+      -0.8
+     ],
+     "text": "150 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.8532,
+      5.7419
+     ],
+     "text": "80 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$60\\text{ cm}$",
+   "$62\\text{ cm}$",
+   "$64\\text{ cm}$",
+   "$65\\text{ cm}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Draw $DE\\parallel CA$ meeting $AB$ at $E$. Then $AEDC$ is a parallelogram: $AE=80\\text{ cm}$, so $EB=70\\text{ cm}$.",
+   "In $\\triangle DEB$: $\\angle DEB=\\angle CAB=180^\\circ-120^\\circ=60^\\circ$ and $\\angle DBE=180^\\circ-130^\\circ=50^\\circ$, so $\\angle EDB=70^\\circ$.",
+   "Sine formula: $BD=\\dfrac{70\\sin60^\\circ}{\\sin70^\\circ}\\approx64.5$, so $BD\\approx65\\text{ cm}$."
+  ]
+ }
+}

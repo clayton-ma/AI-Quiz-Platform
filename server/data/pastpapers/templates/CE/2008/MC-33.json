@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$4\\bigstar$ is a 2-digit number, where $\\bigstar$ is an integer from $0$ to $9$ inclusive. Find the probability that the 2-digit number is a prime number.",
+  "choices": [
+   "$0.2$",
+   "$0.3$",
+   "$0.4$",
+   "$0.5$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The possible numbers are $40,41,\\dots,49$ ($10$ outcomes).",
+   "The primes among them are $41,43,47$, so the probability is $\\dfrac{3}{10}=0.3$."
+  ]
+ }
+}

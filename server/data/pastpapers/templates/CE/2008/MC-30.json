@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the polar coordinates of the point $P$ are $(2,300^\\circ)$, then the rectangular coordinates of $P$ are",
+  "choices": [
+   "$(-\\sqrt3,1)$.",
+   "$(-1,\\sqrt3)$.",
+   "$(1,-\\sqrt3)$.",
+   "$(\\sqrt3,-1)$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x=2\\cos300^\\circ=2\\left(\\dfrac12\\right)=1$",
+   "$y=2\\sin300^\\circ=2\\left(-\\dfrac{\\sqrt3}{2}\\right)=-\\sqrt3$",
+   "$P=(1,-\\sqrt3)$"
+  ]
+ }
+}

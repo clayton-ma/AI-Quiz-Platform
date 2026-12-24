@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "rr": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "c": {
+    "expr": "h^2 + k^2 - rr^2"
+   }
+  },
+  "original": {
+   "h": 2,
+   "k": 4,
+   "rr": 3
+  },
+  "constraints": [
+   "c > 0",
+   "h != k"
+  ],
+  "stem": "The equation of a circle is $x^2+y^2-{{2*h}}x-{{2*k}}y+{{c}}=0$. Which of the following are true?\nI. The coordinates of the centre of the circle are $({{h}},{{k}})$.\nII. The radius of the circle is ${{rr}}$.\nIII. The origin lies outside the circle.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Centre $=\\left(\\dfrac{ {{2*h}} }{2},\\dfrac{ {{2*k}} }{2}\\right)=({{h}},{{k}})$ ✓",
+   "Radius $=\\sqrt{ {{h}}^2+{{k}}^2-{{c}} }=\\sqrt{ {{rr^2}} }={{rr}}$ ✓",
+   "At the origin the left side is ${{c}}>0$, so the origin lies outside the circle ✓"
+  ]
+ }
+}

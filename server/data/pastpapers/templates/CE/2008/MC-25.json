@@ -1,0 +1,308 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a plane figure and a point $O$. If the plane figure is rotated anticlockwise about the point $O$ through $135^\\circ$, which of the following is its image?",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "view": [
+    -2.4,
+    2.4,
+    -2.4,
+    2.4
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1.6
+      ],
+      [
+       0.4,
+       1.6
+      ],
+      [
+       -0.25,
+       2.3
+      ],
+      [
+       -0.9,
+       1.6
+      ],
+      [
+       -0.5,
+       1.6
+      ],
+      [
+       -0.5,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": "O",
+     "label": "O"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.4,
+      2.4
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         -1.1314,
+         -1.1314
+        ],
+        [
+         -1.4142,
+         -0.8485
+        ],
+        [
+         -1.4496,
+         -1.8031
+        ],
+        [
+         -0.495,
+         -1.7678
+        ],
+        [
+         -0.7778,
+         -1.4849
+        ],
+        [
+         0.3536,
+         -0.3536
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.4,
+      2.4
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         1.1314,
+         1.1314
+        ],
+        [
+         1.4142,
+         0.8485
+        ],
+        [
+         1.4496,
+         1.8031
+        ],
+        [
+         0.495,
+         1.7678
+        ],
+        [
+         0.7778,
+         1.4849
+        ],
+        [
+         -0.3536,
+         0.3536
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.4,
+      2.4
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         -1.1314,
+         1.1314
+        ],
+        [
+         -0.8485,
+         1.4142
+        ],
+        [
+         -1.8031,
+         1.4496
+        ],
+        [
+         -1.7678,
+         0.495
+        ],
+        [
+         -1.4849,
+         0.7778
+        ],
+        [
+         -0.3536,
+         -0.3536
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.4,
+      2.4
+     ],
+     "points": {
+      "O": [
+       0,
+       0
+      ]
+     },
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         1.1314,
+         -1.1314
+        ],
+        [
+         0.8485,
+         -1.4142
+        ],
+        [
+         1.8031,
+         -1.4496
+        ],
+        [
+         1.7678,
+         -0.495
+        ],
+        [
+         1.4849,
+         -0.7778
+        ],
+        [
+         0.3536,
+         0.3536
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": "O",
+       "label": "O"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The arrow points straight up ($90^\\circ$). After an anticlockwise rotation of $135^\\circ$ it points in the direction $90^\\circ+135^\\circ=225^\\circ$, i.e. down and to the left.",
+   "$O$ is fixed, and it was at the tail end of the arrow, so it is now at the upper right end."
+  ]
+ }
+}

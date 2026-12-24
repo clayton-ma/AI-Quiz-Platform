@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=a^x$, the graph of $y=b^x$ and the graph of $y=c^x$ on the same rectangular coordinate system, where $a$, $b$ and $c$ are positive constants. Which of the following must be true?\nI. $a>b$\nII. $b>c$\nIII. $a>1$\nIV. $c>1$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -2.4,
+    2.6,
+    -0.5,
+    6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "1.8^x",
+     "domain": [
+      -2.2,
+      2.4
+     ]
+    },
+    {
+     "type": "function",
+     "y": "2.8^x",
+     "domain": [
+      -2.2,
+      1.65
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.45^x",
+     "domain": [
+      -2.1,
+      2.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      3.6
+     ],
+     "text": "y = aˣ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      5.6
+     ],
+     "text": "y = bˣ"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.9,
+      5.6
+     ],
+     "text": "y = cˣ"
+    }
+   ]
+  },
+  "choices": [
+   "I and III only",
+   "I and IV only",
+   "II and III only",
+   "II and IV only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$y=c^x$ is decreasing, so $0<c<1$: IV is false.",
+   "$y=a^x$ and $y=b^x$ are increasing, so $a>1$ and $b>1>c$: II and III are true.",
+   "For $x>0$ the graph of $y=b^x$ is above that of $y=a^x$, so $b>a$: I is false."
+  ]
+ }
+}

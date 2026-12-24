@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     6,
+     12,
+     18
+    ]
+   },
+   "p": {
+    "expr": "4*k"
+   },
+   "q": {
+    "expr": "3*k"
+   }
+  },
+  "original": {
+   "k": 6
+  },
+  "stem": "Let $O$ be the origin. If the coordinates of the points $A$ and $B$ are $({{2*p}},0)$ and $({{p}},{{q}})$ respectively, then the $y$-coordinate of the orthocentre of $\\triangle ABO$ is",
+  "choices": [
+   "${{(q^2 - p^2)/(2*q)}}$.",
+   "${{q/3}}$.",
+   "${{p*q/(p + 5*k)}}$.",
+   "${{p^2/q}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$OB=AB$, so the orthocentre lies on the axis of symmetry $x={{p}}$.",
+   "Slope of $OB=\\dfrac{ {{q}} }{ {{p}} }$, so the altitude from $A$ has slope $-\\dfrac{ {{p}} }{ {{q}} }$: $y=-\\dfrac{ {{p}} }{ {{q}} }(x-{{2*p}})$.",
+   "At $x={{p}}$: $y=\\dfrac{ {{p^2}} }{ {{q}} }={{p^2/q}}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le\\theta<360^\\circ$, how many roots does the equation $3\\sin^2\\theta+2\\sin\\theta-1=0$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$(3\\sin\\theta-1)(\\sin\\theta+1)=0\\Rightarrow\\sin\\theta=\\dfrac13$ or $\\sin\\theta=-1$",
+   "$\\sin\\theta=\\dfrac13$ gives $2$ roots (first and second quadrants); $\\sin\\theta=-1$ gives $\\theta=270^\\circ$ only.",
+   "Total: $3$ roots."
+  ]
+ }
+}

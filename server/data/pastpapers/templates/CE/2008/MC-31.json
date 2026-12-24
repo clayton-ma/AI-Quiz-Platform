@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the straight lines $L_1$ and $L_2$ are perpendicular to each other. Find the equation of $L_2$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    -2.4,
+    2.4,
+    -1.8,
+    2.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "X": [
+     -1.6,
+     0
+    ],
+    "E": [
+     1.6,
+     1.8475
+    ],
+    "F": [
+     -1.1,
+     1.905
+    ],
+    "G": [
+     1,
+     -1.732
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      -0.3464
+     ],
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    },
+    {
+     "type": "angle",
+     "at": "X",
+     "from": [
+      0,
+      0
+     ],
+     "to": "E",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": [
+      -0.4,
+      0.6928
+     ],
+     "from": "E",
+     "to": "F",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      1.8475
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      -1.6
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "$x-\\sqrt3y=0$",
+   "$x+\\sqrt3y=0$",
+   "$\\sqrt3x-y=0$",
+   "$\\sqrt3x+y=0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Slope of $L_1=\\tan30^\\circ=\\dfrac{1}{\\sqrt3}$, so slope of $L_2=-\\sqrt3$ ($m_1m_2=-1$).",
+   "$L_2$ passes through $O$: $y=-\\sqrt3x$, i.e. $\\sqrt3x+y=0$."
+  ]
+ }
+}

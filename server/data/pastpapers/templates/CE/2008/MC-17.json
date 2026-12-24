@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$0.049\\,876\\,5=$",
+  "choices": [
+   "$0.050$ (correct to 2 decimal places).",
+   "$0.050$ (correct to 3 significant figures).",
+   "$0.0499$ (correct to 4 decimal places).",
+   "$0.0499$ (correct to 5 significant figures)."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "To 2 d.p.: $0.05$; to 3 s.f.: $0.0499$; to 5 s.f.: $0.049877$.",
+   "To 4 d.p.: $0.0499$ ✓"
+  ]
+ }
+}

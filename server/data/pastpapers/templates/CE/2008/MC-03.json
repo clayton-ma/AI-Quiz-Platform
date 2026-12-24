@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{-k}{1-k}-\\dfrac{1}{k-1}=$",
+  "choices": [
+   "$1$.",
+   "$\\dfrac{k+1}{k-1}$.",
+   "$\\dfrac{k+1}{1-k}$.",
+   "$\\dfrac{k^2+1}{k^2-1}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{-k}{1-k}=\\dfrac{k}{k-1}$",
+   "$\\dfrac{k}{k-1}-\\dfrac{1}{k-1}=\\dfrac{k-1}{k-1}=1$"
+  ]
+ }
+}

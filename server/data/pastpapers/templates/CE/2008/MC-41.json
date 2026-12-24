@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "d": {
+    "expr": "p - q"
+   }
+  },
+  "original": {
+   "p": 30,
+   "q": 4
+  },
+  "constraints": [
+   "d > 4"
+  ],
+  "stem": "If the sum and the product of two numbers are ${{p + q}}$ and ${{p*q}}$ respectively, then the difference between the two numbers is",
+  "choices": [
+   "${{d - 2}}$.",
+   "${{d}}$.",
+   "${{d + 2}}$.",
+   "${{d + 4}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the numbers be $\\alpha$ and $\\beta$. $(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta={{(p + q)^2}}-{{4*p*q}}={{d^2}}$.",
+   "The difference is $\\sqrt{ {{d^2}} }={{d}}$."
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "n": {
+    "expr": "m + p + q"
+   },
+   "R": {
+    "expr": "3*m + q"
+   }
+  },
+  "original": {
+   "m": 15,
+   "p": 2,
+   "q": 1
+  },
+  "constraints": [
+   "abs((m) - (n - 2)) > 1e-9",
+   "abs((m) - (n - 1)) > 1e-9",
+   "abs((m) - (n)) > 1e-9",
+   "abs((n - 2) - (n - 1)) > 1e-9",
+   "abs((n - 2) - (n)) > 1e-9",
+   "abs((n - 1) - (n)) > 1e-9"
+  ],
+  "stem": "If $m+{{p}}=n-{{q}}=3m+n-{{R}}$, then $n=$",
+  "choices": [
+   {
+    "text": "${{m}}$.",
+    "value": "m"
+   },
+   {
+    "text": "${{n - 2}}$.",
+    "value": "n - 2"
+   },
+   {
+    "text": "${{n - 1}}$.",
+    "value": "n - 1"
+   },
+   {
+    "text": "${{n}}$.",
+    "value": "n"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "From $n-{{q}}=3m+n-{{R}}$: $3m={{R - q}}\\Rightarrow m={{m}}$.",
+   "From $m+{{p}}=n-{{q}}$: $n=m+{{p + q}}={{n}}$."
+  ]
+ }
+}

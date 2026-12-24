@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB$ is the tangent to the circle at $B$ and $ADC$ is a straight line. If $AB:AD=2:1$, then the area of $\\triangle ABD$ : the area of $\\triangle BCD=$",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2.8,
+     -0.35
+    ],
+    "D": [
+     -0.9363,
+     -0.35
+    ],
+    "C": [
+     0.9363,
+     -0.35
+    ],
+    "B": [
+     -0.4676,
+     0.8839
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$1:2$.",
+   "$1:3$.",
+   "$1:4$.",
+   "$2:3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $AD=x$, so $AB=2x$. Tangent–secant: $AB^2=AD\\cdot AC\\Rightarrow4x^2=x\\cdot AC\\Rightarrow AC=4x$, $DC=3x$.",
+   "$\\triangle ABD$ and $\\triangle BCD$ have the same height from $B$, so their areas are in the ratio $AD:DC=1:3$."
+  ]
+ }
+}

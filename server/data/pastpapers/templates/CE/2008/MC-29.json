@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The coordinates of the points $A$ and $B$ are $(-2,a)$ and $(b,7)$ respectively. If the coordinates of the mid-point of $AB$ are $(1,5)$, then $a=$",
+  "choices": [
+   "$0$.",
+   "$3$.",
+   "$4$.",
+   "$17$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{a+7}{2}=5$",
+   "$a=3$"
+  ]
+ }
+}

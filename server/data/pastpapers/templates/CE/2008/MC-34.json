@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $A$ be a group of numbers $\\{\\alpha,\\beta,\\gamma,\\delta\\}$ and $B$ be another group of numbers $\\{\\alpha,\\beta,\\gamma,\\delta,\\mu\\}$, where $\\alpha<\\beta<\\gamma<\\delta<\\mu$. Which of the following must be true?\nI. The range of $A$ is smaller than that of $B$.\nII. The mean of $A$ is smaller than that of $B$.\nIII. The median of $A$ is smaller than that of $B$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I: $\\delta-\\alpha<\\mu-\\alpha$ ✓",
+   "II: $\\mu$ is larger than every number of $A$, so adding it raises the mean ✓",
+   "III: median of $A=\\dfrac{\\beta+\\gamma}{2}<\\gamma=$ median of $B$ ✓"
+  ]
+ }
+}

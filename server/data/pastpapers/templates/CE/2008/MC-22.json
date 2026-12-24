@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. Find $AD:DC$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     1.7320508,
+     0
+    ],
+    "C": [
+     2.7320508,
+     0
+    ],
+    "B": [
+     1.7320508,
+     1
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "B"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "B",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "label": "45°"
+    }
+   ]
+  },
+  "choices": [
+   "$1:\\sqrt2$",
+   "$\\sqrt2:1$",
+   "$\\sqrt3:1$",
+   "$\\sqrt3:\\sqrt2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $BD=h$. In $\\triangle ABD$: $AD=\\dfrac{h}{\\tan30^\\circ}=\\sqrt3h$.",
+   "In $\\triangle CBD$: $DC=\\dfrac{h}{\\tan45^\\circ}=h$.",
+   "$AD:DC=\\sqrt3:1$"
+  ]
+ }
+}

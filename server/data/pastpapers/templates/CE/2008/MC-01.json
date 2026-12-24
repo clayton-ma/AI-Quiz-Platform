@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\left(\\dfrac12\\right)^{888}(-2)^{887}=$",
+  "choices": [
+   "$-2$.",
+   "$-0.5$.",
+   "$0$.",
+   "$0.5$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\left(\\dfrac12\\right)^{888}(-2)^{887}=\\dfrac12\\left(\\dfrac12\\right)^{887}(-2)^{887}=\\dfrac12\\left(\\dfrac12\\times(-2)\\right)^{887}$",
+   "$=\\dfrac12(-1)^{887}=-0.5$"
+  ]
+ }
+}

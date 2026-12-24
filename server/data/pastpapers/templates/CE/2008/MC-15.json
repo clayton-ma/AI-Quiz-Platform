@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is known that $f(x)$ varies partly as $x$ and partly as $x^2$. If $f(1)=5$ and $f(2)=16$, then $f(3)=$",
+  "choices": [
+   "$21$.",
+   "$27$.",
+   "$33$.",
+   "$57$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $f(x)=ax+bx^2$. Then $a+b=5$ and $2a+4b=16$.",
+   "$2b=6\\Rightarrow b=3$, $a=2$.",
+   "$f(3)=2(3)+3(9)=33$"
+  ]
+ }
+}

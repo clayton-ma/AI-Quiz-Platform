@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$ and $b$ be constants. If the figure shows the graph of $y=a\\cos(2x^\\circ+120^\\circ)+b$, then",
+  "figure": {
+   "width": 270,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -20,
+    235,
+    -0.8,
+    4.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "2*cos((2*x + 120)*pi/180) + 2",
+     "domain": [
+      0,
+      210
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      120,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      120,
+      0
+     ],
+     "to": [
+      120,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -9,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -9,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -0.4
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      120,
+      -0.4
+     ],
+     "text": "120"
+    },
+    {
+     "type": "text",
+     "at": [
+      210,
+      -0.4
+     ],
+     "text": "210"
+    }
+   ]
+  },
+  "choices": [
+   "$a=1$ and $b=3$.",
+   "$a=2$ and $b=2$.",
+   "$a=3$ and $b=1$.",
+   "$a=4$ and $b=0$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The maximum value is $4$ and the minimum value is $0$ (at $x=30$, where the curve touches the $x$-axis).",
+   "For $a>0$: $a+b=4$ and $-a+b=0$, so $a=2$, $b=2$ (check: $y(0)=2\\cos120^\\circ+2=1$ ✓)."
+  ]
+ }
+}

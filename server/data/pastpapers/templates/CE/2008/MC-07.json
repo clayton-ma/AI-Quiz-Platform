@@ -1,0 +1,252 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the rectangle $ABCD$ is divided into eight identical rectangles. Find the area of the rectangle $ABCD$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "D": [
+     0,
+     0
+    ],
+    "C": [
+     12,
+     0
+    ],
+    "B": [
+     12,
+     8
+    ],
+    "A": [
+     0,
+     8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       6,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       0,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2,
+       2
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4,
+       2
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       4,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4,
+       4
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       10,
+       6
+      ],
+      [
+       4,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4,
+       6
+      ],
+      [
+       10,
+       6
+      ],
+      [
+       10,
+       8
+      ],
+      [
+       4,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       10,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       12,
+       8
+      ],
+      [
+       10,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      4
+     ],
+     "to": [
+      13.2,
+      8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      4
+     ],
+     "to": [
+      13.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      14.6,
+      4
+     ],
+     "text": "8 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$40\\text{ cm}^2$",
+   "$80\\text{ cm}^2$",
+   "$96\\text{ cm}^2$",
+   "$112\\text{ cm}^2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let each small rectangle be $l\\text{ cm}$ by $w\\text{ cm}$ ($l>w$).",
+   "The three stacked rectangles have total height $3w$, equal to the height $l$ of an upright one: $l=3w$.",
+   "The height of $ABCD$: $l+w=8\\Rightarrow w=2$, $l=6$.",
+   "The width is $2l=12\\text{ cm}$, so the area is $12\\times8=96\\text{ cm}^2$."
+  ]
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     5,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 7
+  },
+  "stem": "In the figure, the 1st pattern consists of $10$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+5)$ dots to the $n$th pattern. Find the number of dots in the {{k}}th pattern.",
+  "figure": {
+   "width": 340,
+   "vary": false,
+   "view": [
+    -1,
+    19,
+    -6,
+    1
+   ],
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.5,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.5,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.5,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.5,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.5,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.5,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.5,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.5,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.5,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.5,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.5,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.5,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.5,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.5,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.5,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.5,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.5,
+      -4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      13,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      13,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      13,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      13,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      13,
+      -4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      14,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      14,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      14,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      14,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      14,
+      -4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      15,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      15,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      15,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      15,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      15,
+      -4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      -1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      -2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      -3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      16,
+      -4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      12,
+      -5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      -1.5
+     ],
+     "to": [
+      4.7,
+      -1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -1.5
+     ],
+     "to": [
+      11.5,
+      -1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      17.8,
+      -1.5
+     ],
+     "text": "…"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{(k)^2 + 1}}$",
+    "value": "(k)^2 + 1"
+   },
+   {
+    "text": "${{(k + 1)^2 + 1}}$",
+    "value": "(k + 1)^2 + 1"
+   },
+   {
+    "text": "${{(k + 2)^2 + 1}}$",
+    "value": "(k + 2)^2 + 1"
+   },
+   {
+    "text": "${{(k + 3)^2 + 1}}$",
+    "value": "(k + 3)^2 + 1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The patterns have $10,17,26,\\dots$ dots: $3^2+1,\\ 4^2+1,\\ 5^2+1,\\dots$ (adding $2n+5=(n+3)^2-(n+2)^2$ each time).",
+   "The $n$th pattern has $(n+2)^2+1$ dots.",
+   "The {{k}}th pattern has ${{k + 2}}^2+1={{(k + 2)^2 + 1}}$ dots."
+  ]
+ }
+}

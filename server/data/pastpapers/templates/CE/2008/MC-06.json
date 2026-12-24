@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)=x^2+kx+7$, where $k$ is a constant. If $f(4)-f(3)=21$, then $k=$",
+  "choices": [
+   "$0$.",
+   "$4$.",
+   "$14$.",
+   "$28$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$f(4)-f(3)=(16+4k+7)-(9+3k+7)=7+k$",
+   "$7+k=21\\Rightarrow k=14$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The marked price of a bag is $\\$900$. If the bag is sold at the marked price, then the percentage profit is $50\\%$. If the bag is sold at a $20\\%$ discount on the marked price, then the profit is",
+  "choices": [
+   "$\\$120$.",
+   "$\\$180$.",
+   "$\\$210$.",
+   "$\\$270$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Cost $=\\dfrac{900}{1.5}=\\$600$",
+   "Selling price $=900(1-20\\%)=\\$720$",
+   "Profit $=720-600=\\$120$"
+  ]
+ }
+}

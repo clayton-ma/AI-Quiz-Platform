@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=-(x+h)^2+k$. Which of the following must be true?",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -5.2,
+    1.2,
+    -1.6,
+    2.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-0.5*(x+2.2)^2 + 2",
+     "domain": [
+      -4.9,
+      0.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.6,
+      2.4
+     ],
+     "text": "y = −(x + h)² + k"
+    }
+   ]
+  },
+  "choices": [
+   "$h>0$ and $k>0$",
+   "$h>0$ and $k<0$",
+   "$h<0$ and $k>0$",
+   "$h<0$ and $k<0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The vertex is $(-h,k)$, and from the figure it lies in the second quadrant.",
+   "$-h<0\\Rightarrow h>0$ and $k>0$."
+  ]
+ }
+}

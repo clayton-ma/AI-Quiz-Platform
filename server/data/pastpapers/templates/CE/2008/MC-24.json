@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\tan\\theta=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "R": [
+     13,
+     0
+    ],
+    "Q": [
+     11.0769,
+     4.6154
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "R",
+      "Q"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "R",
+     "to": "Q",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.5,
+      -0.9
+     ],
+     "text": "13"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      3.3
+     ],
+     "text": "12"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.6,
+      2.6
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{5}{12}$.",
+   "$\\dfrac{5}{13}$.",
+   "$\\dfrac{12}{13}$.",
+   "$\\dfrac{13}{12}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$5^2+12^2=13^2$, so the angle between the sides $12$ and $5$ is $90^\\circ$ (converse of Pyth. theorem).",
+   "For $\\theta$, the opposite side is $5$ and the adjacent side is $12$: $\\tan\\theta=\\dfrac{5}{12}$."
+  ]
+ }
+}

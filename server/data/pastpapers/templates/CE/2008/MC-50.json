@@ -1,0 +1,147 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     70,
+     100
+    ],
+    "step": 2
+   },
+   "e": {
+    "int": [
+     20,
+     45
+    ]
+   },
+   "Ans": {
+    "expr": "2*(d + e) - 180"
+   },
+   "Ca": {
+    "expr": "450 + Ans/2 - 2*e"
+   },
+   "Aa": {
+    "expr": "270 - Ans/2"
+   }
+  },
+  "original": {
+   "d": 84,
+   "e": 38
+  },
+  "constraints": [
+   "Ans > 30",
+   "Ans < 150",
+   "abs((Ans) - (180 - 2*d + 2*e)) > 1e-9",
+   "abs((Ans) - (180 - 2*e)) > 1e-9",
+   "abs((Ans) - (2*d)) > 1e-9",
+   "abs((180 - 2*d + 2*e) - (180 - 2*e)) > 1e-9",
+   "abs((180 - 2*d + 2*e) - (2*d)) > 1e-9",
+   "abs((180 - 2*e) - (2*d)) > 1e-9",
+   "180 - 2*d + 2*e > 0"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABCD$. If $\\angle ADC={{d}}^\\circ$ and $\\angle CBO={{e}}^\\circ$, then $\\angle AOB=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(Aa)",
+     "sind(Aa)"
+    ],
+    "B": [
+     "cosd(270 + Ans/2)",
+     "sind(270 + Ans/2)"
+    ],
+    "C": [
+     "cosd(Ca)",
+     "sind(Ca)"
+    ],
+    "D": [
+     "cosd(Ca + 0.3*(Aa + 360 - Ca))",
+     "sind(Ca + 0.3*(Aa + 360 - Ca))"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "D",
+      "C",
+      "B"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "O",
+      "B"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "label": "{{d}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "O",
+     "label": "{{e}}°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{Ans}}^\\circ$.",
+    "value": "Ans"
+   },
+   {
+    "text": "${{180 - 2*d + 2*e}}^\\circ$.",
+    "value": "180 - 2*d + 2*e"
+   },
+   {
+    "text": "${{180 - 2*e}}^\\circ$.",
+    "value": "180 - 2*e"
+   },
+   {
+    "text": "${{2*d}}^\\circ$.",
+    "value": "2*d"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle ABC=180^\\circ-{{d}}^\\circ={{180 - d}}^\\circ$ (opp. ∠s, cyclic quad.)",
+   "$\\angle ABO={{180 - d}}^\\circ-{{e}}^\\circ={{180 - d - e}}^\\circ$, and $\\angle OAB=\\angle ABO$ ($OA=OB$).",
+   "$\\angle AOB=180^\\circ-2({{180 - d - e}}^\\circ)={{Ans}}^\\circ$"
+  ]
+ }
+}

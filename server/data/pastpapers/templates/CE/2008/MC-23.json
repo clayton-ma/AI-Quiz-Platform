@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos A}{\\tan(90^\\circ-A)}=$",
+  "choices": [
+   "$\\sin A$.",
+   "$\\cos A$.",
+   "$\\dfrac{1}{\\sin A}$.",
+   "$\\dfrac{1}{\\cos A}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\tan(90^\\circ-A)=\\dfrac{\\cos A}{\\sin A}$",
+   "$\\dfrac{\\cos A}{\\cos A/\\sin A}=\\sin A$"
+  ]
+ }
+}

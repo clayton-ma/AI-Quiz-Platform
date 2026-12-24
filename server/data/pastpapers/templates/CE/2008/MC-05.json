@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following must have $x+y$ as a factor?\nI. $x^2-y^2$\nII. $x^2+y^2$\nIII. $x(x+y)-x-y$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "I: $x^2-y^2=(x+y)(x-y)$ ✓",
+   "II: $x^2+y^2$ cannot be factorized over the reals ✗",
+   "III: $x(x+y)-(x+y)=(x+y)(x-1)$ ✓"
+  ]
+ }
+}

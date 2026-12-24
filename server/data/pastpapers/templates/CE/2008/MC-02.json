@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $m=7-3n$, then $n=$",
+  "choices": [
+   "$\\dfrac{7-m}{3}$.",
+   "$\\dfrac{7+m}{3}$.",
+   "$\\dfrac{3}{7-m}$.",
+   "$\\dfrac{3}{7+m}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$3n=7-m\\Rightarrow n=\\dfrac{7-m}{3}$"
+  ]
+ }
+}

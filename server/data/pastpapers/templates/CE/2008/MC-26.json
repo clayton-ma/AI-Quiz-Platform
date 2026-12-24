@@ -1,0 +1,245 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following triangles have reflectional symmetry but do not have rotational symmetry?",
+  "figure": {
+   "width": 400,
+   "vary": false,
+   "view": [
+    -1,
+    40,
+    -2,
+    10.5
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       4,
+       6.93
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -1
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      3.8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      3.8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       19,
+       0
+      ],
+      [
+       11,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      -1
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.2,
+      4
+     ],
+     "text": "8"
+    },
+    {
+     "type": "angle",
+     "at": [
+      11,
+      0
+     ],
+     "from": [
+      19,
+      0
+     ],
+     "to": [
+      11,
+      8
+     ],
+     "right": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       22,
+       0
+      ],
+      [
+       28,
+       0
+      ],
+      [
+       22,
+       8
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      -1
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      21.2,
+      4
+     ],
+     "text": "8"
+    },
+    {
+     "type": "angle",
+     "at": [
+      22,
+      0
+     ],
+     "from": [
+      28,
+      0
+     ],
+     "to": [
+      22,
+      8
+     ],
+     "right": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       31,
+       0
+      ],
+      [
+       39,
+       0
+      ],
+      [
+       35,
+       8.06
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      35,
+      -1
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      32.2,
+      4.5
+     ],
+     "text": "9"
+    },
+    {
+     "type": "text",
+     "at": [
+      37.8,
+      4.5
+     ],
+     "text": "9"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      9.6
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      9.6
+     ],
+     "text": "II"
+    },
+    {
+     "type": "text",
+     "at": [
+      23,
+      9.6
+     ],
+     "text": "III"
+    },
+    {
+     "type": "text",
+     "at": [
+      32,
+      9.6
+     ],
+     "text": "IV"
+    }
+   ]
+  },
+  "choices": [
+   "I and III only",
+   "I and IV only",
+   "II and III only",
+   "II and IV only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I is equilateral: it has both reflectional and (3-fold) rotational symmetry.",
+   "II ($8,8$) and IV ($9,9,8$) are isosceles but not equilateral: one axis of symmetry and no rotational symmetry.",
+   "III ($6,8$) is scalene: no symmetry at all. Answer: II and IV only."
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "In the figure, $ABCD$ is a parallelogram. $M$ is a point lying on $BC$ such that $BM:MC=1:2$. If $BD$ and $AM$ intersect at $G$ and the area of $\\triangle BGM$ is ${{k}}\\text{ cm}^2$, then the area of the parallelogram $ABCD$ is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.6,
+     3
+    ],
+    "C": [
+     6.6,
+     3
+    ],
+    "D": [
+     5,
+     0
+    ],
+    "M": [
+     3.2667,
+     3
+    ],
+    "G": [
+     2.45,
+     2.25
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "M"
+    }
+   ]
+  },
+  "choices": [
+   "${{9*k}}\\text{ cm}^2$.",
+   "${{11*k}}\\text{ cm}^2$.",
+   "${{12*k}}\\text{ cm}^2$.",
+   "${{24*k}}\\text{ cm}^2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$BM:AD=BM:BC=1:3$ and $\\triangle BGM\\sim\\triangle DGA$ (AAA), so $GM:GA=1:3$ and $\\triangle DGA=3^2\\times{{k}}={{9*k}}\\text{ cm}^2$.",
+   "$\\triangle ABG$ and $\\triangle BGM$ share a height, so $\\triangle ABG=3\\times{{k}}={{3*k}}\\text{ cm}^2$.",
+   "$\\triangle ABD={{3*k}}+{{9*k}}={{12*k}}\\text{ cm}^2$, and $ABCD=2\\times\\triangle ABD={{24*k}}\\text{ cm}^2$."
+  ]
+ }
+}

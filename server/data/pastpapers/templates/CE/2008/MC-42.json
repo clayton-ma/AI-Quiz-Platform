@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equations of $PQ$ and $QR$ are $3x+y=36$ and $x+y=20$ respectively. If $(x,y)$ is a point lying in the shaded region $OPQR$ (including the boundary), then the least value of $2x-3y+180$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -2,
+    16,
+    -2,
+    23
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "P": [
+     12,
+     0
+    ],
+    "Q": [
+     8,
+     12
+    ],
+    "R": [
+     0,
+     20
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      "P",
+      "Q",
+      "R"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      "P",
+      "Q",
+      "R"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$72$.",
+   "$120$.",
+   "$160$.",
+   "$204$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The vertices are $O(0,0)$, $P(12,0)$, $Q(8,12)$ (solving $3x+y=36$, $x+y=20$) and $R(0,20)$.",
+   "$2x-3y+180$ at $O,P,Q,R$: $180,\\;204,\\;160,\\;120$.",
+   "The least value is $120$ (at $R$)."
+  ]
+ }
+}

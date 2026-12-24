@@ -1,0 +1,347 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The bar chart below shows the numbers of cars sold for brand $A$, brand $B$ and brand $C$ in a certain month. A sales representative makes the following claims:\nI. In that month, the number of cars sold for brand $C$ is two times that for brand $B$.\nII. In that month, the total number of cars sold for brand $A$ and brand $B$ is less than the number of cars sold for brand $C$.\nIII. In that month, the number of cars sold for brand $A$ is $50\\%$ less than that for brand $C$.\nWhich of the above claims are false?",
+  "figure": {
+   "width": 300,
+   "vary": false,
+   "view": [
+    -1.2,
+    10,
+    -0.9,
+    5.1
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      9.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      0
+     ],
+     "text": "20"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      1
+     ],
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      1
+     ],
+     "text": "30"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      2
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2
+     ],
+     "text": "40"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      3
+     ],
+     "to": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      3
+     ],
+     "text": "50"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      4
+     ],
+     "to": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      4
+     ],
+     "text": "60"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       1.2999999999999998,
+       0
+      ],
+      [
+       2.1,
+       0
+      ],
+      [
+       2.1,
+       1
+      ],
+      [
+       1.2999999999999998,
+       1
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.2999999999999998,
+       0
+      ],
+      [
+       2.1,
+       0
+      ],
+      [
+       2.1,
+       1
+      ],
+      [
+       1.2999999999999998,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      1.2999999999999998,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      -0.45
+     ],
+     "text": "Brand A"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       4.3,
+       0
+      ],
+      [
+       5.1000000000000005,
+       0
+      ],
+      [
+       5.1000000000000005,
+       2
+      ],
+      [
+       4.3,
+       2
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.3,
+       0
+      ],
+      [
+       5.1000000000000005,
+       0
+      ],
+      [
+       5.1000000000000005,
+       2
+      ],
+      [
+       4.3,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      4.3,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      -0.45
+     ],
+     "text": "Brand B"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       7.3,
+       0
+      ],
+      [
+       8.1,
+       0
+      ],
+      [
+       8.1,
+       4
+      ],
+      [
+       7.3,
+       4
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.3,
+       0
+      ],
+      [
+       8.1,
+       0
+      ],
+      [
+       8.1,
+       4
+      ],
+      [
+       7.3,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      7.3,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7.7,
+      -0.45
+     ],
+     "text": "Brand C"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      4.7
+     ],
+     "text": "Number of cars sold"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Read the values (the vertical axis starts at $20$): $A=30$, $B=40$, $C=60$.",
+   "I: $60\\ne2\\times40$, false. II: $30+40=70>60$, false.",
+   "III: $\\dfrac{60-30}{60}=50\\%$, true. So I and II are false."
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the volume of the right prism is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     11,
+     0
+    ],
+    "C": [
+     5,
+     8
+    ],
+    "D": [
+     0,
+     8
+    ],
+    "B2": [
+     14.6,
+     2.2
+    ],
+    "C2": [
+     8.6,
+     10.2
+    ],
+    "D2": [
+     3.6,
+     10.2
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "D2"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "C2"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "B2"
+    },
+    {
+     "type": "segment",
+     "from": "D2",
+     "to": "C2"
+    },
+    {
+     "type": "segment",
+     "from": "C2",
+     "to": "B2"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      8.7
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      4
+     ],
+     "text": "8 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      -0.9
+     ],
+     "text": "11 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      14.4,
+      0.4
+     ],
+     "text": "6 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$128\\text{ cm}^3$.",
+   "$332\\text{ cm}^3$.",
+   "$384\\text{ cm}^3$.",
+   "$768\\text{ cm}^3$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The cross-section is a trapezium with parallel sides $5\\text{ cm}$ and $11\\text{ cm}$ and height $8\\text{ cm}$: area $=\\dfrac{(5+11)(8)}{2}=64\\text{ cm}^2$.",
+   "Volume $=64\\times6=384\\text{ cm}^3$"
+  ]
+ }
+}

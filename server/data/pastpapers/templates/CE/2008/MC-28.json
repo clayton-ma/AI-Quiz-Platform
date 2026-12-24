@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following must be true?",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     3
+    ],
+    "P2": [
+     4,
+     3
+    ],
+    "Q": [
+     1.4,
+     1
+    ],
+    "R": [
+     -0.6,
+     0
+    ],
+    "R2": [
+     4,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "P2",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "R2",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "Q",
+     "to": "P2",
+     "label": "a",
+     "reflex": true
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "P",
+     "to": "R",
+     "label": "b"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "R2",
+     "to": "Q",
+     "label": "c",
+     "reflex": true
+    }
+   ]
+  },
+  "choices": [
+   "$a+b=c$",
+   "$a+b=c+90^\\circ$",
+   "$a+c=b+540^\\circ$",
+   "$a+b+c=720^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the non-reflex angles at the top and bottom be $p=360^\\circ-a$ and $q=360^\\circ-c$ (∠s at a pt.).",
+   "Draw a line through the middle vertex parallel to the two lines: $b=p+q$ (alt. ∠s).",
+   "$b=720^\\circ-a-c\\Rightarrow a+b+c=720^\\circ$"
+  ]
+ }
+}
