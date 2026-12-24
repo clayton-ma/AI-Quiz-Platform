@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n": {
+    "expr": "a + b"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 4
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "A bag contains ${{a}}$ red balls and ${{b}}$ green balls. If two balls are drawn randomly from the bag one by one without replacement, then the probability that the two balls are of different colours is",
+  "choices": [
+   "${{texfrac(a*b, n*(n - 1))}}$.",
+   "${{texfrac(2*a*b, n*(n - 1))}}$.",
+   "${{texfrac(a*b, n^2)}}$.",
+   "${{texfrac(2*a*b, n^2)}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P(red then green) $=\\dfrac{ {{a}} }{ {{n}} }\\times\\dfrac{ {{b}} }{ {{n - 1}} }$ and P(green then red) $=\\dfrac{ {{b}} }{ {{n}} }\\times\\dfrac{ {{a}} }{ {{n - 1}} }$.",
+   "Required probability $=2\\times\\dfrac{ {{a*b}} }{ {{n*(n - 1)}} }={{texfrac(2*a*b, n*(n - 1))}}$"
+  ]
+ }
+}

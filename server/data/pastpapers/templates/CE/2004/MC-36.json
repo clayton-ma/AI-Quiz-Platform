@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     60,
+     80
+    ]
+   },
+   "s": {
+    "choice": [
+     8,
+     16
+    ]
+   }
+  },
+  "original": {
+   "x": 70,
+   "s": 8
+  },
+  "stem": "David got ${{x}}$ marks in a test and his standard score was $-0.625$. If the standard deviation of the test marks was ${{s}}$ marks, then the mean mark of the test was",
+  "choices": [
+   "${{x - s}}$ marks.",
+   "${{x - 0.625*s}}$ marks.",
+   "${{x + 0.625*s}}$ marks.",
+   "${{x + s}}$ marks."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{x}}-\\text{mean} }{ {{s}} }=-0.625$",
+   "Mean $={{x}}+0.625\\times{{s}}={{x + 0.625*s}}$ marks"
+  ]
+ }
+}

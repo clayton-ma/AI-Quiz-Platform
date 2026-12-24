@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     4,
+     6,
+     8,
+     10
+    ]
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "For $0^\\circ\\le x\\le90^\\circ$, the least value of $\\dfrac{ {{k}} }{2-\\cos x}$ is",
+  "choices": [
+   "$0$.",
+   "${{k/4}}$.",
+   "${{k/2}}$.",
+   "${{k}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The fraction is least when $2-\\cos x$ is greatest, i.e. when $\\cos x$ is least.",
+   "For $0^\\circ\\le x\\le90^\\circ$, the least value of $\\cos x$ is $0$ (at $x=90^\\circ$).",
+   "Least value $=\\dfrac{ {{k}} }{2}={{k/2}}$"
+  ]
+ }
+}

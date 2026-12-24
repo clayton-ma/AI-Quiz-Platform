@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "m": 5,
+   "n": 2
+  },
+  "constraints": [
+   "m - n >= 2"
+  ],
+  "stem": "$\\sqrt{ {{m^2}}a}-\\sqrt{ {{n^2}}a}=$",
+  "choices": [
+   "${{m - n}}\\sqrt{a}$.",
+   "${{m + n}}\\sqrt{a}$.",
+   "${{m^2 - n^2}}\\sqrt{a}$.",
+   "$\\sqrt{ {{m^2 - n^2}}a}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt{ {{m^2}}a}={{m}}\\sqrt a$ and $\\sqrt{ {{n^2}}a}={{n}}\\sqrt a$.",
+   "${{m}}\\sqrt a-{{n}}\\sqrt a={{m - n}}\\sqrt a$"
+  ]
+ }
+}

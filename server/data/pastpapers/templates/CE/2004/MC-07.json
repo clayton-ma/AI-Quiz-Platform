@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 6
+  },
+  "stem": "Solve $x(x-{{a}})=x$.",
+  "choices": [
+   "$x={{a}}$",
+   "$x={{a + 1}}$",
+   "$x=0$ or $x={{a}}$",
+   "$x=0$ or $x={{a + 1}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x^2-{{a}}x-x=0\\Rightarrow x^2-{{a + 1}}x=0$",
+   "$x(x-{{a + 1}})=0\\Rightarrow x=0$ or $x={{a + 1}}$",
+   "(Do not cancel $x$ on both sides: that loses the root $x=0$.)"
+  ]
+ }
+}

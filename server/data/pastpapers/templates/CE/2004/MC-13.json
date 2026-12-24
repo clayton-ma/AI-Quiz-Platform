@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $(a-b):(b-2a)=2:3$, then $a:b=$",
+  "choices": [
+   "$3:5$.",
+   "$5:3$.",
+   "$5:7$.",
+   "$7:5$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$3(a-b)=2(b-2a)$",
+   "$3a-3b=2b-4a\\Rightarrow7a=5b$",
+   "$a:b=5:7$"
+  ]
+ }
+}

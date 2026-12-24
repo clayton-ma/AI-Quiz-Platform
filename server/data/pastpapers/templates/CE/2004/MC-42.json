@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 3
+  },
+  "stem": "If $\\alpha\\ne\\beta$ and $\\begin{cases}\\alpha^2={{p}}\\alpha+{{q}}\\\\\\beta^2={{p}}\\beta+{{q}}\\end{cases}$, then $(\\alpha+1)(\\beta+1)=$",
+  "choices": [
+   {
+    "text": "${{1 - p - q}}$.",
+    "value": "1 - p - q"
+   },
+   {
+    "text": "${{p - q - 1}}$.",
+    "value": "p - q - 1"
+   },
+   {
+    "text": "${{p - q + 1}}$.",
+    "value": "p - q + 1"
+   },
+   {
+    "text": "${{p + q + 1}}$.",
+    "value": "p + q + 1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\alpha$ and $\\beta$ are the distinct roots of $t^2-{{p}}t-{{q}}=0$.",
+   "$\\alpha+\\beta={{p}}$ and $\\alpha\\beta={{-q}}$.",
+   "$(\\alpha+1)(\\beta+1)=\\alpha\\beta+(\\alpha+\\beta)+1={{-q}}+{{p}}+1={{p - q + 1}}$"
+  ]
+ }
+}

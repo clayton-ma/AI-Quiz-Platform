@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The mean weight of $36$ boys and $32$ girls is $46\\text{ kg}$. If the mean weight of the boys is $52\\text{ kg}$, then the mean weight of the girls is",
+  "choices": [
+   "$39.25\\text{ kg}$.",
+   "$40\\text{ kg}$.",
+   "$40.67\\text{ kg}$.",
+   "$49\\text{ kg}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Total weight $=68\\times46=3128\\text{ kg}$; boys' total $=36\\times52=1872\\text{ kg}$.",
+   "Girls' mean $=\\dfrac{3128-1872}{32}=\\dfrac{1256}{32}=39.25\\text{ kg}$"
+  ]
+ }
+}

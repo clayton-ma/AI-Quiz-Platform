@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Peter and May each throws a dart. The probability of Peter's hitting the target is $0.2$. The probability of May's hitting the target is $0.3$. Find the probability of at least one dart hitting the target.",
+  "choices": [
+   "$0.38$",
+   "$0.44$",
+   "$0.5$",
+   "$0.56$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P(neither hits) $=(1-0.2)(1-0.3)=0.56$",
+   "P(at least one hits) $=1-0.56=0.44$"
+  ]
+ }
+}

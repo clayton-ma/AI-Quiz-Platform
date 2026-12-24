@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\sin x=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     12,
+     0
+    ],
+    "T": [
+     6,
+     8
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "L",
+     "to": "T",
+     "label": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      4.8
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.6,
+      4.8
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.9
+     ],
+     "text": "12"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac43$.",
+   "$\\dfrac34$.",
+   "$\\dfrac35$.",
+   "$\\dfrac45$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The triangle is isosceles; the altitude bisects the base of $12$ into two halves of $6$.",
+   "Altitude $=\\sqrt{10^2-6^2}=8$",
+   "$\\sin x=\\dfrac{8}{10}=\\dfrac45$"
+  ]
+ }
+}

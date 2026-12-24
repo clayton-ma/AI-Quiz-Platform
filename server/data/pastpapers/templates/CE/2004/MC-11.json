@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "s": 10,
+   "d": 3
+  },
+  "stem": "Let $a_n$ be the $n$th term of an arithmetic sequence. If $a_1={{s}}$ and $a_2={{s + d}}$, then $a_{21}+a_{22}+\\cdots+a_{30}=$",
+  "choices": [
+   "${{4.5*(2*s + 50*d)}}$.",
+   "${{5*(2*s + 49*d)}}$.",
+   "${{5*(2*s + 51*d)}}$.",
+   "${{15*(2*s + 29*d)}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$d={{d}}$, so $a_{21}={{s}}+20({{d}})={{s + 20*d}}$ and $a_{30}={{s}}+29({{d}})={{s + 29*d}}$.",
+   "Sum of the $10$ terms $=\\dfrac{10({{s + 20*d}}+{{s + 29*d}})}{2}={{5*(2*s + 49*d)}}$"
+  ]
+ }
+}

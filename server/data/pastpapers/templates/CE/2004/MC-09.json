@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The solution of $-2x<3-x$ or $3x+3>0$ is",
+  "choices": [
+   "$x>-3$.",
+   "$x>-1$.",
+   "$-3<x<-1$.",
+   "$x<-3$ or $x>-1$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$-2x<3-x\\Rightarrow-x<3\\Rightarrow x>-3$",
+   "$3x+3>0\\Rightarrow x>-1$",
+   "\"or\" means either one holds: $x>-3$."
+  ]
+ }
+}

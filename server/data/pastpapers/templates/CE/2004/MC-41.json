@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is known that the equation $2x^3=12x-9$ has only one root in the interval $-3\\le x\\le-2$. The method of bisection is used to find the root starting with the interval $-3\\le x\\le-2$. After the first approximation, the interval which contains the root becomes $-3\\le x\\le-2.5$. Find the interval which contains the root after the third approximation.",
+  "choices": [
+   "$-2.625\\le x\\le-2.5$",
+   "$-2.75\\le x\\le-2.625$",
+   "$-2.875\\le x\\le-2.75$",
+   "$-3\\le x\\le-2.875$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $f(x)=2x^3-12x+9$: $f(-3)=-9<0$ and $f(-2.5)=7.75>0$.",
+   "$f(-2.75)\\approx0.41>0$, so the root lies in $-3\\le x\\le-2.75$.",
+   "$f(-2.875)\\approx-4.03<0$, so the root lies in $-2.875\\le x\\le-2.75$."
+  ]
+ }
+}

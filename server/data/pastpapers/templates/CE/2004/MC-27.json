@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is a straight line. If $BD\\parallel CE$, then $\\angle DCE=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     6.3552,
+     0
+    ],
+    "D": [
+     4.6776,
+     2.4871
+    ],
+    "E": [
+     7.4735,
+     1.6581
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0.18
+     ],
+     "to": [
+      1.5,
+      -0.18
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6896,
+      1.3442
+     ],
+     "to": [
+      3.988,
+      1.1428
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6656,
+      1.3442
+     ],
+     "to": [
+      5.3672,
+      1.1428
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "label": "28°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$56^\\circ$.",
+   "$68^\\circ$.",
+   "$112^\\circ$.",
+   "$124^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$AB=BD$, so $\\angle BDA=28^\\circ$ and $\\angle DBC=28^\\circ+28^\\circ=56^\\circ$ (ext. $\\angle$ of $\\triangle$).",
+   "$BD=DC$, so $\\angle DCB=56^\\circ$.",
+   "$BD\\parallel CE$, so the angle between $CE$ and the line beyond $C$ is $56^\\circ$ (corr. $\\angle$s).",
+   "$\\angle DCE=180^\\circ-56^\\circ-56^\\circ=68^\\circ$"
+  ]
+ }
+}

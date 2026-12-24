@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The equation of a circle is $x^2+y^2-4x+2y+1=0$. Which of the following is/are true?\nI. The circle touches the $y$-axis.\nII. The origin lies outside the circle.\nIII. The centre of the circle lies in the second quadrant.",
+  "choices": [
+   "II only",
+   "III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Centre $(2,-1)$, radius $=\\sqrt{2^2+1^2-1}=2$.",
+   "The distance from the centre to the $y$-axis is $2$ = radius, so I is true.",
+   "At the origin, $0+0-0+0+1=1>0$, so the origin is outside: II is true.",
+   "$(2,-1)$ lies in the fourth quadrant: III is false."
+  ]
+ }
+}

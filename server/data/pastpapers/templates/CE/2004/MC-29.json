@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a>0$, $b>0$ and $c<0$, which of the following may represent the graph of the straight line $ax+by+c=0$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x + 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x - 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-x - 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-x + 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$y=-\\dfrac{a}{b}x-\\dfrac{c}{b}$",
+   "Slope $-\\dfrac ab<0$ and $y$-intercept $-\\dfrac cb>0$.",
+   "The line slopes downwards and cuts the positive $y$-axis: D."
+  ]
+ }
+}

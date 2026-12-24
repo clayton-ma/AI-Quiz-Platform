@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a(2x-x^2)+b(2x^2-x)\\equiv-5x^2+4x$, then $a=$",
+  "choices": [
+   "$-1$.",
+   "$1$.",
+   "$-2$.",
+   "$2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "LHS $=(2b-a)x^2+(2a-b)x$",
+   "$2b-a=-5$ and $2a-b=4$.",
+   "From the second, $b=2a-4$; then $4a-8-a=-5\\Rightarrow a=1$."
+  ]
+ }
+}

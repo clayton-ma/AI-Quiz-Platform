@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos\\theta-\\dfrac{1}{\\cos\\theta}}{\\sin\\theta}=$",
+  "choices": [
+   "$-\\tan\\theta$.",
+   "$\\tan\\theta$.",
+   "$\\dfrac{-\\sin^3\\theta}{\\cos\\theta}$.",
+   "$\\dfrac{\\cos\\theta-1}{\\sin\\theta\\cos\\theta}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos\\theta-\\dfrac1{\\cos\\theta}=\\dfrac{\\cos^2\\theta-1}{\\cos\\theta}=\\dfrac{-\\sin^2\\theta}{\\cos\\theta}$",
+   "Divide by $\\sin\\theta$: $\\dfrac{-\\sin\\theta}{\\cos\\theta}=-\\tan\\theta$"
+  ]
+ }
+}

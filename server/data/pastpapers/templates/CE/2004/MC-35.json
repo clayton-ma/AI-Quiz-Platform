@@ -1,0 +1,170 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     400,
+     520,
+     600,
+     720,
+     840
+    ]
+   }
+  },
+  "original": {
+   "m": 520
+  },
+  "stem": "The pie chart below shows the expenditure of a student in March 2004. If the student spent $\\${{m}}$ on meals, then the student's total expenditure on entertainment and clothing was",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      -0.8452,
+      1.8126
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      0.8452,
+      1.8126
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      1.6383,
+      -1.1472
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      0,
+      -2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      -1.7321,
+      -1
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": [
+      0.4226,
+      0.9063
+     ],
+     "to": [
+      -0.4226,
+      0.9063
+     ],
+     "label": "50°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": [
+      0.8192,
+      -0.5736
+     ],
+     "to": [
+      0.4226,
+      0.9063
+     ],
+     "label": "100°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": [
+      -0.866,
+      -0.5
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.5
+     ],
+     "text": "Books"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4006,
+      0.3753
+     ],
+     "text": "Meals"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6807,
+      -1.2803
+     ],
+     "text": "Clothing"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.75,
+      -1.299
+     ],
+     "text": "Transportation"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1591,
+      0.3106
+     ],
+     "text": "Entertainment"
+    }
+   ]
+  },
+  "choices": [
+   "$\\${{1.5*m | sep}}$.",
+   "$\\${{2.1*m | sep}}$.",
+   "$\\${{2.6*m | sep}}$.",
+   "$\\${{3.6*m | sep}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Angle for entertainment and clothing $=360^\\circ-50^\\circ-100^\\circ-60^\\circ=150^\\circ$.",
+   "$100^\\circ$ represents $\\${{m}}$.",
+   "Required expenditure $=\\${{m}}\\times\\dfrac{150}{100}=\\${{1.5*m | sep}}$"
+  ]
+ }
+}

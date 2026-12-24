@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is known that $y$ varies partly as $x$ and partly as $\\sqrt x$. When $x=1$, $y=4$ and when $x=4$, $y=10$. Find $y$ when $x=16$.",
+  "choices": [
+   "$28$",
+   "$52$",
+   "$80$",
+   "$256$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $y=ax+b\\sqrt x$.",
+   "$a+b=4$ and $4a+2b=10\\Rightarrow a=1,\\ b=3$.",
+   "When $x=16$: $y=16+3(4)=28$"
+  ]
+ }
+}

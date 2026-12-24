@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle $ABCD$. If $EAB$ and $EDOC$ are straight lines and $EA=AO$, find $\\angle AEO$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.8271,
+     0.8135
+    ],
+    "B": [
+     0.618,
+     1.9021
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     -2,
+     0
+    ],
+    "E": [
+     -3.6542,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "O",
+     "to": "B",
+     "label": "36°"
+    }
+   ]
+  },
+  "choices": [
+   "$18^\\circ$",
+   "$24^\\circ$",
+   "$27^\\circ$",
+   "$36^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle AEO=y$. Since $EA=AO$, $\\angle AOE=y$ and the exterior angle $\\angle OAB=2y$.",
+   "$OA=OB$, so $\\angle OBA=2y$. In $\\triangle EBO$, the exterior angle $\\angle BOC=y+2y=3y$.",
+   "$\\angle BOC=2\\angle BDC=72^\\circ$ ($\\angle$ at centre), so $3y=72^\\circ$ and $y=24^\\circ$."
+  ]
+ }
+}

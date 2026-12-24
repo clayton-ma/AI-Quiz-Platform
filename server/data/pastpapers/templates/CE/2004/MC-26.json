@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "L": 4
+  },
+  "stem": "In the figure, $ABC$ is a circle. If $\\angle ABC=30^\\circ$ and $\\overset{\\frown}{AC}={{L}}$, then the circumference of the circle is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.8452,
+     1.8126
+    ],
+    "B": [
+     1.9924,
+     -0.1743
+    ],
+    "C": [
+     -1.9924,
+     0.1743
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.3,
+      1.45
+     ],
+     "text": "{{L}}"
+    }
+   ]
+  },
+  "choices": [
+   "${{6*L}}$.",
+   "${{12*L}}$.",
+   "${{2*L}}\\pi$.",
+   "${{4*L}}\\pi$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The arc $AC$ subtends $\\angle ABC=30^\\circ$ at the circumference.",
+   "Arcs are proportional to the angles at the circumference: the whole circle corresponds to $180^\\circ$.",
+   "Circumference $={{L}}\\times\\dfrac{180^\\circ}{30^\\circ}={{6*L}}$"
+  ]
+ }
+}

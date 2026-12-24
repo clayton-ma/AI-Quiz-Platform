@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $A+B=\\pi$, which of the following must be true?\nI. $\\sin A=\\sin B$\nII. $\\cos A=\\sin B$\nIII. $\\cos A=\\cos B$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$B=\\pi-A$.",
+   "$\\sin B=\\sin(\\pi-A)=\\sin A$: I is true.",
+   "$\\cos B=-\\cos A$, which is not $\\cos A$ in general (e.g. $A=0$): III is false. $\\sin B=\\sin A\\ne\\cos A$ in general: II is false."
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $AC$ correct to 2 decimal places.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     4,
+     6.9282
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     10,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      3.9
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.7
+     ],
+     "text": "10"
+    }
+   ]
+  },
+  "choices": [
+   "$5.04$",
+   "$9.17$",
+   "$11.14$",
+   "$15.62$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "By the cosine formula, $AC^2=8^2+10^2-2(8)(10)\\cos60^\\circ=84$.",
+   "$AC=\\sqrt{84}\\approx9.17$"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     2.4,
+     3.8,
+     4.6,
+     5.2,
+     6.8
+    ]
+   }
+  },
+  "original": {
+   "d": 3.8
+  },
+  "stem": "The scale of a map is $1:20\\,000$. If two buildings are ${{d}}\\text{ cm}$ apart on the map, then the actual distance between the two buildings is",
+  "choices": [
+   "${{d*0.02 | dp(3)}}\\text{ km}$.",
+   "${{d*0.2 | dp(2)}}\\text{ km}$.",
+   "${{d*2 | dp(1)}}\\text{ km}$.",
+   "${{d*20 | dp(0)}}\\text{ km}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Actual distance $={{d}}\\times20\\,000\\text{ cm}={{d*20000}}\\text{ cm}$",
+   "$=\\dfrac{ {{d*20000}} }{100\\,000}\\text{ km}={{d*0.2 | dp(2)}}\\text{ km}$"
+  ]
+ }
+}

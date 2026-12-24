@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=x^3-7x+6$ is divisible by $x^2-3x+k$, then $k=$",
+  "choices": [
+   "$-2$.",
+   "$2$.",
+   "$-3$.",
+   "$3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$f(1)=0$, so $f(x)=(x-1)(x^2+x-6)=(x-1)(x-2)(x+3)$.",
+   "The quadratic factor with $x$-coefficient $-3$ is $(x-1)(x-2)=x^2-3x+2$.",
+   "$k=2$"
+  ]
+ }
+}

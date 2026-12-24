@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a circle. If $\\overset{\\frown}{CD}=2\\overset{\\frown}{DA}=2\\overset{\\frown}{AB}=2\\overset{\\frown}{BC}$, then $x=$",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     0.684,
+     1.8794
+    ],
+    "B": [
+     -1.576,
+     1.2313
+    ],
+    "C": [
+     -1.6581,
+     -1.1184
+    ],
+    "D": [
+     1.9988,
+     -0.0698
+    ],
+    "E": [
+     -0.2106,
+     0.7343
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "C",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$108^\\circ$.",
+   "$112^\\circ$.",
+   "$120^\\circ$.",
+   "$144^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $\\overset{\\frown}{AB}=\\overset{\\frown}{BC}=\\overset{\\frown}{DA}=k$ and $\\overset{\\frown}{CD}=2k$: $5k$ is the whole circle, so the arcs correspond to $72^\\circ,72^\\circ,72^\\circ,144^\\circ$ at the centre.",
+   "$\\angle ACB=\\dfrac12(72^\\circ)=36^\\circ$ and $\\angle CBD=\\dfrac12(144^\\circ)=72^\\circ$.",
+   "$x$ is an exterior angle of $\\triangle BCE$: $x=36^\\circ+72^\\circ=108^\\circ$."
+  ]
+ }
+}

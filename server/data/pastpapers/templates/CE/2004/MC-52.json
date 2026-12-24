@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "c": 3,
+   "g": 1
+  },
+  "stem": "If the straight line $x+y-{{c}}=0$ divides the circle $x^2+y^2+{{2*g}}x-ky-4=0$ into two equal parts, then $k=$",
+  "choices": [
+   "${{-(c + g)}}$.",
+   "${{c + g}}$.",
+   "${{-2*(c + g)}}$.",
+   "${{2*(c + g)}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The line passes through the centre $\\left({{-g}},\\dfrac k2\\right)$.",
+   "${{-g}}+\\dfrac k2-{{c}}=0\\Rightarrow\\dfrac k2={{c + g}}$",
+   "$k={{2*(c + g)}}$"
+  ]
+ }
+}

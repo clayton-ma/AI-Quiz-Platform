@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AD$ and $BC$ meet at $E$. If $CE:EB=3:1$, then area of $\\triangle ABD$ : area of $\\triangle CDE=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     0.4,
+     4
+    ],
+    "B": [
+     3.8,
+     4
+    ],
+    "C": [
+     -2.6,
+     0
+    ],
+    "D": [
+     7.6,
+     0
+    ],
+    "E": [
+     2.2,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      2.45
+     ],
+     "text": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      4
+     ],
+     "to": [
+      2.27,
+      4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      4
+     ],
+     "to": [
+      3.8,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.6,
+      0
+     ],
+     "to": [
+      3.01,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      0
+     ],
+     "to": [
+      7.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$1:1$.",
+   "$1:3$.",
+   "$2:3$.",
+   "$4:9$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AB\\parallel CD$, so $\\triangle ABE\\sim\\triangle DCE$ with ratio $EB:EC=1:3$. Let area of $\\triangle ABE=1$; then area of $\\triangle CDE=9$.",
+   "$\\triangle BDE$ and $\\triangle CDE$ have the same height from $D$, so area of $\\triangle BDE=\\dfrac13\\times9=3$.",
+   "Area of $\\triangle ABD=1+3=4$, so the ratio is $4:9$."
+  ]
+ }
+}

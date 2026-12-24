@@ -1,0 +1,200 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a rectangular block. $EG$ and $FH$ meet at $X$. $M$ is the mid-point of $EH$. Which of the following makes the greatest angle with the plane $ABCD$?",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     8,
+     0,
+     0
+    ],
+    "C": [
+     8,
+     6,
+     0
+    ],
+    "D": [
+     0,
+     6,
+     0
+    ],
+    "F": [
+     0,
+     0,
+     10
+    ],
+    "G": [
+     8,
+     0,
+     10
+    ],
+    "H": [
+     8,
+     6,
+     10
+    ],
+    "E": [
+     0,
+     6,
+     10
+    ],
+    "X": [
+     4,
+     3,
+     10
+    ],
+    "M": [
+     4,
+     6,
+     10
+    ],
+    "t8": [
+     4,
+     -1.4,
+     0
+    ],
+    "t6": [
+     9.3,
+     2,
+     -0.8
+    ],
+    "t10": [
+     9.9,
+     6,
+     5
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "X",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": "t8",
+     "text": "8 cm"
+    },
+    {
+     "type": "text",
+     "at": "t6",
+     "text": "6 cm"
+    },
+    {
+     "type": "text",
+     "at": "t10",
+     "text": "10 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$AG$",
+   "$AH$",
+   "$AM$",
+   "$AX$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "All of $G$, $H$, $M$, $X$ are $10\\text{ cm}$ above the plane $ABCD$, so the line whose foot is nearest to $A$ makes the greatest angle.",
+   "Horizontal distances from $A$: to below $G$: $8$; below $H$: $\\sqrt{8^2+6^2}=10$; below $M$: $\\sqrt{4^2+6^2}=\\sqrt{52}$; below $X$: $\\sqrt{4^2+3^2}=5$.",
+   "$AX$ has the shortest horizontal distance, so it makes the greatest angle."
+  ]
+ }
+}

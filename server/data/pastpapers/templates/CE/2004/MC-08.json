@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\begin{cases}pq+2q=10\\\\4p+q=14\\end{cases}$, then $q=$",
+  "choices": [
+   "$2$.",
+   "$3$.",
+   "$\\dfrac{-3}{2}$ or $3$.",
+   "$2$ or $20$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$q=14-4p$",
+   "$p(14-4p)+2(14-4p)=10\\Rightarrow-4p^2+6p+18=0\\Rightarrow2p^2-3p-9=0$",
+   "$(2p+3)(p-3)=0\\Rightarrow p=-\\dfrac32$ or $3$.",
+   "$q=14-4p=20$ or $2$."
+  ]
+ }
+}

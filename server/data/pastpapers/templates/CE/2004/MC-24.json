@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle $ABC$. Find $x$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.5321,
+     1.2856
+    ],
+    "B": [
+     -1.7321,
+     1
+    ],
+    "C": [
+     -1.6383,
+     -1.1472
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "O",
+     "label": "35°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$17.5^\\circ$",
+   "$27.5^\\circ$",
+   "$35^\\circ$",
+   "$55^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$OA=OB$, so $\\angle OAB=35^\\circ$ and $\\angle AOB=180^\\circ-2(35^\\circ)=110^\\circ$.",
+   "$x=\\dfrac12\\angle AOB=55^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference)"
+  ]
+ }
+}

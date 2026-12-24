@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "k": 3
+  },
+  "stem": "A box contains two kinds of coins: $\\$5$ and $\\$2$. The ratio of the number of $\\$5$ coins to the number of $\\$2$ coins is $4:5$. If the total value of the coins is $\\${{30*k}}$, then the total number of coins in the box is",
+  "choices": [
+   "${{3*k}}$.",
+   "${{6*k}}$.",
+   "${{9*k}}$.",
+   "${{12*k}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let there be $4n$ $\\$5$ coins and $5n$ $\\$2$ coins.",
+   "$5(4n)+2(5n)=30n={{30*k}}\\Rightarrow n={{k}}$",
+   "Total number $=9n={{9*k}}$"
+  ]
+ }
+}

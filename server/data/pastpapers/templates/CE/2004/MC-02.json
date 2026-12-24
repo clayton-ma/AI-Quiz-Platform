@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x=\\dfrac{y-2x}{2y}$, then $y=$",
+  "choices": [
+   "$\\dfrac{2x}{1-2x}$.",
+   "$\\dfrac{2x}{2x-1}$.",
+   "$\\dfrac{1-2x}{2x}$.",
+   "$\\dfrac{2x-1}{2x}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$2xy=y-2x$",
+   "$2x=y-2xy=y(1-2x)$",
+   "$y=\\dfrac{2x}{1-2x}$"
+  ]
+ }
+}

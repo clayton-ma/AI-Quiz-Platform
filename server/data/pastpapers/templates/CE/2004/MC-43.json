@@ -1,0 +1,217 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following shaded regions may represent the solution of $x\\le y-2$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         2
+        ],
+        [
+         2,
+         -3
+        ],
+        [
+         -3,
+         -3
+        ]
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-x - 1",
+       "domain": [
+        -3,
+        3
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         2
+        ],
+        [
+         2,
+         -3
+        ],
+        [
+         3,
+         -3
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         -3,
+         3
+        ]
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-x - 1",
+       "domain": [
+        -3,
+        3
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         -1
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         3,
+         -3
+        ],
+        [
+         -3,
+         -3
+        ]
+       ]
+      },
+      {
+       "type": "function",
+       "y": "x + 2",
+       "domain": [
+        -3,
+        3
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         -1
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         -3,
+         3
+        ]
+       ]
+      },
+      {
+       "type": "function",
+       "y": "x + 2",
+       "domain": [
+        -3,
+        3
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x\\le y-2\\iff y\\ge x+2$.",
+   "The boundary $y=x+2$ has positive slope and $y$-intercept $2$.",
+   "$y\\ge x+2$ is the region above (to the upper left of) the line: D."
+  ]
+ }
+}

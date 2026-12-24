@@ -1,0 +1,177 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ and $AGFE$ are straight lines. If $BC=2\\text{ cm}$, $CD=3\\text{ cm}$, $BG=6\\text{ cm}$ and $CF=10\\text{ cm}$, then $DE=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     6,
+     8
+    ],
+    "B": [
+     3.75,
+     5
+    ],
+    "C": [
+     2.25,
+     3
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     8,
+     0
+    ],
+    "F": [
+     7.25,
+     3
+    ],
+    "G": [
+     6.75,
+     5
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.75,
+      5
+     ],
+     "to": [
+      5.4,
+      5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.25,
+      5
+     ],
+     "to": [
+      6.75,
+      5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.25,
+      3
+     ],
+     "to": [
+      5,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.75,
+      3
+     ],
+     "to": [
+      7.25,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.25,
+      5.6
+     ],
+     "text": "6 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.75,
+      3.6
+     ],
+     "text": "10 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      4
+     ],
+     "text": "2 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.175,
+      1.5
+     ],
+     "text": "3 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$12\\text{ cm}$.",
+   "$14\\text{ cm}$.",
+   "$15\\text{ cm}$.",
+   "$16\\text{ cm}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle ABG\\sim\\triangle ACF$, so $\\dfrac{AB}{AB+2}=\\dfrac{6}{10}$, giving $10AB=6AB+12$ and $AB=3\\text{ cm}$.",
+   "$AD=3+2+3=8\\text{ cm}$",
+   "$\\triangle ABG\\sim\\triangle ADE$: $DE=6\\times\\dfrac{8}{3}=16\\text{ cm}$"
+  ]
+ }
+}

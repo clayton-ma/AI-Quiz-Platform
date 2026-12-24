@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the cube $ABCDEFGH$ of side $2\\text{ cm}$. $X$ and $Y$ are the mid-points of $AB$ and $GH$ respectively. Find $XY$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     2
+    ],
+    "B": [
+     2,
+     0,
+     2
+    ],
+    "C": [
+     2,
+     2,
+     2
+    ],
+    "D": [
+     0,
+     2,
+     2
+    ],
+    "F": [
+     0,
+     0,
+     0
+    ],
+    "G": [
+     2,
+     0,
+     0
+    ],
+    "H": [
+     2,
+     2,
+     0
+    ],
+    "E": [
+     0,
+     2,
+     0
+    ],
+    "X": [
+     1,
+     0,
+     2
+    ],
+    "Y": [
+     2,
+     1,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "X",
+    "Y"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "Y",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$3\\text{ cm}$",
+   "$2\\sqrt2\\text{ cm}$",
+   "$\\sqrt5\\text{ cm}$",
+   "$\\sqrt6\\text{ cm}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $X'$ be the point on the bottom face directly below $X$ (the mid-point of $FG$). Then $XX'=2$.",
+   "$X'G=1$ and $GY=1$ with $\\angle X'GY=90^\\circ$, so $X'Y^2=1^2+1^2=2$.",
+   "$XY=\\sqrt{XX'^2+X'Y^2}=\\sqrt{4+2}=\\sqrt6\\text{ cm}$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $5=10^a$ and $7=10^b$, then $\\log\\dfrac{7}{50}=$",
+  "choices": [
+   "$b-a-1$.",
+   "$b-a+1$.",
+   "$\\dfrac ba$.",
+   "$\\dfrac{b}{a+1}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\log5=a$ and $\\log7=b$.",
+   "$\\log\\dfrac{7}{50}=\\log7-\\log5-\\log10=b-a-1$"
+  ]
+ }
+}

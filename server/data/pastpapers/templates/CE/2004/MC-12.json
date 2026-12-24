@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The marked price of a book is $20\\%$ above the cost. If the book is sold at a $10\\%$ discount on the marked price, then the percentage profit is",
+  "choices": [
+   "$2\\%$.",
+   "$8\\%$.",
+   "$10\\%$.",
+   "$18\\%$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the cost be $\\$100$. Marked price $=\\$120$.",
+   "Selling price $=120\\times0.9=\\$108$.",
+   "Profit $=8\\%$"
+  ]
+ }
+}

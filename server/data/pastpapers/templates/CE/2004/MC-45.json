@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OAB$ is a sector. The perimeter and the area of the sector are $x\\text{ cm}$ and $y\\text{ cm}^2$ respectively. If $x=y$, then $\\overset{\\frown}{AB}=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2,
+     3.4641
+    ],
+    "B": [
+     4,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 4,
+     "from": 0,
+     "to": 60
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2
+     ],
+     "text": "10 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$5\\text{ cm}$.",
+   "$10\\text{ cm}$.",
+   "$\\dfrac{5\\pi}{3}\\text{ cm}$.",
+   "$\\dfrac{10\\pi}{3}\\text{ cm}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let the arc length be $s\\text{ cm}$. Perimeter $=20+s$.",
+   "Area $=\\dfrac12\\times10\\times s=5s$ (since area $=\\dfrac12r^2\\theta$ and $s=r\\theta$).",
+   "$20+s=5s\\Rightarrow s=5$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $81$, $a$, $b$, $3$ is a geometric sequence, then $b-a=$",
+  "choices": [
+   "$-18$.",
+   "$18$.",
+   "$-26$.",
+   "$26$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$81r^3=3\\Rightarrow r^3=\\dfrac1{27}\\Rightarrow r=\\dfrac13$",
+   "$a=27$ and $b=9$.",
+   "$b-a=-18$"
+  ]
+ }
+}

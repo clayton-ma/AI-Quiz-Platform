@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the area of a regular 10-sided polygon is $123\\text{ cm}^2$, find the length of the side of the 10-sided polygon. Give the answer correct to the nearest $0.1\\text{ cm}$.",
+  "choices": [
+   "$3.9\\text{ cm}$",
+   "$4.0\\text{ cm}$",
+   "$6.8\\text{ cm}$",
+   "$8.0\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Split the polygon into $10$ isosceles triangles with apex angle $36^\\circ$. Each has area $12.3\\text{ cm}^2$.",
+   "For side $s$, the height of each triangle is $\\dfrac{s}{2\\tan18^\\circ}$, so $\\dfrac12\\cdot s\\cdot\\dfrac{s}{2\\tan18^\\circ}=12.3$.",
+   "$s^2=49.2\\tan18^\\circ\\approx15.99\\Rightarrow s\\approx4.0\\text{ cm}$"
+  ]
+ }
+}

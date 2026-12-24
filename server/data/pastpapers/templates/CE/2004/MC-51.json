@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $TS$, $SQ$ and $QP$ are tangents to the circle at $T$, $R$ and $P$ respectively. If $TS\\parallel PQ$, $TS=3$ and $QP=12$, then the radius of the circle is",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "T": [
+     0,
+     6
+    ],
+    "P": [
+     0,
+     -6
+    ],
+    "S": [
+     3,
+     6
+    ],
+    "Q": [
+     12,
+     -6
+    ],
+    "R": [
+     4.8,
+     3.6
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "T",
+    "P",
+    "S",
+    "Q",
+    "R"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 6
+    },
+    {
+     "type": "segment",
+     "from": [
+      -7,
+      6
+     ],
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -7,
+      -6
+     ],
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "Q"
+    }
+   ]
+  },
+  "choices": [
+   "$4.5$.",
+   "$6$.",
+   "$7.5$.",
+   "$9$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Tangents from an external point are equal: $SR=ST=3$ and $QR=QP=12$, so $SQ=15$.",
+   "$TS\\parallel PQ$, so $TP$ is a diameter perpendicular to both. Drop a perpendicular from $S$ to $PQ$: its horizontal run is $12-3=9$.",
+   "$TP=\\sqrt{15^2-9^2}=12$, so the radius is $6$."
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{2^{2n}\\cdot9^n}{3^n}=$",
+  "choices": [
+   "$6^{2n}$.",
+   "$6^{3n}$.",
+   "$12^n$.",
+   "$12^{2n}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$2^{2n}\\cdot9^n=4^n\\cdot9^n=36^n$",
+   "$\\dfrac{36^n}{3^n}=12^n$"
+  ]
+ }
+}

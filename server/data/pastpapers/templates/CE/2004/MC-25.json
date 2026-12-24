@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ meet at $E$. If $AD=4$, $AE=2$, $EC=5$ and $BE=4$, then $BC=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.3473,
+     1.9696
+    ],
+    "B": [
+     2.8235,
+     2.8333
+    ],
+    "C": [
+     0.8682,
+     -4.924
+    ],
+    "D": [
+     -1.7647,
+     -1.7708
+    ],
+    "E": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      2.2014,
+      -1.135
+     ],
+     "r": 4.0168
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.406,
+      0.1994
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1263,
+      1.0848
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3117,
+      1.7666
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7841,
+      -2.462
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$6$.",
+   "$7$.",
+   "$8$.",
+   "$10$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle DAE=\\angle CBE$ ($\\angle$s in the same segment) and $\\angle AED=\\angle BEC$ (vert. opp. $\\angle$s), so $\\triangle AED\\sim\\triangle BEC$.",
+   "$\\dfrac{BC}{AD}=\\dfrac{BE}{AE}=\\dfrac42=2$",
+   "$BC=2\\times4=8$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\dfrac3x-\\dfrac2y}{\\dfrac{4x}{y}-\\dfrac{9y}{x}}=$",
+  "choices": [
+   "$\\dfrac{1}{2x-3y}$.",
+   "$\\dfrac{1}{2x+3y}$.",
+   "$\\dfrac{-1}{2x-3y}$.",
+   "$\\dfrac{-1}{2x+3y}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Multiply the numerator and the denominator by $xy$: $\\dfrac{3y-2x}{4x^2-9y^2}$.",
+   "$=\\dfrac{-(2x-3y)}{(2x-3y)(2x+3y)}=\\dfrac{-1}{2x+3y}$"
+  ]
+ }
+}

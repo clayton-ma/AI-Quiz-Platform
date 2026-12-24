@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "If the equation ${{p^2}}x^2+kx+{{q^2}}=0$ has equal positive roots, then $k=$",
+  "choices": [
+   "${{-p*q}}$.",
+   "${{p*q}}$.",
+   "${{-2*p*q}}$.",
+   "${{2*p*q}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Equal roots: $\\Delta=k^2-4({{p^2}})({{q^2}})=0\\Rightarrow k=\\pm{{2*p*q}}$.",
+   "The roots are positive, so their sum $-\\dfrac{k}{ {{p^2}} }>0$, i.e. $k<0$.",
+   "$k={{-2*p*q}}$"
+  ]
+ }
+}
