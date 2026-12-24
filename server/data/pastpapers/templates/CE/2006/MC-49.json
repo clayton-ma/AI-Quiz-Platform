@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is an acute-angled triangle, $AB=AC$ and $D$ is a point lying on $BC$ such that $AD$ is perpendicular to $BC$. Which of the following must be true?\nI. The circumcentre of $\\triangle ABC$ lies on $AD$.\nII. The orthocentre of $\\triangle ABC$ lies on $AD$.\nIII. The centroid of $\\triangle ABC$ lies on $AD$.",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -1.5,
+     0
+    ],
+    "C": [
+     1.5,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "In an isosceles triangle, $AD$ is the perpendicular bisector of $BC$, the altitude from $A$ and the median from $A$.",
+   "So the circumcentre (on the perpendicular bisector), the orthocentre (on the altitude) and the centroid (on the median) all lie on $AD$."
+  ]
+ }
+}

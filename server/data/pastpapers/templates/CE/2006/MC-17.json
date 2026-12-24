@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the area of the trapezium $ABCD$ is",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     38,
+     0
+    ],
+    "C": [
+     8,
+     15
+    ],
+    "D": [
+     0,
+     15
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      21,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": [
+      5,
+      15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      15
+     ],
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.2,
+      7.5
+     ],
+     "text": "15 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      6.6
+     ],
+     "text": "17 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      19,
+      -2
+     ],
+     "text": "38 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$345\\text{ cm}^2$.",
+   "$349\\text{ cm}^2$.",
+   "$690\\text{ cm}^2$.",
+   "$698\\text{ cm}^2$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$DC=\\sqrt{17^2-15^2}=8\\text{ cm}$ (Pythagoras' theorem in $\\triangle ACD$).",
+   "Area $=\\dfrac{(8+38)\\times15}{2}=345\\text{ cm}^2$"
+  ]
+ }
+}

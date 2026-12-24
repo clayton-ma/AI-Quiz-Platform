@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 3
+  },
+  "stem": "If $f(x)=\\dfrac{x}{1+x}$, then $f({{a}})\\,f\\!\\left(\\dfrac1{ {{a}} }\\right)=$",
+  "choices": [
+   "${{texfrac(a, (a + 1)^2)}}$.",
+   "$\\dfrac12$.",
+   "${{texfrac(a, a + 1)}}$.",
+   "$1$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$f({{a}})=\\dfrac{ {{a}} }{ {{a + 1}} }$ and $f\\!\\left(\\dfrac1{ {{a}} }\\right)=\\dfrac{\\frac1{ {{a}} }}{1+\\frac1{ {{a}} }}=\\dfrac{1}{ {{a + 1}} }$",
+   "Product $=\\dfrac{ {{a}} }{ {{(a + 1)^2}} }$"
+  ]
+ }
+}

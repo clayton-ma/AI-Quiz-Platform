@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ and $AED$ are straight lines. If $AB=8\\text{ cm}$, $BC=4\\text{ cm}$ and $CD=9\\text{ cm}$, then $BE=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     6.6,
+     9
+    ],
+    "B": [
+     2.2,
+     3
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     9,
+     0
+    ],
+    "E": [
+     8.2,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      5.4,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.3,
+      3
+     ],
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": [
+      4.7,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      0
+     ],
+     "to": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      6.6
+     ],
+     "text": "8 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      1.7
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      -0.7
+     ],
+     "text": "9 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{32}{9}\\text{ cm}$.",
+   "$\\dfrac92\\text{ cm}$.",
+   "$5\\text{ cm}$.",
+   "$6\\text{ cm}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$BE\\parallel CD$, so $\\triangle ABE\\sim\\triangle ACD$.",
+   "$\\dfrac{BE}{CD}=\\dfrac{AB}{AC}\\Rightarrow\\dfrac{BE}{9}=\\dfrac{8}{12}\\Rightarrow BE=6\\text{ cm}$"
+  ]
+ }
+}

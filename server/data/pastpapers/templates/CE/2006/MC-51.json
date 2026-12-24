@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     5
+    ]
+   }
+  },
+  "original": {
+   "h": 3,
+   "k": 5,
+   "q": 4
+  },
+  "constraints": [
+   "h != k",
+   "k != q"
+  ],
+  "stem": "A circle $C$ cuts the $y$-axis at $A$ and $B$. If $AB={{2*q}}$ and the coordinates of the centre of $C$ are $(-{{h}},{{k}})$, then the equation of $C$ is",
+  "choices": [
+   "$x^2+y^2+{{2*h}}x-{{2*k}}y=0$.",
+   "$x^2+y^2-{{2*h}}x+{{2*k}}y=0$.",
+   "$x^2+y^2+{{2*h}}x-{{2*k}}y{{k^2 - q^2 | signed}}=0$.",
+   "$x^2+y^2-{{2*h}}x+{{2*k}}y{{k^2 - q^2 | signed}}=0$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The distance from the centre to the $y$-axis is ${{h}}$ and half the chord is ${{q}}$, so $r^2={{h}}^2+{{q}}^2={{h^2 + q^2}}$.",
+   "$(x+{{h}})^2+(y-{{k}})^2={{h^2 + q^2}}$",
+   "$x^2+y^2+{{2*h}}x-{{2*k}}y{{k^2 - q^2 | signed}}=0$"
+  ]
+ }
+}

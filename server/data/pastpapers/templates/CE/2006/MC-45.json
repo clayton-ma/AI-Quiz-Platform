@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the length of a side of a regular tetrahedron is $3\\text{ cm}$, then the height of the tetrahedron is",
+  "choices": [
+   "$3\\text{ cm}$.",
+   "$\\sqrt3\\text{ cm}$.",
+   "$\\sqrt6\\text{ cm}$.",
+   "$\\dfrac{3\\sqrt3}{2}\\text{ cm}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The foot of the height is the centroid of the base. Its distance from a vertex is $\\dfrac23\\times\\dfrac{\\sqrt3}{2}\\times3=\\sqrt3\\text{ cm}$.",
+   "Height $=\\sqrt{3^2-(\\sqrt3)^2}=\\sqrt6\\text{ cm}$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$ and $b$ be positive numbers. If $\\log\\dfrac{a}{10}=2\\log b$, then $a=$",
+  "choices": [
+   "$10b^2$.",
+   "$20b$.",
+   "$b^2+10$.",
+   "$2b+10$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\log\\dfrac{a}{10}=\\log b^2$",
+   "$\\dfrac{a}{10}=b^2\\Rightarrow a=10b^2$"
+  ]
+ }
+}

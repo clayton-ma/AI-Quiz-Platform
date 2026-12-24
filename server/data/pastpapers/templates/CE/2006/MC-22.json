@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0^\\circ<\\theta<45^\\circ$, which of the following must be true?\nI. $\\tan\\theta<\\cos\\theta$\nII. $\\sin\\theta<\\tan\\theta$\nIII. $\\sin\\theta<\\cos\\theta$",
+  "choices": [
+   "I only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I: for $\\theta=40^\\circ$, $\\tan40^\\circ\\approx0.839>\\cos40^\\circ\\approx0.766$ ✗",
+   "II: $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}>\\sin\\theta$ since $0<\\cos\\theta<1$ ✓",
+   "III: for $0^\\circ<\\theta<45^\\circ$, $\\sin\\theta<\\sin45^\\circ=\\cos45^\\circ<\\cos\\theta$ ✓"
+  ]
+ }
+}

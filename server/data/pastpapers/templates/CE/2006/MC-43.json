@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$, $b$ and $c$ be positive integers. If $b=\\sqrt{ac}$, which of the following must be true?\nI. $\\log a^2,\\ \\log b^2,\\ \\log c^2$ is an arithmetic sequence.\nII. $a^3,\\ b^3,\\ c^3$ is a geometric sequence.\nIII. $4^a,\\ 4^b,\\ 4^c$ is a geometric sequence.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$b^2=ac$.",
+   "I: $\\log a^2+\\log c^2=\\log(ac)^2=\\log b^4=2\\log b^2$ ✓",
+   "II: $a^3c^3=(ac)^3=b^6=(b^3)^2$ ✓",
+   "III: it would need $4^a4^c=4^{2b}$, i.e. $a+c=2b$, which fails e.g. for $a=1,b=2,c=4$ ✗"
+  ]
+ }
+}

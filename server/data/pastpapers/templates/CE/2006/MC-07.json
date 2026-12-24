@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=f(x)$. If $f(x)$ is a quadratic function, then $f(x)=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -2.4,
+    6.4,
+    -3.6,
+    5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "0.5*(x + 1)*(x - 4)",
+     "domain": [
+      -1.9,
+      5.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      -0.4
+     ],
+     "text": "−1"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      -0.45
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      -2
+     ],
+     "text": "−2"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      4.2
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac12(x+1)(x-4)$.",
+   "$2(x+1)(x-4)$.",
+   "$\\dfrac12(x-1)(x+4)$.",
+   "$2(x-1)(x+4)$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The $x$-intercepts are $-1$ and $4$: $f(x)=a(x+1)(x-4)$.",
+   "The $y$-intercept is $-2$: $a(1)(-4)=-2\\Rightarrow a=\\dfrac12$."
+  ]
+ }
+}

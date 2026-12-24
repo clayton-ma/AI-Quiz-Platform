@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "c": {
+    "expr": "a*b*2"
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 3
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "If the straight line ${{a}}x-{{b}}y={{c}}$ cuts the $x$-axis and the $y$-axis at $A$ and $B$ respectively, then the coordinates of the mid-point of $AB$ are",
+  "choices": [
+   "$({{b}},{{-a}})$.",
+   "$({{-b}},{{a}})$.",
+   "$({{a}},{{-b}})$.",
+   "$({{-a}},{{b}})$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$A=({{2*b}},0)$ and $B=(0,{{-2*a}})$.",
+   "Mid-point $=\\left(\\dfrac{ {{2*b}} }{2},\\dfrac{ {{-2*a}} }{2}\\right)=({{b}},{{-a}})$"
+  ]
+ }
+}

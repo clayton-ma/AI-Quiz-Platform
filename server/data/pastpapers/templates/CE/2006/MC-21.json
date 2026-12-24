@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$2\\sin(90^\\circ-\\theta)\\sin60^\\circ-\\cos0^\\circ\\cos\\theta=$",
+  "choices": [
+   "$\\sin\\theta$.",
+   "$\\sqrt3\\sin\\theta$.",
+   "$\\sqrt3\\cos\\theta$.",
+   "$(\\sqrt3-1)\\cos\\theta$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$=2\\cos\\theta\\cdot\\dfrac{\\sqrt3}{2}-1\\cdot\\cos\\theta$",
+   "$=\\sqrt3\\cos\\theta-\\cos\\theta=(\\sqrt3-1)\\cos\\theta$"
+  ]
+ }
+}

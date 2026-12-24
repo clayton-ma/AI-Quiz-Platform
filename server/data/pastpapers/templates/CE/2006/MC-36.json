@@ -1,0 +1,326 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The scatter diagram below shows the relation between $x$ and $y$. Which of the following may represent the relation between $x$ and $y$?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -0.4,
+    5,
+    -0.4,
+    5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      3.9485
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5652,
+      3.6396
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7778,
+      3.7133
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8121,
+      3.6348
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9059,
+      3.4338
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.958,
+      3.5418
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.0453,
+      3.2671
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2376,
+      3.3824
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2994,
+      2.9033
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3692,
+      3.1206
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.547,
+      2.9222
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6272,
+      2.6544
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6959,
+      2.8271
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7395,
+      2.4176
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9552,
+      2.5695
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9456,
+      2.2971
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2231,
+      2.2581
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.168,
+      2.1943
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4432,
+      1.9413
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5346,
+      1.6824
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6006,
+      1.969
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7499,
+      1.6005
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6962,
+      1.7488
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9553,
+      1.6069
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.0685,
+      1.5333
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.0577,
+      1.1525
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1974,
+      0.929
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3675,
+      1.2248
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3503,
+      1.1381
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3831,
+      0.9261
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.676,
+      0.7599
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7244,
+      0.6317
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.862,
+      0.4859
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9798,
+      0.66
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9822,
+      0.4586
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1016,
+      0.0578
+     ],
+     "text": "×"
+    }
+   ]
+  },
+  "choices": [
+   "$y$ varies directly as $x^2$.",
+   "$y$ decreases when $x$ increases.",
+   "$x$ increases when $y$ increases.",
+   "$x$ remains unchanged when $y$ increases."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The points fall from the upper left to the lower right: a negative linear relation.",
+   "So $y$ decreases when $x$ increases."
+  ]
+ }
+}

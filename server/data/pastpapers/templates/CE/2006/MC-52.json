@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "One letter is chosen randomly from each of the two words 'FORTY' and 'FIFTY'. Find the probability that the two letters chosen are the same.",
+  "choices": [
+   "$0.08$",
+   "$0.16$",
+   "$0.32$",
+   "$0.48$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "There are $5\\times5=25$ equally likely pairs.",
+   "Same letter: F ($1\\times2=2$ ways), T ($1$), Y ($1$): $4$ ways.",
+   "Probability $=\\dfrac{4}{25}=0.16$"
+  ]
+ }
+}

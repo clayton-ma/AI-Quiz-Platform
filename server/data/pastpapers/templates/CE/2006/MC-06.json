@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "k2": {
+    "expr": "k^2"
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Which of the following is an identity / are identities?\nI. $x^2-{{k2}}=0$\nII. $x^2-{{k2}}=(x-{{k}})^2$\nIII. $x^2-{{k2}}=(x+{{k}})(x-{{k}})$",
+  "choices": [
+   "II only",
+   "III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I is true only for $x=\\pm{{k}}$: an equation, not an identity.",
+   "II: $(x-{{k}})^2=x^2-{{2*k}}x+{{k2}}\\ne x^2-{{k2}}$ in general.",
+   "III: $(x+{{k}})(x-{{k}})=x^2-{{k2}}$ for all $x$ — an identity."
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the points $(0,0)$, $(2,0)$ and $(1,b)$ are the vertices of an equilateral triangle, then $b=$",
+  "choices": [
+   "$1$.",
+   "$\\sqrt3$.",
+   "$1$ or $-1$.",
+   "$\\sqrt3$ or $-\\sqrt3$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The side is $2$, so $1^2+b^2=2^2$.",
+   "$b^2=3\\Rightarrow b=\\pm\\sqrt3$ (the third vertex may be above or below the $x$-axis)."
+  ]
+ }
+}

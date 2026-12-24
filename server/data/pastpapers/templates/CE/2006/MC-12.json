@@ -1,0 +1,306 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     5,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 6
+  },
+  "stem": "In the figure, the 1st pattern consists of $3$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+3)$ dots to the $n$th pattern. Find the number of dots in the {{k}}th pattern.",
+  "figure": {
+   "width": 340,
+   "vary": false,
+   "view": [
+    -0.4,
+    9.8,
+    -0.4,
+    2
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.5,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.6,
+      1
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.1,
+      1
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.6,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.1,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.6,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.6,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.1,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.6,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.8,
+      1.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.3,
+      1.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.8,
+      1.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.8,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.3,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.8,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.3,
+      0
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.8,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.3,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.8,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.3,
+      0.5
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.8,
+      1
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.3,
+      1
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.8,
+      1
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.3,
+      1
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0.8
+     ],
+     "to": [
+      2.1,
+      0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0.8
+     ],
+     "to": [
+      5.300000000000001,
+      0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.8,
+      0.8
+     ],
+     "to": [
+      8.7,
+      0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9.3,
+      0.8
+     ],
+     "text": "…"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{(k - 1)*(k + 1)}}$",
+    "value": "(k - 1)*(k + 1)"
+   },
+   {
+    "text": "${{(k - 1)*(k + 1) + 2}}$",
+    "value": "(k - 1)*(k + 1) + 2"
+   },
+   {
+    "text": "${{k*(k + 2)}}$",
+    "value": "k*(k + 2)"
+   },
+   {
+    "text": "${{k*(k + 2) + 2}}$",
+    "value": "k*(k + 2) + 2"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The numbers of dots are $3,8,15,24,\\dots$, i.e. $1\\times3,\\ 2\\times4,\\ 3\\times5,\\ 4\\times6,\\dots$",
+   "The $n$th pattern has $n(n+2)$ dots.",
+   "The {{k}}th pattern has ${{k}}\\times{{k + 2}}={{k*(k + 2)}}$ dots."
+  ]
+ }
+}

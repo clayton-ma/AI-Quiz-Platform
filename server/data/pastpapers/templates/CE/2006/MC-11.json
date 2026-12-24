@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "rt": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     6
+    ]
+   }
+  },
+  "original": {
+   "p": 14,
+   "rt": 4,
+   "n": 5
+  },
+  "constraints": [
+   "abs((round(1000*p*((1 + rt/100)^(n - 1) - 1))) - (10*p*rt*n)) > 1e-9",
+   "abs((round(1000*p*((1 + rt/100)^(n - 1) - 1))) - (round(1000*p*((1 + rt/100)^n - 1)))) > 1e-9",
+   "abs((10*p*rt*n) - (round(1000*p*((1 + rt/100)^n - 1)))) > 1e-9"
+  ],
+  "stem": "A sum of $\\${{p}}\\,000$ is deposited at ${{rt}}\\%$ per annum for ${{n}}$ years, compounded yearly. Find the interest correct to the nearest dollar.",
+  "choices": [
+   {
+    "text": "$\\${{round(1000*p*((1 + rt/100)^(n - 1) - 1)) | sep}}$",
+    "value": "round(1000*p*((1 + rt/100)^(n - 1) - 1))"
+   },
+   {
+    "text": "$\\${{10*p*rt*n | sep}}$",
+    "value": "10*p*rt*n"
+   },
+   {
+    "text": "$\\${{round(1000*p*((1 + rt/100)^n - 1)) | sep}}$",
+    "value": "round(1000*p*((1 + rt/100)^n - 1))"
+   },
+   {
+    "text": "$\\${{round(1000*p*((1 + rt/100)^n - 1)) + 1 | sep}}$",
+    "value": "round(1000*p*((1 + rt/100)^n - 1)) + 1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Amount $={{1000*p}}(1+{{rt}}\\%)^{ {{n}} }\\approx\\${{1000*p*(1 + rt/100)^n | dp(2)}}$",
+   "Interest $\\approx{{1000*p*(1 + rt/100)^n | dp(2)}}-{{1000*p}}\\approx\\${{round(1000*p*((1 + rt/100)^n - 1)) | sep}}$"
+  ]
+ }
+}

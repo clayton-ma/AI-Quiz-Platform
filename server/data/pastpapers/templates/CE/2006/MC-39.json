@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Convert the decimal number $2^{13}+2^4+3$ to a binary number.",
+  "choices": [
+   "$1000000000111_2$",
+   "$1000000001011_2$",
+   "$10000000010011_2$",
+   "$100000000100011_2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$2^4+3=19=10011_2$",
+   "$2^{13}$ is $1$ followed by $13$ zeros, so the number is $10000000010011_2$ ($14$ digits)."
+  ]
+ }
+}

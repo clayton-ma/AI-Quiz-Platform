@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$pr+qr-ps-qs=$",
+  "choices": [
+   "$(p+q)(r-s)$.",
+   "$(p+q)(s-r)$.",
+   "$(p-q)(r-s)$.",
+   "$(p-q)(s-r)$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$=r(p+q)-s(p+q)$",
+   "$=(p+q)(r-s)$"
+  ]
+ }
+}

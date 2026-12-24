@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     6,
+     12,
+     18
+    ]
+   }
+  },
+  "original": {
+   "a": 6
+  },
+  "stem": "Let $O$ be the origin. If the coordinates of the points $A$ and $B$ are $({{a}},0)$ and $(0,{{a}})$ respectively, then the coordinates of the in-centre of $\\triangle ABO$ are",
+  "choices": [
+   "$(0,0)$.",
+   "$({{a/3}},{{a/3}})$.",
+   "$({{a/2}},{{a/2}})$.",
+   "$({{a}}-{{a/2}}\\sqrt2,{{a}}-{{a/2}}\\sqrt2)$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The in-centre is $(r,r)$, where $r$ is the inradius of the right-angled triangle.",
+   "$r=\\dfrac{OA+OB-AB}{2}=\\dfrac{ {{a}}+{{a}}-{{a}}\\sqrt2}{2}={{a}}-{{a/2}}\\sqrt2$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\{x-6,\\ x-3,\\ x+4,\\ x+5\\}$ and $\\{x-8,\\ x-1,\\ x+2,\\ x+9\\}$ are two groups of numbers. Which of the following is/are true?\nI. The two groups of numbers have the same mean.\nII. The two groups of numbers have the same median.\nIII. The two groups of numbers have the same range.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Means: $x+0$ and $x+\\dfrac12$ ✗",
+   "Medians: $\\dfrac{(x-3)+(x+4)}{2}=x+\\dfrac12$ and $\\dfrac{(x-1)+(x+2)}{2}=x+\\dfrac12$ ✓",
+   "Ranges: $11$ and $17$ ✗"
+  ]
+ }
+}

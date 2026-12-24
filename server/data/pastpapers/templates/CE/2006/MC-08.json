@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "b": {
+    "expr": "a*s"
+   }
+  },
+  "original": {
+   "a": 3,
+   "s": 7
+  },
+  "constraints": [
+   "s != a"
+  ],
+  "stem": "Solve ${{a}}x^2={{b}}x$.",
+  "choices": [
+   "$x={{a}}$",
+   "$x={{s}}$",
+   "$x=0$ or $x={{a}}$",
+   "$x=0$ or $x={{s}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "${{a}}x^2-{{b}}x=0\\Rightarrow{{a}}x(x-{{s}})=0$",
+   "$x=0$ or $x={{s}}$ (do not divide by $x$: that loses the root $0$)."
+  ]
+ }
+}

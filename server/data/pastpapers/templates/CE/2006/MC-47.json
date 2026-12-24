@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. $A$ and $B$ are points lying on the circle. If $AOC$ is a straight line and $BC$ is a tangent to the circle, then the radius of the circle is",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.7321,
+     0
+    ],
+    "B": [
+     -0.866,
+     1.5
+    ],
+    "C": [
+     -3.4641,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1.7321
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "point",
+     "at": "O"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.3,
+      1.15
+     ],
+     "text": "3"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac32$.",
+   "$\\sqrt3$.",
+   "$2\\sqrt3$.",
+   "$3\\sqrt3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Join $OB$. $OA=OB$, so $\\angle OBA=30^\\circ$ and $\\angle BOC=60^\\circ$ (ext. $\\angle$ of $\\triangle$).",
+   "$OB\\perp BC$ (tangent $\\perp$ radius), so $\\tan60^\\circ=\\dfrac{BC}{OB}$.",
+   "$OB=\\dfrac{3}{\\sqrt3}=\\sqrt3$"
+  ]
+ }
+}

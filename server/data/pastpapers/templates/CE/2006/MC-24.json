@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right prism $ABCDEF$ with a right-angled triangle as the cross-section. The angle between $BD$ and the plane $CDEF$ is",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     8,
+     0,
+     0
+    ],
+    "E": [
+     0,
+     3,
+     0
+    ],
+    "F": [
+     8,
+     3,
+     0
+    ],
+    "D": [
+     0,
+     3,
+     3
+    ],
+    "C": [
+     8,
+     3,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$\\angle BDE$.",
+   "$\\angle BDF$.",
+   "$\\angle DBE$.",
+   "$\\angle DBF$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$BF\\perp CF$ and $BF\\perp EF$, so $BF$ is perpendicular to the plane $CDEF$.",
+   "The projection of $BD$ on the plane $CDEF$ is $DF$, so the required angle is $\\angle BDF$."
+  ]
+ }
+}

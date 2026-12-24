@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "c": {
+    "int": [
+     3,
+     11
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 5,
+   "c": 7
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "If ${{a}}x-{{b}}y={{c}}$, then $y=$",
+  "choices": [
+   "$\\dfrac{ {{b}} }{ {{a}}x-{{c}} }$.",
+   "$\\dfrac{ {{b}} }{ {{a}}x+{{c}} }$.",
+   "$\\dfrac{ {{a}}x-{{c}} }{ {{b}} }$.",
+   "$\\dfrac{ {{a}}x+{{c}} }{ {{b}} }$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{b}}y={{a}}x-{{c}}$",
+   "$y=\\dfrac{ {{a}}x-{{c}} }{ {{b}} }$"
+  ]
+ }
+}

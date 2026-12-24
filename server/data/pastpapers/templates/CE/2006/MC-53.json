@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "There are two questions in a test. The probability that David answers the first question correctly is $\\dfrac14$ and the probability that David answers the second question correctly is $\\dfrac13$. Given that David answers at least one question correctly in the test, find the probability that he answers the second question correctly.",
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac23$",
+   "$\\dfrac35$",
+   "$\\dfrac45$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P(at least one correct) $=1-\\dfrac34\\times\\dfrac23=\\dfrac12$",
+   "If he answers the second correctly, he has at least one correct, so the required probability $=\\dfrac{1/3}{1/2}=\\dfrac23$."
+  ]
+ }
+}

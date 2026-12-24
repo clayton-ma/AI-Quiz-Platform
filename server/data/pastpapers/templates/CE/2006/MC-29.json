@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The straight line $4x+y-2=0$ is perpendicular to the straight line",
+  "choices": [
+   "$4x+y-9=0$.",
+   "$4x-y+9=0$.",
+   "$x+4y-9=0$.",
+   "$x-4y+9=0$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The slope of $4x+y-2=0$ is $-4$, so a perpendicular line has slope $\\dfrac14$.",
+   "$x-4y+9=0$ has slope $\\dfrac14$ ✓"
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\sin x=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     7,
+     0
+    ],
+    "C": [
+     4,
+     4
+    ],
+    "D": [
+     0,
+     4
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      4.5
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -0.55
+     ],
+     "text": "7"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac37$.",
+   "$\\dfrac35$.",
+   "$\\dfrac45$.",
+   "$\\dfrac43$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Drop a perpendicular from the top-right vertex to the base: it has height $4$ and cuts off $7-4=3$ along the base.",
+   "The slant side $=\\sqrt{3^2+4^2}=5$, so $\\sin x=\\dfrac45$."
+  ]
+ }
+}

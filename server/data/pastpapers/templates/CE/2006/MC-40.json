@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $k$ be a non-zero constant. When $x^3+kx^2+2kx+3k$ is divided by $x+k$, the remainder is $k$. Find $k$.",
+  "choices": [
+   "$-1$",
+   "$1$",
+   "$-2$",
+   "$2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "By the remainder theorem: $(-k)^3+k(-k)^2+2k(-k)+3k=k$",
+   "$-2k^2+3k=k\\Rightarrow2k(1-k)=0$; since $k\\ne0$, $k=1$."
+  ]
+ }
+}

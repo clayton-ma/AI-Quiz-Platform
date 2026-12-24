@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The marked price of a car is $50\\%$ higher than the cost. If the car is sold at a $20\\%$ discount on the marked price, then the percentage profit is",
+  "choices": [
+   "$10\\%$.",
+   "$20\\%$.",
+   "$30\\%$.",
+   "$40\\%$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the cost be $\\$100$. Marked price $=\\$150$; selling price $=150\\times(1-20\\%)=\\$120$.",
+   "Percentage profit $=\\dfrac{120-100}{100}\\times100\\%=20\\%$"
+  ]
+ }
+}

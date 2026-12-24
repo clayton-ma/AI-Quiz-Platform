@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The first negative term in the arithmetic sequence $2006,1998,1990,\\dots$ is",
+  "choices": [
+   "$-8$.",
+   "$-6$.",
+   "$-4$.",
+   "$-2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The common difference is $-8$, so $T(n)=2006-8(n-1)=2014-8n$.",
+   "$2014-8n<0\\Rightarrow n>251.75$, so $n=252$ and $T(252)=2014-2016=-2$."
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the polar coordinates of the points $A$ and $B$ are $(5,45^\\circ)$ and $(12,135^\\circ)$ respectively, then the distance between $A$ and $B$ is",
+  "choices": [
+   "$3$.",
+   "$7$.",
+   "$13$.",
+   "$17$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle AOB=135^\\circ-45^\\circ=90^\\circ$",
+   "$AB=\\sqrt{5^2+12^2}=13$"
+  ]
+ }
+}

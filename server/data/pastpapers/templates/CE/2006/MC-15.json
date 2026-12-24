@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "S": {
+    "choice": [
+     2000,
+     4000,
+     5000,
+     8000
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "S": 8000,
+   "a": 2
+  },
+  "stem": "The scale of a map is $1:{{S | sep}}$. If the area of a park on the map is ${{a}}\\text{ cm}^2$, then the actual area of the park is",
+  "choices": [
+   {
+    "text": "${{a*S/4 | sep}}\\text{ m}^2$",
+    "value": "a*S/4"
+   },
+   {
+    "text": "${{S^2/10000 | sep}}\\text{ m}^2$",
+    "value": "S^2/10000"
+   },
+   {
+    "text": "${{a*S^2/10000 | sep}}\\text{ m}^2$",
+    "value": "a*S^2/10000"
+   },
+   {
+    "text": "${{a*S | sep}}\\text{ m}^2$",
+    "value": "a*S"
+   }
+  ],
+  "constraints": [
+   "abs((a*S/4) - (S^2/10000)) > 1e-9",
+   "abs((a*S/4) - (a*S^2/10000)) > 1e-9",
+   "abs((a*S/4) - (a*S)) > 1e-9",
+   "abs((S^2/10000) - (a*S^2/10000)) > 1e-9",
+   "abs((S^2/10000) - (a*S)) > 1e-9",
+   "abs((a*S^2/10000) - (a*S)) > 1e-9"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Areas scale by the square of the scale: ${{a}}\\times{{S | sep}}^2\\text{ cm}^2$.",
+   "$={{a*S^2 | sep}}\\text{ cm}^2={{a*S^2/10000 | sep}}\\text{ m}^2$ ($1\\text{ m}^2=10\\,000\\text{ cm}^2$)."
+  ]
+ }
+}

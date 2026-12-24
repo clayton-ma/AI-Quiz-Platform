@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following could be the probability of an event?",
+  "choices": [
+   "$\\dfrac{\\pi}{3}$",
+   "$\\dfrac{2005}{2006}$",
+   "$-0.2006$",
+   "$1.2006$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A probability lies between $0$ and $1$.",
+   "$\\dfrac{\\pi}{3}>1$, $-0.2006<0$, $1.2006>1$; only $\\dfrac{2005}{2006}$ is possible."
+  ]
+ }
+}

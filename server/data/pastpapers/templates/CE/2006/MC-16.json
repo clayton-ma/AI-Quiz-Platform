@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PA=QA$. If the bearings of $P$ and $Q$ from $A$ are $\\text{N}42^\\circ\\text{E}$ and $\\text{S}28^\\circ\\text{E}$ respectively, then the bearing of $P$ from $Q$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "P": [
+     2.275,
+     2.5267
+    ],
+    "Q": [
+     1.5962,
+     -3.002
+    ]
+   },
+   "labels": [
+    "A",
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.3
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.35
+     ],
+     "text": "North"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.55,
+      0
+     ],
+     "text": "East"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "Q"
+    }
+   ]
+  },
+  "choices": [
+   "$\\text{N}7^\\circ\\text{E}$.",
+   "$\\text{N}27^\\circ\\text{E}$.",
+   "$\\text{N}35^\\circ\\text{E}$.",
+   "$\\text{N}55^\\circ\\text{E}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\angle PAQ=180^\\circ-42^\\circ-28^\\circ=110^\\circ$. Since $PA=QA$, $\\angle AQP=\\dfrac{180^\\circ-110^\\circ}{2}=35^\\circ$.",
+   "From $Q$, the direction of $A$ is $\\text{N}28^\\circ\\text{W}$; turning $35^\\circ$ towards the east gives $\\text{N}7^\\circ\\text{E}$."
+  ]
+ }
+}

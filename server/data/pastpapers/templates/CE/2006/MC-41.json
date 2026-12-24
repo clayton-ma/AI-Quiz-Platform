@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the origin. The equation of $AB$ is $2x+y-8=0$ and the equation of $BC$ is $2x+3y-12=0$. If $(x,y)$ is a point lying in the shaded region $OABC$ (including the boundary), then the greatest value of $x+3y+4$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     4,
+     0
+    ],
+    "B": [
+     3,
+     2
+    ],
+    "C": [
+     0,
+     4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "view": [
+    -0.8,
+    5.2,
+    -0.8,
+    5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$8$.",
+   "$13$.",
+   "$16$.",
+   "$28$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Vertices: $O(0,0)$, $A(4,0)$, $C(0,4)$, and $B$: solving the two equations gives $B(3,2)$.",
+   "$x+3y+4$: at $O$: $4$; at $A$: $8$; at $B$: $13$; at $C$: $16$.",
+   "The greatest value is $16$."
+  ]
+ }
+}

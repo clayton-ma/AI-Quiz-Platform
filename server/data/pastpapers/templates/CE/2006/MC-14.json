@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is given that $x$ varies directly as $y$ and inversely as $z^2$. If $y$ is decreased by $10\\%$ and $z$ is increased by $20\\%$, then $x$ is decreased by",
+  "choices": [
+   "$10\\%$.",
+   "$23.6\\%$.",
+   "$25\\%$.",
+   "$37.5\\%$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x=\\dfrac{ky}{z^2}$. The new value is $\\dfrac{k(0.9y)}{(1.2z)^2}=\\dfrac{0.9}{1.44}x=0.625x$.",
+   "$x$ is decreased by $37.5\\%$."
+  ]
+ }
+}

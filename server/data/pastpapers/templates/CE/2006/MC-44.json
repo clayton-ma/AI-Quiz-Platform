@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ<x<360^\\circ$, how many roots does the equation $3\\cos^2x-4\\cos x+1=0$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$(3\\cos x-1)(\\cos x-1)=0$",
+   "$\\cos x=\\dfrac13$ gives $2$ roots; $\\cos x=1$ gives $x=0^\\circ$ or $360^\\circ$, which are excluded.",
+   "So there are $2$ roots."
+  ]
+ }
+}

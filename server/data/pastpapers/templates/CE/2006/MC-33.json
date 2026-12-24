@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two fair dice are thrown. Find the probability that the sum of the two numbers thrown is a prime number.",
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac{5}{11}$",
+   "$\\dfrac{5}{12}$",
+   "$\\dfrac{7}{18}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Prime sums: $2,3,5,7,11$, occurring $1+2+4+6+2=15$ times out of $36$.",
+   "Probability $=\\dfrac{15}{36}=\\dfrac{5}{12}$"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle $ABC$. If $\\angle OBC=50^\\circ$ and $\\angle ACO=20^\\circ$, then $\\angle BOA=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.8794,
+     0.684
+    ],
+    "B": [
+     -0.3473,
+     1.9696
+    ],
+    "C": [
+     1.8794,
+     0.684
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "O",
+     "to": "C",
+     "label": "50°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "O",
+     "label": "20°"
+    }
+   ]
+  },
+  "choices": [
+   "$50^\\circ$.",
+   "$60^\\circ$.",
+   "$70^\\circ$.",
+   "$80^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$OB=OC$, so $\\angle OCB=50^\\circ$ and $\\angle BOC=80^\\circ$.",
+   "$OA=OC$, so $\\angle OAC=20^\\circ$ and $\\angle AOC=140^\\circ$.",
+   "$\\angle BOA=140^\\circ-80^\\circ=60^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the plane figure below is rotated anticlockwise about the point $O$ through $90^\\circ$, which of the following is its image?",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "view": [
+    -2.6,
+    2.6,
+    -1.4,
+    2.6
+   ],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       1.2,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1.2,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       1
+      ],
+      [
+       1.2,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.45
+     ],
+     "text": "O"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 180,
+     "vary": false,
+     "view": [
+      -2.6,
+      2.6,
+      -1.4,
+      2.6
+     ],
+     "items": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -1.2,
+         2
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -1.2,
+         0
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         1
+        ],
+        [
+         -1.2,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.45
+       ],
+       "text": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 180,
+     "vary": false,
+     "view": [
+      -2.6,
+      2.6,
+      -1.4,
+      2.6
+     ],
+     "items": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0.8
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         0.8
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         0.8
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        1.55
+       ],
+       "text": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 180,
+     "vary": false,
+     "view": [
+      -2.6,
+      2.6,
+      -1.4,
+      2.6
+     ],
+     "items": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         1.2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         1.2
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         1,
+         0
+        ],
+        [
+         1,
+         1.2
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.45
+       ],
+       "text": "O"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 180,
+     "vary": false,
+     "view": [
+      -2.6,
+      2.6,
+      -1.4,
+      2.6
+     ],
+     "items": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         1.2
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         -2,
+         0
+        ],
+        [
+         -2,
+         1.2
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -1,
+         0
+        ],
+        [
+         -1,
+         1.2
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.45
+       ],
+       "text": "O"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "An anticlockwise quarter turn about $O$ sends \"up\" to \"left\" and \"right\" to \"up\".",
+   "The vertical bar (going up from $O$) becomes a horizontal bar going left from $O$, and the three arms (pointing right) now point up. That is D."
+  ]
+ }
+}

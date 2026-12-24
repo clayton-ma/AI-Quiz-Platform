@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$(2x)^3\\cdot x^3=$",
+  "choices": [
+   "$6x^6$.",
+   "$8x^6$.",
+   "$6x^9$.",
+   "$8x^9$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$(2x)^3=8x^3$",
+   "$8x^3\\cdot x^3=8x^6$"
+  ]
+ }
+}
