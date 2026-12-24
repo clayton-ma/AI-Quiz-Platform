@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     6,
+     5,
+     8,
+     7
+    ]
+   },
+   "T1": {
+    "choice": [
+     15,
+     10,
+     12,
+     18
+    ]
+   },
+   "T2": {
+    "choice": [
+     50,
+     45,
+     55,
+     60
+    ]
+   },
+   "T3": {
+    "choice": [
+     40,
+     35,
+     38
+    ]
+   },
+   "Pw": {
+    "expr": "m*4200*(T2 - T1)/60"
+   },
+   "q": {
+    "expr": "Pw*60/(4200*(T3 - T1))"
+   }
+  },
+  "original": {
+   "m": 6,
+   "T1": 15,
+   "T2": 50,
+   "T3": 40
+  },
+  "constraints": [
+   "T3 < T2 - 5",
+   "T3 > T1 + 15"
+  ],
+  "stem": "A domestic gas water heater heats tap water passing through its coil duct; the water exits as hot water at a certain temperature. On a certain day in winter, the temperature of tap water is {{T1}} °C. When the heater is in use, it delivers {{m}} kg of hot water at a temperature of {{T2}} °C in 1 minute. Assume that there is no heat exchange between the heater and the surroundings. Given: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Estimate the power supplied to the tap water by the heater.",
+    "answer": "{{Pw|sf(3)}} W",
+    "steps": [
+     "$E = mc\\Delta T = {{m}} \\times 4200 \\times ({{T2}} - {{T1}}) = {{m*4200*(T2 - T1)}}$ J in 60 s.",
+     "$P = \\dfrac{ {{m*4200*(T2 - T1)}} }{60} = {{Pw|sf(3)}}$ W."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Assuming the power estimated in (a) remains unchanged, determine the flow rate of tap water into the heater, in kg per minute, such that hot water at a temperature of {{T3}} °C is delivered by the heater.",
+    "answer": "{{q|sf(3)}} kg per minute",
+    "steps": [
+     "$mc\\Delta T = Pt$: $m(4200)({{T3}} - {{T1}}) = {{Pw|sf(4)}} \\times 60$.",
+     "$m = {{q|sf(3)}}$ kg, i.e. {{q|sf(3)}} kg per minute."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

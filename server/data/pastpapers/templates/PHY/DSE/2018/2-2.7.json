@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about a scanning tunnelling microscope (STM) is/are correct?\n(1) It works like an optical microscope except that a high energy electron beam is used instead of visible light and a magnetic field acts as a lens.\n(2) It can be used to show the arrangement of atoms at a conductive surface.\n(3) The magnitude of the tunnelling current depends on the separation between the surface under investigation and the probe of the STM.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) describes a TEM, not an STM.",
+   "An STM scans a sharp tip over a conducting surface; the tunnelling current depends very strongly on the tip–surface gap, which maps the atoms: (2) and (3) correct."
+  ]
+ }
+}

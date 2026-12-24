@@ -1,0 +1,154 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A telescope obtains spectra from light coming from three directions: X (light from a star passing through gas at a lower temperature), Y (light from gas at a lower temperature excited by light from nearby stars) and Z (light coming directly from a star). Which of the following gives the spectra obtained? (continuous spectrum ; absorption line spectrum ; emission line spectrum)",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.5,
+    9.5,
+    -2.3,
+    2.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      1.8
+     ],
+     "text": "☼ star"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      1.7
+     ],
+     "text": "cool gas"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0
+     ],
+     "text": "cool gas (excited)"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      -1.8
+     ],
+     "text": "☼ star"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1.7
+     ],
+     "to": [
+      8,
+      0.15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -1.7
+     ],
+     "to": [
+      8,
+      -0.15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      0.95
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      0.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      -0.9
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8,
+       -0.3
+      ],
+      [
+       9.2,
+       -0.3
+      ],
+      [
+       9.2,
+       0.3
+      ],
+      [
+       8,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      -0.6
+     ],
+     "text": "telescope"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "direction Z ; direction X ; direction Y",
+   "direction Z ; direction Y ; direction X",
+   "direction X ; direction Y ; direction Z",
+   "direction X ; direction Z ; direction Y"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A hot dense star seen directly gives a continuous spectrum: Z.",
+   "Starlight through cooler gas has dark absorption lines: X.",
+   "Excited gas on its own emits bright lines: Y."
+  ]
+ }
+}

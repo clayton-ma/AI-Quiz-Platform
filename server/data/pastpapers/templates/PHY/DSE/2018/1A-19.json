@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     25,
+     30,
+     20,
+     40,
+     15
+    ]
+   },
+   "f": {
+    "choice": [
+     20,
+     15,
+     30,
+     10
+    ]
+   },
+   "v": {
+    "expr": "u*f/(u + f)"
+   },
+   "w": {
+    "expr": "u*v/(u + v)"
+   }
+  },
+  "original": {
+   "u": 25,
+   "f": 20
+  },
+  "stem": "An object placed {{u|sfz(3)}} cm in front of a lens forms a virtual image at a distance {{v|sfz(3)}} cm from the lens. The lens is a",
+  "choices": [
+   "concave lens of focal length {{w|sf(2)}} cm.",
+   "concave lens of focal length {{f}} cm.",
+   "convex lens of focal length {{w|sf(2)}} cm.",
+   "convex lens of focal length {{f}} cm."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A virtual image closer to the lens than the object (diminished) is formed only by a concave lens.",
+   "$\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{ {{u}} } + \\dfrac{1}{-{{v|sf(4)}}} \\Rightarrow f = -{{f}}$ cm: a concave lens of focal length {{f}} cm."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

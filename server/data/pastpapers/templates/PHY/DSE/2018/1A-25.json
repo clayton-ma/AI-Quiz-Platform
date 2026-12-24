@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Two wires X and Y of the same length are made from different materials. The radius of X is {{k == 2 ? 'half' : 'one third'}} that of Y. When the two wires are connected in parallel to the same power supply, the current flowing through each wire is the same. What is the ratio of the resistivity of the material of X to that of Y?",
+  "choices": [
+   "1 : {{k^2}}",
+   "{{k^2}} : 1",
+   "1 : {{k}}",
+   "{{k}} : 1"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Same voltage and same current, so the resistances are equal.",
+   "$R = \\dfrac{\\rho l}{\\pi r^2}$ with equal l: $\\dfrac{\\rho_X}{r_X^2} = \\dfrac{\\rho_Y}{r_Y^2} \\Rightarrow \\dfrac{\\rho_X}{\\rho_Y} = \\left(\\dfrac{1}{ {{k}} }\\right)^2 = 1 : {{k^2}}$."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

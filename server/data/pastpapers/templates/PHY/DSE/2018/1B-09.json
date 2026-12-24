@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lm": {
+    "choice": [
+     20,
+     15,
+     25,
+     30
+    ]
+   },
+   "v": {
+    "choice": [
+     6,
+     5,
+     8,
+     4
+    ]
+   },
+   "B": {
+    "choice": [
+     50,
+     45,
+     55,
+     40
+    ]
+   },
+   "ph": {
+    "choice": [
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "e": {
+    "expr": "B*1e-6*cos(ph*pi/180)*Lm*v"
+   }
+  },
+  "original": {
+   "Lm": 20,
+   "v": 6,
+   "B": 50,
+   "ph": 30
+  },
+  "stem": "A metal rod PQ (P at the top) of length L moves to the right with constant velocity v across a uniform magnetic field B pointing out of the paper. An e.m.f. ε is induced across rod PQ as it cuts the field lines. When the rod is connected to a resistor outside the field, a current I flows in the circuit.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "State the direction of I in the rod.",
+    "answer": "From P to Q in the rod (anticlockwise round the circuit).",
+    "steps": [
+     "By Fleming's right-hand rule (v to the right, B out of the paper), the induced current in the rod flows downwards, from P to Q."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Explain why an external force F is required to maintain the uniform motion of rod PQ. Find F in terms of the physical quantities given.",
+    "answer": "F = BIL",
+    "steps": [
+     "By Lenz's law, the current in the rod experiences a magnetic force opposing its motion.",
+     "An external force must balance it to keep v constant: $F = F_B = BIL$."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "This set-up works as a generator. By considering the mechanical power input by external force F to the set-up, show that ε = BLv.",
+    "answer": "ε = BLv",
+    "steps": [
+     "Mechanical power input $= Fv = BILv$.",
+     "Electrical power output $= \\varepsilon I$; equating, $\\varepsilon I = BILv \\Rightarrow \\varepsilon = BLv$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "At a certain place the Earth's magnetic field runs along the S-N direction such that the field lines make an angle θ with the horizontal (pointing north and downwards). A ship with a vertical aluminium mast XY (X at the top) sails at sea along a straight course to the west, so an e.m.f. is induced across XY. Explain why it is only the horizontal component of the Earth's magnetic field that is cut by the mast which gives rise to this induced e.m.f.",
+    "answer": "The horizontal component is perpendicular to the mast and its motion; the vertical component is parallel to the mast, so it is not cut.",
+    "steps": [
+     "The horizontal component is perpendicular to both the mast and its velocity, so it is cut.",
+     "The vertical component is parallel to the mast, so the mast does not cut it."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Given: length of mast XY = {{Lm}} m; speed of the ship = {{v}} m s$^{-1}$; Earth's magnetic field = {{B}} μT; θ = {{ph}}°. Referring to (a)(iii), calculate the e.m.f. induced across XY and state whether the distribution of free electrons along the mast is more at end X, more at end Y or uniform along XY.",
+    "answer": "{{e*1000|sfz(3)}} mV; more electrons at end X",
+    "steps": [
+     "$\\varepsilon = (B\\cos\\theta)Lv = ({{B}} \\times 10^{-6}\\cos{{ph}}°)({{Lm}})({{v}}) = {{e|sci(3)}}$ V $= {{e*1000|sfz(3)}}$ mV.",
+     "With v to the west and the horizontal field to the north, the force on positive charges is downwards, so free electrons are pushed up: more electrons at the top end X."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Suppose X and Y are connected by a cable running side-by-side with the mast so that they form a complete circuit. Explain whether there will be a current passing through it.",
+    "answer": "No current: the cable cuts the field in the same way and its equal e.m.f. opposes that of the mast.",
+    "steps": [
+     "No current.",
+     "The cable moves with the mast and cuts the field lines in the same way, so the e.m.f.s are equal and oppose each other round the loop (no change of flux through the loop)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

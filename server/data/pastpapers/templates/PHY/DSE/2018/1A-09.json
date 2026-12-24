@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     0.5,
+     1,
+     1.5,
+     2
+    ]
+   },
+   "t": {
+    "choice": [
+     0.2,
+     0.5,
+     0.4,
+     0.25
+    ]
+   }
+  },
+  "original": {
+   "v": 0.5,
+   "t": 0.2
+  },
+  "stem": "A particle moving along a straight line with speed {{v}} m s$^{-1}$ changes its direction of motion within a period of {{t}} s and subsequently travels with the same speed in the opposite direction. Find the magnitude of its average acceleration during this {{t}} s.",
+  "choices": [
+   "{{2*v/t|sf(3)}} m s$^{-2}$",
+   "{{v/t|sf(3)}} m s$^{-2}$",
+   "0 m s$^{-2}$",
+   "its magnitude depends on the mass of the particle"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$a = \\dfrac{\\Delta v}{t} = \\dfrac{ {{v}} - (-{{v}})}{ {{t}} } = {{2*v/t|sf(3)}}$ m s$^{-2}$."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

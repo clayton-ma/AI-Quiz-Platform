@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ph": {
+    "choice": [
+     800,
+     1000,
+     1200,
+     600,
+     1500
+    ]
+   },
+   "I": {
+    "expr": "Ph/220"
+   }
+  },
+  "original": {
+   "Ph": 800
+  },
+  "stem": "An electric heater can operate in two modes, 'heating' and 'keeping warm'. The heating elements of resistances 4R and R are connected to the 220 V mains supply via a 3-way switch with its two poles tied together, so both poles can be connected to one of the three pairs of terminals X, Y or Z. With the switch at X the two elements are connected in parallel; at Y only the 4R element is connected; at Z the heater is off.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "To which pair of terminals, X, Y or Z, should the switch connect when the heater is in 'heating' mode?",
+    "answer": "X",
+    "steps": [
+     "Parallel connection gives the smallest total resistance $\\left(\\tfrac{4R \\cdot R}{5R} = 0.8R\\right)$ and hence the largest power $P = V^2/R_{eq}$: terminals X."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "The power consumed by the heater in 'heating' mode is {{Ph}} W. Calculate the current drawn from the 220 V mains supply when the heater is in 'heating' mode.",
+    "answer": "{{I|sf(3)}} A",
+    "steps": [
+     "$P = IV \\Rightarrow I = \\dfrac{ {{Ph}} }{220} = {{I|sf(3)}}$ A."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 3,
+    "text": "Find the power consumed by the heater in the mode of 'keeping warm'.",
+    "answer": "{{Ph/5|sf(3)}} W",
+    "steps": [
+     "Heating: $\\dfrac{220^2}{0.8R} = {{Ph}} \\Rightarrow R = {{220^2/(0.8*Ph)|sf(4)}}$ Ω.",
+     "Keeping warm (4R only): $P = \\dfrac{220^2}{4R} = \\dfrac{0.8R}{4R} \\times {{Ph}} = {{Ph/5|sf(3)}}$ W."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "A simplified domestic circuit is connected to an electrical appliance via a fuse, a meter M, a residual current circuit breaker (RCCB) and a switch. What physical quantity does the meter M record?",
+    "answer": "Electrical energy consumed (in kW h).",
+    "steps": [
+     "M is the electricity (kW h) meter: it records the electrical energy consumed."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "An RCCB cuts off the supply automatically whenever there is a small difference between the currents in the live (L) and neutral (N) wires. State which device(s) will respond (the fuse blows and/or the RCCB cuts off) when (1) a short circuit occurs between the live wire X and the neutral wire Y beyond the RCCB; (2) a short circuit occurs between the live point Y and the earthed metal case of the appliance.",
+    "answer": "(1) Only the fuse blows. (2) Only the RCCB cuts off the supply.",
+    "steps": [
+     "(1) A live–neutral short gives a very large current, but the L and N currents are still equal: only the fuse blows.",
+     "(2) A live–earth fault lets current return through the earth wire, so the L and N currents differ: the RCCB cuts off the supply (quickly, before the fuse responds)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

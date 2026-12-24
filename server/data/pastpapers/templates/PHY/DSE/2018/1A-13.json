@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A satellite of mass m moves around a planet of mass M in a circular orbit of radius r. What does the angular velocity of the satellite depend on?\n(1) r\n(2) m\n(3) M",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{GMm}{r^2} = m\\omega^2 r \\Rightarrow \\omega = \\sqrt{\\dfrac{GM}{r^3}}$.",
+   "ω depends on r and M but not on m."
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The graph shows the threshold of hearing for two persons P and Q: the curves coincide at low frequencies, but at high frequencies P's threshold rises steeply above Q's. Which statements below MUST BE correct?\n(1) P and Q have the same hearing sensitivity for sound of very low frequencies.\n(2) P does not usually hear sound of high frequencies unless the sound wave is large in amplitude.\n(3) Q suffers from a hearing loss.",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -0.5,
+    10.5,
+    -0.6,
+    6.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      6.1
+     ],
+     "text": "level / dB"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.5,
+      -0.4
+     ],
+     "text": "frequency / Hz"
+    },
+    {
+     "type": "function",
+     "y": "4.5 - 1.0*x + 0.09*x^2",
+     "domain": [
+      0.5,
+      6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "4.5 - 1.0*x + 0.09*x^2 + 0.6*(x - 6)^2",
+     "domain": [
+      6,
+      8.6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "4.5 - 1.0*x + 0.09*x^2 + 0.08*(x - 6)^2",
+     "domain": [
+      6,
+      9.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      5.4
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.6,
+      2.6
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "At very low frequencies the two curves coincide: same sensitivity (1).",
+   "At high frequencies P's threshold is much higher, so P only hears loud (large-amplitude) high-frequency sounds (2).",
+   "Q's threshold is lower than P's; we cannot conclude that Q has a hearing loss (3) need not be correct."
+  ]
+ }
+}

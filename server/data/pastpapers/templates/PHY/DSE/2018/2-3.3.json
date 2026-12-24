@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cop": {
+    "choice": [
+     2,
+     3,
+     2.5,
+     4
+    ]
+   },
+   "Q": {
+    "choice": [
+     746,
+     1000,
+     1200,
+     900,
+     1500
+    ]
+   }
+  },
+  "original": {
+   "cop": 2,
+   "Q": 746
+  },
+  "stem": "An air-conditioner with $\\dfrac{\\text{cooling capacity}}{\\text{electrical power input}}$ = {{cop}} has a cooling capacity of {{Q}} W. Estimate the rate at which thermal energy is being released to the environment outside.",
+  "choices": [
+   {
+    "text": "{{Q/cop|sf(4)}} W",
+    "value": "Q/cop"
+   },
+   {
+    "text": "{{Q}} W",
+    "value": "Q"
+   },
+   {
+    "text": "{{Q + Q/cop|sf(4)}} W",
+    "value": "Q + Q/cop"
+   },
+   {
+    "text": "{{Q*cop|sf(4)}} W",
+    "value": "Q*cop"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Electrical input $= \\dfrac{ {{Q}} }{ {{cop}} } = {{Q/cop|sf(4)}}$ W.",
+   "Heat released outside = heat removed + input $= {{Q}} + {{Q/cop|sf(4)}} = {{Q + Q/cop|sf(4)}}$ W."
+  ]
+ }
+}

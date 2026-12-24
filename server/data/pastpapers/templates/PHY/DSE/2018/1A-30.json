@@ -1,0 +1,315 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     12,
+     10,
+     20,
+     8
+    ]
+   }
+  },
+  "original": {
+   "V": 12
+  },
+  "stem": "In the circuits below, if a {{V}} V sinusoidal a.c. is applied across ab (primary of a transformer, secondary output cd) and across xy (the ends of a potential divider, output zw between the slider and the lower end) respectively, the voltages across cd and zw are both {{V/2}} V. Now if a {{V/2}} V sinusoidal a.c. is applied across cd and across zw respectively, what would be the voltages across ab and xy respectively? (voltage across ab ; voltage across xy)",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.6,
+    9.6,
+    -0.8,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      3
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      0
+     ],
+     "text": "b"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      1.2,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.2,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "inductor",
+     "from": [
+      1.2,
+      3
+     ],
+     "to": [
+      1.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      3
+     ],
+     "to": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7,
+      3
+     ],
+     "to": [
+      1.7,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "inductor",
+     "from": [
+      2,
+      2.4
+     ],
+     "to": [
+      2,
+      0.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      2.4
+     ],
+     "to": [
+      3,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.4
+     ],
+     "to": [
+      3,
+      0.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      2.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      2.4
+     ],
+     "text": "c"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      0.4
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      5.4,
+      3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.05,
+      3
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.05,
+      0
+     ],
+     "text": "y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      3
+     ],
+     "to": [
+      6.6,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      0
+     ],
+     "to": [
+      6.6,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      6.6,
+      3
+     ],
+     "to": [
+      6.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.2,
+      1.5
+     ],
+     "to": [
+      6.8,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      8.2,
+      1.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      1.5
+     ],
+     "text": "z"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      0
+     ],
+     "to": [
+      8.2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      0
+     ],
+     "text": "w"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{V}} V ; {{V}} V",
+   "{{V}} V ; {{V/2}} V",
+   "{{V/2}} V ; {{V/2}} V",
+   "{{V}} V ; 0 V"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A transformer works both ways with the same turns ratio: {{V/2}} V across cd gives {{V}} V across ab.",
+   "For the potential divider, with nothing connected across xy no current flows in the upper part of the resistor, so there is no p.d. across it: the voltage across xy equals that across zw, {{V/2}} V."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

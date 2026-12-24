@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement below is INCORRECT?",
+  "choices": [
+   "Nano particles of silver show a colour different from the colour of silver in bulk form.",
+   "Diamond is a poor thermal conductor and a poor electrical conductor as it does not have free electrons.",
+   "A carbon nanotube is much stronger than steel of the same size.",
+   "Carbon buckyballs such as C60 are formed by carbon atoms arranged in hollow cages."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Diamond has no free electrons so it is an electrical insulator, but it is an excellent thermal conductor (heat is carried by lattice vibrations): B is incorrect."
+  ]
+ }
+}

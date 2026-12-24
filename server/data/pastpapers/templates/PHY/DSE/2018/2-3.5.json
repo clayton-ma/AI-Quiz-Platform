@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.03,
+     0.04,
+     0.05,
+     0.02
+    ]
+   },
+   "d": {
+    "choice": [
+     2,
+     1.5,
+     2.5,
+     3
+    ]
+   },
+   "Ti": {
+    "choice": [
+     10,
+     5,
+     8
+    ]
+   },
+   "To": {
+    "choice": [
+     20,
+     25,
+     30
+    ]
+   },
+   "q": {
+    "expr": "k*(To - Ti)/(d/100)"
+   }
+  },
+  "original": {
+   "k": 0.03,
+   "d": 2,
+   "Ti": 10,
+   "To": 20
+  },
+  "stem": "A piece of ice is placed inside a closed plastic box. The wall of the plastic box is {{d}} cm thick and the thermal conductivity of plastic is {{k}} W m$^{-1}$ °C$^{-1}$. The temperatures of the inner and the outer surfaces of the wall are {{Ti}} °C and {{To}} °C respectively. What is the rate of heat exchange (per unit area) between the inside and outside of the box and the direction of heat flow?",
+  "choices": [
+   "{{q|sf(3)}} W m$^{-2}$ ; into the box",
+   "{{q|sf(3)}} W m$^{-2}$ ; out of the box",
+   "{{2.4*q|sf(3)}} W m$^{-2}$ ; into the box",
+   "{{2.4*q|sf(3)}} W m$^{-2}$ ; out of the box"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{P}{A} = \\dfrac{k\\Delta T}{d} = \\dfrac{ {{k}} \\times ({{To}} - {{Ti}})}{ {{d/100}} } = {{q|sf(3)}}$ W m$^{-2}$.",
+   "Heat flows from the warmer outside to the cooler inside: into the box."
+  ]
+ }
+}

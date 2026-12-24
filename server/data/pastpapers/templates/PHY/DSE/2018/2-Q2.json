@@ -1,0 +1,269 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "met": {
+    "expr": "['sodium', 'caesium', 'calcium', 'lithium'][ti]"
+   },
+   "f0": {
+    "expr": "[5.5, 5.1, 7, 5.6][ti]"
+   },
+   "fp": {
+    "expr": "f0 + 5.3"
+   },
+   "phi": {
+    "expr": "4.14e-15*f0*1e14"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A set-up (photocell with a {{met}}-coated cathode, ammeter, voltmeter and an adjustable d.c. power supply) can be used to measure the maximum kinetic energy of photoelectrons emitted from {{met}} when electromagnetic radiations of the same intensity but different frequencies are incident on the cathode.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Briefly describe how the maximum kinetic energy of photoelectrons can be measured using this set-up for a certain frequency (above the threshold value) of radiation.",
+    "answer": "Apply a reverse p.d. and increase it until the photocurrent just drops to zero; the stopping potential $V_s$ gives $KE_{max} = eV_s$.",
+    "steps": [
+     "Connect the supply so that the anode is negative relative to the cathode and increase the voltage until the ammeter reading just becomes zero.",
+     "This stopping potential $V_s$ gives the maximum KE: $KE_{max} = eV_s$ (in eV numerically equal to $V_s$)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "The graph shows the results of the experiment: maximum KE of photoelectrons (eV) against frequency ($10^{14}$ Hz) is a straight line cutting the frequency axis at {{f0}} × $10^{14}$ Hz, with gradient 0.414 eV per $10^{14}$ Hz. Data point P is at {{fp|sf(3)}} × $10^{14}$ Hz. State the part of the electromagnetic spectrum from which radiation was used in obtaining data point P.",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      3,
+      16.5,
+      -0.6,
+      4.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        16,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        4,
+        4.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        -0.45
+       ],
+       "text": "frequency / 10¹⁴ Hz"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.6,
+        4.3
+       ],
+       "text": "max KE / eV"
+      },
+      {
+       "type": "text",
+       "at": [
+        4,
+        -0.2
+       ],
+       "text": "4"
+      },
+      {
+       "type": "text",
+       "at": [
+        6,
+        -0.2
+       ],
+       "text": "6"
+      },
+      {
+       "type": "text",
+       "at": [
+        8,
+        -0.2
+       ],
+       "text": "8"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        -0.2
+       ],
+       "text": "10"
+      },
+      {
+       "type": "text",
+       "at": [
+        12,
+        -0.2
+       ],
+       "text": "12"
+      },
+      {
+       "type": "text",
+       "at": [
+        14,
+        -0.2
+       ],
+       "text": "14"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.6,
+        1
+       ],
+       "text": "1"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.6,
+        2
+       ],
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.6,
+        3
+       ],
+       "text": "3"
+      },
+      {
+       "type": "function",
+       "y": "0.414*(x - f0)",
+       "domain": [
+        "f0",
+        15.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        "f0 + 1",
+        "0.414*1"
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f0 + 2.5",
+        "0.414*2.5"
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f0 + 3.3",
+        "0.414*3.3"
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f0 + 3.8",
+        "0.414*3.8"
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f0 + 7.6",
+        "0.414*7.6"
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        "fp",
+        "0.414*5.3"
+       ],
+       "text": "×"
+      },
+      {
+       "type": "text",
+       "at": [
+        "fp - 0.3",
+        "0.414*5.3 + 0.3"
+       ],
+       "text": "P"
+      }
+     ],
+     "vary": false
+    },
+    "answer": "Ultraviolet",
+    "steps": [
+     "$\\lambda = \\dfrac{c}{f} = \\dfrac{3 \\times 10^8}{ {{fp|sf(3)}} \\times 10^{14}} = {{3e8/(fp*1e14)*1e9|sf(3)}}$ nm, shorter than violet light (≈ 400 nm): ultraviolet."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find the slope of the graph and deduce its physical meaning.",
+    "answer": "$4.14 \\times 10^{-15}$ eV s; it is the Planck constant (h/e in eV s, i.e. $6.6 \\times 10^{-34}$ J s)",
+    "steps": [
+     "Slope $= \\dfrac{0.414\\ \\text{eV}}{1 \\times 10^{14}\\ \\text{Hz}} = 4.14 \\times 10^{-15}$ eV s.",
+     "From $KE_{max} = hf - \\phi$, the slope is h: $4.14 \\times 10^{-15} \\times 1.60 \\times 10^{-19} = 6.6 \\times 10^{-34}$ J s, the Planck constant."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Calculate the work function of {{met}} in eV.",
+    "answer": "{{phi|sf(3)}} eV",
+    "steps": [
+     "At the threshold frequency $f_0 = {{f0}} \\times 10^{14}$ Hz, KE = 0: $\\phi = hf_0 = (4.14 \\times 10^{-15})({{f0}} \\times 10^{14}) = {{phi|sf(3)}}$ eV."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "State the change, if any, in the graph obtained if the experiment is repeated with electromagnetic radiations of lower intensity. Explain.",
+    "answer": "No change.",
+    "steps": [
+     "Intensity only changes the number of photons per second, not the energy of each photon.",
+     "So the maximum KE at each frequency, and hence the graph, is unchanged."
+    ]
+   }
+  ]
+ }
+}

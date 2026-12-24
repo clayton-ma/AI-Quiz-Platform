@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "a": {
+    "expr": "[5, 5, 4, 4][ti]"
+   },
+   "v": {
+    "expr": "[20, 25, 20, 16][ti]"
+   },
+   "d": {
+    "choice": [
+     1.2,
+     1,
+     1.5,
+     2
+    ]
+   },
+   "tt": {
+    "expr": "v/a + d*1000/v"
+   },
+   "ta": {
+    "expr": "v/a"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "d": 1.2
+  },
+  "stem": "A train departs from one station and stops at the next station after travelling {{d}} km along a straight line. The maximum acceleration and deceleration of the train are both {{a}} m s$^{-2}$ and the highest speed of the train is limited to {{v}} m s$^{-1}$. Find the shortest time taken for this trip.",
+  "choices": [
+   "{{tt - 2*ta|sf(3)}} s",
+   "{{tt - 6|sf(3)}} s",
+   "{{tt - 2|sf(3)}} s",
+   "{{tt|sf(3)}} s"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Accelerating: $t_1 = \\dfrac{ {{v}} }{ {{a}} } = {{ta}}$ s, distance $\\tfrac{1}{2}({{v}})({{ta}}) = {{v*ta/2}}$ m; decelerating takes the same time and distance.",
+   "At top speed: $\\dfrac{ {{d*1000}} - {{v*ta}} }{ {{v}} } = {{(d*1000 - v*ta)/v|sf(3)}}$ s.",
+   "Total $= 2({{ta}}) + {{(d*1000 - v*ta)/v|sf(3)}} = {{tt|sf(3)}}$ s."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

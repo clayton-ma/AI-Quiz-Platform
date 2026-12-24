@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In Rutherford's scattering experiment, the distance of closest approach of an α particle to a gold atom can be deduced. This distance is a good estimate of the upper limit of",
+  "choices": [
+   "the radius of an α particle.",
+   "the radius of a gold atom.",
+   "the radius of a gold nucleus.",
+   "the thickness of the gold foil."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At closest approach the α particle has not touched the nucleus, so the nucleus radius must be smaller than this distance: it is an upper limit for the radius of the gold nucleus."
+  ]
+ }
+}

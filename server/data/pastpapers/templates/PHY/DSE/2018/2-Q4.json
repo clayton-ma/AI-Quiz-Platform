@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     0.4,
+     0.5,
+     0.3,
+     0.25
+    ]
+   },
+   "vc": {
+    "choice": [
+     4000,
+     4400,
+     3800
+    ]
+   },
+   "fr": {
+    "choice": [
+     12,
+     10,
+     15,
+     8
+    ]
+   },
+   "xf": {
+    "choice": [
+     2,
+     1.5,
+     3,
+     2.5
+    ]
+   },
+   "xs": {
+    "choice": [
+     8,
+     6,
+     10,
+     7
+    ]
+   },
+   "f": {
+    "expr": "vc/(2*t*1e-3)"
+   },
+   "T": {
+    "expr": "2*(xf/100/1450 + xs/100/1540)"
+   },
+   "dd": {
+    "expr": "1540*T/2 - (xf + xs)/100"
+   }
+  },
+  "original": {
+   "t": 0.4,
+   "vc": 4000,
+   "fr": 12,
+   "xf": 2,
+   "xs": 8
+  },
+  "stem": "Piezoelectric transducers can generate as well as detect ultrasound. A piezoelectric crystal of thickness t sits between two metallic electrodes connected to an electrical signal pulse input/output.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "The crystal has a maximum response for a certain frequency f of the electrical signal applied such that t is about half of the wavelength of the ultrasound in the crystal. The speed of ultrasound in the crystal is {{vc}} m s$^{-1}$. Estimate f if t = {{t}} mm.",
+    "answer": "{{f/1e6|sf(3)}} MHz",
+    "steps": [
+     "$\\lambda = 2t = {{2*t}}$ mm; $f = \\dfrac{v}{\\lambda} = \\dfrac{ {{vc}} }{ {{2*t}} \\times 10^{-3}} = {{f|sci(3)}}$ Hz $= {{f/1e6|sf(3)}}$ MHz."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "An ultrasound pulse produced by the piezoelectric transducer is reflected back from an interface as an echo. Explain how the transducer detects this echo.",
+    "answer": "The returning pulse makes the crystal vibrate (compress and expand), producing an alternating p.d. across the electrodes (piezoelectric effect), which is detected as an electrical signal.",
+    "steps": [
+     "The echo exerts varying pressure on the crystal, making it vibrate.",
+     "By the piezoelectric effect the deformation produces an alternating voltage across the electrodes, which is detected as an electrical signal."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "For medical imaging using an ultrasound beam, the resolution along the beam direction (axial direction) in soft tissue depends on the frequency of ultrasound: 3.0 mm at 1 MHz, 1.5 mm at 2 MHz, 1.0 mm at 3 MHz, 0.5 mm at 6 MHz and 0.3 mm at 10 MHz. Explain the importance of axial resolution in ultrasound imaging.",
+    "answer": "It is the smallest separation of two structures along the beam that can be distinguished as separate echoes; better (smaller) axial resolution shows finer detail.",
+    "steps": [
+     "Axial resolution is the minimum distance between two reflecting surfaces along the beam that still give separate echoes.",
+     "A smaller value lets closely spaced structures be distinguished, giving a more detailed image."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "In fact the axial resolution is inversely proportional to the frequency of ultrasound used. Make use of one or two points of the graph to deduce the axial resolution of imaging when using {{fr}} MHz ultrasound.",
+    "answer": "{{3/fr|sf(2)}} mm",
+    "steps": [
+     "Resolution × frequency = constant: $1.0 \\text{ mm} \\times 3 \\text{ MHz} = 3$ mm MHz.",
+     "At {{fr}} MHz: resolution $= \\dfrac{3}{ {{fr}} } = {{3/fr|sf(2)}}$ mm."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "A tissue interface C lies underneath a {{xf}} cm thick fat layer and a {{xs}} cm thick soft tissue layer. The speed of ultrasound in the fat layer is 1450 m s$^{-1}$ while that in the soft tissue layer is 1540 m s$^{-1}$. Calculate the echo time T for the ultrasound pulse going to and from the tissue interface at C.",
+    "answer": "${{T|sci(3)}}$ s",
+    "steps": [
+     "$T = 2\\left(\\dfrac{ {{xf/100}} }{1450} + \\dfrac{ {{xs/100}} }{1540}\\right) = 2({{xf/100/1450|sci(3)}} + {{xs/100/1540|sci(3)}}) = {{T|sci(3)}}$ s."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "The depth of the tissue interface is computed using a device which takes the whole echo time T as being spent on propagating to and fro in soft tissue only (i.e. calibrated at a speed of 1540 m s$^{-1}$). Determine by how much this computed depth differs from the actual depth of the tissue interface.",
+    "answer": "{{dd*1000|sf(2)}} mm deeper than the actual depth",
+    "steps": [
+     "Computed depth $= \\dfrac{1540 \\times {{T|sci(4)}} }{2} = {{1540*T/2*100|sf(4)}}$ cm, actual depth $= {{xf + xs}}$ cm.",
+     "Difference $= {{dd*1000|sf(2)}}$ mm (the computed depth is larger, as sound is slower in fat)."
+    ]
+   }
+  ]
+ }
+}

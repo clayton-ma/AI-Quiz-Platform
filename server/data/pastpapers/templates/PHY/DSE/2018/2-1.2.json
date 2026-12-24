@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     6,
+     5,
+     8,
+     4,
+     7
+    ]
+   },
+   "u": {
+    "expr": "sqrt(11.2^2 + v^2)"
+   }
+  },
+  "original": {
+   "v": 6
+  },
+  "stem": "The escape velocity at the Earth's surface is 11.2 km s$^{-1}$. A space probe launched from the Earth's surface attains a speed of {{v}} km s$^{-1}$ when it is very far away from the Earth. Find the launching speed of the space probe. Assume that the flight is unpowered except during launching and neglect the effects of other celestial bodies.",
+  "choices": [
+   {
+    "text": "{{u|sf(3)}} km s$^{-1}$",
+    "value": "u"
+   },
+   {
+    "text": "{{sqrt(11.2^2 + 3.27*v^2)|sf(3)}} km s$^{-1}$",
+    "value": "sqrt(11.2^2 + 3.27*v^2)"
+   },
+   {
+    "text": "{{sqrt(11.2^2 + 4*v^2)|sf(3)}} km s$^{-1}$",
+    "value": "sqrt(11.2^2 + 4*v^2)"
+   },
+   {
+    "text": "{{11.2 + v|sf(3)}} km s$^{-1}$",
+    "value": "11.2 + v"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Energy: $\\tfrac{1}{2}mu^2 - \\dfrac{GMm}{R} = \\tfrac{1}{2}mv^2$, and $\\dfrac{GMm}{R} = \\tfrac{1}{2}mv_e^2$.",
+   "$u = \\sqrt{v_e^2 + v^2} = \\sqrt{11.2^2 + {{v}}^2} = {{u|sf(3)}}$ km s$^{-1}$."
+  ]
+ }
+}

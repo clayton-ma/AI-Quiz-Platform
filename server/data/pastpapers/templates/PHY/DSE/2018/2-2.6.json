@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Electrons, each of mass m and charge e, are being accelerated in a transmission electron microscope (TEM). Estimate the accelerating voltage of the TEM if the de Broglie wavelength of the electrons is λ.",
+  "choices": [
+   "$\\dfrac{h^2}{me\\lambda^2}$",
+   "$\\dfrac{h^2}{2me\\lambda^2}$",
+   "$\\dfrac{me\\lambda^2}{h^2}$",
+   "$\\dfrac{2me\\lambda^2}{h^2}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$eV = \\dfrac{p^2}{2m}$ and $p = \\dfrac{h}{\\lambda}$.",
+   "$V = \\dfrac{h^2}{2me\\lambda^2}$."
+  ]
+ }
+}

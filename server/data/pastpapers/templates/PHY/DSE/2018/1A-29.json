@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A stone and a strong magnet of the same size and shape are released from rest into a hollow aluminium tubing respectively. Which of the following is correct? Neglect air resistance. (drops slower ; reason)",
+  "choices": [
+   "stone ; the stone is more massive",
+   "magnet ; the stone is more massive",
+   "stone ; the magnet induces eddy current in the aluminium tubing",
+   "magnet ; the magnet induces eddy current in the aluminium tubing"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Without air resistance the stone falls freely with acceleration g whatever its mass.",
+   "The falling magnet changes the flux through the tube and induces eddy currents whose magnetic field opposes its motion (Lenz's law), so the magnet drops slower."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

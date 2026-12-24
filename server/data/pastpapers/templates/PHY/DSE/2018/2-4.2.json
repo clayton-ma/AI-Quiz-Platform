@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     20,
+     25,
+     18,
+     15
+    ]
+   },
+   "Fp": {
+    "choice": [
+     250,
+     200,
+     300,
+     150
+    ]
+   },
+   "u": {
+    "expr": "1/(1/N - 1/Fp)"
+   },
+   "w": {
+    "expr": "1/(1/N + 1/Fp)"
+   }
+  },
+  "original": {
+   "N": 20,
+   "Fp": 250
+  },
+  "stem": "John's vision has a near-point distance of {{N}} cm and a far-point distance of {{Fp}} cm. If he wears spectacles that correct his far point to infinity, what should the type of spectacles be and what is his near-point distance after wearing the spectacles? (type of spectacles ; near-point distance with spectacles)",
+  "choices": [
+   "convex lens ; {{w|sf(3)}} cm",
+   "concave lens ; {{w|sf(3)}} cm",
+   "convex lens ; {{u|sf(3)}} cm",
+   "concave lens ; {{u|sf(3)}} cm"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Objects at infinity must form virtual images at {{Fp}} cm: a concave lens with $f = -{{Fp}}$ cm.",
+   "New near point: image at $v = -{{N}}$ cm: $\\dfrac{1}{u} = \\dfrac{1}{f} - \\dfrac{1}{v} = -\\dfrac{1}{ {{Fp}} } + \\dfrac{1}{ {{N}} } \\Rightarrow u = {{u|sf(3)}}$ cm."
+  ]
+ }
+}

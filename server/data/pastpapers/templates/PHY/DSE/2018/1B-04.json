@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     0.3,
+     0.2,
+     0.25,
+     0.4
+    ]
+   },
+   "v": {
+    "choice": [
+     4,
+     5,
+     3.5,
+     4.5
+    ]
+   },
+   "h": {
+    "choice": [
+     0.2,
+     0.15,
+     0.25
+    ]
+   },
+   "th": {
+    "choice": [
+     50,
+     45,
+     55,
+     60,
+     40
+    ]
+   },
+   "E": {
+    "expr": "0.5*m*v^2 + m*9.81*h"
+   },
+   "tf": {
+    "expr": "2*v*sin(th*pi/180)/9.81"
+   },
+   "R": {
+    "expr": "v*cos(th*pi/180)*tf"
+   }
+  },
+  "original": {
+   "m": 0.3,
+   "v": 4,
+   "h": 0.2,
+   "th": 50
+  },
+  "stem": "A fixed spring gun is fitted with a small cannon ball. The fully compressed light spring is released so that the cannon ball of mass {{m}} kg leaves the muzzle of the gun at a speed of {{v}} m s$^{-1}$; the muzzle is {{h}} m vertically above the ball's starting position. Neglect air resistance. (g = 9.81 m s$^{-2}$)",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "During the process from the time when the spring is fully compressed till the cannon ball just leaves the muzzle, how much energy is transferred from the spring to the cannon ball?",
+    "answer": "{{E|sf(3)}} J",
+    "steps": [
+     "Energy transferred = KE + PE gained $= \\tfrac{1}{2}({{m}})({{v}})^2 + ({{m}})(9.81)({{h}})$",
+     "$= {{0.5*m*v^2|sf(4)}} + {{m*9.81*h|sf(4)}} = {{E|sf(3)}}$ J."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Explain whether the total momentum of the spring gun and the cannon ball is conserved.",
+    "answer": "Not conserved: the gun is fixed, so an external force acts on the system.",
+    "steps": [
+     "The spring gun is fixed, so there is an external force on the system (from its support).",
+     "Hence the total momentum of the gun and ball is not conserved."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The cannon ball is projected at {{th}}° to the horizontal initially and reaches a point horizontally away from the muzzle of the gun at a distance R. Find R and the time of flight $t_f$ of the cannon ball to that point.",
+    "answer": "$t_f$ = {{tf|sf(3)}} s, R = {{R|sf(3)}} m",
+    "steps": [
+     "Vertical: $0 = ({{v}}\\sin{{th}}°)t_f - \\tfrac{1}{2}(9.81)t_f^2 \\Rightarrow t_f = \\dfrac{2({{v}})\\sin{{th}}°}{9.81} = {{tf|sf(3)}}$ s.",
+     "Horizontal: $R = ({{v}}\\cos{{th}}°)t_f = {{v*cos(th*pi/180)|sf(3)}} \\times {{tf|sf(3)}} = {{R|sf(3)}}$ m."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If the projection angle is increased to slightly greater than {{th}}° while the initial speed remains unchanged at {{v}} m s$^{-1}$, explain, without any calculation, whether there is any change in $t_f$.",
+    "answer": "$t_f$ increases.",
+    "steps": [
+     "The initial vertical component of velocity $v\\sin\\theta$ becomes greater.",
+     "So the ball takes longer to rise and fall back to the same level: $t_f$ increases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4",
+  "FM6"
+ ]
+}

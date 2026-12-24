@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "tm": {
+    "choice": [
+     5,
+     4,
+     8,
+     10
+    ]
+   },
+   "tt": {
+    "choice": [
+     25,
+     80,
+     60,
+     90,
+     40
+    ]
+   }
+  },
+  "original": {
+   "tm": 5,
+   "tt": 25
+  },
+  "stem": "Milk at {{tm}} °C is added to a cup of tea at {{tt}} °C. Which statements below are correct? Neglect the heat capacity of the cup and assume that there is no heat exchange with the surroundings.\n(1) The average kinetic energy of the water molecules in the tea decreases.\n(2) The average potential energy of the water molecules in the tea remains unchanged.\n(3) The energy lost by the tea equals the energy gained by the milk.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The tea cools, so the average KE of its molecules decreases: (1) correct.",
+   "There is no change of state, so the average molecular PE is unchanged: (2) correct.",
+   "With no heat exchange with the cup or surroundings, energy lost by tea = energy gained by milk: (3) correct."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

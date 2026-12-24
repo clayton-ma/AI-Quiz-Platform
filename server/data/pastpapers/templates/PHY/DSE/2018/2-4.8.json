@@ -1,0 +1,262 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An X-ray source paired with a detector moves horizontally from M to N to scan a body part (an elliptical body tissue Q containing a small region of tissue P, right of centre). Which graph below correctly shows the variation of intensity of the X-rays detected? Given: attenuation coefficient of P is greater than that of Q.",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 160,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.5,
+      -0.6,
+      5.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.35
+       ],
+       "text": "M"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        -0.35
+       ],
+       "text": "N"
+      },
+      {
+       "type": "function",
+       "y": "(x < 1 or x > 9) ? 4.5 : (1.4 - 0.6*exp(-((x - 6.3)/0.35)^2) + 3.1*(abs(x - 5)/4)^4)",
+       "domain": [
+        0.2,
+        9.8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 160,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.5,
+      -0.6,
+      5.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.35
+       ],
+       "text": "M"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        -0.35
+       ],
+       "text": "N"
+      },
+      {
+       "type": "function",
+       "y": "(x < 1 or x > 9) ? 4.5 : (1.4 + 0.6*exp(-((x - 6.3)/0.35)^2) + 3.1*(abs(x - 5)/4)^4)",
+       "domain": [
+        0.2,
+        9.8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 160,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.5,
+      -0.6,
+      5.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.35
+       ],
+       "text": "M"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        -0.35
+       ],
+       "text": "N"
+      },
+      {
+       "type": "function",
+       "y": "(x < 1 or x > 9) ? 0.2 : (3.6 + 0.6*exp(-((x - 6.3)/0.35)^2) - 3.1*(abs(x - 5)/4)^4)",
+       "domain": [
+        0.2,
+        9.8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 160,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.5,
+      -0.6,
+      5.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.35
+       ],
+       "text": "M"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        -0.35
+       ],
+       "text": "N"
+      },
+      {
+       "type": "function",
+       "y": "(x < 1 or x > 9) ? 0.2 : (3.6 - 0.6*exp(-((x - 6.3)/0.35)^2) - 3.1*(abs(x - 5)/4)^4)",
+       "domain": [
+        0.2,
+        9.8
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Outside the body the X-rays are not attenuated, so the intensity is highest at M and N.",
+   "Through the body the intensity falls, most where the body is thickest; where the beam also passes through P (greater attenuation coefficient) there is a further dip."
+  ]
+ }
+}

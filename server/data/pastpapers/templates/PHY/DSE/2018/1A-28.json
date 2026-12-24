@@ -1,0 +1,277 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "P and Q are two particles carrying the same amount of charge but of different masses. They travel upwards with the same speed and enter a uniform magnetic field pointing out of the paper. Semi-circular paths bending to the right are described before they emerge from the field, P with the smaller radius and Q with the larger radius. Which descriptions below are correct?\n(1) Both P and Q are positively charged.\n(2) P and Q emerge from the field with the same speed.\n(3) The mass of Q is greater than that of P.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.6,
+    4.6,
+    -1.4,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       2.6
+      ],
+      [
+       0,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.4,
+      0.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.4,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.4,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.4,
+      2.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.2,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.2,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.2,
+      2.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      2.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      0.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      2.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.6,
+      0.4
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.6,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.6,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.6,
+      2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      -1
+     ],
+     "to": [
+      0.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      1.6,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "arc",
+     "center": [
+      2,
+      0
+     ],
+     "r": 1.4,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      0
+     ],
+     "to": [
+      2.6,
+      -0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      0
+     ],
+     "to": [
+      3.4,
+      -0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      -1.1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      -1.1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -1.25
+     ],
+     "text": "charged particles"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Entering upwards with B out of the paper, a positive charge feels a force to the right (F = qv × B), so both bend right: (1) correct.",
+   "The magnetic force is perpendicular to the velocity and does no work, so the speeds are unchanged: (2) correct.",
+   "$r = \\dfrac{mv}{qB}$: with equal q, v and B, the larger radius means larger mass, so Q is more massive: (3) correct."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

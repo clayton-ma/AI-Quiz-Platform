@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pe": {
+    "choice": [
+     500,
+     600,
+     800,
+     1000
+    ]
+   },
+   "ef": {
+    "choice": [
+     20,
+     25,
+     30
+    ]
+   },
+   "m": {
+    "expr": "Pe*1e6/(ef/100*0.0008*9e16)"
+   }
+  },
+  "original": {
+   "Pe": 500,
+   "ef": 20
+  },
+  "stem": "In a nuclear reactor, uranium-235 is used as the fission fuel to generate electricity. When uranium-235 undergoes nuclear fission, 0.08% of its mass is converted to energy. If {{ef}}% of this energy becomes electrical energy, estimate the amount of uranium-235 used per second for generating {{Pe}} MW of electric power.",
+  "choices": [
+   "${{m*(ef/100)^2|sci(2)}}$ kg",
+   "${{m|sci(2)}}$ kg",
+   "${{m*235|sci(2)}}$ kg",
+   "${{m*288|sci(2)}}$ kg"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Electrical power $= {{ef/100}} \\times 0.0008\\,mc^2$ per second.",
+   "$m = \\dfrac{ {{Pe}} \\times 10^6}{ {{ef/100}} \\times 0.0008 \\times (3 \\times 10^8)^2} = {{m|sci(2)}}$ kg each second."
+  ]
+ }
+}

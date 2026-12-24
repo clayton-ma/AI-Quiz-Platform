@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Cp": {
+    "choice": [
+     2800,
+     3000,
+     4000,
+     2500,
+     3200
+    ]
+   },
+   "I": {
+    "choice": [
+     200,
+     300,
+     250,
+     400
+    ]
+   },
+   "t": {
+    "choice": [
+     3,
+     2,
+     4
+    ]
+   },
+   "f": {
+    "expr": "1 - I*t/Cp"
+   }
+  },
+  "original": {
+   "Cp": 2800,
+   "I": 200,
+   "t": 3
+  },
+  "constraints": [
+   "f > 0.3 and f < 0.9",
+   "I/Cp < 0.5*(1 - f)"
+  ],
+  "stem": "A mobile phone battery labelled {{Cp}} mA h capacity is fully charged initially. What percentage of capacity remains after it has delivered a current of {{I}} mA for {{t}} hours?",
+  "choices": [
+   {
+    "text": "{{100*I/Cp|sf(3)}}%",
+    "value": "I/Cp"
+   },
+   {
+    "text": "{{100*(1 - f)|sf(3)}}%",
+    "value": "1 - f"
+   },
+   {
+    "text": "{{100*f|sf(3)}}%",
+    "value": "f"
+   },
+   {
+    "text": "{{100*(1 - I/Cp)|sf(3)}}%",
+    "value": "1 - I/Cp"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Charge delivered $= {{I}} \\times {{t}} = {{I*t}}$ mA h.",
+   "Remaining $= \\dfrac{ {{Cp}} - {{I*t}} }{ {{Cp}} } \\times 100\\% = {{100*f|sf(3)}}\\%$."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

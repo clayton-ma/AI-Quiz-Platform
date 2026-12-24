@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "gm": {
+    "choice": [
+     50,
+     40,
+     60
+    ]
+   },
+   "gc": {
+    "choice": [
+     200,
+     180,
+     250
+    ]
+   }
+  },
+  "original": {
+   "gm": 50,
+   "gc": 200
+  },
+  "stem": "Carbon dioxide emission associated with a passenger travelling in an MTR train for 1 km is about {{gm}} g while that for a car is over {{gc}} g. The possible reason(s) is/are\n(1) The MTR train and the car need energy to move the vehicle itself.\n(2) The energy efficiency in transporting a passenger for 1 km is higher in the case of the MTR train.\n(3) No burning of fossil fuel is involved in the production of energy for the MTR train.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) is true for both vehicles, so it does not explain the difference.",
+   "A train carries many passengers, so the energy per passenger-km is much lower: (2).",
+   "MTR electricity comes mainly from power stations burning fossil fuels: (3) is false."
+  ]
+ }
+}

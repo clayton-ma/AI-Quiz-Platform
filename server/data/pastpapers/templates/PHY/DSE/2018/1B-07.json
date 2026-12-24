@@ -1,0 +1,261 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     400,
+     500,
+     300
+    ]
+   },
+   "D": {
+    "choice": [
+     1.4,
+     1.5,
+     1.2
+    ]
+   },
+   "s": {
+    "choice": [
+     1.56,
+     1.5,
+     1.6,
+     1.4
+    ]
+   },
+   "fq": {
+    "choice": [
+     750,
+     760,
+     770,
+     780,
+     740
+    ]
+   },
+   "d": {
+    "expr": "1e-3/N"
+   },
+   "th": {
+    "expr": "atan(s/2/D)"
+   },
+   "lam": {
+    "expr": "d*sin(th)/2"
+   },
+   "pd": {
+    "expr": "sqrt(4 + 1.5^2) - sqrt(4 + 0.5^2)"
+   },
+   "vs": {
+    "expr": "fq*pd"
+   }
+  },
+  "original": {
+   "N": 400,
+   "D": 1.4,
+   "s": 1.56,
+   "fq": 750
+  },
+  "constraints": [
+   "lam > 4.0e-7 and lam < 7.0e-7"
+  ],
+  "stem": "Light from a laser pointer passes through a double slit placed {{D|sfz(3)}} m from a screen. Several bright dots of average separation about 2 mm can be seen on the screen.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "For the same set of apparatus, suggest a way to increase the average separation between the bright dots on the screen.",
+    "answer": "Increase the distance D between the double slit and the screen.",
+    "steps": [
+     "$\\Delta y = \\dfrac{\\lambda D}{a}$: increasing the slit–screen distance D increases the separation."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "The double slit is now replaced by a diffraction grating with {{N}} lines per mm. Briefly explain why the accuracy of the experiment can be improved.",
+    "answer": "The bright dots are much further apart, so the percentage error in measuring their separation is smaller.",
+    "steps": [
+     "The separation of the bright dots becomes much larger, so the percentage error in its measurement is smaller."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 3,
+    "text": "Only five bright dots are observed on the screen such that the separation between the 1st and 5th dots is {{s}} m. Find the wavelength λ.",
+    "answer": "${{lam|sci(3)}}$ m",
+    "steps": [
+     "The 5 dots are orders −2 to +2, so the 2nd-order dot is $\\dfrac{ {{s}} }{2} = {{s/2}}$ m from the centre: $\\theta = \\tan^{-1}\\dfrac{ {{s/2}} }{ {{D}} } = {{th*180/pi|dp(2)}}°$.",
+     "$d = \\dfrac{1 \\times 10^{-3}}{ {{N}} } = {{d|sci(3)}}$ m; $d\\sin\\theta = 2\\lambda \\Rightarrow \\lambda = \\dfrac{ {{d|sci(3)}} \\sin{{th*180/pi|dp(2)}}°}{2} = {{lam|sci(3)}}$ m."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "To measure the speed of sound in air, a student connects two loudspeakers, A and B, 1 m apart, to a signal generator. A microphone picks up the sound along a line XY 2 m from the loudspeakers. The central maximum is at point O while the next maximum is at point P. Explain briefly why using the fringe separation equation $\\Delta y = \\dfrac{\\lambda D}{a}$ to find the wavelength of sound is not accurate here.",
+    "figure": {
+     "width": 230,
+     "equal": true,
+     "view": [
+      -0.8,
+      3,
+      -0.6,
+      2.1
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        1
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        0
+       ],
+       "text": "B"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        1
+       ],
+       "text": "A"
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        -0.5
+       ],
+       "to": [
+        2,
+        2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2.25,
+        0.5
+       ],
+       "text": "O"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.25,
+        1.5
+       ],
+       "text": "P"
+      },
+      {
+       "type": "point",
+       "at": [
+        2,
+        0.5
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2,
+        1.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2,
+        1.5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        2,
+        1.5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -0.35
+       ],
+       "to": [
+        2,
+        -0.35
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1,
+        -0.55
+       ],
+       "text": "2 m"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.3,
+        2
+       ],
+       "text": "Y"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.3,
+        -0.5
+       ],
+       "text": "X"
+      }
+     ],
+     "vary": false
+    },
+    "answer": "The equation requires a << D (and λ << a); here a = 1 m is not much smaller than D = 2 m (and λ is comparable to a).",
+    "steps": [
+     "The fringe separation equation assumes the source separation a is much smaller than D and the wavelength much smaller than a; here a = 1 m is not << D = 2 m and λ of sound (~0.4 m) is comparable to a."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "The distance between O and P is found to be 1 m when the signal generator is set at {{fq}} Hz. By considering the path difference PB − PA, use the results of the experiment to find the speed of sound in air.",
+    "answer": "{{vs|sf(3)}} m s$^{-1}$",
+    "steps": [
+     "O is opposite the midpoint of AB, so measured parallel to AB, P is 0.5 m from A and 1.5 m from B: $PA = \\sqrt{2^2 + 0.5^2} = {{sqrt(4.25)|sf(4)}}$ m, $PB = \\sqrt{2^2 + 1.5^2} = 2.5$ m.",
+     "First maximum: $\\lambda = 2.5 - {{sqrt(4.25)|sf(4)}} = {{pd|sf(3)}}$ m.",
+     "$v = f\\lambda = {{fq}} \\times {{pd|sf(4)}} = {{vs|sf(3)}}$ m s$^{-1}$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3",
+  "WM4"
+ ]
+}

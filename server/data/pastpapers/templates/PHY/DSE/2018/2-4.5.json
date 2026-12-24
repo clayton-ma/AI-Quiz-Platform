@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "im": {
+    "choice": [
+     38.4,
+     30,
+     45,
+     35,
+     40
+    ]
+   },
+   "n": {
+    "choice": [
+     1.55,
+     1.5,
+     1.6
+    ]
+   },
+   "nc": {
+    "expr": "sqrt(n^2 - sin(im*pi/180)^2)"
+   }
+  },
+  "original": {
+   "im": 38.4,
+   "n": 1.55
+  },
+  "stem": "The optical fibre used for an endoscope is cladded with material of refractive index different from that of the fibre core to avoid light leakage. The maximum angle of incidence $i_{max}$ (from air onto the end face of the fibre) is {{im}}° for no leakage of light. Find the refractive index of the cladding material. Given: refractive index of the fibre core = {{n}}.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.5,
+    6,
+    -1.4,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0.6
+      ],
+      [
+       5.5,
+       0.6
+      ],
+      [
+       5.5,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       5.5,
+       -1
+      ],
+      [
+       5.5,
+       -0.6
+      ],
+      [
+       0,
+       -0.6
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      0.8
+     ],
+     "text": "cladding"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      0.35
+     ],
+     "text": "fibre core"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      1.3
+     ],
+     "text": "air"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      5.5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-1.5*cos(im*pi/180)",
+      "-1.5*sin(im*pi/180)"
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "0.6/tan(asin(sin(im*pi/180)/n))",
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      0.3
+     ],
+     "text": "iₘₐₓ = {{im}}°"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{n^2/nc|sf(3)}}",
+   "{{nc|sf(3)}}",
+   "{{0.937*nc|sf(3)}}",
+   "{{0.817*nc|sf(3)}}"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "constraints": [
+   "nc > 1.2"
+  ],
+  "steps": [
+   "At the end face: $\\sin {{im}}° = {{n}}\\sin r \\Rightarrow r = {{asin(sin(im*pi/180)/n)*180/pi|dp(1)}}°$.",
+   "The ray meets the core–cladding boundary at the critical angle $c = 90° - r = {{90 - asin(sin(im*pi/180)/n)*180/pi|dp(1)}}°$.",
+   "$n_{clad} = {{n}}\\sin c = {{nc|sf(3)}}$."
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A charged oil droplet of mass m is found floating between two horizontal parallel metal plates with an electric field of constant strength in between. The oil droplet is carrying charge +Q. What are the direction and strength of the electric field? (direction ; strength)",
+  "choices": [
+   "upward ; $\\dfrac{mg}{Q}$",
+   "upward ; $\\dfrac{Q}{mg}$",
+   "downward ; $\\dfrac{mg}{Q}$",
+   "downward ; $\\dfrac{Q}{mg}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The electric force must balance the weight: $QE = mg \\Rightarrow E = \\dfrac{mg}{Q}$.",
+   "The force on a positive charge is upward, so the field is upward."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

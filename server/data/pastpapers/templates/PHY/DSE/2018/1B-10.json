@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "y": {
+    "choice": [
+     50,
+     40,
+     30,
+     60,
+     100,
+     80
+    ]
+   },
+   "f": {
+    "expr": "100*0.5^(y/1600)"
+   }
+  },
+  "original": {
+   "y": 50
+  },
+  "stem": "Part of the decay series of radium-226 (Ra-226) is: Ra-226 → Rn → … → Pb. Ra-226 decays to radon (Rn) by emitting an α particle with half-life 1600 years. The end product in the series is lead (Pb), which is stable.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "$^{206}_{82}\\text{Pb}$, $^{207}_{82}\\text{Pb}$ and $^{208}_{82}\\text{Pb}$ are three stable isotopes of lead. State, with a reason, which isotope can be the end product in this series.",
+    "answer": "Pb-206",
+    "steps": [
+     "Only α decay changes the mass number (by 4 each time), so the mass number must fall by a multiple of 4.",
+     "$226 - 206 = 20 = 5 \\times 4$, while 19 and 18 are not multiples of 4: the end product is $^{206}_{82}\\text{Pb}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "In a certain laboratory, a Ra-226 source has been used for {{y}} years. Estimate the percentage of undecayed Ra-226 left after this period.",
+    "answer": "{{f|sf(3)}}%",
+    "steps": [
+     "$\\dfrac{N}{N_0} = \\left(\\tfrac{1}{2}\\right)^{ {{y}}/1600} = {{f/100|sf(5)}}$, i.e. {{f|sf(3)}}%."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "A spark counter consists of a fine metal wire mounted a few mm beneath an earthed metal gauze. The wire is connected to the positive terminal of an E.H.T. supply so that a very intense electric field is set up between the wire and the gauze. When a Ra-226 source is brought near the gauze, sparks are produced at irregular intervals. Explain why the sparks occur at irregular intervals.",
+    "answer": "Radioactive decay is random.",
+    "steps": [
+     "Radioactive decay is a random process, so the ionizing particles arrive at irregular intervals."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "A Ra-226 source used in school laboratories is usually said to emit α, β as well as γ radiations. Explain why β radiation is also emitted even though the source is primarily an α-emitter.",
+    "answer": "Some daughter products of Ra-226 are radioactive β emitters.",
+    "steps": [
+     "Some of the daughter nuclides in the decay series of Ra-226 are themselves radioactive and emit β particles."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Why is the sparking mainly caused by α radiation rather than β or γ radiation? Suggest a simple way to verify this.",
+    "answer": "α has the strongest ionizing power; insert a sheet of paper (or move the source beyond a few cm) and the sparks stop.",
+    "steps": [
+     "β and γ radiations have much weaker ionizing power, so they rarely produce enough ions to cause a spark.",
+     "Verify: put a sheet of paper between the source and the gauze (or move the source more than a few cm away): the sparking stops, showing α is responsible."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2"
+ ]
+}

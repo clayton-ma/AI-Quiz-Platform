@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about radionuclide imaging (RNI) are correct?\n(1) The functions of organs in a body can be assessed using RNI.\n(2) Thyroid problems can be identified using RNI.\n(3) The spatial resolution of RNI is as good as that of a computed tomography (CT) scan.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "RNI shows how organs take up a tracer, so it assesses function (1), e.g. iodine uptake by the thyroid (2).",
+   "Its spatial resolution is much poorer than CT: (3) wrong."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "n": {
+    "expr": "[4, 2, 6][ti]"
+   },
+   "k": {
+    "expr": "[1, 2, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "X and Y are two radioactive nuclides. The ratio of the mass of an atom of X to that of an atom of Y is 1 : 2. The half-lives of X and Y are T and 2T respectively. If two samples consisting of purely X and Y respectively have the same initial mass, find the ratio of the number of undecayed nuclei of X to that of Y after a period of {{n}}T.",
+  "choices": [
+   "1 : 4",
+   "1 : 2",
+   "1 : 1",
+   "2 : 1"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Same mass, atoms of X half as heavy: initially $N_X = 2N_Y$.",
+   "After {{n}}T: $N_X = 2N\\left(\\tfrac{1}{2}\\right)^{ {{n}} }$, $N_Y = N\\left(\\tfrac{1}{2}\\right)^{ {{n/2}} }$.",
+   "$\\dfrac{N_X}{N_Y} = 2 \\times \\left(\\tfrac{1}{2}\\right)^{ {{n/2}} } = {{2/2^(n/2)}}$."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

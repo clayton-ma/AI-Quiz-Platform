@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements below about spectra are correct?\n(1) A steel rod heated to white hot emits a continuous spectrum.\n(2) The dark lines in the absorption spectrum of an element match in frequency with the bright lines in this element's emission spectrum.\n(3) The atomic spectrum of an element is a piece of evidence for the existence of energy levels in its atoms.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A hot solid gives a continuous spectrum (1); absorption and emission involve the same energy gaps (2); discrete lines show discrete energy levels (3). All correct."
+  ]
+ }
+}

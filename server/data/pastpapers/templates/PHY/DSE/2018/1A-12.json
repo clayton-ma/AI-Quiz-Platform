@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v0": {
+    "choice": [
+     1,
+     2,
+     1.5
+    ]
+   },
+   "vh": {
+    "choice": [
+     3,
+     4,
+     2.5,
+     5
+    ]
+   },
+   "vl": {
+    "expr": "3*v0 - 2*vh"
+   }
+  },
+  "original": {
+   "v0": 1,
+   "vh": 3
+  },
+  "constraints": [
+   "vl < -0.5"
+  ],
+  "stem": "At a certain instant, an object flying horizontally to the right at {{v0}} m s$^{-1}$ suddenly explodes into two fragments of mass ratio 1 : 2. If just after the explosion the more massive fragment flies to the right at {{vh}} m s$^{-1}$, what would happen to the other fragment just after the explosion?",
+  "choices": [
+   "It would fly to the left at {{-vl}} m s$^{-1}$.",
+   "It would fly to the left at {{1 - vl}} m s$^{-1}$.",
+   "It would be momentarily at rest.",
+   "It would fly to the right at {{v0}} m s$^{-1}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Conservation of momentum (right positive), masses m and 2m: $3m({{v0}}) = mv + 2m({{vh}})$.",
+   "$v = {{3*v0}} - {{2*vh}} = {{vl}}$ m s$^{-1}$, i.e. {{-vl}} m s$^{-1}$ to the left."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

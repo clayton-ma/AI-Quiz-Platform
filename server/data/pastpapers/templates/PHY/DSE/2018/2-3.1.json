@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Hybrid cars are usually equipped with combustion engines with smaller power than those in petrol cars because\n(1) the combustion engine can be supplemented by the motor to provide the maximum power output of hybrid cars.\n(2) combustion engines in hybrid cars are more energy efficient than those in petrol cars.\n(3) the operation cost per unit power output of combustion engines with smaller power is lower.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The electric motor adds power when needed (e.g. acceleration), so a smaller engine is enough: (1).",
+   "Efficiency and running cost per unit power are not the reason for choosing a smaller engine power."
+  ]
+ }
+}

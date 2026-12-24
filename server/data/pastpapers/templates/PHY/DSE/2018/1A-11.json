@@ -1,0 +1,174 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "u": {
+    "expr": "[2, 3, 2, 4, 3][ti]"
+   },
+   "a": {
+    "expr": "[2, 3, 1, 2, 2][ti]"
+   },
+   "tf": {
+    "expr": "[3, 3, 5, 5, 4][ti]"
+   },
+   "vf": {
+    "expr": "u - a*tf"
+   },
+   "s": {
+    "expr": "abs(u*tf - a*tf^2/2)"
+   },
+   "sb": {
+    "expr": "vf^2/(2*a)"
+   },
+   "sf": {
+    "expr": "u^2/(2*a)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A bead is projected up along a smooth incline at point P at time t = 0. After reaching the highest point, the bead then travels downwards and passes point Q at t = {{tf}} s. The velocity–time (v–t) graph of the bead is a straight line from {{u}} m s$^{-1}$ at t = 0, through zero at t = {{u/a|sf(2)}} s, to {{vf}} m s$^{-1}$ at t = {{tf}} s. Find the separation PQ along the incline.",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -1.2,
+    "tf + 1.2",
+    "vf - 1",
+    "u + 1.2"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "tf + 0.8",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "vf - 0.5"
+     ],
+     "to": [
+      0,
+      "u + 0.8"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      "u + 1"
+     ],
+     "text": "v / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      "tf + 0.9",
+      0.5
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "u"
+     ],
+     "to": [
+      "tf",
+      "vf"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "tf",
+      0
+     ],
+     "to": [
+      "tf",
+      "vf"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "vf"
+     ],
+     "to": [
+      "tf",
+      "vf"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "u"
+     ],
+     "text": "{{u}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "vf"
+     ],
+     "text": "{{vf}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "tf",
+      0.5
+     ],
+     "text": "{{tf}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      0.3
+     ],
+     "text": "0"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{abs(vf) - u|sf(3)}} m",
+   "{{s|sf(3)}} m",
+   "{{sb|sf(3)}} m",
+   "{{sf + sb|sf(3)}} m"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Displacement = area under the v–t graph: up the incline $\\tfrac{1}{2}({{u}})({{u/a|sf(3)}}) = {{sf|sf(3)}}$ m, then down $\\tfrac{1}{2}({{-vf}})({{tf - u/a|sf(3)}}) = {{sb|sf(3)}}$ m.",
+   "$PQ = {{sb|sf(3)}} - {{sf|sf(3)}} = {{s|sf(3)}}$ m (Q is below P)."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

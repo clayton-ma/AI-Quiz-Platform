@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R0": {
+    "choice": [
+     3500,
+     4000,
+     5000,
+     3000
+    ]
+   },
+   "R1": {
+    "choice": [
+     200,
+     250,
+     300
+    ]
+   },
+   "hv": {
+    "choice": [
+     60.5,
+     50,
+     70,
+     55
+    ]
+   },
+   "x": {
+    "expr": "hv*log(R0/R1)/log(2)/10"
+   }
+  },
+  "original": {
+   "R0": 3500,
+   "R1": 200,
+   "hv": 60.5
+  },
+  "stem": "A gamma source produces a corrected count rate of {{R0}} s$^{-1}$ at a point 1 m away. What minimum thickness of concrete is needed to reduce the corrected count rate to less than {{R1}} s$^{-1}$ at the same point? Given: the half-value thickness of concrete is {{hv}} mm.",
+  "choices": [
+   {
+    "text": "{{1.6*x|sf(2)}} cm",
+    "value": "1.6*x"
+   },
+   {
+    "text": "{{x|sf(2)}} cm",
+    "value": "x"
+   },
+   {
+    "text": "{{0.6*x|sf(2)}} cm",
+    "value": "0.6*x"
+   },
+   {
+    "text": "{{0.4*x|sf(2)}} cm",
+    "value": "0.4*x"
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{R1}} }{ {{R0}} } = \\left(\\tfrac{1}{2}\\right)^{n} \\Rightarrow n = \\dfrac{\\ln({{R0}}/{{R1}})}{\\ln 2} = {{log(R0/R1)/log(2)|sf(3)}}$ half-value thicknesses.",
+   "Thickness $= {{log(R0/R1)/log(2)|sf(3)}} \\times {{hv}}$ mm $= {{x*10|sf(3)}}$ mm $\\approx {{x|sf(2)}}$ cm."
+  ]
+ }
+}

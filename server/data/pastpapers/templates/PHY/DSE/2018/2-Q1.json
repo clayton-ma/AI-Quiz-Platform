@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.08,
+     0.05,
+     0.1,
+     0.04
+    ]
+   },
+   "Tx": {
+    "choice": [
+     2900,
+     3500,
+     3200,
+     2600
+    ]
+   },
+   "Rx": {
+    "choice": [
+     0.14,
+     0.2,
+     0.1,
+     0.3
+    ]
+   },
+   "a": {
+    "choice": [
+     0.04,
+     0.03,
+     0.05,
+     0.06
+    ]
+   },
+   "d": {
+    "expr": "3.26/p"
+   },
+   "Lx": {
+    "expr": "Rx^2*(Tx/5800)^4"
+   },
+   "ra": {
+    "expr": "Lx/a^2"
+   }
+  },
+  "original": {
+   "p": 0.08,
+   "Tx": 2900,
+   "Rx": 0.14,
+   "a": 0.04
+  },
+  "constraints": [
+   "Lx < 0.5"
+  ],
+  "stem": "X is a distant star and it has a parallax of {{p}}″ when observed from the Earth.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the distance of star X from the Earth in ly.",
+    "answer": "{{d|sf(3)}} ly",
+    "steps": [
+     "$d = \\dfrac{1}{p} = \\dfrac{1}{ {{p}} } = {{1/p|sf(3)}}$ pc.",
+     "$d = {{1/p|sf(3)}} \\times 3.26 = {{d|sf(3)}}$ ly."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "The surface temperature of star X is {{Tx}} K and its radius is {{Rx}} $R_S$ where $R_S$ is the radius of the Sun. Given the surface temperature of the Sun $T_S$ = 5800 K, deduce the luminosity of star X in terms of the luminosity of the Sun, $L_S$. Hence state in which region of the H-R diagram X is located: A (hotter and brighter than the Sun), B (cooler, brighter), C (hotter, dimmer) or D (cooler, dimmer).",
+    "answer": "${{Lx|sci(3)}}L_S$; region D",
+    "steps": [
+     "$\\dfrac{L}{L_S} = \\left(\\dfrac{R}{R_S}\\right)^2\\left(\\dfrac{T}{T_S}\\right)^4 = ({{Rx}})^2\\left(\\dfrac{ {{Tx}} }{5800}\\right)^4 = {{Lx|sci(3)}}$.",
+     "X is cooler and less luminous than the Sun: region D."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Star X has an Earth-sized planet Y orbiting around it. Why is it difficult to observe Y directly using optical telescopes other than it is very small and extremely far away from the Earth?",
+    "answer": "Y is very close to X, and X's light is far brighter, so the faint light reflected by Y is swamped.",
+    "steps": [
+     "The planet only reflects light and is very close to its star, so its faint light is overwhelmed by the glare of X."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Astronomers are able to deduce the orbital period T of Y around its parent star X indirectly since the interaction between them causes X to wobble with the same period. Name the kind of interaction and state what physical quantity of X should be measured in order to find T.",
+    "answer": "Gravitational interaction; the radial velocity of X (from the Doppler shift of its spectral lines).",
+    "steps": [
+     "Gravitational attraction between X and Y.",
+     "Measure the radial velocity of X (Doppler shift of its spectral lines) over time; its period of variation gives T."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "A favourable condition for life to exist on a planet is that the power per unit area coming from the parent star onto that planet $I_Y$ is within 0.5 to 2 times that coming from the Sun onto the Earth $I_E$. Deduce whether this condition is satisfied for planet Y using the result in (a)(ii), given that the distance between X and Y is {{a}} AU. ($I = \\dfrac{L}{4\\pi d^2}$.)",
+    "answer": "$I_Y/I_E = {{ra|sf(3)}}$: {{ra >= 0.5 and ra <= 2 ? 'satisfied' : 'not satisfied'}}",
+    "steps": [
+     "$\\dfrac{I_Y}{I_E} = \\dfrac{L_X/L_S}{(d_Y/1\\ \\text{AU})^2} = \\dfrac{ {{Lx|sci(3)}} }{ {{a}}^2} = {{ra|sf(3)}}$.",
+     "{{ra >= 0.5 and ra <= 2 ? 'This lies between 0.5 and 2, so the condition is satisfied.' : 'This is outside 0.5 to 2, so the condition is not satisfied.'}}"
+    ]
+   }
+  ]
+ }
+}

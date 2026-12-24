@@ -1,0 +1,313 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mc": {
+    "choice": [
+     50,
+     40,
+     60,
+     25
+    ]
+   },
+   "dc": {
+    "choice": [
+     10,
+     12,
+     8,
+     15
+    ]
+   },
+   "dl": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "ml": {
+    "expr": "mc*dc/dl"
+   },
+   "er": {
+    "expr": "mc*0.1/dl"
+   }
+  },
+  "original": {
+   "mc": 50,
+   "dc": 10,
+   "dl": 5
+  },
+  "stem": "A beam balance is used to measure the mass of a load. Without the load and the counter-weight, the beam with a scale pan at its left end is balanced and remains horizontal. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -8,
+    17.5,
+    -4,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -6,
+      0
+     ],
+     "to": [
+      16,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -0.6,
+       -1.2
+      ],
+      [
+       0.6,
+       -1.2
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.6
+     ],
+     "text": "pivot"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-dl",
+      0
+     ],
+     "to": [
+      "-dl",
+      -1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-dl - 1.2",
+      -1.8
+     ],
+     "to": [
+      "-dl + 1.2",
+      -1.8
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "-dl - 0.5",
+       -1.8
+      ],
+      [
+       "-dl + 0.5",
+       -1.8
+      ],
+      [
+       "-dl + 0.5",
+       -0.9
+      ],
+      [
+       "-dl - 0.5",
+       -0.9
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-dl",
+      -2.4
+     ],
+     "text": "load"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "dc",
+      0
+     ],
+     "to": [
+      "dc",
+      -1.2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "dc - 0.5",
+       -2
+      ],
+      [
+       "dc + 0.5",
+       -2
+      ],
+      [
+       "dc + 0.5",
+       -1.2
+      ],
+      [
+       "dc - 0.5",
+       -1.2
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      "dc",
+      -2.6
+     ],
+     "text": "counter-weight"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-dl/2",
+      1
+     ],
+     "to": [
+      "-dl",
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-dl/2",
+      1
+     ],
+     "to": [
+      0,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-dl/2",
+      1.6
+     ],
+     "text": "{{dl|sfz(2)}} cm"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "dc/2",
+      1
+     ],
+     "to": [
+      0,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "dc/2",
+      1
+     ],
+     "to": [
+      "dc",
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "dc/2",
+      1.6
+     ],
+     "text": "{{dc|sfz(3)}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      0.6
+     ],
+     "text": "beam"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "A load is placed on the pan which is {{dl|sfz(2)}} cm from the pivot. The set-up is in equilibrium when the counter-weight of mass {{mc}} g is {{dc|sfz(3)}} cm away from the pivot as shown. Find the mass of the load.",
+    "answer": "{{ml|sf(3)}} g",
+    "steps": [
+     "Principle of moments: $m({{dl}}) = {{mc}}({{dc}})$.",
+     "$m = \\dfrac{ {{mc}} \\times {{dc}} }{ {{dl}} } = {{ml|sf(3)}}$ g."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "If the reading of the counter-weight's position on the beam carries an uncertainty of ±0.1 cm, find the maximum error that corresponds to the result found in (a)(i).",
+    "answer": "±{{er|sf(2)}} g",
+    "steps": [
+     "Position $= {{dc}} \\pm 0.1$ cm gives $m = \\dfrac{ {{mc}}({{dc}} \\pm 0.1)}{ {{dl}} } = {{ml|sf(3)}} \\pm {{er|sf(2)}}$ g.",
+     "Maximum error = ±{{er|sf(2)}} g."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "The weight of an identical load is now measured by a spring balance calibrated in newtons. What is the balance's reading?",
+    "answer": "{{ml*9.81/1000|sf(3)}} N",
+    "steps": [
+     "$W = mg = ({{ml/1000|sf(3)}})(9.81) = {{ml*9.81/1000|sf(3)}}$ N."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The beam balance set-up and the spring balance with the load in (b) are both brought into a lift. The measurements are then repeated inside the lift which accelerates upwards uniformly. State the change, if any, in the measurements respectively (counter-weight position on beam balance; spring balance reading).",
+    "answer": "Counter-weight position: the same; spring balance reading: increases.",
+    "steps": [
+     "Both the load and the counter-weight have their apparent weights increased by the same factor, so the balance position is unchanged.",
+     "The spring balance must provide a net upward force: $F = m(g + a)$, so its reading increases."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "A student claims that if the lift falls freely, the beam balance can still be used to measure the mass of the load. Explain whether the claim is correct or not.",
+    "answer": "Not correct: in free fall the apparent weights are zero, so the beam balances with the counter-weight at any position.",
+    "steps": [
+     "In free fall the load and counter-weight are weightless (apparent weight zero).",
+     "There are no moments to balance, so the counter-weight can be at any position: the beam balance cannot measure the mass."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM3",
+  "FM2"
+ ]
+}

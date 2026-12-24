@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The refractive indices of air and the components of the eye are: air 1.00, cornea 1.38, aqueous humour 1.34, surface of lens 1.39, centre of lens 1.41. Which pair of media provides the most bending of light due to refraction?",
+  "choices": [
+   "surface of lens – centre of lens",
+   "aqueous humour – surface of lens",
+   "cornea – aqueous humour",
+   "air – cornea"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Bending is greatest where the change in refractive index is largest: air (1.00) to cornea (1.38), a difference of 0.38, much larger than the others."
+  ]
+ }
+}

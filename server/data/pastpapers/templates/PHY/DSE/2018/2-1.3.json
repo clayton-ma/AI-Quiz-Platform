@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following observations can be explained by both the Ptolemy's geocentric model and the Copernicus' heliocentric model?\n(1) The brightness of planets varies throughout the year.\n(2) The retrograde motion of Mars in the sky.\n(3) Venus shows a complete cycle of phases in the sky.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Epicycles in the geocentric model change a planet's distance from the Earth (brightness changes) and produce retrograde loops, so (1) and (2) are explained by both models.",
+   "A complete cycle of Venus's phases needs Venus to orbit the Sun: only the heliocentric model explains (3)."
+  ]
+ }
+}

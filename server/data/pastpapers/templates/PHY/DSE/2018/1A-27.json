@@ -1,0 +1,151 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A straight wire carrying a current I pointing out of the paper is placed in a uniform magnetic field between two pole pieces (South pole on the left, North pole on the right). At which point, P (above the wire), Q (left), R (below) or S (right), can the resultant magnetic field be zero? Neglect the effects of the Earth's magnetic field.",
+  "figure": {
+   "width": 250,
+   "equal": true,
+   "view": [
+    -4.2,
+    4.2,
+    -2.2,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -4,
+       -2
+      ],
+      [
+       -2,
+       -2
+      ],
+      [
+       -2,
+       2
+      ],
+      [
+       -4,
+       2
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2,
+       -2
+      ],
+      [
+       4,
+       -2
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      0
+     ],
+     "text": "South pole"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "North pole"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      0.3
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.2
+     ],
+     "text": "× P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0
+     ],
+     "text": "Q ×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.2
+     ],
+     "text": "× R"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      0
+     ],
+     "text": "× S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The uniform field points from N to S, i.e. to the left.",
+   "For a current out of the paper the field lines circle anticlockwise: to the left above the wire (P), to the right below it (R).",
+   "Only at R does the wire's field oppose the uniform field, so the resultant can be zero there."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

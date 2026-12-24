@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement below about a house and its features MUST BE correct?",
+  "choices": [
+   "Thermal conduction is less efficient in materials that are darker in colour.",
+   "It is more desirable for the Overall Thermal Transfer Value (OTTV) of a house to be larger in cold areas.",
+   "Wall painted in white reduces the Overall Thermal Transfer Value (OTTV) of a house.",
+   "Wall painted in white increases the reflection of sunlight."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Colour does not determine conductivity (A). A large OTTV means more heat transfer, undesirable in cold areas in winter (B). White paint affects absorption of solar radiation but OTTV also depends on other factors, so C need not hold.",
+   "White surfaces always reflect more sunlight: D must be correct."
+  ]
+ }
+}

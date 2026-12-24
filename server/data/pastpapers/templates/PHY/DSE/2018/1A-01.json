@@ -1,0 +1,143 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows an enlarged view of the double glass walls of a vacuum flask for keeping liquids cold. P, Q and R, S are the glass surfaces of the inner and outer glass walls respectively, with the vacuum between Q and R. Which two surfaces are usually coated with silver?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -1.6,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.2,
+       -1.3
+      ],
+      [
+       -0.9,
+       -1.3
+      ],
+      [
+       -0.9,
+       1.3
+      ],
+      [
+       -1.2,
+       1.3
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.9,
+       -1.3
+      ],
+      [
+       1.2,
+       -1.3
+      ],
+      [
+       1.2,
+       1.3
+      ],
+      [
+       0.9,
+       1.3
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      -1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      -1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      -1
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      -1
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.3
+     ],
+     "text": "vacuum"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      1.6
+     ],
+     "text": "inner glass wall"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.6
+     ],
+     "text": "outer glass wall"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      0
+     ],
+     "text": "liquid"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P and R",
+   "Q and R",
+   "P and S",
+   "R and S"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The silvered surfaces should face the vacuum gap so that radiation crossing the vacuum is reflected.",
+   "These are surfaces Q and R; the silver is protected from wear on the inside of the walls."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

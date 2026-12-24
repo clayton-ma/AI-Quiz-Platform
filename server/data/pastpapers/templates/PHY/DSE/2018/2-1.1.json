@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An unpowered spacecraft is travelling in an elliptical orbit around the Earth. Which of the following descriptions is/are correct?\n(1) The acceleration of the spacecraft is always pointing towards the centre of the elliptical orbit.\n(2) The magnitude of the acceleration of the spacecraft is greatest when it is moving fastest.\n(3) The gravitational potential energy of the spacecraft remains unchanged in the orbit.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The only force is gravity, directed towards the Earth's centre (a focus of the ellipse), not the centre of the ellipse: (1) wrong.",
+   "$a = \\dfrac{GM}{r^2}$ is greatest at the closest point, where the speed is also greatest (Kepler's second law): (2) correct.",
+   "The distance from the Earth changes, so the GPE changes: (3) wrong."
+  ]
+ }
+}

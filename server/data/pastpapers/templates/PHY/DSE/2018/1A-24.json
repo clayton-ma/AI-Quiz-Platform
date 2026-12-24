@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pr": {
+    "choice": [
+     12,
+     10,
+     9,
+     18,
+     6
+    ]
+   }
+  },
+  "original": {
+   "Pr": 12
+  },
+  "stem": "Three identical resistors are arranged as shown: one resistor is connected in parallel with two resistors in series. The rated power of each resistor is {{Pr}} W. If no resistor exceeds its rated power, what is the maximum power dissipation in such an arrangement?",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.6,
+    6.6,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      1,
+      -1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      1,
+      -1
+     ],
+     "to": [
+      3,
+      -1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3,
+      -1
+     ],
+     "to": [
+      5,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      1
+     ],
+     "to": [
+      5,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{4*Pr/3|sf(3)}} W",
+    "value": "4*Pr/3"
+   },
+   {
+    "text": "{{1.5*Pr|sf(3)}} W",
+    "value": "1.5*Pr"
+   },
+   {
+    "text": "{{5*Pr/3|sf(3)}} W",
+    "value": "5*Pr/3"
+   },
+   {
+    "text": "{{2*Pr|sf(3)}} W",
+    "value": "2*Pr"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The single resistor has the full voltage V, so it reaches its rating first: $\\dfrac{V^2}{R} = {{Pr}}$ W.",
+   "Each series resistor has $V/2$ across it: power $= \\dfrac{(V/2)^2}{R} = \\dfrac{ {{Pr}} }{4}$ each, i.e. $\\dfrac{ {{Pr}} }{2}$ W for the branch.",
+   "Maximum total $= {{Pr}} + {{Pr/2}} = {{1.5*Pr}}$ W."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

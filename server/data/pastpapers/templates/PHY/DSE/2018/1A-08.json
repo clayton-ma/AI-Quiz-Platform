@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "n": 2
+  },
+  "stem": "A block of mass m is placed on a smooth incline making an angle θ with the horizontal. When a force of magnitude F parallel to the incline is applied to the block, it travels up the incline with an acceleration a. If the applied force becomes {{n}}F, what would the magnitude of the acceleration be?",
+  "choices": [
+   "greater than {{n}}a",
+   "equal to {{n}}a",
+   "between a and {{n}}a",
+   "whether it is greater than {{n}}a, equal to {{n}}a or between a and {{n}}a depends on the value of θ"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$F - mg\\sin\\theta = ma$ and ${{n}}F - mg\\sin\\theta = ma'$.",
+   "$a' = {{n}}a + \\dfrac{({{n}} - 1)mg\\sin\\theta}{m} = {{n}}a + {{n - 1}}g\\sin\\theta > {{n}}a$."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

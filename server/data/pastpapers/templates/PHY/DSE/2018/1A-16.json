@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Light undergoes diffraction round an obstacle. The angle of diffraction would increase when\n(1) the amplitude of the incident light is increased.\n(2) the width of the obstacle is increased.\n(3) the wavelength of the incident light is increased.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Diffraction is more significant when the wavelength is larger compared with the size of the obstacle.",
+   "Amplitude does not affect diffraction; a wider obstacle reduces it. Only (3) increases the angle."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following contribute(s) to cooking with a microwave oven?\n(1) The energy of microwave is only absorbed by the food's surface and then transferred to its interior by conduction.\n(2) Water molecules are polar due to non-uniform charge distribution within each molecule.\n(3) The electric field of microwave is continuously changing.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Polar water molecules are made to rotate back and forth by the rapidly changing electric field, gaining KE that becomes internal energy: (2) and (3).",
+   "Microwaves penetrate a few cm into the food, so the energy is not absorbed only at the surface: (1) wrong."
+  ]
+ }
+}

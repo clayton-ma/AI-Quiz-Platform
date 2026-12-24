@@ -1,0 +1,232 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A uniform light rigid rod OX is hinged smoothly to a wall at one end O. Its mid-point M is connected by a light inextensible string to a point Y directly above O while a weight W is suspended from the other end X of the rod as shown. Rod OX remains horizontal. The reaction force acting on the rod due to the wall is along the direction",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -1.6,
+    5.2,
+    -1.9,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       -1.6
+      ],
+      [
+       0,
+       -1.6
+      ],
+      [
+       0,
+       2.4
+      ],
+      [
+       -0.3,
+       2.4
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.2
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      2.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.2
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      -0.3
+     ],
+     "text": "M"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      0.15
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      0
+     ],
+     "to": [
+      4.5,
+      -0.8
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.3,
+       -1.2
+      ],
+      [
+       4.7,
+       -1.2
+      ],
+      [
+       4.7,
+       -0.8
+      ],
+      [
+       4.3,
+       -0.8
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -1
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.6,
+      0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      1.05
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      0.65
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1,
+      -0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      -0.7
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.9,
+      -0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      -0.7
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "OP.",
+   "OQ.",
+   "OR.",
+   "OS."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Three non-parallel forces in equilibrium must pass through one point: the weight acts vertically through X and the tension acts along YM.",
+   "Line YM extended meets the vertical through X below the rod (at a depth equal to OY below X). The reaction at O must point from O towards this point: down to the right, along OR."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the image seen when a plane mirror is placed in front of a cardboard with a design on its front surface (the observer sees the back of the cardboard directly and the design only in the mirror). Which diagram below shows the design on the cardboard?",
+  "figure": {
+   "width": 140,
+   "equal": true,
+   "view": [
+    -1.5,
+    1.5,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.35,
+       -1.35
+      ],
+      [
+       1.35,
+       -1.35
+      ],
+      [
+       1.35,
+       1.35
+      ],
+      [
+       -1.35,
+       1.35
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       -1,
+       1
+      ],
+      [
+       -0.2,
+       0.55
+      ],
+      [
+       -0.45,
+       0.35
+      ],
+      [
+       0.4,
+       -0.1
+      ],
+      [
+       0.15,
+       -0.3
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       -0.05,
+       -0.15
+      ],
+      [
+       0.2,
+       0.05
+      ],
+      [
+       -0.7,
+       0.45
+      ],
+      [
+       -0.45,
+       0.65
+      ],
+      [
+       -1,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.5
+     ],
+     "text": "mirror image"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.5,
+      -1.5,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         1.35
+        ],
+        [
+         -1.35,
+         1.35
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -1,
+         1
+        ],
+        [
+         -0.2,
+         0.55
+        ],
+        [
+         -0.45,
+         0.35
+        ],
+        [
+         0.4,
+         -0.1
+        ],
+        [
+         0.15,
+         -0.3
+        ],
+        [
+         1,
+         -1
+        ],
+        [
+         -0.05,
+         -0.15
+        ],
+        [
+         0.2,
+         0.05
+        ],
+        [
+         -0.7,
+         0.45
+        ],
+        [
+         -0.45,
+         0.65
+        ],
+        [
+         -1,
+         1
+        ]
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.5,
+      -1.5,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         1.35
+        ],
+        [
+         -1.35,
+         1.35
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -1,
+         -1
+        ],
+        [
+         -0.2,
+         -0.55
+        ],
+        [
+         -0.45,
+         -0.35
+        ],
+        [
+         0.4,
+         0.1
+        ],
+        [
+         0.15,
+         0.3
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         -0.05,
+         0.15
+        ],
+        [
+         0.2,
+         -0.05
+        ],
+        [
+         -0.7,
+         -0.45
+        ],
+        [
+         -0.45,
+         -0.65
+        ],
+        [
+         -1,
+         -1
+        ]
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.5,
+      -1.5,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         1.35
+        ],
+        [
+         -1.35,
+         1.35
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         1,
+         -1
+        ],
+        [
+         0.2,
+         -0.55
+        ],
+        [
+         0.45,
+         -0.35
+        ],
+        [
+         -0.4,
+         0.1
+        ],
+        [
+         -0.15,
+         0.3
+        ],
+        [
+         -1,
+         1
+        ],
+        [
+         0.05,
+         0.15
+        ],
+        [
+         -0.2,
+         -0.05
+        ],
+        [
+         0.7,
+         -0.45
+        ],
+        [
+         0.45,
+         -0.65
+        ],
+        [
+         1,
+         -1
+        ]
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.5,
+      -1.5,
+      1.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         -1.35
+        ],
+        [
+         1.35,
+         1.35
+        ],
+        [
+         -1.35,
+         1.35
+        ]
+       ]
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         1,
+         1
+        ],
+        [
+         0.2,
+         0.55
+        ],
+        [
+         0.45,
+         0.35
+        ],
+        [
+         -0.4,
+         -0.1
+        ],
+        [
+         -0.15,
+         -0.3
+        ],
+        [
+         -1,
+         -1
+        ],
+        [
+         0.05,
+         -0.15
+        ],
+        [
+         -0.2,
+         0.05
+        ],
+        [
+         0.7,
+         0.45
+        ],
+        [
+         0.45,
+         0.65
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The mirror faces the front of the cardboard, so the image is laterally inverted (left and right interchanged) compared with the design itself.",
+   "The design is therefore the left–right mirror image of what is seen in the mirror: top and bottom are unchanged."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

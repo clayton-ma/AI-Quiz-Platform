@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In some countries, the outdoor temperature can drop below 0 °C in winter such that the lake surface becomes a thick layer of ice. However the water beneath the ice surface does not easily turn into ice and most aquatic life can survive during winter time. Which statement below best explains this phenomenon?",
+  "choices": [
+   "The layer of ice provides good heat insulation.",
+   "The freezing point of water below the ice surface is much lower than 0 °C.",
+   "There is thermal energy transferred from the soil to the water in the lake.",
+   "Ice releases latent heat when it melts."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Ice is a poor conductor of heat, so the thick ice layer greatly reduces heat loss from the water below to the cold air.",
+   "The water under the ice therefore stays above 0 °C."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

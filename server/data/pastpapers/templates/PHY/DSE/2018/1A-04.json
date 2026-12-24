@@ -1,0 +1,318 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "From which graph below can one deduce that the pressure p of a fixed mass of an ideal gas is inversely proportional to its volume V when the temperature of the gas is kept constant?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      3.6,
+      -0.6,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.2,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2.9
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        3.05
+       ],
+       "text": "pV"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.3,
+        2
+       ],
+       "to": [
+        2.6,
+        2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      3.6,
+      -0.6,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.2,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2.9
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        3.05
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.4,
+        2.6
+       ],
+       "to": [
+        2.8,
+        0.4
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      3.6,
+      -0.6,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.2,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2.9
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0
+       ],
+       "text": "1/V"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        3.05
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.3,
+        1
+       ],
+       "to": [
+        2.8,
+        2.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      3.6,
+      -0.6,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.2,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2.9
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        0
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        3.05
+       ],
+       "text": "p"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.3
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "2.4 - 0.25*x^2",
+       "domain": [
+        0.4,
+        2.7
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$p \\propto \\dfrac{1}{V}$ means $pV$ = constant, i.e. a horizontal line on a pV–V graph.",
+   "The p–1/V line in C does not pass through the origin, so it does not show proportionality; B and D are not inverse relations."
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

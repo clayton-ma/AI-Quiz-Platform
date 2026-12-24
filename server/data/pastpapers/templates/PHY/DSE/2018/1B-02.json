@@ -1,0 +1,195 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "VA": {
+    "expr": "[3, 2, 1, 4][ti]"
+   },
+   "VB": {
+    "expr": "[2, 3, 4, 1][ti]"
+   },
+   "k": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "nB": {
+    "choice": [
+     0.8,
+     0.6,
+     1,
+     1.2,
+     0.5
+    ]
+   },
+   "nA": {
+    "expr": "nB*VA/(k*VB)"
+   },
+   "pf": {
+    "expr": "(VA + k*VB)/(VA + VB)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "k": 2,
+   "nB": 0.8
+  },
+  "stem": "Two vessels, A and B, of volumes {{VA}}V and {{VB}}V respectively are connected by a narrow tube with a tap. Initially the tap is closed and both vessels are at the same temperature. Vessel A contains helium gas at a pressure p while vessel B contains {{nB}} mol helium gas at a pressure {{k}}p. Assume that helium gas can be taken as an ideal gas.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.3,
+    7.3,
+    -0.5,
+    3.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "VA",
+       0
+      ],
+      [
+       "VA",
+       2.6
+      ],
+      [
+       0,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "VA + 1",
+       0
+      ],
+      [
+       "VA + 1 + VB",
+       0
+      ],
+      [
+       "VA + 1 + VB",
+       2.6
+      ],
+      [
+       "VA + 1",
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "VA",
+      1.3
+     ],
+     "to": [
+      "VA + 1",
+      1.3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "VA + 0.5",
+      1.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "VA + 0.5",
+      1.7
+     ],
+     "text": "tap"
+    },
+    {
+     "type": "text",
+     "at": [
+      "VA/2",
+      2.1
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "VA + 1 + VB/2",
+      2.1
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      "VA/2",
+      1
+     ],
+     "text": "{{VA}}V, p"
+    },
+    {
+     "type": "text",
+     "at": [
+      "VA + 1 + VB/2",
+      1
+     ],
+     "text": "{{VB}}V, {{k}}p"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Deduce the amount of helium gas (in mol) in vessel A.",
+    "answer": "{{nA|sf(3)}} mol",
+    "steps": [
+     "At the same temperature $n \\propto pV$: $\\dfrac{n_A}{n_B} = \\dfrac{p({{VA}}V)}{ {{k}}p({{VB}}V)} = {{VA/(k*VB)|sf(3)}}$.",
+     "$n_A = {{VA/(k*VB)|sf(3)}} \\times {{nB}} = {{nA|sf(3)}}$ mol."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Now the tap is open and a steady state is reached. Assume that the temperature remains unchanged. Find the gas pressure inside the vessels in terms of p.",
+    "answer": "{{pf|sf(3)}}p",
+    "steps": [
+     "Total amount is conserved: $p'({{VA}}V + {{VB}}V) = p({{VA}}V) + {{k}}p({{VB}}V)$.",
+     "$p' = \\dfrac{ {{VA + k*VB}} }{ {{VA + VB}} }p = {{pf|sf(3)}}p$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Account for the pressure change of the gas in vessel A using kinetic theory.",
+    "answer": "Molecules flow from B into A, so the number of molecules in A increases; they hit the walls more frequently, so the pressure in A increases.",
+    "steps": [
+     "When the tap is open there is a net flow of gas molecules from B to A, so the number of molecules in A increases.",
+     "At the same temperature (same mean speed), the frequency of collisions with the walls of A increases, so the pressure increases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following nuclear reactions is/are possible for a chain reaction to occur?\n(1) $^2_1\\text{H} + {}^3_1\\text{H} \\rightarrow {}^1_0\\text{n} + {}^4_2\\text{He}$\n(2) $^{235}_{92}\\text{U} + {}^1_0\\text{n} \\rightarrow {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^1_0\\text{n}$\n(3) $^{239}_{94}\\text{Pu} + {}^1_0\\text{n} \\rightarrow {}^{148}_{58}\\text{Ce} + {}^{89}_{36}\\text{Kr} + 3\\,{}^1_0\\text{n}$",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A chain reaction needs a reaction triggered by a neutron that releases more neutrons to trigger further reactions.",
+   "(2) and (3) are neutron-induced fissions releasing 3 neutrons each (mass and atomic numbers balance).",
+   "(1) is a fusion reaction started by hydrogen nuclei, not by neutrons, so the released neutron cannot sustain it."
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Some hydrogen atoms in the second excited state (i.e. n = 3) subsequently produce a spectrum consisting of a series of discrete lines. How many spectral lines of different wavelengths are there in the spectrum?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Possible downward transitions: 3 → 2, 3 → 1 and 2 → 1, giving 3 different wavelengths."
+  ]
+ }
+}

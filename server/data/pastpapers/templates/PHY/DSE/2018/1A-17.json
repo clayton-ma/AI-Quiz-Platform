@@ -1,0 +1,206 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g": {
+    "choice": [
+     56,
+     60,
+     58,
+     62,
+     54
+    ]
+   },
+   "a": {
+    "choice": [
+     44,
+     40,
+     46,
+     38,
+     35
+    ]
+   },
+   "n": {
+    "expr": "cos(a*pi/180)/cos(g*pi/180)"
+   }
+  },
+  "original": {
+   "g": 56,
+   "a": 44
+  },
+  "constraints": [
+   "n > 1.2 and n < 1.75",
+   "a < g"
+  ],
+  "stem": "In the figure, XO is a light ray inside glass incident on the glass-air boundary plane PQ. The incident ray makes {{g}}° with the boundary, the reflected ray in the glass makes {{g}}° with it and the refracted ray in air makes {{a}}° with the boundary. Which of the following gives the refractive index of glass?",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -2.2,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -2
+      ],
+      [
+       2.2,
+       -2
+      ],
+      [
+       2.2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      2.1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -2.1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      1.6
+     ],
+     "text": "air"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      1.6
+     ],
+     "text": "glass"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.15
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2*cos(g*pi/180)",
+      "2*sin(g*pi/180)"
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "2*cos(g*pi/180) + 0.2",
+      "2*sin(g*pi/180)"
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "1.8*cos(g*pi/180)",
+      "-1.8*sin(g*pi/180)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "-2*cos(a*pi/180)",
+      "-2*sin(a*pi/180)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      0.9
+     ],
+     "text": "{{g}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      -0.9
+     ],
+     "text": "{{g}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -1
+     ],
+     "text": "{{a}}°"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{\\sin {{g}}°}{\\sin {{a}}°}$",
+   "$\\dfrac{\\sin {{a}}°}{\\sin {{90 - g}}°}$",
+   "$\\dfrac{\\sin {{g}}°}{\\sin {{90 - a}}°}$",
+   "$\\dfrac{\\sin {{90 - a}}°}{\\sin {{90 - g}}°}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Angles must be measured from the normal: angle of incidence in glass $= 90° - {{g}}° = {{90 - g}}°$, angle of refraction in air $= 90° - {{a}}° = {{90 - a}}°$.",
+   "$n = \\dfrac{\\sin {{90 - a}}°}{\\sin {{90 - g}}°} = {{n|sf(3)}}$."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

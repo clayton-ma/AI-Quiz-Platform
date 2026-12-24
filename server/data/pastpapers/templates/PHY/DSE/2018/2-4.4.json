@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lv": {
+    "choice": [
+     40,
+     50,
+     60,
+     30
+    ]
+   },
+   "dL": {
+    "expr": "10*log10(8)"
+   }
+  },
+  "original": {
+   "Lv": 40
+  },
+  "stem": "A small loudspeaker emits a sound. The sound intensity level measured at 5 m away from it is {{Lv}} dB. The power output of the loudspeaker is then reduced to half and the sound intensity level is measured again at 10 m away. By what percentage has the sound intensity level changed?",
+  "choices": [
+   {
+    "text": "12.5%",
+    "value": "12.5"
+   },
+   {
+    "text": "{{100*10*log10(4)/Lv|sf(3)}}%",
+    "value": "100*10*log10(4)/Lv"
+   },
+   {
+    "text": "{{100*dL/Lv|sf(3)}}%",
+    "value": "100*dL/Lv"
+   },
+   {
+    "text": "{{100*10/Lv|sf(3)}}%",
+    "value": "100*10/Lv"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "constraints": [
+   "abs(100*dL/Lv - 12.5) > 1"
+  ],
+  "steps": [
+   "Intensity $\\propto \\dfrac{P}{d^2}$: $\\dfrac{I_2}{I_1} = \\dfrac{1}{2} \\times \\left(\\dfrac{5}{10}\\right)^2 = \\dfrac{1}{8}$.",
+   "$\\Delta L = 10\\log 8 = {{dL|sf(3)}}$ dB, so the level falls by $\\dfrac{ {{dL|sf(3)}} }{ {{Lv}} } \\times 100\\% = {{100*dL/Lv|sf(3)}}\\%$."
+  ]
+ }
+}

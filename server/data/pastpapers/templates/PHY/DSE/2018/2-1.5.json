@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A star of radius R has a parallax of θ when observed from the Earth. Which of the following gives the angular size of the star with respect to an observer on the Earth?",
+  "choices": [
+   "$\\dfrac{4R\\theta}{1\\ \\text{AU}}$",
+   "$\\dfrac{2R\\theta}{1\\ \\text{AU}}$",
+   "$\\dfrac{R\\theta}{1\\ \\text{AU}}$",
+   "$\\dfrac{R\\theta}{2\\ \\text{AU}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Parallax: $d = \\dfrac{1\\ \\text{AU}}{\\theta}$.",
+   "Angular size $= \\dfrac{\\text{diameter}}{d} = \\dfrac{2R}{1\\ \\text{AU}/\\theta} = \\dfrac{2R\\theta}{1\\ \\text{AU}}$."
+  ]
+ }
+}

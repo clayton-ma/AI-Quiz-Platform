@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "mP": {
+    "expr": "[0, 1, 0][ti]"
+   },
+   "MP": {
+    "expr": "[-0.5, -1, -0.5][ti]"
+   },
+   "mQ": {
+    "expr": "[-0.5, -0.5, 1][ti]"
+   },
+   "MQ": {
+    "expr": "[2, 2, -3][ti]"
+   },
+   "mR": {
+    "expr": "[2, 2, 2][ti]"
+   },
+   "MR": {
+    "expr": "[-1.5, 0.5, -1.5][ti]"
+   },
+   "mS": {
+    "expr": "[-2, -2, -2][ti]"
+   },
+   "MS": {
+    "expr": "[-2.5, -2.5, -2.5][ti]"
+   },
+   "k": {
+    "expr": "[2, 0, 1][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The table shows the apparent magnitudes and absolute magnitudes of four stars. Which star is farthest from the Earth?",
+  "table": {
+   "header": [
+    "star",
+    "apparent magnitude",
+    "absolute magnitude"
+   ],
+   "rows": [
+    [
+     "P",
+     "{{mP}}",
+     "{{MP}}"
+    ],
+    [
+     "Q",
+     "{{mQ}}",
+     "{{MQ}}"
+    ],
+    [
+     "R",
+     "{{mR}}",
+     "{{MR}}"
+    ],
+    [
+     "S",
+     "{{mS}}",
+     "{{MS}}"
+    ]
+   ]
+  },
+  "choices": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "$m - M = 5\\log\\dfrac{d}{10\\ \\text{pc}}$, so the largest $m - M$ means the greatest distance.",
+   "m − M: P {{mP - MP}}, Q {{mQ - MQ}}, R {{mR - MR}}, S {{mS - MS}}; the largest belongs to {{k == 0 ? 'P' : (k == 1 ? 'Q' : 'R')}}."
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "According to the Bohr model of an atom, when the electron of a hydrogen atom undergoes transition from an inner orbit to an orbit of larger radius, the hydrogen atom may have",
+  "choices": [
+   "absorbed a photon, and the electron's kinetic energy decreases.",
+   "absorbed a photon, and the electron's kinetic energy increases.",
+   "emitted a photon, and the electron's kinetic energy decreases.",
+   "emitted a photon, and the electron's kinetic energy increases."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Moving to a higher level needs energy, e.g. by absorbing a photon.",
+   "$\\dfrac{ke^2}{r^2} = \\dfrac{mv^2}{r} \\Rightarrow KE = \\dfrac{ke^2}{2r}$, which decreases as r increases."
+  ]
+ }
+}

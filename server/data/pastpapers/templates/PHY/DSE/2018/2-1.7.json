@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the absolute magnitude and surface temperature of stars P, Q and R: absolute magnitude increases downwards and surface temperature increases to the left. P and Q have the same surface temperature with P brighter; R and Q have the same absolute magnitude with R hotter. If Q belongs to the main sequence, arrange P, Q and R in ascending order of their radii.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -1.2,
+    4.2,
+    -1.2,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      3
+     ],
+     "to": [
+      -0.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.4
+     ],
+     "to": [
+      0,
+      -0.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.8
+     ],
+     "text": "increasing surface temperature"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      1.5
+     ],
+     "text": "M ↓"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2
+     ],
+     "text": "☼ P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.2
+     ],
+     "text": "☼ Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.2
+     ],
+     "text": "☼ R"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Q < R < P",
+   "R < P < Q",
+   "P < R < Q",
+   "R < Q < P"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$L = 4\\pi R^2\\sigma T^4$, so $R \\propto \\dfrac{\\sqrt{L}}{T^2}$.",
+   "R and Q have the same luminosity but R is hotter, so R is smaller than Q. P and Q have the same temperature but P is more luminous, so P is larger than Q: R < Q < P."
+  ]
+ }
+}

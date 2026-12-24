@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following is NOT a typical sound intensity level that occurs in daily life?",
+  "choices": [
+   "130 dB : when an airplane takes off",
+   "110 dB : at a rock concert",
+   "80 dB : having a normal conversation",
+   "30 dB : inside a library"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "A normal conversation is about 60 dB; 80 dB is like heavy traffic. The other values are typical."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

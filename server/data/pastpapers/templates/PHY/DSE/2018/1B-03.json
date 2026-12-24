@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ML": {
+    "choice": [
+     385,
+     400,
+     350,
+     420
+    ]
+   },
+   "v": {
+    "choice": [
+     25,
+     20,
+     30,
+     22
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     25,
+     20,
+     35
+    ]
+   },
+   "D": {
+    "expr": "v^2/(2*9.81*sin(th*pi/180))"
+   }
+  },
+  "original": {
+   "ML": 385,
+   "v": 25,
+   "th": 30
+  },
+  "stem": "Read the following passage about braking in vehicles.\nMechanical braking is the most common braking method in vehicles. In this method, wheels of vehicles are fitted with brake pads which apply frictional forces that inhibit the motion of the wheels. Frictional braking results in a conversion of the vehicle's kinetic energy to thermal energy which then dissipates to the atmosphere in the form of waste heat. The thermal energy generated during braking is approximately $F_r \\times d$, where $F_r$ is the frictional force and d is the braking distance. Applying the principle of energy conservation: kinetic energy dissipated = thermal energy generated. Increasing the velocity v or mass m of an object means the applied frictional forces must be increased in order to bring the object to a stop within the same distance.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Referring to the passage, explain why there should be a maximum load limit for a vehicle (for example, a label stating that the combined load of occupants and cargo should never exceed {{ML}} kg).",
+    "answer": "The brakes can only provide a limited friction; a heavier vehicle has more KE, so it needs a longer braking distance, which is dangerous.",
+    "steps": [
+     "The maximum frictional force the brakes provide is limited.",
+     "A larger load means a larger KE $\\tfrac{1}{2}mv^2$ to dissipate, so with the same friction the braking distance is longer and the vehicle may not stop in time."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Brake pads would provide much smaller frictional forces or even fail when reaching a temperature of over a few hundred degrees Celsius. Explain why it is not recommended for a vehicle driver to apply the brakes continuously during a long downhill trip.",
+    "answer": "Continuous braking converts a lot of energy into heat in the brake pads, which become so hot that the brakes may fail.",
+    "steps": [
+     "The thermal energy generated continuously heats the brake pads to a very high temperature, so the brakes may fail."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "An emergency escape ramp (slanting upwards) is built for stopping vehicles with brake failure. If such a ramp makes an angle of {{th}}° with the horizontal and a vehicle with brake failure enters the bottom end of the ramp at a speed of {{v}} m s$^{-1}$, estimate how far it will travel along the ramp before it stops. Neglect air resistance and mechanical resistances within the vehicle. (g = 9.81 m s$^{-2}$)",
+    "answer": "{{D|sf(3)}} m",
+    "steps": [
+     "KE becomes gravitational PE: $\\tfrac{1}{2}mv^2 = mgD\\sin{{th}}°$.",
+     "$D = \\dfrac{ {{v}}^2}{2(9.81)\\sin{{th}}°} = {{D|sf(3)}}$ m."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

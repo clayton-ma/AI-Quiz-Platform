@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following is/are the assumption(s) of the Bohr model of an atom?\n(1) The orbital radii of the electrons are quantized.\n(2) The electric force between the nucleus and an electron provides the centripetal force for the circular motion.\n(3) The total energy of an orbiting electron remains unchanged.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Bohr assumed quantized angular momentum (hence quantized radii), circular orbits held by the electric force, and stationary states in which the electron does not radiate, so its total energy is constant. All three."
+  ]
+ }
+}

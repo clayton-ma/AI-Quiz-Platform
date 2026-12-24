@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ls": {
+    "choice": [
+     1,
+     1.2,
+     1.5,
+     0.8
+    ]
+   },
+   "n": {
+    "choice": [
+     5,
+     4,
+     3,
+     6
+    ]
+   },
+   "v": {
+    "choice": [
+     7,
+     6,
+     8,
+     10,
+     12
+    ]
+   },
+   "f": {
+    "expr": "v*n/(2*Ls)"
+   }
+  },
+  "original": {
+   "Ls": 1,
+   "n": 5,
+   "v": 7
+  },
+  "stem": "The figure shows a string with one end fixed and the other end tied to a vibrator. A stationary wave is formed as shown at a certain frequency. The length of the string is {{Ls}} m. If the speed of the wave along the string is {{v}} m s$^{-1}$, what is the frequency of the wave?",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "view": [
+    -0.12,
+    1.12,
+    -0.5,
+    0.55
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "0.25*sin(n*pi*x)",
+     "domain": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-0.25*sin(n*pi*x)",
+     "domain": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.1,
+       -0.45
+      ],
+      [
+       0,
+       -0.45
+      ],
+      [
+       0,
+       -0.15
+      ],
+      [
+       -0.1,
+       -0.15
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      -0.05
+     ],
+     "text": "vibrator"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.45
+     ],
+     "to": [
+      1,
+      0.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0.45
+     ],
+     "to": [
+      0,
+      0.45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0.45
+     ],
+     "to": [
+      1,
+      0.45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.52
+     ],
+     "text": "{{Ls}} m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{2*v/(n*Ls)|sf(3)}} Hz",
+    "value": "2*v/(n*Ls)"
+   },
+   {
+    "text": "{{v/Ls|sf(3)}} Hz",
+    "value": "v/Ls"
+   },
+   {
+    "text": "{{f|sf(3)}} Hz",
+    "value": "f"
+   },
+   {
+    "text": "{{v*n/Ls|sf(3)}} Hz",
+    "value": "v*n/Ls"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "There are {{n}} loops, each half a wavelength: $\\lambda = \\dfrac{2 \\times {{Ls}} }{ {{n}} } = {{2*Ls/n|sf(3)}}$ m.",
+   "$f = \\dfrac{v}{\\lambda} = \\dfrac{ {{v}} }{ {{2*Ls/n|sf(4)}} } = {{f|sf(3)}}$ Hz."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}
