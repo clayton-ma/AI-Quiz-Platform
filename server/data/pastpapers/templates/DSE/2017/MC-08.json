@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "n": {
+    "expr": "A*(1 - p)"
+   },
+   "C": {
+    "expr": "q*A*(p - 1) - A"
+   }
+  },
+  "original": {
+   "A": 4,
+   "p": 3,
+   "q": 4
+  },
+  "constraints": [
+   "C > 0",
+   "A*q != n + 1"
+  ],
+  "stem": "If $m$ and $n$ are constants such that ${{A}}x^2+m(x+1)+{{C}}\\equiv mx(x+{{p}})+n(x-{{q}})$, then $n=$",
+  "choices": [
+   {
+    "text": "${{n}}$",
+    "value": "n"
+   },
+   {
+    "text": "${{n + 1}}$",
+    "value": "n + 1"
+   },
+   {
+    "text": "${{A}}$",
+    "value": "A"
+   },
+   {
+    "text": "${{A*q}}$",
+    "value": "A*q"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "R.H.S. $=mx^2+({{p}}m+n)x-{{q}}n$; L.H.S. $={{A}}x^2+mx+m+{{C}}$",
+   "Comparing coefficients of $x^2$: $m={{A}}$",
+   "Comparing coefficients of $x$: ${{A}}={{p*A}}+n\\Rightarrow n={{n}}$"
+  ]
+ }
+}

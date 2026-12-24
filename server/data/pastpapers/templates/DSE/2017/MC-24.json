@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c0": {
+    "int": [
+     5,
+     60
+    ]
+   },
+   "x0": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   }
+  },
+  "original": {
+   "a": 9,
+   "b": 5,
+   "c0": 45,
+   "x0": -3
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1"
+  ],
+  "stem": "The straight line $L$ is perpendicular to the straight line ${{a}}x-{{b}}y+{{c0}}=0$. If the $x$-intercept of $L$ is ${{x0}}$, then the equation of $L$ is",
+  "choices": [
+   "${{b}}x+{{a}}y{{-b*x0|signed}}=0$",
+   "${{b}}x+{{a}}y{{-a*x0|signed}}=0$",
+   "${{a}}x-{{b}}y{{-b*x0|signed}}=0$",
+   "${{a}}x-{{b}}y{{-a*x0|signed}}=0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The slope of the given line is $\\dfrac{ {{a}} }{ {{b}} }$, so the slope of $L$ is $-\\dfrac{ {{b}} }{ {{a}} }$ and $L$: ${{b}}x+{{a}}y+c=0$.",
+   "$L$ passes through $({{x0}}, 0)$: ${{b*x0}}+c=0\\Rightarrow c={{-b*x0}}$"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "d": {
+    "int": [
+     5,
+     20
+    ]
+   }
+  },
+  "original": {
+   "a": 30,
+   "d": 15
+  },
+  "stem": "Which of the following are arithmetic sequences?\nI. $\\pi^{ {{a}} }, \\pi^{ {{a + d}} }, \\pi^{ {{a + 2*d}} }$\nII. ${{a}}\\pi, {{a + d}}\\pi, {{a + 2*d}}\\pi$\nIII. $\\pi-{{a}}, \\pi-{{a + d}}, \\pi-{{a + 2*d}}$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "I: each term is $\\pi^{ {{d}} }$ times the previous one: geometric, not arithmetic.",
+   "II: common difference ${{d}}\\pi$. Arithmetic.",
+   "III: common difference $-{{d}}$. Arithmetic."
+  ]
+ }
+}

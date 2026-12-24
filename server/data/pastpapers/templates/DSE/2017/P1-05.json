@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "U": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "L": {
+    "int": [
+     -3,
+     6
+    ]
+   },
+   "e": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "d": {
+    "expr": "U*(3*a - c) - 3*a*b"
+   },
+   "f": {
+    "expr": "e - L"
+   }
+  },
+  "original": {
+   "a": 7,
+   "b": 2,
+   "c": 11,
+   "U": 5,
+   "L": 1,
+   "e": 6
+  },
+  "constraints": [
+   "3*a - c > 0",
+   "d > 0",
+   "L <= U - 2",
+   "f > 0",
+   "gcd(c, d) < 10"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range of values of $x$ which satisfy both ${{a}}(x-{{b}})\\le\\dfrac{ {{c}}x+{{d}} }{3}$ and ${{e}}-x<{{f}}$.",
+    "answer": "${{L}}<x\\le {{U}}$",
+    "steps": [
+     "${{3*a}}x-{{3*a*b}}\\le {{c}}x+{{d}}\\Rightarrow {{3*a - c}}x\\le {{d + 3*a*b}}\\Rightarrow x\\le {{U}}$",
+     "${{e}}-x<{{f}}\\Rightarrow x>{{L}}$",
+     "So ${{L}}<x\\le {{U}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "How many integers satisfy both inequalities in (a)?",
+    "answer": "${{U - L}}$",
+    "steps": [
+     "The integers are ${{L + 1}}, {{L + 2}}, \\ldots, {{U}}$, i.e. ${{U - L}}$ integers."
+    ]
+   }
+  ]
+ }
+}

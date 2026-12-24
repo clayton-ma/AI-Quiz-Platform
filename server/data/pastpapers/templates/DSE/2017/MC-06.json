@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "V": {
+    "expr": "-2*b*h"
+   },
+   "W": {
+    "expr": "2*a*h^2"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 5,
+   "h": 2
+  },
+  "constraints": [
+   "W != -V"
+  ],
+  "stem": "Let $k$ be a constant. If $f(x)={{a}}x^2-{{b}}x+k$, then $f({{h}})-f({{-h}})=$",
+  "choices": [
+   "${{V}}$",
+   "$0$",
+   "${{W}}$",
+   "$2k$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$f({{h}})={{a*h^2}}-{{b*h}}+k$ and $f({{-h}})={{a*h^2}}+{{b*h}}+k$",
+   "$f({{h}})-f({{-h}})=-{{2*b*h}}={{V}}$"
+  ]
+ }
+}

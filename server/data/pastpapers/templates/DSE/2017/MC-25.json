@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "r2": {
+    "choice": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   "r3": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "th": {
+    "int": [
+     100,
+     170
+    ]
+   },
+   "ph": {
+    "choice": [
+     30,
+     60
+    ]
+   },
+   "V2": {
+    "expr": "r2^2*sind(ph)^2"
+   },
+   "D12": {
+    "expr": "r2^2*cosd(ph)^2"
+   },
+   "D32": {
+    "expr": "r3^2*sind(ph)^2"
+   },
+   "V": {
+    "expr": "sqrt(V2)"
+   },
+   "D1": {
+    "expr": "sqrt(D12)"
+   },
+   "D3": {
+    "expr": "sqrt(D32)"
+   }
+  },
+  "original": {
+   "r1": 3,
+   "r2": 4,
+   "r3": 6,
+   "th": 160,
+   "ph": 60
+  },
+  "constraints": [
+   "r1 != r3",
+   "abs(D32 - round(D32)) < 1e-9",
+   "abs(V - r1) > 0.01",
+   "abs(D1 - r1) > 0.01",
+   "abs(D3 - r1) > 0.01",
+   "abs(D3 - V) > 0.01",
+   "abs(D3 - D1) > 0.01"
+  ],
+  "stem": "The polar coordinates of the points $P$, $Q$ and $R$ are $({{r1}}, {{th}}^\\circ)$, $({{r2}}, {{th + 180 - ph}}^\\circ)$ and $({{r3}}, {{th + 180}}^\\circ)$ respectively. The perpendicular distance from $Q$ to $PR$ is",
+  "choices": [
+   {
+    "text": "${{round(D12)|surd}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{r1}}$",
+    "value": "r1"
+   },
+   {
+    "text": "${{round(V2)|surd}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{round(D32)|surd}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle POR={{th + 180}}^\\circ-{{th}}^\\circ=180^\\circ$, so $PR$ passes through the pole $O$.",
+   "$\\angle QOR={{th + 180}}^\\circ-{{th + 180 - ph}}^\\circ={{ph}}^\\circ$",
+   "Distance $=OQ\\sin {{ph}}^\\circ={{r2}}\\sin {{ph}}^\\circ={{round(V2)|surd}}$"
+  ]
+ }
+}

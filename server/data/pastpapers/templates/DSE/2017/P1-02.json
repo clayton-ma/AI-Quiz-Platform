@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "rr": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 1,
+   "rr": 3,
+   "s": 2,
+   "t": 5
+  },
+  "stem": "Simplify $\\dfrac{(m^{ {{p}} }n^{ {{-q}} })^{ {{rr}} } }{(m^{ {{-s}} })^{ {{t}} } }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{m^{ {{p*rr + s*t}} } }{n^{ {{q*rr}} } }$",
+  "steps": [
+   "$=\\dfrac{m^{ {{p*rr}} }n^{ {{-q*rr}} } }{m^{ {{-s*t}} } }=m^{ {{p*rr}}+{{s*t}} }n^{ {{-q*rr}} }=\\dfrac{m^{ {{p*rr + s*t}} } }{n^{ {{q*rr}} } }$"
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "o1": {
+    "int": [
+     4,
+     10
+    ]
+   },
+   "o2": {
+    "int": [
+     4,
+     10
+    ]
+   },
+   "d": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "N": {
+    "expr": "g + o1 + o2"
+   },
+   "O": {
+    "expr": "o1 + o2"
+   },
+   "T": {
+    "expr": "combinations(N, d)"
+   },
+   "P1": {
+    "expr": "combinations(O, d - g)/T"
+   },
+   "P2": {
+    "expr": "g*combinations(O, d - g + 1)/T"
+   },
+   "P3": {
+    "expr": "1 - P1 - P2"
+   }
+  },
+  "original": {
+   "g": 4,
+   "o1": 7,
+   "o2": 8,
+   "d": 5
+  },
+  "constraints": [
+   "d >= g",
+   "d <= g + 2"
+  ],
+  "stem": "In a bag, there are ${{g}}$ green pens, ${{o1}}$ blue pens and ${{o2}}$ black pens. If ${{d}}$ pens are randomly drawn from the bag at the same time,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "find the probability that exactly ${{g}}$ green pens are drawn;",
+    "answer": "${{P1|frac}}$",
+    "steps": [
+     "$\\dfrac{C^{ {{g}} }_{ {{g}} }C^{ {{O}} }_{ {{d - g}} } }{C^{ {{N}} }_{ {{d}} } }=\\dfrac{ {{combinations(O, d - g)}} }{ {{T}} }={{P1|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "find the probability that exactly ${{g - 1}}$ green pens are drawn;",
+    "answer": "${{P2|frac}}$",
+    "steps": [
+     "$\\dfrac{C^{ {{g}} }_{ {{g - 1}} }C^{ {{O}} }_{ {{d - g + 1}} } }{C^{ {{N}} }_{ {{d}} } }=\\dfrac{ {{g*combinations(O, d - g + 1)}} }{ {{T}} }={{P2|frac}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "find the probability that not more than ${{g - 2}}$ green pens are drawn.",
+    "answer": "${{P3|frac}}$",
+    "steps": [
+     "$1-{{P1|frac}}-{{P2|frac}}={{P3|frac}}$"
+    ]
+   }
+  ]
+ }
+}

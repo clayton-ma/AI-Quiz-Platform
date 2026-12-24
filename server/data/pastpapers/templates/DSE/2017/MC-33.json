@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "c": {
+    "expr": "m*d"
+   }
+  },
+  "original": {
+   "d": 4,
+   "m": 2
+  },
+  "stem": "The graph in the figure shows the linear relation between $x$ and $\\sqrt y$. Which of the following must be true?",
+  "figure": {
+   "width": 220,
+   "equal": false,
+   "view": [
+    -1,
+    "d + 2",
+    "-0.15*c",
+    "c*1.3"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "√y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "P": [
+     0,
+     "c"
+    ],
+    "Q": [
+     "d",
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "c"
+     ],
+     "text": "{{c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "d",
+      "-0.09*c"
+     ],
+     "text": "{{d}}"
+    }
+   ]
+  },
+  "choices": [
+   "$y=x^2-{{d}}x+{{c}}$",
+   "$y=x^2+{{d}}x+{{c}}$",
+   "$y={{m^2}}x^2-{{2*m*c}}x+{{c^2}}$",
+   "$y={{m^2}}x^2+{{2*m*c}}x+{{c^2}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The line passes through $(0, {{c}})$ and $({{d}}, 0)$: $\\sqrt y={{c}}-{{m}}x$.",
+   "$y=({{c}}-{{m}}x)^2={{m^2}}x^2-{{2*m*c}}x+{{c^2}}$"
+  ]
+ }
+}

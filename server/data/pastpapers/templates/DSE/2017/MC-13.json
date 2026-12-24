@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "N": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "T0": {
+    "expr": "f + (N - 2)*(N - 1) + c*(N - 2)"
+   },
+   "V": {
+    "expr": "f + (N - 1)*N + c*(N - 1)"
+   },
+   "T2": {
+    "expr": "f + N*(N + 1) + c*N"
+   },
+   "T3": {
+    "expr": "f + (2*N - 1)*2*N + c*(2*N - 1)"
+   }
+  },
+  "original": {
+   "f": 1,
+   "c": 2,
+   "N": 7
+  },
+  "stem": "The 1st pattern consists of ${{f}}$ dot{{f == 1 ? \"\" : \"s\"}}. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+{{c}})$ dots to the $n$th pattern. Find the number of dots in the ${{N}}$th pattern.",
+  "choices": [
+   {
+    "text": "${{T0}}$",
+    "value": "T0"
+   },
+   {
+    "text": "${{V}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{T2}}$",
+    "value": "T2"
+   },
+   {
+    "text": "${{T3}}$",
+    "value": "T3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of dots in the $n$th pattern $={{f}}+\\sum_{k=1}^{n-1}(2k+{{c}})={{f}}+(n-1)n+{{c}}(n-1)$",
+   "For $n={{N}}$: ${{f}}+{{(N - 1)*N}}+{{c*(N - 1)}}={{V}}$"
+  ]
+ }
+}

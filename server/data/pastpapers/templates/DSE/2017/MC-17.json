@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     18
+    ]
+   },
+   "s": {
+    "expr": "[16,8,9,9,12,16,16,18,18,20,24,25,25,25,25,27,27,28][ti]"
+   },
+   "a": {
+    "expr": "[4,4,3,6,6,8,12,6,12,10,12,5,10,15,20,9,18,14][ti]"
+   },
+   "BD": {
+    "expr": "s - a"
+   },
+   "BE": {
+    "expr": "a*(s - a)/s"
+   },
+   "CE": {
+    "expr": "s - BE"
+   },
+   "D1": {
+    "expr": "CE - a"
+   },
+   "D3": {
+    "expr": "s - 2*BE"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "D1 != BD",
+   "D1 != D3",
+   "D3 != BD",
+   "D1 > 0",
+   "D3 != CE",
+   "BD != CE"
+  ],
+  "stem": "In the figure, $ABC$ is an equilateral triangle of side ${{s}}\\text{ cm}$. $D$ and $E$ are points lying on $AB$ and $BC$ respectively such that $AD={{a}}\\text{ cm}$ and $\\angle CDE=60^\\circ$. Find $CE$.",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     2.5,
+     4.33
+    ],
+    "D": [
+     "5*a/s",
+     0
+    ],
+    "E": [
+     "5 - 2.5*BE/s",
+     "4.33*BE/s"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}\\text{ cm}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}$",
+    "value": "D3"
+   },
+   {
+    "text": "${{BD}}\\text{ cm}$",
+    "value": "BD"
+   },
+   {
+    "text": "${{CE}}\\text{ cm}$",
+    "value": "CE"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\angle BDE=180^\\circ-60^\\circ-\\angle ADC=\\angle ACD$, and $\\angle A=\\angle B=60^\\circ$, so $\\triangle ADC\\sim\\triangle BED$.",
+   "$\\dfrac{BE}{AD}=\\dfrac{BD}{AC}\\Rightarrow BE=\\dfrac{ {{a}}\\times {{BD}} }{ {{s}} }={{BE}}\\text{ cm}$",
+   "$CE={{s}}-{{BE}}={{CE}}\\text{ cm}$"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     42
+    ]
+   },
+   "a1": {
+    "expr": "[-3,-9,-9,-9,-8,-8,-7,-7,-6,-6,-5,-5,-4,-4,-3,-3,-3,-2,-2,-1,-1,-1,1,1,2,2,3,3,3,4,4,5,5,6,6,7,7,8,8,9,9,9][ti]"
+   },
+   "a2": {
+    "expr": "[4,-9,-3,7,-5,5,-7,3,-7,3,-7,3,-7,2,-8,-1,7,-3,3,-6,1,9,-2,5,-5,2,-9,-1,7,-3,5,-5,5,-5,6,-5,5,-7,4,-9,2,9][ti]"
+   },
+   "b1": {
+    "expr": "[9,-5,-4,2,-4,-4,4,8,2,8,8,2,2,2,-7,5,6,-6,8,-9,3,-8,-3,-9,-2,-5,-5,-7,-8,-8,-3,1,-4,-8,-9,-8,1,3,-3,4,-6,-8][ti]"
+   },
+   "b2": {
+    "expr": "[-9,-5,2,-2,-1,9,4,-8,-2,-8,6,-2,-1,8,7,7,-6,6,-8,9,5,2,-6,-5,2,-5,5,7,-4,8,-2,-9,-4,8,-9,8,-1,-3,-7,-4,6,-8][ti]"
+   },
+   "m1": {
+    "expr": "(b2 - a2)/(b1 - a1)"
+   },
+   "m2": {
+    "expr": "(-b2 - a1)/(b1 + a2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The coordinates of the points $A$ and $B$ are $({{a1}}, {{a2}})$ and $({{b1}}, {{b2}})$ respectively. $A$ is rotated anticlockwise about the origin through $90^\\circ$ to $A'$. $B'$ is the reflection image of $B$ with respect to the $x$-axis.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the coordinates of $A'$ and $B'$.",
+    "answer": "$A'({{-a2}}, {{a1}})$, $B'({{b1}}, {{-b2}})$",
+    "steps": [
+     "Rotating $(x, y)$ anticlockwise through $90^\\circ$ gives $(-y, x)$: $A'({{-a2}}, {{a1}})$.",
+     "Reflecting $(x, y)$ in the $x$-axis gives $(x, -y)$: $B'({{b1}}, {{-b2}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Prove that $AB$ is perpendicular to $A'B'$.",
+    "answer": "",
+    "steps": [
+     "Slope of $AB=\\dfrac{ {{b2}}-({{a2}})}{ {{b1}}-({{a1}})}={{m1|frac}}$",
+     "Slope of $A'B'=\\dfrac{ {{-b2}}-({{a1}})}{ {{b1}}-({{-a2}})}={{m2|frac}}$",
+     "$({{m1|frac}})\\times({{m2|frac}})=-1$, so $AB\\perp A'B'$."
+    ]
+   }
+  ]
+ }
+}

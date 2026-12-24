@@ -1,0 +1,407 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "d": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "e": {
+    "int": [
+     9,
+     12
+    ]
+   },
+   "mn": {
+    "expr": "5*a"
+   },
+   "q1": {
+    "expr": "5*b"
+   },
+   "md": {
+    "expr": "5*c"
+   },
+   "q3": {
+    "expr": "5*d"
+   },
+   "mx": {
+    "expr": "5*e"
+   },
+   "iq": {
+    "expr": "q3 - q1"
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 3,
+   "c": 4,
+   "d": 8,
+   "e": 11
+  },
+  "constraints": [
+   "a < b",
+   "b < c",
+   "c < d",
+   "d < e",
+   "iq != mn",
+   "iq != q3",
+   "iq != q1"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the numbers of online hours spent by a class of students in a certain week. Find the lower quartile of the distribution.",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -4,
+    78,
+    -5,
+    15
+   ],
+   "axes": false,
+   "points": {
+    "M0": [
+     "mn",
+     8
+    ],
+    "Q1a": [
+     "q1",
+     5
+    ],
+    "Q1b": [
+     "q1",
+     11
+    ],
+    "Q3a": [
+     "q3",
+     5
+    ],
+    "Q3b": [
+     "q3",
+     11
+    ],
+    "MDa": [
+     "md",
+     5
+    ],
+    "MDb": [
+     "md",
+     11
+    ],
+    "M1": [
+     "mx",
+     8
+    ],
+    "Q1m": [
+     "q1",
+     8
+    ],
+    "Q3m": [
+     "q3",
+     8
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      64,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      0
+     ],
+     "to": [
+      15,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      0
+     ],
+     "to": [
+      25,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      0
+     ],
+     "to": [
+      30,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      0
+     ],
+     "to": [
+      35,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      0
+     ],
+     "to": [
+      40,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      0
+     ],
+     "to": [
+      45,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      0
+     ],
+     "to": [
+      50,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      55,
+      0
+     ],
+     "to": [
+      55,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      60,
+      0
+     ],
+     "to": [
+      60,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2.5
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -2.5
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -2.5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -2.5
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -2.5
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -2.5
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -2.5
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      72,
+      1.5
+     ],
+     "text": "Number of online hours"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "Q1a",
+      "Q3a",
+      "Q3b",
+      "Q1b"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "MDa",
+     "to": "MDb"
+    },
+    {
+     "type": "segment",
+     "from": "M0",
+     "to": "Q1m"
+    },
+    {
+     "type": "segment",
+     "from": "Q3m",
+     "to": "M1"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{mn}}$",
+    "value": "mn"
+   },
+   {
+    "text": "${{q1}}$",
+    "value": "q1"
+   },
+   {
+    "text": "${{iq}}$",
+    "value": "iq"
+   },
+   {
+    "text": "${{q3}}$",
+    "value": "q3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The lower quartile is the left end of the box: ${{q1}}$."
+  ]
+ },
+ "notes": "Distractor C (inter-quartile range) matches the paper's 25 only for the original."
+}

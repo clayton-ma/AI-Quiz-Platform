@@ -1,0 +1,154 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     100,
+     130
+    ]
+   },
+   "e": {
+    "int": [
+     270,
+     310
+    ]
+   },
+   "X": {
+    "expr": "2*b - 180"
+   },
+   "D1": {
+    "expr": "b - 90"
+   },
+   "D2": {
+    "expr": "90 - b/2"
+   },
+   "D3": {
+    "expr": "b/2"
+   },
+   "tC": {
+    "expr": "2*(b - 90)"
+   },
+   "tB": {
+    "expr": "4*(b - 90)"
+   }
+  },
+  "original": {
+   "b": 110,
+   "e": 290
+  },
+  "constraints": [
+   "mod(b, 2) == 0",
+   "X != D3",
+   "D1 != D2",
+   "D2 != X",
+   "D1 != D3"
+  ],
+  "stem": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $BC=CD$ and $\\angle ABC={{b}}^\\circ$, then $\\angle BED=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "E": [
+     "cosd(e)",
+     "sind(e)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}^\\circ$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}^\\circ$",
+    "value": "D2"
+   },
+   {
+    "text": "${{X}}^\\circ$",
+    "value": "X"
+   },
+   {
+    "text": "${{D3}}^\\circ$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle ABD=90^\\circ$ ($\\angle$ in semicircle), so $\\angle CBD={{b}}^\\circ-90^\\circ={{D1}}^\\circ$.",
+   "$BC=CD\\Rightarrow \\angle CDB=\\angle CBD={{D1}}^\\circ$, so $\\angle BCD=180^\\circ-2({{D1}}^\\circ)={{360 - 2*b}}^\\circ$.",
+   "$\\angle BED=180^\\circ-\\angle BCD={{X}}^\\circ$ (opp. $\\angle$s, cyclic quad.)"
+  ]
+ }
+}

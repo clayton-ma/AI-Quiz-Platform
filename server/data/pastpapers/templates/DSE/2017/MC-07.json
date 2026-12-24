@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     2,
+     6,
+     10
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     15
+    ]
+   },
+   "rt": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "expr": "-(a*rt^2 - b*rt)"
+   },
+   "V": {
+    "expr": "a/4 + b/2 + c"
+   },
+   "W": {
+    "expr": "a/4 - b/2 + c"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 11,
+   "rt": 7
+  },
+  "constraints": [
+   "abs(V - round(V)) < 1e-9",
+   "V != 0",
+   "W != V",
+   "W != -V",
+   "W != 0"
+  ],
+  "stem": "Let $p(x)={{a}}x^2-{{b|coef}}x+c$, where $c$ is a constant. If $p(x)$ is divisible by $x-{{rt}}$, find the remainder when $p(x)$ is divided by $2x+1$.",
+  "choices": [
+   {
+    "text": "${{W}}$",
+    "value": "W"
+   },
+   {
+    "text": "${{V}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{-V}}$",
+    "value": "-V"
+   },
+   {
+    "text": "${{-W}}$",
+    "value": "-W"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$p({{rt}})=0\\Rightarrow {{a*rt^2}}-{{b*rt}}+c=0\\Rightarrow c={{c}}$",
+   "Remainder $=p\\left(-\\dfrac12\\right)=\\dfrac{ {{a}} }{4}+\\dfrac{ {{b}} }{2}{{c|signed}}={{V}}$"
+  ]
+ }
+}

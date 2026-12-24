@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     46
+    ]
+   },
+   "h": {
+    "expr": "[15,5,5,5,6,6,7,7,7,8,8,8,9,9,9,10,10,10,12,12,12,12,15,15,15,16,16,16,16,18,18,18,20,20,20,20,21,21,21,24,24,24,28,28,30,30][ti]"
+   },
+   "p": {
+    "expr": "[20,12,12,12,8,8,24,24,24,6,15,15,12,12,12,24,24,24,5,9,16,16,8,8,20,12,12,12,30,24,24,24,15,15,21,21,20,20,28,7,10,18,21,21,16,16][ti]"
+   },
+   "q": {
+    "expr": "[21,5,9,16,6,15,7,10,18,8,8,20,5,9,16,7,10,18,12,12,12,30,6,15,15,5,9,16,16,7,10,18,8,20,20,28,15,21,21,24,24,24,20,28,12,30][ti]"
+   },
+   "AB": {
+    "expr": "[25,13,13,13,10,10,25,25,25,10,17,17,15,15,15,26,26,26,13,15,20,20,17,17,25,20,20,20,34,30,30,30,25,25,29,29,29,29,35,25,26,30,35,35,34,34][ti]"
+   },
+   "BC": {
+    "expr": "[29,13,15,20,10,17,25,26,30,10,17,25,13,15,20,25,26,30,13,15,20,34,10,17,25,13,15,20,34,25,26,30,17,25,29,35,25,29,35,25,26,30,29,35,20,34][ti]"
+   },
+   "X": {
+    "expr": "round(atand(p/h))"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the figure, $AD$ is a vertical pole standing on the horizontal ground $BCD$. If $AB={{AB}}\\text{ m}$, $AD={{h}}\\text{ m}$, $BC={{BC}}\\text{ m}$ and $CD={{q}}\\text{ m}$, find the angle between $AB$ and the plane $ACD$ correct to the nearest degree.",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "A": [
+     2.3,
+     4.4
+    ],
+    "D": [
+     2.3,
+     1.2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4.8,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{X}}^\\circ$",
+    "value": "X"
+   },
+   {
+    "text": "${{X + 1}}^\\circ$",
+    "value": "X + 1"
+   },
+   {
+    "text": "${{X + 16}}^\\circ$",
+    "value": "X + 16"
+   },
+   {
+    "text": "${{X + 17}}^\\circ$",
+    "value": "X + 17"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$BD=\\sqrt{ {{AB}}^2-{{h}}^2}={{p}}\\text{ m}$. Since ${{p}}^2+{{q}}^2={{BC}}^2$, $\\angle BDC=90^\\circ$.",
+   "$BD\\perp CD$ and $BD\\perp AD$, so $BD\\perp$ plane $ACD$ and the required angle is $\\angle BAD$.",
+   "$\\tan\\angle BAD=\\dfrac{ {{p}} }{ {{h}} }\\Rightarrow \\angle BAD\\approx {{X}}^\\circ$"
+  ]
+ },
+ "notes": "Distractors are fixed offsets matching the paper (54°, 69°, 70°)."
+}

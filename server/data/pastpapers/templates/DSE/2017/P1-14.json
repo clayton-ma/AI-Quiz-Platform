@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     1,
+     3,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "a": {
+    "expr": "-(p + 2*q)"
+   },
+   "d": {
+    "expr": "p*q"
+   },
+   "f2": {
+    "expr": "2*m + 3*a"
+   },
+   "f1": {
+    "expr": "a*m + 3*d + b"
+   },
+   "f0": {
+    "expr": "d*m + c"
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 4,
+   "m": 7,
+   "b": 5,
+   "c": 6
+  },
+  "constraints": [
+   "f2 != 0",
+   "f1 != 0",
+   "f0 != 0"
+  ],
+  "stem": "Let $f(x)=6x^3{{f2|sc}}x^2{{f1|sc}}x{{f0|signed}}$. When $f(x)$ is divided by $2x^2+ax+{{d}}$, the quotient and the remainder are $3x+{{m}}$ and $bx+c$ respectively, where $a$, $b$ and $c$ are constants.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $a$.",
+    "answer": "$a={{a}}$",
+    "steps": [
+     "$f(x)=(2x^2+ax+{{d}})(3x+{{m}})+bx+c=6x^3+({{2*m}}+3a)x^2+\\cdots$",
+     "Comparing coefficients of $x^2$: ${{2*m}}+3a={{f2}}\\Rightarrow a={{a}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Let $g(x)$ be a quadratic polynomial such that when $g(x)$ is divided by $2x^2+ax+{{d}}$, the remainder is $bx+c$.\n(i) Prove that $f(x)-g(x)$ is divisible by $2x^2+ax+{{d}}$.\n(ii) Someone claims that all the roots of the equation $f(x)-g(x)=0$ are integers. Do you agree? Explain your answer.",
+    "answer": "(ii) Disagree",
+    "steps": [
+     "(i) Let $g(x)=k(2x^2+ax+{{d}})+bx+c$ for a constant $k$. Then $f(x)-g(x)=(2x^2{{a|sc}}x+{{d}})(3x+{{m}}-k)$, which is divisible by $2x^2{{a|sc}}x+{{d}}$.",
+     "(ii) $2x^2{{a|sc}}x+{{d}}=(2x-{{p}})(x-{{q}})$, so $x=\\dfrac{ {{p}} }{2}$ is a root of $f(x)-g(x)=0$.",
+     "It is not an integer, so I disagree."
+    ]
+   }
+  ]
+ }
+}

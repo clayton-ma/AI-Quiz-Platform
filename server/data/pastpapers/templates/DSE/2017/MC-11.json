@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "S": {
+    "choice": [
+     5000,
+     10000,
+     20000,
+     25000,
+     50000
+    ]
+   },
+   "A": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "V": {
+    "expr": "A*S^2/10^4"
+   }
+  },
+  "original": {
+   "S": 20000,
+   "A": 4
+  },
+  "stem": "The scale of a map is $1:{{S|sep}}$. If the area of a zoo on the map is ${{A}}\\text{ cm}^2$, then the actual area of the zoo is",
+  "choices": [
+   {
+    "text": "${{V/2/10^floor(log10(V/2) + 1e-9)}}\\times 10^{ {{floor(log10(V/2) + 1e-9)}} }\\text{ m}^2$",
+    "value": "V/2"
+   },
+   {
+    "text": "${{V/10^floor(log10(V) + 1e-9)}}\\times 10^{ {{floor(log10(V) + 1e-9)}} }\\text{ m}^2$",
+    "value": "V"
+   },
+   {
+    "text": "${{2*V/10^floor(log10(2*V) + 1e-9)}}\\times 10^{ {{floor(log10(2*V) + 1e-9)}} }\\text{ m}^2$",
+    "value": "2*V"
+   },
+   {
+    "text": "${{10*V/10^floor(log10(10*V) + 1e-9)}}\\times 10^{ {{floor(log10(10*V) + 1e-9)}} }\\text{ m}^2$",
+    "value": "10*V"
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Actual area $={{A}}\\times {{S|sep}}^2\\text{ cm}^2={{A*S^2}}\\text{ cm}^2$",
+   "$={{A*S^2/10^4}}\\text{ m}^2$ (since $1\\text{ m}^2=10^4\\text{ cm}^2$)"
+  ]
+ }
+}

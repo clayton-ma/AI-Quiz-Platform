@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "v": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "Y": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "r1": {
+    "expr": "-k*u*3"
+   },
+   "r2": {
+    "expr": "k*v"
+   },
+   "YY": {
+    "expr": "Y*k"
+   }
+  },
+  "original": {
+   "k": 2,
+   "u": 2,
+   "v": 2,
+   "Y": 5
+  },
+  "constraints": [
+   "u != v or u == 2"
+  ],
+  "stem": "The figure shows the graph of $y=f(x)$, a quadratic function with $x$-intercepts ${{r1}}$ and ${{r2}}$ and $y$-intercept ${{YY}}$. If $g(x)=f\\left(\\dfrac{x}{ {{k}} }\\right)$, which of the following may represent the graph of $y=g(x)$?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    "r1 - 2",
+    "r2 + 3",
+    "-0.9*YY",
+    "YY*1.7"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-YY/(r1*r2)*(x - r1)*(x - r2)*(-1)",
+     "domain": [
+      "r1 - 1.2",
+      "r2 + 1.2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "r1",
+      "-0.25*YY"
+     ],
+     "text": "{{r1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "r2",
+      "-0.25*YY"
+     ],
+     "text": "{{r2}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.9",
+      "YY*1.08"
+     ],
+     "text": "{{YY}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "r1 + 0.5",
+      "YY*1.45"
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   "A graph opening downwards with $x$-intercepts ${{r1/k}}$ and ${{r2/k}}$ and $y$-intercept ${{Y}}$",
+   "A graph opening downwards with $x$-intercepts ${{r1/k}}$ and ${{r2/k}}$ and $y$-intercept ${{YY}}$",
+   "A graph opening downwards with $x$-intercepts ${{r1*k}}$ and ${{r2*k}}$ and $y$-intercept ${{Y}}$",
+   "A graph opening downwards with $x$-intercepts ${{r1*k}}$ and ${{r2*k}}$ and $y$-intercept ${{YY}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$g(x)=f\\left(\\dfrac x{ {{k}} }\\right)$ stretches the graph of $y=f(x)$ horizontally by a factor of ${{k}}$.",
+   "$g(x)=0\\iff \\dfrac x{ {{k}} }={{r1}}$ or ${{r2}}\\iff x={{r1*k}}$ or ${{r2*k}}$; $g(0)=f(0)={{YY}}$."
+  ]
+ },
+ "notes": "The paper's options are four graphs; here they are described in words."
+}

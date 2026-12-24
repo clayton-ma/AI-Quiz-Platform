@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "x3": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "y1": {
+    "expr": "a + b"
+   },
+   "y2": {
+    "expr": "a + 4*b"
+   },
+   "V": {
+    "expr": "a + b*x3^2"
+   },
+   "D1": {
+    "expr": "y2 + (y2 - y1)*(x3 - 2)"
+   },
+   "D2": {
+    "expr": "V - 3"
+   },
+   "D3": {
+    "expr": "2*V + 1"
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 2,
+   "x3": 3
+  },
+  "constraints": [
+   "D1 != D2"
+  ],
+  "stem": "It is given that $y$ is the sum of two parts, one part is a constant and the other part varies as $x^2$. When $x=1$, $y={{y1}}$ and when $x=2$, $y={{y2}}$. If $x={{x3}}$, then $y=$",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{V}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $y=a+bx^2$. Then $a+b={{y1}}$ and $a+4b={{y2}}$, so $b={{b}}$ and $a={{a}}$.",
+   "When $x={{x3}}$, $y={{a}}+{{b}}({{x3}})^2={{V}}$"
+  ]
+ }
+}

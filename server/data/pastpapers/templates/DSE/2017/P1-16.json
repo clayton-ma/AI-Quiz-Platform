@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     1.2,
+     1.5,
+     2,
+     2.5,
+     3
+    ]
+   },
+   "pc": {
+    "choice": [
+     5,
+     8,
+     10,
+     12,
+     15,
+     20
+    ]
+   },
+   "n": {
+    "int": [
+     10,
+     25
+    ]
+   },
+   "ag": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "a": {
+    "expr": "A*10^7"
+   },
+   "rr": {
+    "expr": "1 - pc/100"
+   },
+   "Sn": {
+    "expr": "a*(1 - rr^n)/(1 - rr)"
+   },
+   "Si": {
+    "expr": "a/(1 - rr)"
+   },
+   "En": {
+    "expr": "floor(log10(Sn))"
+   },
+   "Mn": {
+    "expr": "Sn/10^En"
+   },
+   "Ei": {
+    "expr": "floor(log10(Si))"
+   },
+   "Mi": {
+    "expr": "Si/10^Ei"
+   },
+   "TM": {
+    "expr": "ag == 1 ? (floor(Mi*10 + 1e-9) + 1)/10 : (ceil(Mi*10 - 1e-9) - 1)/10"
+   }
+  },
+  "original": {
+   "A": 1.5,
+   "pc": 10,
+   "n": 20,
+   "ag": 1
+  },
+  "constraints": [
+   "TM < 10",
+   "TM >= 1",
+   "Mi*10 - floor(Mi*10) < 0.95"
+  ],
+  "stem": "A city adopts a plan to import water from another city. It is given that the volume of water imported in the 1st year since the start of the plan is ${{A}}\\times 10^7\\text{ m}^3$ and in subsequent years, the volume of water imported each year is ${{pc}}\\%$ less than the volume of water imported in the previous year.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the total volume of water imported in the first ${{n}}$ years since the start of the plan.",
+    "answer": "${{Mn|sf(3)}}\\times 10^{ {{En}} }\\text{ m}^3$ (approx.)",
+    "steps": [
+     "The volumes form a geometric sequence with first term ${{A}}\\times 10^7$ and common ratio ${{rr}}$.",
+     "Total $=\\dfrac{ {{A}}\\times 10^7(1-{{rr}}^{ {{n}} })}{1-{{rr}} }\\approx {{Mn|sf(3)}}\\times 10^{ {{En}} }\\text{ m}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Someone claims that the total volume of water imported since the start of the plan will not exceed ${{TM}}\\times 10^{ {{Ei}} }\\text{ m}^3$. Do you agree? Explain your answer.",
+    "answer": "{{ag == 1 ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "Sum to infinity $=\\dfrac{ {{A}}\\times 10^7}{1-{{rr}} }={{Mi|sf(4)}}\\times 10^{ {{Ei}} }\\text{ m}^3$",
+     "{{ag == 1 ? \"The total is always less than the sum to infinity, which does not exceed the claimed value. I agree.\" : \"The total approaches the sum to infinity, which is greater than the claimed value, so the total will eventually exceed it. I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

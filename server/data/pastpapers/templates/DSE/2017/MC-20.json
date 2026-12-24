@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$ABCD$ is a parallelogram. Let $E$ be the mid-point of $AD$. If $\\angle ABE=\\angle CBD=\\angle DBE$, which of the following are true?\nI. $AB=BD$\nII. $\\angle ABC=135^\\circ$\nIII. $\\triangle ABE\\cong\\triangle DBE$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle ABE=\\angle CBD=\\angle DBE=\\theta$. $\\angle ADB=\\angle CBD=\\theta$ (alt. $\\angle$s, $AD\\parallel BC$), so $\\angle EDB=\\angle EBD$ and $EB=ED=EA$.",
+   "Then $\\angle EAB=\\angle EBA=\\theta$. In $\\triangle ABD$: $\\theta+2\\theta+\\theta=180^\\circ\\Rightarrow\\theta=45^\\circ$.",
+   "I: $\\angle BAD=\\angle BDA=45^\\circ$, so $AB=BD$. True. II: $\\angle ABC=3\\theta=135^\\circ$. True.",
+   "III: $AE=DE$, $BE$ common, $AB=DB$, so $\\triangle ABE\\cong\\triangle DBE$ (SSS). True."
+  ]
+ }
+}

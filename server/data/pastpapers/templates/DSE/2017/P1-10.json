@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "t": {
+    "int": [
+     5,
+     25
+    ]
+   },
+   "Ar": {
+    "expr": "t*R^2/90"
+   }
+  },
+  "original": {
+   "R": 6,
+   "t": 10
+  },
+  "stem": "In Figure 1, $OPQR$ is a quadrilateral such that $OP=OQ=OR$. $OQ$ and $PR$ intersect at the point $S$. $S$ is the mid-point of $PR$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "R": [
+     4,
+     0
+    ],
+    "Q": [
+     "4*cosd(22)",
+     "4*sind(22)"
+    ],
+    "P": [
+     "4*cosd(48)",
+     "4*sind(48)"
+    ],
+    "S": [
+     "2*cosd(48) + 2",
+     "2*sind(48)"
+    ]
+   },
+   "labels": [
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "P",
+      "Q",
+      "R"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      -0.6
+     ],
+     "text": "Figure 1"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle OPS\\cong\\triangle ORS$.",
+    "answer": "",
+    "steps": [
+     "$OP=OR$ (given)",
+     "$PS=RS$ ($S$ is the mid-point of $PR$)",
+     "$OS=OS$ (common side)",
+     "$\\therefore \\triangle OPS\\cong\\triangle ORS$ (SSS)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "It is given that $O$ is the centre of the circle which passes through $P$, $Q$ and $R$. If $OQ={{R}}\\text{ cm}$ and $\\angle PRQ={{t}}^\\circ$, find the area of the sector $OPQR$ in terms of $\\pi$.",
+    "answer": "${{Ar|frac}}\\pi\\text{ cm}^2$",
+    "steps": [
+     "$\\angle POQ=2\\angle PRQ={{2*t}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference)",
+     "By (a), $\\angle ROQ=\\angle POQ={{2*t}}^\\circ$ (corr. $\\angle$s, $\\cong\\triangle$s), so $\\angle POR={{4*t}}^\\circ$.",
+     "Area of sector $OPQR=\\dfrac{ {{4*t}}^\\circ}{360^\\circ}\\pi({{R}})^2={{Ar|frac}}\\pi\\text{ cm}^2$"
+    ]
+   }
+  ]
+ }
+}

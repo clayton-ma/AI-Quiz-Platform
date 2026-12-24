@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "h": {
+    "expr": "[12,8,12,12,15,20,24,24,24][ti]"
+   },
+   "p": {
+    "expr": "[9,15,16,16,20,21,10,18,18][ti]"
+   },
+   "q": {
+    "expr": "[5,6,5,9,8,15,7,7,10][ti]"
+   },
+   "AC": {
+    "expr": "p + q"
+   },
+   "AB": {
+    "expr": "sqrt(p^2 + h^2)"
+   },
+   "BC": {
+    "expr": "sqrt(q^2 + h^2)"
+   },
+   "P": {
+    "expr": "AC + AB + BC"
+   },
+   "dA": {
+    "expr": "h*(p - q)/2"
+   },
+   "Ar": {
+    "expr": "AC*h/2"
+   },
+   "sc": {
+    "expr": "8/(p + q)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "P - h != Ar",
+   "P + h != Ar"
+  ],
+  "stem": "In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. It is given that $AC={{AC}}\\text{ cm}$ and $BD={{h}}\\text{ cm}$. If the area of $\\triangle ABD$ is greater than the area of $\\triangle BCD$ by ${{dA}}\\text{ cm}^2$, then the perimeter of $\\triangle ABC$ is",
+  "figure": {
+   "width": 280,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     "(p + q)*sc",
+     0
+    ],
+    "D": [
+     "p*sc",
+     0
+    ],
+    "B": [
+     "p*sc",
+     "h*sc"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "B",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{P - h}}\\text{ cm}$",
+    "value": "P - h"
+   },
+   {
+    "text": "${{P}}\\text{ cm}$",
+    "value": "P"
+   },
+   {
+    "text": "${{P + h}}\\text{ cm}$",
+    "value": "P + h"
+   },
+   {
+    "text": "${{Ar}}\\text{ cm}$",
+    "value": "Ar"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac12({{h}})(AD-DC)={{dA}}\\Rightarrow AD-DC={{p - q}}$; with $AD+DC={{AC}}$: $AD={{p}}$, $DC={{q}}$.",
+   "$AB=\\sqrt{ {{p}}^2+{{h}}^2}={{AB}}$ and $BC=\\sqrt{ {{q}}^2+{{h}}^2}={{BC}}$",
+   "Perimeter $={{AC}}+{{AB}}+{{BC}}={{P}}\\text{ cm}$"
+  ]
+ }
+}

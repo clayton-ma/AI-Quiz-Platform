@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "U": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "gap": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "f": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "L": {
+    "expr": "U - gap"
+   },
+   "a": {
+    "expr": "U*(b + 1) - c"
+   },
+   "d": {
+    "expr": "e*L + f"
+   }
+  },
+  "original": {
+   "U": 3,
+   "gap": 1,
+   "b": 2,
+   "c": 3,
+   "e": 3,
+   "f": 1
+  },
+  "constraints": [
+   "a > 0",
+   "d > 0",
+   "L != 0"
+  ],
+  "stem": "The solution of ${{a}}-x<{{b|coef}}x-{{c}}$ or ${{d}}-{{e}}x>{{f}}$ is",
+  "choices": [
+   "$x<{{L}}$",
+   "$x>{{U}}$",
+   "${{L}}<x<{{U}}$",
+   "$x<{{L}}$ or $x>{{U}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "${{a}}-x<{{b|coef}}x-{{c}}\\Rightarrow {{a + c}}<{{b + 1}}x\\Rightarrow x>{{U}}$",
+   "${{d}}-{{e}}x>{{f}}\\Rightarrow {{d - f}}>{{e}}x\\Rightarrow x<{{L}}$",
+   "So $x<{{L}}$ or $x>{{U}}$."
+  ]
+ }
+}

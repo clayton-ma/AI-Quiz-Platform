@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     13
+    ]
+   },
+   "n": {
+    "expr": "[1,1,1,1,1,1,1,2,3,3,3,3,3][ti]"
+   },
+   "m": {
+    "expr": "[1,4,6,8,8,9,9,8,1,2,2,4,8][ti]"
+   },
+   "k": {
+    "expr": "[4,1,2,1,2,1,2,1,4,3,4,3,2][ti]"
+   },
+   "X": {
+    "expr": "n/(m*pi^k)"
+   },
+   "A": {
+    "expr": "floor(X*10^4)/10^4"
+   },
+   "B": {
+    "expr": "floor(X*10^5)/10^5 - 0.00001"
+   },
+   "C": {
+    "expr": "floor(X*10^5)/10^5"
+   },
+   "D": {
+    "expr": "round(X*10^6)/10^6"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "$\\dfrac{ {{n}} }{ {{m|coef}}\\pi^{ {{k}} } }=$",
+  "choices": [
+   "${{A|dp(4)}}$ (correct to 3 significant figures).",
+   "${{B|dp(5)}}$ (correct to 4 significant figures).",
+   "${{C|dp(5)}}$ (correct to 5 decimal places).",
+   "${{D|dp(6)}}$ (correct to 6 decimal places)."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{n}} }{ {{m|coef}}\\pi^{ {{k}} } }={{X|dp(9)}}\\ldots$",
+   "Correct to 3 significant figures: ${{round(X*10^4)/10^4|dp(4)}}$; to 4 significant figures: ${{round(X*10^5)/10^5|dp(5)}}$; to 5 decimal places: ${{round(X*10^5)/10^5|dp(5)}}$; to 6 decimal places: ${{D|dp(6)}}$."
+  ]
+ }
+}

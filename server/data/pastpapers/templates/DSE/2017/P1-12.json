@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     17
+    ]
+   },
+   "p": {
+    "expr": "[2,2,2,2,1,1,1,1,1,1,3,3,2,1,1,1,3][ti]"
+   },
+   "q": {
+    "expr": "[3,3,3,3,2,2,2,2,2,2,4,4,5,3,3,3,5][ti]"
+   },
+   "w": {
+    "expr": "[4,3,12,8,4,3,12,8,6,5,4,3,4,4,3,12,4][ti]"
+   },
+   "hu": {
+    "expr": "[3,4,5,6,3,4,5,6,8,12,3,4,3,3,4,5,3][ti]"
+   },
+   "A": {
+    "expr": "[84,112,350,336,36,24,180,144,192,360,182,364,266,56,112,280,304][ti]"
+   },
+   "H": {
+    "expr": "[20,20,40,40,12,24,20,24,24,24,24,16,24,24,16,40,24][ti]"
+   },
+   "c": {
+    "expr": "sqrt(w^2 + hu^2)"
+   },
+   "VL": {
+    "expr": "q^3*(2*hu)^2*w/3"
+   },
+   "sL": {
+    "expr": "2*q*hu"
+   },
+   "hL": {
+    "expr": "q*w"
+   },
+   "ss": {
+    "expr": "2*p*hu"
+   },
+   "hs": {
+    "expr": "p*w"
+   },
+   "sl": {
+    "expr": "p*c"
+   },
+   "TSA": {
+    "expr": "ss^2 + 2*ss*sl"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A solid metal right prism of base area ${{A}}\\text{ cm}^2$ and height ${{H}}\\text{ cm}$ is melted and recast into two similar solid right pyramids. The bases of the two pyramids are squares. The ratio of the base area of the smaller pyramid to the base area of the larger pyramid is ${{p^2}}:{{q^2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the volume of the larger pyramid.",
+    "answer": "${{VL|sep}}\\text{ cm}^3$",
+    "steps": [
+     "Ratio of sides $={{p}}:{{q}}$, so ratio of volumes $={{p^3}}:{{q^3}}$.",
+     "Total volume $={{A}}\\times {{H}}={{A*H|sep}}\\text{ cm}^3$",
+     "Volume of the larger pyramid $={{A*H|sep}}\\times\\dfrac{ {{q^3}} }{ {{p^3 + q^3}} }={{VL|sep}}\\text{ cm}^3$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "If the height of the larger pyramid is ${{hL}}\\text{ cm}$, find the total surface area of the smaller pyramid.",
+    "answer": "${{TSA|sep}}\\text{ cm}^2$",
+    "steps": [
+     "Base area of the larger pyramid $=\\dfrac{3\\times {{VL}}}{ {{hL}} }={{sL^2}}\\text{ cm}^2$, so its side is ${{sL}}\\text{ cm}$.",
+     "The smaller pyramid has side ${{sL}}\\times\\dfrac{ {{p}} }{ {{q}} }={{ss}}\\text{ cm}$ and height ${{hL}}\\times\\dfrac{ {{p}} }{ {{q}} }={{hs}}\\text{ cm}$.",
+     "Slant height $=\\sqrt{ {{hs}}^2+{{ss/2}}^2}={{sl}}\\text{ cm}$",
+     "Total surface area $={{ss}}^2+4\\times\\dfrac12({{ss}})({{sl}})={{TSA|sep}}\\text{ cm}^2$"
+    ]
+   }
+  ]
+ }
+}

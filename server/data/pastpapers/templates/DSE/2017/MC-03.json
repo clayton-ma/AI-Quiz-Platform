@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "rr": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "N": {
+    "expr": "p - q*s"
+   },
+   "D": {
+    "expr": "q*rr - 1"
+   },
+   "V": {
+    "expr": "N/D"
+   },
+   "D1": {
+    "expr": "D/N"
+   },
+   "D2": {
+    "expr": "(p + q*s)/(q*rr + 1)"
+   },
+   "D3": {
+    "expr": "1/D2"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 2,
+   "rr": 2,
+   "s": 1
+  },
+  "constraints": [
+   "N > 0",
+   "V != D1",
+   "V != D2",
+   "V != D3",
+   "D1 != D2",
+   "D1 != D3",
+   "D2 != D3"
+  ],
+  "stem": "If $\\dfrac{a+{{p}}b}{ {{q}}a}={{rr}}+\\dfrac{ {{s|coef}}b}{a}$, then $a=$",
+  "choices": [
+   {
+    "text": "${{V|frac}}b$",
+    "value": "V"
+   },
+   {
+    "text": "${{D1|frac}}b$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D3|frac}}b$",
+    "value": "D3"
+   },
+   {
+    "text": "${{D2|frac}}b$",
+    "value": "D2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$a+{{p}}b={{q*rr}}a+{{q*s}}b$",
+   "${{D}}a={{N}}b\\Rightarrow a={{V|frac}}b$"
+  ]
+ }
+}

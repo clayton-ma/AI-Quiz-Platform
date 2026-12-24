@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 1
+  },
+  "constraints": [
+   "gcd(a, b) == 1"
+  ],
+  "stem": "Make $y$ the subject of the formula $k=\\dfrac{ {{a}}x-{{b|coef}}y}{y}$.",
+  "answer": "$y=\\dfrac{ {{a}}x}{k+{{b}} }$",
+  "steps": [
+   "$ky={{a}}x-{{b|coef}}y$",
+   "$ky+{{b|coef}}y={{a}}x\\Rightarrow y(k+{{b}})={{a}}x$",
+   "$y=\\dfrac{ {{a}}x}{k+{{b}} }$"
+  ]
+ }
+}

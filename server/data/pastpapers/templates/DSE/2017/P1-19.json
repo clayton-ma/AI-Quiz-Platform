@@ -1,0 +1,216 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     18,
+     30
+    ]
+   },
+   "al": {
+    "int": [
+     25,
+     40
+    ]
+   },
+   "ga": {
+    "int": [
+     35,
+     50
+    ]
+   },
+   "h1": {
+    "int": [
+     8,
+     14
+    ]
+   },
+   "h2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "ag": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "be": {
+    "expr": "180 - al - ga"
+   },
+   "AC": {
+    "expr": "a*sind(be)/sind(al)"
+   },
+   "AB": {
+    "expr": "a*sind(ga)/sind(al)"
+   },
+   "CF": {
+    "expr": "AC*h2/(h1 - h2)"
+   },
+   "AF": {
+    "expr": "AC + CF"
+   },
+   "ABF": {
+    "expr": "AB*AF*sind(al)/2"
+   },
+   "BF": {
+    "expr": "sqrt(AB^2 + AF^2 - 2*AB*AF*cosd(al))"
+   },
+   "dA": {
+    "expr": "2*ABF/BF"
+   },
+   "th": {
+    "expr": "asind(h1/dA)"
+   },
+   "BDF": {
+    "expr": "ABF*cosd(th)"
+   },
+   "T": {
+    "expr": "ag == 1 ? floor(BDF) - 5 : ceil(ABF) + 1"
+   }
+  },
+  "original": {
+   "a": 24,
+   "al": 30,
+   "ga": 42,
+   "h1": 10,
+   "h2": 2,
+   "ag": 0
+  },
+  "constraints": [
+   "h1 < dA - 2",
+   "be > 60",
+   "ABF - BDF > 8"
+  ],
+  "stem": "$ABC$ is a thin triangular metal sheet, where $BC={{a}}\\text{ cm}$, $\\angle BAC={{al}}^\\circ$ and $\\angle ACB={{ga}}^\\circ$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the length of $AC$.",
+    "answer": "${{AC|sf(3)}}\\text{ cm}$ (approx.)",
+    "steps": [
+     "$\\angle ABC=180^\\circ-{{al}}^\\circ-{{ga}}^\\circ={{be}}^\\circ$",
+     "$\\dfrac{AC}{\\sin {{be}}^\\circ}=\\dfrac{ {{a}} }{\\sin {{al}}^\\circ}\\Rightarrow AC\\approx {{AC|sf(4)}}\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 11,
+    "text": "In Figure 2, the thin metal sheet $ABC$ is held such that only the vertex $B$ lies on the horizontal ground. $D$ and $E$ are points lying on the horizontal ground vertically below the vertices $A$ and $C$ respectively. $AC$ produced meets the horizontal ground at the point $F$. A craftsman finds that $AD={{h1}}\\text{ cm}$ and $CE={{h2}}\\text{ cm}$.\n(i) Find the distance between $C$ and $F$.\n(ii) Find the area of $\\triangle ABF$.\n(iii) Find the inclination of the thin metal sheet $ABC$ to the horizontal ground.\n(iv) The craftsman claims that the area of $\\triangle BDF$ is greater than ${{T}}\\text{ cm}^2$. Do you agree? Explain your answer.",
+    "answer": "(i) ${{CF|sf(3)}}\\text{ cm}$; (ii) ${{ABF|sf(3)}}\\text{ cm}^2$; (iii) ${{th|dp(1)}}^\\circ$; (iv) {{ag == 1 ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "(i) $\\triangle CEF\\sim\\triangle ADF$: $\\dfrac{CF}{AF}=\\dfrac{ {{h2}} }{ {{h1}} }\\Rightarrow \\dfrac{CF}{CF+{{AC|sf(4)}} }=\\dfrac{ {{h2}} }{ {{h1}} }\\Rightarrow CF\\approx {{CF|sf(4)}}\\text{ cm}$",
+     "(ii) $AB=\\dfrac{ {{a}}\\sin {{ga}}^\\circ}{\\sin {{al}}^\\circ}\\approx {{AB|sf(4)}}\\text{ cm}$, $AF\\approx {{AF|sf(4)}}\\text{ cm}$; area $=\\dfrac12(AB)(AF)\\sin {{al}}^\\circ\\approx {{ABF|sf(4)}}\\text{ cm}^2$",
+     "(iii) $BF=\\sqrt{AB^2+AF^2-2(AB)(AF)\\cos {{al}}^\\circ}\\approx {{BF|sf(4)}}\\text{ cm}$. Let $G$ be the foot of the perpendicular from $A$ to $BF$: $AG=\\dfrac{2\\times {{ABF|sf(4)}} }{ {{BF|sf(4)}} }\\approx {{dA|sf(4)}}\\text{ cm}$.",
+     "The inclination is $\\angle AGD$: $\\sin\\angle AGD=\\dfrac{ {{h1}} }{ {{dA|sf(4)}} }\\Rightarrow \\angle AGD\\approx {{th|dp(1)}}^\\circ$",
+     "(iv) Area of $\\triangle BDF=\\dfrac12(BF)(DG)=\\dfrac12(BF)(AG)\\cos\\angle AGD\\approx {{BDF|sf(4)}}\\text{ cm}^2$",
+     "{{ag == 1 ? \"This is greater than the claimed value, so I agree.\" : \"This is less than the claimed value (it is even less than the area of the sheet's triangle ABF), so I disagree.\"}}"
+    ]
+   }
+  ],
+  "figure": {
+   "width": 420,
+   "axes": false,
+   "points": {
+    "A": [
+     1.5,
+     4.4
+    ],
+    "D": [
+     1.5,
+     2.3
+    ],
+    "B": [
+     4.2,
+     1.2
+    ],
+    "C": [
+     7,
+     2.7
+    ],
+    "E": [
+     7,
+     2.05
+    ],
+    "F": [
+     9.2,
+     2.35
+    ],
+    "G1": [
+     0,
+     0.8
+    ],
+    "G2": [
+     9.3,
+     0.8
+    ],
+    "G3": [
+     10.2,
+     3.8
+    ],
+    "G4": [
+     1,
+     3.8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "G1",
+      "G2",
+      "G3",
+      "G4"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      0.2
+     ],
+     "text": "Figure 2"
+    }
+   ]
+  }
+ }
+}

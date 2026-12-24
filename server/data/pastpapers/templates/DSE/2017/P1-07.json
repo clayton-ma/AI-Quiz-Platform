@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     6,
+     8,
+     9,
+     10,
+     12
+    ]
+   },
+   "S": {
+    "int": [
+     110,
+     170
+    ]
+   },
+   "wc": {
+    "int": [
+     60,
+     300
+    ]
+   },
+   "x": {
+    "expr": "360/n"
+   },
+   "W": {
+    "expr": "360 - 90 - S - x"
+   },
+   "N": {
+    "expr": "wc*360/W"
+   }
+  },
+  "original": {
+   "n": 9,
+   "S": 158,
+   "wc": 180
+  },
+  "constraints": [
+   "W >= 40",
+   "W <= 110",
+   "abs(N - round(N)) < 1e-9",
+   "abs(W - x) > 8"
+  ],
+  "stem": "The pie chart below shows the distribution of the seasons of birth of the students in a school.\n\nIf a student is randomly selected from the school, then the probability that the selected student was born in spring is $\\dfrac{1}{ {{n}} }$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P90": [
+     0,
+     1
+    ],
+    "P180": [
+     -1,
+     0
+    ],
+    "PW": [
+     "cosd(180 + W)",
+     "sind(180 + W)"
+    ],
+    "PX": [
+     "cosd(180 + W + x)",
+     "sind(180 + W + x)"
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P90"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P180"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "PW"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "PX"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "P180",
+     "to": "P90",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "PX",
+     "to": "P90",
+     "label": "{{S}}°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "PW",
+     "to": "PX",
+     "label": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      0.55
+     ],
+     "text": "Autumn"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.62*cosd(180 + W/2)",
+      "0.62*sind(180 + W/2)"
+     ],
+     "text": "Winter"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.68*cosd(180 + W + x/2)",
+      "0.68*sind(180 + W + x/2)"
+     ],
+     "text": "Spring"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.6*cosd(90 - S/2)",
+      "0.6*sind(90 - S/2)"
+     ],
+     "text": "Summer"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.22
+     ],
+     "text": "Distribution of the seasons of birth of the students in the school"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $x$.",
+    "answer": "$x={{x}}$",
+    "steps": [
+     "$\\dfrac{x}{360^\\circ}=\\dfrac{1}{ {{n}} }\\Rightarrow x={{x}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "In the school, there are ${{wc}}$ students born in winter. Find the number of students in the school.",
+    "answer": "${{N}}$",
+    "steps": [
+     "Angle of winter $=360^\\circ-90^\\circ-{{S}}^\\circ-{{x}}^\\circ={{W}}^\\circ$",
+     "Number of students $={{wc}}\\times\\dfrac{360^\\circ}{ {{W}}^\\circ}={{N}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "S": {
+    "int": [
+     8,
+     16
+    ]
+   },
+   "T": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "V": {
+    "expr": "combinations(S, s)*combinations(T, t)"
+   },
+   "D1": {
+    "expr": "combinations(S, t)*combinations(T, s)"
+   },
+   "D2": {
+    "expr": "combinations(S + T, s + t)"
+   },
+   "D3": {
+    "expr": "V*factorial(s)*factorial(t)"
+   }
+  },
+  "original": {
+   "S": 13,
+   "T": 6,
+   "s": 5,
+   "t": 4
+  },
+  "constraints": [
+   "s <= T",
+   "t < T",
+   "s < S",
+   "V != D1",
+   "V != D2",
+   "D1 != D2"
+  ],
+  "stem": "There are ${{S}}$ students and ${{T}}$ teachers in a committee. If ${{s}}$ students and ${{t}}$ teachers are selected from the committee to form a team, how many different teams can be formed?",
+  "choices": [
+   {
+    "text": "${{D1|sep}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{V|sep}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{D2|sep}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3|sep}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of teams $=C^{ {{S}} }_{ {{s}} }\\times C^{ {{T}} }_{ {{t}} }={{combinations(S, s)|sep}}\\times {{combinations(T, t)}}={{V|sep}}$"
+  ]
+ }
+}

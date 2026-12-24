@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g1": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "g2": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "vi": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "fx": {
+    "int": [
+     -7,
+     7
+    ],
+    "not": [
+     0
+    ]
+   },
+   "fy": {
+    "int": [
+     -14,
+     14
+    ],
+    "not": [
+     0
+    ]
+   },
+   "dx": {
+    "expr": "[-8,6,-6,8,3,-4,5,-12,-5,4,6,-3][vi]"
+   },
+   "dy": {
+    "expr": "[6,-8,8,6,4,3,-12,5,12,-3,8,-4][vi]"
+   },
+   "r2": {
+    "expr": "dx^2 + dy^2"
+   },
+   "c0": {
+    "expr": "g1^2 + g2^2 - r2"
+   },
+   "gg": {
+    "expr": "gcd(fx, fy)"
+   },
+   "A0": {
+    "expr": "fy/gg"
+   },
+   "B0": {
+    "expr": "-fx/gg"
+   },
+   "s": {
+    "expr": "A0 > 0 ? 1 : -1"
+   },
+   "LA": {
+    "expr": "s*A0"
+   },
+   "LB": {
+    "expr": "s*B0"
+   },
+   "LC": {
+    "expr": "-(LA*g1 + LB*g2)"
+   },
+   "d2": {
+    "expr": "fx^2 + fy^2"
+   }
+  },
+  "original": {
+   "g1": 2,
+   "g2": -1,
+   "vi": 1,
+   "fx": -5,
+   "fy": 12
+  },
+  "constraints": [
+   "d2 > r2 + 10",
+   "c0 != 0",
+   "LC != 0",
+   "abs(g1 + fx) <= 9",
+   "abs(g2 + fy) <= 14"
+  ],
+  "stem": "The coordinates of the points $E$, $F$ and $G$ are $({{g1 + dx}}, {{g2 + dy}})$, $({{g1 + fx}}, {{g2 + fy}})$ and $({{g1}}, {{g2}})$ respectively. The circle $C$ passes through $E$ and the centre of $C$ is $G$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of $C$.",
+    "answer": "$x^2+y^2{{-2*g1|sc}}x{{-2*g2|sc}}y{{c0|signed}}=0$",
+    "steps": [
+     "Radius$^2=GE^2=({{dx}})^2+({{dy}})^2={{r2}}$",
+     "$(x{{-g1|signed}})^2+(y{{-g2|signed}})^2={{r2}}$, i.e. $x^2+y^2{{-2*g1|sc}}x{{-2*g2|sc}}y{{c0|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Prove that $F$ lies outside $C$.",
+    "answer": "",
+    "steps": [
+     "$GF^2=({{fx}})^2+({{fy}})^2={{d2}}>{{r2}}$",
+     "So $GF$ is greater than the radius and $F$ lies outside $C$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Let $H$ be a moving point on $C$. When $H$ is farthest from $F$,\n(i) describe the geometric relationship between $F$, $G$ and $H$;\n(ii) find the equation of the straight line which passes through $F$ and $H$.",
+    "answer": "(i) $F$, $G$ and $H$ are collinear; (ii) ${{LA|coef}}x{{LB|sc}}y{{LC|signed}}=0$",
+    "steps": [
+     "(i) $H$ is farthest from $F$ when $FH$ passes through the centre $G$, so $F$, $G$, $H$ are collinear (with $G$ between $F$ and $H$).",
+     "(ii) The line is $FG$: slope $=\\dfrac{ {{fy}} }{ {{fx}} }={{fy/fx|frac}}$, so $y{{-g2|signed}}={{fy/fx|frac}}(x{{-g1|signed}})$, i.e. ${{LA|coef}}x{{LB|sc}}y{{LC|signed}}=0$"
+    ]
+   }
+  ]
+ }
+}

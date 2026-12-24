@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "b": {
+    "int": [
+     8,
+     25
+    ]
+   },
+   "y1": {
+    "int": [
+     20,
+     100
+    ]
+   },
+   "k": {
+    "expr": "y1*a"
+   },
+   "y2": {
+    "expr": "k/b"
+   }
+  },
+  "original": {
+   "a": 12,
+   "b": 18,
+   "y1": 81
+  },
+  "constraints": [
+   "b >= a + 2",
+   "abs(y2 - round(y2)) < 1e-9"
+  ],
+  "stem": "It is given that $y$ varies inversely as $\\sqrt{x}$. When $x={{a^2}}$, $y={{y1}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Express $y$ in terms of $x$.",
+    "answer": "$y=\\dfrac{ {{k}} }{\\sqrt{x} }$",
+    "steps": [
+     "Let $y=\\dfrac{k}{\\sqrt x}$. ${{y1}}=\\dfrac{k}{\\sqrt{ {{a^2}} } }\\Rightarrow k={{k}}$",
+     "$y=\\dfrac{ {{k}} }{\\sqrt{x} }$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If the value of $x$ is increased from ${{a^2}}$ to ${{b^2}}$, find the change in the value of $y$.",
+    "answer": "$y$ decreases by ${{y1 - y2}}$",
+    "steps": [
+     "When $x={{b^2}}$, $y=\\dfrac{ {{k}} }{ {{b}} }={{y2}}$",
+     "Change $={{y2}}-{{y1}}={{y2 - y1}}$, i.e. $y$ decreases by ${{y1 - y2}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f3": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "f4": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "f5": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "f6": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "f7": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "N": {
+    "expr": "5*(f3 + f4 + f5 + f6 + f7)"
+   },
+   "P": {
+    "expr": "5*(f3 + f4)/N"
+   },
+   "D1": {
+    "expr": "5*(f3 + f4 + f5)/N"
+   },
+   "D2": {
+    "expr": "(f3 + f4)/(f5 + f6 + f7)"
+   },
+   "D3": {
+    "expr": "5*f4/N"
+   }
+  },
+  "original": {
+   "f3": 1,
+   "f4": 4,
+   "f5": 3,
+   "f6": 2,
+   "f7": 2
+  },
+  "constraints": [
+   "P != D2",
+   "D1 != D2",
+   "D2 != D3",
+   "D2 < 1"
+  ],
+  "stem": "The bar chart below shows the distribution of the numbers of tokens got by a group of children in a game. If a child is randomly selected from the group, find the probability that the selected child gets fewer than $5$ tokens in the game.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -1.2,
+    6.2,
+    -1.6,
+    6.2
+   ],
+   "axes": {
+    "x": "Number of tokens got",
+    "y": "Number of children",
+    "origin": false,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      5.8,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      5.8,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      5.8,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      5.8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      5.8,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      1
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      3
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      4
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      5
+     ],
+     "text": "25"
+    },
+    {
+     "type": "bars",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "heights": [
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7"
+     ],
+     "width": 0.6,
+     "labels": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1|frac}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|frac}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{P|frac}}$",
+    "value": "P"
+   },
+   {
+    "text": "${{D3|frac}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "Number of children $={{5*f3}}+{{5*f4}}+{{5*f5}}+{{5*f6}}+{{5*f7}}={{N}}$",
+   "Fewer than $5$ tokens: ${{5*f3}}+{{5*f4}}={{5*(f3 + f4)}}$",
+   "Probability $=\\dfrac{ {{5*(f3 + f4)}} }{ {{N}} }={{P|frac}}$"
+  ]
+ },
+ "notes": "Distractors B and D differ from the paper."
+}

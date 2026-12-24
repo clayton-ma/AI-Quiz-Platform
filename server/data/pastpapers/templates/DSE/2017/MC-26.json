@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "D": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "E": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "F": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "hx": {
+    "expr": "-D"
+   },
+   "hy": {
+    "expr": "-E"
+   },
+   "r12": {
+    "expr": "D^2 + E^2 - F"
+   },
+   "r22": {
+    "expr": "(D^2 + E^2)/k^2 - F/k"
+   }
+  },
+  "original": {
+   "D": 4,
+   "E": -2,
+   "F": -5,
+   "k": 2
+  },
+  "constraints": [
+   "r12 > 0",
+   "r22 > 0",
+   "abs(r12 - r22) > 0.1"
+  ],
+  "stem": "The equations of the circles $C_1$ and $C_2$ are $x^2+y^2{{2*D|sc}}x{{2*E|sc}}y{{F|signed}}=0$ and ${{k}}x^2+{{k}}y^2{{2*D|sc}}x{{2*E|sc}}y{{F|signed}}=0$ respectively. Let $G_1$ and $G_2$ be the centres of $C_1$ and $C_2$ respectively. Denote the origin by $O$. Which of the following is/are true?\nI. $G_1$, $G_2$ and $O$ are collinear.\nII. The radii of $C_1$ and $C_2$ are equal.\nIII. $O$ is equidistant from $G_1$ and $G_2$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$G_1=({{-D}}, {{-E}})$; dividing $C_2$ by ${{k}}$: $G_2=\\left({{-D/k|frac}}, {{-E/k|frac}}\\right)$.",
+   "I: $\\overrightarrow{OG_1}={{k}}\\,\\overrightarrow{OG_2}$, so $G_1$, $G_2$, $O$ are collinear. True.",
+   "II: radius of $C_1=\\sqrt{ {{r12}} }$, radius of $C_2=\\sqrt{ {{r22|frac}} }$. False.",
+   "III: $OG_1={{k}}\\,OG_2\\ne OG_2$. False."
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n": {
+    "expr": "p + q"
+   },
+   "mm": {
+    "expr": "n + q"
+   },
+   "KK": {
+    "expr": "j*n*q^2"
+   },
+   "V": {
+    "expr": "j*q*p*mm"
+   },
+   "D1": {
+    "expr": "j*n*p^2"
+   },
+   "D2": {
+    "expr": "j*q^3"
+   },
+   "D3": {
+    "expr": "j*n*p*q"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3,
+   "j": 3
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "V != D1",
+   "V != D2",
+   "V != D3",
+   "D1 != D2",
+   "D1 != D3",
+   "D2 != D3",
+   "KK <= 400"
+  ],
+  "stem": "In the figure, $ABCD$ and $BEDF$ are parallelograms. $E$ is a point lying on $BC$ such that $BE:EC={{p}}:{{q}}$. $AC$ cuts $BF$ and $DE$ at $G$ and $H$ respectively. If the area of $\\triangle ABG$ is ${{KK}}\\text{ cm}^2$, then the area of the quadrilateral $DFGH$ is",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "D": [
+     1.5,
+     2.6
+    ],
+    "A": [
+     7.5,
+     2.6
+    ],
+    "E": [
+     "6*q/n",
+     0
+    ],
+    "F": [
+     "6 + 1.5 - 6*q/n",
+     2.6
+    ],
+    "G": [
+     "7.5*n/mm",
+     "2.6*n/mm"
+    ],
+    "H": [
+     "7.5*q/mm",
+     "2.6*q/mm"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}\\text{ cm}^2$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}^2$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}^2$",
+    "value": "D3"
+   },
+   {
+    "text": "${{V}}\\text{ cm}^2$",
+    "value": "V"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Let $BC={{n}}k$, so $BE={{p}}k$, $EC={{q}}k$ and $DF=BE={{p}}k$. $\\triangle AGF\\sim\\triangle CGB$ gives $AG:GC=AF:CB={{q}}:{{n}}$; similarly $AH:HC=AD:CE={{n}}:{{q}}$.",
+   "Let the area of $ABCD$ be $S$. Area of $\\triangle ABG=\\dfrac{AG}{AC}\\cdot\\dfrac S2=\\dfrac{ {{q}} }{ {{mm}} }\\cdot\\dfrac S2$. Area of $DFGH=\\triangle ADC-\\triangle AFG-\\triangle CDH=\\dfrac S2\\left(1-\\dfrac{ {{q^2}} }{ {{n*mm}} }-\\dfrac{ {{q}} }{ {{mm}} }\\right)=\\dfrac{ {{p}} }{ {{n}} }\\cdot\\dfrac S2$.",
+   "So area of $DFGH={{KK}}\\times\\dfrac{ {{p}}\\times {{mm}} }{ {{n}}\\times {{q}} }={{V}}\\text{ cm}^2$"
+  ]
+ }
+}

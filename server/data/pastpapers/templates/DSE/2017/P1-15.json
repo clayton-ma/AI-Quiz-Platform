@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "dn": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "n": {
+    "expr": "m + dn"
+   }
+  },
+  "original": {
+   "b": 3,
+   "m": 2,
+   "dn": 3
+  },
+  "constraints": [
+   "b^n <= 20000"
+  ],
+  "stem": "Let $a$ and $b$ be constants. Denote the graph of $y=a+\\log_b x$ by $G$. The $x$-intercept of $G$ is ${{b^m}}$ and $G$ passes through the point $({{b^n|sep}}, {{dn}})$. Express $x$ in terms of $y$.",
+  "answer": "$x={{b}}^{y+{{m}} }$",
+  "steps": [
+   "$0=a+\\log_b {{b^m}}$ and ${{dn}}=a+\\log_b {{b^n}}$",
+   "Subtracting: ${{dn}}=\\log_b\\dfrac{ {{b^n}} }{ {{b^m}} }=\\log_b {{b^dn}}\\Rightarrow b={{b}}$; then $a=-\\log_{ {{b}} } {{b^m}}={{-m}}$.",
+   "$y={{-m}}+\\log_{ {{b}} } x\\Rightarrow \\log_{ {{b}} } x=y+{{m}}\\Rightarrow x={{b}}^{y+{{m}} }$"
+  ]
+ }
+}

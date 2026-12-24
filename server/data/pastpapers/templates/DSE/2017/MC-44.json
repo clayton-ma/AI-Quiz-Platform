@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "int": [
+     40,
+     80
+    ]
+   },
+   "kk": {
+    "choice": [
+     1,
+     1.5,
+     2,
+     2.5,
+     3
+    ]
+   },
+   "sd": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "x": {
+    "expr": "M - kk*sd"
+   },
+   "df": {
+    "expr": "kk*sd"
+   }
+  },
+  "original": {
+   "M": 45,
+   "kk": 2,
+   "sd": 6
+  },
+  "constraints": [
+   "abs(x - round(x)) < 1e-9",
+   "df != sd^2",
+   "df != sd/2",
+   "df != sd",
+   "sd^2 != sd/2"
+  ],
+  "stem": "The standard score of Tom in a Mathematics examination is ${{-kk}}$. If the score of Tom in the Mathematics examination is ${{x}}$ marks and the mean of the scores of the Mathematics examination is ${{M}}$ marks, then the standard deviation of the scores of the Mathematics examination is",
+  "choices": [
+   {
+    "text": "${{sd/2}}\\text{ marks}$",
+    "value": "sd/2"
+   },
+   {
+    "text": "${{sd}}\\text{ marks}$",
+    "value": "sd"
+   },
+   {
+    "text": "${{df}}\\text{ marks}$",
+    "value": "df"
+   },
+   {
+    "text": "${{sd^2}}\\text{ marks}$",
+    "value": "sd^2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac{ {{x}}-{{M}} }{\\sigma}={{-kk}}\\Rightarrow \\sigma=\\dfrac{ {{df}} }{ {{kk}} }={{sd}}$"
+  ]
+ }
+}

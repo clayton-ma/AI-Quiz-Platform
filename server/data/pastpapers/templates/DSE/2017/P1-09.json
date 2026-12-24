@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "choice": [
+     150,
+     200,
+     250,
+     300,
+     500
+    ]
+   },
+   "N": {
+    "int": [
+     40,
+     150
+    ]
+   },
+   "ag": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "lo": {
+    "expr": "C - 5"
+   },
+   "mn": {
+    "expr": "N*lo/1000"
+   },
+   "mx": {
+    "expr": "N*(C + 5)/1000"
+   },
+   "T": {
+    "expr": "ag == 1 ? round(N*C/100)/10 : floor(mn*10 - 0.5)/10"
+   }
+  },
+  "original": {
+   "C": 200,
+   "N": 120,
+   "ag": 0
+  },
+  "constraints": [
+   "ag == 1 or T > 0",
+   "abs(mn*100 - round(mn*100)) < 1e-9"
+  ],
+  "stem": "A bottle is termed standard if its capacity is measured as ${{C}}\\text{ mL}$ correct to the nearest $10\\text{ mL}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the least possible capacity of a standard bottle.",
+    "answer": "${{lo}}\\text{ mL}$",
+    "steps": [
+     "Least possible capacity $={{C}}-\\dfrac{10}{2}={{lo}}\\text{ mL}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Someone claims that the total capacity of ${{N}}$ standard bottles can be measured as ${{T|dp(1)}}\\text{ L}$ correct to the nearest $0.1\\text{ L}$. Do you agree? Explain your answer.",
+    "answer": "{{ag == 1 ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "The total capacity is at least ${{N}}\\times {{lo}}={{N*lo|sep}}\\text{ mL}={{mn}}\\text{ L}$ and less than ${{N}}\\times {{C + 5}}\\text{ mL}={{mx}}\\text{ L}$.",
+     "A total measured as ${{T|dp(1)}}\\text{ L}$ (nearest $0.1\\text{ L}$) lies in ${{T - 0.05|dp(2)}}\\text{ L}\\le V<{{T + 0.05|dp(2)}}\\text{ L}$.",
+     "{{ag == 1 ? \"These ranges overlap, so the claim is possible. I agree.\" : \"This is below the least possible total, so I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

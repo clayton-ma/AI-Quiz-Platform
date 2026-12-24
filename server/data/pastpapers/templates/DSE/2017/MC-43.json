@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.6,
+     0.7,
+     0.8,
+     0.9
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     4
+    ]
+   },
+   "q": {
+    "expr": "1 - p"
+   },
+   "A": {
+    "expr": "q^n"
+   },
+   "B": {
+    "expr": "p^n"
+   },
+   "V": {
+    "expr": "1 - p^n"
+   },
+   "D": {
+    "expr": "1 - q^n"
+   }
+  },
+  "original": {
+   "p": 0.7,
+   "n": 4
+  },
+  "constraints": [
+   "abs(B - V) > 0.001"
+  ],
+  "stem": "When Teresa throws a dart, the probability that she hits the target is ${{p}}$. If Teresa throws the dart ${{n}}$ times, find the probability that she hits the target at most ${{n - 1}}$ times.",
+  "choices": [
+   {
+    "text": "${{A|dp(4)}}$",
+    "value": "A"
+   },
+   {
+    "text": "${{B|dp(4)}}$",
+    "value": "B"
+   },
+   {
+    "text": "${{V|dp(4)}}$",
+    "value": "V"
+   },
+   {
+    "text": "${{D|dp(4)}}$",
+    "value": "D"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "P(hits all ${{n}}$ times) $=({{p}})^{ {{n}} }={{B|dp(4)}}$",
+   "P(at most ${{n - 1}}$ hits) $=1-{{B|dp(4)}}={{V|dp(4)}}$"
+  ]
+ }
+}

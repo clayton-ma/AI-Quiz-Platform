@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "tv": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "V": {
+    "expr": "tv == 1 ? k^2 : k"
+   }
+  },
+  "original": {
+   "k": 8,
+   "tv": 0
+  },
+  "stem": "Let $m_1$, $r_1$ and $v_1$ be the mode, the inter-quartile range and the variance of a group of numbers $\\{x_1, x_2, x_3, x_4, x_5, x_6, x_7\\}$ respectively while $m_2$, $r_2$ and $v_2$ be the mode, the inter-quartile range and the variance of the group of numbers $\\{ {{k}}x_1, {{k}}x_2, {{k}}x_3, {{k}}x_4, {{k}}x_5, {{k}}x_6, {{k}}x_7\\}$ respectively. Which of the following must be true?\nI. $m_2={{k}}m_1$\nII. $r_2={{k}}r_1$\nIII. $v_2={{V}}v_1$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "tv == 1 ? 3 : 0",
+  "order": "fixed",
+  "steps": [
+   "Multiplying every datum by ${{k}}$ multiplies the mode and the inter-quartile range by ${{k}}$, and the variance by ${{k}}^2={{k^2}}$.",
+   "So I and II are true, and III is {{tv == 1 ? \"true\" : \"false\"}}."
+  ]
+ }
+}

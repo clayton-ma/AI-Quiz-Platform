@@ -1,0 +1,138 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     55,
+     80
+    ]
+   },
+   "t": {
+    "int": [
+     15,
+     35
+    ]
+   },
+   "X": {
+    "expr": "90 - d + t"
+   },
+   "D0": {
+    "expr": "d - t"
+   }
+  },
+  "original": {
+   "d": 68,
+   "t": 26
+  },
+  "constraints": [
+   "D0 > 10",
+   "X > 20",
+   "abs(X - D0) > 3",
+   "abs(X + 6 - D0) > 1",
+   "abs(X + 16 - D0) > 1"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $\\angle BAD={{d}}^\\circ$ and $\\angle BCO={{t}}^\\circ$, then $\\angle ABC=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     -1
+    ],
+    "B": [
+     "cosd(270 - 2*d)",
+     "sind(270 - 2*d)"
+    ],
+    "C": [
+     "cosd(270 + 2*X)",
+     "sind(270 + 2*X)"
+    ],
+    "D": [
+     -1.2,
+     -1
+    ],
+    "E": [
+     1.2,
+     -1
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D0}}^\\circ$",
+    "value": "D0"
+   },
+   {
+    "text": "${{X}}^\\circ$",
+    "value": "X"
+   },
+   {
+    "text": "${{X + 6}}^\\circ$",
+    "value": "X + 6"
+   },
+   {
+    "text": "${{X + 16}}^\\circ$",
+    "value": "X + 16"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\angle BCA=\\angle BAD={{d}}^\\circ$ ($\\angle$ in alt. segment), so $\\angle OCA={{d}}^\\circ-{{t}}^\\circ={{D0}}^\\circ$.",
+   "$OA=OC\\Rightarrow \\angle OAC={{D0}}^\\circ$, so $\\angle AOC=180^\\circ-2({{D0}}^\\circ)={{180 - 2*D0}}^\\circ$.",
+   "$\\angle ABC=\\dfrac12\\angle AOC={{X}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference)"
+  ]
+ }
+}

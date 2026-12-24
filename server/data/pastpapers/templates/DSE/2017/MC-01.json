@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "c": 1
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "${{p}}m^2-{{p + q}}mn+{{q|coef}}n^2+{{c|coef}}m-{{c|coef}}n=$",
+  "choices": [
+   "$(m-n)({{p}}m-{{q|coef}}n+{{c}})$",
+   "$(m-n)({{p}}m+{{q|coef}}n+{{c}})$",
+   "$(m+n)({{p}}m-{{q|coef}}n-{{c}})$",
+   "$(m+n)({{p}}m+{{q|coef}}n-{{c}})$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "$=(m-n)({{p}}m-{{q|coef}}n)+{{c|coef}}(m-n)$",
+   "$=(m-n)({{p}}m-{{q|coef}}n+{{c}})$"
+  ]
+ }
+}

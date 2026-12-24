@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $x+my=n$ and $x+py=q$ respectively. Which of the following are true?\nI. $m<p$\nII. $n>q$\nIII. $n+m<p+q$",
+  "figure": {
+   "width": 260,
+   "view": [
+    -3.4,
+    2.6,
+    -5.2,
+    0.9
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "P": [
+     0,
+     -1
+    ],
+    "Q": [
+     1.6,
+     0
+    ],
+    "R": [
+     -0.9,
+     0
+    ],
+    "S": [
+     -1.25,
+     -1.5
+    ]
+   },
+   "items": [
+    {
+     "type": "line",
+     "through": [
+      "P",
+      "Q"
+     ]
+    },
+    {
+     "type": "line",
+     "through": [
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1
+     ],
+     "text": "−1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.1,
+      -4.4
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.75,
+      -4.9
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$L_1$: $y=-\\dfrac1m x+\\dfrac nm$. Its slope is positive and its $y$-intercept is $-1$, so $m<0$ and $n=-m>0$.",
+   "$L_2$ is steeper with positive slope: $-\\dfrac1p>-\\dfrac1m>0$, so $m<p<0$. I is true.",
+   "The $x$-intercept of $L_2$ is $q<0<n$. II is true.",
+   "$n+m=0$ while $p+q<0$, so III is false."
+  ]
+ }
+}

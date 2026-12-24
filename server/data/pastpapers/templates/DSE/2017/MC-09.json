@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "ps": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "qs": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "pm": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "qm": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "P": {
+    "expr": "ps == 1 ? pm : -pm"
+   },
+   "Q": {
+    "expr": "qs == 1 ? qm : -qm"
+   },
+   "xv": {
+    "expr": "-c/P"
+   },
+   "wd": {
+    "expr": "abs(xv) + 1.5"
+   },
+   "ytop": {
+    "expr": "(P*wd)^2 + Q"
+   }
+  },
+  "original": {
+   "c": 5,
+   "ps": 1,
+   "qs": 0,
+   "pm": 1,
+   "qm": 4
+  },
+  "stem": "The figure shows the graph of $y=(px+{{c}})^2+q$, where $p$ and $q$ are constants. Which of the following is true?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    "xv - wd - 0.5",
+    "xv + wd + 0.5",
+    "min(Q, 0) - 0.15*ytop",
+    "ytop*1.05"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "(P*x + c)^2 + Q",
+     "domain": [
+      "xv - wd",
+      "xv + wd"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$p<0$ and $q<0$",
+   "$p<0$ and $q>0$",
+   "$p>0$ and $q<0$",
+   "$p>0$ and $q>0$"
+  ],
+  "correct": "(ps == 1 ? 2 : 0) + (qs == 1 ? 1 : 0)",
+  "order": "fixed",
+  "steps": [
+   "The vertex is $\\left(-\\dfrac{ {{c}} }{p}, q\\right)$.",
+   "The vertex lies on the {{ps == 1 ? \"left\" : \"right\"}} of the $y$-axis, so $-\\dfrac{ {{c}} }{p}{{ps == 1 ? \"<\" : \">\"}}0\\Rightarrow p{{ps == 1 ? \">\" : \"<\"}}0$.",
+   "The vertex lies {{qs == 1 ? \"above\" : \"below\"}} the $x$-axis, so $q{{qs == 1 ? \">\" : \"<\"}}0$."
+  ]
+ }
+}

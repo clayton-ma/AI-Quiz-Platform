@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "t": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "Vc": {
+    "expr": "k^2*t"
+   },
+   "D1": {
+    "expr": "3*t"
+   },
+   "V": {
+    "expr": "3*m*t"
+   },
+   "D2": {
+    "expr": "k^4*t/m"
+   },
+   "D3": {
+    "expr": "k^4*t"
+   }
+  },
+  "original": {
+   "k": 2,
+   "m": 3,
+   "t": 9
+  },
+  "constraints": [
+   "abs(D2 - round(D2)) < 1e-9",
+   "D2 != V",
+   "D2 != D1",
+   "D3 != V"
+  ],
+  "stem": "The base radius of a right circular cone is ${{k}}$ times the base radius of a right circular cylinder while the height of the circular cylinder is ${{m}}$ times the height of the circular cone. If the volume of the circular cone is ${{Vc}}\\pi\\text{ cm}^3$, then the volume of the circular cylinder is",
+  "choices": [
+   {
+    "text": "${{D1}}\\pi\\text{ cm}^3$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\pi\\text{ cm}^3$",
+    "value": "D2"
+   },
+   {
+    "text": "${{V}}\\pi\\text{ cm}^3$",
+    "value": "V"
+   },
+   {
+    "text": "${{D3}}\\pi\\text{ cm}^3$",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let the cylinder have radius $r$ and the cone have height $h$. Cone: $\\dfrac13\\pi({{k}}r)^2h={{Vc}}\\pi\\Rightarrow r^2h={{3*t}}$",
+   "Cylinder: $\\pi r^2({{m}}h)={{m}}\\pi r^2h={{V}}\\pi\\text{ cm}^3$"
+  ]
+ }
+}

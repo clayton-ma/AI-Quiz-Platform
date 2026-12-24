@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "sh": {
+    "int": [
+     -1,
+     1
+    ]
+   },
+   "b": {
+    "expr": "5 - a"
+   },
+   "L": {
+    "expr": "[61, 61, 61, 63, 64, 66, 68, 69, 69, 70 + a, 77, 77, 78, 81, 80 + b] + 10*sh"
+   },
+   "M": {
+    "expr": "70 + 10*sh"
+   },
+   "Rg": {
+    "expr": "19 + b"
+   },
+   "Md": {
+    "expr": "69 + 10*sh"
+   },
+   "SD": {
+    "expr": "std(L, \"uncorrected\")"
+   },
+   "cnt": {
+    "expr": "a > 0 ? 6 : 5"
+   }
+  },
+  "original": {
+   "a": 2,
+   "sh": 0
+  },
+  "stem": "The stem-and-leaf diagram below shows the distribution of the hourly wages (in dollars) of the workers in a group.\n\nIt is given that the mean and the range of the above distribution are $\\${{M}}$ and $\\${{Rg}}$ respectively.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "{{6 + sh}}",
+     "$1\\quad 1\\quad 1\\quad 3\\quad 4\\quad 6\\quad 8\\quad 9\\quad 9$"
+    ],
+    [
+     "{{7 + sh}}",
+     "$a\\quad 7\\quad 7\\quad 8$"
+    ],
+    [
+     "{{8 + sh}}",
+     "$1\\quad b$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Find the median and the standard deviation of the above distribution.",
+    "answer": "Median $=\\${{Md}}$; standard deviation $\\approx \\${{SD|sf(3)}}$",
+    "steps": [
+     "Range: $({{80 + 10*sh}}+b)-{{61 + 10*sh}}={{Rg}}\\Rightarrow b={{b}}$",
+     "Mean: $\\dfrac{ {{15*M - a}}+a}{15}={{M}}$ gives $a={{a}}$ (sum of the data $={{15*M}}$).",
+     "There are $15$ data, so the median is the 8th datum $=\\${{Md}}$.",
+     "Standard deviation $\\approx \\${{SD|sf(3)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If a worker is randomly selected from the group, find the probability that the hourly wage of the selected worker exceeds $\\${{M}}$.",
+    "answer": "${{cnt/15|frac}}$",
+    "steps": [
+     "${{cnt}}$ workers earn more than $\\${{M}}$.",
+     "Probability $=\\dfrac{ {{cnt}} }{15}={{cnt/15|frac}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "int": [
+     100,
+     130
+    ]
+   },
+   "X": {
+    "expr": "540 - 4*e"
+   },
+   "D1": {
+    "expr": "180 - e"
+   },
+   "D2": {
+    "expr": "e/2"
+   },
+   "D3": {
+    "expr": "2*e - 180"
+   },
+   "th": {
+    "expr": "2*e - 180"
+   },
+   "w": {
+    "expr": "1/(2*cosd(th))"
+   }
+  },
+  "original": {
+   "e": 124
+  },
+  "constraints": [
+   "mod(e, 2) == 0",
+   "X != D1",
+   "X != D2",
+   "X != D3",
+   "D1 != D2",
+   "D2 != D3",
+   "D1 != D3"
+  ],
+  "stem": "In the figure, $AB=BC$ and $D$ is a point lying on $AE$ such that $AC=AD$. If $AE\\parallel BC$, then $\\angle ABC=$",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     1.35,
+     0
+    ],
+    "C": [
+     "cosd(th)",
+     "sind(th)"
+    ],
+    "B": [
+     "cosd(th) - w",
+     "sind(th)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C",
+     "label": "{{e}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{X}}^\\circ$",
+    "value": "X"
+   },
+   {
+    "text": "${{D1}}^\\circ$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}^\\circ$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}^\\circ$",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle ADC=180^\\circ-{{e}}^\\circ={{D1}}^\\circ$. Since $AC=AD$, $\\angle ACD={{D1}}^\\circ$ and $\\angle CAD=180^\\circ-2({{D1}}^\\circ)={{D3}}^\\circ$.",
+   "$AE\\parallel BC$, so $\\angle BCA=\\angle CAD={{D3}}^\\circ$ (alt. $\\angle$s). Since $AB=BC$, $\\angle BAC={{D3}}^\\circ$.",
+   "$\\angle ABC=180^\\circ-2({{D3}}^\\circ)={{X}}^\\circ$"
+  ]
+ }
+}

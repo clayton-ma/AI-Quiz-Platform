@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "j": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "F": {
+    "int": [
+     -99,
+     -20
+    ]
+   },
+   "k": {
+    "expr": "-(h + c*j)"
+   }
+  },
+  "original": {
+   "h": 3,
+   "j": 2,
+   "c": 2,
+   "F": -87
+  },
+  "constraints": [
+   "k != 0",
+   "k != 1",
+   "k != -1",
+   "abs(2*k - 1) != 1"
+  ],
+  "stem": "It is given that $A$ and $B$ are two distinct points lying on the circle $x^2+y^2{{-2*h|sc}}x{{-2*j|sc}}y{{F|signed}}=0$. Let $P$ be a moving point in the rectangular coordinate plane such that $AP=BP$. The equation of the locus of $P$ is $x+{{c}}y+k=0$, where $k$ is a constant. Find $k$.",
+  "choices": [
+   {
+    "text": "${{k - 1}}$",
+    "value": "k - 1"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{-k}}$",
+    "value": "-k"
+   },
+   {
+    "text": "${{1 - k}}$",
+    "value": "1 - k"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The locus is the perpendicular bisector of the chord $AB$, which passes through the centre $({{h}}, {{j}})$.",
+   "${{h}}+{{c}}({{j}})+k=0\\Rightarrow k={{k}}$"
+  ]
+ }
+}

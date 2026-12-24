@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "s": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "D": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "Y": {
+    "expr": "q + s"
+   },
+   "m0": {
+    "expr": "1 + 2*s - (p - 1)^2"
+   },
+   "ok": {
+    "expr": "D^2 > m0 ? 1 : 0"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 8,
+   "s": 11,
+   "D": 4
+  },
+  "constraints": [
+   "m0 > 0",
+   "abs(D^2 - m0) >= 2"
+  ],
+  "stem": "The equation of the parabola $\\Gamma$ is $y=2x^2-2kx+2x-{{p}}k+{{q}}$, where $k$ is a real constant. Denote the straight line $y={{Y}}$ by $L$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Prove that $L$ and $\\Gamma$ intersect at two distinct points.",
+    "answer": "",
+    "steps": [
+     "$2x^2+(2-2k)x-{{p}}k-{{s}}=0$",
+     "$\\Delta=(2-2k)^2+8({{p}}k+{{s}})=4(k^2+{{2*p - 2}}k+{{1 + 2*s}})=4[(k+{{p - 1}})^2+{{m0}}]>0$",
+     "So $L$ and $\\Gamma$ intersect at two distinct points."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "The points of intersection of $L$ and $\\Gamma$ are $A$ and $B$.\n(i) Let $a$ and $b$ be the $x$-coordinates of $A$ and $B$ respectively. Prove that $(a-b)^2=k^2+{{2*p - 2}}k+{{1 + 2*s}}$.\n(ii) Is it possible that the distance between $A$ and $B$ is less than ${{D}}$? Explain your answer.",
+    "answer": "(ii) {{ok == 1 ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "(i) $a+b=k-1$ and $ab=\\dfrac{-{{p}}k-{{s}} }{2}$, so $(a-b)^2=(a+b)^2-4ab=(k-1)^2+2({{p}}k+{{s}})=k^2+{{2*p - 2}}k+{{1 + 2*s}}$.",
+     "(ii) $AB^2=(a-b)^2=(k+{{p - 1}})^2+{{m0}}\\ge {{m0}}$, and the least value ${{m0}}$ occurs when $k={{1 - p}}$.",
+     "Since ${{D}}^2={{D^2}}{{ok == 1 ? \">\" : \"<\"}}{{m0}}$, it is {{ok == 1 ? \"possible\" : \"impossible\"}} that $AB<{{D}}$."
+    ]
+   }
+  ]
+ }
+}
