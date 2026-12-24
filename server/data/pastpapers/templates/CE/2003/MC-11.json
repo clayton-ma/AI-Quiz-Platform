@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "John's daily working hours have increased from $8$ hours to $10$ hours but his hourly pay has decreased by $25\\%$. Find the percentage change in John's daily income.",
+  "choices": [
+   "A decrease of $6.67\\%$",
+   "A decrease of $6.25\\%$",
+   "$0\\%$",
+   "An increase of $6.67\\%$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "New income : old income $=\\dfrac{10\\times0.75}{8}=0.9375$",
+   "Percentage change $=0.9375-1=-6.25\\%$, a decrease of $6.25\\%$."
+  ]
+ }
+}

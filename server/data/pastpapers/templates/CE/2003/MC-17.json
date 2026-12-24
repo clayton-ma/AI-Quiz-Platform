@@ -1,0 +1,183 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABDF$ and $ACEG$ are straight lines. If the area of $\\triangle ABC$ is $16\\text{ cm}^2$ and the area of quadrilateral $BDEC$ is $20\\text{ cm}^2$, then the area of quadrilateral $DFGE$ is",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     4,
+     8
+    ],
+    "B": [
+     2,
+     4
+    ],
+    "C": [
+     5,
+     4
+    ],
+    "D": [
+     1,
+     2
+    ],
+    "E": [
+     5.5,
+     2
+    ],
+    "F": [
+     0,
+     0
+    ],
+    "G": [
+     6,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      4
+     ],
+     "to": [
+      3.65,
+      4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      4
+     ],
+     "to": [
+      5,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      2
+     ],
+     "to": [
+      3.475,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.25,
+      2
+     ],
+     "to": [
+      5.5,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4246,
+      3.0437
+     ],
+     "to": [
+      5.0754,
+      2.9563
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.9246,
+      1.0437
+     ],
+     "to": [
+      5.5754,
+      0.9563
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      5.2
+     ],
+     "text": "16 cm²"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      2.75
+     ],
+     "text": "20 cm²"
+    }
+   ]
+  },
+  "choices": [
+   "$24\\text{ cm}^2$.",
+   "$28\\text{ cm}^2$.",
+   "$36\\text{ cm}^2$.",
+   "$44\\text{ cm}^2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle ABC\\sim\\triangle ADE$ with area ratio $16:36$, so $AC:AE=4:6=2:3$. Hence $AC:CE=2:1$.",
+   "$CE=EG$, so $AC:AG=2:4=1:2$ and area of $\\triangle AFG=16\\times2^2=64$.",
+   "Area of $DFGE=64-36=28\\text{ cm}^2$"
+  ]
+ }
+}

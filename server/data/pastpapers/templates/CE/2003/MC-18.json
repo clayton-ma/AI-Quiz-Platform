@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AEDC$ is a parallelogram. If $AB:BC=1:2$ and $AF:FE=2:1$, then area of $\\triangle ABF$ : area of $\\triangle BCD=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     1.5,
+     3
+    ],
+    "B": [
+     3.3333,
+     3
+    ],
+    "C": [
+     7,
+     3
+    ],
+    "D": [
+     5.5,
+     0
+    ],
+    "E": [
+     0,
+     0
+    ],
+    "F": [
+     0.5,
+     1
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$1:2$.",
+   "$1:3$.",
+   "$1:4$.",
+   "$2:9$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the area of the parallelogram be $S$. Then area of $\\triangle ACE=\\triangle ACD=\\dfrac S2$.",
+   "$\\triangle ABF$: $AB=\\dfrac13AC$, $AF=\\dfrac23AE$, so its area $=\\dfrac13\\times\\dfrac23\\times\\dfrac S2=\\dfrac S9$.",
+   "$\\triangle BCD$: base $BC=\\dfrac23AC$, same height as $\\triangle ACD$, so its area $=\\dfrac23\\times\\dfrac S2=\\dfrac S3$.",
+   "Ratio $=\\dfrac S9:\\dfrac S3=1:3$"
+  ]
+ }
+}

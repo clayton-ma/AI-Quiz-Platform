@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The scale of a map is $1:4\\,000$. If the actual area of a sports field is $8\\,000\\text{ m}^2$, find its area on the map.",
+  "choices": [
+   "$0.02\\text{ cm}^2$",
+   "$0.05\\text{ cm}^2$",
+   "$2\\text{ cm}^2$",
+   "$5\\text{ cm}^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Areas are in the ratio $1:4\\,000^2=1:16\\,000\\,000$.",
+   "$8\\,000\\text{ m}^2=80\\,000\\,000\\text{ cm}^2$",
+   "Map area $=\\dfrac{80\\,000\\,000}{16\\,000\\,000}=5\\text{ cm}^2$"
+  ]
+ }
+}

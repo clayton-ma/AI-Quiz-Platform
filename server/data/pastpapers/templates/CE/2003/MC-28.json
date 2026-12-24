@@ -1,0 +1,112 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABD$ and $ACE$ are straight lines. If $AC:CE=3:4$, then $BC:DE=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     4,
+     5
+    ],
+    "B": [
+     2.2857,
+     2.8571
+    ],
+    "C": [
+     5.2857,
+     2.8571
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     7,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2857,
+      2.8571
+     ],
+     "to": [
+      3.9357,
+      2.8571
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.7857,
+      2.8571
+     ],
+     "to": [
+      5.2857,
+      2.8571
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.85,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      0
+     ],
+     "to": [
+      7,
+      0
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$1:2$.",
+   "$3:4$.",
+   "$3:7$.",
+   "$4:7$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$BC\\parallel DE$, so $\\triangle ABC\\sim\\triangle ADE$.",
+   "$AC:AE=3:(3+4)=3:7$",
+   "$BC:DE=AC:AE=3:7$"
+  ]
+ }
+}

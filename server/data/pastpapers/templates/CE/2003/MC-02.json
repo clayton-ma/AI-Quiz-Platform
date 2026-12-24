@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)=x^3+2x^2+k$, where $k$ is a constant. If $f(-1)=0$, find the remainder when $f(x)$ is divided by $x-1$.",
+  "choices": [
+   "$-1$",
+   "$0$",
+   "$2$",
+   "$6$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$f(-1)=-1+2+k=0\\Rightarrow k=-1$",
+   "Remainder $=f(1)=1+2-1=2$"
+  ]
+ }
+}

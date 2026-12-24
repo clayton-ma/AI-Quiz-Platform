@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$x^3-\\dfrac{27}{x^3}=$",
+  "choices": [
+   "$\\left(x+\\dfrac3x\\right)\\left(x^2-6+\\dfrac9{x^2}\\right)$.",
+   "$\\left(x+\\dfrac3x\\right)\\left(x^2-3+\\dfrac9{x^2}\\right)$.",
+   "$\\left(x-\\dfrac3x\\right)\\left(x^2+6+\\dfrac9{x^2}\\right)$.",
+   "$\\left(x-\\dfrac3x\\right)\\left(x^2+3+\\dfrac9{x^2}\\right)$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$a^3-b^3=(a-b)(a^2+ab+b^2)$ with $a=x$, $b=\\dfrac3x$.",
+   "$ab=3$, so $x^3-\\dfrac{27}{x^3}=\\left(x-\\dfrac3x\\right)\\left(x^2+3+\\dfrac9{x^2}\\right)$"
+  ]
+ }
+}

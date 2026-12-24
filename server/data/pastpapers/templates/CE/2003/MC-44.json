@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ and $PQRS$ are two rectangles of equal perimeter. If $AB:BC=3:2$ and $PQ:QR=4:3$, then area of $ABCD$ : area of $PQRS=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     4.2,
+     3
+    ],
+    "C": [
+     4.2,
+     0.2
+    ],
+    "D": [
+     0,
+     0.2
+    ],
+    "P": [
+     6,
+     3
+    ],
+    "Q": [
+     10,
+     3
+    ],
+    "R": [
+     10,
+     0
+    ],
+    "S": [
+     6,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$1:1$.",
+   "$1:2$.",
+   "$25:49$.",
+   "$49:50$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $AB=3a$, $BC=2a$, $PQ=4b$, $QR=3b$. Equal perimeters: $10a=14b\\Rightarrow a=\\dfrac75b$.",
+   "Area of $ABCD=6a^2=6\\times\\dfrac{49}{25}b^2=\\dfrac{294}{25}b^2$; area of $PQRS=12b^2=\\dfrac{300}{25}b^2$.",
+   "Ratio $=294:300=49:50$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{10}{x^2+x-6}-\\dfrac{2}{x-2}=$",
+  "choices": [
+   "$\\dfrac{2}{x+3}$.",
+   "$\\dfrac{-2}{x+3}$.",
+   "$\\dfrac{13-2x}{(x+3)(x-2)}$.",
+   "$\\dfrac{16-2x}{(x+3)(x-2)}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x^2+x-6=(x+3)(x-2)$",
+   "$\\dfrac{10-2(x+3)}{(x+3)(x-2)}=\\dfrac{4-2x}{(x+3)(x-2)}=\\dfrac{-2(x-2)}{(x+3)(x-2)}=\\dfrac{-2}{x+3}$"
+  ]
+ }
+}

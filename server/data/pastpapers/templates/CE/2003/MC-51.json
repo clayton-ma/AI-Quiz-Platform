@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $XAB$ and $XDC$ are straight lines. If $DX=5$, $AX=6$ and $AB=4$, find $CD$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "X": [
+     0,
+     0
+    ],
+    "A": [
+     2.3187,
+     -5.5339
+    ],
+    "B": [
+     3.8645,
+     -9.2231
+    ],
+    "C": [
+     11.217,
+     -4.2636
+    ],
+    "D": [
+     4.6738,
+     -1.7765
+    ]
+   },
+   "labels": [
+    "X",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      6.8944,
+      -5.7851
+     ],
+     "r": 4.5826
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.606,
+      -2.9988
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5382,
+      -7.6104
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5501,
+      -0.3274
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$5$",
+   "$7$",
+   "$\\dfrac{10}{3}$",
+   "$\\dfrac{24}{5}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Intersecting secants: $XA\\cdot XB=XD\\cdot XC$",
+   "$6\\times10=5\\times XC\\Rightarrow XC=12$",
+   "$CD=12-5=7$"
+  ]
+ }
+}

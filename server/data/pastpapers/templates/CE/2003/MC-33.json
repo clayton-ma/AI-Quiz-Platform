@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The median of the five numbers $15$, $x-1$, $x-3$, $x-4$ and $x+17$ is $8$. Find the mean of the five numbers.",
+  "choices": [
+   "$8$",
+   "$12$",
+   "$13.6$",
+   "$14.4$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x-4<x-3<x-1<x+17$. If $x-1=8$, i.e. $x=9$, the numbers are $5,6,8,15,26$ with median $8$ ✓.",
+   "(If $x-3=8$, the numbers are $7,8,10,15,28$ with median $10$, which is not $8$.)",
+   "Mean $=\\dfrac{5+6+8+15+26}{5}=12$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$1$ degree $=$",
+  "choices": [
+   "$\\dfrac{\\pi}{180}$ radian.",
+   "$\\dfrac{180}{\\pi}$ radians.",
+   "$\\dfrac{1}{180\\pi}$ radian.",
+   "$180\\pi$ radians."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$180^\\circ=\\pi$ radians",
+   "$1^\\circ=\\dfrac{\\pi}{180}$ radian"
+  ]
+ }
+}

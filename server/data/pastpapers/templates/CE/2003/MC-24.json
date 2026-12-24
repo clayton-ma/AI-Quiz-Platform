@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\cos\\theta=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     16,
+     0
+    ],
+    "T": [
+     9.75,
+     11.399
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      6.8
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      6.4
+     ],
+     "text": "13"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -1.3
+     ],
+     "text": "16"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{15}{16}$.",
+   "$\\dfrac{13}{20}$.",
+   "$\\dfrac{25}{52}$.",
+   "$\\dfrac{23}{65}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "By the cosine formula, $\\cos\\theta=\\dfrac{15^2+16^2-13^2}{2(15)(16)}$",
+   "$=\\dfrac{312}{480}=\\dfrac{13}{20}$"
+  ]
+ }
+}

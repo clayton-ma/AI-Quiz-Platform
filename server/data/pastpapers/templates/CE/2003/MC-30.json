@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the straight line $2x+y+k=0$ passes through the point of intersection of the two straight lines $x+y-3=0$ and $x-y+1=0$, find $k$.",
+  "choices": [
+   "$-4$",
+   "$-2$",
+   "$2$",
+   "$4$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Adding the two equations: $2x-2=0\\Rightarrow x=1$, then $y=2$.",
+   "$2(1)+2+k=0\\Rightarrow k=-4$"
+  ]
+ }
+}

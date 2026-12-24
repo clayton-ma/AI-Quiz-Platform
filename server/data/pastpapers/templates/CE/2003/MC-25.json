@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is a semicircle with $\\overset{\\frown}{BC}=7$ and $\\angle ACB=55^\\circ$. Find $\\overset{\\frown}{AB}$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     -0.684,
+     1.8794
+    ],
+    "C": [
+     -2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "label": "55°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.925,
+      1.3479
+     ],
+     "text": "7"
+    }
+   ]
+  },
+  "choices": [
+   "$9$",
+   "$10$",
+   "$11$",
+   "$14$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$CA$ is a diameter, so $\\angle CBA=90^\\circ$ and $\\angle BAC=35^\\circ$.",
+   "Arcs are proportional to the angles they subtend at the circumference: $\\dfrac{\\overset{\\frown}{AB}}{\\overset{\\frown}{BC}}=\\dfrac{\\angle ACB}{\\angle BAC}=\\dfrac{55}{35}$.",
+   "$\\overset{\\frown}{AB}=7\\times\\dfrac{55}{35}=11$"
+  ]
+ }
+}

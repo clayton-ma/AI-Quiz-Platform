@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a cuboid. Which of the following are right angles?\nI. $\\angle CAF$\nII. $\\angle DHG$\nIII. $\\angle AGC$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     2.5
+    ],
+    "B": [
+     4,
+     0,
+     2.5
+    ],
+    "C": [
+     4,
+     3,
+     2.5
+    ],
+    "D": [
+     0,
+     3,
+     2.5
+    ],
+    "F": [
+     0,
+     0,
+     0
+    ],
+    "G": [
+     4,
+     0,
+     0
+    ],
+    "H": [
+     4,
+     3,
+     0
+    ],
+    "E": [
+     0,
+     3,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $AF$ is vertical and $AC$ lies in the horizontal top face, so $\\angle CAF=90^\\circ$.",
+   "II: $HG$ is perpendicular to the face $CDEH$, which contains $DH$, so $\\angle DHG=90^\\circ$.",
+   "III: $AG$ and $GC$ are diagonals of two adjacent faces; $\\triangle AGC$ has $AC^2=AB^2+BC^2<AG^2+GC^2$, so $\\angle AGC\\ne90^\\circ$. Answer: I and II only."
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a circle with diameter $AD$. If $AB=BC=CD$, find $x+y+z$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.8794,
+     -0.684
+    ],
+    "B": [
+     -1.5321,
+     1.2856
+    ],
+    "C": [
+     0.3473,
+     1.9696
+    ],
+    "D": [
+     1.8794,
+     0.684
+    ],
+    "E": [
+     0.5176,
+     -1.9319
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8535,
+      0.3268
+     ],
+     "to": [
+      -1.5581,
+      0.2748
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6437,
+      1.7686
+     ],
+     "to": [
+      -0.5411,
+      1.4866
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2098,
+      1.4417
+     ],
+     "to": [
+      1.017,
+      1.2119
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "E",
+     "to": "B",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "label": "y"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "E",
+     "label": "z"
+    }
+   ]
+  },
+  "choices": [
+   "$315^\\circ$",
+   "$324^\\circ$",
+   "$330^\\circ$",
+   "$360^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Equal chords cut equal arcs, and $AD$ is a diameter, so arcs $AB$, $BC$, $CD$ are each $60^\\circ$ (at the centre).",
+   "$y=\\angle ABC=\\dfrac12(360^\\circ-120^\\circ)=120^\\circ$.",
+   "$x=\\angle EAB$ stands on arc $BCDE$: $x=\\dfrac12(60^\\circ+60^\\circ+\\text{arc }DE)$. $z=\\angle CDE$ stands on arc $CBAE$: $z=\\dfrac12(60^\\circ+60^\\circ+\\text{arc }AE)$.",
+   "Arc $DE$ + arc $AE=180^\\circ$ (the other semicircle), so $x+z=\\dfrac12(240^\\circ+180^\\circ)=210^\\circ$.",
+   "$x+y+z=210^\\circ+120^\\circ=330^\\circ$"
+  ]
+ }
+}

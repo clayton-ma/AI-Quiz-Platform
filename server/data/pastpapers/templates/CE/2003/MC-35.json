@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$1232\\bigstar$ is a 5-digit number, where $\\bigstar$ is an integer from $0$ to $9$ inclusive. The probability that the 5-digit number is divisible by $4$ is",
+  "choices": [
+   "$\\dfrac13$.",
+   "$\\dfrac14$.",
+   "$\\dfrac15$.",
+   "$\\dfrac3{10}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A number is divisible by $4$ when its last two digits form a multiple of $4$.",
+   "$2\\bigstar$ is a multiple of $4$ for $20,24,28$: $3$ of the $10$ choices.",
+   "Probability $=\\dfrac3{10}$"
+  ]
+ }
+}

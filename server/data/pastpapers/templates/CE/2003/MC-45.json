@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le\\theta<360^\\circ$, how many roots does the equation $2\\cos^2\\theta-5\\sin\\theta-4=0$ have?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$2(1-\\sin^2\\theta)-5\\sin\\theta-4=0\\Rightarrow2\\sin^2\\theta+5\\sin\\theta+2=0$",
+   "$(2\\sin\\theta+1)(\\sin\\theta+2)=0\\Rightarrow\\sin\\theta=-\\dfrac12$ ($\\sin\\theta=-2$ is impossible).",
+   "$\\theta=210^\\circ$ or $330^\\circ$: $2$ roots."
+  ]
+ }
+}

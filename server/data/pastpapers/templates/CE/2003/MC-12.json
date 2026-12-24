@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A sum of $\\$8\\,000$ is deposited at $1\\%$ p.a., compounded yearly. Find the interest earned after $4$ years. Give the answer correct to the nearest dollar.",
+  "choices": [
+   "$\\$303$",
+   "$\\$320$",
+   "$\\$324$",
+   "$\\$325$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Amount $=8000(1.01)^4\\approx\\$8\\,324.83$",
+   "Interest $\\approx\\$324.83\\approx\\$325$"
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following systems of inequalities has its solution represented by the shaded region in the figure?",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "view": [
+    -1,
+    12,
+    -1.2,
+    11
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       10,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.5*x",
+     "domain": [
+      0,
+      6.8
+     ]
+    },
+    {
+     "type": "function",
+     "y": "10 - x",
+     "domain": [
+      -0.3,
+      11
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.8,
+      9.8
+     ],
+     "text": "3x - 2y = 0"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.2,
+      2
+     ],
+     "text": "x + y = 10"
+    }
+   ]
+  },
+  "choices": [
+   "$\\begin{cases}3x-2y\\le0\\\\x+y\\ge10\\\\x\\ge0\\end{cases}$",
+   "$\\begin{cases}3x-2y\\ge0\\\\x+y\\le10\\\\x\\ge0\\end{cases}$",
+   "$\\begin{cases}3x-2y\\le0\\\\x+y\\ge10\\\\y\\ge0\\end{cases}$",
+   "$\\begin{cases}3x-2y\\ge0\\\\x+y\\le10\\\\y\\ge0\\end{cases}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The region lies below $y=\\dfrac32x$: e.g. $(5,1)$ gives $3(5)-2(1)>0$, so $3x-2y\\ge0$.",
+   "It lies on the origin's side of $x+y=10$: $x+y\\le10$.",
+   "It lies above the $x$-axis: $y\\ge0$. That is D."
+  ]
+ }
+}

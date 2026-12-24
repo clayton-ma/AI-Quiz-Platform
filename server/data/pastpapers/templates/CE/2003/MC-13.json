@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $81^x=27^{2y}$ and $x$, $y$ are non-zero integers, then $x:y=$",
+  "choices": [
+   "$2:3$.",
+   "$3:4$.",
+   "$4:3$.",
+   "$3:2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$3^{4x}=3^{6y}\\Rightarrow4x=6y$",
+   "$x:y=6:4=3:2$"
+  ]
+ }
+}

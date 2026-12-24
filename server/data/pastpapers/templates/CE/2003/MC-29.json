@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the straight lines $L_1$ and $L_2$ intersect at $(2,4)$. Find the equation of $L_1$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "view": [
+    -1,
+    8.5,
+    -1.2,
+    6.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "K": [
+     2,
+     4
+    ]
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "2*x",
+     "domain": [
+      -0.4,
+      3.1
+     ]
+    },
+    {
+     "type": "function",
+     "y": "5 - x/2",
+     "domain": [
+      -0.9,
+      8.2
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "K",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      6.1
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      6.4
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      4.6
+     ],
+     "text": "(2, 4)"
+    }
+   ]
+  },
+  "choices": [
+   "$x+2y=10$",
+   "$x-2y=-6$",
+   "$2x+y=8$",
+   "$2x-y=0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$L_2$ passes through $O$ and $(2,4)$, so its slope is $2$.",
+   "$L_1\\perp L_2$, so the slope of $L_1$ is $-\\dfrac12$.",
+   "$L_1$: $y-4=-\\dfrac12(x-2)\\Rightarrow x+2y=10$"
+  ]
+ }
+}

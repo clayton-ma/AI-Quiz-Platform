@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$x$ is the mean of the group of numbers $\\{a,b,c,d,e\\}$. Which of the following statements about the two groups of numbers $\\{a,b,c,d,e\\}$ and $\\{a,b,c,d,e,x\\}$ must be true?\nI. The two groups of numbers have the same mean.\nII. The two groups of numbers have the same range.\nIII. The two groups of numbers have the same standard deviation.",
+  "choices": [
+   "I only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "New mean $=\\dfrac{5x+x}{6}=x$: I is true.",
+   "The mean lies between the least and greatest numbers, so the range is unchanged: II is true.",
+   "The new number has zero deviation, so the sum of squared deviations is unchanged but is divided by $6$ instead of $5$: the standard deviation decreases (unless all numbers are equal). III need not be true."
+  ]
+ }
+}

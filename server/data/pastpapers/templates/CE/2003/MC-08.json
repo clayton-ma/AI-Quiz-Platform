@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The solution of $x>1$ and $13<3x-2<25$ is",
+  "choices": [
+   "$x>1$.",
+   "$1<x<5$.",
+   "$1<x<9$.",
+   "$5<x<9$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$13<3x-2<25\\Rightarrow15<3x<27\\Rightarrow5<x<9$",
+   "Together with $x>1$ (\"and\"): $5<x<9$."
+  ]
+ }
+}

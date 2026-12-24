@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the bearing of $A$ from $B$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.5216,
+     -1.9701
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": [
+      1.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.6
+     ],
+     "to": [
+      0,
+      1.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.3
+     ],
+     "text": "N"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": [
+      1.6,
+      0
+     ],
+     "label": "38°"
+    }
+   ]
+  },
+  "choices": [
+   "$\\text{N}38^\\circ\\text{W}$.",
+   "$\\text{N}52^\\circ\\text{W}$.",
+   "$\\text{S}38^\\circ\\text{E}$.",
+   "$\\text{S}52^\\circ\\text{E}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "From $A$, $B$ is $38^\\circ$ below east, i.e. $90^\\circ-38^\\circ=52^\\circ$ east of south: the bearing of $B$ from $A$ is $\\text{S}52^\\circ\\text{E}$.",
+   "The bearing of $A$ from $B$ is the opposite direction: $\\text{N}52^\\circ\\text{W}$."
+  ]
+ }
+}

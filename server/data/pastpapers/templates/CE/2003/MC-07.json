@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "c": 4
+  },
+  "stem": "If $\\begin{cases}y=x^2+{{c}}\\\\y=-{{a}}x+{{c}}\\end{cases}$, then $y=$",
+  "choices": [
+   "$0$.",
+   "${{a^2 + c}}$.",
+   "$0$ or ${{-a}}$.",
+   "${{c}}$ or ${{a^2 + c}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x^2+{{c}}=-{{a}}x+{{c}}\\Rightarrow x(x+{{a}})=0\\Rightarrow x=0$ or ${{-a}}$.",
+   "$y=0+{{c}}={{c}}$ or $y={{a^2}}+{{c}}={{a^2 + c}}$"
+  ]
+ }
+}

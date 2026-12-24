@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The length of a side of a regular 8-sided polygon is $6\\text{ cm}$. Find its area, correct to $3$ significant figures.",
+  "choices": [
+   "$27.6\\text{ cm}^2$",
+   "$29.8\\text{ cm}^2$",
+   "$66.5\\text{ cm}^2$",
+   "$174\\text{ cm}^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Split into $8$ isosceles triangles with apex angle $45^\\circ$; each has height $\\dfrac{3}{\\tan22.5^\\circ}\\approx7.243\\text{ cm}$.",
+   "Area $=8\\times\\dfrac12\\times6\\times7.243\\approx174\\text{ cm}^2$"
+  ]
+ }
+}

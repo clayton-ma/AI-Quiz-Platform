@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Suppose $z$ varies directly as $x^2$ and inversely as $y$. When $x=4$ and $y=3$, $z=2$. When $x=2$ and $z=3$, $y=$",
+  "choices": [
+   "$\\dfrac12$.",
+   "$1$.",
+   "$2$.",
+   "$18$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$z=\\dfrac{kx^2}{y}$: $2=\\dfrac{16k}{3}\\Rightarrow k=\\dfrac38$.",
+   "$3=\\dfrac{\\frac38\\times4}{y}=\\dfrac{1.5}{y}\\Rightarrow y=\\dfrac12$"
+  ]
+ }
+}

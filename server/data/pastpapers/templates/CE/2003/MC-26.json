@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=$",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.18,
+      1.5
+     ],
+     "to": [
+      -0.18,
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0.18
+     ],
+     "to": [
+      1.5,
+      -0.18
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      1.9
+     ],
+     "text": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac x2$.",
+   "$\\dfrac{\\sqrt2}{2}x$.",
+   "$\\dfrac{\\sqrt3}{2}x$.",
+   "$\\sqrt2x$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$AB=BC$ and $\\angle B=90^\\circ$, so $AB^2+AB^2=x^2$.",
+   "$AB=\\dfrac{x}{\\sqrt2}=\\dfrac{\\sqrt2}{2}x$"
+  ]
+ }
+}

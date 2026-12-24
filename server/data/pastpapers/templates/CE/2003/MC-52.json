@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $BE$ and $BF$ are tangents to the circle at $A$ and $C$ respectively. If $\\angle ADC=100^\\circ$, then $\\angle ABC=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.8126,
+     -0.8452
+    ],
+    "B": [
+     -4.1349,
+     4.1349
+    ],
+    "C": [
+     0.8452,
+     1.8126
+    ],
+    "D": [
+     -1.7321,
+     1
+    ],
+    "E": [
+     -0.9998,
+     -2.5882
+    ],
+    "F": [
+     2.5882,
+     0.9998
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "label": "100°"
+    }
+   ]
+  },
+  "choices": [
+   "$20^\\circ$.",
+   "$30^\\circ$.",
+   "$40^\\circ$.",
+   "$50^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $O$ be the centre. $\\angle ADC=100^\\circ$ stands on the major arc $AC$, so the reflex $\\angle AOC=200^\\circ$ and $\\angle AOC=160^\\circ$ (the angle facing $B$).",
+   "$OA\\perp BE$ and $OC\\perp BF$ (tangent $\\perp$ radius).",
+   "In quadrilateral $OABC$: $\\angle ABC=360^\\circ-90^\\circ-90^\\circ-160^\\circ=20^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 3
+  },
+  "stem": "Let $k$ be a constant. If $\\alpha$ and $\\beta$ are the roots of the equation $x^2-{{p}}x+k=0$, then $\\alpha^2+{{p}}\\beta=$",
+  "choices": [
+   "${{p}}-k$.",
+   "${{p}}+k$.",
+   "${{p^2}}-k$.",
+   "${{p^2}}+k$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha$ is a root, so $\\alpha^2={{p}}\\alpha-k$.",
+   "$\\alpha^2+{{p}}\\beta={{p}}(\\alpha+\\beta)-k={{p}}\\times{{p}}-k={{p^2}}-k$"
+  ]
+ }
+}

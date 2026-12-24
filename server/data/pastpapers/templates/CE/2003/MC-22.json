@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\theta$ is an acute angle and $\\sin\\theta=\\cos\\theta$, then $\\cos\\theta=$",
+  "choices": [
+   "$\\dfrac12$.",
+   "$\\dfrac{\\sqrt2}{2}$.",
+   "$\\dfrac{\\sqrt3}{2}$.",
+   "$1$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\tan\\theta=1\\Rightarrow\\theta=45^\\circ$",
+   "$\\cos45^\\circ=\\dfrac{\\sqrt2}{2}$"
+  ]
+ }
+}

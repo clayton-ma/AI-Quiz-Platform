@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The mean mark of a mathematics test was $63$ marks. Peter got $75$ marks in the test and his standard score was $0.75$. If Mary got $83$ marks in the same test, then her standard score would be",
+  "choices": [
+   "$0.83$.",
+   "$1.25$.",
+   "$2.22$.",
+   "$5$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{75-63}{\\sigma}=0.75\\Rightarrow\\sigma=16$",
+   "Mary's standard score $=\\dfrac{83-63}{16}=1.25$"
+  ]
+ }
+}

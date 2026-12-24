@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The circle $(x-4)^2+y^2=36$ intersects the positive $x$-axis and positive $y$-axis at $A$ and $B$ respectively. Find $AB$.",
+  "choices": [
+   "$\\sqrt{30}$",
+   "$2\\sqrt{30}$",
+   "$\\sqrt{34}$",
+   "$2\\sqrt{34}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$y=0$: $(x-4)^2=36\\Rightarrow x=10$, so $A=(10,0)$.",
+   "$x=0$: $16+y^2=36\\Rightarrow y=\\sqrt{20}$, so $B=(0,\\sqrt{20})$.",
+   "$AB=\\sqrt{10^2+20}=\\sqrt{120}=2\\sqrt{30}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The L.C.M. of $210xy^2$ and $30x^2yz$ is",
+  "choices": [
+   "$30xy$.",
+   "$70xyz$.",
+   "$210x^2y^2z$.",
+   "$630x^3y^3z$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "L.C.M. of $210$ and $30$ is $210$.",
+   "Take the highest power of each letter: $x^2$, $y^2$, $z$.",
+   "L.C.M. $=210x^2y^2z$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$3^x\\cdot9^y=$",
+  "choices": [
+   "$3^{x+2y}$.",
+   "$3^{x+3y}$.",
+   "$27^{x+y}$.",
+   "$27^{xy}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$9^y=(3^2)^y=3^{2y}$",
+   "$3^x\\cdot3^{2y}=3^{x+2y}$"
+  ]
+ }
+}

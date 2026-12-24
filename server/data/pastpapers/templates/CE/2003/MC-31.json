@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$P(-10,-8)$ and $Q(4,6)$ are two points. If $R$ is a point on the $x$-axis such that $PR=RQ$, then the coordinates of $R$ are",
+  "choices": [
+   "$(-4,0)$.",
+   "$(-3,-1)$.",
+   "$(-3,0)$.",
+   "$(-2,0)$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $R=(r,0)$. $(r+10)^2+8^2=(r-4)^2+6^2$",
+   "$r^2+20r+164=r^2-8r+52\\Rightarrow28r=-112\\Rightarrow r=-4$",
+   "$R=(-4,0)$"
+  ]
+ }
+}

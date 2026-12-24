@@ -1,0 +1,138 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following statements about the triangles in the figure must be true?",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "TL": [
+     0,
+     3
+    ],
+    "TR": [
+     6,
+     3
+    ],
+    "BR": [
+     6,
+     0
+    ],
+    "BL": [
+     0,
+     0
+    ],
+    "Pp": [
+     1,
+     3
+    ],
+    "Q": [
+     6,
+     1.3333
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "TL",
+      "TR",
+      "BR",
+      "BL"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "Pp",
+     "to": "BL"
+    },
+    {
+     "type": "segment",
+     "from": "Pp",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "BL",
+     "to": "Q"
+    },
+    {
+     "type": "angle",
+     "at": "TL",
+     "from": "BL",
+     "to": "Pp",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "TR",
+     "from": "Pp",
+     "to": "Q",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "BR",
+     "from": "Q",
+     "to": "BL",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "Pp",
+     "from": "Q",
+     "to": "BL",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.33,
+      1.9
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      1.9
+     ],
+     "text": "II"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      2.5
+     ],
+     "text": "III"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      0.55
+     ],
+     "text": "IV"
+    }
+   ]
+  },
+  "choices": [
+   "I and III are similar.",
+   "I and IV are similar.",
+   "II and III are similar.",
+   "II and IV are similar."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $P$ be the vertex of II on the top side. The angles at $P$ on the straight line: (angle of I) $+90^\\circ+$ (angle of III) $=180^\\circ$, so they add up to $90^\\circ$.",
+   "In the right-angled triangle III, its two acute angles also add up to $90^\\circ$, so its other acute angle equals the angle of I at $P$.",
+   "I and III are right-angled triangles with an equal acute angle, so they are similar (AAA). The other pairs need not be similar."
+  ]
+ }
+}

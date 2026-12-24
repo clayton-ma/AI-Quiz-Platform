@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $10^{a+b}=c$, then $b=$",
+  "choices": [
+   "$\\log c-a$.",
+   "$a-\\log c$.",
+   "$\\dfrac c{10}-a$.",
+   "$c-10^a$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$a+b=\\log c$",
+   "$b=\\log c-a$"
+  ]
+ }
+}

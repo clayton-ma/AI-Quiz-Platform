@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0.8448<a<0.8452$, which of the following must be true?",
+  "choices": [
+   "$a=0.9$ (correct to 1 significant figure)",
+   "$a=0.85$ (correct to 2 significant figures)",
+   "$a=0.845$ (correct to 3 significant figures)",
+   "$a=0.8450$ (correct to 4 significant figures)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "To 1 s.f. every such $a$ is $0.8$, so A is false.",
+   "To 2 s.f., $0.8449\\to0.84$ but $0.8451\\to0.85$, so B need not hold.",
+   "To 3 s.f., every value between $0.8448$ and $0.8452$ rounds to $0.845$, so C must be true. (To 4 s.f., $0.8449\\ne0.8450$.)"
+  ]
+ }
+}

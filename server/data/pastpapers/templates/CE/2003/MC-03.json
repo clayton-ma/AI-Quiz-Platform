@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a=\\dfrac{b-1}{b-2}$, then $b=$",
+  "choices": [
+   "$\\dfrac{2a-1}{a-1}$.",
+   "$\\dfrac{2a-1}{a+1}$.",
+   "$\\dfrac{1}{a-1}$.",
+   "$\\dfrac{1}{a+1}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$ab-2a=b-1$",
+   "$ab-b=2a-1\\Rightarrow b(a-1)=2a-1$",
+   "$b=\\dfrac{2a-1}{a-1}$"
+  ]
+ }
+}

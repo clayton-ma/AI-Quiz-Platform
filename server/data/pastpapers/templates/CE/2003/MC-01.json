@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=2x^2+kx-1$ and $f(-2)=f\\left(\\dfrac12\\right)$, then $k=$",
+  "choices": [
+   "$\\dfrac{-17}{3}$.",
+   "$-5$.",
+   "$3$.",
+   "$\\dfrac{31}{5}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$f(-2)=8-2k-1=7-2k$ and $f\\left(\\dfrac12\\right)=\\dfrac12+\\dfrac k2-1=\\dfrac{k-1}{2}$.",
+   "$7-2k=\\dfrac{k-1}{2}\\Rightarrow14-4k=k-1\\Rightarrow k=3$"
+  ]
+ }
+}

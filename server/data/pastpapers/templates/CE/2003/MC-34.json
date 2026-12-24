@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A bag contains $2$ black balls, $2$ green balls and $2$ yellow balls. Peter repeats drawing one ball at a time randomly from the bag without replacement until a green ball is drawn. Find the probability that he needs at most $4$ draws.",
+  "choices": [
+   "$\\dfrac1{15}$",
+   "$\\dfrac2{15}$",
+   "$\\dfrac{14}{15}$",
+   "$\\dfrac{65}{81}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "He needs more than $4$ draws only if the first $4$ balls are all not green: $\\dfrac46\\times\\dfrac35\\times\\dfrac24\\times\\dfrac13=\\dfrac1{15}$.",
+   "Required probability $=1-\\dfrac1{15}=\\dfrac{14}{15}$"
+  ]
+ }
+}

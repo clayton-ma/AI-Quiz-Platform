@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OAB$ is a sector and $\\overset{\\frown}{AB}=\\pi\\text{ cm}$. Find the area of the sector.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.5,
+     2.5981
+    ],
+    "B": [
+     3,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 3,
+     "from": 0,
+     "to": 60
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "B",
+     "to": "A",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.0744,
+      1.775
+     ],
+     "text": "π cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac32\\pi\\text{ cm}^2$",
+   "$3\\pi\\text{ cm}^2$",
+   "$\\dfrac92\\pi\\text{ cm}^2$",
+   "$6\\pi\\text{ cm}^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\pi=r\\times\\dfrac{\\pi}{3}\\Rightarrow r=3\\text{ cm}$",
+   "Area $=\\dfrac12\\times r\\times\\text{arc}=\\dfrac12\\times3\\times\\pi=\\dfrac32\\pi\\text{ cm}^2$"
+  ]
+ }
+}
