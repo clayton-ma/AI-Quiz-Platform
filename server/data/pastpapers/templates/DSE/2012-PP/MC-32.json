@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\text{B0000000023}_{16}=$",
+  "choices": [
+   "$11\\times16^{10}+23$.",
+   "$11\\times16^{10}+35$.",
+   "$12\\times16^{11}+23$.",
+   "$12\\times16^{11}+35$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The number has $11$ digits, so $\\text{B}=11$ has place value $16^{10}$.",
+   "The last two digits give $2\\times16+3=35$.",
+   "So $\\text{B0000000023}_{16}=11\\times16^{10}+35$."
+  ]
+ }
+}

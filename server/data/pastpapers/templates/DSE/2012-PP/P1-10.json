@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "A3": {
+    "expr": "a*c"
+   },
+   "A2": {
+    "expr": "a*c*h - (a*d + b*c)"
+   },
+   "A1": {
+    "expr": "b*d - h*(a*d + b*c)"
+   },
+   "A0": {
+    "expr": "h*b*d"
+   },
+   "q1": {
+    "expr": "A3 + A2"
+   },
+   "q0": {
+    "expr": "A3 + A2 + A1"
+   },
+   "rem": {
+    "expr": "A3 + A2 + A1 + A0"
+   }
+  },
+  "original": {
+   "h": 3,
+   "a": 2,
+   "b": 1,
+   "c": 3,
+   "d": 2
+  },
+  "constraints": [
+   "gcd(a, b) == 1",
+   "gcd(c, d) == 1",
+   "a*d != b*c",
+   "q1 != 0",
+   "q0 != 0",
+   "rem != 0",
+   "h != 1"
+  ],
+  "stem": "Let $f(x)$ be a polynomial. When $f(x)$ is divided by $x-1$, the quotient is ${{poly(\"x\", A3, q1, q0)}}$. It is given that $f(1)={{rem}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $f({{-h}})$.",
+    "answer": "$0$",
+    "steps": [
+     "$f(x)=(x-1)({{poly(\"x\", A3, q1, q0)}})+{{rem}}$",
+     "$f({{-h}})=({{-h - 1}})({{A3*h^2 - q1*h + q0}})+{{rem}}=0$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Factorize $f(x)$.",
+    "answer": "$(x+{{h}})({{a|coef}}x-{{b}})({{c|coef}}x-{{d}})$",
+    "steps": [
+     "$f(x)={{poly(\"x\", A3, A2, A1, A0)}}$",
+     "By (a), $x+{{h}}$ is a factor of $f(x)$.",
+     "$f(x)=(x+{{h}})({{poly(\"x\", A3, -(a*d + b*c), b*d)}})=(x+{{h}})({{a|coef}}x-{{b}})({{c|coef}}x-{{d}})$"
+    ]
+   }
+  ]
+ }
+}

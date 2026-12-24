@@ -1,0 +1,197 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following parallelograms have rotational symmetry and reflectional symmetry?",
+  "figure": {
+   "width": 420,
+   "vary": false,
+   "view": [
+    -1.2,
+    25,
+    -2,
+    7.5
+   ],
+   "points": {
+    "P1": [
+     0,
+     0
+    ],
+    "P2": [
+     8,
+     0
+    ],
+    "P3": [
+     8,
+     6
+    ],
+    "P4": [
+     0,
+     6
+    ],
+    "Q1": [
+     10,
+     0
+    ],
+    "Q2": [
+     16,
+     0
+    ],
+    "Q3": [
+     16,
+     6
+    ],
+    "Q4": [
+     10,
+     6
+    ],
+    "R1": [
+     17.6,
+     0
+    ],
+    "R2": [
+     23.6,
+     0
+    ],
+    "R3": [
+     24.9,
+     5.86
+    ],
+    "R4": [
+     18.9,
+     5.86
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "P1",
+     "from": "P2",
+     "to": "P4",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "Q1",
+     "from": "Q2",
+     "to": "Q4",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -1
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      3
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      13,
+      -1
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.3,
+      3
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      20.6,
+      -1
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      17.6,
+      3
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      7
+     ],
+     "text": "I."
+    },
+    {
+     "type": "text",
+     "at": [
+      9.3,
+      7
+     ],
+     "text": "II."
+    },
+    {
+     "type": "text",
+     "at": [
+      17.4,
+      7
+     ],
+     "text": "III."
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Every parallelogram has rotational symmetry (of order at least $2$).",
+   "I is a rectangle: its two axes join the mid-points of opposite sides.",
+   "II is a square and III is a rhombus (all sides $6$): each has its diagonals as axes of reflectional symmetry.",
+   "So I, II and III all have both kinds of symmetry."
+  ]
+ }
+}

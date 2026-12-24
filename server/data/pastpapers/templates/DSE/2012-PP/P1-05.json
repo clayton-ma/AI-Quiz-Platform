@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "m": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "T": {
+    "int": [
+     5,
+     24
+    ]
+   },
+   "k": {
+    "expr": "T/(a*m + b*n)"
+   },
+   "V": {
+    "expr": "round(a*k, 6)"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 3,
+   "m": 7,
+   "n": 9,
+   "T": 11
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1",
+   "m != n",
+   "abs(1000*a*k - round(1000*a*k)) < 1e-9",
+   "V >= 0.2"
+  ],
+  "stem": "The ratio of the capacity of a bottle to that of a cup is ${{a}}:{{b}}$. The total capacity of ${{m}}$ bottles and ${{n}}$ cups is ${{T}}$ litres. Find the capacity of a bottle.",
+  "answer": "${{V}}$ litres",
+  "steps": [
+   "Let the capacities of a bottle and a cup be ${{a}}k$ litres and ${{b}}k$ litres respectively.",
+   "${{m}}({{a}}k)+{{n}}({{b}}k)={{T}}$, so ${{a*m + b*n}}k={{T}}$ and $k={{T/(a*m + b*n)|frac}}$.",
+   "Capacity of a bottle $={{a}}\\times{{T/(a*m + b*n)|frac}}={{V}}$ litres"
+  ]
+ }
+}

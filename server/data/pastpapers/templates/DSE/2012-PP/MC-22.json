@@ -1,0 +1,152 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "choice": [
+     112,
+     104,
+     116,
+     124,
+     100
+    ]
+   },
+   "be": {
+    "expr": "90 - al/2"
+   },
+   "ans": {
+    "expr": "round(atan(1 - tand(be))*180/pi)"
+   },
+   "D1": {
+    "expr": "be/2"
+   },
+   "D2": {
+    "expr": "90 - 2*be"
+   },
+   "D3": {
+    "expr": "(90 - be)/2"
+   }
+  },
+  "original": {
+   "al": 112
+  },
+  "constraints": [
+   "abs((D1) - (ans)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "In the figure, $ABCD$ is a square. $F$ is a point lying on $AD$ such that $CF\\parallel BE$. If $AB=AE$, find $\\angle ABF$ correct to the nearest degree.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "F": [
+     "tand(be)",
+     1
+    ],
+    "E": [
+     "1 + 2*cosd(be)*cosd(90 - be)",
+     "2*cosd(be)*sind(90 - be)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "E",
+     "label": "{{al}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "F"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}^\\circ$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D2}}^\\circ$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}^\\circ$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$AB=AE$, so $\\angle ABE=\\dfrac{180^\\circ-{{al}}^\\circ}{2}={{be}}^\\circ$.",
+   "Let the side of the square be $1$. $CF\\parallel BE$, so $\\angle DFC=\\angle FCB=90^\\circ-{{be}}^\\circ={{90 - be}}^\\circ$ and $DF=\\dfrac{1}{\\tan{{90 - be}}^\\circ}=\\tan{{be}}^\\circ$.",
+   "$AF=1-\\tan{{be}}^\\circ$, so $\\tan\\angle ABF=\\dfrac{AF}{AB}=1-\\tan{{be}}^\\circ$.",
+   "$\\angle ABF\\approx{{ans}}^\\circ$"
+  ]
+ },
+ "notes": "Distractor D differs from the paper."
+}

@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "n": {
+    "expr": "1 - m"
+   },
+   "B": {
+    "expr": "-2*s*m + 2*t*n"
+   },
+   "C": {
+    "expr": "s^2*m + t^2*n"
+   }
+  },
+  "original": {
+   "s": 3,
+   "t": 1,
+   "m": 5
+  },
+  "constraints": [
+   "B != 0",
+   "C != 0",
+   "abs((n) - (-t)) > 1e-9",
+   "abs((n) - (s)) > 1e-9",
+   "abs((n) - (m)) > 1e-9",
+   "abs((-t) - (s)) > 1e-9",
+   "abs((-t) - (m)) > 1e-9",
+   "abs((s) - (m)) > 1e-9"
+  ],
+  "stem": "Let $m$ and $n$ be constants. If $m(x-{{s}})^2+n(x+{{t}})^2\\equiv x^2{{B|sc}}x{{C|signed}}$, then $m=$",
+  "choices": [
+   {
+    "text": "${{n}}$.",
+    "value": "n"
+   },
+   {
+    "text": "${{-t}}$.",
+    "value": "-t"
+   },
+   {
+    "text": "${{s}}$.",
+    "value": "s"
+   },
+   {
+    "text": "${{m}}$.",
+    "value": "m"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Comparing coefficients of $x^2$: $m+n=1$.",
+   "Comparing coefficients of $x$: ${{-2*s}}m+{{2*t}}n={{B}}$.",
+   "Solving, $m={{m}}$ (and $n={{n}}$)."
+  ]
+ }
+}

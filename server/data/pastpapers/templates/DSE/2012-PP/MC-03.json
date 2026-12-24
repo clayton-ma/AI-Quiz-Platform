@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "$p^2-{{k^2|coef}}q^2-p-{{k|coef}}q=$",
+  "choices": [
+   "$(p+{{k|coef}}q)(p-{{k|coef}}q-1)$.",
+   "$(p+{{k|coef}}q)(p+{{k|coef}}q-1)$.",
+   "$(p-{{k|coef}}q)(p-{{k|coef}}q+1)$.",
+   "$(p-{{k|coef}}q)(p+{{k|coef}}q-1)$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$p^2-{{k^2|coef}}q^2-p-{{k|coef}}q=(p+{{k|coef}}q)(p-{{k|coef}}q)-(p+{{k|coef}}q)$",
+   "$=(p+{{k|coef}}q)(p-{{k|coef}}q-1)$"
+  ]
+ }
+}

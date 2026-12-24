@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "N": {
+    "expr": "lcm(lcm(2*a, a + b), b)*m"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 2,
+   "m": 1
+  },
+  "constraints": [
+   "b < a",
+   "N <= 120"
+  ],
+  "stem": "For $0^\\circ\\le\\theta\\le90^\\circ$, the least value of $\\dfrac{ {{N}} }{ {{a}}\\sin^2\\theta+{{b|coef}}\\sin^2(90^\\circ-\\theta)}$ is",
+  "choices": [
+   "${{N/(2*a)}}$.",
+   "${{N/(a + b)}}$.",
+   "${{N/a}}$.",
+   "${{N/b}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{a}}\\sin^2\\theta+{{b|coef}}\\sin^2(90^\\circ-\\theta)={{a}}\\sin^2\\theta+{{b|coef}}\\cos^2\\theta={{b}}+{{a - b|coef}}\\sin^2\\theta$",
+   "The denominator is greatest when $\\sin^2\\theta=1$, giving ${{a}}$.",
+   "Least value $=\\dfrac{ {{N}} }{ {{a}} }={{N/a}}$"
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "X1": {
+    "int": [
+     -4,
+     3
+    ]
+   },
+   "X2": {
+    "int": [
+     -6,
+     2
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "e": {
+    "expr": "(a - 1)*X1"
+   },
+   "c": {
+    "expr": "d + 2*X2"
+   }
+  },
+  "original": {
+   "a": 4,
+   "X1": -1,
+   "X2": -2,
+   "d": 7
+  },
+  "constraints": [
+   "X2 < X1",
+   "X1 != 0",
+   "c >= 1"
+  ],
+  "stem": "The solution of ${{a}}x>x{{e|signed}}$ or ${{c}}-x<x+{{d}}$ is",
+  "choices": [
+   "$x>{{X2}}$.",
+   "$x<{{X2}}$.",
+   "$x>{{X1}}$.",
+   "$x<{{X2}}$ or $x>{{X1}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{a}}x>x{{e|signed}}\\Rightarrow {{a - 1}}x>{{e}}\\Rightarrow x>{{X1}}$",
+   "${{c}}-x<x+{{d}}\\Rightarrow {{c - d}}<2x\\Rightarrow x>{{X2}}$",
+   "For \"or\", combine the two solutions: $x>{{X1}}$ or $x>{{X2}}$, i.e. $x>{{X2}}$."
+  ]
+ }
+}

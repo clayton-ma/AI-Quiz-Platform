@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "q": 3
+  },
+  "stem": "If the roots of the quadratic equation $x^2-kx+{{q}}=0$ are $\\alpha$ and $\\beta$, then $\\alpha^3+\\beta^3=$",
+  "choices": [
+   "$k^3$.",
+   "$k^3-{{q}}k$.",
+   "$k^3-{{3*q}}k$.",
+   "$k^3-{{4*q}}k$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha+\\beta=k$ and $\\alpha\\beta={{q}}$.",
+   "$\\alpha^3+\\beta^3=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)=k^3-3({{q}})k=k^3-{{3*q}}k$"
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     20,
+     60
+    ]
+   },
+   "k": {
+    "choice": [
+     5,
+     2,
+     4,
+     8,
+     6
+    ]
+   },
+   "x1": {
+    "choice": [
+     20,
+     10,
+     30
+    ]
+   },
+   "x2": {
+    "choice": [
+     120,
+     100,
+     80,
+     150
+    ]
+   },
+   "x3": {
+    "choice": [
+     50,
+     40,
+     70,
+     90
+    ]
+   },
+   "x4": {
+    "choice": [
+     60,
+     30,
+     50,
+     80,
+     110
+    ]
+   },
+   "C1": {
+    "expr": "round(a + k*x1^2/1000, 6)"
+   },
+   "C2": {
+    "expr": "round(a + k*x2^2/1000, 6)"
+   },
+   "C3": {
+    "expr": "round(a + k*x3^2/1000, 6)"
+   },
+   "C4": {
+    "expr": "round(a + k*x4^2/1000, 6)"
+   }
+  },
+  "original": {
+   "a": 40,
+   "k": 5,
+   "x1": 20,
+   "x2": 120,
+   "x3": 50,
+   "x4": 60
+  },
+  "constraints": [
+   "x3 != x1",
+   "x3 != x2",
+   "x4 != x1",
+   "x4 != x2",
+   "x4 != x3"
+  ],
+  "stem": "Let $\\$C$ be the cost of manufacturing a cubical carton of side $x\\text{ cm}$. It is given that $C$ is partly constant and partly varies as the square of $x$. When $x={{x1}}$, $C={{C1}}$; when $x={{x2}}$, $C={{C2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find the cost of manufacturing a cubical carton of side ${{x3}}\\text{ cm}$.",
+    "answer": "$\\${{C3}}$",
+    "steps": [
+     "Let $C=a+bx^2$, where $a$ and $b$ are non-zero constants.",
+     "$a+{{x1^2}}b={{C1}}$ and $a+{{x2^2}}b={{C2}}$",
+     "Solving, $b={{k/1000}}$ and $a={{a}}$.",
+     "When $x={{x3}}$: $C={{a}}+{{k/1000}}({{x3}})^2={{C3}}$. The cost is $\\${{C3}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the cost of manufacturing a cubical carton is $\\${{C4}}$, find the length of a side of the carton.",
+    "answer": "${{x4}}\\text{ cm}$",
+    "steps": [
+     "${{a}}+{{k/1000}}x^2={{C4}}$, so $x^2={{x4^2}}$.",
+     "$x={{x4}}$ ($x>0$). The length of a side is ${{x4}}\\text{ cm}$."
+    ]
+   }
+  ]
+ }
+}

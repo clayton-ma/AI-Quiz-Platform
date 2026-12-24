@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ph": {
+    "choice": [
+     70,
+     50,
+     60,
+     80,
+     90,
+     100
+    ]
+   },
+   "u": {
+    "expr": "(360 - ph)/5"
+   },
+   "ans": {
+    "expr": "u + ph/2"
+   },
+   "tA": {
+    "expr": "200"
+   },
+   "tD": {
+    "expr": "200 + ph"
+   },
+   "tC": {
+    "expr": "200 + ph + u"
+   },
+   "tB": {
+    "expr": "200 + ph + 3*u"
+   }
+  },
+  "original": {
+   "ph": 70
+  },
+  "constraints": [
+   "abs((180 - 2*u) - (180 - ans)) > 1e-9",
+   "abs((180 - 2*u) - (ans)) > 1e-9",
+   "abs((180 - 2*u) - (2*u)) > 1e-9",
+   "abs((180 - ans) - (ans)) > 1e-9",
+   "abs((180 - ans) - (2*u)) > 1e-9",
+   "abs((ans) - (2*u)) > 1e-9"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABCD$. If $\\overset{\\frown}{AB}=\\overset{\\frown}{BC}=2\\overset{\\frown}{CD}$, then $\\angle BCD=$",
+  "figure": {
+   "width": 220,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(tA)",
+     "sind(tA)"
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "D",
+     "label": "{{ph}}°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{180 - 2*u}}^\\circ$.",
+    "value": "180 - 2*u"
+   },
+   {
+    "text": "${{180 - ans}}^\\circ$.",
+    "value": "180 - ans"
+   },
+   {
+    "text": "${{ans}}^\\circ$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{2*u}}^\\circ$.",
+    "value": "2*u"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $\\angle COD=x$. Arcs are proportional to the angles at the centre, so $\\angle AOB=\\angle BOC=2x$.",
+   "$2x+2x+x+{{ph}}^\\circ=360^\\circ$, so $x={{u}}^\\circ$ and $\\angle AOB={{2*u}}^\\circ$.",
+   "$\\angle BCD=\\dfrac12\\text{reflex }\\angle BOD=\\dfrac12({{2*u}}^\\circ+{{ph}}^\\circ)={{ans}}^\\circ$"
+  ]
+ }
+}

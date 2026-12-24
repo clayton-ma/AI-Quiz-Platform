@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "u": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "v": {
+    "int": [
+     -8,
+     8
+    ]
+   },
+   "Px": {
+    "expr": "t"
+   },
+   "Py": {
+    "expr": "t + m"
+   },
+   "Ax": {
+    "expr": "t + u"
+   },
+   "Ay": {
+    "expr": "t + m + v"
+   },
+   "Bx": {
+    "expr": "t + v"
+   },
+   "By": {
+    "expr": "t + m - u"
+   }
+  },
+  "original": {
+   "t": 3,
+   "m": 2,
+   "u": -2,
+   "v": -8
+  },
+  "constraints": [
+   "u != 0",
+   "t != 0",
+   "t != -m",
+   "v != 0",
+   "abs(u) != abs(v)"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{Ax}},{{Ay}})$ and $({{Bx}},{{By}})$ respectively. If $P$ is a point lying on the straight line $y=x+{{m}}$ such that $AP=PB$, then the coordinates of $P$ are",
+  "choices": [
+   "$({{-m}},0)$.",
+   "$({{-m}},{{m}})$.",
+   "$(0,{{m}})$.",
+   "$({{Px}},{{Py}})$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $P=(x,x+{{m}})$. $AP^2=BP^2$:",
+   "$(x-({{Ax}}))^2+(x+{{m}}-({{Ay}}))^2=(x-({{Bx}}))^2+(x+{{m}}-({{By}}))^2$",
+   "Expanding and simplifying gives $x={{Px}}$, so $P=({{Px}},{{Py}})$."
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "p": {
+    "choice": [
+     20,
+     10,
+     25,
+     30,
+     15,
+     40
+    ]
+   },
+   "W": {
+    "expr": "100*C"
+   },
+   "t": {
+    "expr": "p/100"
+   },
+   "ans": {
+    "expr": "W*(1 + t)^2"
+   },
+   "D1": {
+    "expr": "W*(1 + 2*t)"
+   },
+   "D2": {
+    "expr": "W*(1 + t)/(1 - t)"
+   },
+   "D3": {
+    "expr": "W/(1 - t)^2"
+   }
+  },
+  "original": {
+   "C": 16,
+   "p": 20
+  },
+  "constraints": [
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(D1 - round(D1)) < 1e-9",
+   "abs(D2 - round(D2)) < 1e-9",
+   "abs(D3 - round(D3)) < 1e-9"
+  ],
+  "stem": "John buys a vase for $\\${{W|sep}}$. He then sells the vase to Susan at a profit of ${{p}}\\%$. At what price should Susan sell the vase in order to have a profit of ${{p}}\\%$?",
+  "choices": [
+   "$\\${{D1|sep}}$",
+   "$\\${{ans|sep}}$",
+   "$\\${{D2|sep}}$",
+   "$\\${{D3|sep}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Susan buys the vase for $\\${{W|sep}}\\times(1+{{p}}\\%)=\\${{W*(1 + t)|sep}}$.",
+   "Required price $=\\${{W*(1 + t)|sep}}\\times(1+{{p}}\\%)=\\${{ans|sep}}$"
+  ]
+ }
+}

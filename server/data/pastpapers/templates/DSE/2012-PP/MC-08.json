@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=ax^2-2x+b$, where $a$ and $b$ are constants. Which of the following is/are true?\nI. $a>0$\nII. $b<0$\nIII. $ab<1$",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -3.6,
+    1.6,
+    -4.6,
+    1.3
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-x^2 - 2*x - 0.6",
+     "domain": [
+      -3.2,
+      1.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.75,
+      -0.8
+     ],
+     "text": "y = ax² − 2x + b"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The graph opens downwards, so $a<0$. I is false.",
+   "The $y$-intercept $b$ is negative. II is true.",
+   "The graph cuts the $x$-axis at two points, so $\\Delta=(-2)^2-4ab>0$, i.e. $ab<1$. III is true."
+  ]
+ }
+}

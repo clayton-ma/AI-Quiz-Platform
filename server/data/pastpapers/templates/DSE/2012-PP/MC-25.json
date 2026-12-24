@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     -7,
+     7
+    ]
+   }
+  },
+  "original": {
+   "h": -2,
+   "k": -1,
+   "c": -5
+  },
+  "constraints": [
+   "h != 0",
+   "c != 0",
+   "k != c",
+   "2*c - h != h",
+   "-2*c - h != h",
+   "2*c - k != -2*c - k",
+   "-2*c - h != 2*c - h"
+  ],
+  "stem": "If the point $({{h}},{{k}})$ is reflected with respect to the straight line $y={{c}}$, then the coordinates of its image are",
+  "choices": [
+   "$({{2*c - h}},{{k}})$.",
+   "$({{h}},{{2*c - k}})$.",
+   "$({{h}},{{-2*c - k}})$.",
+   "$({{-2*c - h}},{{k}})$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Reflection in the horizontal line $y={{c}}$ keeps the $x$-coordinate ${{h}}$.",
+   "The point is ${{k}}-({{c}})={{k - c}}$ unit(s) from the line, so the image has $y={{c}}-({{k - c}})={{2*c - k}}$.",
+   "The image is $({{h}},{{2*c - k}})$."
+  ]
+ }
+}

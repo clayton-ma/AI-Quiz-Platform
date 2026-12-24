@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "e": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "r2": {
+    "expr": "h^2 + k^2 - e/2"
+   },
+   "N": {
+    "expr": "sqrt(4*h^2 + 4*k^2 - e)"
+   }
+  },
+  "original": {
+   "h": -2,
+   "k": 3,
+   "e": 3,
+   "d": 4
+  },
+  "constraints": [
+   "h != 0",
+   "k != 0",
+   "mod(e, 2) == 1",
+   "abs(N - round(N)) < 1e-9",
+   "r2 > 0",
+   "d^2 > r2"
+  ],
+  "stem": "The equation of a circle is $2x^2+2y^2{{-4*h|signed}}x{{-4*k|signed}}y+{{e}}=0$. Which of the following are true?\nI. The coordinates of the centre of the circle are $({{h}},{{k}})$.\nII. The radius of the circle is ${{N}}$.\nIII. The point $({{h + d}},{{k}})$ lies outside the circle.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Dividing by $2$: $x^2+y^2{{-2*h|signed}}x{{-2*k|signed}}y+{{e/2}}=0$.",
+   "Centre $=({{h}},{{k}})$. I is true.",
+   "Radius $=\\sqrt{ {{h^2}}+{{k^2}}-{{e/2}} }=\\sqrt{ {{r2}} }\\ne{{N}}$. II is false.",
+   "The distance from $({{h + d}},{{k}})$ to the centre is ${{d}}>\\sqrt{ {{r2}} }$, so the point lies outside the circle. III is true."
+  ]
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure above shows the graph of $y=f(x)$. If $2f(x)=g(x)$, which of the following may represent the graph of $y=g(x)$?",
+  "figure": {
+   "width": 200,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -1.6,
+    8.4,
+    -6.5,
+    2.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-2*(x - 2)*(x - 6)/12",
+     "domain": [
+      -0.6,
+      7.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1,
+      -0.55
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.9,
+      -0.55
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -2
+     ],
+     "text": "−2"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.8,
+      -3.6
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "vary": false,
+     "view": [
+      -1.6,
+      8.4,
+      -6.5,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-1*(x - 1)*(x - 3)/(3)",
+       "domain": [
+        -0.6,
+        7.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.1,
+        -0.55
+       ],
+       "text": "1"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.9,
+        -0.55
+       ],
+       "text": "3"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        -1
+       ],
+       "text": "−1"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.8,
+        -3.6
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "vary": false,
+     "view": [
+      -1.6,
+      8.4,
+      -6.5,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-1*(x - 2)*(x - 6)/(12)",
+       "domain": [
+        -0.6,
+        7.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2.1,
+        -0.55
+       ],
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.9,
+        -0.55
+       ],
+       "text": "6"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        -1
+       ],
+       "text": "−1"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.8,
+        -3.6
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "vary": false,
+     "view": [
+      -1.6,
+      8.4,
+      -6.5,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-4*(x - 1)*(x - 3)/(3)",
+       "domain": [
+        -0.6,
+        7.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.1,
+        -0.55
+       ],
+       "text": "1"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.9,
+        -0.55
+       ],
+       "text": "3"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        -4
+       ],
+       "text": "−4"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.8,
+        -3.6
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "vary": false,
+     "view": [
+      -1.6,
+      8.4,
+      -6.5,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-4*(x - 2)*(x - 6)/(12)",
+       "domain": [
+        -0.6,
+        7.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2.1,
+        -0.55
+       ],
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.9,
+        -0.55
+       ],
+       "text": "6"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        -4
+       ],
+       "text": "−4"
+      },
+      {
+       "type": "text",
+       "at": [
+        5.8,
+        -3.6
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$g(x)=2f(x)$ stretches the graph of $y=f(x)$ vertically by a factor of $2$.",
+   "The $x$-intercepts $2$ and $6$ are unchanged, and the $y$-intercept becomes $2(-2)=-4$.",
+   "So the answer is D."
+  ]
+ }
+}

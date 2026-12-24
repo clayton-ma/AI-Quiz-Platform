@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "a1": {
+    "expr": "n + m"
+   },
+   "b1": {
+    "expr": "3*m - n"
+   },
+   "g1": {
+    "expr": "gcd(a1, b1)"
+   },
+   "A": {
+    "expr": "a1/g1"
+   },
+   "B": {
+    "expr": "b1/g1"
+   },
+   "a2": {
+    "expr": "m + n"
+   },
+   "b2": {
+    "expr": "3*n - m"
+   },
+   "g2": {
+    "expr": "gcd(a2, b2)"
+   },
+   "C": {
+    "expr": "a2/g2"
+   },
+   "D": {
+    "expr": "b2/g2"
+   }
+  },
+  "original": {
+   "m": 7,
+   "n": 3
+  },
+  "constraints": [
+   "gcd(m, n) == 1",
+   "m != n",
+   "3*n > m",
+   "3*m > n",
+   "A != B",
+   "C != D",
+   "A*D != B*C",
+   "A*C != B*D"
+  ],
+  "stem": "Let $\\alpha$ and $\\beta$ be non-zero constants. If $(\\alpha+\\beta):(3\\alpha-\\beta)={{m}}:{{n}}$, then $\\alpha:\\beta=$",
+  "choices": [
+   "${{A}}:{{B}}$.",
+   "${{B}}:{{A}}$.",
+   "${{C}}:{{D}}$.",
+   "${{D}}:{{C}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{n}}(\\alpha+\\beta)={{m}}(3\\alpha-\\beta)$",
+   "${{n}}\\alpha+{{n}}\\beta={{3*m}}\\alpha-{{m}}\\beta$, so ${{n + m}}\\beta={{3*m - n}}\\alpha$.",
+   "$\\alpha:\\beta={{n + m}}:{{3*m - n}}={{A}}:{{B}}$"
+  ]
+ },
+ "notes": "Distractors C and D differ from the paper."
+}

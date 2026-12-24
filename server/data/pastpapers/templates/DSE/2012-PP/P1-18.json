@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     14,
+     24
+    ]
+   },
+   "q": {
+    "int": [
+     8,
+     14
+    ]
+   },
+   "e": {
+    "int": [
+     8,
+     18
+    ]
+   },
+   "AB2": {
+    "expr": "p^2 + q^2 - p*q"
+   },
+   "AB": {
+    "expr": "sqrt(AB2)"
+   },
+   "CQ": {
+    "expr": "p*q*sqrt(3)/2/AB"
+   },
+   "ang": {
+    "expr": "2*asin(e/2/CQ)*180/pi"
+   }
+  },
+  "original": {
+   "p": 20,
+   "q": 12,
+   "e": 14
+  },
+  "constraints": [
+   "e < 1.8*CQ",
+   "e > 0.9*CQ",
+   "p != q"
+  ],
+  "stem": "Figure 4 shows a geometric model $ABCD$ in the form of tetrahedron. It is found that $\\angle ACB=60^\\circ$, $AC=AD={{p}}\\text{ cm}$, $BC=BD={{q}}\\text{ cm}$ and $CD={{e}}\\text{ cm}$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "caption": "Figure 4",
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     5,
+     10
+    ],
+    "C": [
+     9.3,
+     5.6
+    ],
+    "D": [
+     6.2,
+     1.6
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the length of $AB$.",
+    "answer": "${{AB2|surd}}\\text{ cm}\\approx{{AB|sf(3)}}\\text{ cm}$",
+    "steps": [
+     "By the cosine formula, $AB^2={{p}}^2+{{q}}^2-2({{p}})({{q}})\\cos60^\\circ={{AB2}}$",
+     "$AB={{AB2|surd}}\\approx{{AB|sf(3)}}\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Find the angle between the plane $ABC$ and the plane $ABD$.",
+    "answer": "${{ang|dp(1)}}^\\circ$",
+    "steps": [
+     "Area of $\\triangle ABC=\\dfrac12({{p}})({{q}})\\sin60^\\circ$. Let $Q$ be the foot of the perpendicular from $C$ to $AB$.",
+     "$\\dfrac12(AB)(CQ)=\\dfrac12({{p}})({{q}})\\sin60^\\circ$, so $CQ\\approx{{CQ|dp(4)}}\\text{ cm}$.",
+     "Since $\\triangle ABC\\cong\\triangle ABD$, $DQ=CQ$ and $DQ\\perp AB$, so the required angle is $\\angle CQD$.",
+     "$\\sin\\dfrac{\\angle CQD}{2}=\\dfrac{ {{e/2}} }{CQ}$, so $\\angle CQD\\approx{{ang|dp(1)}}^\\circ$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Let $P$ be a movable point on the slant edge $AB$. Describe how $\\angle CPD$ varies as $P$ moves from $A$ to $B$. Explain your answer.",
+    "answer": "$\\angle CPD$ increases and then decreases.",
+    "steps": [
+     "$\\sin\\dfrac{\\angle CPD}{2}=\\dfrac{\\frac12 CD}{CP}$ and $CP\\ge CQ$, with equality only at $P=Q$.",
+     "So $\\angle CPD\\le\\angle CQD$: $\\angle CPD$ increases as $P$ moves from $A$ to $Q$ and decreases as $P$ moves from $Q$ to $B$."
+    ]
+   }
+  ]
+ }
+}

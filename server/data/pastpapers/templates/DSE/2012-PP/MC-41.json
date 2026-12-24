@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     6,
+     16,
+     30
+    ]
+   },
+   "s": {
+    "expr": "sqrt(8*c + 16)"
+   },
+   "lo": {
+    "expr": "-(c + 4) - s"
+   },
+   "hi": {
+    "expr": "-(c + 4) + s"
+   }
+  },
+  "original": {
+   "c": 6
+  },
+  "stem": "If the straight line $x-y=0$ and the circle $x^2+y^2+{{c}}x+ky-k=0$ do not intersect with each other, find the range of values of $k$.",
+  "choices": [
+   "${{-hi}}<k<{{-lo}}$",
+   "${{lo}}<k<{{hi}}$",
+   "$k<{{-hi}}$ or $k>{{-lo}}$",
+   "$k<{{lo}}$ or $k>{{hi}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Substituting $y=x$: $2x^2+({{c}}+k)x-k=0$.",
+   "No intersection: $\\Delta=({{c}}+k)^2-4(2)(-k)<0$, i.e. $k^2+{{2*c + 8}}k+{{c^2}}<0$.",
+   "$(k+{{-lo}})(k+{{-hi}})<0$, so ${{lo}}<k<{{hi}}$."
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "L": {
+    "choice": [
+     3000,
+     2000,
+     5000,
+     4000,
+     1000
+    ]
+   },
+   "rt": {
+    "expr": "(-(1 + b) + sqrt((1 + b)^2 + 4*L))/2"
+   },
+   "ans": {
+    "expr": "ceil(rt - 1e-9) - 1"
+   }
+  },
+  "original": {
+   "b": 3,
+   "L": 3000
+  },
+  "stem": "The $n$th term of a sequence is $2n+{{b}}$. If the sum of the first $m$ terms of the sequence is less than ${{L}}$, then the greatest value of $m$ is",
+  "choices": [
+   "${{ans}}$.",
+   "${{ans + 1}}$.",
+   "${{ans + 4}}$.",
+   "${{ans + 5}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The sequence is arithmetic with first term ${{2 + b}}$ and common difference $2$.",
+   "Sum of the first $m$ terms $=\\dfrac m2[2({{2 + b}})+2(m-1)]=m^2+{{1 + b}}m$",
+   "$m^2+{{1 + b}}m<{{L}}$ gives $m<{{rt|dp(2)}}$, so the greatest value of $m$ is ${{ans}}$."
+  ]
+ },
+ "notes": "Distractors C and D are offset from the answer as in the paper."
+}

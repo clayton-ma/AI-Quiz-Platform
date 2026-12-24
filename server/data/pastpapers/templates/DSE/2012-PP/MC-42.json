@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "p": {
+    "expr": "i == 1 ? 18 : (i == 2 ? 12 : (i == 3 ? 24 : (i == 4 ? 6 : (i == 5 ? 15 : 20))))"
+   },
+   "q": {
+    "expr": "i == 1 ? 24 : (i == 2 ? 16 : (i == 3 ? 18 : (i == 4 ? 8 : (i == 5 ? 20 : 15))))"
+   },
+   "L": {
+    "expr": "sqrt(p^2 + q^2)"
+   },
+   "H": {
+    "expr": "p - q^2/p"
+   },
+   "I": {
+    "expr": "L*p/(L + q)"
+   },
+   "G": {
+    "expr": "2*p/3"
+   },
+   "C": {
+    "expr": "(p^2 + q^2)/(2*p)"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "constraints": [
+   "abs((H) - (I)) > 1e-9",
+   "abs((H) - (G)) > 1e-9",
+   "abs((H) - (C)) > 1e-9",
+   "abs((I) - (G)) > 1e-9",
+   "abs((I) - (C)) > 1e-9",
+   "abs((G) - (C)) > 1e-9"
+  ],
+  "stem": "Let $O$ be the origin. If the coordinates of the points $A$ and $B$ are $({{p}},{{-q}})$ and $({{p}},{{q}})$ respectively, then the $x$-coordinate of the orthocentre of $\\triangle OAB$ is",
+  "choices": [
+   {
+    "text": "${{H|frac}}$.",
+    "value": "H"
+   },
+   {
+    "text": "${{I|frac}}$.",
+    "value": "I"
+   },
+   {
+    "text": "${{G|frac}}$.",
+    "value": "G"
+   },
+   {
+    "text": "${{C|frac}}$.",
+    "value": "C"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "By symmetry about the $x$-axis, the orthocentre lies on the $x$-axis, say $(h,0)$.",
+   "The altitude from $A$ is perpendicular to $OB$ (slope ${{q/p|frac}}$): the line from $A$ to $(h,0)$ has slope $-{{p/q|frac}}$.",
+   "$\\dfrac{0-({{-q}})}{h-{{p}}}=-{{p/q|frac}}$, so $h={{p}}-{{q^2/p|frac}}={{H|frac}}$."
+  ]
+ }
+}

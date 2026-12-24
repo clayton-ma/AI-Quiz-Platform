@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     40,
+     20,
+     30,
+     10
+    ]
+   },
+   "ans": {
+    "expr": "(1 + p/100)^2*100 - 100"
+   }
+  },
+  "original": {
+   "p": 40
+  },
+  "stem": "If the circumference of a circle is increased by ${{p}}\\%$, then the area of the circle is increased by",
+  "choices": [
+   "${{p^2/100}}\\%$.",
+   "${{p/2}}\\%$.",
+   "${{p}}\\%$.",
+   "${{ans}}\\%$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The radius is increased by ${{p}}\\%$, i.e. multiplied by ${{1 + p/100}}$.",
+   "The area is multiplied by ${{1 + p/100}}^2={{(1 + p/100)^2}}$.",
+   "So the area is increased by ${{ans}}\\%$."
+  ]
+ },
+ "notes": "Distractor A differs from the paper."
+}

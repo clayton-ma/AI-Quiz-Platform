@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$0.009\\,049\\,999=$",
+  "choices": [
+   "$0.00905$ (correct to 3 decimal places).",
+   "$0.00905$ (correct to 3 significant figures).",
+   "$0.00905$ (correct to 6 decimal places).",
+   "$0.00905$ (correct to 6 significant figures)."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The first significant figure is $9$ (in the 3rd decimal place). To 3 significant figures, $0.009\\,049\\,999\\approx0.00905$.",
+   "To 3 d.p. it is $0.009$; to 6 d.p. it is $0.009050$; to 6 s.f. it is $0.00905000$."
+  ]
+ }
+}

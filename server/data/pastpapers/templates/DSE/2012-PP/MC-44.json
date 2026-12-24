@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     30,
+     60
+    ]
+   },
+   "v": {
+    "int": [
+     4,
+     16
+    ]
+   },
+   "Q": {
+    "int": [
+     8,
+     25
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "m": 40,
+   "v": 9,
+   "Q": 18,
+   "a": 5,
+   "b": 3
+  },
+  "stem": "The mean, the variance and the inter-quartile range of a set of numbers are ${{m}}$, ${{v}}$ and ${{Q}}$ respectively. If ${{a}}$ is added to each number of the set and each resulting number is then multiplied by ${{b}}$ to form a new set of numbers, find the mean, the variance and the inter-quartile range of the new set of numbers.",
+  "table": {
+   "header": [
+    "",
+    "Mean",
+    "Variance",
+    "Inter-quartile range"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{b*m}}",
+     "{{b*v}}",
+     "{{b*(Q + a)}}"
+    ],
+    [
+     "B.",
+     "{{b*m}}",
+     "{{b^2*v}}",
+     "{{b*(Q + a)}}"
+    ],
+    [
+     "C.",
+     "{{b*(m + a)}}",
+     "{{b*v}}",
+     "{{b*Q}}"
+    ],
+    [
+     "D.",
+     "{{b*(m + a)}}",
+     "{{b^2*v}}",
+     "{{b*Q}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "New number $={{b}}(x+{{a}})$.",
+   "New mean $={{b}}({{m}}+{{a}})={{b*(m + a)}}$",
+   "Adding a constant does not change the variance or the inter-quartile range; multiplying by ${{b}}$ multiplies the variance by ${{b^2}}$ and the inter-quartile range by ${{b}}$.",
+   "New variance $={{b^2}}({{v}})={{b^2*v}}$, new inter-quartile range $={{b}}({{Q}})={{b*Q}}$"
+  ]
+ }
+}

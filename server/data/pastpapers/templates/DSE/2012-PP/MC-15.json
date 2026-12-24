@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T": {
+    "choice": [
+     12,
+     8,
+     16,
+     20,
+     24
+    ]
+   }
+  },
+  "original": {
+   "T": 12
+  },
+  "stem": "In the figure, $O$ is the centre of the sector $OABC$. If the area of $\\triangle OAC$ is ${{T}}\\text{ cm}^2$, find the area of the segment $ABC$.",
+  "figure": {
+   "width": 200,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "B": [
+     "cosd(45)",
+     "sind(45)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "sector",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "C",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{T/4}}(\\pi-2)\\text{ cm}^2$",
+   "${{T/4}}(\\pi-1)\\text{ cm}^2$",
+   "${{T/2}}(\\pi-2)\\text{ cm}^2$",
+   "${{T/2}}(\\pi-1)\\text{ cm}^2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle AOC=90^\\circ$. Let $r\\text{ cm}$ be the radius. $\\dfrac12r^2={{T}}$, so $r^2={{2*T}}$.",
+   "Area of sector $=\\dfrac14\\pi({{2*T}})={{T/2}}\\pi$",
+   "Area of segment $={{T/2}}\\pi-{{T}}={{T/2}}(\\pi-2)\\text{ cm}^2$"
+  ]
+ }
+}

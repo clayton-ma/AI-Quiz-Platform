@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 3
+  },
+  "stem": "Make $a$ the subject of the formula $\\dfrac{ {{p}}+b}{1-a}={{q}}b$.",
+  "answer": "$a=\\dfrac{ {{q - 1|coef}}b-{{p}} }{ {{q}}b}$",
+  "steps": [
+   "${{p}}+b={{q}}b(1-a)={{q}}b-{{q}}ab$",
+   "${{q}}ab={{q}}b-b-{{p}}={{q - 1|coef}}b-{{p}}$",
+   "$a=\\dfrac{ {{q - 1|coef}}b-{{p}} }{ {{q}}b}$"
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure below shows the cumulative frequency polygons of the test score distributions $X$ and $Y$. Let $m_1$, $r_1$ and $s_1$ be the median, the range and the standard deviation of $X$ respectively while $m_2$, $r_2$ and $s_2$ be the median, the range and the standard deviation of $Y$ respectively. Which of the following are true?\nI. $m_1>m_2$\nII. $r_1>r_2$\nIII. $s_1>s_2$",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -0.6,
+    6.6,
+    -0.6,
+    6
+   ],
+   "axes": {
+    "x": "",
+    "y": "Cumulative frequency",
+    "origin": "0",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0.8,
+       0
+      ],
+      [
+       2.4,
+       0.9
+      ],
+      [
+       3.2,
+       3.4
+      ],
+      [
+       4,
+       4.6
+      ],
+      [
+       5.4,
+       5.3
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1.6
+      ],
+      [
+       3.6,
+       3
+      ],
+      [
+       4.4,
+       4.4
+      ],
+      [
+       5.8,
+       5.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.4
+     ],
+     "text": "Test score"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.65,
+      2.9
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.75,
+      2.3
+     ],
+     "text": "Y"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The polygon of $X$ lies to the left of that of $Y$ at half the total frequency, so $m_1<m_2$. I is false.",
+   "The polygon of $X$ starts at a much lower score than that of $Y$, while both end at about the same score. So $r_1>r_2$. II is true.",
+   "The polygon of $X$ rises less steeply, so its data are more dispersed: $s_1>s_2$. III is true."
+  ]
+ }
+}

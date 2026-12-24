@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 2,
+   "k": 6,
+   "c": 4,
+   "d": 3
+  },
+  "constraints": [
+   "a*k > c",
+   "b*k > d",
+   "a != c",
+   "b != d"
+  ],
+  "stem": "Simplify $\\dfrac{(m^{ {{a}} }n^{ {{-b}} })^{ {{k}} } }{m^{ {{c}} }n^{ {{-d}} } }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{m^{ {{a*k - c}} } }{n^{ {{b*k - d}} } }$",
+  "steps": [
+   "$\\dfrac{(m^{ {{a}} }n^{ {{-b}} })^{ {{k}} } }{m^{ {{c}} }n^{ {{-d}} } }=\\dfrac{m^{ {{a*k}} }n^{ {{-b*k}} } }{m^{ {{c}} }n^{ {{-d}} } }$",
+   "$=m^{ {{a*k}}-{{c}} }n^{ {{-b*k}}+{{d}} }=m^{ {{a*k - c}} }n^{ {{d - b*k}} }=\\dfrac{m^{ {{a*k - c}} } }{n^{ {{b*k - d}} } }$"
+  ]
+ }
+}

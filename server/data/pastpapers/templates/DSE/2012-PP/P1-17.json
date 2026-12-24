@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "N": {
+    "expr": "1 + b^2"
+   },
+   "k": {
+    "expr": "m*(1 + b^2)"
+   },
+   "q": {
+    "expr": "m*k"
+   }
+  },
+  "original": {
+   "b": 2,
+   "m": 2
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Express $\\dfrac{1}{1+{{b}}i}$ in the form of $a+bi$, where $a$ and $b$ are real numbers.",
+    "answer": "${{1/N|frac}}-{{b/N|frac}}i$",
+    "steps": [
+     "$\\dfrac{1}{1+{{b}}i}=\\dfrac{1-{{b}}i}{(1+{{b}}i)(1-{{b}}i)}=\\dfrac{1-{{b}}i}{ {{N}} }={{1/N|frac}}-{{b/N|frac}}i$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "The roots of the quadratic equation $x^2+px+q=0$ are $\\dfrac{ {{k}} }{1+{{b}}i}$ and $\\dfrac{ {{k}} }{1-{{b}}i}$. Find $p$ and $q$.",
+    "answer": "$p={{-2*m}}$, $q={{q}}$",
+    "steps": [
+     "By (a), $\\dfrac{ {{k}} }{1+{{b}}i}={{m}}-{{m*b}}i$ and $\\dfrac{ {{k}} }{1-{{b}}i}={{m}}+{{m*b}}i$.",
+     "Sum of roots $={{2*m}}=-p$, so $p={{-2*m}}$.",
+     "Product of roots $=({{m}})^2+({{m*b}})^2={{q}}=q$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the range of values of $r$ such that the quadratic equation $x^2+px+q=r$ has real roots.",
+    "answer": "$r\\ge {{m^2*b^2}}$",
+    "steps": [
+     "$x^2{{-2*m|sc}}x+({{q}}-r)=0$ has real roots when $\\Delta\\ge0$.",
+     "$({{-2*m}})^2-4(1)({{q}}-r)\\ge0$",
+     "$r\\ge{{m^2*b^2}}$"
+    ]
+   }
+  ]
+ }
+}

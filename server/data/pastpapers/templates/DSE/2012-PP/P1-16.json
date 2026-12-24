@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "G": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     3,
+     5
+    ]
+   },
+   "T": {
+    "expr": "combinations(B + G, n)"
+   },
+   "pb": {
+    "expr": "combinations(B, n)/T"
+   },
+   "pg": {
+    "expr": "combinations(G, n)/T"
+   }
+  },
+  "original": {
+   "B": 18,
+   "G": 12,
+   "n": 4
+  },
+  "constraints": [
+   "B != G"
+  ],
+  "stem": "There are ${{B}}$ boys and ${{G}}$ girls in a class. From the class, ${{n}}$ students are randomly selected to form the class committee.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the class committee consists of boys only.",
+    "answer": "${{pb|frac}}$",
+    "steps": [
+     "Required probability $=\\dfrac{C^{ {{B}} }_{ {{n}} } }{C^{ {{B + G}} }_{ {{n}} } }={{pb|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the class committee consists of at least $1$ boy and $1$ girl.",
+    "answer": "${{1 - pb - pg|frac}}$",
+    "steps": [
+     "Probability of girls only $=\\dfrac{C^{ {{G}} }_{ {{n}} } }{C^{ {{B + G}} }_{ {{n}} } }={{pg|frac}}$",
+     "Required probability $=1-{{pb|frac}}-{{pg|frac}}={{1 - pb - pg|frac}}$"
+    ]
+   }
+  ]
+ }
+}

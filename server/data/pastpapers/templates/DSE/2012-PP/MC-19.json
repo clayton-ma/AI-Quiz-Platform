@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     50,
+     70
+    ]
+   },
+   "ans": {
+    "expr": "4*th - 180"
+   },
+   "ABC": {
+    "expr": "180 - 2*th"
+   },
+   "Cx": {
+    "expr": "2*cosd(th)*cosd(th)"
+   },
+   "Cy": {
+    "expr": "2*cosd(th)*sind(th)"
+   }
+  },
+  "original": {
+   "th": 64
+  },
+  "constraints": [
+   "abs((ABC) - (90 - th/2)) > 1e-9",
+   "abs((ABC) - (th)) > 1e-9",
+   "abs((ABC) - (ans)) > 1e-9",
+   "abs((90 - th/2) - (th)) > 1e-9",
+   "abs((90 - th/2) - (ans)) > 1e-9",
+   "abs((th) - (ans)) > 1e-9",
+   "abs(th/2 - round(th/2)) < 1e-9"
+  ],
+  "stem": "In the figure, $AB=BC$ and $D$ is a point lying on $BC$ such that $CD=DE$. If $AB\\parallel CE$, find $\\angle CDE$.",
+  "figure": {
+   "width": 220,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     "Cx",
+     "Cy"
+    ],
+    "D": [
+     "Cx + 0.38*(1 - Cx)",
+     "Cy - 0.38*Cy"
+    ],
+    "E": [
+     "Cx + 0.76*cosd(180 - 2*th)",
+     "Cy"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "{{th}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ABC}}^\\circ$",
+    "value": "ABC"
+   },
+   {
+    "text": "${{90 - th/2}}^\\circ$",
+    "value": "90 - th/2"
+   },
+   {
+    "text": "${{th}}^\\circ$",
+    "value": "th"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$AB=BC$, so $\\angle BCA=\\angle BAC={{th}}^\\circ$ and $\\angle ABC=180^\\circ-2({{th}}^\\circ)={{ABC}}^\\circ$.",
+   "$AB\\parallel CE$, so $\\angle DCE=\\angle ABC={{ABC}}^\\circ$ (alt. $\\angle$s).",
+   "$CD=DE$, so $\\angle DEC=\\angle DCE={{ABC}}^\\circ$.",
+   "$\\angle CDE=180^\\circ-2({{ABC}}^\\circ)={{ans}}^\\circ$"
+  ]
+ }
+}

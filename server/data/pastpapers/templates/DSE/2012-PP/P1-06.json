@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "r2": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "r3": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "th": {
+    "int": [
+     100,
+     170
+    ]
+   }
+  },
+  "original": {
+   "r1": 13,
+   "r2": 14,
+   "r3": 15,
+   "th": 157
+  },
+  "constraints": [
+   "r1 != r3"
+  ],
+  "stem": "In a polar coordinate system, the polar coordinates of the points $A$, $B$ and $C$ are $({{r1}},{{th}}^\\circ)$, $({{r2}},{{th + 90}}^\\circ)$ and $({{r3}},{{th + 180}}^\\circ)$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Let $O$ be the pole. Are $A$, $O$ and $C$ collinear? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "$\\angle AOC={{th + 180}}^\\circ-{{th}}^\\circ=180^\\circ$",
+     "So $A$, $O$ and $C$ are collinear."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the area of $\\triangle ABC$.",
+    "answer": "${{(r1 + r3)*r2/2}}$",
+    "steps": [
+     "$\\angle AOB={{th + 90}}^\\circ-{{th}}^\\circ=90^\\circ$, so $OB\\perp AC$.",
+     "$AC=OA+OC={{r1}}+{{r3}}={{r1 + r3}}$",
+     "Area of $\\triangle ABC=\\dfrac12(AC)(OB)=\\dfrac12({{r1 + r3}})({{r2}})={{(r1 + r3)*r2/2}}$"
+    ]
+   }
+  ]
+ }
+}

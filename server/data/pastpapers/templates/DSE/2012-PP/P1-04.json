@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "int": [
+     12,
+     90
+    ]
+   },
+   "d": {
+    "choice": [
+     20,
+     10,
+     25,
+     15,
+     40
+    ]
+   },
+   "p": {
+    "choice": [
+     30,
+     20,
+     25,
+     10,
+     40,
+     50
+    ]
+   },
+   "W": {
+    "expr": "10*C"
+   },
+   "S": {
+    "expr": "W*(1 + p/100)"
+   },
+   "M": {
+    "expr": "S/(1 - d/100)"
+   }
+  },
+  "original": {
+   "C": 36,
+   "d": 20,
+   "p": 30
+  },
+  "constraints": [
+   "abs(S - round(S)) < 1e-9",
+   "abs(M - round(M)) < 1e-9"
+  ],
+  "stem": "The cost of a chair is $\\${{W}}$. If the chair is sold at a discount of ${{d}}\\%$ on its marked price, then the percentage profit is ${{p}}\\%$. Find the marked price of the chair.",
+  "answer": "$\\${{M}}$",
+  "steps": [
+   "Selling price $=\\${{W}}\\times(1+{{p}}\\%)=\\${{S}}$",
+   "Let $\\$x$ be the marked price. $x(1-{{d}}\\%)={{S}}$",
+   "$x=\\dfrac{ {{S}} }{ {{1 - d/100}} }={{M}}$. The marked price is $\\${{M}}$."
+  ]
+ }
+}

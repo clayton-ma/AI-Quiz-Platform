@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two numbers are randomly drawn at the same time from four cards numbered $2$, $3$, $5$ and $7$ respectively. Find the probability that the sum of the numbers drawn is a multiple of $4$.",
+  "choices": [
+   "$\\dfrac13$",
+   "$\\dfrac14$",
+   "$\\dfrac16$",
+   "$\\dfrac{5}{16}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The $6$ possible pairs have sums $5,7,9,8,10,12$.",
+   "The sums $8$ ($3+5$) and $12$ ($5+7$) are multiples of $4$.",
+   "Required probability $=\\dfrac26=\\dfrac13$"
+  ]
+ }
+}

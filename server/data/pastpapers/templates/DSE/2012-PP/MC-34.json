@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "b": 3,
+   "c": 3
+  },
+  "stem": "If $x$ is a real number, then the real part of $(x+{{b}}i)({{c}}+i)$ is",
+  "choices": [
+   "${{c}}x$.",
+   "$x+{{b}}$.",
+   "${{c}}x+{{b}}$.",
+   "${{c}}x-{{b}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(x+{{b}}i)({{c}}+i)={{c}}x+xi+{{b*c}}i+{{b}}i^2=({{c}}x-{{b}})+(x+{{b*c}})i$",
+   "The real part is ${{c}}x-{{b}}$."
+  ]
+ }
+}

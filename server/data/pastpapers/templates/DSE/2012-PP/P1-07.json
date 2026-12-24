@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     20,
+     50
+    ],
+    "step": 2
+   }
+  },
+  "original": {
+   "th": 36
+  },
+  "stem": "In Figure 1, $BD$ is a diameter of the circle $ABCD$. If $AB=AC$ and $\\angle BDC={{th}}^\\circ$, find $\\angle ABD$.",
+  "figure": {
+   "width": 230,
+   "caption": "Figure 1",
+   "points": {
+    "B": [
+     "cosd(-30)",
+     "sind(-30)"
+    ],
+    "D": [
+     "cosd(150)",
+     "sind(150)"
+    ],
+    "C": [
+     "cosd(-30 - 2*th)",
+     "sind(-30 - 2*th)"
+    ],
+    "A": [
+     "cosd(150 - th)",
+     "sind(150 - th)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "C",
+     "label": "{{th}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "D"
+    }
+   ]
+  },
+  "answer": "${{th/2}}^\\circ$",
+  "steps": [
+   "$\\angle BAC=\\angle BDC={{th}}^\\circ$ ($\\angle$s in the same segment)",
+   "$AB=AC$, so $\\angle ABC=\\dfrac{180^\\circ-{{th}}^\\circ}{2}={{90 - th/2}}^\\circ$ (base $\\angle$s, isos. $\\triangle$)",
+   "$\\angle BCD=90^\\circ$ ($\\angle$ in semicircle), so $\\angle DBC=180^\\circ-90^\\circ-{{th}}^\\circ={{90 - th}}^\\circ$ ($\\angle$ sum of $\\triangle$)",
+   "$\\angle ABD=\\angle ABC-\\angle DBC={{90 - th/2}}^\\circ-{{90 - th}}^\\circ={{th/2}}^\\circ$"
+  ]
+ }
+}

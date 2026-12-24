@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right prism $ABCDEF$ with a right-angled triangle as the cross-section. $A$, $B$, $E$ and $F$ lie on the horizontal ground. $G$ is a point lying on $AB$ such that $AG:GB=5:3$. If $\\angle DAE=a$, $\\angle CBF=b$, $\\angle CGF=c$ and $\\angle DGE=d$, which of the following is true?",
+  "figure": {
+   "width": 340,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "G": [
+     5,
+     0
+    ],
+    "B": [
+     8,
+     0
+    ],
+    "E": [
+     2,
+     1.2
+    ],
+    "F": [
+     10,
+     1.2
+    ],
+    "D": [
+     2,
+     4
+    ],
+    "C": [
+     10,
+     4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "E",
+     "to": "D",
+     "label": "a"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "F",
+     "to": "C",
+     "label": "b"
+    },
+    {
+     "type": "angle",
+     "at": "G",
+     "from": "F",
+     "to": "C",
+     "label": "c"
+    },
+    {
+     "type": "angle",
+     "at": "G",
+     "from": "D",
+     "to": "E",
+     "label": "d"
+    }
+   ]
+  },
+  "choices": [
+   "$a>c>d$",
+   "$a>d>c$",
+   "$c>b>d$",
+   "$c>d>b$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $h=DE=CF$. Then $\\tan a=\\dfrac{h}{AE}$, $\\tan b=\\dfrac{h}{BF}$, $\\tan c=\\dfrac{h}{GF}$ and $\\tan d=\\dfrac{h}{GE}$.",
+   "$AE=BF$, so $a=b$. Also $GF=\\sqrt{BF^2+GB^2}>BF$, so $c<b=a$.",
+   "$AG>GB$, so $GE=\\sqrt{AE^2+AG^2}>\\sqrt{BF^2+GB^2}=GF$, giving $d<c$.",
+   "Hence $a>c>d$."
+  ]
+ }
+}

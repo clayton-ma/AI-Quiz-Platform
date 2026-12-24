@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 4
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $\\log_3 t$ and $\\log_3 x$. If $x=kt^a$, then $k=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    "-p - 2",
+    2.6,
+    "-q - 2",
+    2.6
+   ],
+   "axes": {
+    "x": "",
+    "y": "log₃ x",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-q*(x + p)/p",
+     "domain": [
+      "-p - 1.4",
+      "min(1.6, 1.8*p/q)"
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "-p",
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      "-q"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-p + 0.1",
+      -0.5
+     ],
+     "text": "−{{p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      "-q"
+     ],
+     "text": "−{{q}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -0.55
+     ],
+     "text": "log₃ t"
+    }
+   ]
+  },
+  "choices": [
+   "${{3^(-q)|frac}}$.",
+   "${{3^q}}$.",
+   "$\\dfrac{ {{-q}} }{ {{p}} }$.",
+   "$\\dfrac{ {{-p}} }{ {{q}} }$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\log_3 x=\\log_3 k+a\\log_3 t$, so the intercept on the $\\log_3 x$-axis is $\\log_3 k$.",
+   "$\\log_3 k={{-q}}$, so $k=3^{ {{-q}} }={{3^(-q)|frac}}$."
+  ]
+ }
+}

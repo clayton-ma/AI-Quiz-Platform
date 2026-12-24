@@ -1,0 +1,188 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "bn": {
+    "int": [
+     6,
+     14
+    ]
+   },
+   "o": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "k": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "pr": {
+    "int": [
+     6,
+     14
+    ]
+   },
+   "n": {
+    "expr": "a + bn + o + k + pr"
+   },
+   "ang": {
+    "expr": "360*o/n"
+   },
+   "m": {
+    "expr": "o*n/(n - 2*o)"
+   },
+   "ok": {
+    "expr": "abs(m - round(m)) < 1e-9 ? 1 : 0"
+   }
+  },
+  "original": {
+   "a": 6,
+   "bn": 11,
+   "o": 5,
+   "k": 8,
+   "pr": 10
+  },
+  "constraints": [
+   "abs(ang - round(ang)) < 1e-9",
+   "n > 2*o",
+   "k != a",
+   "k != o"
+  ],
+  "stem": "The bar chart below shows the distribution of the most favourite fruits of the students in a group. It is given that each student has only one most favourite fruit.\n\nIf a student is randomly selected from the group, then the probability that the most favourite fruit is apple is ${{a/n|frac}}$.",
+  "figure": {
+   "width": 360,
+   "equal": false,
+   "vary": false,
+   "caption": "Distribution of the most favourite fruits of the students in the group",
+   "view": [
+    -0.6,
+    6,
+    -2.4,
+    16.5
+   ],
+   "axes": {
+    "x": "",
+    "y": "Number of students",
+    "origin": false,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "bars",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "heights": [
+      "a",
+      "bn",
+      "o",
+      "k",
+      "pr"
+     ],
+     "width": 0.45,
+     "labels": [
+      "Apple",
+      "Banana",
+      "Orange",
+      "Papaya",
+      "Pear"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      "a + 0.9"
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      "bn + 0.9"
+     ],
+     "text": "{{bn}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      "o + 0.9"
+     ],
+     "text": "{{o}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      "k + 0.9"
+     ],
+     "text": "k"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      "pr + 0.9"
+     ],
+     "text": "{{pr}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -2
+     ],
+     "text": "Fruit"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "Let $n$ be the number of students. $\\dfrac{ {{a}} }{n}={{a/n|frac}}$, so $n={{n}}$.",
+     "$k={{n}}-{{a}}-{{bn}}-{{o}}-{{pr}}={{k}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose that the above distribution is represented by a pie chart. Find the angle of the sector representing that the most favourite fruit is orange.",
+    "answer": "${{ang}}^\\circ$",
+    "steps": [
+     "Required angle $=\\dfrac{ {{o}} }{ {{n}} }\\times360^\\circ={{ang}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Some new students now join the group and the most favourite fruit of each of these students is orange. Will the angle of the sector representing that the most favourite fruit is orange be doubled? Explain your answer.",
+    "answer": "{{ok ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "Let $m$ be the number of new students. Suppose the angle is doubled: $\\dfrac{ {{o}}+m}{ {{n}}+m}\\times360^\\circ={{2*ang}}^\\circ$.",
+     "${{360}}({{o}}+m)={{2*ang}}({{n}}+m)$, so ${{360 - 2*ang}}m={{2*ang*n - 360*o}}$ and $m={{m|frac}}$.",
+     "{{ok ? \"Since m is a positive integer, the angle will be doubled when that number of new students join.\" : \"Since m is not an integer, the angle will not be doubled.\"}}"
+    ]
+   }
+  ]
+ }
+}

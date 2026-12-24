@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "S": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "k": 2,
+   "S": 1
+  },
+  "stem": "In the figure, $ABCD$ is a rectangle. $E$ is the mid-point of $BC$. $F$ is a point lying on $CD$ such that $DF={{k}}CF$. If the area of $\\triangle CEF$ is ${{S}}\\text{ cm}^2$, then the area of $\\triangle AEF$ is",
+  "figure": {
+   "width": 250,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     6,
+     3.6
+    ],
+    "D": [
+     0,
+     3.6
+    ],
+    "E": [
+     6,
+     1.8
+    ],
+    "F": [
+     "6*k/(k + 1)",
+     3.6
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "E",
+      "F"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "${{k*S}}\\text{ cm}^2$.",
+   "${{(k + 1)*S}}\\text{ cm}^2$.",
+   "${{(k + 2)*S}}\\text{ cm}^2$.",
+   "${{(2*k + 2)*S}}\\text{ cm}^2$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $AB=w$ and $BC=h$. Then $CF=\\dfrac{w}{ {{k + 1}} }$, $DF=\\dfrac{ {{k}}w}{ {{k + 1}} }$ and $CE=BE=\\dfrac h2$.",
+   "Area of $\\triangle CEF=\\dfrac12\\cdot\\dfrac{w}{ {{k + 1}} }\\cdot\\dfrac h2=\\dfrac{wh}{ {{4*(k + 1)}} }={{S}}$, so $wh={{4*(k + 1)*S}}$.",
+   "Area of $\\triangle AEF=wh-\\triangle ADF-\\triangle ABE-\\triangle CEF={{4*(k + 1)*S}}-{{2*k*S}}-{{(k + 1)*S}}-{{S}}={{(k + 2)*S}}\\text{ cm}^2$"
+  ]
+ }
+}

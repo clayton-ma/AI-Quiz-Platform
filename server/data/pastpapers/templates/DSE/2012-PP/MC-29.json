@@ -1,0 +1,381 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lo": {
+    "int": [
+     140,
+     160
+    ],
+    "step": 5
+   },
+   "g1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g2": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "g3": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "g4": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "q1": {
+    "expr": "lo + 5*g1"
+   },
+   "md": {
+    "expr": "q1 + 5*g2"
+   },
+   "q3": {
+    "expr": "md + 5*g3"
+   },
+   "hi": {
+    "expr": "q3 + 5*g4"
+   },
+   "T": {
+    "expr": "md - 5"
+   }
+  },
+  "original": {
+   "lo": 155,
+   "g1": 2,
+   "g2": 2,
+   "g3": 1,
+   "g4": 1
+  },
+  "stem": "The box-and-whisker diagram below shows the distribution of the heights (in cm) of some students. Which of the following is/are true?\nI. The height of the tallest student is ${{q3}}\\text{ cm}$.\nII. The inter-quartile range of the distribution is ${{q3 - q1}}\\text{ cm}$.\nIII. Less than half of the students are taller than ${{T}}\\text{ cm}$.",
+  "figure": {
+   "width": 440,
+   "equal": false,
+   "vary": false,
+   "view": [
+    "lo - 6",
+    "hi + 24",
+    -0.6,
+    2.2
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "lo + 0",
+      0
+     ],
+     "to": [
+      "lo + 0",
+      "lo + 0 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 5",
+      0
+     ],
+     "to": [
+      "lo + 5",
+      "lo + 5 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 10",
+      0
+     ],
+     "to": [
+      "lo + 10",
+      "lo + 10 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 15",
+      0
+     ],
+     "to": [
+      "lo + 15",
+      "lo + 15 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 20",
+      0
+     ],
+     "to": [
+      "lo + 20",
+      "lo + 20 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 25",
+      0
+     ],
+     "to": [
+      "lo + 25",
+      "lo + 25 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 30",
+      0
+     ],
+     "to": [
+      "lo + 30",
+      "lo + 30 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 35",
+      0
+     ],
+     "to": [
+      "lo + 35",
+      "lo + 35 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 40",
+      0
+     ],
+     "to": [
+      "lo + 40",
+      "lo + 40 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 45",
+      0
+     ],
+     "to": [
+      "lo + 45",
+      "lo + 45 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo + 50",
+      0
+     ],
+     "to": [
+      "lo + 50",
+      "lo + 50 <= hi ? 1.9 : 0"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo - 5",
+      0
+     ],
+     "to": [
+      "hi + 6",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "hi + 15",
+      0.1
+     ],
+     "text": "Height (cm)"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 0",
+      -0.3
+     ],
+     "text": "{{lo + 0 <= hi ? lo + 0 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 5",
+      -0.3
+     ],
+     "text": "{{lo + 5 <= hi ? lo + 5 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 10",
+      -0.3
+     ],
+     "text": "{{lo + 10 <= hi ? lo + 10 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 15",
+      -0.3
+     ],
+     "text": "{{lo + 15 <= hi ? lo + 15 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 20",
+      -0.3
+     ],
+     "text": "{{lo + 20 <= hi ? lo + 20 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 25",
+      -0.3
+     ],
+     "text": "{{lo + 25 <= hi ? lo + 25 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 30",
+      -0.3
+     ],
+     "text": "{{lo + 30 <= hi ? lo + 30 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 35",
+      -0.3
+     ],
+     "text": "{{lo + 35 <= hi ? lo + 35 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 40",
+      -0.3
+     ],
+     "text": "{{lo + 40 <= hi ? lo + 40 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 45",
+      -0.3
+     ],
+     "text": "{{lo + 45 <= hi ? lo + 45 : \"\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "lo + 50",
+      -0.3
+     ],
+     "text": "{{lo + 50 <= hi ? lo + 50 : \"\"}}"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       0.6
+      ],
+      [
+       "q3",
+       0.6
+      ],
+      [
+       "q3",
+       1.4
+      ],
+      [
+       "q1",
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      0.6
+     ],
+     "to": [
+      "md",
+      1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "lo",
+      1
+     ],
+     "to": [
+      "q1",
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      1
+     ],
+     "to": [
+      "hi",
+      1
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The tallest student is ${{hi}}\\text{ cm}$ tall. I is false.",
+   "Inter-quartile range $={{q3}}-{{q1}}={{q3 - q1}}\\text{ cm}$. II is true.",
+   "The median is ${{md}}\\text{ cm}>{{T}}\\text{ cm}$, so at least half of the students are taller than ${{T}}\\text{ cm}$. III is false."
+  ]
+ }
+}

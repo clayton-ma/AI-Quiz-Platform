@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The amount of investment of a commercial firm in the 1st year is $\\$4\\,000\\,000$. The amount of investment in each successive year is $r\\%$ less than the previous year. The amount of investment in the 4th year is $\\$1\\,048\\,576$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $r$.",
+    "answer": "$r=36$",
+    "steps": [
+     "$4\\,000\\,000(1-r\\%)^3=1\\,048\\,576$",
+     "$(1-r\\%)^3=0.262144$, so $1-r\\%=0.64$ and $r=36$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "The revenue made by the firm in the 1st year is $\\$2\\,000\\,000$. The revenue made in each successive year is $20\\%$ less than the previous year. Find the least number of years needed for the total revenue made by the firm to exceed $\\$9\\,000\\,000$.",
+    "answer": "$11$",
+    "steps": [
+     "$\\dfrac{2\\,000\\,000(1-0.8^n)}{1-0.8}>9\\,000\\,000$",
+     "$0.8^n<0.1$, so $n>\\dfrac{\\log0.1}{\\log0.8}\\approx10.32$.",
+     "The least number of years is $11$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Will the total revenue made by the firm exceed $\\$10\\,000\\,000$? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Total revenue $<\\dfrac{2\\,000\\,000}{1-0.8}=10\\,000\\,000$ (sum to infinity).",
+     "So the total revenue will not exceed $\\$10\\,000\\,000$."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 4,
+    "text": "The manager of the firm claims that the total revenue made by the firm will exceed the total amount of investment. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "In the first $m$ years, revenue minus investment $=\\dfrac{2\\,000\\,000(1-0.8^m)}{0.2}-\\dfrac{4\\,000\\,000(1-0.64^m)}{0.36}$",
+     "$=10\\,000\\,000\\left[(1-0.8^m)-\\dfrac{10}{9}(1-(0.8^m)^2)\\right]=\\dfrac{10\\,000\\,000}{9}\\left[10(0.8^m)^2-9(0.8^m)-1\\right]$",
+     "$=\\dfrac{10\\,000\\,000}{9}(10(0.8^m)+1)(0.8^m-1)<0$ since $0<0.8^m<1$.",
+     "So the revenue never exceeds the investment. The claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

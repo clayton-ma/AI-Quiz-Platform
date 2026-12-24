@@ -1,0 +1,159 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "L2": {
+    "expr": "a^2 + d^2"
+   },
+   "g": {
+    "expr": "gcd((d - c)^2, a^2 + d^2)"
+   },
+   "N1": {
+    "expr": "(d - c)^2/g"
+   },
+   "N2": {
+    "expr": "(a^2 + d^2)/g"
+   },
+   "t": {
+    "expr": "(d - c)*d/(a^2 + d^2)"
+   },
+   "Bx": {
+    "expr": "a*t"
+   },
+   "By": {
+    "expr": "d - d*t"
+   }
+  },
+  "original": {
+   "a": 6,
+   "d": 12,
+   "c": 4
+  },
+  "constraints": [
+   "d - c >= 3",
+   "c >= 2",
+   "N2 <= 99"
+  ],
+  "stem": "In Figure 3, $OABC$ is a circle. It is given that $AB$ produced and $OC$ produced meet at $D$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "caption": "Figure 3",
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "a",
+     0
+    ],
+    "D": [
+     0,
+     "d"
+    ],
+    "C": [
+     0,
+     "c"
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      "a/2",
+      "c/2"
+     ],
+     "r": "sqrt(a^2 + c^2)/2"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down a pair of similar triangles in Figure 3.",
+    "answer": "$\\triangle BCD\\sim\\triangle OAD$",
+    "steps": [
+     "$\\angle CDB=\\angle ADO$ (common $\\angle$) and $\\angle DCB=\\angle DAO$ (ext. $\\angle$, cyclic quad.), so $\\triangle BCD\\sim\\triangle OAD$ (AA)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "Suppose that $\\angle AOD=90^\\circ$. A rectangular coordinate system, with $O$ as the origin, is introduced in Figure 3 so that the coordinates of $A$ and $D$ are $({{a}},0)$ and $(0,{{d}})$ respectively. If the ratio of the area of $\\triangle BCD$ to the area of $\\triangle OAD$ is ${{N1}}:{{N2}}$, find the coordinates of $C$.",
+    "answer": "$(0,{{c}})$",
+    "steps": [
+     "Let $(0,h)$ be the coordinates of $C$. By (a), $\\left(\\dfrac{CD}{AD}\\right)^2=\\dfrac{ {{N1}} }{ {{N2}} }$.",
+     "$\\dfrac{({{d}}-h)^2}{ {{a}}^2+{{d}}^2}=\\dfrac{ {{N1}} }{ {{N2}} }$, so $({{d}}-h)^2={{(d - c)^2}}$.",
+     "$h={{c}}$ or $h={{2*d - c}}$ (rejected, as $C$ lies on $OD$). So $C=(0,{{c}})$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find the equation of the circle $OABC$.",
+    "answer": "$x^2+y^2-{{a}}x-{{c}}y=0$",
+    "steps": [
+     "$\\angle AOC=90^\\circ$, so $AC$ is a diameter (converse of $\\angle$ in semicircle).",
+     "Centre $=\\left({{a/2}},{{c/2}}\\right)$, radius$^2=\\left({{a/2}}\\right)^2+\\left({{c/2}}\\right)^2={{(a^2 + c^2)/4}}$",
+     "Equation: $(x-{{a/2}})^2+(y-{{c/2}})^2={{(a^2 + c^2)/4}}$, i.e. $x^2+y^2-{{a}}x-{{c}}y=0$."
+    ]
+   }
+  ]
+ }
+}

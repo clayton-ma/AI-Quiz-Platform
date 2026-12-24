@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a1": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "a2": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b1": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "b2": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "xA": {
+    "expr": "-a1"
+   },
+   "yA": {
+    "expr": "a2"
+   },
+   "xB": {
+    "expr": "-b2"
+   },
+   "yB": {
+    "expr": "b1"
+   },
+   "P0": {
+    "expr": "2*(xB - xA)"
+   },
+   "Q0": {
+    "expr": "2*(yB - yA)"
+   },
+   "R0": {
+    "expr": "xA^2 + yA^2 - xB^2 - yB^2"
+   },
+   "g": {
+    "expr": "gcd(gcd(P0, Q0), R0)*(P0 > 0 ? 1 : -1)"
+   },
+   "P": {
+    "expr": "P0/g"
+   },
+   "Q": {
+    "expr": "Q0/g"
+   },
+   "R": {
+    "expr": "R0/g"
+   }
+  },
+  "original": {
+   "a1": -3,
+   "a2": 4,
+   "b1": -5,
+   "b2": -2
+  },
+  "constraints": [
+   "P0 != 0",
+   "Q0 != 0",
+   "R0 != 0"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{a1}},{{a2}})$ and $({{b1}},{{b2}})$ respectively. $A'$ is the reflection image of $A$ with respect to the $y$-axis. $B$ is rotated anticlockwise about the origin $O$ through $90^\\circ$ to $B'$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the coordinates of $A'$ and $B'$.",
+    "answer": "$A'=({{xA}},{{yA}})$, $B'=({{xB}},{{yB}})$",
+    "steps": [
+     "Reflecting in the $y$-axis: $(x,y)\\to(-x,y)$, so $A'=({{xA}},{{yA}})$.",
+     "Rotating anticlockwise through $90^\\circ$: $(x,y)\\to(-y,x)$, so $B'=({{xB}},{{yB}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Let $P$ be a moving point in the rectangular coordinate plane such that $P$ is equidistant from $A'$ and $B'$. Find the equation of the locus of $P$.",
+    "answer": "${{P|coef}}x{{Q|sc}}y{{R|signed}}=0$",
+    "steps": [
+     "Let $(x,y)$ be the coordinates of $P$. $PA'=PB'$:",
+     "$(x-({{xA}}))^2+(y-({{yA}}))^2=(x-({{xB}}))^2+(y-({{yB}}))^2$",
+     "${{P0|coef}}x{{Q0|sc}}y{{R0|signed}}=0$",
+     "The equation of the locus is ${{P|coef}}x{{Q|sc}}y{{R|signed}}=0$."
+    ]
+   }
+  ]
+ }
+}

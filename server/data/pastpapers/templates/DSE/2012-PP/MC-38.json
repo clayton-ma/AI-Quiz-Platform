@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "P": {
+    "choice": [
+     135,
+     120,
+     150,
+     105
+    ]
+   },
+   "th": {
+    "expr": "90 - P"
+   }
+  },
+  "original": {
+   "A": 2,
+   "P": 135
+  },
+  "stem": "Let $a$ be a constant and $-90^\\circ<\\theta<90^\\circ$. If the figure shows the graph of $y=a\\sin(x^\\circ+\\theta)$, then",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -40,
+    330,
+    "-1.35*A",
+    "1.45*A"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "A*sin((x + th)*pi/180)",
+     "domain": [
+      -15,
+      300
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "A"
+     ],
+     "to": [
+      "P",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "P",
+      0
+     ],
+     "to": [
+      "P",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -10,
+      "A"
+     ],
+     "text": "{{A}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "P",
+      "-0.2*A"
+     ],
+     "text": "{{P}}"
+    }
+   ]
+  },
+  "choices": [
+   "$a={{-A}}$ and $\\theta={{th}}^\\circ$.",
+   "$a={{-A}}$ and $\\theta={{-th}}^\\circ$.",
+   "$a={{A}}$ and $\\theta={{th}}^\\circ$.",
+   "$a={{A}}$ and $\\theta={{-th}}^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The maximum value is ${{A}}$ and the graph rises through the $x$-axis near the origin like $\\sin$, so $a={{A}}$.",
+   "The maximum occurs at $x={{P}}$, so ${{P}}^\\circ+\\theta=90^\\circ$ and $\\theta={{th}}^\\circ$."
+  ]
+ }
+}

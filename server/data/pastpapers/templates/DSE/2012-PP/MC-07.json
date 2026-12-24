@@ -1,0 +1,177 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "x0": {
+    "int": [
+     1,
+     7
+    ]
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 3,
+   "x0": 2
+  },
+  "constraints": [
+   "p != q",
+   "x0 < p"
+  ],
+  "stem": "In the figure, the $x$-intercepts of the straight lines $L_1$ and $L_2$ are ${{p}}$ while the $y$-intercepts of the straight lines $L_2$ and $L_3$ are ${{q}}$. Which of the following are true?\nI. The equation of $L_1$ is $x={{p}}$.\nII. The slope of $L_2$ is ${{q/p|frac}}$.\nIII. The point $({{x0}},{{q}})$ lies on $L_3$.",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "vary": false,
+   "view": [
+    "-0.3*p",
+    "1.75*p",
+    "-0.6*q",
+    "1.75*q"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "P0": [
+     "p",
+     0
+    ],
+    "Q0": [
+     0,
+     "q"
+    ],
+    "U": [
+     "p",
+     "1.4*q"
+    ],
+    "Rr": [
+     "1.5*p",
+     0
+    ],
+    "Y": [
+     0,
+     "1.5*q"
+    ],
+    "Rq": [
+     "1.5*p",
+     "q"
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "p",
+      "-0.5*q"
+     ],
+     "to": [
+      "p",
+      "1.6*q"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-0.25*p",
+      "q"
+     ],
+     "to": [
+      "1.6*p",
+      "q"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "q*(1 - x/p)",
+     "domain": [
+      "-0.25*p",
+      "1.45*p"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "Q0",
+     "from": "Rq",
+     "to": "Y",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "P0",
+     "from": "Rr",
+     "to": "U",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.1*p",
+      "0.85*q"
+     ],
+     "text": "{{q}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.93*p",
+      "-0.15*q"
+     ],
+     "text": "{{p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.08*p",
+      "-0.5*q"
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.5*p",
+      "-0.42*q"
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.68*p",
+      "q"
+     ],
+     "text": "L₃"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: $L_1$ is vertical through $({{p}},0)$, so its equation is $x={{p}}$. True.",
+   "II: $L_2$ passes through $({{p}},0)$ and $(0,{{q}})$, so its slope is $\\dfrac{ {{q}}-0}{0-{{p}} }=-{{q/p|frac}}$. False.",
+   "III: $L_3$ is horizontal with equation $y={{q}}$, so $({{x0}},{{q}})$ lies on it. True."
+  ]
+ }
+}

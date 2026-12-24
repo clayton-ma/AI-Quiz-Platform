@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "u": 3,
+   "v": 7,
+   "c": 2
+  },
+  "constraints": [
+   "gcd(u, v) == 1"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "${{u*u}}x^2-{{2*u*v}}xy+{{v*v}}y^2$,",
+    "answer": "$({{u}}x-{{v}}y)^2$",
+    "steps": [
+     "${{u*u}}x^2-{{2*u*v}}xy+{{v*v}}y^2=({{u}}x)^2-2({{u}}x)({{v}}y)+({{v}}y)^2=({{u}}x-{{v}}y)^2$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "${{u*u}}x^2-{{2*u*v}}xy+{{v*v}}y^2-{{c*u}}x+{{c*v}}y$.",
+    "answer": "$({{u}}x-{{v}}y)({{u}}x-{{v}}y-{{c}})$",
+    "steps": [
+     "${{u*u}}x^2-{{2*u*v}}xy+{{v*v}}y^2-{{c*u}}x+{{c*v}}y=({{u}}x-{{v}}y)^2-{{c}}({{u}}x-{{v}}y)$",
+     "$=({{u}}x-{{v}}y)({{u}}x-{{v}}y-{{c}})$"
+    ]
+   }
+  ]
+ }
+}

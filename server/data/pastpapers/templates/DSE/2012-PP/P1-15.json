@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "int": [
+     40,
+     70
+    ]
+   },
+   "s": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "zM": {
+    "int": [
+     -3,
+     -1
+    ]
+   },
+   "zJ": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "M": {
+    "expr": "mu + zM*s"
+   },
+   "J": {
+    "expr": "mu + zJ*s"
+   }
+  },
+  "original": {
+   "mu": 48,
+   "s": 6,
+   "zM": -2,
+   "zJ": 3
+  },
+  "constraints": [
+   "J <= 100",
+   "M >= 10"
+  ],
+  "stem": "The mean score of a class of students in a test is ${{mu}}$ marks. The scores of Mary and John in the test are ${{M}}$ marks and ${{J}}$ marks respectively. The standard score of Mary in the test is ${{zM}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the standard score of John in the test.",
+    "answer": "${{zJ}}$",
+    "steps": [
+     "Let $s$ be the standard deviation. $\\dfrac{ {{M}}-{{mu}} }{s}={{zM}}$, so $s={{s}}$.",
+     "Standard score of John $=\\dfrac{ {{J}}-{{mu}} }{ {{s}} }={{zJ}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "A student, David, withdraws from the class and his test score is then deleted. It is given that his test score is ${{mu}}$ marks. Will there be any change in the standard score of John due to the deletion of the test score of David? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "David's score equals the mean, so the mean is unchanged.",
+     "The sum of squares of the deviations is unchanged while the number of students decreases by $1$, so the standard deviation increases.",
+     "Hence the standard score of John decreases, i.e. it changes."
+    ]
+   }
+  ]
+ }
+}

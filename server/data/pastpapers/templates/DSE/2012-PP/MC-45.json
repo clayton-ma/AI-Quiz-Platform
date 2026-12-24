@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $A$ be a group of numbers $\\{\\alpha,\\beta,\\gamma,\\delta\\}$ and $B$ be another group of numbers $\\{\\alpha+2,\\beta+2,\\mu+2,\\gamma+2,\\delta+2\\}$, where $\\alpha<\\beta<\\mu<\\gamma<\\delta$. Which of the following must be true?\nI. The median of $A$ is smaller than that of $B$.\nII. The range of $A$ and the range of $B$ are the same.\nIII. The standard deviation of $A$ is greater than that of $B$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "I: median of $A=\\dfrac{\\beta+\\gamma}{2}$ and median of $B=\\mu+2$. For example, $\\{0,1,9,10\\}$ and $\\mu=1.1$ give $5>3.1$. Not necessarily true.",
+   "II: range of $B=(\\delta+2)-(\\alpha+2)=\\delta-\\alpha$, the range of $A$. True.",
+   "III: $B$ is $A$ shifted by $2$ (same spread) together with one extra datum $\\mu+2$ lying between the two middle data, i.e. close to the mean. Adding such a datum decreases the standard deviation. True."
+  ]
+ }
+}

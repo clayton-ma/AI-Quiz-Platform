@@ -1,0 +1,211 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pi": {
+    "choice": [
+     16,
+     9,
+     5
+    ]
+   },
+   "g": {
+    "choice": [
+     9,
+     16,
+     5
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     14
+    ]
+   },
+   "p": {
+    "expr": "pi"
+   },
+   "c": {
+    "expr": "12 - a"
+   },
+   "d": {
+    "expr": "p - b"
+   },
+   "AE": {
+    "expr": "sqrt(p^2 + 144)"
+   },
+   "EH": {
+    "expr": "sqrt(g^2 + 144)"
+   },
+   "ans": {
+    "expr": "AE + EH + p + g"
+   },
+   "D1": {
+    "expr": "2*(p + g + 12)"
+   },
+   "D2": {
+    "expr": "6*(p + g)"
+   },
+   "D3": {
+    "expr": "AE + EH"
+   },
+   "yF": {
+    "expr": "a + 0.45*c"
+   }
+  },
+  "original": {
+   "pi": 16,
+   "g": 9,
+   "a": 4,
+   "b": 8
+  },
+  "constraints": [
+   "d >= 2",
+   "p != g",
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "In the figure, $AB={{a}}\\text{ cm}$, $BC={{b}}\\text{ cm}$, $CD={{c}}\\text{ cm}$, $DE={{d}}\\text{ cm}$ and $FG={{g}}\\text{ cm}$. Find the perimeter of $\\triangle AEH$.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     "a"
+    ],
+    "C": [
+     "b",
+     "a"
+    ],
+    "D": [
+     "b",
+     12
+    ],
+    "E": [
+     "p",
+     12
+    ],
+    "F": [
+     "p",
+     "yF"
+    ],
+    "G": [
+     "p + g",
+     "yF"
+    ],
+    "H": [
+     "p + g",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "H",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "E",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "F",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "G",
+     "from": "F",
+     "to": "H",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "H",
+     "from": "G",
+     "to": "A",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans}}\\text{ cm}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D1}}\\text{ cm}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "Let $A=(0,0)$. Then $E=({{b}}+{{d}},{{a}}+{{c}})=({{p}},12)$ and $H=({{p}}+{{g}},0)=({{p + g}},0)$.",
+   "$AE=\\sqrt{ {{p}}^2+12^2}={{AE}}\\text{ cm}$, $EH=\\sqrt{ {{g}}^2+12^2}={{EH}}\\text{ cm}$, $AH={{p + g}}\\text{ cm}$",
+   "Perimeter $={{AE}}+{{EH}}+{{p + g}}={{ans}}\\text{ cm}$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

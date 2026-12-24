@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "h": {
+    "expr": "i == 1 ? 12 : (i == 2 ? 8 : (i == 3 ? 24 : (i == 4 ? 15 : (i == 5 ? 12 : 20))))"
+   },
+   "R": {
+    "expr": "i == 1 ? 13 : (i == 2 ? 10 : (i == 3 ? 25 : (i == 4 ? 17 : (i == 5 ? 15 : 25))))"
+   },
+   "r0": {
+    "expr": "sqrt(R^2 - h^2)"
+   },
+   "e": {
+    "expr": "R - r0"
+   },
+   "ans": {
+    "expr": "2*R - e"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "constraints": [
+   "abs((R) - (2*e)) > 1e-9",
+   "abs((R) - (ans)) > 1e-9",
+   "abs((R) - (2*R)) > 1e-9",
+   "abs((2*e) - (ans)) > 1e-9",
+   "abs((2*e) - (2*R)) > 1e-9",
+   "abs((ans) - (2*R)) > 1e-9"
+  ],
+  "stem": "In the figure, $A$ is the common centre of the two circles. $BC$ is a chord of the larger circle and touches the smaller circle at $D$. $AD$ produced meets the larger circle at $E$. $F$ is a point lying on the smaller circle such that $E$, $D$, $A$ and $F$ are collinear. If $BC={{2*h}}\\text{ cm}$ and $DE={{e}}\\text{ cm}$, then $EF=$",
+  "figure": {
+   "width": 210,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     "r0"
+    ],
+    "E": [
+     0,
+     "R"
+    ],
+    "F": [
+     0,
+     "-r0"
+    ],
+    "C": [
+     "-h",
+     "r0"
+    ],
+    "B": [
+     "h",
+     "r0"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": "R"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": "r0"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{R}}\\text{ cm}$.",
+    "value": "R"
+   },
+   {
+    "text": "${{2*e}}\\text{ cm}$.",
+    "value": "2*e"
+   },
+   {
+    "text": "${{ans}}\\text{ cm}$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{2*R}}\\text{ cm}$.",
+    "value": "2*R"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$AD\\perp BC$ (tangent $\\perp$ radius), so $BD=\\dfrac{ {{2*h}} }{2}={{h}}\\text{ cm}$ ($\\perp$ from centre bisects chord).",
+   "Let $R\\text{ cm}$ be the radius of the larger circle. $AD=R-{{e}}$ and $R^2={{h}}^2+(R-{{e}})^2$, so $R={{R}}$.",
+   "$AF=AD={{R}}-{{e}}={{r0}}\\text{ cm}$, so $EF=DE+2AD={{e}}+2({{r0}})={{ans}}\\text{ cm}$."
+  ]
+ },
+ "notes": "Distractor D differs from the paper."
+}

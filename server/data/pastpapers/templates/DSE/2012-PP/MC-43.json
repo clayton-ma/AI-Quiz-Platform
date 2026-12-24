@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "N": {
+    "expr": "n + 2"
+   }
+  },
+  "original": {
+   "n": 8
+  },
+  "stem": "Mary, Tom and ${{n}}$ other students participate in a solo singing contest. If each participant performs once only and the order of performance is randomly arranged, find the probability that Mary performs just after Tom.",
+  "choices": [
+   "$\\dfrac12$",
+   "${{1/N|frac}}$",
+   "${{2/(N*(N - 1))|frac}}$",
+   "${{1/(N*(N - 1))|frac}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Treat \"Tom then Mary\" as one unit: there are ${{N - 1}}!$ arrangements out of ${{N}}!$.",
+   "Required probability $=\\dfrac{ {{N - 1}}!}{ {{N}}!}={{1/N|frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c3": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "c4": {
+    "int": [
+     8,
+     16
+    ]
+   },
+   "R": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "N": {
+    "expr": "R + c3 - c4 - 1"
+   }
+  },
+  "original": {
+   "c3": 8,
+   "c4": 12,
+   "R": 9
+  },
+  "constraints": [
+   "c4 > c3",
+   "R < c4",
+   "N >= 2"
+  ],
+  "stem": "The following table shows the distribution of the numbers of online hours spent by a group of children on a certain day.\n\nIt is given that $r$ and $s$ are positive numbers.",
+  "table": {
+   "header": [
+    "Number of online hours",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "rows": [
+    [
+     "Number of children",
+     "r",
+     "{{c3}}",
+     "{{c4}}",
+     "s"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the least possible value and the greatest possible value of the inter-quartile range of the distribution.",
+    "answer": "Least $=0$, greatest $=3$",
+    "steps": [
+     "If $s$ is very large, both quartiles are $5$; if $r$ is very large, both quartiles are $2$. The least possible inter-quartile range is $5-5=0$ (or $2-2=0$).",
+     "If both $r$ and $s$ are very large, the lower quartile is $2$ and the upper quartile is $5$. The greatest possible inter-quartile range is $5-2=3$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If $r={{R}}$ and the median of the distribution is $3$, how many possible values of $s$ are there? Explain your answer.",
+    "answer": "${{N}}$",
+    "steps": [
+     "Since $r={{R}}$ and the median is $3$, we need ${{R}}+{{c3}}>{{c4}}+s$.",
+     "So $s<{{R + c3 - c4}}$, i.e. $s=1,2,\\ldots,{{N}}$.",
+     "There are ${{N}}$ possible values of $s$."
+    ]
+   }
+  ]
+ }
+}

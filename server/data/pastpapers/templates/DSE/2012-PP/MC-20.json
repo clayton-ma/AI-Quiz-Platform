@@ -1,0 +1,321 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "be": {
+    "int": [
+     10,
+     40
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "45 + be/2"
+   },
+   "dx": {
+    "expr": "cosd(180 - 2*be)"
+   },
+   "dy": {
+    "expr": "sind(180 - 2*be)"
+   },
+   "cx": {
+    "expr": "cosd(90 - be)"
+   },
+   "cy": {
+    "expr": "sind(90 - be)"
+   },
+   "s": {
+    "expr": "2*dy/((cx + 1)*dy - cy*(dx - 1))"
+   }
+  },
+  "original": {
+   "be": 24
+  },
+  "constraints": [
+   "abs((2*be) - (90 - be)) > 1e-9",
+   "abs((2*be) - (45 + be)) > 1e-9",
+   "abs((2*be) - (ans)) > 1e-9",
+   "abs((90 - be) - (45 + be)) > 1e-9",
+   "abs((90 - be) - (ans)) > 1e-9",
+   "abs((45 + be) - (ans)) > 1e-9"
+  ],
+  "stem": "In the figure, $O$ is the centre of the semi-circle $ABCD$. $AC$ and $BD$ intersect at $E$. If $AD\\parallel OC$, then $\\angle AED=$",
+  "figure": {
+   "width": 260,
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     "cx",
+     "cy"
+    ],
+    "D": [
+     "dx",
+     "dy"
+    ],
+    "E": [
+     "-1 + s*(cx + 1)",
+     "s*cy"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       0.997,
+       0.078
+      ],
+      [
+       0.988,
+       0.156
+      ],
+      [
+       0.972,
+       0.233
+      ],
+      [
+       0.951,
+       0.309
+      ],
+      [
+       0.924,
+       0.383
+      ],
+      [
+       0.891,
+       0.454
+      ],
+      [
+       0.853,
+       0.522
+      ],
+      [
+       0.809,
+       0.588
+      ],
+      [
+       0.76,
+       0.649
+      ],
+      [
+       0.707,
+       0.707
+      ],
+      [
+       0.649,
+       0.76
+      ],
+      [
+       0.588,
+       0.809
+      ],
+      [
+       0.522,
+       0.853
+      ],
+      [
+       0.454,
+       0.891
+      ],
+      [
+       0.383,
+       0.924
+      ],
+      [
+       0.309,
+       0.951
+      ],
+      [
+       0.233,
+       0.972
+      ],
+      [
+       0.156,
+       0.988
+      ],
+      [
+       0.078,
+       0.997
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       -0.078,
+       0.997
+      ],
+      [
+       -0.156,
+       0.988
+      ],
+      [
+       -0.233,
+       0.972
+      ],
+      [
+       -0.309,
+       0.951
+      ],
+      [
+       -0.383,
+       0.924
+      ],
+      [
+       -0.454,
+       0.891
+      ],
+      [
+       -0.522,
+       0.853
+      ],
+      [
+       -0.588,
+       0.809
+      ],
+      [
+       -0.649,
+       0.76
+      ],
+      [
+       -0.707,
+       0.707
+      ],
+      [
+       -0.76,
+       0.649
+      ],
+      [
+       -0.809,
+       0.588
+      ],
+      [
+       -0.853,
+       0.522
+      ],
+      [
+       -0.891,
+       0.454
+      ],
+      [
+       -0.924,
+       0.383
+      ],
+      [
+       -0.951,
+       0.309
+      ],
+      [
+       -0.972,
+       0.233
+      ],
+      [
+       -0.988,
+       0.156
+      ],
+      [
+       -0.997,
+       0.078
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "{{be}}°"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "A",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{2*be}}^\\circ$.",
+    "value": "2*be"
+   },
+   {
+    "text": "${{45 + be}}^\\circ$.",
+    "value": "45 + be"
+   },
+   {
+    "text": "${{ans}}^\\circ$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{90 - be}}^\\circ$.",
+    "value": "90 - be"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle ADB=90^\\circ$ ($\\angle$ in semicircle), so $\\angle DAB=90^\\circ-{{be}}^\\circ={{90 - be}}^\\circ$.",
+   "$AD\\parallel OC$, so $\\angle COB=\\angle DAB={{90 - be}}^\\circ$ (corr. $\\angle$s).",
+   "$\\angle CAB=\\dfrac12\\angle COB={{(90 - be)/2}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference)",
+   "$\\angle AED=\\angle EAB+\\angle EBA={{(90 - be)/2}}^\\circ+{{be}}^\\circ={{ans}}^\\circ$ (ext. $\\angle$ of $\\triangle$)"
+  ]
+ },
+ "notes": "Distractor B differs from the paper."
+}

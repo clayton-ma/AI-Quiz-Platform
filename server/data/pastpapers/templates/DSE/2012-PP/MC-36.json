@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     12,
+     5,
+     7,
+     3,
+     20
+    ]
+   }
+  },
+  "original": {
+   "n": 12
+  },
+  "stem": "Let $b>1$. If $a=\\log_{ {{n}} }b$, then $\\dfrac1a=$",
+  "choices": [
+   "$\\log_b\\dfrac{1}{ {{n}} }$.",
+   "$\\log_b {{n}}$.",
+   "$\\log_{ {{n}} }\\dfrac1b$.",
+   "$\\dfrac{1}{\\log_b {{n}} }$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$a=\\log_{ {{n}} }b=\\dfrac{\\log b}{\\log {{n}} }$",
+   "$\\dfrac1a=\\dfrac{\\log {{n}} }{\\log b}=\\log_b {{n}}$"
+  ]
+ }
+}

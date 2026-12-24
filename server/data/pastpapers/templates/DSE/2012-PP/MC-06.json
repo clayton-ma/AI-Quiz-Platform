@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 3
+  },
+  "stem": "Let $k$ be a constant. If the quadratic equation ${{a}}x^2+2kx-k=0$ has equal roots, then $k=$",
+  "choices": [
+   "${{-a}}$.",
+   "${{a}}$.",
+   "${{-a}}$ or $0$.",
+   "$0$ or ${{a}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Equal roots: $\\Delta=(2k)^2-4({{a}})(-k)=0$",
+   "$4k^2+{{4*a}}k=0$, so $4k(k+{{a}})=0$.",
+   "$k={{-a}}$ or $k=0$"
+  ]
+ }
+}
