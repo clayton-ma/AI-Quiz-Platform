@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Bag $X$ contains $1$ white ball and $3$ red balls while bag $Y$ contains $3$ yellow balls and $6$ red balls. A ball is randomly drawn from bag $X$ and put into bag $Y$. If a ball is now randomly drawn from bag $Y$, then the probability that the ball drawn is red is",
+  "choices": [
+   "$\\dfrac12$.",
+   "$\\dfrac23$.",
+   "$\\dfrac{21}{40}$.",
+   "$\\dfrac{27}{40}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "White moved: $\\dfrac14\\times\\dfrac{6}{10}=\\dfrac{6}{40}$",
+   "Red moved: $\\dfrac34\\times\\dfrac{7}{10}=\\dfrac{21}{40}$",
+   "Total $=\\dfrac{27}{40}$"
+  ]
+ }
+}

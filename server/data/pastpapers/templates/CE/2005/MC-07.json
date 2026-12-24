@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 3
+  },
+  "stem": "If $\\begin{cases}\\beta=\\alpha^2-{{q}}\\\\\\beta={{p}}\\alpha-{{q}}\\end{cases}$, then $\\beta=$",
+  "choices": [
+   "${{p}}$.",
+   "${{p^2 - q}}$.",
+   "$0$ or ${{p}}$.",
+   "${{-q}}$ or ${{p^2 - q}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha^2-{{q}}={{p}}\\alpha-{{q}}\\Rightarrow\\alpha(\\alpha-{{p}})=0\\Rightarrow\\alpha=0$ or ${{p}}$.",
+   "$\\beta={{-q}}$ or ${{p}}^2-{{q}}={{p^2 - q}}$"
+  ]
+ }
+}

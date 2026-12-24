@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "choice": [
+     -2,
+     -3,
+     -4,
+     -5
+    ]
+   },
+   "t": {
+    "choice": [
+     -3,
+     -2,
+     2,
+     3
+    ]
+   },
+   "T5": {
+    "expr": "t*rr^3"
+   }
+  },
+  "original": {
+   "rr": -4,
+   "t": -3
+  },
+  "stem": "If the 2nd term and the 5th term of a geometric sequence are ${{t}}$ and ${{T5}}$ respectively, then the common ratio of the sequence is",
+  "choices": [
+   "${{2*rr}}$.",
+   "${{rr}}$.",
+   "${{-rr}}$.",
+   "${{-2*rr}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{T(5)}{T(2)}=r^3=\\dfrac{ {{T5}} }{ {{t}} }={{rr^3}}$",
+   "$r={{rr}}$"
+  ]
+ }
+}

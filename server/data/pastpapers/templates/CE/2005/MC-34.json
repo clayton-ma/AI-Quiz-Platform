@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the mean of five numbers $15$, $x+4$, $x+1$, $2x-7$ and $x-3$ is $6$, then the mode of the five numbers is",
+  "choices": [
+   "$1$.",
+   "$4$.",
+   "$5$.",
+   "$15$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$15+(x+4)+(x+1)+(2x-7)+(x-3)=5\\times6$",
+   "$5x+10=30\\Rightarrow x=4$",
+   "The numbers are $15,8,5,1,1$: the mode is $1$."
+  ]
+ }
+}

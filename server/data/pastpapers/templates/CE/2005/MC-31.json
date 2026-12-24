@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$A(2,5)$ and $B(6,-3)$ are two points. If $P$ is a point lying on the straight line $x=y$ such that $AP=PB$, then the coordinates of $P$ are",
+  "choices": [
+   "$(-2,-2)$.",
+   "$(-2,4)$.",
+   "$(1,1)$.",
+   "$(4,1)$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $P=(t,t)$: $(t-2)^2+(t-5)^2=(t-6)^2+(t+3)^2$",
+   "$-14t+29=-6t+45\\Rightarrow t=-2$",
+   "$P=(-2,-2)$"
+  ]
+ }
+}

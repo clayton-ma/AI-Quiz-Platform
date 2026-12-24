@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If a fair die is thrown three times, then the probability that the three numbers thrown are all different is",
+  "choices": [
+   "$\\dfrac59$.",
+   "$\\dfrac{17}{18}$.",
+   "$\\dfrac{125}{216}$.",
+   "$\\dfrac{215}{216}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac66\\times\\dfrac56\\times\\dfrac46=\\dfrac{120}{216}=\\dfrac59$"
+  ]
+ }
+}

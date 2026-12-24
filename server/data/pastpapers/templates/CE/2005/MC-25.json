@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a circle. If $AC$ is a diameter of the circle and $AB=BD$, then $\\angle CAD=$",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     0.618,
+     1.9021
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     1.618,
+     -1.1756
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "A",
+     "label": "54°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$18^\\circ$.",
+   "$21^\\circ$.",
+   "$27^\\circ$.",
+   "$36^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AB=BD$, so $\\angle BAD=\\angle BDA=54^\\circ$.",
+   "$\\angle ADC=90^\\circ$ ($\\angle$ in semicircle), so $\\angle BDC=36^\\circ$ and $\\angle BAC=\\angle BDC=36^\\circ$ ($\\angle$s in the same segment).",
+   "$\\angle CAD=54^\\circ-36^\\circ=18^\\circ$"
+  ]
+ }
+}

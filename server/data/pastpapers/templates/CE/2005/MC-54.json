@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the circle passing through $A(0,8)$ and $B(0,2)$ touches the positive $x$-axis. The equation of the circle is",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     8
+    ],
+    "B": [
+     0,
+     2
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "view": [
+    -1.5,
+    10.5,
+    -1.5,
+    11
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      4,
+      5
+     ],
+     "r": 5
+    }
+   ]
+  },
+  "choices": [
+   "$x^2+y^2-8x-10y+16=0$.",
+   "$x^2+y^2+8x+10y+16=0$.",
+   "$x^2+y^2-10x-10y+16=0$.",
+   "$x^2+y^2+10x+10y+16=0$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The centre lies on $y=\\dfrac{8+2}{2}=5$, and the circle touches the $x$-axis, so the radius is $5$.",
+   "Centre $(h,5)$ with $h>0$: $h^2+(8-5)^2=25\\Rightarrow h=4$.",
+   "$(x-4)^2+(y-5)^2=25\\Rightarrow x^2+y^2-8x-10y+16=0$"
+  ]
+ }
+}

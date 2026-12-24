@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $B$, $C$ and $D$ are three points on a horizontal plane such that $\\angle CBD=90^\\circ$. If $AB$ is a vertical pole, then $\\angle BCD=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "B": [
+     0,
+     0,
+     0
+    ],
+    "C": [
+     -3.2,
+     -1.3256,
+     0
+    ],
+    "D": [
+     0.7654,
+     -1.8478,
+     0
+    ],
+    "A": [
+     0,
+     0,
+     2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$15^\\circ$.",
+   "$30^\\circ$.",
+   "$45^\\circ$.",
+   "$60^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In the figure $\\angle ACB=30^\\circ$ and $\\angle ADB=45^\\circ$. Let $AB=h$.",
+   "$BC=\\dfrac{h}{\\tan30^\\circ}=\\sqrt3h$ and $BD=\\dfrac{h}{\\tan45^\\circ}=h$.",
+   "$\\tan\\angle BCD=\\dfrac{BD}{BC}=\\dfrac{1}{\\sqrt3}\\Rightarrow\\angle BCD=30^\\circ$"
+  ]
+ }
+}

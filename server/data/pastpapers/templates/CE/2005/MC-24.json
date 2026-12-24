@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a circle. $AB$ produced and $DC$ produced meet at $E$. If $AC$ and $BD$ intersect at $F$, then $\\angle ABD=$",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.6581,
+     -1.1184
+    ],
+    "B": [
+     -0.8767,
+     1.7976
+    ],
+    "C": [
+     0.8767,
+     1.7976
+    ],
+    "D": [
+     1.6581,
+     -1.1184
+    ],
+    "E": [
+     0,
+     5.0692
+    ],
+    "F": [
+     0,
+     0.7891
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "A",
+     "to": "D",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "A",
+     "to": "D",
+     "label": "82°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$41^\\circ$.",
+   "$52^\\circ$.",
+   "$56^\\circ$.",
+   "$60^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle ABD=x$ and $\\angle BDC=y$. Then $\\angle ACD=x$ ($\\angle$s in the same segment).",
+   "In $\\triangle FCD$: $\\angle AFD=\\angle FCD+\\angle FDC$ (ext. $\\angle$), so $x+y=82^\\circ$.",
+   "In $\\triangle EBD$: $\\angle ABD=\\angle E+\\angle BDE$ (ext. $\\angle$), so $x-y=30^\\circ$.",
+   "$x=56^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ACE$ and $BDF$ are straight lines. If the areas of the quadrilaterals $ABDC$ and $CDFE$ are $16\\text{ cm}^2$ and $5\\text{ cm}^2$ respectively, then the length of $AB$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -2.5,
+     6
+    ],
+    "B": [
+     2.5,
+     6
+    ],
+    "C": [
+     -1.5,
+     2
+    ],
+    "D": [
+     1.5,
+     2
+    ],
+    "E": [
+     -1,
+     0
+    ],
+    "F": [
+     1,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      6
+     ],
+     "to": [
+      0.5,
+      6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.25,
+      6
+     ],
+     "to": [
+      2.5,
+      6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      2
+     ],
+     "to": [
+      0.3,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.15,
+      2
+     ],
+     "to": [
+      1.5,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      0.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      0
+     ],
+     "to": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.45
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.45
+     ],
+     "text": "2 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$4.5\\text{ cm}$.",
+   "$5\\text{ cm}$.",
+   "$5.5\\text{ cm}$.",
+   "$6\\text{ cm}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Produce $AE$ and $BF$ to meet at $O$. The triangles on $EF$, $CD$ and $AB$ are similar, so their areas are in the ratio $EF^2:CD^2:AB^2$.",
+   "Area on $EF=4k$, area on $CD=9k$, so $CDFE=5k=5\\Rightarrow k=1$.",
+   "Area on $AB=9+16=25=AB^2\\times k\\Rightarrow AB=5\\text{ cm}$"
+  ]
+ }
+}

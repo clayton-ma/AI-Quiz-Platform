@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "m": 3
+  },
+  "stem": "If the quadratic equation $kx^2+{{2*m}}x+({{2*m}}-k)=0$ has equal roots, then $k=$",
+  "choices": [
+   "${{-2*m}}$.",
+   "${{-m}}$.",
+   "${{m}}$.",
+   "${{2*m}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\Delta={{4*m^2}}-4k({{2*m}}-k)=0$",
+   "$k^2-{{2*m}}k+{{m^2}}=0\\Rightarrow(k-{{m}})^2=0\\Rightarrow k={{m}}$"
+  ]
+ }
+}

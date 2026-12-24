@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. The coordinates of $B$ are",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     -1,
+     4
+    ],
+    "B": [
+     4,
+     5
+    ],
+    "C": [
+     2,
+     -1
+    ],
+    "D": [
+     -3,
+     -2
+    ]
+   },
+   "labels": [
+    "B"
+   ],
+   "view": [
+    -5,
+    6,
+    -3.2,
+    6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      4.4
+     ],
+     "text": "A(−1, 4)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -1.6
+     ],
+     "text": "C(2, −1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.6,
+      -2.7
+     ],
+     "text": "D(−3, −2)"
+    }
+   ]
+  },
+  "choices": [
+   "$(3,2)$.",
+   "$(3,5)$.",
+   "$(4,5)$.",
+   "$(4,6)$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The diagonals of a parallelogram bisect each other, so $B=A+C-D$.",
+   "$B=(-1+2+3,\\ 4-1+2)=(4,5)$"
+  ]
+ }
+}

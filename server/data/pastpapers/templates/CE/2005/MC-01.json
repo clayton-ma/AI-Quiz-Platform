@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$a\\cdot a(a+a)=$",
+  "choices": [
+   "$a^4$.",
+   "$2a^3$.",
+   "$a^3+a$.",
+   "$3a^2+a$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$a+a=2a$",
+   "$a\\cdot a\\cdot2a=2a^3$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\sin(90^\\circ-x)+\\cos(x+180^\\circ)=$",
+  "choices": [
+   "$0$.",
+   "$-2\\cos x$.",
+   "$\\sin x+\\cos x$.",
+   "$\\sin x-\\cos x$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\sin(90^\\circ-x)=\\cos x$ and $\\cos(x+180^\\circ)=-\\cos x$.",
+   "Sum $=0$"
+  ]
+ }
+}

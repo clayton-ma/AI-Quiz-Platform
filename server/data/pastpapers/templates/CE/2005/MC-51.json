@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a circle. If $\\overset{\\frown}{AB}:\\overset{\\frown}{BC}:\\overset{\\frown}{CD}:\\overset{\\frown}{DA}=1:2:3:3$ and $E$ is a point lying on $BD$, then $\\angle CAE=$",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.9696,
+     -0.3473
+    ],
+    "B": [
+     1.2856,
+     -1.5321
+    ],
+    "C": [
+     -1.2856,
+     -1.5321
+    ],
+    "D": [
+     -0.684,
+     1.8794
+    ],
+    "E": [
+     -0.0824,
+     0.8373
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "A",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   "$45^\\circ$.",
+   "$50^\\circ$.",
+   "$55^\\circ$.",
+   "$60^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The arcs are $40^\\circ,80^\\circ,120^\\circ,120^\\circ$ of the whole $360^\\circ$, so $\\angle ABD=\\dfrac{120^\\circ}{2}=60^\\circ$ and $\\angle BAC=\\dfrac{80^\\circ}{2}=40^\\circ$.",
+   "In $\\triangle ABE$ ($\\angle AEB=30^\\circ$): $\\angle BAE=180^\\circ-60^\\circ-30^\\circ=90^\\circ$.",
+   "$\\angle CAE=90^\\circ-40^\\circ=50^\\circ$"
+  ]
+ }
+}

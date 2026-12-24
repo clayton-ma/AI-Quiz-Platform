@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $AC=BD$ and $AB\\parallel DC$, how many pairs of similar triangles are there in the figure?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.5,
+     2
+    ],
+    "B": [
+     1.5,
+     2
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     -3,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$2$ pairs",
+   "$3$ pairs",
+   "$4$ pairs",
+   "$5$ pairs"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$ABCD$ is an isosceles trapezium. Let the diagonals meet at $X$.",
+   "Similar pairs: $\\triangle ABX\\sim\\triangle CDX$, $\\triangle AXD\\cong\\triangle BXC$, $\\triangle ABD\\cong\\triangle BAC$ and $\\triangle ADC\\cong\\triangle BCD$.",
+   "That is $4$ pairs."
+  ]
+ }
+}

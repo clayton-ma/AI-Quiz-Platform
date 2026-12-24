@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\theta$ is an acute angle. Find $\\theta$ correct to the nearest degree.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     3,
+     0
+    ],
+    "T": [
+     3.31,
+     4.99
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "L",
+     "to": "R",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.5
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.65,
+      2.4
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$35^\\circ$",
+   "$50^\\circ$",
+   "$56^\\circ$",
+   "$57^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Sine formula: $\\dfrac{\\sin\\theta}{5}=\\dfrac{\\sin30^\\circ}{3}\\Rightarrow\\sin\\theta=\\dfrac56$",
+   "$\\theta\\approx56.4^\\circ\\approx56^\\circ$ (acute)"
+  ]
+ }
+}

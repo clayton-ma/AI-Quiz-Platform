@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\cos\\theta=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     6,
+     0
+    ],
+    "T": [
+     5.25,
+     2.9047
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.5
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      1.85
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.95,
+      1.6
+     ],
+     "text": "3"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac18$.",
+   "$\\dfrac14$.",
+   "$\\dfrac78$.",
+   "$\\dfrac74$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Cosine formula: $\\cos\\theta=\\dfrac{6^2+6^2-3^2}{2(6)(6)}=\\dfrac{63}{72}$",
+   "$=\\dfrac78$"
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$, $F$ and $G$ are points lying on $BC$, $CD$ and $DA$ respectively. $AE$ and $AF$ divide $\\angle BAD$ into three equal parts and $BG$ bisects $\\angle ABC$. If $AE$ and $AF$ intersect $BG$ at $H$ and $I$ respectively, then $\\angle GIF+\\angle GHE=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     5.5,
+     3
+    ],
+    "D": [
+     1.5,
+     3
+    ],
+    "E": [
+     4.9589,
+     1.9177
+    ],
+    "F": [
+     3.2978,
+     3
+    ],
+    "G": [
+     1.789,
+     3.5779
+    ],
+    "H": [
+     3.2285,
+     1.2485
+    ],
+    "I": [
+     2.5606,
+     2.3293
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    }
+   ]
+  },
+  "choices": [
+   "$120^\\circ$.",
+   "$150^\\circ$.",
+   "$180^\\circ$.",
+   "$210^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle BAD=3\\alpha$. Then $\\angle ABC=180^\\circ-3\\alpha$ and $\\angle ABG=90^\\circ-\\dfrac32\\alpha$.",
+   "$\\angle GIF=\\angle AIB=180^\\circ-2\\alpha-\\left(90^\\circ-\\dfrac32\\alpha\\right)=90^\\circ-\\dfrac12\\alpha$ (vert. opp. $\\angle$s)",
+   "$\\angle GHE=\\angle AHB=180^\\circ-\\alpha-\\left(90^\\circ-\\dfrac32\\alpha\\right)=90^\\circ+\\dfrac12\\alpha$",
+   "Sum $=180^\\circ$"
+  ]
+ }
+}

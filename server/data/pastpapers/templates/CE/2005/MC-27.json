@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a square. If $CEF$ is an equilateral triangle, then $\\angle CBF=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     -2.8177,
+     0.2465
+    ],
+    "B": [
+     -1.2856,
+     1.5321
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     -1.5321,
+     -1.2856
+    ],
+    "E": [
+     1.9696,
+     -0.3473
+    ],
+    "F": [
+     1.2856,
+     1.5321
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "C",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8624,
+      -0.5279
+     ],
+     "to": [
+      -0.6696,
+      -0.7577
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9588,
+      -0.3213
+     ],
+     "to": [
+      1.0108,
+      -0.0259
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "D",
+     "label": "130°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "F"
+    }
+   ]
+  },
+  "choices": [
+   "$45^\\circ$.",
+   "$50^\\circ$.",
+   "$60^\\circ$.",
+   "$80^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle BCF=360^\\circ-90^\\circ-130^\\circ-60^\\circ=80^\\circ$ ($\\angle$s at a pt.)",
+   "$CB=CD$ and $CF=CE$; in the figure $CD=CE$, so $CB=CF$.",
+   "$\\angle CBF=\\dfrac{180^\\circ-80^\\circ}{2}=50^\\circ$"
+  ]
+ }
+}

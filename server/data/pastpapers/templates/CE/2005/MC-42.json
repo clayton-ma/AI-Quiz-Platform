@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If four arithmetic means are inserted between $12$ and $27$, then the sum of the four arithmetic means is",
+  "choices": [
+   "$78$.",
+   "$90$.",
+   "$105$.",
+   "$117$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The six terms $12,\\dots,27$ form an arithmetic sequence with sum $\\dfrac{6(12+27)}{2}=117$.",
+   "Sum of the four means $=117-12-27=78$"
+  ]
+ }
+}

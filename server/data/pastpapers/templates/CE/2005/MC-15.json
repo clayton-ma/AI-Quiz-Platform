@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the bearing of $P$ from $Q$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     -2.1384,
+     1.0896
+    ]
+   },
+   "labels": [
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      1.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.1
+     ],
+     "text": "North"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      0
+     ],
+     "text": "East"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": "Q",
+     "label": "27°"
+    }
+   ]
+  },
+  "choices": [
+   "$\\text{N}27^\\circ\\text{W}$.",
+   "$\\text{S}27^\\circ\\text{E}$.",
+   "$\\text{N}63^\\circ\\text{W}$.",
+   "$\\text{S}63^\\circ\\text{E}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$Q$ is $27^\\circ$ north of west from $P$, i.e. the bearing of $Q$ from $P$ is $\\text{N}63^\\circ\\text{W}$.",
+   "The opposite direction: the bearing of $P$ from $Q$ is $\\text{S}63^\\circ\\text{E}$."
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x^2+2ax+8\\equiv(x+a)^2+b$, then $b=$",
+  "choices": [
+   "$8$.",
+   "$a^2+8$.",
+   "$a^2-8$.",
+   "$8-a^2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(x+a)^2+b=x^2+2ax+a^2+b$",
+   "Compare constants: $a^2+b=8\\Rightarrow b=8-a^2$"
+  ]
+ }
+}

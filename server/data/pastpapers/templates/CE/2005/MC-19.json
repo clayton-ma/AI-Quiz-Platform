@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OAB$ is a sector of radius $2\\text{ cm}$. If the length of $\\overset{\\frown}{AB}$ is $3\\pi\\text{ cm}$, then the area of the sector $OAB$ is",
+  "figure": {
+   "width": 160,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     0,
+     -2
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "sector",
+     "center": "O",
+     "r": 2,
+     "from": -90,
+     "to": 180
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      1.6
+     ],
+     "text": "3π cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{3\\pi}{2}\\text{ cm}^2$.",
+   "$3\\pi\\text{ cm}^2$.",
+   "$4\\pi\\text{ cm}^2$.",
+   "$6\\pi\\text{ cm}^2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Area of a sector $=\\dfrac12\\times\\text{radius}\\times\\text{arc length}$.",
+   "$=\\dfrac12(2)(3\\pi)=3\\pi\\text{ cm}^2$"
+  ]
+ }
+}

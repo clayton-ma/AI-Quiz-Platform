@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the origin. If the equation of the circle passing through $O$, $A$, $B$ and $C$ is $(x+3)^2+(y-4)^2=25$, then the area of the rectangle $OABC$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -6,
+     0
+    ],
+    "B": [
+     -6,
+     8
+    ],
+    "C": [
+     0,
+     8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "view": [
+    -9,
+    2.5,
+    -1.5,
+    9.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      -3,
+      4
+     ],
+     "r": 5
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": [
+      0,
+      0
+     ],
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": [
+      0,
+      0
+     ],
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "$36$.",
+   "$48$.",
+   "$50$.",
+   "$64$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "On the $x$-axis ($y=0$): $(x+3)^2=9\\Rightarrow x=0$ or $-6$, so $A=(-6,0)$.",
+   "On the $y$-axis ($x=0$): $(y-4)^2=16\\Rightarrow y=0$ or $8$, so $C=(0,8)$.",
+   "Area $=6\\times8=48$"
+  ]
+ }
+}

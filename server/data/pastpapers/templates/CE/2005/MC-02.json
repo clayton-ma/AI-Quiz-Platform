@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a=1-2b$, then $b=$",
+  "choices": [
+   "$\\dfrac{a-1}{2}$.",
+   "$\\dfrac{a+1}{2}$.",
+   "$\\dfrac{-1-a}{2}$.",
+   "$\\dfrac{1-a}{2}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$2b=1-a$",
+   "$b=\\dfrac{1-a}{2}$"
+  ]
+ }
+}

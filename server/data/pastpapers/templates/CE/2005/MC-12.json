@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Peter sold two flats for $\\$999\\,999$ each. He lost $10\\%$ on one and gained $10\\%$ on the other. After the two transactions, Peter",
+  "choices": [
+   "gained $\\$10\\,101$.",
+   "gained $\\$20\\,202$.",
+   "lost $\\$10\\,101$.",
+   "lost $\\$20\\,202$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Costs: $\\dfrac{999\\,999}{0.9}=\\$1\\,111\\,110$ and $\\dfrac{999\\,999}{1.1}=\\$909\\,090$.",
+   "Total cost $=\\$2\\,020\\,200$; total income $=\\$1\\,999\\,998$.",
+   "He lost $\\$20\\,202$."
+  ]
+ }
+}

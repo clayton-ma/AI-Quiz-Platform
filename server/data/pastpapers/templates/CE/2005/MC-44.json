@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le x\\le360^\\circ$, how many distinct roots does the equation $\\cos x(\\sin x-1)=0$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos x=0\\Rightarrow x=90^\\circ,270^\\circ$",
+   "$\\sin x=1\\Rightarrow x=90^\\circ$ (already counted)",
+   "There are $2$ distinct roots."
+  ]
+ }
+}

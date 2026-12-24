@@ -1,0 +1,158 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right triangular prism. Find the volume of the prism.",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "view": [
+    -1.6,
+    11.6,
+    -1.4,
+    6.4
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       1.5,
+       2.5981
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      10.6,
+      3.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      2.5981
+     ],
+     "to": [
+      6.1,
+      5.7981
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.1,
+      5.7981
+     ],
+     "to": [
+      10.6,
+      3.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.6,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      3.2
+     ],
+     "to": [
+      10.6,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      3.2
+     ],
+     "to": [
+      6.1,
+      5.7981
+     ],
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      1.5,
+      2.5981
+     ],
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1,
+      1.9
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.6
+     ],
+     "text": "6 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.6,
+      1.4
+     ],
+     "text": "8 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$36\\text{ cm}^3$",
+   "$72\\text{ cm}^3$",
+   "$36\\sqrt3\\text{ cm}^3$",
+   "$72\\sqrt3\\text{ cm}^3$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Area of the cross-section $=\\dfrac12(3)(6)\\sin60^\\circ=\\dfrac{9\\sqrt3}{2}\\text{ cm}^2$",
+   "Volume $=\\dfrac{9\\sqrt3}{2}\\times8=36\\sqrt3\\text{ cm}^3$"
+  ]
+ }
+}

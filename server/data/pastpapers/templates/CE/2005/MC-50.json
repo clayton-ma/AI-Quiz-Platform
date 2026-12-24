@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle and $AOC$ is a straight line. If $AB$ and $BC$ are tangents to the circle such that $AB=3$ and $BC=4$, then the radius of the circle is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "O": [
+     1.7143,
+     1.7143
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1.7143
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "point",
+     "at": "O"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac32$.",
+   "$\\dfrac{12}{7}$.",
+   "$2$.",
+   "$\\dfrac52$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$O$ is at distance $r$ from both $AB$ and $BC$.",
+   "Area of $\\triangle ABC=$ area of $\\triangle OAB+$ area of $\\triangle OBC$: $\\dfrac12(3)(4)=\\dfrac12(3)r+\\dfrac12(4)r$",
+   "$6=\\dfrac72r\\Rightarrow r=\\dfrac{12}{7}$"
+  ]
+ }
+}

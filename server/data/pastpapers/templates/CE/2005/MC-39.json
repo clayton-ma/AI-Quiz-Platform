@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a$ and $b$ are positive integers, then $\\log(a^bb^a)=$",
+  "choices": [
+   "$ab\\log(ab)$.",
+   "$ab(\\log a)(\\log b)$.",
+   "$(a+b)\\log(a+b)$.",
+   "$b\\log a+a\\log b$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\log(a^bb^a)=\\log a^b+\\log b^a=b\\log a+a\\log b$"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -3,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     -3,
+     3
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": -1
+  },
+  "constraints": [
+   "2*p + q != 0"
+  ],
+  "stem": "If the equation of the straight line $L$ is $x-2y+3=0$, then the equation of the straight line passing through the point $({{p}},{{q}})$ and perpendicular to $L$ is",
+  "choices": [
+   "$x+2y{{2*p + q | signed}}=0$.",
+   "$x+2y{{-(2*p + q) | signed}}=0$.",
+   "$2x+y{{2*p + q | signed}}=0$.",
+   "$2x+y{{-(2*p + q) | signed}}=0$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The slope of $L$ is $\\dfrac12$, so the required slope is $-2$.",
+   "$y-({{q}})=-2(x-({{p}}))$",
+   "$2x+y{{-(2*p + q) | signed}}=0$"
+  ]
+ }
+}

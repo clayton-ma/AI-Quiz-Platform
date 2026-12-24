@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $n$ is a positive integer, then $\\dfrac{1}{1+2\\sqrt n}-\\dfrac{1}{1-2\\sqrt n}=$",
+  "choices": [
+   "$\\dfrac{4\\sqrt n}{1-4n}$.",
+   "$\\dfrac{-4\\sqrt n}{1+4n}$.",
+   "$\\dfrac{4\\sqrt n}{4n+1}$.",
+   "$\\dfrac{4\\sqrt n}{4n-1}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{(1-2\\sqrt n)-(1+2\\sqrt n)}{(1+2\\sqrt n)(1-2\\sqrt n)}=\\dfrac{-4\\sqrt n}{1-4n}$",
+   "$=\\dfrac{4\\sqrt n}{4n-1}$"
+  ]
+ }
+}

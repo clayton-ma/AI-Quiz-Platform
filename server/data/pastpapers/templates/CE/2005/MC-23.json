@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangle. If $BED$ is a straight line, then the area of $\\triangle ABE$ is",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     1.1547,
+     2
+    ],
+    "C": [
+     1.1547,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     0.2887,
+     0.5
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "C",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "C",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      1
+     ],
+     "text": "2 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\sqrt3}{6}\\text{ cm}^2$.",
+   "$\\dfrac{\\sqrt3}{2}\\text{ cm}^2$.",
+   "$\\dfrac{2\\sqrt3}{3}\\text{ cm}^2$.",
+   "$\\sqrt3\\text{ cm}^2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle BCE$ ($CE\\perp BD$): $BE=BC\\cos30^\\circ=2\\times\\dfrac{\\sqrt3}{2}=\\sqrt3\\text{ cm}$.",
+   "In $\\triangle ABD$: $AB=BC\\tan30^\\circ=\\dfrac{2}{\\sqrt3}\\text{ cm}$ (since $AB=DC$ and $\\angle DBC=30^\\circ$), and $\\angle ABE=90^\\circ-30^\\circ=60^\\circ$.",
+   "Area of $\\triangle ABE=\\dfrac12(AB)(BE)\\sin60^\\circ=\\dfrac12\\cdot\\dfrac{2}{\\sqrt3}\\cdot\\sqrt3\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{\\sqrt3}{2}\\text{ cm}^2$"
+  ]
+ }
+}

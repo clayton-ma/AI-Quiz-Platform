@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the length of the line segment joining $A$ and $F$ is",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     5,
+     4
+    ],
+    "D": [
+     8,
+     4
+    ],
+    "E": [
+     8,
+     2
+    ],
+    "F": [
+     9,
+     2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "E",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "F",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      2
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.5,
+      4.5
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      3
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      1.55
+     ],
+     "text": "1"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt{68}$.",
+   "$\\sqrt{77}$.",
+   "$\\sqrt{82}$.",
+   "$\\sqrt{85}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Horizontal distance $=5+3+1=9$; vertical distance $=4-2=2$.",
+   "$AF=\\sqrt{9^2+2^2}=\\sqrt{85}$"
+  ]
+ }
+}

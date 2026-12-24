@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $VABCD$ is a right pyramid with a square base. If the angle between $VA$ and the base is $45^\\circ$, then $\\angle AVB=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0,
+     0
+    ],
+    "C": [
+     4,
+     4,
+     0
+    ],
+    "D": [
+     0,
+     4,
+     0
+    ],
+    "V": [
+     2,
+     2,
+     2.8284
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "V"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$45^\\circ$.",
+   "$60^\\circ$.",
+   "$75^\\circ$.",
+   "$90^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the base have side $s$ and centre $O$. Then $OA=\\dfrac{s}{\\sqrt2}$, and $\\angle VAO=45^\\circ$ gives $VA=\\sqrt2\\,OA=s$.",
+   "So $VA=VB=AB=s$: $\\triangle VAB$ is equilateral and $\\angle AVB=60^\\circ$."
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rhombus and $CDE$ is an equilateral triangle. If $ADE$ is a straight line, then the area of the quadrilateral $ABCE$ is",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     -1,
+     1.7321
+    ],
+    "C": [
+     1,
+     1.7321
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      1
+     ],
+     "text": "2 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$2\\sqrt3\\text{ cm}^2$.",
+   "$3\\sqrt3\\text{ cm}^2$.",
+   "$4\\sqrt3\\text{ cm}^2$.",
+   "$6\\sqrt3\\text{ cm}^2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$CD=2\\text{ cm}$, so the rhombus has side $2\\text{ cm}$. $\\angle CDE=60^\\circ$, so $\\angle ADC=120^\\circ$ and $\\angle DAB=60^\\circ$.",
+   "Area of rhombus $=2\\times2\\sin60^\\circ=2\\sqrt3$; area of $\\triangle CDE=\\dfrac12(2)(2)\\sin60^\\circ=\\sqrt3$.",
+   "Area of $ABCE=3\\sqrt3\\text{ cm}^2$"
+  ]
+ }
+}

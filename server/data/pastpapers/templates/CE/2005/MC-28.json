@@ -1,0 +1,143 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $x=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "V2": [
+     0,
+     0
+    ],
+    "Xp": [
+     -2,
+     3.4641
+    ],
+    "V1": [
+     -1.2985,
+     4.3
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -2.8,
+      4.8497
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      3.4641
+     ],
+     "to": [
+      -1.2985,
+      4.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2985,
+      4.3
+     ],
+     "to": [
+      4,
+      4.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      4.3
+     ],
+     "to": [
+      7,
+      4.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      0
+     ],
+     "to": [
+      7,
+      0
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "Xp",
+     "from": "V1",
+     "to": [
+      -2.8,
+      4.8497
+     ],
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "V1",
+     "from": [
+      7,
+      4.3
+     ],
+     "to": "Xp",
+     "label": "130°"
+    },
+    {
+     "type": "angle",
+     "at": "V2",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      -2.8,
+      4.8497
+     ],
+     "label": "120°"
+    }
+   ]
+  },
+  "choices": [
+   "$50^\\circ$.",
+   "$60^\\circ$.",
+   "$70^\\circ$.",
+   "$90^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Draw a line through the vertex of $x$ parallel to the two given lines.",
+   "The upward part of the slanted line makes $120^\\circ$ with this line (corr. $\\angle$s), and the short segment makes $180^\\circ-130^\\circ=50^\\circ$ with it (alt. $\\angle$s).",
+   "$x=120^\\circ-50^\\circ=70^\\circ$"
+  ]
+ }
+}

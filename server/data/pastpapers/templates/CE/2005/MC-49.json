@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB$ and $AC$ are tangents to the circle at $X$ and $Y$ respectively. $Z$ is a point lying on the circle. If $\\angle BAC=100^\\circ$, then $\\angle XZY=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.9791,
+     1.6958
+    ],
+    "B": [
+     -1.7969,
+     -0.5515
+    ],
+    "C": [
+     2.2439,
+     1.1274
+    ],
+    "X": [
+     -1.4095,
+     0.513
+    ],
+    "Y": [
+     0.2605,
+     1.4772
+    ],
+    "Z": [
+     0.2605,
+     -1.4772
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1.5
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "Z"
+    },
+    {
+     "type": "segment",
+     "from": "Y",
+     "to": "Z"
+    },
+    {
+     "type": "angle",
+     "at": "Z",
+     "from": "Y",
+     "to": "X"
+    }
+   ]
+  },
+  "choices": [
+   "$40^\\circ$.",
+   "$45^\\circ$.",
+   "$50^\\circ$.",
+   "$55^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AX=AY$ (tangent properties), so $\\angle AXY=\\dfrac{180^\\circ-100^\\circ}{2}=40^\\circ$.",
+   "$\\angle XZY=\\angle AXY=40^\\circ$ ($\\angle$ in alt. segment)"
+  ]
+ }
+}

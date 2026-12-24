@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\sin^21^\\circ+\\sin^23^\\circ+\\sin^25^\\circ+\\cdots+\\sin^287^\\circ+\\sin^289^\\circ=$",
+  "choices": [
+   "$22$.",
+   "$22.5$.",
+   "$44.5$.",
+   "$45$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\sin^2(90^\\circ-\\theta)=\\cos^2\\theta$, so $\\sin^21^\\circ+\\sin^289^\\circ=1$, $\\sin^23^\\circ+\\sin^287^\\circ=1$, …",
+   "There are $45$ terms: $22$ such pairs plus $\\sin^245^\\circ=\\dfrac12$.",
+   "Sum $=22.5$"
+  ]
+ }
+}

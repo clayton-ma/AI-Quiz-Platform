@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $z$ varies directly as $y^2$ and inversely as $x$, which of the following must be constant?",
+  "choices": [
+   "$xy^2z$",
+   "$\\dfrac{y^2z}{x}$",
+   "$\\dfrac{xz}{y^2}$",
+   "$\\dfrac{z}{xy^2}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$z=\\dfrac{ky^2}{x}$ for a non-zero constant $k$.",
+   "$\\dfrac{xz}{y^2}=k$ is constant."
+  ]
+ }
+}

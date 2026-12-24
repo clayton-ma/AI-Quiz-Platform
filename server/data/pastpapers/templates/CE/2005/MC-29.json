@@ -1,0 +1,145 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OABC$ and $OFED$ are straight lines. If $AB:BC=2:3$ and $FA:DC=1:5$, then $OA:AB=$",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     5
+    ],
+    "A": [
+     0.4,
+     4
+    ],
+    "B": [
+     1.04,
+     2.4
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     -2,
+     0
+    ],
+    "E": [
+     -1.04,
+     2.4
+    ],
+    "F": [
+     -0.4,
+     4
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      4
+     ],
+     "to": [
+      0.08,
+      4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.04,
+      4
+     ],
+     "to": [
+      0.4,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.04,
+      2.4
+     ],
+     "to": [
+      0.208,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.104,
+      2.4
+     ],
+     "to": [
+      1.04,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      0.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$1:1$.",
+   "$1:2$.",
+   "$5:8$.",
+   "$5:13$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$FA\\parallel DC$, so $\\triangle OFA\\sim\\triangle ODC$ and $OA:OC=FA:DC=1:5$.",
+   "Let $OA=k$; then $AC=4k$, and $AB=\\dfrac25\\times4k=\\dfrac85k$.",
+   "$OA:AB=k:\\dfrac85k=5:8$"
+  ]
+ }
+}

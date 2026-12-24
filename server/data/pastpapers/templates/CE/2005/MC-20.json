@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le\\theta\\le90^\\circ$, the greatest value of $\\dfrac{5-\\sin\\theta}{4+\\sin\\theta}$ is",
+  "choices": [
+   "$\\dfrac45$.",
+   "$1$.",
+   "$\\dfrac54$.",
+   "$2$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "As $\\sin\\theta$ increases the numerator decreases and the denominator increases, so the expression is greatest when $\\sin\\theta$ is least.",
+   "$\\sin\\theta=0$ (at $\\theta=0^\\circ$) gives $\\dfrac54$."
+  ]
+ }
+}
