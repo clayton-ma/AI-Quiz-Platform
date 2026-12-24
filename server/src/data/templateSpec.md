@@ -45,6 +45,12 @@ Evaluated in the order written. Bounds may be expressions using earlier variable
 | `{"choice": [v1, v2, ...]}` | one of the listed values (numbers or strings) |
 | `{"list": [min, max], "length": n, "sorted": bool, "distinct": bool}` | list of random integers (statistics data) |
 | `{"expr": "..."}` | derived value, recomputed from the others (not random) |
+| `{"name": "female"}` | a person's name: `female`, `male`, `any` or `surname` (for Mr / Mrs / Ms) |
+
+People in a question get `name` variables, with the paper's name in `original`
+(`"original": {"p": "Mary"}`), and every mention of the person, steps included, is
+`{{p}}`. Pick the kind that matches the pronouns the text uses (she / her → `female`).
+A random version never repeats a name in one question and never uses the paper's names.
 
 `original` gives the value of every **random** variable as printed on the real paper
 (derived `expr` variables are computed). Rendering with `original` must reproduce the
@@ -73,7 +79,9 @@ integers as integers, other numbers to at most 4 decimal places (trailing zeros 
 |---|---|---|
 | `frac` | `{{ 6/4 \| frac }}` | `\frac{3}{2}` (exact fraction, negative sign in front) |
 | `dp(n)` | `{{ x \| dp(2) }}` | `3.10` (fixed n decimal places) |
-| `sf(n)` | `{{ x \| sf(3) }}` | 3 significant figures |
+| `sf(n)` | `{{ x \| sf(3) }}` | 3 significant figures (trailing zeros dropped) |
+| `sfz(n)` | `{{ 2.5 \| sfz(3) }}` | `2.50` — n s.f. keeping zeros; scientific below 0.001 or from 10⁵ (physics answers) |
+| `sci(n)` | `{{ 3e8 \| sci(3) }}` | `3.00 \times 10^{8}` — scientific notation, n s.f. (put inside `$...$`) |
 | `coef` | `{{ a \| coef }}x` | leading coefficient: `1`->``, `-1`->`-`, `3`->`3` |
 | `sc` | `x^2 {{ b \| sc }}x` | signed coefficient: `1`->`+`, `-1`->`-`, `3`->`+3`, `-3`->`-3` |
 | `signed` | `x {{ c \| signed }}` | signed constant: `+3`, `-3` (and `+0`; avoid 0 with constraints) |
@@ -89,6 +97,8 @@ dropped), `linexp("x", "y", 3, -2)` -> `3x-2y`, `texfrac(n, d)` -> simplified `\
 
 ## Multiple choice
 * `choices`: options **in the order printed on the paper** (A, B, C, D).
+* A choice that is a graph or diagram is `{"text": "", "figure": {...}}` (same format as
+  `figure`, default width 200); such options are shown two per row.
 * `correct`: index (0 = A) of the right option, or an expression (e.g. `"s1 and s2 ? 3 : 0"`)
   for statement-type questions ("I only / II only / ...") whose truth depends on the numbers.
 * `order`: `"shuffle"` (default), `"sort"` (numeric ascending; give each choice a value
@@ -102,6 +112,7 @@ dropped), `linexp("x", "y", 3, -2)` -> `3x-2y`, `texfrac(n, d)` -> simplified `\
 * `parts`: one entry per part, labelled as on the paper (`"a"`, `"b(i)"`, ...), with
   `marks`, the expected final `answer`, and worked-solution `steps` that use the same
   variables (so the solution matches the student's numbers).
+* A part may have its own `figure` (drawn under the part's text).
 * A question without parts uses top-level `answer` and `steps`.
 * "Show that" parts: put the target in `text`; `answer` may be empty, `steps` must prove it.
 
@@ -137,8 +148,55 @@ Coordinates are in maths units (y up). Any number may be an expression string.
   `sector {center, r, from, to, fill, label}` · `angle {at, from, to, label, right, reflex}` ·
   `ticks {from, to, count}` (equal-length marks) · `function {y, domain, label, dashed}` ·
   `text {at, text}` · `bars {x: [..], heights: [..], width, labels: [..]}` (bar chart / histogram) ·
-  `shade {points, fill}` (filled region, e.g. linear-programming feasible region).
+  `shade {points, fill}` (filled region, e.g. linear-programming feasible region) ·
+  `segment` with `"arrow": true` for forces, velocities and field lines.
+* `component {kind, from, to, label, labelSide}` — a symbol drawn along the segment
+  from→to (wires join the ends to it). `kind`: `resistor`, `fuse`, `cell` (long plate = +
+  at `from`), `battery`, `capacitor`, `bulb`, `meter` (`text`: "A", "V", "G", "mA"),
+  `ac` (a.c. supply), `diode` / `led` (pointing from→to), `switch` (`open`: false = closed),
+  `coil`; and spanning the whole segment: `spring` (`coils`), `lens` (`concave`: true),
+  `mirror` (`side`: ±1 = hatching side). Build a circuit from components plus plain
+  `segment` wires between named points.
 * `pos` for labels: `n ne e se s sw w nw` (default: auto).
 * Labels are plain text with `{{ }}` placeholders (no `$...$`); use `°`, `²`, `√` characters.
+* Layout variation: in a random version a figure without axes is mirrored left–right
+  for about half the seeds, so it is not drawn the paper's way (the original numbers keep
+  the paper's layout). It is skipped automatically for graphs on axes and when the
+  wording depends on orientation (bearings, left / right, clockwise, magnetic fields,
+  into / out of the paper). Set `"vary": false` on a figure that must never change, or
+  `"vary": {"rotate": true}` (or a list of degrees, e.g. `[0, 180]`) to also rotate a
+  figure whose meaning does not depend on which way is up; `"vary": {"mirror": false}`
+  turns off just the mirror.
 * Figures are "not drawn to scale" in the real paper; draw them from the variables so the
   picture stays consistent with the regenerated numbers.
+
+## Physics questions
+Physics papers are re-typed the same way; a few conventions differ from Maths.
+
+* **Realistic values.** Randomise only within ranges that make physical sense for the
+  situation: masses of people 40–90 kg, of cars 800–2000 kg; everyday speeds below about
+  40 m s⁻¹; specific heat capacities and latent heats are fixed material data, not random;
+  refractive indices 1.3–1.8; half-lives, wavelengths and frequencies in the band the
+  question is about (visible light 400–700 nm, audible sound 20 Hz–20 kHz); nothing faster
+  than light. Use `g = 9.81 m s⁻²` and the constants from the paper's data list unless the
+  question says otherwise. Use `constraints` so every version stays physically possible
+  (an angle beyond the critical angle for total internal reflection, a friction force
+  below the limiting value, a temperature above absolute zero, a positive tension, a
+  final temperature between the two initial ones, ...).
+* **Significant figures.** Give answers to the precision the marking scheme uses,
+  usually 2–3 significant figures: `{{ v | sfz(3) }}`; very large or small values in
+  scientific notation: `${{ E | sci(3) }}$ J`. Units are written as on the paper:
+  `m s$^{-1}$`, `J kg$^{-1}$ °C$^{-1}$`.
+* **Concept questions.** Many MC and structured parts are qualitative (explain, which
+  graph, which statement). Keep the paper's wording; randomise the numbers or labels that
+  do not change the reasoning, or leave them fixed when every change would. Statement
+  questions ("(1) only", "(1) and (3) only", ...) use `order: "fixed"`.
+* **Structured questions** (Paper 1 Section B and the Paper 2 elective questions) use
+  `parts` like Maths long questions; `steps` cite the physics used (e.g. "energy
+  conservation: $mgh = \frac{1}{2}mv^2$") instead of geometry reason tags.
+* **Figures keep their orientation**: Physics figures set `"vary": false` (forces, motion
+  directions and hand-drawn graph axes change meaning when mirrored).
+* Template files live in `server/data/pastpapers/templates/PHY/DSE/<paper>/`, named by the
+  question code: `1A-NN` (Paper 1 MC), `1B-NN` (Paper 1 Section B), `2-x.y` (Paper 2
+  elective MC), `2-Qx` (Paper 2 structured). A file may also list `"topics"` (codes from
+  `server/src/data/topics.js`), applied when the question has none.

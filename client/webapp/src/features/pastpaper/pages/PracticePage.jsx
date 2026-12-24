@@ -6,7 +6,7 @@ import {
 import { IconArrowLeft, IconArrowRight, IconRefresh } from "@tabler/icons-react";
 import { fetchPractice } from "../api";
 import QuestionCard from "../components/QuestionCard";
-import { paperLabel, TYPE_LABEL } from "../labels";
+import { paperLabel, SUBJECT_LABEL, typeLabel } from "../labels";
 import { topicName } from "../topics";
 import LoadingState from "../../../components/ui/LoadingState";
 import { useAuth } from "../../../app/providers/AuthContext";
@@ -26,7 +26,7 @@ function saveHistory(question, result) {
 
 /**
  * Practice session: a random set of practice-ready questions matching the query
- * (?topic=, ?paper=, ?type=, ?exam=, ?count=), each with freshly randomised numbers.
+ * (?subject=, ?topic=, ?paper=, ?type=, ?exam=, ?count=), each with freshly randomised numbers.
  */
 export default function PracticePage() {
   const [params] = useSearchParams();
@@ -43,15 +43,15 @@ export default function PracticePage() {
   const title = filters.topic
     ? filters.topic.split(",").map(topicName).join(", ")
     : filters.paper
-      ? `${filters.exam === "CE" ? "HKCEE" : "HKDSE"} ${filters.paper}`
-      : "Mixed practice";
+      ? `${filters.exam === "CE" ? "HKCEE" : "HKDSE"} ${filters.paper}${filters.subject === "PHY" ? " Physics" : ""}`
+      : `Mixed ${SUBJECT_LABEL[filters.subject] || "Maths"} practice`;
 
   useEffect(() => {
     let alive = true;
     fetchPractice({ count: 10, ...filters, drafts: isAdmin ? "1" : undefined })
       .then((qs) => {
         if (!alive) return;
-        setSet(filters.paper ? [...qs].sort((a, b) => a.paperNo - b.paperNo || a.qno - b.qno) : qs);
+        setSet(filters.paper ? [...qs].sort((a, b) => a.paperNo - b.paperNo || String(a.section).localeCompare(String(b.section)) || a.qno - b.qno) : qs);
         setIndex(0);
         setResults({});
       })
@@ -126,7 +126,7 @@ export default function PracticePage() {
                   <Table.Tr key={q._id}>
                     <Table.Td>{i + 1}</Table.Td>
                     <Table.Td>{paperLabel(q)}</Table.Td>
-                    <Table.Td>{TYPE_LABEL[q.type]}</Table.Td>
+                    <Table.Td>{typeLabel(q)}</Table.Td>
                     <Table.Td>{results[q._id] ? `${results[q._id].score} / ${results[q._id].max}` : "skipped"}</Table.Td>
                     <Table.Td><Anchor size="sm" onClick={() => setIndex(i)}>review</Anchor></Table.Td>
                   </Table.Tr>

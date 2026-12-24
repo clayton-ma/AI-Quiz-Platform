@@ -7,7 +7,7 @@ import { useId } from "react";
  */
 
 const PAD = 22; // px around the plot area for labels
-const INK = "#222";
+const INK = "#1f2a37";
 const FILL = "#228be6";
 const FILL_OPACITY = 0.15;
 
@@ -84,6 +84,106 @@ function computeView(fig) {
   return [x0 - dx * m, x1 + dx * m, y0 - dy * m, y1 + dy * m];
 }
 
+/**
+ * Draws a circuit / optics / mechanics symbol along the segment a→b (screen px).
+ * Leads (wires) join the ends to the symbol at the midpoint; "spring", "lens" and "mirror"
+ * span the whole segment.
+ * @returns {{el: JSX.Element, label: JSX.Element|null}}
+ */
+function drawComponent(it, a, b, key) {
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+  const u = [(b[0] - a[0]) / len, (b[1] - a[1]) / len];
+  const n = [-u[1], u[0]];
+  const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  // point at distance s along the segment from the midpoint and t across it
+  const at = (s, t = 0) => [m[0] + u[0] * s + n[0] * t, m[1] + u[1] * s + n[1] * t];
+  const xy = (p) => `${p[0].toFixed(2)},${p[1].toFixed(2)}`;
+  const line = (p, q, extra = {}) => <line x1={p[0]} y1={p[1]} x2={q[0]} y2={q[1]} stroke={INK} strokeWidth={1.4} {...extra} />;
+  const half = { resistor: 14, fuse: 12, cell: 3, battery: 9, capacitor: 3, bulb: 9, meter: 10, ac: 10, diode: 7, switch: 12, coil: 16, led: 7 }[it.kind] ?? 10;
+  const leads = !["spring", "lens", "mirror"].includes(it.kind);
+  const parts = [];
+  if (leads) parts.push(line(a, at(-half)), line(at(half), b));
+  const plate = (s, h, w = 1.4) => line(at(s, -h), at(s, h), { strokeWidth: w });
+  const circle = (r, extra) => <circle cx={m[0]} cy={m[1]} r={r} fill="white" stroke={INK} strokeWidth={1.4} {...extra} />;
+  switch (it.kind) {
+    case "resistor":
+    case "fuse":
+      parts.push(<polygon points={[at(-half, -5), at(half, -5), at(half, 5), at(-half, 5)].map(xy).join(" ")} fill="white" stroke={INK} strokeWidth={1.4} />);
+      if (it.kind === "fuse") parts.push(line(at(-half), at(half)));
+      break;
+    case "cell": // long plate = positive terminal, on the `from` side
+      parts.push(plate(-3, 10), plate(3, 5, 3));
+      break;
+    case "battery":
+      parts.push(plate(-9, 10), plate(-3, 5, 3), plate(3, 10), plate(9, 5, 3));
+      break;
+    case "capacitor":
+      parts.push(plate(-3, 10, 2), plate(3, 10, 2));
+      break;
+    case "bulb":
+      parts.push(circle(9), line(at(-6.4, -6.4), at(6.4, 6.4)), line(at(-6.4, 6.4), at(6.4, -6.4)));
+      break;
+    case "meter":
+      parts.push(circle(10),
+        <text x={m[0]} y={m[1]} fontSize="12" textAnchor="middle" dominantBaseline="central">{it.text ?? "A"}</text>);
+      break;
+    case "ac": {
+      const wave = Array.from({ length: 13 }, (_, j) => at(-6 + j, -4 * Math.sin((j / 12) * 2 * Math.PI)));
+      parts.push(circle(10), <polyline points={wave.map(xy).join(" ")} fill="none" stroke={INK} strokeWidth={1.2} />);
+      break;
+    }
+    case "diode":
+    case "led": // triangle points from `from` to `to` (conventional current direction)
+      parts.push(<polygon points={[at(-7, -7), at(-7, 7), at(7, 0)].map(xy).join(" ")} fill="white" stroke={INK} strokeWidth={1.4} />, plate(7, 7));
+      if (it.kind === "led") parts.push(line(at(0, -9), at(5, -15)), line(at(4, -8), at(9, -14)));
+      break;
+    case "switch":
+      parts.push(<circle cx={at(-12)[0]} cy={at(-12)[1]} r={2} fill={INK} />, <circle cx={at(12)[0]} cy={at(12)[1]} r={2} fill={INK} />,
+        it.open === false ? line(at(-12), at(12)) : line(at(-12), at(10, -10)));
+      break;
+    case "coil": {
+      const d = [`M ${xy(at(-16))}`];
+      for (let j = 0; j < 4; j++) d.push(`A 4 4 0 0 1 ${xy(at(-16 + 8 * (j + 1)))}`);
+      parts.push(<path d={d.join(" ")} fill="none" stroke={INK} strokeWidth={1.4} />);
+      break;
+    }
+    case "spring": {
+      const coils = it.coils ?? 8;
+      const pts = [a, at(-len / 2 + 6)];
+      for (let j = 0; j < coils * 2; j++) pts.push(at(-len / 2 + 6 + ((len - 12) * (j + 0.5)) / (coils * 2), j % 2 ? 6 : -6));
+      pts.push(at(len / 2 - 6), b);
+      parts.push(<polyline points={pts.map(xy).join(" ")} fill="none" stroke={INK} strokeWidth={1.3} />);
+      break;
+    }
+    case "lens": {
+      // convex: bulges out; concave: thick edges, thin middle
+      const h = len / 2;
+      const w = it.concave ? 7 : 6;
+      const d = it.concave
+        ? `M ${xy(at(-h, -w))} Q ${xy(at(0, -w / 3))} ${xy(at(h, -w))} L ${xy(at(h, w))} Q ${xy(at(0, w / 3))} ${xy(at(-h, w))} Z`
+        : `M ${xy(at(-h))} Q ${xy(at(0, -2 * w))} ${xy(at(h))} Q ${xy(at(0, 2 * w))} ${xy(at(-h))} Z`;
+      parts.push(<path d={d} fill="#d0ebff" fillOpacity={0.6} stroke={INK} strokeWidth={1.3} />);
+      break;
+    }
+    case "mirror": {
+      // reflecting surface along a→b, hatching on the side given by `side` (+1 / -1)
+      const side = it.side === -1 ? -1 : 1;
+      parts.push(line(a, b, { strokeWidth: 2 }));
+      for (let s = -len / 2 + 4; s <= len / 2; s += 7) parts.push(line(at(s), at(s - 5, 6 * side), { strokeWidth: 0.9 }));
+      break;
+    }
+    default:
+      parts.push(line(a, b));
+  }
+  let label = null;
+  if (it.label) {
+    // beside the symbol (labelSide -1 = other side); past the `to` end for lenses and mirrors
+    const p = ["lens", "mirror"].includes(it.kind) ? [b[0] + u[0] * 11, b[1] + u[1] * 11] : at(0, it.labelSide === -1 ? 20 : -20);
+    label = <text key={`${key}l`} x={p[0]} y={p[1]} fontSize="12" textAnchor="middle" dominantBaseline="central">{it.label}</text>;
+  }
+  return { el: <g key={key}>{parts.map((p, j) => <g key={j}>{p}</g>)}</g>, label };
+}
+
 export default function Figure({ figure }) {
   const clipId = `fig${useId().replace(/[^a-zA-Z0-9]/g, "")}`;
   if (!figure) return null;
@@ -100,7 +200,8 @@ export default function Figure({ figure }) {
     plotH *= k;
   }
   const width = (xmax - xmin) * sx + 2 * PAD;
-  const height = plotH + 2 * PAD;
+  const CAPTION_H = figure.caption ? 20 : 0; // "Figure 1" line under the drawing, whatever its orientation
+  const height = plotH + 2 * PAD + CAPTION_H;
   const X = (x) => PAD + (x - xmin) * sx;
   const Y = (y) => PAD + (ymax - y) * sy;
   const P = ([x, y]) => `${X(x).toFixed(2)},${Y(y).toFixed(2)}`;
@@ -340,6 +441,12 @@ export default function Figure({ figure }) {
         });
         break;
       }
+      case "component": {
+        const { el, label } = drawComponent(it, [X(it.from[0]), Y(it.from[1])], [X(it.to[0]), Y(it.to[1])], k);
+        els.push(el);
+        if (label) over.push(label);
+        break;
+      }
       case "text":
         over.push(<text key={k} x={X(it.at[0])} y={Y(it.at[1])} fontSize="12" textAnchor="middle" dominantBaseline="central">{it.text}</text>);
         break;
@@ -355,10 +462,10 @@ export default function Figure({ figure }) {
 
   return (
     <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img"
-      aria-label="Question figure" style={{ maxWidth: "100%", height: "auto", fontFamily: "'Times New Roman', serif" }}>
+      aria-label="Question figure" style={{ maxWidth: "100%", height: "auto", fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" }}>
       <defs>
         <clipPath id={`${clipId}-clip`}>
-          <rect x={PAD} y={PAD} width={width - 2 * PAD} height={height - 2 * PAD} />
+          <rect x={PAD} y={PAD} width={width - 2 * PAD} height={height - 2 * PAD - CAPTION_H} />
         </clipPath>
         <marker id={`${clipId}-arrow`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M 0 0 L 10 5 L 0 10 z" fill={INK} />
@@ -366,6 +473,9 @@ export default function Figure({ figure }) {
       </defs>
       <g clipPath={`url(#${clipId}-clip)`}>{els}</g>
       <g>{over}</g>
+      {figure.caption && (
+        <text x={width / 2} y={height - 8} fontSize="12" textAnchor="middle">{figure.caption}</text>
+      )}
     </svg>
   );
 }

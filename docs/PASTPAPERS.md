@@ -1,11 +1,12 @@
-# HKDSE / HKCEE Maths past-paper bank
+# HKDSE / HKCEE Maths and HKDSE Physics past-paper bank
 
 Public practice of every HKDSE (2012 SP – 2025) and HKCEE (1990 – 2011) Mathematics
-question, by **topic** or by **year**, as **MC**, **short (SQ)** or **long (LQ)** questions.
+question, by **topic** or by **year**, as **MC**, **short (SQ)** or **long (LQ)** questions,
+and of HKDSE Physics questions (see [Physics](#physics) below).
 Each practice question is a re-typed *template*: its numbers and figure change on every
 attempt, and the worked solution is generated for the student's numbers.
 
-* `/pastpaper` — browse by topic / year, start practice (no login needed)
+* `/pastpaper` — browse by topic / year, start practice (no login needed); `?subject=PHY` for Physics
 * `/pastpaper/practice?topic=VAR&type=MC` — random practice set
 * `/pastpaper/q/<id>?seed=abc` — one question; the seed reproduces the same numbers
   (share it with a class); `seed=original` shows the real paper's numbers
@@ -56,6 +57,33 @@ all HKCEE questions (only whole-paper PDFs exist) — upload crops on the review
 
 Template format: [`server/src/data/templateSpec.md`](../server/src/data/templateSpec.md)
 (the same file is the AI's instructions, so improving it improves the drafts).
+
+## Physics
+
+Questions carry `subject: "PHY"` (Maths questions are `"MATH"`; questions stored before
+subjects existed count as Maths, and the seed script marks them). Physics papers:
+
+| part | stored as | code (scan / template name) |
+|---|---|---|
+| Paper 1 Section A, multiple choice | `paperNo 1, section "A", type MC` | `1A-NN` |
+| Paper 1 Section B, structured | `paperNo 1, section "B", type LQ` | `1B-NN` |
+| Paper 2 elective MC (A Astronomy, B Atomic World, C Energy, D Medical) | `paperNo 2, section A–D, qno 1.1 … 4.8, type MC` | `2-x.y` |
+| Paper 2 elective structured question | `paperNo 2, section A–D, qno 1–4, type SQ` | `2-Qx` |
+
+```bash
+# Build catalog-phy.json and crop one image per question from the Physics panel's folder
+python server/scripts/build_catalog_phy.py --source "<path to>/Physics Panel/4 Past Papers/Public Exam Past Paper/HKDSE Past Paper" [--papers 2012,2013]
+#    -> server/data/pastpapers/catalog-phy.json   (metadata, committed)
+#    -> server/storage/pastpapers/PHY/...          (question crops, NOT committed)
+cd server && npm run seed:pastpapers          # loads catalog.json and catalog-phy.json
+```
+
+The builder reads the PDF text layer, OCRs scanned papers with Tesseract, and converts Word
+papers to PDF with Microsoft Word. MC keys are typed from the marking schemes into
+`server/data/pastpapers/phy-keys.json`. Physics topics are the curriculum's compulsory parts
+and electives (`server/src/data/topics.js`); Paper 2 questions are tagged with their elective
+automatically, others when their template is written. Source gaps: 2017 (marking schemes only),
+2025 (no papers), and no HKCEE Physics.
 
 ## Tests
 

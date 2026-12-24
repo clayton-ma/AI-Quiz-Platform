@@ -3,7 +3,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { instantiate, checkTemplate, fill } from "./instantiate.js";
+import { instantiate, checkTemplate, fill, NAMES } from "./instantiate.js";
 import { latexFraction, latexPoly, latexSurd, applyFilter } from "./format.js";
 
 // HKDSE 2025 Paper 2 Q12 (variation), written the way the AI drafted it.
@@ -92,6 +92,7 @@ test("figures resolve point names and expressions to numbers", () => {
     vars: { a: { int: [3, 3] }, t: { int: [90, 90] } },
     stem: "",
     figure: {
+      vary: false,
       points: { A: [0, 0], B: ["a", 0], C: ["a*cosd(t)", "a*sind(t)"] },
       items: [{ type: "segment", from: "A", to: "C", label: "{{a}} cm" }],
     },
@@ -108,4 +109,91 @@ test("statistics list variables", () => {
   const r = instantiate(t, "stats");
   assert.equal(r.values.L.length, 7);
   assert.equal(r.values.m, r.values.L[3]);
+});
+
+test("physics number filters: sci and sfz", () => {
+  assert.equal(applyFilter(299792458, "sci(3)"), "3.00 \\times 10^{8}");
+  assert.equal(applyFilter(1.6e-19, "sci(2)"), "1.6 \\times 10^{-19}");
+  assert.equal(applyFilter(-0.00042, "sci(2)"), "-4.2 \\times 10^{-4}");
+  assert.equal(applyFilter(4.5, "sci(2)"), "4.5");
+  assert.equal(applyFilter(2.5, "sfz(3)"), "2.50");
+  assert.equal(applyFilter(1234.5, "sfz(3)"), "1.23 \\times 10^{3}");
+  assert.equal(applyFilter(1234.5, "sfz(4)"), "1235");
+  assert.equal(applyFilter(0.0123, "sfz(2)"), "0.012");
+  assert.equal(applyFilter(6.02e23, "sfz(3)"), "6.02 \\times 10^{23}");
+  assert.equal(applyFilter(0, "sfz(2)"), "0.0");
+  assert.equal(fill("$v = {{ 3e8 / 1.5 | sci(2) }}$ m s$^{-1}$", {}), "$v = 2.0 \\times 10^{8}$ m s$^{-1}$");
+});
+
+test("choices and parts may carry figures (graph options)", () => {
+  const graph = (k) => ({ equal: false, axes: { x: "θ", y: "p" }, items: [{ type: "function", y: `${k}*(x+3)`, domain: [0, 5] }] });
+  const t = {
+    version: 1,
+    vars: { k: { int: [1, 3] } },
+    original: { k: 2 },
+    stem: "Which graph?",
+    choices: [{ text: "", figure: graph("k") }, { text: "", figure: graph("k/2") }, { text: "", figure: graph("2*k") }],
+    correct: 1,
+    parts: [{ label: "a", text: "Sketch", figure: graph("k") }],
+  };
+  const r = instantiate(t, "original");
+  assert.equal(r.choices.length, 3);
+  assert.equal(r.choices[1].figure.width, 200);
+  assert.equal(r.choices[1].figure.items[0].fn(1), 4);
+  assert.equal(r.parts[0].figure.items[0].fn(0), 6);
+  // identical drawings count as identical choices
+  const same = { ...t, choices: [{ text: "", figure: graph("k") }, { text: "", figure: graph("k") }] };
+  assert.deepEqual(instantiate(same, "original").warnings, ["two choices are identical"]);
+});
+
+test("name variables: paper name for original, distinct pool names otherwise", () => {
+  const t = {
+    vars: { p: { name: "female" }, q: { name: "male" }, r: { name: "female" }, s: { name: "surname" }, n: { int: [2, 9] } },
+    original: { p: "Mary", q: "John", r: "Susan", s: "Chan", n: 4 },
+    stem: "{{p}} gives {{n}} apples to {{q}}; {{r}} pays Mr {{s}}.",
+    answer: "{{n}}",
+  };
+  assert.equal(instantiate(t, "original").stem, "Mary gives 4 apples to John; Susan pays Mr Chan.");
+  for (const seed of ["a", "b", "c", "d", "e", "f"]) {
+    const v = instantiate(t, seed).values;
+    assert.ok(NAMES.female.includes(v.p) && NAMES.female.includes(v.r) && v.p !== v.r);
+    assert.ok(NAMES.male.includes(v.q) && NAMES.surname.includes(v.s));
+    assert.ok(![v.p, v.q, v.r, v.s].some((x) => ["Mary", "John", "Susan", "Chan"].includes(x)));
+    assert.deepEqual(instantiate(t, seed).values, v);
+  }
+  // adding names does not change which numbers a seed gives
+  const plain = { vars: { n: { int: [2, 9] } }, original: { n: 4 }, stem: "{{n}}" };
+  for (const seed of ["a", "b", "c"]) assert.equal(instantiate(t, seed).values.n, instantiate(plain, seed).values.n);
+});
+
+test("figure variation: mirrored by seed, paper layout kept for original", () => {
+  const fig = {
+    points: { A: [0, 0], B: [4, 0], C: [1, 3] },
+    items: [
+      { type: "polygon", points: ["A", "B", "C"] },
+      { type: "arc", center: "A", r: 1, from: 0, to: 60 },
+      { type: "point", at: "C", label: "C", pos: "ne" },
+    ],
+  };
+  const t = { vars: { k: { int: [1, 9] } }, original: { k: 1 }, stem: "Find the area.", figure: fig };
+  assert.deepEqual(instantiate(t, "original").figure.points.B, [4, 0]);
+  const figs = ["a", "b", "c", "d", "e", "f", "g", "h"].map((s) => instantiate(t, s).figure);
+  const mirrored = figs.filter((f) => f.points.B[0] === -4);
+  assert.ok(mirrored.length > 0 && mirrored.length < figs.length, "some versions mirrored, some not");
+  const m = mirrored[0];
+  assert.deepEqual(m.points.C, [-1, 3]);
+  assert.deepEqual([m.items[1].from, m.items[1].to], [120, 180]);
+  assert.equal(m.items[2].pos, "nw");
+  // orientation words, axes and `vary: false` keep the drawing as written
+  for (const tt of [
+    { ...t, stem: "The bearing of C from A is N30°E." },
+    { ...t, figure: { ...fig, vary: false } },
+    { ...t, figure: { ...fig, axes: true } },
+  ]) for (const s of ["a", "b", "c", "d", "e", "f", "g", "h"]) assert.deepEqual(instantiate(tt, s).figure.points.B, [4, 0]);
+  // "right-angled" is not an orientation word
+  const ra = { ...t, stem: "ABC is a right-angled triangle." };
+  assert.ok(["a", "b", "c", "d", "e", "f", "g", "h"].some((s) => instantiate(ra, s).figure.points.B[0] === -4));
+  // opt-in rotation
+  const rot = { ...t, figure: { ...fig, vary: { mirror: false, rotate: [90] } } };
+  assert.deepEqual(instantiate(rot, "a").figure.points.B, [0, 4]);
 });

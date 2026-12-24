@@ -1,6 +1,6 @@
 /**
  * @file src/controllers/pastPaper.js
- * @description HKDSE / HKCEE past-paper bank: browse by year or topic, practise
+ * @description HKDSE / HKCEE past-paper bank (Maths and Physics): browse by year or topic, practise
  * randomised questions, and (admins) review AI-drafted templates.
  *
  * Copyright: the original scans are only ever sent to admins. Public users see
@@ -12,7 +12,8 @@ import { fileURLToPath } from "url";
 import mongoose from "mongoose";
 import asyncHandler from "express-async-handler";
 import PastQuestion from "../models/pastQuestion.js";
-import { TOPIC_GROUPS, TOPIC_CODES } from "../data/topics.js";
+import { SUBJECTS, TOPIC_GROUPS_BY_SUBJECT, TOPIC_CODES, TOPIC_CODES_BY_SUBJECT } from "../data/topics.js";
+import { paperKey } from "../data/paperKey.js";
 import { draftTemplate } from "../services/templateDraft.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -21,14 +22,19 @@ export const STORAGE_DIR = path.resolve(
 );
 
 const LIST_FIELDS =
-  "exam paper year variant paperNo qno type section sortKey topics marks accuracy difficulty templateStatus";
+  "subject exam paper year variant paperNo qno type section sortKey topics marks accuracy difficulty templateStatus";
 
 const csv = (v) =>
   typeof v === "string" && v.trim() ? v.split(",").map((s) => s.trim()).filter(Boolean) : null;
 
+/** `?subject=` (default Maths, so links made before Physics existed keep working). */
+const subjectOf = (req) => (SUBJECTS.includes(req.query.subject) ? req.query.subject : "MATH");
+/** Mongo condition for a subject; questions loaded before subjects existed are Maths. */
+const subjectMatch = (subject) => (subject === "MATH" ? { $in: ["MATH", null] } : subject);
+
 /** Builds a Mongo filter from query params shared by list and practice. */
 function buildFilter(req) {
-  const filter = {};
+  const filter = { subject: subjectMatch(subjectOf(req)) };
   const exams = csv(req.query.exam);
   if (exams) filter.exam = { $in: exams.filter((e) => ["DSE", "CE"].includes(e)) };
   const papers = csv(req.query.paper);
@@ -75,12 +81,14 @@ function present(q, isAdmin) {
 }
 
 /**
- * @route GET /api/pastpaper/meta
+ * @route GET /api/pastpaper/meta?subject=MATH|PHY
  * Topics, papers and counts (total / practice-ready) for the browse page.
  */
 export const getMeta = asyncHandler(async (req, res) => {
+  const subject = subjectOf(req);
   const [papers, topics] = await Promise.all([
     PastQuestion.aggregate([
+      { $match: { subject: subjectMatch(subject) } },
       {
         $group: {
           _id: { exam: "$exam", paper: "$paper" },
@@ -98,6 +106,7 @@ export const getMeta = asyncHandler(async (req, res) => {
       { $sort: { sortKey: -1 } },
     ]),
     PastQuestion.aggregate([
+      { $match: { subject: subjectMatch(subject) } },
       { $unwind: "$topics" },
       {
         $group: {
@@ -112,24 +121,25 @@ export const getMeta = asyncHandler(async (req, res) => {
   res.status(200).json({
     message: "Past-paper metadata",
     data: {
-      topicGroups: TOPIC_GROUPS.map((g) => ({
+      subject,
+      topicGroups: TOPIC_GROUPS_BY_SUBJECT[subject].map((g) => ({
         ...g,
         topics: g.topics.map((t) => ({ ...t, ...(topicCounts[t.code] || { total: 0, ready: 0 }) })),
       })),
-      papers: papers.map(({ _id, ...p }) => ({ ...p, exam: _id.exam, paper: _id.paper })),
+      papers: papers.map(({ _id, ...p }) => ({ ...p, subject, exam: _id.exam, paper: _id.paper })),
     },
   });
 });
 
 /**
- * @route GET /api/pastpaper/questions?exam=&paper=&type=&topic=&yearFrom=&yearTo=&ready=1&status=
+ * @route GET /api/pastpaper/questions?subject=&exam=&paper=&type=&topic=&yearFrom=&yearTo=&ready=1&status=
  * Compact list of matching questions (no templates), sorted by paper then question.
  */
 export const listQuestions = asyncHandler(async (req, res) => {
   const filter = buildFilter(req);
   const items = await PastQuestion.find(filter)
     .select(LIST_FIELDS + (req.isAdmin ? " +image" : ""))
-    .sort({ sortKey: -1, paperNo: 1, qno: 1 })
+    .sort({ sortKey: -1, paperNo: 1, section: 1, qno: 1 })
     .limit(3000)
     .lean();
   res.status(200).json({
@@ -201,7 +211,7 @@ export const putImage = asyncHandler(async (req, res) => {
   const q = query && (await query.select("+image"));
   if (!q) return res.status(404).json({ message: "Question not found" });
 
-  const rel = `${q.exam}/${q.paper.replace(/\s+/g, "-")}/${q.paperNo === 2 ? "MC" : "P1"}-${String(q.qno).padStart(2, "0")}${ext}`;
+  const rel = `${paperKey(q)}${ext}`;
   const abs = scanPath(rel);
   fs.mkdirSync(path.dirname(abs), { recursive: true });
   fs.writeFileSync(abs, req.body);
@@ -230,7 +240,8 @@ export const updateQuestion = asyncHandler(async (req, res) => {
     if (templateSource) q.templateSource = String(templateSource).slice(0, 100);
   }
   if (topics !== undefined) {
-    if (!Array.isArray(topics) || topics.some((t) => !TOPIC_CODES.includes(t)))
+    const allowed = TOPIC_CODES_BY_SUBJECT[q.subject || "MATH"];
+    if (!Array.isArray(topics) || topics.some((t) => !allowed.includes(t)))
       return res.status(400).json({ message: "Unknown topic code" });
     q.topics = topics;
   }

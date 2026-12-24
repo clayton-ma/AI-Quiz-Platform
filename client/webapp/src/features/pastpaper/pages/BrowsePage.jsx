@@ -6,8 +6,10 @@ import {
 } from "@mantine/core";
 import { IconPlayerPlay } from "@tabler/icons-react";
 import { fetchQuestions } from "../api";
-import { TOPIC_GROUPS } from "../topics";
-import { CATEGORY_LABEL, categoriesToTypes, categoryOf, paperTitle, REVIEW_QUEUE_KEY } from "../labels";
+import { topicGroupsFor } from "../topics";
+import {
+  categoryLabel, categoriesToTypes, categoryOf, paperTitle, physicsGroup, qnoLabel, REVIEW_QUEUE_KEY, SUBJECT_LABEL, typeLabel,
+} from "../labels";
 import { useAuth } from "../../../app/providers/AuthContext";
 import LoadingState from "../../../components/ui/LoadingState";
 import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
@@ -18,7 +20,7 @@ const STATUS_COLOR = { approved: "blue", draft: "yellow", none: "gray" };
 /** One question number button, coloured by availability. */
 function QChip({ q, isAdmin, onOpen }) {
   const usable = q.ready || isAdmin;
-  const label = q.type === "MC" ? q.qno : `${q.qno}`;
+  const label = qnoLabel(q);
   const tip = q.ready
     ? `${topicLabel(q)} — practise with new numbers`
     : isAdmin
@@ -41,13 +43,19 @@ function QChip({ q, isAdmin, onOpen }) {
   );
 }
 
-const topicLabel = (q) => `${q.type} · ${q.topics?.length ? q.topics.join(", ") : "untagged"}`;
+const topicLabel = (q) => `${typeLabel(q)} · ${q.topics?.length ? q.topics.join(", ") : "untagged"}`;
+
+/** Heading a question is listed under: its paper section (year view) or its paper (topic view). */
+const groupKey = (q, groupBy) => {
+  if (groupBy !== "type") return paperTitle(q.exam, q.paper);
+  return q.subject === "PHY" ? physicsGroup(q) : categoryLabel(q.subject, categoryOf(q.type));
+};
 
 function QuestionGrid({ items, isAdmin, onOpen, groupBy = "type" }) {
   const groups = useMemo(() => {
     const map = new Map();
     for (const q of items) {
-      const k = groupBy === "type" ? CATEGORY_LABEL[categoryOf(q.type)] : paperTitle(q.exam, q.paper);
+      const k = groupKey(q, groupBy);
       if (!map.has(k)) map.set(k, []);
       map.get(k).push(q);
     }
@@ -68,8 +76,8 @@ function QuestionGrid({ items, isAdmin, onOpen, groupBy = "type" }) {
 }
 
 /**
- * Past-paper bank home: browse every HKDSE / HKCEE Maths question by year or by topic,
- * and start randomised practice.
+ * Past-paper bank home: browse every HKDSE / HKCEE Maths or HKDSE Physics question by year
+ * or by topic, and start randomised practice.
  */
 export default function BrowsePage() {
   const { user } = useAuth();
@@ -77,7 +85,10 @@ export default function BrowsePage() {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const view = params.get("view") || "topic";
-  const exam = params.get("exam") || "DSE";
+  const subject = params.get("subject") === "PHY" ? "PHY" : "MATH";
+  // HKCEE papers exist for Maths only
+  const exam = subject === "PHY" ? "DSE" : params.get("exam") || "DSE";
+  const topicGroups = topicGroupsFor(subject);
   const typeParam = params.get("type") || "";
   // "MC" or "SQ,LQ" (short + long questions together); empty = both
   const categories = typeParam ? [...new Set(typeParam.split(",").map(categoryOf))] : ["MC", "SQLQ"];
@@ -101,6 +112,7 @@ export default function BrowsePage() {
   useEffect(() => {
     setItems(null);
     fetchQuestions({
+      subject,
       exam: exam === "ALL" ? undefined : exam,
       type: types.length === 3 ? undefined : types,
       ready: readyOnly ? "1" : undefined,
@@ -109,7 +121,7 @@ export default function BrowsePage() {
       .then(setItems)
       .catch(ShowErrorNotification);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [exam, types.join(), readyOnly, status, isAdmin]);
+  }, [subject, exam, types.join(), readyOnly, status, isAdmin]);
 
   const filtered = useMemo(
     () => (items || []).filter((q) => !topicFilter.length || q.topics.some((t) => topicFilter.includes(t))),
@@ -124,7 +136,7 @@ export default function BrowsePage() {
   };
 
   const practise = (extra) => {
-    const sp = new URLSearchParams({ ...extra });
+    const sp = new URLSearchParams({ subject, ...extra });
     if (types.length !== 3) sp.set("type", types.join(","));
     if (exam !== "ALL" && !extra.paper) sp.set("exam", exam);
     navigate(`/pastpaper/practice?${sp}`);
@@ -153,7 +165,7 @@ export default function BrowsePage() {
     <Container size="lg" py="lg">
       <Stack gap="md">
         <div>
-          <Title order={2}>HKDSE &amp; HKCEE Maths Past Papers</Title>
+          <Title order={2}>{subject === "PHY" ? "HKDSE Physics Past Papers" : "HKDSE & HKCEE Maths Past Papers"}</Title>
           <Text c="dimmed">
             Every past-paper question, by year or by topic. Practice questions are re-typed versions of the
             real ones with <b>new numbers and figures every time</b>, and a worked solution for your numbers.
@@ -162,21 +174,32 @@ export default function BrowsePage() {
 
         <Paper withBorder p="sm" radius="md">
           <Group gap="md" wrap="wrap">
+            <SegmentedControl value={subject} onChange={(v) => {
+              const next = new URLSearchParams(params);
+              next.delete("topic");
+              next.delete("exam");
+              if (v === "MATH") next.delete("subject");
+              else next.set("subject", v);
+              setParams(next, { replace: true });
+            }}
+              data={Object.entries(SUBJECT_LABEL).map(([value, label]) => ({ value, label }))} />
             <SegmentedControl value={view} onChange={(v) => setParam("view", v)}
               data={[{ label: "By topic", value: "topic" }, { label: "By year", value: "year" }]} />
-            <SegmentedControl value={exam} onChange={(v) => setParam("exam", v)}
-              data={[{ label: "HKDSE", value: "DSE" }, { label: "HKCEE", value: "CE" }, { label: "All", value: "ALL" }]} />
+            {subject === "MATH" && (
+              <SegmentedControl value={exam} onChange={(v) => setParam("exam", v)}
+                data={[{ label: "HKDSE", value: "DSE" }, { label: "HKCEE", value: "CE" }, { label: "All", value: "ALL" }]} />
+            )}
             <Chip.Group multiple value={categories}
               onChange={(v) => v.length && setParam("type", v.length === 2 ? [] : categoriesToTypes(v))}>
               <Group gap={6}>
                 <Chip value="MC" size="sm">MC</Chip>
-                <Chip value="SQLQ" size="sm">SQ &amp; LQ</Chip>
+                <Chip value="SQLQ" size="sm">{subject === "PHY" ? "Structured" : "SQ & LQ"}</Chip>
               </Group>
             </Chip.Group>
             {view === "year" && (
               <MultiSelect placeholder="Filter topics" size="xs" w={220} searchable clearable value={topicFilter}
                 onChange={(v) => setParam("topic", v)}
-                data={TOPIC_GROUPS.map((g) => ({ group: g.strand, items: g.topics.map((t) => ({ value: t.code, label: `${t.code} · ${t.name}` })) }))} />
+                data={topicGroups.map((g) => ({ group: g.strand, items: g.topics.map((t) => ({ value: t.code, label: `${t.code} · ${t.name}` })) }))} />
             )}
             <Switch label="Practice-ready only" checked={readyOnly} onChange={(e) => setParam("ready", e.currentTarget.checked ? "1" : "")} />
             {isAdmin && (
@@ -227,7 +250,7 @@ export default function BrowsePage() {
           </Accordion>
         ) : (
           <Stack gap="lg">
-            {TOPIC_GROUPS.map((g) => (
+            {topicGroups.map((g) => (
               <div key={g.strand}>
                 <Title order={4} mb="xs">{g.strand}</Title>
                 <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }}>
@@ -243,7 +266,9 @@ export default function BrowsePage() {
             {untagged.length > 0 && (
               <Card withBorder>
                 <Text fw={600} mb="xs">Not yet tagged by topic ({untagged.length})</Text>
-                <Text size="sm" c="dimmed" mb="sm">Mostly HKCEE questions — browse them by year.</Text>
+                <Text size="sm" c="dimmed" mb="sm">
+                  {subject === "PHY" ? "Tagged as their templates are written" : "Mostly HKCEE questions"} — browse them by year.
+                </Text>
                 {isAdmin && <QuestionGrid items={untagged.slice(0, 120)} isAdmin onOpen={open} groupBy="paper" />}
               </Card>
             )}

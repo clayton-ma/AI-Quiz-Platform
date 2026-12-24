@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import {
-  Alert, Badge, Box, Button, Card, Collapse, Divider, Group, Paper, Radio, Stack, Table, Text, Tooltip,
+  Alert, Badge, Box, Button, Card, Collapse, Divider, Group, Paper, Radio, SimpleGrid, Stack, Table, Text, Tooltip,
 } from "@mantine/core";
 import { IconArrowsShuffle, IconBulb, IconCheck, IconHistory, IconX } from "@tabler/icons-react";
 import MathText from "./MathText";
@@ -8,7 +8,7 @@ import Figure from "./Figure";
 import { instantiate, ORIGINAL, randomSeed } from "../engine/instantiate";
 import { topicName } from "../topics";
 
-import { paperLabel, TYPE_LABEL } from "../labels";
+import { paperLabel, typeLabel } from "../labels";
 
 function Steps({ steps }) {
   if (!steps?.length) return null;
@@ -100,7 +100,7 @@ export default function QuestionCard({ question, template, seed: initialSeed, on
       <Group justify="space-between" mb="sm" wrap="wrap">
         <Group gap="xs">
           {showSource && <Text fw={600} size="sm">{paperLabel(question)}</Text>}
-          <Badge variant="light">{TYPE_LABEL[question.type]}</Badge>
+          <Badge variant="light">{typeLabel(question)}</Badge>
           {question.marks ? <Badge variant="outline" color="gray">{question.marks} marks</Badge> : null}
           {question.topics?.map((t) => (
             <Tooltip key={t} label={topicName(t)}><Badge variant="dot" color="grape">{t}</Badge></Tooltip>
@@ -156,7 +156,8 @@ export default function QuestionCard({ question, template, seed: initialSeed, on
           {isMC && inst.choices && (
             <>
               <Radio.Group value={selected} onChange={(v) => !checked && setSelected(v)}>
-                <Stack gap="xs">
+                {/* graph options are laid out two per row, like the paper */}
+                <SimpleGrid cols={inst.choices.some((c) => c.figure) ? { base: 1, xs: 2 } : 1} spacing="xs" verticalSpacing="xs">
                   {inst.choices.map((c, i) => {
                     const isCorrect = i === inst.correctIndex;
                     const color = checked ? (isCorrect ? "teal" : String(i) === selected ? "red" : undefined) : undefined;
@@ -165,10 +166,15 @@ export default function QuestionCard({ question, template, seed: initialSeed, on
                         style={color ? { borderColor: `var(--mantine-color-${color}-6)`, background: `var(--mantine-color-${color}-0)` } : undefined}>
                         <Radio value={String(i)} disabled={checked}
                           label={<Group gap={8}><Text fw={600}>{String.fromCharCode(65 + i)}.</Text><MathText text={c.text} /></Group>} />
+                        {c.figure && (
+                          <Box mt={4} style={{ cursor: checked ? "default" : "pointer" }} onClick={() => !checked && setSelected(String(i))}>
+                            <Figure figure={c.figure} />
+                          </Box>
+                        )}
                       </Paper>
                     );
                   })}
-                </Stack>
+                </SimpleGrid>
               </Radio.Group>
               <Group>
                 {!checked ? (
@@ -200,6 +206,7 @@ export default function QuestionCard({ question, template, seed: initialSeed, on
                     {p.label && <Text fw={600}>({p.label})</Text>}
                     <Box style={{ flex: 1 }}>
                       <MathText text={p.text} component="div" style={{ lineHeight: 1.7 }} />
+                      {p.figure && <Box my="xs" style={{ textAlign: "center" }}><Figure figure={p.figure} /></Box>}
                       {p.marks ? <Text size="xs" c="dimmed" ta="right">({p.marks} mark{p.marks > 1 ? "s" : ""})</Text> : null}
                     </Box>
                   </Group>

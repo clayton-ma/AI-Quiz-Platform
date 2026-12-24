@@ -11,7 +11,7 @@ import { draftWithAI, fetchQuestion, fetchScanUrl, updatePastQuestion, uploadSca
 import QuestionCard from "../components/QuestionCard";
 import { paperLabel, REVIEW_QUEUE_KEY } from "../labels";
 import { checkTemplate } from "../engine/instantiate";
-import { TOPIC_GROUPS } from "../topics";
+import { topicGroupsFor } from "../topics";
 import { useAuth } from "../../../app/providers/AuthContext";
 import LoadingState from "../../../components/ui/LoadingState";
 import ShowNotification from "../../../components/ui/ShowNotification";
@@ -120,7 +120,7 @@ export default function ReviewPage() {
       const d = await draftWithAI(id, improve ? { instructions, current: parsed.template } : { instructions });
       setJson(pretty(d.template));
       setAiNotes(d.notes || "(no notes)");
-      if (!topics.length && d.topics?.length) setTopics(d.topics.filter((t) => TOPIC_GROUPS.some((g) => g.topics.some((x) => x.code === t))));
+      if (!topics.length && d.topics?.length) setTopics(d.topics.filter((t) => topicGroupsFor(question.subject).some((g) => g.topics.some((x) => x.code === t))));
       setTab("preview");
     } catch (e) {
       ShowErrorNotification(e);
@@ -216,7 +216,7 @@ export default function ReviewPage() {
 
               <Card withBorder padding="sm">
                 <MultiSelect label="Topics" size="xs" searchable value={topics} onChange={setTopics}
-                  data={TOPIC_GROUPS.map((g) => ({ group: g.strand, items: g.topics.map((t) => ({ value: t.code, label: `${t.code} · ${t.name}` })) }))} />
+                  data={topicGroupsFor(question?.subject).map((g) => ({ group: g.strand, items: g.topics.map((t) => ({ value: t.code, label: `${t.code} · ${t.name}` })) }))} />
                 <Textarea label="Review notes" size="xs" mt="xs" autosize minRows={2} value={notes}
                   onChange={(e) => setNotes(e.currentTarget.value)} />
               </Card>

@@ -1,9 +1,12 @@
 /**
- * Topic codes used to tag past-paper questions.
- * Taken from "HKDSE Maths Topic Map 2012-2025.xlsx" (compiler's own classification,
+ * Topic codes used to tag past-paper questions, per subject.
+ * Keep in sync with client/webapp/src/features/pastpaper/topics.js.
+ *
+ * Maths: taken from "HKDSE Maths Topic Map 2012-2025.xlsx" (compiler's own classification,
  * a teaching aid rather than an HKEAA classification). Grouped by strand for display.
+ * Physics: the HKDSE Physics curriculum (compulsory parts I–V and the four electives).
  */
-export const TOPIC_GROUPS = [
+export const MATH_TOPIC_GROUPS = [
   {
     strand: "Number and Algebra",
     topics: [
@@ -51,6 +54,73 @@ export const TOPIC_GROUPS = [
   },
 ];
 
-export const TOPIC_CODES = TOPIC_GROUPS.flatMap((g) =>
-  g.topics.map((t) => t.code),
-);
+export const PHY_TOPIC_GROUPS = [
+  {
+    strand: "Heat and Gases",
+    topics: [
+      { code: "HG1", name: "Temperature, heat & internal energy" },
+      { code: "HG2", name: "Transfer processes" },
+      { code: "HG3", name: "Change of state & latent heat" },
+      { code: "HG4", name: "Gases (gas laws, kinetic theory)" },
+    ],
+  },
+  {
+    strand: "Force and Motion",
+    topics: [
+      { code: "FM1", name: "Position & movement (kinematics, graphs)" },
+      { code: "FM2", name: "Force & Newton's laws (incl. friction, inclined planes)" },
+      { code: "FM3", name: "Moment of force & equilibrium" },
+      { code: "FM4", name: "Work, energy & power" },
+      { code: "FM5", name: "Momentum & collisions" },
+      { code: "FM6", name: "Projectile motion" },
+      { code: "FM7", name: "Circular motion" },
+      { code: "FM8", name: "Gravitation" },
+    ],
+  },
+  {
+    strand: "Wave Motion",
+    topics: [
+      { code: "WM1", name: "Nature & properties of waves" },
+      { code: "WM2", name: "Light: reflection, refraction & lenses" },
+      { code: "WM3", name: "Wave nature of light & EM spectrum" },
+      { code: "WM4", name: "Sound" },
+    ],
+  },
+  {
+    strand: "Electricity and Magnetism",
+    topics: [
+      { code: "EM1", name: "Electrostatics (charges, fields, potential)" },
+      { code: "EM2", name: "Circuits & domestic electricity" },
+      { code: "EM3", name: "Electromagnetism (fields, forces, induction)" },
+      { code: "EM4", name: "Alternating current & transformers" },
+    ],
+  },
+  {
+    strand: "Radioactivity and Nuclear Energy",
+    topics: [
+      { code: "RN1", name: "Radiation & radioactivity (decay, half-life)" },
+      { code: "RN2", name: "Atomic model & nuclear reactions" },
+      { code: "RN3", name: "Nuclear energy (mass-energy, fission, fusion)" },
+    ],
+  },
+  {
+    strand: "Electives (Paper 2)",
+    topics: [
+      { code: "AST", name: "Astronomy & space science" },
+      { code: "ATW", name: "Atomic world" },
+      { code: "ENE", name: "Energy & use of energy" },
+      { code: "MED", name: "Medical physics" },
+    ],
+  },
+];
+
+export const SUBJECTS = ["MATH", "PHY"];
+export const TOPIC_GROUPS_BY_SUBJECT = { MATH: MATH_TOPIC_GROUPS, PHY: PHY_TOPIC_GROUPS };
+
+/** Maths groups, kept under the old name for existing imports. */
+export const TOPIC_GROUPS = MATH_TOPIC_GROUPS;
+
+const codes = (groups) => groups.flatMap((g) => g.topics.map((t) => t.code));
+export const TOPIC_CODES_BY_SUBJECT = { MATH: codes(MATH_TOPIC_GROUPS), PHY: codes(PHY_TOPIC_GROUPS) };
+/** Every code of every subject (codes never clash between subjects). */
+export const TOPIC_CODES = [...TOPIC_CODES_BY_SUBJECT.MATH, ...TOPIC_CODES_BY_SUBJECT.PHY];

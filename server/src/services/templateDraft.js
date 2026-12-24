@@ -7,7 +7,8 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { GoogleGenAI } from "@google/genai";
-import { TOPIC_GROUPS } from "../data/topics.js";
+import { TOPIC_GROUPS_BY_SUBJECT } from "../data/topics.js";
+import { questionCode } from "../data/paperKey.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SPEC = fs.readFileSync(path.join(__dirname, "../data/templateSpec.md"), "utf8");
@@ -18,13 +19,15 @@ const ai = () => (client ??= new GoogleGenAI({ apiKey: process.env.GEMINI_API_KE
 
 const MIME = { ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp" };
 
-const TOPIC_LIST = TOPIC_GROUPS.flatMap((g) => g.topics)
+const topicList = (subject) => TOPIC_GROUPS_BY_SUBJECT[subject || "MATH"].flatMap((g) => g.topics)
   .map((t) => `${t.code}: ${t.name}`)
   .join("\n");
 
 function describe(q) {
   const lines = [
-    `Exam: ${q.exam === "DSE" ? "HKDSE" : "HKCEE"} Mathematics ${q.paper}, Paper ${q.paperNo}, Question ${q.qno}`,
+    q.subject === "PHY"
+      ? `Exam: HKDSE Physics ${q.paper}, question ${questionCode(q)} (Paper ${q.paperNo}, Section ${q.section})`
+      : `Exam: ${q.exam === "DSE" ? "HKDSE" : "HKCEE"} Mathematics ${q.paper}, Paper ${q.paperNo}, Question ${q.qno}`,
     `Type: ${{ MC: "multiple choice", SQ: "short question (Section A)", LQ: "long question (Section B)" }[q.type]}`,
   ];
   if (q.answer) lines.push(`Official answer key: ${q.answer} (so "correct" must be ${q.answer.charCodeAt(0) - 65} with the original numbers)`);
@@ -49,7 +52,7 @@ export async function draftTemplate(question, imagePath, opts = {}) {
   if (!mimeType) throw new Error("Unsupported image type");
   const image = fs.readFileSync(imagePath).toString("base64");
 
-  const prompt = `You convert Hong Kong secondary-school mathematics exam questions into
+  const prompt = `You convert Hong Kong secondary-school ${question.subject === "PHY" ? "physics" : "mathematics"} exam questions into
 randomisable JSON templates for a practice website. Students get the same question with
 new numbers (and a redrawn figure) every time, plus a worked solution for their numbers.
 
@@ -77,6 +80,10 @@ TASK
    "\\\\frac{ {{a}} }{2}", never "\\\\frac{{{a}}}{2}".
 8. If part of the question cannot be randomised meaningfully, keep it fixed (no
    variable) and explain in "notes".
+9. People in the question get name variables, {"name": "female"} or {"name": "male"}
+   matching the pronouns used (surnames after Mr / Mrs / Ms: {"name": "surname"}), with
+   the paper's name in "original"; write {{var}} wherever the name appears, including
+   the steps.
 
 Return ONLY a JSON object:
 {
@@ -86,7 +93,7 @@ Return ONLY a JSON object:
 }
 
 TOPIC CODES
-${TOPIC_LIST}
+${topicList(question.subject)}
 
 TEMPLATE FORMAT
 ${SPEC}

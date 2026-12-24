@@ -117,6 +117,22 @@ export function latexLinear(vars, coeffs) {
   return out || "0";
 }
 
+const fixSign = (s) => (/^-0(\.0*)?$/.test(s) ? s.slice(1) : s);
+
+/**
+ * Scientific notation with n significant figures (trailing zeros kept), as LaTeX:
+ * 299792458 -> "3.00 \times 10^{8}". Values with exponent 0 are written plainly.
+ * @param {number} x
+ * @param {number} n
+ */
+export function latexScientific(x, n = 3) {
+  if (!isFinite(x)) return "NaN";
+  if (x === 0) return fixSign((0).toPrecision(n));
+  const [m, e] = x.toExponential(Math.max(n - 1, 0)).split("e");
+  const exp = Number(e);
+  return exp === 0 ? m : `${m} \\times 10^{${exp}}`;
+}
+
 /**
  * Applies a placeholder filter, e.g. "frac", "dp(2)", "sc".
  * @param {*} value
@@ -137,6 +153,16 @@ export function applyFilter(value, filter) {
       return x.toFixed(n ?? 2);
     case "sf":
       return formatNumber(Number(x.toPrecision(n ?? 3)));
+    case "sci":
+      return latexScientific(x, n ?? 3);
+    case "sfz": {
+      // n significant figures keeping trailing zeros (2.50); scientific outside 0.001 ≤ |x| < 10^5
+      const a = Math.abs(x);
+      if (x !== 0 && (a < 1e-3 || a >= 1e5)) return latexScientific(x, n ?? 3);
+      const t = x.toPrecision(n ?? 3);
+      // 1234.5 to 3 s.f. would print as 1.23e+3: write it as 1.23 × 10³ instead of an ambiguous 1230
+      return t.includes("e") ? latexScientific(x, n ?? 3) : fixSign(t);
+    }
     case "coef":
       return coefText(x, true);
     case "sc":

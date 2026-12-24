@@ -43,6 +43,14 @@ before(async () => {
     { exam: "CE", paper: "1990", year: 1990, paperNo: 2, qno: 1, type: "MC", answer: "A", sortKey: 19902 },
   ]);
   ids = docs.map((d) => d._id.toString());
+  // Physics: Paper 1 Sections A and B both start at Q1; Paper 2 MC numbers are 1.1 … 4.8
+  const phy = await PastQuestion.insertMany([
+    { subject: "PHY", exam: "DSE", paper: "2012", year: 2012, paperNo: 1, section: "A", qno: 1, type: "MC", answer: "C", topics: ["HG1"], sortKey: 20122,
+      template: { version: 1, stem: "heat" }, templateStatus: "approved" },
+    { subject: "PHY", exam: "DSE", paper: "2012", year: 2012, paperNo: 1, section: "B", qno: 1, type: "LQ", topics: ["HG3"], sortKey: 20122 },
+    { subject: "PHY", exam: "DSE", paper: "2012", year: 2012, paperNo: 2, section: "A", qno: 1.3, type: "MC", answer: "A", topics: ["AST"], sortKey: 20122 },
+  ]);
+  ids.push(...phy.map((d) => d._id.toString()));
 });
 
 after(async () => {
@@ -128,6 +136,39 @@ test("admin can approve, retag, and upload a scan", async () => {
   assert.ok(fs.existsSync(path.join(storage, "CE/1990/MC-01.png")));
   const list = await request(app).get("/api/pastpaper/questions?exam=CE").set(auth);
   assert.equal(list.body.data[0].hasImage, true);
+});
+
+test("subjects are kept apart; Maths is the default", async () => {
+  const phy = await request(app).get("/api/pastpaper/questions?subject=PHY");
+  assert.deepEqual(phy.body.data.map((q) => [q.paperNo, q.section, q.qno]), [[1, "A", 1], [1, "B", 1], [2, "A", 1.3]]);
+  const math = await request(app).get("/api/pastpaper/questions");
+  assert.ok(math.body.data.every((q) => q.subject === "MATH"));
+  // a question stored before subjects existed counts as Maths
+  await PastQuestion.collection.insertOne({ exam: "CE", paper: "1991", year: 1991, paperNo: 2, qno: 1, type: "MC", templateStatus: "none", topics: [] });
+  const ce = await request(app).get("/api/pastpaper/questions?exam=CE");
+  assert.deepEqual(ce.body.data.map((q) => q.paper).sort(), ["1990", "1991"]);
+
+  const meta = await request(app).get("/api/pastpaper/meta?subject=PHY");
+  assert.equal(meta.body.data.subject, "PHY");
+  assert.deepEqual(meta.body.data.papers.map((p) => [p.paper, p.total, p.ready]), [["2012", 3, 1]]);
+  const codes = meta.body.data.topicGroups.flatMap((g) => g.topics.map((t) => t.code));
+  assert.ok(codes.includes("FM5") && !codes.includes("VAR"));
+  const practice = await request(app).get("/api/pastpaper/practice?subject=PHY");
+  assert.deepEqual(practice.body.data.map((q) => q.template.stem), ["heat"]);
+});
+
+test("physics topics are validated per subject and scans use the physics names", async () => {
+  const auth = { Authorization: `Bearer ${adminToken}` };
+  const wrong = await request(app).put(`/api/pastpaper/questions/${ids[4]}`).set(auth).send({ topics: ["ALG"] });
+  assert.equal(wrong.status, 400, "a Maths topic on a Physics question");
+  const ok = await request(app).put(`/api/pastpaper/questions/${ids[4]}`).set(auth).send({ topics: ["HG3", "HG1"] });
+  assert.equal(ok.status, 200);
+  for (const [i, file] of [[4, "PHY/DSE/2012/1B-01.png"], [5, "PHY/DSE/2012/2-1.3.png"]]) {
+    const up = await request(app).put(`/api/pastpaper/questions/${ids[i]}/image`)
+      .set({ ...auth, "Content-Type": "image/png" }).send(Buffer.from([137, 80, 78, 71, 9]));
+    assert.equal(up.status, 200);
+    assert.ok(fs.existsSync(path.join(storage, file)), file);
+  }
 });
 
 test("invalid ids return 404", async () => {
