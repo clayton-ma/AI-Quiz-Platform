@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following domestic electrical appliances consumes a power close to 1 kW in normal working conditions?",
+  "choices": [
+   "an electric fan",
+   "a microwave oven",
+   "a fluorescent lamp",
+   "a TV set"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "Typical ratings: electric fan about 50 W, fluorescent lamp about 20–40 W, TV set about 100–200 W, microwave oven about 800–1200 W."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

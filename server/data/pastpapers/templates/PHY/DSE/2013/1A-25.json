@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ef": {
+    "real": [
+     1,
+     5
+    ],
+    "step": 0.5
+   },
+   "q": {
+    "int": [
+     10,
+     40
+    ],
+    "step": 5
+   },
+   "h": {
+    "int": [
+     200,
+     1000
+    ],
+    "step": 100
+   },
+   "E": {
+    "expr": "q*Ef*1e6*h"
+   },
+   "n": {
+    "expr": "floor(log10(E) + 1e-9)"
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   }
+  },
+  "original": {
+   "Ef": 3,
+   "q": 20,
+   "h": 500,
+   "sh": 2
+  },
+  "constraints": [
+   "E/10^n < 5"
+  ],
+  "stem": "Lightning flash may occur when the strength of the electric field (assumed uniform) between a thundercloud and the ground reaches ${{Ef}} \\times 10^6$ N C$^{-1}$. A lightning flash on average discharges about {{q}} C of charge. If a thundercloud is at a height of {{h}} m above the ground, estimate the order of magnitude of the energy released in a lightning flash.",
+  "choices": [
+   "$10^{ {{n - 2*sh}} }$ J",
+   "$10^{ {{n + 2 - 2*sh}} }$ J",
+   "$10^{ {{n + 4 - 2*sh}} }$ J",
+   "$10^{ {{n + 6 - 2*sh}} }$ J"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Uniform field: $V = Ed = ({{Ef}} \\times 10^6)({{h}}) = {{Ef*1e6*h|sci(2)}}$ V.",
+   "Energy $= QV = {{q}} \\times {{Ef*1e6*h|sci(2)}} = {{E|sci(2)}}$ J, of order $10^{ {{n}} }$ J."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

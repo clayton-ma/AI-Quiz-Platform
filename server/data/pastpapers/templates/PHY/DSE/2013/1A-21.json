@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "White light can be resolved into component colours by using a glass prism. Which of the following statements is/are correct?\n(1) The refractive indices of glass for different component colours are not the same.\n(2) Red light travels faster than violet light in a vacuum.\n(3) The frequencies of all the component colours are reduced when entering the prism.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Dispersion happens because glass has a different refractive index for each colour (1).",
+   "All colours travel at c in a vacuum (2 wrong); frequency never changes on refraction, only speed and wavelength (3 wrong)."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

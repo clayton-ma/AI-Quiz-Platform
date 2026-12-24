@@ -1,0 +1,712 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     12,
+     9,
+     6,
+     10
+    ]
+   },
+   "Rf": {
+    "choice": [
+     120,
+     100,
+     150,
+     80,
+     110,
+     130
+    ]
+   },
+   "Ta": {
+    "choice": [
+     25,
+     10,
+     15,
+     20,
+     30,
+     35
+    ]
+   },
+   "Vt": {
+    "choice": [
+     6,
+     5,
+     4,
+     7,
+     8,
+     3
+    ]
+   },
+   "Ra": {
+    "expr": "round(260*exp(-0.0471*Ta))"
+   },
+   "Vab": {
+    "expr": "Rf/(Ra+Rf)*V"
+   },
+   "Rq": {
+    "expr": "Rf*(V-Vt)/Vt"
+   },
+   "Tq": {
+    "expr": "log(260/Rq)/0.0471"
+   }
+  },
+  "original": {
+   "V": 12,
+   "Rf": 120,
+   "Ta": 25,
+   "Vt": 6
+  },
+  "constraints": [
+   "Vt < V - 1",
+   "Rq > 35",
+   "Rq < 240",
+   "abs(Tq - Ta) > 4"
+  ],
+  "stem": "In the circuit shown, a {{V}} V battery of negligible internal resistance is connected with a thermistor $R$ and a resistor of resistance {{Rf}} Ω. The graph shows the variation of the thermistor’s resistance with temperature.",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "view": [
+    -8,
+    52,
+    -30,
+    320
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      0
+     ],
+     "to": [
+      15,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      0
+     ],
+     "to": [
+      25,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      0
+     ],
+     "to": [
+      30,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      0
+     ],
+     "to": [
+      35,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      0
+     ],
+     "to": [
+      40,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      0
+     ],
+     "to": [
+      45,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      0
+     ],
+     "to": [
+      50,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      50,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      25
+     ],
+     "to": [
+      50,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      50
+     ],
+     "to": [
+      50,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      75
+     ],
+     "to": [
+      50,
+      75
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      100
+     ],
+     "to": [
+      50,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      125
+     ],
+     "to": [
+      50,
+      125
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      150
+     ],
+     "to": [
+      50,
+      150
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      175
+     ],
+     "to": [
+      50,
+      175
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      200
+     ],
+     "to": [
+      50,
+      200
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      225
+     ],
+     "to": [
+      50,
+      225
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      250
+     ],
+     "to": [
+      50,
+      250
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      275
+     ],
+     "to": [
+      50,
+      275
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      300
+     ],
+     "to": [
+      50,
+      300
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -14
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -14
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -14
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -14
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -14
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -14
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      50
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      100
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      150
+     ],
+     "text": "150"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      200
+     ],
+     "text": "200"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      250
+     ],
+     "text": "250"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.5,
+      300
+     ],
+     "text": "300"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      50,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      300
+     ]
+    },
+    {
+     "type": "function",
+     "y": "260*exp(-0.0471*x)",
+     "domain": [
+      0,
+      50
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      308
+     ],
+     "text": "Thermistor’s resistance / Ω"
+    },
+    {
+     "type": "text",
+     "at": [
+      44,
+      -26
+     ],
+     "text": "Temperature / °C"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find the resistance of the thermistor $R$ at {{Ta}}°C.",
+    "answer": "about {{Ra}} Ω",
+    "steps": [
+     "Read from the graph at $θ = {{Ta}}$°C: $R ≈ {{Ra}}$ Ω."
+    ],
+    "figure": {
+     "width": 260,
+     "equal": true,
+     "view": [
+      -1.6,
+      5.6,
+      -0.8,
+      4.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "component",
+       "kind": "battery",
+       "from": [
+        0,
+        0.5
+       ],
+       "to": [
+        0,
+        3.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3.5
+       ],
+       "to": [
+        0,
+        4
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        4
+       ],
+       "to": [
+        3,
+        4
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "resistor",
+       "from": [
+        3,
+        4
+       ],
+       "to": [
+        3,
+        2.2
+       ],
+       "label": "R (thermistor)"
+      },
+      {
+       "type": "component",
+       "kind": "resistor",
+       "from": [
+        3,
+        2
+       ],
+       "to": [
+        3,
+        0
+       ],
+       "label": "{{Rf}} Ω"
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        0
+       ],
+       "to": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        0.5
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        3,
+        2.1
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2.6,
+        2.1
+       ],
+       "text": "A"
+      },
+      {
+       "type": "point",
+       "at": [
+        3,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3,
+        -0.4
+       ],
+       "text": "B"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.8,
+        2
+       ],
+       "text": "{{V}} V"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "What is the potential difference $V_{AB}$ across A and B at {{Ta}}°C?",
+    "answer": "{{Vab|sf(3)}} V",
+    "steps": [
+     "Potential divider: $V_{AB} = \\dfrac{ {{Rf}} }{ {{Ra}} + {{Rf}} } \\times {{V}} = {{Vab|sf(3)}}$ V."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Kelly wants to confirm the above calculation by measuring $V_{AB}$ using a voltmeter of about 1 kΩ resistance connected across AB. She finds that the reading registered is slightly different from the value found in (a) despite making careful measurements. Explain why this is so. Suggest how the accuracy of the measurement could be improved.",
+    "answer": "The voltmeter in parallel lowers the resistance across AB, so the reading is smaller; use a voltmeter of much higher resistance.",
+    "steps": [
+     "The 1 kΩ voltmeter in parallel with the {{Rf}} Ω resistor makes the combined resistance across AB smaller than {{Rf}} Ω.",
+     "So AB takes a smaller share of the e.m.f.: the reading is smaller than the calculated value.",
+     "Use a voltmeter of much higher resistance (e.g. a digital multimeter / CRO) so it draws negligible current."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The potential difference $V_{AB}$ is used to drive an electronic switch connected across AB to turn on a fan if temperature rises above a certain value such that $V_{AB}$ is {{Vt}} V or above. Using the information provided in the graph, find the minimum temperature needed to keep the fan on. Show your working.",
+    "answer": "about {{Tq|dp(0)}} °C",
+    "steps": [
+     "$V_{AB} = {{Vt}}$ V, so the thermistor takes ${{V}} - {{Vt}} = {{V-Vt}}$ V.",
+     "Ratio of resistances equals ratio of voltages: $\\dfrac{R}{ {{Rf}} } = \\dfrac{ {{V-Vt}} }{ {{Vt}} } \\Rightarrow R = {{Rq|sf(3)}}$ Ω.",
+     "From the graph, $R = {{Rq|sf(3)}}$ Ω at about {{Tq|dp(0)}}°C. Above this temperature $R$ is smaller and $V_{AB}$ is larger, so the fan stays on."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Without using additional components, describe how the circuit can be modified to turn on a heating device when temperature falls below a certain value. Explain the action of the circuit. No calculation is required.",
+    "answer": "Interchange R and the fixed resistor; as temperature falls R rises so V_AB (across R) rises and turns on the heater.",
+    "steps": [
+     "Interchange the positions of the thermistor and the fixed resistor, so that the thermistor is across AB.",
+     "When temperature falls, the resistance of the thermistor increases, so it takes a larger share of the e.m.f.: $V_{AB}$ increases.",
+     "When $V_{AB}$ reaches the switching value the electronic switch turns on the heater."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

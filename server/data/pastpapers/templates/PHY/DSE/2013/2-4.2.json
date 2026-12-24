@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     5,
+     4,
+     6,
+     3,
+     8
+    ]
+   },
+   "lam": {
+    "choice": [
+     550,
+     500,
+     600,
+     450,
+     650
+    ]
+   },
+   "D": {
+    "choice": [
+     3,
+     2,
+     4,
+     2.5
+    ]
+   },
+   "th": {
+    "expr": "1.22*lam*1e-9/(D*1e-3)"
+   },
+   "L": {
+    "expr": "s*1e-3/th"
+   }
+  },
+  "original": {
+   "s": 5,
+   "lam": 550,
+   "D": 3
+  },
+  "stem": "Two point objects of separation {{s}} mm emitting light of wavelength {{lam}} nm are observed by Jacky. Assume that the diameter of the pupils of his eyes is about {{D}} mm. Estimate the maximum distance of the two objects from him such that he can still resolve them.",
+  "choices": [
+   {
+    "text": "{{L*42.4/22.35|sf(3)}} m",
+    "value": "L*42.4/22.35"
+   },
+   {
+    "text": "{{L*24.2/22.35|sf(3)}} m",
+    "value": "L*24.2/22.35"
+   },
+   {
+    "text": "{{L|sf(3)}} m",
+    "value": "L"
+   },
+   {
+    "text": "{{L*20.4/22.35|sf(3)}} m",
+    "value": "L*20.4/22.35"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Rayleigh criterion: $\\theta = \\dfrac{1.22\\lambda}{d} = \\dfrac{1.22 \\times {{lam}} \\times 10^{-9}}{ {{D}} \\times 10^{-3}} = {{th|sci(3)}}$ rad.",
+   "$\\theta \\approx \\dfrac{s}{L} \\Rightarrow L = \\dfrac{ {{s}} \\times 10^{-3}}{ {{th|sci(3)}} } = {{L|sf(3)}}$ m."
+  ]
+ }
+}

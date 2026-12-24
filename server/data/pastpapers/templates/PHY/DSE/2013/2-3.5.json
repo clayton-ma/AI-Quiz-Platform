@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.5,
+     0.4,
+     0.6
+    ]
+   },
+   "b": {
+    "choice": [
+     0.3,
+     0.25,
+     0.35
+    ]
+   },
+   "c": {
+    "choice": [
+     0.4,
+     0.3,
+     0.2
+    ]
+   },
+   "t": {
+    "choice": [
+     1,
+     2,
+     1.5
+    ]
+   },
+   "Tr": {
+    "choice": [
+     28,
+     25,
+     30,
+     32
+    ]
+   },
+   "k": {
+    "choice": [
+     0.03,
+     0.04,
+     0.025
+    ]
+   },
+   "A": {
+    "expr": "2*(a*b + b*c + a*c)"
+   },
+   "P": {
+    "expr": "k*A*Tr/(t/100)"
+   }
+  },
+  "original": {
+   "a": 0.5,
+   "b": 0.3,
+   "c": 0.4,
+   "t": 1,
+   "Tr": 28,
+   "k": 0.03
+  },
+  "stem": "A closed foam box of dimensions {{a}} m × {{b}} m × {{c}} m and thickness {{t}} cm contains some melting ice. Estimate the rate of heat conducting from the surroundings into the box if the room temperature is {{Tr}} °C. Given: thermal conductivity of the foam is {{k}} W m$^{-1}$ °C$^{-1}$",
+  "choices": [
+   {
+    "text": "{{P/2|sf(3)}} W",
+    "value": "P/2"
+   },
+   {
+    "text": "{{P|sf(3)}} W",
+    "value": "P"
+   },
+   {
+    "text": "{{P*50|sf(3)}} W",
+    "value": "P*50"
+   },
+   {
+    "text": "{{P*100|sf(3)}} W",
+    "value": "P*100"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Total surface area $A = 2({{a}} \\times {{b}} + {{b}} \\times {{c}} + {{a}} \\times {{c}}) = {{A|sf(3)}}$ m$^2$. Melting ice is at 0 °C, so $\\Delta T = {{Tr}}$ °C.",
+   "$P = \\dfrac{kA\\Delta T}{d} = \\dfrac{ {{k}} \\times {{A|sf(3)}} \\times {{Tr}} }{ {{t/100}} } = {{P|sf(3)}}$ W."
+  ]
+ }
+}

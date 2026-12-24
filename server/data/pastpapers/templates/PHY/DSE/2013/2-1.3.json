@@ -1,0 +1,307 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dir": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "dir": 0
+  },
+  "stem": "Star X orbits around Star Y approximately in a circular orbit (top view shown; the arrow shows the direction of motion of X). An observer on the Earth viewing a spectral line from X found that its wavelength varies between the limits L₁ and L₂ (L₁ towards the red end, L₂ towards the violet end). L₀ is the wavelength of that line observed in the laboratory. Which wavelengths correspond to positions P1, P2, P3 and P4 of Star X?",
+  "figure": {
+   "width": 380,
+   "equal": true,
+   "view": [
+    -5.2,
+    8.6,
+    -2.9,
+    2.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.22
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      -0.35
+     ],
+     "text": "Star Y"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.41,
+      -1.41
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -1.7
+     ],
+     "text": "Star X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2*cos((228 + 12*dir)*pi/180)",
+      "2*sin((228 + 12*dir)*pi/180)"
+     ],
+     "to": [
+      "2*cos((228 + 12 - 12*dir)*pi/180)",
+      "2*sin((228 + 12 - 12*dir)*pi/180)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      0
+     ],
+     "text": "P1"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2.4
+     ],
+     "text": "P2"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      0
+     ],
+     "text": "P3"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.4
+     ],
+     "text": "P4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.6,
+      0
+     ],
+     "to": [
+      -4.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.4,
+      -0.45
+     ],
+     "text": "observer"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.6,
+       0.6
+      ],
+      [
+       8.2,
+       0.6
+      ],
+      [
+       8.2,
+       1.4
+      ],
+      [
+       3.6,
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      0.6
+     ],
+     "to": [
+      5.4,
+      1.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.9,
+      0.6
+     ],
+     "to": [
+      5.9,
+      1.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.4,
+      0.6
+     ],
+     "to": [
+      6.4,
+      1.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      1.75
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      1.75
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.9,
+      0.25
+     ],
+     "text": "L₀"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      1.75
+     ],
+     "text": "red"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.9,
+      1.75
+     ],
+     "text": "violet"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "rows": [
+    [
+     "A.",
+     "L₀",
+     "L₁",
+     "L₀",
+     "L₂"
+    ],
+    [
+     "B.",
+     "L₁",
+     "L₀",
+     "L₂",
+     "L₀"
+    ],
+    [
+     "C.",
+     "L₀",
+     "L₂",
+     "L₀",
+     "L₁"
+    ],
+    [
+     "D.",
+     "L₂",
+     "L₀",
+     "L₁",
+     "L₀"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "2*dir",
+  "order": "fixed",
+  "steps": [
+   "At P1 and P3 Star X moves perpendicular to the line of sight: no Doppler shift, wavelength L₀.",
+   "{{dir == 0 ? 'At P2 X moves away from the observer (red shift, L₁); at P4 it moves towards the observer (blue shift, L₂).' : 'At P2 X moves towards the observer (blue shift, L₂); at P4 it moves away from the observer (red shift, L₁).'}}"
+  ]
+ }
+}

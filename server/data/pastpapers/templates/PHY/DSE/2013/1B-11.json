@@ -1,0 +1,225 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     3.1,
+     2.5,
+     4,
+     3.5,
+     2,
+     4.5
+    ]
+   },
+   "d": {
+    "choice": [
+     10,
+     8,
+     12,
+     15,
+     9
+    ]
+   },
+   "m": {
+    "choice": [
+     0.00001,
+     0.00002,
+     0.000015,
+     0.000008
+    ]
+   },
+   "s": {
+    "choice": [
+     10,
+     8,
+     12,
+     15,
+     9
+    ]
+   },
+   "F": {
+    "expr": "9e9*(q*1e-9)^2/(d/100)^2"
+   },
+   "tn": {
+    "expr": "F/(m*9.81)"
+   },
+   "th": {
+    "expr": "2*atan(tn)*180/pi"
+   },
+   "Vp": {
+    "expr": "2*9e9*q*1e-9/(s/100)"
+   }
+  },
+  "original": {
+   "q": 3.1,
+   "d": 10,
+   "m": 0.00001,
+   "s": 10
+  },
+  "constraints": [
+   "th > 3",
+   "th < 40",
+   "s > d/2 + 2"
+  ],
+  "stem": "Two identical small metal spheres X and Y are suspended by insulating threads of the same length from a fixed point O. Each sphere has a mass of ${{m|sci(2)}}$ kg and each carries a positive charge of {{q}} nC (1 nC $= 10^{-9}$ C). The separation of the spheres is {{d}} cm. The size of the spheres is negligible compared with their separation, therefore they can be treated as point charges.\nTake $\\dfrac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}$ N m$^2$ C$^{-2}$, $g = 9.81$ m s$^{-2}$.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.6,
+    2.6,
+    -1.2,
+    5.4
+   ],
+   "points": {
+    "O": [
+     0,
+     5
+    ],
+    "X": [
+     -1,
+     0
+    ],
+    "Y": [
+     1,
+     0
+    ]
+   },
+   "labels": [
+    "O"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      5.1
+     ],
+     "to": [
+      1,
+      5.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      -1,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.45,
+      0
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.45,
+      0
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.6
+     ],
+     "to": [
+      1,
+      -0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.95
+     ],
+     "text": "d = {{d}} cm"
+    }
+   ],
+   "caption": "Figure 11.1 (not drawn to scale)",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the angle between the threads.",
+    "answer": "{{th|sf(3)}}°",
+    "steps": [
+     "Electric force: $F = \\dfrac{kq^2}{d^2} = \\dfrac{9 \\times 10^9 \\times ({{q}} \\times 10^{-9})^2}{ {{d/100}}^2} = {{F|sci(3)}}$ N.",
+     "Each sphere is in equilibrium under $mg$, $F$ and the tension; with $\\alpha$ the angle of a thread to the vertical: $\\tan\\alpha = \\dfrac{F}{mg} = \\dfrac{ {{F|sci(3)}} }{ {{m|sci(2)}} \\times 9.81} = {{tn|sf(3)}}$",
+     "$\\alpha = {{th/2|sf(3)}}°$, so the angle between the threads is $2\\alpha = {{th|sf(3)}}°$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Point P is vertically below the fixed point O and it is {{s}} cm from each sphere. Indicate the direction of the resultant electric field at P due to these two charged spheres.",
+    "answer": "Vertically downwards.",
+    "steps": [
+     "The two fields at P have equal magnitude; their horizontal components cancel and the vertical components (away from the positive charges) add, so the resultant points vertically downwards."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Calculate the electric potential at point P. The electric potential at infinity is taken to be zero.",
+    "answer": "{{Vp|sf(3)}} V",
+    "steps": [
+     "Potential is a scalar: $V = 2 \\times \\dfrac{kq}{r} = 2 \\times \\dfrac{9 \\times 10^9 \\times {{q}} \\times 10^{-9}}{ {{s/100}} } = {{Vp|sf(3)}}$ V."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "A neutral metal sphere of finite size is now placed at P. State whether the separation d would increase, decrease or remain unchanged due to the presence of this sphere.",
+    "answer": "Decrease.",
+    "steps": [
+     "Charges are induced on the neutral sphere (negative on the near side), so X and Y are each attracted towards P: the separation $d$ decreases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

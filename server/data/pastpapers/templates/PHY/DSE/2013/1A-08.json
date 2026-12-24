@@ -1,0 +1,250 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "a": {
+    "expr": "[3, 4, 5, 12, 8, 15][ti]"
+   },
+   "b": {
+    "expr": "[5, 5, 13, 13, 17, 17][ti]"
+   },
+   "c": {
+    "expr": "sqrt(b^2 - a^2)"
+   },
+   "g1": {
+    "expr": "gcd(a^2, b^2 - a^2)"
+   },
+   "g2": {
+    "expr": "gcd(a, b - a)"
+   },
+   "g3": {
+    "expr": "gcd(a, c)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A particle is released from rest at X as shown. It takes time $t_1$ to fall from X to Y and time $t_2$ to fall from Y to Z. If XY : YZ = {{a^2/g1}} : {{(b^2 - a^2)/g1}}, find $t_1 : t_2$. Neglect air resistance.",
+  "figure": {
+   "width": 160,
+   "view": [
+    -2.4,
+    2.4,
+    -0.6,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": [
+      -1.85,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2000000000000002,
+      0
+     ],
+     "to": [
+      -1.4500000000000002,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.7999999999999999,
+      0
+     ],
+     "to": [
+      -1.05,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3999999999999998,
+      0
+     ],
+     "to": [
+      -0.6499999999999998,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.1102230246251565e-16,
+      0
+     ],
+     "to": [
+      -0.24999999999999992,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      0
+     ],
+     "to": [
+      0.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8000000000000004,
+      0
+     ],
+     "to": [
+      0.5500000000000004,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2000000000000002,
+      0
+     ],
+     "to": [
+      0.9500000000000003,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0
+     ],
+     "to": [
+      1.35,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      1.75,
+      -0.25
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      3.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      3.2
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      "3.2 - 2.8*a^2/b^2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      "3.2 - 2.8*a^2/b^2"
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      0.4
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.2
+     ],
+     "to": [
+      0,
+      0.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0.25
+     ],
+     "text": "ground"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{(b - a)/g2}} : {{a/g2}}",
+   "{{a/g3}} : {{c/g3}}",
+   "{{c/g3}} : {{a/g3}}",
+   "{{a/g2}} : {{(b - a)/g2}}"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "From rest, $s = \\tfrac{1}{2}gt^2$, so the distance fallen is proportional to $t^2$.",
+   "XZ : XY $= {{b^2}} : {{a^2}}$, so the times from X are in the ratio ${{b}} : {{a}}$: $t_1 = {{a}}$ units and $t_1 + t_2 = {{b}}$ units.",
+   "$t_1 : t_2 = {{a}} : {{b - a}} = {{a/g2}} : {{(b - a)/g2}}$."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

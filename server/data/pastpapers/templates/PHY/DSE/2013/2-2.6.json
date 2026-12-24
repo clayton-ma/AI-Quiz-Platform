@@ -1,0 +1,380 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ab": {
+    "int": [
+     0,
+     2
+    ]
+   }
+  },
+  "original": {
+   "ab": 1
+  },
+  "stem": "Figure (1) shows the line spectra of three elements X, Y and Z while Figure (2) shows the line spectrum of a certain mineral substance. From spectral analysis, which element must be ABSENT from the mineral substance?",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -1.6,
+    7.3,
+    -0.6,
+    5.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      2.2
+     ],
+     "to": [
+      7,
+      2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      3
+     ],
+     "to": [
+      7,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      3.4
+     ],
+     "to": [
+      7,
+      3.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      4.2
+     ],
+     "to": [
+      7,
+      4.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      4.6
+     ],
+     "to": [
+      7,
+      4.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      5.3999999999999995
+     ],
+     "to": [
+      7,
+      5.3999999999999995
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      7,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0.8
+     ],
+     "to": [
+      7,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      4.6
+     ],
+     "to": [
+      3.4,
+      5.3999999999999995
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.9,
+      4.6
+     ],
+     "to": [
+      4.9,
+      5.3999999999999995
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      4.6
+     ],
+     "to": [
+      5,
+      5.3999999999999995
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      3.4
+     ],
+     "to": [
+      2.4,
+      4.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      3.4
+     ],
+     "to": [
+      3.9,
+      4.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.7,
+      3.4
+     ],
+     "to": [
+      5.7,
+      4.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      2.2
+     ],
+     "to": [
+      1.6,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.9,
+      2.2
+     ],
+     "to": [
+      2.9,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.3,
+      2.2
+     ],
+     "to": [
+      6.3,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 0 ? -9 : 3.4",
+      0
+     ],
+     "to": [
+      "ab == 0 ? -9 : 3.4",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 0 ? -9 : 4.9",
+      0
+     ],
+     "to": [
+      "ab == 0 ? -9 : 4.9",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 0 ? -9 : 5",
+      0
+     ],
+     "to": [
+      "ab == 0 ? -9 : 5",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 1 ? -9 : 2.4",
+      0
+     ],
+     "to": [
+      "ab == 1 ? -9 : 2.4",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 1 ? -9 : 3.9",
+      0
+     ],
+     "to": [
+      "ab == 1 ? -9 : 3.9",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 1 ? -9 : 5.7",
+      0
+     ],
+     "to": [
+      "ab == 1 ? -9 : 5.7",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 2 ? -9 : 1.6",
+      0
+     ],
+     "to": [
+      "ab == 2 ? -9 : 1.6",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 2 ? -9 : 2.9",
+      0
+     ],
+     "to": [
+      "ab == 2 ? -9 : 2.9",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ab == 2 ? -9 : 6.3",
+      0
+     ],
+     "to": [
+      "ab == 2 ? -9 : 6.3",
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.3,
+      0
+     ],
+     "to": [
+      4.3,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      5
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      3.8
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      2.6
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      3.8
+     ],
+     "text": "Fig. (1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      0.4
+     ],
+     "text": "Fig. (2)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "X",
+   "Y",
+   "Z",
+   "All three elements are present in the mineral substance."
+  ],
+  "correct": "ab",
+  "order": "fixed",
+  "steps": [
+   "An element present in the substance shows ALL of its characteristic lines in the substance's spectrum.",
+   "{{['X', 'Y', 'Z'][ab+1]}} has lines that do not appear in Figure (2), so it must be absent; the lines of the other two elements all appear."
+  ]
+ }
+}

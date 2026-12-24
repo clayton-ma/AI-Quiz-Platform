@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When four hydrogen nuclei, each of mass 1.007825 u, are fused together, one nucleus of element Q of mass 4.002603 u is formed. Which of the following statements is/are correct?\n(1) Hydrogen nuclei need to have extremely high kinetic energy to start the fusion process.\n(2) Energy released in the process is about 26.7 MeV.\n(3) Element Q is radioactive.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the nuclei must overcome their electrostatic repulsion.",
+   "(2) Correct: $\\Delta m = 4(1.007825) - 4.002603 = 0.028697$ u; $0.028697 \\times 931.5 \\approx 26.7$ MeV.",
+   "(3) Incorrect: Q is helium-4, which is stable."
+  ]
+ }
+}

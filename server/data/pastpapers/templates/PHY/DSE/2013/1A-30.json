@@ -1,0 +1,199 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pt": {
+    "int": [
+     6,
+     60
+    ],
+    "step": 6
+   }
+  },
+  "original": {
+   "Pt": 24
+  },
+  "stem": "Resistors X, Y and Z in the above circuit are identical while the battery of negligible internal resistance supplies a total power of {{Pt}} W. What is the power dissipated in resistor Z?",
+  "figure": {
+   "width": 200,
+   "view": [
+    -0.8,
+    4.6,
+    -0.4,
+    3.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "battery",
+     "from": [
+      1.4,
+      3
+     ],
+     "to": [
+      2.6,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      1.4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      3
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      2.3
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      3
+     ],
+     "to": [
+      4,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.6
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      4,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.4
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      1.6
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{Pt/8}} W",
+    "value": "Pt/8"
+   },
+   {
+    "text": "{{Pt/6}} W",
+    "value": "Pt/6"
+   },
+   {
+    "text": "{{Pt/4}} W",
+    "value": "Pt/4"
+   },
+   {
+    "text": "{{Pt/3}} W",
+    "value": "Pt/3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "X carries the whole current $I$; Y and Z (in parallel) each carry $\\tfrac{I}{2}$.",
+   "$P \\propto I^2$: $P_X : P_Y : P_Z = 1 : \\tfrac{1}{4} : \\tfrac{1}{4}$, so $P_Z = \\dfrac{1/4}{1.5} \\times {{Pt}} = {{Pt/6}}$ W."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

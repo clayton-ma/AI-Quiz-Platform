@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "expr": "[10, 8, 12, 10, 20, 6][ti]"
+   },
+   "rr": {
+    "expr": "[2, 2, 2, 3, 3, 2][ti]"
+   },
+   "ans": {
+    "expr": "rr^2/m"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "It is known that the mass of {{ti == 1 ? \"Mars\" : \"a planet X\"}} is about $\\dfrac{1}{ {{m}} }$ of that of the Earth while its radius is about $\\dfrac{1}{ {{rr}} }$ of the Earth's radius. In terms of the gravitational acceleration $g$ on the Earth's surface, the approximate gravitational acceleration on the surface of {{ti == 1 ? \"Mars\" : \"planet X\"}} is",
+  "choices": [
+   {
+    "text": "{{rr/m|sf(2)}}$g$.",
+    "value": "rr/m"
+   },
+   {
+    "text": "{{ans|sf(2)}}$g$.",
+    "value": "ans"
+   },
+   {
+    "text": "{{1/ans|sf(2)}}$g$.",
+    "value": "1/ans"
+   },
+   {
+    "text": "{{rr^2|sf(2)}}$g$.",
+    "value": "rr^2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$g = \\dfrac{GM}{R^2}$, so $\\dfrac{g'}{g} = \\dfrac{M'}{M}\\left(\\dfrac{R}{R'}\\right)^2 = \\dfrac{1}{ {{m}} } \\times {{rr}}^2 = {{ans|sfz(2)}}$."
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the above circuit, the cell has negligible internal resistance. Bulb Y is in series with the cell and switch S; the voltmeter V is connected in parallel with the branch containing the ammeter A and bulb X. When switch S is closed, both bulbs are not lit. The voltmeter has a reading but the ammeter reads zero. If only one fault has been developed in the circuit, which of the following is possible?",
+  "figure": {
+   "width": 200,
+   "view": [
+    -0.5,
+    4.5,
+    -0.5,
+    4.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      1,
+      4
+     ],
+     "to": [
+      1.6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      1.6,
+      4
+     ],
+     "to": [
+      2.8,
+      4
+     ],
+     "open": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      4.3
+     ],
+     "text": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.8,
+      4
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      4,
+      4
+     ],
+     "to": [
+      4,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.35,
+      2.8
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      4,
+      1.6
+     ],
+     "text": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.6
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.8,
+      0
+     ],
+     "text": "A"
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      1.8,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      -0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      1.6
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Bulb X has been shorted accidentally.",
+   "Bulb Y has been shorted accidentally.",
+   "Bulb X is burnt out and becomes open circuit.",
+   "Bulb Y is burnt out and becomes open circuit."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Zero ammeter reading: no current in the A–X branch, so X is open (a short of X would give a large current).",
+   "Then the only path is through Y and the high-resistance voltmeter: the tiny current cannot light Y, and almost all the e.m.f. appears across the voltmeter, which has a reading. If Y were open the voltmeter would read zero."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

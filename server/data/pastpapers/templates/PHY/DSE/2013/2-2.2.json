@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "According to classical electromagnetic theory, what deductions about Rutherford's atomic model can be made?",
+  "choices": [
+   "Atoms are stable and atomic spectra are continuous spectra.",
+   "Atoms are stable and atomic spectra are line spectra.",
+   "Atoms are unstable and atomic spectra are continuous spectra.",
+   "Atoms are unstable and atomic spectra are line spectra."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "An orbiting electron accelerates, so classically it radiates energy continuously and spirals into the nucleus: atoms would be unstable.",
+   "Its frequency of revolution would change continuously, so the emitted spectrum would be continuous."
+  ]
+ }
+}

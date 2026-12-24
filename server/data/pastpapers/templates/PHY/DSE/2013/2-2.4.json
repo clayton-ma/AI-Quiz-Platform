@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "nm": {
+    "expr": "['first', 'second', 'third'][n-1]"
+   },
+   "n2": {
+    "expr": "n^2"
+   }
+  },
+  "original": {
+   "n": 2
+  },
+  "stem": "The energy level of an electron in a hydrogen atom is given by $E_n = -\\dfrac{E_0}{n^2}$, where $E_0$ is a constant and $n = 1, 2, 3, \\ldots$. What is the maximum wavelength of a photon that can ionize a hydrogen atom in its {{nm}} excited state? ($h$ = Planck constant, $c$ = speed of light in a vacuum)",
+  "choices": [
+   "$\\dfrac{ {{n2-1}}hc}{ {{n2}}E_0}$",
+   "$\\dfrac{hc}{E_0}$",
+   "$\\dfrac{ {{n2}}hc}{ {{n2-1}}E_0}$",
+   "$\\dfrac{ {{n2}}hc}{E_0}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The {{nm}} excited state is $n = {{n}}$: $E_{ {{n}} } = -\\dfrac{E_0}{ {{n2}} }$.",
+   "Ionization energy $= \\dfrac{E_0}{ {{n2}} } = \\dfrac{hc}{\\lambda_{max}} \\Rightarrow \\lambda_{max} = \\dfrac{ {{n2}}hc}{E_0}$."
+  ]
+ }
+}

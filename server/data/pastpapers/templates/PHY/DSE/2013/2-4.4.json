@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The sensitivity of the human ear is high because the pressure change in a sound wave is greatly amplified before reaching the inner ear. Which of the following facts contribute to this large amplification?\n(1) When the ear bones transmit the vibrations from the ear drum to the oval window of the inner ear, lever action occurs.\n(2) The ear drum has a much larger area than the oval window of the inner ear.\n(3) The inner ear is filled with a liquid which has a much higher density than that of air outside.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) The ossicles act as a lever, increasing the force.",
+   "(2) The force is collected over the large ear drum and applied to the small oval window, increasing the pressure.",
+   "(3) The liquid's density does not amplify the pressure (it actually causes reflection at the boundary)."
+  ]
+ }
+}

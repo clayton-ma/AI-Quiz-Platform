@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When an electron in a hydrogen atom falls from an excited state to the ground state, which of the following forms of radiation will NOT be emitted?",
+  "choices": [
+   "γ-radiation",
+   "ultra-violet radiation",
+   "infra-red radiation",
+   "visible light"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The largest photon energy from hydrogen is 13.6 eV (ultra-violet). γ-rays (MeV) come from nuclear transitions, not electron transitions."
+  ]
+ }
+}

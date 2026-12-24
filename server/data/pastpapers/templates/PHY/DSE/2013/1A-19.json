@@ -1,0 +1,174 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dP": {
+    "int": [
+     200,
+     600
+    ],
+    "step": 50
+   },
+   "dQ": {
+    "int": [
+     300,
+     900
+    ],
+    "step": 50
+   },
+   "v": {
+    "int": [
+     150,
+     400
+    ],
+    "step": 10
+   },
+   "dt": {
+    "expr": "2*dP/v"
+   }
+  },
+  "original": {
+   "dP": 400,
+   "dQ": 600,
+   "v": 200
+  },
+  "constraints": [
+   "dQ >= dP + 100",
+   "isInteger(dt*10)",
+   "2*dP != dQ",
+   "dt >= 1"
+  ],
+  "stem": "Astronauts P and Q stand at {{dP}} m and {{dQ}} m respectively from a vertical cliff on the surface of a planet. The figure shows the top view. P claps his hands once and Q hears two clapping sounds separated by {{dt}} s. What is the speed of sound in the atmosphere of this planet?",
+  "figure": {
+   "width": 260,
+   "view": [
+    -4.6,
+    1.2,
+    -1.2,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -1
+      ],
+      [
+       0.25,
+       -1
+      ],
+      [
+       0.25,
+       1.2
+      ],
+      [
+       0,
+       1.2
+      ]
+     ],
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.4
+     ],
+     "text": "cliff"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.6,
+      1.3
+     ],
+     "text": "Top view"
+    },
+    {
+     "type": "point",
+     "at": [
+      "-4*dQ/900",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-4*dQ/900",
+      0.35
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      "-4*dP/900",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-4*dP/900",
+      0.35
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-4*dQ/900",
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{dP/dt|dp(0)}} m s$^{-1}$",
+    "value": "dP/dt"
+   },
+   {
+    "text": "{{dQ/dt|dp(0)}} m s$^{-1}$",
+    "value": "dQ/dt"
+   },
+   {
+    "text": "{{v}} m s$^{-1}$",
+    "value": "v"
+   },
+   {
+    "text": "{{(dP + dQ)/dt|dp(0)}} m s$^{-1}$",
+    "value": "(dP+dQ)/dt"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Direct path P → Q: ${{dQ - dP}}$ m. Echo path P → cliff → Q: ${{dP}} + {{dQ}} = {{dP + dQ}}$ m.",
+   "Extra distance $= {{2*dP}}$ m in {{dt}} s: $v = \\dfrac{ {{2*dP}} }{ {{dt}} } = {{v}}$ m s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

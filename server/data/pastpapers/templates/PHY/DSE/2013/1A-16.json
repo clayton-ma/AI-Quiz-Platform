@@ -1,0 +1,178 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     6,
+     4,
+     5,
+     8
+    ]
+   },
+   "t": {
+    "real": [
+     0.6,
+     3
+    ],
+    "step": 0.3
+   },
+   "lam": {
+    "expr": "4*q"
+   }
+  },
+  "original": {
+   "q": 6,
+   "t": 1.5
+  },
+  "constraints": [
+   "isInteger(q/t*10)"
+  ],
+  "stem": "The figure shows a snapshot of a section of a continuous transverse wave travelling along the x-direction at time t = 0. At t = {{t}} s, the particle P just passes the equilibrium position for a second time at that moment. Find the wave speed.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -2,
+    7.4,
+    -1.6,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      1.75
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.9,
+      -0.3
+     ],
+     "text": "x / cm"
+    },
+    {
+     "type": "function",
+     "y": "cos(pi*x/2)",
+     "domain": [
+      -1,
+      5.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.35
+     ],
+     "text": "{{q}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.35
+     ],
+     "text": "{{3*q}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.35
+     ],
+     "text": "{{5*q}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      1.3
+     ],
+     "to": [
+      3.8,
+      1.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.6
+     ],
+     "text": "direction of travel"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{5*q/t|sf(2)}} cm s$^{-1}$",
+   "{{3*q/t|sf(2)}} cm s$^{-1}$",
+   "{{1.5*q/t|sf(2)}} cm s$^{-1}$",
+   "{{q/t|sf(2)}} cm s$^{-1}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The zeros at $x = {{q}}$ cm and ${{3*q}}$ cm are half a wavelength apart: $\\lambda = {{lam}}$ cm. P is at a crest at $t = 0$.",
+   "From a crest, P passes the equilibrium position for the first time after $\\tfrac{T}{4}$ and the second time after $\\tfrac{3T}{4}$: $\\tfrac{3T}{4} = {{t}}$ s, so $T = {{4*t/3|sfz(3)}}$ s.",
+   "$v = \\dfrac{\\lambda}{T} = \\dfrac{ {{lam}} }{ {{4*t/3|sfz(3)}} } = {{3*q/t|sfz(2)}}$ cm s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

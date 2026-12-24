@@ -1,0 +1,251 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two identical spheres are moving in opposite directions with speeds $u$ and $v$ (with $u > v$) respectively as shown. They make a head-on collision. Which of the following diagrams show(s) a possible situation of the spheres after collision?",
+  "figure": {
+   "width": 260,
+   "view": [
+    -0.8,
+    6.8,
+    -7.4,
+    0.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0.5,
+      0
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.85,
+      0
+     ],
+     "to": [
+      1.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "text": "u"
+    },
+    {
+     "type": "circle",
+     "center": [
+      5,
+      0
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.65,
+      0
+     ],
+     "to": [
+      3.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      0.4
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -1
+     ],
+     "text": "after collision:"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -2.2
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.6,
+      -2.2
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.25,
+      -2.2
+     ],
+     "to": [
+      0.2,
+      -2.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -1.8
+     ],
+     "text": "u"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.6,
+      -2.2
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -4.2
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.6,
+      -4.2
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.25,
+      -4.2
+     ],
+     "to": [
+      0.2,
+      -4.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -3.8
+     ],
+     "text": "v"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.6,
+      -4.2
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.95,
+      -4.2
+     ],
+     "to": [
+      6,
+      -4.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      -3.8
+     ],
+     "text": "u"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -6.2
+     ],
+     "text": "(3)"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.6,
+      -6.2
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.6,
+      -6.2
+     ],
+     "r": 0.35
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.95,
+      -6.2
+     ],
+     "to": [
+      6,
+      -6.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      -5.8
+     ],
+     "text": "v"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Total momentum before (to the right) $= m(u - v)$, and the total KE cannot increase.",
+   "(1): momentum $-mu \\ne m(u - v)$: impossible. (2): momentum $m(u - v)$ and KE unchanged (the spheres exchange velocities, an elastic collision): possible.",
+   "(3): momentum $mv$, which equals $m(u - v)$ when $u = 2v$, with KE lost (inelastic): possible."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "t": {
+    "expr": "[1, 60, 3600, 86400][ti]"
+   },
+   "dm": {
+    "expr": "3.8e26*t/9e16"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The sun releases huge amount of energy through thermonuclear fusion while at the same time its mass decreases. The average power released by the sun is about $3.8 \\times 10^{26}$ W. Estimate the decrease in mass of the sun in one {{[\"second\", \"minute\", \"hour\", \"day\"][ti]}}.",
+  "choices": [
+   "${{dm/1000|sci(2)}}$ kg",
+   "${{dm|sci(2)}}$ kg",
+   "${{dm*3e8/1000|sci(2)}}$ kg",
+   "${{dm*3e8|sci(2)}}$ kg"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Energy released in {{t}} s: $E = Pt = 3.8 \\times 10^{26} \\times {{t}}$ J.",
+   "$\\Delta m = \\dfrac{E}{c^2} = \\dfrac{ {{3.8e26*t|sci(2)}} }{(3 \\times 10^8)^2} = {{dm|sci(2)}}$ kg."
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dP": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "dQ": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "dR": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "dS": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "cP": {
+    "expr": "dP"
+   },
+   "cQ": {
+    "expr": "dQ"
+   },
+   "cR": {
+    "expr": "-dR"
+   },
+   "cS": {
+    "expr": "dS"
+   },
+   "tot": {
+    "expr": "cP + cQ + cR + cS"
+   }
+  },
+  "original": {
+   "dP": 1,
+   "dQ": 1,
+   "dR": 1,
+   "dS": 1
+  },
+  "constraints": [
+   "abs(tot) == 2"
+  ],
+  "stem": "In the figure, four long straight wires P, Q, R and S in the same plane carry equal currents in the directions shown. The wires are insulated from each other. O is a point on the same plane and is equidistant from each wire. Removing which wire would increase the magnetic field strength at O?",
+  "figure": {
+   "width": 200,
+   "view": [
+    -2.6,
+    2.4,
+    -2.5,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      1
+     ],
+     "to": [
+      2.2,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      -1
+     ],
+     "to": [
+      2.2,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -2.2
+     ],
+     "to": [
+      -1,
+      2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -2.2
+     ],
+     "to": [
+      1,
+      2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "1.6 + 0.3*dP",
+      1
+     ],
+     "to": [
+      "1.6 - 0.3*dP",
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "1.6 - 0.3*dQ",
+      -1
+     ],
+     "to": [
+      "1.6 + 0.3*dQ",
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      "1.6 - 0.3*dR"
+     ],
+     "to": [
+      -1,
+      "1.6 + 0.3*dR"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      "1.6 - 0.3*dS"
+     ],
+     "to": [
+      1,
+      "1.6 + 0.3*dS"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.45,
+      1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.45,
+      -1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -2.4
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -2.4
+     ],
+     "text": "S"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -0.25
+     ],
+     "text": "O"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "wire P",
+   "wire Q",
+   "wire R",
+   "wire S"
+  ],
+  "correct": "cP*tot < 0 ? 0 : (cQ*tot < 0 ? 1 : (cR*tot < 0 ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "Each wire alone gives a field of the same size $B$ at O, out of or into the paper (right-hand grip rule).",
+   "Wire P: {{cP > 0 ? \"out of\" : \"into\"}}; Q: {{cQ > 0 ? \"out of\" : \"into\"}}; R: {{cR > 0 ? \"out of\" : \"into\"}}; S: {{cS > 0 ? \"out of\" : \"into\"}} the paper. Net: $2B$ {{tot > 0 ? \"out of\" : \"into\"}} the paper.",
+   "Removing the one wire that opposes the others leaves $3B$: wire {{cP*tot < 0 ? \"P\" : (cQ*tot < 0 ? \"Q\" : (cR*tot < 0 ? \"R\" : \"S\"))}}."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

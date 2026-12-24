@@ -1,0 +1,421 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th1": {
+    "choice": [
+     20,
+     15,
+     18,
+     22,
+     25
+    ]
+   },
+   "th2": {
+    "choice": [
+     92,
+     85,
+     88,
+     90,
+     95
+    ]
+   },
+   "L1": {
+    "int": [
+     55,
+     75
+    ]
+   },
+   "dz": {
+    "int": [
+     -1,
+     1
+    ]
+   },
+   "th3": {
+    "choice": [
+     65,
+     50,
+     55,
+     60,
+     70
+    ]
+   },
+   "L2": {
+    "expr": "round(L1*(th2+273)/(th1+273)) + dz"
+   },
+   "sl": {
+    "expr": "(L2-L1)/(th2-th1)"
+   },
+   "L3": {
+    "expr": "L1 + sl*(th3-th1)"
+   },
+   "Z": {
+    "expr": "th1 - L1/sl"
+   }
+  },
+  "original": {
+   "th1": 20,
+   "th2": 92,
+   "L1": 64,
+   "dz": 0,
+   "th3": 65
+  },
+  "constraints": [
+   "Z > -290",
+   "Z < -255",
+   "th3 > th1",
+   "th3 < th2"
+  ],
+  "stem": "A figure shows an air column trapped by a small mercury thread inside a uniform capillary tube. The set-up is heated by a water bath (with a stirrer and a thermometer). The length of the air column $L$ is measured at various temperatures $\\theta$. Some of the results are tabulated below:",
+  "table": {
+   "header": [
+    "Temperature $\\theta$ / °C",
+    "{{th1}}",
+    "{{th2}}"
+   ],
+   "rows": [
+    [
+     "Length of air column $L$ / mm",
+     "{{L1}}",
+     "{{L2}}"
+    ]
+   ]
+  },
+  "figure": {
+   "width": 250,
+   "equal": true,
+   "view": [
+    -3.2,
+    3.6,
+    -0.6,
+    6.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      1
+     ],
+     "to": [
+      -2.2,
+      4.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      1
+     ],
+     "to": [
+      2.2,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      1
+     ],
+     "to": [
+      2.2,
+      4.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      4.2
+     ],
+     "to": [
+      2.2,
+      4.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.3,
+       1.3
+      ],
+      [
+       0.55,
+       1.3
+      ],
+      [
+       0.55,
+       6
+      ],
+      [
+       0.3,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.6,
+       0.6
+      ],
+      [
+       1,
+       0.6
+      ],
+      [
+       1,
+       6.2
+      ],
+      [
+       0.6,
+       6.2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      3.1
+     ],
+     "to": [
+      0.55,
+      3.1
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.3,
+       3.1
+      ],
+      [
+       0.55,
+       3.1
+      ],
+      [
+       0.55,
+       3.4
+      ],
+      [
+       0.3,
+       3.4
+      ]
+     ],
+     "fill": "#555"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9,
+      1.6
+     ],
+     "to": [
+      -0.9,
+      5.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -0.9,
+      1.6
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.7,
+      1.3
+     ],
+     "to": [
+      -1.7,
+      5.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.7,
+      5.8
+     ],
+     "to": [
+      -2,
+      5.8
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.6,
+       0.6
+      ],
+      [
+       2.6,
+       0.6
+      ],
+      [
+       2.6,
+       1
+      ],
+      [
+       -2.6,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      0.6
+     ],
+     "to": [
+      -2.6,
+      -0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      0.6
+     ],
+     "to": [
+      2.6,
+      -0.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.6,
+      5.9
+     ],
+     "text": "stirrer"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      6
+     ],
+     "text": "thermometer"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      6.2
+     ],
+     "text": "ruler"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      3.25
+     ],
+     "text": "mercury"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      2.6
+     ],
+     "text": "water"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      0.25
+     ],
+     "text": "trapped air"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.42,
+      2.2
+     ],
+     "to": [
+      0.42,
+      1.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.42,
+      2.2
+     ],
+     "to": [
+      0.42,
+      3.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.2
+     ],
+     "text": "L"
+    }
+   ],
+   "caption": "Figure 2.1",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Describe the procedure(s) to be done before taking a reading in order to ensure that the trapped air reaches the same temperature as the water.",
+    "answer": "Stop heating and stir the water well; wait until the thermometer reading becomes steady.",
+    "steps": [
+     "Stop heating (remove the flame) and stir the water bath thoroughly so that its temperature is uniform.",
+     "Wait for a while until the thermometer reading (and the length of the air column) becomes steady before taking the reading."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Assume that length $L$ increases linearly with temperature $\\theta$ throughout. Estimate the length of the air column when the temperature indicated by the thermometer is {{th3}}°C.",
+    "answer": "{{L3|dp(0)}} mm",
+    "steps": [
+     "Linear relation: $\\dfrac{L - {{L1}} }{ {{th3}} - {{th1}} } = \\dfrac{ {{L2}} - {{L1}} }{ {{th2}} - {{th1}} }$",
+     "$L = {{L1}} + {{sl|sf(4)}} \\times {{th3-th1}} = {{L3|dp(1)}} \\approx {{L3|dp(0)}}$ mm."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the ‘absolute zero’ as obtained from this experiment.",
+    "answer": "{{Z|dp(0)}} °C",
+    "steps": [
+     "At absolute zero the length of the air column would be zero (extrapolate the line to $L = 0$):",
+     "$\\dfrac{ {{L1}} - 0}{ {{th1}} - \\theta_0} = \\dfrac{ {{L2}} - {{L1}} }{ {{th2}} - {{th1}} }$",
+     "$\\theta_0 = {{th1}} - \\dfrac{ {{L1}} }{ {{sl|sf(4)}} } = {{Z|dp(0)}}$ °C."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

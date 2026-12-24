@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "choice": [
+     50,
+     20,
+     40,
+     10,
+     60,
+     30
+    ]
+   },
+   "L1": {
+    "choice": [
+     100,
+     90,
+     80,
+     95,
+     85
+    ]
+   },
+   "L2": {
+    "expr": "L1 + 10"
+   }
+  },
+  "original": {
+   "P": 50,
+   "L1": 100
+  },
+  "stem": "A speaker is connected to an amplifier to produce sound. When the power supplied to the speaker is {{P}} W, the resulting sound intensity level at a certain location is {{L1}} dB. Assume that there is no other sound source and the speaker has a fixed efficiency of converting electrical energy to sound. What is the power required to produce a sound intensity level of {{L2}} dB at the same location?",
+  "choices": [
+   {
+    "text": "{{P*1.04|sf(3)}} W",
+    "value": "P*1.04"
+   },
+   {
+    "text": "{{P*L2/L1|sf(3)}} W",
+    "value": "P*L2/L1"
+   },
+   {
+    "text": "{{2*P}} W",
+    "value": "2*P"
+   },
+   {
+    "text": "{{10*P}} W",
+    "value": "10*P"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "constraints": [
+   "abs(1.04 - L2/L1) > 0.02"
+  ],
+  "steps": [
+   "An increase of 10 dB means the intensity is multiplied by $10^{10/10} = 10$.",
+   "Intensity $\\propto$ power supplied (fixed efficiency, same location), so $P' = 10 \\times {{P}} = {{10*P}}$ W."
+  ]
+ }
+}

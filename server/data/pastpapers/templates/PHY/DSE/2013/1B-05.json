@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "stem": "The figure shows a smooth sloping track ABC firmly fixed in a vertical plane with its horizontal part BC resting on a bench surface. You are given a toy skier, a metre rule and a long rough paper strip with adhesive tape on the bottom surface.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.5,
+    8.5,
+    -0.8,
+    4
+   ],
+   "points": {
+    "A": [
+     0.3,
+     3.2
+    ],
+    "B": [
+     3,
+     0.3
+    ],
+    "C": [
+     8,
+     0.3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "function",
+     "y": "0.3 + 2.9*((3-x)/2.7)^2",
+     "domain": [
+      0.3,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.3
+     ],
+     "to": [
+      8,
+      0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      0
+     ],
+     "to": [
+      8.3,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.5,
+       2.3
+      ],
+      [
+       0.9,
+       2.3
+      ],
+      [
+       0.9,
+       2.75
+      ],
+      [
+       0.5,
+       2.75
+      ]
+     ],
+     "fill": "#666"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      2.9
+     ],
+     "text": "toy skier"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      -0.5
+     ],
+     "text": "bench surface"
+    }
+   ],
+   "caption": "Figure 5.1",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "text": "Using the apparatus provided, describe an experiment to study how the stopping distance of the toy skier depends on its height of release. Your description should include the physical quantities to be measured and the result expected.",
+    "answer": "Stick the rough strip along BC; release the skier from rest at different heights h and measure each stopping distance d; d is directly proportional to h.",
+    "steps": [
+     "Stick the rough paper strip on the horizontal part BC (so friction acts only there).",
+     "Release the toy skier from rest at a height $h$ above BC, measured with the metre rule.",
+     "Measure the stopping distance $d$ along BC with the metre rule; repeat a few times and take the average.",
+     "Repeat for several different heights of release.",
+     "Plot $d$ against $h$: a straight line through the origin is expected, i.e. $d \\propto h$ (since $mgh = fd$ with constant friction $f$)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

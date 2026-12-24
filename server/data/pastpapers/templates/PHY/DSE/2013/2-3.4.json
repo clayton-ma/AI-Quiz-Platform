@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "choice": [
+     10,
+     8,
+     12,
+     15,
+     6
+    ]
+   },
+   "v": {
+    "choice": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   "hr": {
+    "choice": [
+     8,
+     6,
+     10,
+     12,
+     5
+    ]
+   },
+   "ef": {
+    "choice": [
+     20,
+     25,
+     15,
+     30
+    ]
+   },
+   "g": {
+    "choice": [
+     981,
+     490.5,
+     1962,
+     785
+    ]
+   },
+   "Pw": {
+    "expr": "0.5*1.23*pi*L^2*v^3"
+   },
+   "M": {
+    "expr": "Pw*ef/100*hr*3600/g"
+   }
+  },
+  "original": {
+   "L": 10,
+   "v": 5,
+   "hr": 8,
+   "ef": 20,
+   "g": 981
+  },
+  "stem": "A wind turbine is used to drive a pump which pumps water up to a storage reservoir. The blade-length of the wind turbine is {{L}} m while the average wind speed is {{v}} m s$^{-1}$. How much water can be pumped up to the reservoir in {{hr}} hours if the overall efficiency of the system is {{ef}}%? Assume that the average gain in gravitational potential energy by water is {{g}} J kg$^{-1}$. Given: density of air = 1.23 kg m$^{-3}$",
+  "choices": [
+   {
+    "text": "{{M/3600|sf(3)}} kg",
+    "value": "M/3600"
+   },
+   {
+    "text": "${{M*ef/100|sci(3)}}$ kg",
+    "value": "M*ef/100"
+   },
+   {
+    "text": "${{M/1.23|sci(3)}}$ kg",
+    "value": "M/1.23"
+   },
+   {
+    "text": "${{M|sci(3)}}$ kg",
+    "value": "M"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Wind power through the blades: $P = \\tfrac{1}{2}\\rho A v^3 = \\tfrac{1}{2}(1.23)\\pi({{L}})^2({{v}})^3 = {{Pw|sf(4)}}$ W.",
+   "Useful energy in {{hr}} h $= {{ef/100}} \\times {{Pw|sf(4)}} \\times {{hr*3600}} = {{Pw*ef/100*hr*3600|sci(4)}}$ J.",
+   "Mass $= \\dfrac{ {{Pw*ef/100*hr*3600|sci(4)}} }{ {{g}} } = {{M|sci(3)}}$ kg."
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     1000,
+     1200,
+     1500,
+     800,
+     1400
+    ]
+   },
+   "h": {
+    "choice": [
+     10,
+     8,
+     12,
+     15,
+     20
+    ]
+   },
+   "ef": {
+    "choice": [
+     30,
+     25,
+     40,
+     20,
+     35
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     20,
+     25,
+     35
+    ]
+   },
+   "E": {
+    "expr": "m*9.81*h/1000"
+   }
+  },
+  "original": {
+   "m": 1000,
+   "h": 10,
+   "ef": 30,
+   "th": 30
+  },
+  "constraints": [
+   "abs(sind(th) - ef/100) > 0.03"
+  ],
+  "stem": "A car of mass {{m}} kg has a regenerative braking system that can convert its kinetic energy into chemical energy which is stored in a battery of that system. How much energy can be stored in the battery after the car has gone downhill (slope {{th}}° to the horizontal) at a constant speed by a vertical distance of {{h}} m? The overall efficiency of the regenerative braking system is {{ef}}%. ($g = 9.81$ m s$^{-2}$)",
+  "choices": [
+   {
+    "text": "{{E*ef/100*sind(th)|sf(3)}} kJ",
+    "value": "E*ef/100*sind(th)"
+   },
+   {
+    "text": "{{E*ef/100|sf(3)}} kJ",
+    "value": "E*ef/100"
+   },
+   {
+    "text": "{{E*sind(th)|sfz(3)}} kJ",
+    "value": "E*sind(th)"
+   },
+   {
+    "text": "{{E|sf(3)}} kJ",
+    "value": "E"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "At constant speed the kinetic energy does not change; the loss in gravitational PE, $mgh = {{m}} \\times 9.81 \\times {{h}} = {{E|sf(4)}}$ kJ, is what the braking system collects.",
+   "Stored $= {{ef}}\\% \\times {{E|sf(4)}} = {{E*ef/100|sf(3)}}$ kJ. (The vertical drop is given, so the slope angle is not needed.)"
+  ]
+ }
+}

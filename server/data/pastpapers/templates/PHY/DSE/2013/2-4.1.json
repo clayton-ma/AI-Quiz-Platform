@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     2,
+     2.5,
+     1.6,
+     2,
+     2.5
+    ]
+   },
+   "x": {
+    "choice": [
+     5,
+     4,
+     3,
+     6,
+     8
+    ]
+   },
+   "Pn": {
+    "expr": "100/d"
+   },
+   "Pm": {
+    "expr": "Pn + x"
+   }
+  },
+  "original": {
+   "d": 2,
+   "x": 5
+  },
+  "stem": "The diagram shows an eyeball of a person suffering from an eye defect. The distance between the retina and the optical centre of the refracting parts is {{d}} cm while the minimum power of the refracting parts is +{{Pm|sf(3)}} D. What is the power of the spectacles required to correct the defect?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -1.9,
+    3.2,
+    -2,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      1,
+      0
+     ],
+     "r": 1.6
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.45,
+       0.6
+      ],
+      [
+       -0.3,
+       0
+      ],
+      [
+       -0.45,
+       -0.6
+      ],
+      [
+       -0.6,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.45,
+      -1.75
+     ],
+     "to": [
+      2.6,
+      -1.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      -1.75
+     ],
+     "to": [
+      -0.45,
+      -1.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.05,
+      -1.6
+     ],
+     "text": "{{d}} cm"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "−{{x}} D",
+   "−{{2*x}} D",
+   "+{{x}} D",
+   "+{{2*x}} D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "To focus a distant object on the retina the eye needs $P = \\dfrac{1}{f} = \\dfrac{1}{ {{d/100}} \\text{ m} } = {{Pn|sf(3)}}$ D.",
+   "Its minimum power is +{{Pm|sf(3)}} D, too strong (short sight), so the spectacles must supply ${{Pn|sf(3)}} - {{Pm|sf(3)}} = -{{x}}$ D (a diverging lens)."
+  ]
+ }
+}

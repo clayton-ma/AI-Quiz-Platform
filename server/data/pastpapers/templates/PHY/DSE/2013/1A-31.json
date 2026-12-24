@@ -1,0 +1,323 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In each of the above circuits, the cell has constant e.m.f. and negligible internal resistance. In circuit 1 the rheostat is in series with bulb L1 and the part of the rheostat to the right of the sliding contact S is short-circuited; in circuit 2 bulb L2 is connected directly across the cell and the rheostat (sliding contact S) is in a separate branch. When the sliding contact S of each rheostat shifts from the mid-position to the right, how would the brightness of each bulb change?\n| | bulb L1 | bulb L2 |\n|---|---|---|\n| A. | becomes dimmer | remains unchanged |\n| B. | becomes dimmer | becomes brighter |\n| C. | remains unchanged | becomes dimmer |\n| D. | becomes brighter | remains unchanged |",
+  "figure": {
+   "width": 340,
+   "view": [
+    -0.4,
+    9.6,
+    -0.6,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      1.8,
+      3
+     ],
+     "to": [
+      2.4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      1.8,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      3
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      3
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      0.6
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      1.4,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.2
+     ],
+     "to": [
+      2.4,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      1.2
+     ],
+     "to": [
+      2.4,
+      0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      0.7
+     ],
+     "text": "S"
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      1.2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      6.8,
+      3
+     ],
+     "to": [
+      7.4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      3
+     ],
+     "to": [
+      6.8,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.4,
+      3
+     ],
+     "to": [
+      9,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      3
+     ],
+     "to": [
+      5.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      3
+     ],
+     "to": [
+      9,
+      1.6
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      5.4,
+      1.6
+     ],
+     "to": [
+      9,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      2.2
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "point",
+     "at": [
+      5.4,
+      1.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      6.4,
+      0
+     ],
+     "to": [
+      8.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.4,
+      0
+     ],
+     "to": [
+      8.9,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      9,
+      0
+     ],
+     "r": 0.08
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      1.6
+     ],
+     "to": [
+      7,
+      0.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0.9
+     ],
+     "to": [
+      7,
+      0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.75,
+      0.6
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Circuit 1: the resistance in series with L1 is the part of the rheostat between its left end and S. Moving S right increases it, so the current falls and L1 becomes dimmer.",
+   "Circuit 2: L2 is connected directly across the cell (no internal resistance), so its voltage, and its brightness, stay the same."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

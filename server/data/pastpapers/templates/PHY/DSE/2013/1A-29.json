@@ -1,0 +1,596 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cw": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "inn": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "hi": {
+    "expr": "cw == inn ? 1 : 0"
+   }
+  },
+  "original": {
+   "cw": 1,
+   "inn": 1
+  },
+  "stem": "A metal rod OP is rotated about O in {{cw ? \"a clockwise\" : \"an anticlockwise\"}} direction in the plane of the paper with a uniform magnetic field pointing {{inn ? \"into\" : \"out of\"}} the paper. Which statement is correct?",
+  "figure": {
+   "width": 200,
+   "view": [
+    -0.6,
+    8.6,
+    -0.4,
+    6.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      0
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      1
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      2
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      3
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      4
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      5
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      6
+     ],
+     "text": "{{inn ? \"×\" : \"•\"}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      2.5
+     ],
+     "to": [
+      6,
+      5.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      2.2
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.35,
+      5.4
+     ],
+     "text": "P"
+    },
+    {
+     "type": "arc",
+     "center": [
+      3.5,
+      2.5
+     ],
+     "r": 3.7,
+     "from": "cw ? 28 : 68",
+     "to": "cw ? 46 : 88"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "An induced current flows in the rod from O to P.",
+   "An induced current flows in the rod from P to O.",
+   "E.m.f. is induced in the rod with end O at a higher electric potential.",
+   "E.m.f. is induced in the rod with end P at a higher electric potential."
+  ],
+  "correct": "hi ? 3 : 2",
+  "order": "fixed",
+  "steps": [
+   "The rod is not part of a closed circuit, so no current flows (A, B wrong), but an e.m.f. is induced.",
+   "The magnetic force on the free electrons ($\\vec F = -e\\vec v \\times \\vec B$) pushes them towards {{hi ? \"O\" : \"P\"}}, so end {{hi ? \"P\" : \"O\"}} is at the higher potential."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

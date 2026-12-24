@@ -1,0 +1,198 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     10,
+     60
+    ],
+    "step": 5
+   },
+   "u": {
+    "int": [
+     300,
+     500
+    ],
+    "step": 10
+   },
+   "v": {
+    "int": [
+     100,
+     300
+    ],
+    "step": 10
+   },
+   "d": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "F": {
+    "expr": "m/1000*(u^2 - v^2)/(2*d/100)"
+   },
+   "F3": {
+    "expr": "m/1000*(u - v)/(d/100)"
+   }
+  },
+  "original": {
+   "m": 50,
+   "u": 400,
+   "v": 250,
+   "d": 6
+  },
+  "constraints": [
+   "u - v >= 80"
+  ],
+  "stem": "A bullet of mass {{m}} g is fired from a gun with a speed of {{u}} m s$^{-1}$ and passes right through a fixed wooden block of {{d}} cm thickness as shown. Find the average resistive force acting on the bullet due to the block if it emerges with a speed of {{v}} m s$^{-1}$. Neglect air resistance and the effects of gravity.",
+  "figure": {
+   "width": 260,
+   "view": [
+    -0.4,
+    7.2,
+    -0.8,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       1.4,
+       -0.2
+      ],
+      [
+       1.4,
+       0.3
+      ],
+      [
+       0,
+       0.3
+      ]
+     ],
+     "fill": "#555"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.2,
+       -0.7
+      ],
+      [
+       0.6,
+       -0.7
+      ],
+      [
+       0.6,
+       -0.2
+      ],
+      [
+       0.2,
+       -0.2
+      ]
+     ],
+     "fill": "#555"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0.05
+     ],
+     "to": [
+      3.4,
+      0.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.4,
+       -0.6
+      ],
+      [
+       3.8,
+       -0.6
+      ],
+      [
+       3.8,
+       0.7
+      ],
+      [
+       3.4,
+       0.7
+      ]
+     ],
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      1
+     ],
+     "text": "wooden block"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0.05
+     ],
+     "to": [
+      6.2,
+      0.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.2,
+       -0.02
+      ],
+      [
+       6.6,
+       -0.02
+      ],
+      [
+       6.6,
+       0.12
+      ],
+      [
+       6.2,
+       0.12
+      ]
+     ],
+     "fill": "#555"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "${{F|sci(3)}}$ N",
+   "${{F/4|sci(3)}}$ N",
+   "{{F3|sfz(3)}} N",
+   "Answer cannot be found as the time of travel of the bullet within the block is not known."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Work done by the resistive force = loss of KE: $F \\times d = \\tfrac{1}{2}m(u^2 - v^2)$.",
+   "$F = \\dfrac{ {{m/1000}}({{u}}^2 - {{v}}^2)}{2 \\times {{d/100}}} = {{F|sci(3)}}$ N. (The time is not needed.)"
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

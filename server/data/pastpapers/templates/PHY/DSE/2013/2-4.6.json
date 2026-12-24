@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Technetium-99m is a radioisotope which undergoes γ-decay with a half-life of 6 hours. Some technetium-99m was combined with a substance which can be easily absorbed by the liver. The compound was taken by a patient and a series of images were taken by a gamma camera at 1 hour, 3 hours and 6 hours after intake. Which of the following statements is/are correct?\n(1) The darker part of the images corresponds to the part of the liver causing a greater attenuation of γ-rays.\n(2) This series of images provides functional information about the liver of the patient.\n(3) The difference between the images is solely due to the decay of technetium-99m.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: the gamma camera detects γ-rays emitted by the tracer; dark parts show where more tracer is (more emission), not attenuation.",
+   "(2) Correct: the change in tracer distribution over time shows how the liver functions.",
+   "(3) Incorrect: the changes are also due to the uptake and removal of the compound by the body."
+  ]
+ }
+}

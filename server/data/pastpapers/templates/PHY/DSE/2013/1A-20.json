@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     30,
+     55
+    ],
+    "step": 5
+   },
+   "rr": {
+    "int": [
+     40,
+     85
+    ],
+    "step": 5
+   },
+   "i": {
+    "expr": "90 - th"
+   },
+   "phi": {
+    "expr": "180 - i - rr"
+   }
+  },
+  "original": {
+   "th": 40,
+   "rr": 60
+  },
+  "constraints": [
+   "rr >= i + 5",
+   "sind(rr)/sind(i) <= 1.8"
+  ],
+  "stem": "A ray of light is travelling from a transparent medium X to air making an angle of {{th}}° with the boundary plane as shown. If the angle between the refracted ray in air and the reflected ray in medium X is {{phi}}°, find the refractive index of medium X.",
+  "figure": {
+   "width": 220,
+   "view": [
+    -2.6,
+    2.6,
+    -2.4,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.4,
+       -2.2
+      ],
+      [
+       2.4,
+       -2.2
+      ],
+      [
+       2.4,
+       0
+      ],
+      [
+       -2.4,
+       0
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      0
+     ],
+     "to": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-2*cosd(th)",
+      "-2*sind(th)"
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      "-cosd(th)",
+      "-sind(th)"
+     ],
+     "label": "{{th}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      0.6
+     ],
+     "text": "air"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      -0.5
+     ],
+     "text": "medium X"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{\\sin {{th}}°}{\\sin {{90 - rr}}°}$",
+   "$\\dfrac{\\sin {{90 - rr}}°}{\\sin {{th}}°}$",
+   "$\\dfrac{\\sin {{rr}}°}{\\sin {{i}}°}$",
+   "$\\dfrac{\\sin {{i}}°}{\\sin {{rr}}°}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Angle of incidence $= 90° - {{th}}° = {{i}}°$; the reflected ray also makes {{i}}° with the normal.",
+   "The refracted ray (angle $r$ with the normal) and the reflected ray are on opposite sides of the boundary: $r + {{phi}}° + {{i}}° = 180°$, so $r = {{rr}}°$.",
+   "Light goes from X to air: $n = \\dfrac{\\sin r}{\\sin i} = \\dfrac{\\sin {{rr}}°}{\\sin {{i}}°}$."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

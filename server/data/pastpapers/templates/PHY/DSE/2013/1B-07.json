@@ -1,0 +1,326 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     2,
+     3,
+     2.5,
+     1.5,
+     4
+    ]
+   },
+   "d": {
+    "choice": [
+     6,
+     8,
+     7.5,
+     9,
+     10,
+     5
+    ]
+   },
+   "AP": {
+    "choice": [
+     1.24,
+     1.1,
+     1.3,
+     1.5,
+     1.05,
+     0.95
+    ]
+   },
+   "f": {
+    "expr": "3e8/(lam/100)"
+   },
+   "BP": {
+    "expr": "AP + 1.5*lam/100"
+   },
+   "nmax": {
+    "expr": "ceil(d/lam - 1e-9)"
+   }
+  },
+  "original": {
+   "lam": 2,
+   "d": 6,
+   "AP": 1.24
+  },
+  "constraints": [
+   "d/lam >= 2.5",
+   "d/lam <= 4.5"
+  ],
+  "stem": "A set-up is used for the study of interference of microwaves. Microwaves of wavelength {{lam}} cm emitted from a transmitter T pass through two slits A and B formed by metal plates. The slits are separated by {{d}} cm. A probe R connected to a meter is moved from X to Y to detect the intensity of microwaves received. Transmitter T and point X are equidistant from A and B.",
+  "figure": {
+   "width": 360,
+   "equal": false,
+   "view": [
+    -3.6,
+    8,
+    -2.4,
+    3.6
+   ],
+   "points": {
+    "A": [
+     0,
+     0.7
+    ],
+    "B": [
+     0,
+     -0.7
+    ],
+    "X": [
+     6.5,
+     0
+    ],
+    "P": [
+     6.5,
+     2.6
+    ],
+    "T": [
+     -2.6,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "X"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.9
+     ],
+     "to": [
+      0,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      0,
+      -0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.9
+     ],
+     "to": [
+      0,
+      -2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.5,
+      -2
+     ],
+     "to": [
+      6.5,
+      3.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.85,
+      3.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.6,
+      0
+     ],
+     "to": [
+      6.5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.7
+     ],
+     "to": [
+      6.5,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.7
+     ],
+     "to": [
+      6.5,
+      2.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": "P",
+     "label": "P",
+     "pos": "e"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -3.1,
+       -0.25
+      ],
+      [
+       -2.4,
+       -0.25
+      ],
+      [
+       -2.4,
+       0.25
+      ],
+      [
+       -3.1,
+       0.25
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.75,
+      -0.6
+     ],
+     "text": "T"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      2.15
+     ],
+     "text": "{{AP}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      0
+     ],
+     "text": "{{d}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      2.3
+     ],
+     "text": "metal plate"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.3,
+       0.9
+      ],
+      [
+       6.7,
+       0.9
+      ],
+      [
+       6.7,
+       1.3
+      ],
+      [
+       6.3,
+       1.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      1.1
+     ],
+     "text": "R"
+    }
+   ],
+   "caption": "Figure 7.1 (not drawn to scale)",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate the frequency of the microwaves.",
+    "answer": "${{f|sci(2)}}$ Hz",
+    "steps": [
+     "$f = \\dfrac{c}{\\lambda} = \\dfrac{3 \\times 10^8}{ {{lam/100}} } = {{f|sci(2)}}$ Hz."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The meter shows alternate maxima and minima when R moves along XY. Explain.",
+    "answer": "The path difference BR − AR changes as R moves, giving alternate constructive and destructive interference.",
+    "steps": [
+     "The waves from A and B are coherent. As R moves along XY the path difference $BR - AR$ changes continuously.",
+     "Where it is a whole number of wavelengths the waves meet in phase (constructive, maximum); where it is an odd number of half wavelengths they meet in antiphase (destructive, minimum)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "The second minimum is found at position P where AP = {{AP}} m. Find BP.",
+    "answer": "{{BP|sf(3)}} m",
+    "steps": [
+     "At the second minimum the path difference is $1.5\\lambda = 1.5 \\times {{lam}} = {{1.5*lam}}$ cm.",
+     "$BP = {{AP}} + {{1.5*lam/100}} = {{BP|sf(3)}}$ m."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "When R is moved along XY from X towards Y and beyond, explain whether or not it is possible to detect more than three maxima.",
+    "answer": "{{nmax > 3 ? 'Yes' : 'No'}}: the path difference is always less than AB = {{d}} cm, so at most {{nmax}} maxima (including X) can be detected.",
+    "steps": [
+     "The path difference $BR - AR$ is always less than $AB = {{d}}$ cm $= {{d/lam|sf(3)}}\\lambda$ (it approaches $AB$ only far along).",
+     "Maxima occur where the path difference is $0, \\lambda, 2\\lambda, \\ldots$ less than ${{d/lam|sf(3)}}\\lambda$, i.e. {{nmax}} maxima (including the one at X).",
+     "So it is {{nmax > 3 ? '' : 'not '}}possible to detect more than three maxima."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Microwaves can be used in radar. Why are radio waves of lower frequencies not suitable for use in radar?",
+    "answer": "They have longer wavelengths, so they diffract round objects instead of being reflected; small objects cannot be detected.",
+    "steps": [
+     "Lower frequency means longer wavelength.",
+     "Long waves diffract (bend) round objects such as aircraft rather than being reflected back, so small objects would not be detected."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM1",
+  "WM3"
+ ]
+}

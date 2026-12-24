@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "na": {
+    "expr": "[2, 1, 2, 3, 2, 1][ti]"
+   },
+   "nb": {
+    "expr": "[2, 2, 1, 2, 3, 1][ti]"
+   },
+   "Z": {
+    "expr": "92 - 2*na + nb"
+   },
+   "A": {
+    "expr": "238 - 4*na"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "$^{238}_{92}\\mathrm{U}$ undergoes {{[\"α-β-β-α\", \"α-β-β\", \"α-α-β\", \"α-β-α-α-β\", \"β-α-β-α-β\", \"α-β\"][ti]}} decay and becomes a nuclide X. What are the atomic number and mass number of X?\n| | atomic number | mass number |\n|---|---|---|\n| A. | {{Z}} | {{A}} |\n| B. | {{Z}} | {{A + 4}} |\n| C. | {{Z - 2}} | {{A}} |\n| D. | {{Z - 2}} | {{A + 4}} |",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Each α-decay: mass number −4, atomic number −2. Each β-decay: mass number unchanged, atomic number +1.",
+   "{{na}} α and {{nb}} β: atomic number $92 - 2({{na}}) + {{nb}} = {{Z}}$; mass number $238 - 4({{na}}) = {{A}}$."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

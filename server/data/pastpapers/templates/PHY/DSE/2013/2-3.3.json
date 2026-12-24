@@ -1,0 +1,194 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I": {
+    "choice": [
+     1000,
+     800,
+     900,
+     1100
+    ]
+   },
+   "w": {
+    "choice": [
+     2,
+     1.5,
+     1,
+     2.5
+    ]
+   },
+   "l": {
+    "choice": [
+     10,
+     8,
+     12,
+     5,
+     6
+    ]
+   },
+   "th": {
+    "choice": [
+     20,
+     15,
+     25,
+     30,
+     10,
+     35
+    ]
+   },
+   "A": {
+    "expr": "w*l"
+   }
+  },
+  "original": {
+   "I": 1000,
+   "w": 2,
+   "l": 10,
+   "th": 20
+  },
+  "stem": "Assume that {{I}} W m$^{-2}$ of solar power reaches a certain place vertically on the Earth's surface. What is the power delivered to a solar panel of width {{w}} m and length {{l}} m inclined at {{th}}° to the horizontal at that place?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.4,
+    -0.8,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       6.4,
+       "0.9 + 1.2*tand(th)*0"
+      ],
+      [
+       1.4,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      6.9,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      0.3
+     ],
+     "text": "horizontal"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      3.4
+     ],
+     "to": [
+      2,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      3.4
+     ],
+     "to": [
+      3,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      3.4
+     ],
+     "to": [
+      4,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.4
+     ],
+     "text": "{{l}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      0.7
+     ],
+     "text": "{{w}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.9,
+      -0.35
+     ],
+     "text": "{{th}}°"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{I*A*sind(th)|sf(3)}} W",
+    "value": "I*A*sind(th)"
+   },
+   {
+    "text": "{{I*A*tand(th)|sf(3)}} W",
+    "value": "I*A*tand(th)"
+   },
+   {
+    "text": "{{I*A*cosd(th)|sf(3)}} W",
+    "value": "I*A*cosd(th)"
+   },
+   {
+    "text": "{{I*A|sf(3)}} W",
+    "value": "I*A"
+   }
+  ],
+  "constraints": [
+   "abs(sind(th) - tand(th)) > 0.02"
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The panel's area ${{w}} \\times {{l}} = {{A}}$ m$^2$ is tilted at {{th}}°, so its area projected onto the horizontal (perpendicular to the sunlight) is ${{A}}\\cos {{th}}° = {{A*cosd(th)|sf(4)}}$ m$^2$.",
+   "Power $= {{I}} \\times {{A*cosd(th)|sf(4)}} = {{I*A*cosd(th)|sf(3)}}$ W."
+  ]
+ }
+}

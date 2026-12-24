@@ -1,0 +1,287 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h1": {
+    "choice": [
+     300,
+     200,
+     400,
+     250,
+     350,
+     500
+    ]
+   },
+   "m": {
+    "choice": [
+     2000,
+     1500,
+     2500,
+     3000,
+     1200
+    ]
+   },
+   "r1": {
+    "expr": "(6400 + h1)*1000"
+   },
+   "r3": {
+    "expr": "42400e3"
+   },
+   "v1": {
+    "expr": "sqrt(4.0e14/r1)"
+   },
+   "dE": {
+    "expr": "4.0e14*m/2*(1/r1 - 1/r3)"
+   },
+   "a": {
+    "expr": "(r1 + r3)/2"
+   },
+   "t": {
+    "expr": "pi*sqrt(a^3/4.0e14)"
+   }
+  },
+  "original": {
+   "h1": 300,
+   "m": 2000
+  },
+  "stem": "Given: $GM = 4.0 \\times 10^{14}$ N m$^2$ kg$^{-1}$, where $G$ is the universal gravitational constant and $M$ is the mass of the Earth. Mean radius of the Earth = 6400 km. Radius of the geostationary orbit is about 42400 km, i.e. 36000 km above Earth's surface.\nA way to launch a satellite into the geostationary orbit:\n• The satellite is first launched by a rocket to a circular near-Earth orbit (1) at {{h1}} km above the Earth's surface.\n• At A, the satellite's engine is fired for a short period of time to give it the boost needed to enter the elliptical transfer orbit (2), with AB as the ellipse's major axis.\n• At B, the engine is fired again briefly to boost it into the geostationary orbit (3).\nAssume that the three orbits are coplanar such that the elliptical orbit touches the two circular orbits at A and B respectively. While the satellite travels from A to B along the transfer orbit, its engine is shut.",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -3.9,
+    3.9,
+    -3.9,
+    3.9
+   ],
+   "points": {
+    "A": [
+     0,
+     -1.3
+    ],
+    "B": [
+     0,
+     3.3
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.85
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.3
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3.3
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.05,
+       1
+      ],
+      [
+       1.98,
+       1.595
+      ],
+      [
+       1.775,
+       2.15
+      ],
+      [
+       1.45,
+       2.626
+      ],
+      [
+       1.025,
+       2.992
+      ],
+      [
+       0.531,
+       3.222
+      ],
+      [
+       0,
+       3.3
+      ],
+      [
+       -0.531,
+       3.222
+      ],
+      [
+       -1.025,
+       2.992
+      ],
+      [
+       -1.45,
+       2.626
+      ],
+      [
+       -1.775,
+       2.15
+      ],
+      [
+       -1.98,
+       1.595
+      ],
+      [
+       -2.05,
+       1
+      ],
+      [
+       -1.98,
+       0.405
+      ],
+      [
+       -1.775,
+       -0.15
+      ],
+      [
+       -1.45,
+       -0.626
+      ],
+      [
+       -1.025,
+       -0.992
+      ],
+      [
+       -0.531,
+       -1.222
+      ],
+      [
+       0,
+       -1.3
+      ],
+      [
+       0.531,
+       -1.222
+      ],
+      [
+       1.025,
+       -0.992
+      ],
+      [
+       1.45,
+       -0.626
+      ],
+      [
+       1.775,
+       -0.15
+      ],
+      [
+       1.98,
+       0.405
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -1.25
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.65,
+      2.2
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.6,
+      -2.4
+     ],
+     "text": "(3)"
+    }
+   ],
+   "caption": "Diagram NOT drawn to scale",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Communications satellites are usually launched into the geostationary orbit. State and explain the advantage of such an arrangement.",
+    "answer": "The satellite stays above the same point on the equator (period 24 h), so ground aerials need not track it.",
+    "steps": [
+     "A geostationary satellite has a period of 24 hours, equal to the Earth's rotation, and stays above a fixed point on the equator.",
+     "So signals can be sent and received continuously with fixed aerials on the ground — no tracking of the satellite is needed."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the speed of the satellite in the near-Earth orbit (1).",
+    "answer": "{{v1|dp(0)}} m s$^{-1}$",
+    "steps": [
+     "$\\dfrac{mv^2}{r} = \\dfrac{GMm}{r^2} \\Rightarrow v = \\sqrt{\\dfrac{GM}{r}}$ with $r = 6400 + {{h1}} = {{6400+h1}}$ km.",
+     "$v = \\sqrt{\\dfrac{4.0 \\times 10^{14}}{ {{r1|sci(3)}} }} = {{v1|dp(0)}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Show that for a satellite of mass $m$ moving in a circular orbit of radius $r$ around the Earth, its total mechanical energy is $-\\dfrac{GMm}{2r}$. Take the gravitational potential energy at infinity to be zero.",
+    "answer": "$E = \\tfrac{1}{2}mv^2 - \\dfrac{GMm}{r} = \\dfrac{GMm}{2r} - \\dfrac{GMm}{r} = -\\dfrac{GMm}{2r}$",
+    "steps": [
+     "From $\\dfrac{mv^2}{r} = \\dfrac{GMm}{r^2}$: KE $= \\tfrac{1}{2}mv^2 = \\dfrac{GMm}{2r}$.",
+     "Total $= \\dfrac{GMm}{2r} + \\left(-\\dfrac{GMm}{r}\\right) = -\\dfrac{GMm}{2r}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Use the result in (c)(i) to calculate the energy required to transfer a satellite of mass $m$ = {{m}} kg from the near-Earth orbit (1) through A to the geostationary orbit (3) through B.",
+    "answer": "${{dE|sci(3)}}$ J",
+    "steps": [
+     "$\\Delta E = \\dfrac{GMm}{2}\\left(\\dfrac{1}{r_1} - \\dfrac{1}{r_3}\\right) = \\dfrac{(4.0 \\times 10^{14})({{m}})}{2}\\left(\\dfrac{1}{ {{r1|sci(3)}} } - \\dfrac{1}{4.24 \\times 10^7}\\right)$",
+     "$= {{dE|sci(3)}}$ J."
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "How long does it take for the satellite to travel from A to B along the transfer orbit (2)?",
+    "answer": "{{t|sf(3)}} s (≈ {{t/3600|sf(2)}} h)",
+    "steps": [
+     "Semi-major axis $a = \\dfrac{r_1 + r_3}{2} = \\dfrac{ {{r1|sci(3)}} + 4.24 \\times 10^7}{2} = {{a|sci(4)}}$ m.",
+     "Kepler's third law: $T^2 = \\dfrac{4\\pi^2 a^3}{GM}$; A to B is half an orbit: $t = \\pi\\sqrt{\\dfrac{a^3}{GM}} = \\pi\\sqrt{\\dfrac{({{a|sci(4)}})^3}{4.0 \\times 10^{14}}} = {{t|sf(3)}}$ s $\\approx {{t/3600|sf(2)}}$ h."
+    ]
+   }
+  ]
+ }
+}

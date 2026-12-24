@@ -1,0 +1,151 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "a": {
+    "expr": "[2, 1, 2, 2, 1, 3][ti]"
+   },
+   "b": {
+    "expr": "[6, 5, 4, 8, 7, 7][ti]"
+   },
+   "n1": {
+    "expr": "(b - a)^2"
+   },
+   "d1": {
+    "expr": "4*a*b"
+   },
+   "g1": {
+    "expr": "gcd(n1, d1)"
+   },
+   "g2": {
+    "expr": "gcd(a, a + b)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "X and Y are two small identical metal spheres carrying charges −{{a}}Q and +{{b}}Q respectively. When X and Y are separated by a certain distance, the magnitude of the electrostatic force between them is F. The spheres are brought to touch each other and then placed back to their original positions. The electrostatic force between them becomes",
+  "figure": {
+   "width": 230,
+   "view": [
+    -1,
+    6,
+    -0.9,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0.5,
+      0
+     ],
+     "r": 0.55
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0
+     ],
+     "text": "−{{a}}Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.85
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.05,
+      0
+     ],
+     "to": [
+      1.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1,
+      0.25
+     ],
+     "text": "F"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.5,
+      0
+     ],
+     "r": 0.55
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      0
+     ],
+     "text": "+{{b}}Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      0.85
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.95,
+      0
+     ],
+     "to": [
+      3.1,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      0.25
+     ],
+     "text": "F"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{ {{a/g2}} }{ {{(a + b)/g2}} }F$, attractive.",
+   "$\\dfrac{ {{a/g2}} }{ {{(a + b)/g2}} }F$, repulsive.",
+   "$\\dfrac{ {{n1/g1}} }{ {{d1/g1}} }F$, attractive.",
+   "$\\dfrac{ {{n1/g1}} }{ {{d1/g1}} }F$, repulsive."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "On contact the total charge $-{{a}}Q + {{b}}Q = {{b - a}}Q$ is shared equally: each sphere gets $+{{(b - a)/2}}Q$, so the force becomes repulsive.",
+   "$F \\propto Q_1Q_2$: $\\dfrac{F'}{F} = \\dfrac{({{(b - a)/2}})^2}{ {{a}} \\times {{b}} } = \\dfrac{ {{n1/g1}} }{ {{d1/g1}} }$."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

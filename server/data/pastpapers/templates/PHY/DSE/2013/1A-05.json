@@ -1,0 +1,189 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Wt": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "th": {
+    "int": [
+     15,
+     40
+    ]
+   },
+   "a": {
+    "expr": "Wt*sind(th)"
+   },
+   "b": {
+    "expr": "Wt*tand(th)"
+   },
+   "c": {
+    "expr": "Wt*cosd(th)"
+   },
+   "d": {
+    "expr": "Wt/sind(th)"
+   }
+  },
+  "original": {
+   "Wt": 20,
+   "th": 25
+  },
+  "constraints": [
+   "round(b*10) - round(a*10) >= 3"
+  ],
+  "stem": "A block of weight {{Wt}} N is suspended by a light string from the ceiling. A force F is applied such that the block is displaced to one side with the string making an angle of {{th}}° with the vertical as shown. Find the magnitude of F.",
+  "figure": {
+   "width": 200,
+   "view": [
+    -1,
+    3.2,
+    -3.6,
+    0.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.8,
+      0
+     ],
+     "to": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "2.4*sind(th)",
+      "-2.4*cosd(th)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.4*sind(th)",
+      "-2.4*cosd(th)"
+     ],
+     "to": [
+      "2.4*sind(th)",
+      "-2.4*cosd(th) - 0.5"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "2.4*sind(th) - 0.25",
+       "-2.4*cosd(th) - 1"
+      ],
+      [
+       "2.4*sind(th) + 0.25",
+       "-2.4*cosd(th) - 1"
+      ],
+      [
+       "2.4*sind(th) + 0.25",
+       "-2.4*cosd(th) - 0.5"
+      ],
+      [
+       "2.4*sind(th) - 0.25",
+       "-2.4*cosd(th) - 0.5"
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.4*sind(th)",
+      "-2.4*cosd(th)"
+     ],
+     "to": [
+      "2.4*sind(th) + 1.1*cosd(th)",
+      "-2.4*cosd(th) + 1.1*sind(th)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.4*sind(th) + 1.3*cosd(th)",
+      "-2.4*cosd(th) + 1.3*sind(th)"
+     ],
+     "text": "F"
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      "sind(th)",
+      "-cosd(th)"
+     ],
+     "label": "{{th}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.4*sind(th) + 0.75",
+      "-2.4*cosd(th) - 0.75"
+     ],
+     "text": "{{Wt}} N"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{a|dp(1)}} N",
+    "value": "a"
+   },
+   {
+    "text": "{{b|dp(1)}} N",
+    "value": "b"
+   },
+   {
+    "text": "{{c|dp(1)}} N",
+    "value": "c"
+   },
+   {
+    "text": "{{d|dp(1)}} N",
+    "value": "d"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "F is perpendicular to the string. Resolve along the direction of F (perpendicular to the tension, so the tension has no component there).",
+   "$F = W\\sin\\theta = {{Wt}}\\sin {{th}}° = {{a|dp(1)}}$ N."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

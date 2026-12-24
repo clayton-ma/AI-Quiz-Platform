@@ -1,0 +1,281 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A copper rod XY is placed on a pair of smooth inclined conducting rails which are located in a magnetic field applied vertically downward. The rails make an angle θ to the horizontal and a battery is connected to the rails so that the current flows in the rod from X to Y. Which diagram shown below represents the magnetic force $F_B$ acting on the rod when viewed from end Y?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "view": [
+      -0.4,
+      4.4,
+      -0.6,
+      2.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         1.6
+        ],
+        [
+         4,
+         1.85
+        ],
+        [
+         0,
+         0.25
+        ]
+       ],
+       "fill": "#aaa"
+      },
+      {
+       "type": "circle",
+       "center": [
+        2,
+        1.05
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        1.05
+       ],
+       "to": [
+        0.8,
+        0.57
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.6,
+        0.95
+       ],
+       "text": "F_B"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "view": [
+      -0.4,
+      4.4,
+      -0.6,
+      2.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         1.6
+        ],
+        [
+         4,
+         1.85
+        ],
+        [
+         0,
+         0.25
+        ]
+       ],
+       "fill": "#aaa"
+      },
+      {
+       "type": "circle",
+       "center": [
+        2,
+        1.05
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        1.05
+       ],
+       "to": [
+        3.2,
+        1.53
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        1.95
+       ],
+       "text": "F_B"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "view": [
+      -0.4,
+      4.4,
+      -0.6,
+      2.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         1.6
+        ],
+        [
+         4,
+         1.85
+        ],
+        [
+         0,
+         0.25
+        ]
+       ],
+       "fill": "#aaa"
+      },
+      {
+       "type": "circle",
+       "center": [
+        2,
+        1.05
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        1.05
+       ],
+       "to": [
+        0.6,
+        1.05
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.5,
+        1.4
+       ],
+       "text": "F_B"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "view": [
+      -0.4,
+      4.4,
+      -0.6,
+      2.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         1.6
+        ],
+        [
+         4,
+         1.85
+        ],
+        [
+         0,
+         0.25
+        ]
+       ],
+       "fill": "#aaa"
+      },
+      {
+       "type": "circle",
+       "center": [
+        2,
+        1.05
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        1.05
+       ],
+       "to": [
+        3.4,
+        1.05
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        3.5,
+        0.7
+       ],
+       "text": "F_B"
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\vec F = I\\vec L \\times \\vec B$ is perpendicular to both the rod and the (vertical) field, so it is horizontal: C or D.",
+   "Fleming's left-hand rule with the current from X to Y (away from the viewer) and the field downward gives a horizontal force towards the lower side of the rails: C."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

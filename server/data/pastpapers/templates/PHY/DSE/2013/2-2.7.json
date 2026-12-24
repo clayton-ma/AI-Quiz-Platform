@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L0": {
+    "choice": [
+     0.2,
+     0.1,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "k": {
+    "choice": [
+     4,
+     9,
+     16,
+     25
+    ]
+   },
+   "rk": {
+    "expr": "sqrt(k)"
+   },
+   "ans": {
+    "expr": "L0/rk"
+   }
+  },
+  "original": {
+   "L0": 0.2,
+   "k": 4
+  },
+  "stem": "The minimum resolvable length of a typical transmission electron microscope (TEM) is about {{L0}} nm. If a particle has the same charge as an electron and its mass is {{k}} times that of an electron, and a beam of such particles is accelerated through the same voltage in a TEM, the minimum resolvable length becomes",
+  "choices": [
+   {
+    "text": "{{L0/k|sf(3)}} nm.",
+    "value": "L0/k"
+   },
+   {
+    "text": "{{ans|sf(3)}} nm.",
+    "value": "ans"
+   },
+   {
+    "text": "{{L0*rk|sf(3)}} nm.",
+    "value": "L0*rk"
+   },
+   {
+    "text": "{{L0*k|sf(3)}} nm.",
+    "value": "L0*k"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Accelerated through $V$: $\\tfrac{p^2}{2m} = qV \\Rightarrow p = \\sqrt{2mqV}$, so $\\lambda = \\dfrac{h}{\\sqrt{2mqV}} \\propto \\dfrac{1}{\\sqrt{m}}$.",
+   "The resolvable length is proportional to $\\lambda$: $\\dfrac{ {{L0}} }{\\sqrt{ {{k}} }} = {{ans|sf(3)}}$ nm."
+  ]
+ }
+}

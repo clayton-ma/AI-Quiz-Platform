@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A semi-circular cardboard hangs from a spring balance from point O as shown. The reading of the spring balance is 5 N. Which statements are correct?\n(1) The weight of the cardboard is 5 N.\n(2) The centre of gravity of the cardboard is directly under O.\n(3) The reading of the balance would become zero if the set-up is brought to the Moon's surface.",
+  "figure": {
+   "width": 130,
+   "view": [
+    -1.6,
+    1.6,
+    -3.2,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      2
+     ],
+     "to": [
+      0.6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.2,
+       0.2
+      ],
+      [
+       0.2,
+       0.2
+      ],
+      [
+       0.2,
+       1.6
+      ],
+      [
+       -0.2,
+       1.6
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.2
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "sector",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2.6,
+     "from": 205,
+     "to": 295,
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -2.9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      0.1
+     ],
+     "text": "O"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The balance supports the whole cardboard in equilibrium, so its reading equals the weight (1).",
+   "A freely hanging body rests with its centre of gravity vertically below the point of suspension (2).",
+   "On the Moon g is smaller but not zero, so the reading decreases but does not become zero: (3) is wrong."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

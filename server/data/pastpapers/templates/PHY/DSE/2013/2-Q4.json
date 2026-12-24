@@ -1,0 +1,459 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "choice": [
+     2.25,
+     1.5,
+     2,
+     1.25,
+     1.75,
+     1
+    ]
+   },
+   "qf": {
+    "choice": [
+     0.35,
+     0.5,
+     0.3,
+     1.8,
+     2.2
+    ]
+   },
+   "mu": {
+    "expr": "log(2)/(h/100)"
+   },
+   "mq": {
+    "expr": "qf*log(2)/h"
+   }
+  },
+  "original": {
+   "h": 2.25,
+   "qf": 0.35
+  },
+  "constraints": [
+   "exp(-mq*2.5) > 0.08"
+  ],
+  "stem": "Figure 4.1 shows how the intensity of an X-ray beam changes as it travels through a distance $x$ in two media P and Q respectively. The initial intensity of the X-ray beam is $I_0$.",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "view": [
+    -0.35,
+    2.85,
+    -0.16,
+    1.16
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.25,
+      0
+     ],
+     "to": [
+      0.25,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      0.5,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.75,
+      0
+     ],
+     "to": [
+      0.75,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.25,
+      0
+     ],
+     "to": [
+      1.25,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0
+     ],
+     "to": [
+      1.5,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.75,
+      0
+     ],
+     "to": [
+      1.75,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.25,
+      0
+     ],
+     "to": [
+      2.25,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      0
+     ],
+     "to": [
+      2.5,
+      1.05
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.2
+     ],
+     "to": [
+      2.6,
+      0.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.4
+     ],
+     "to": [
+      2.6,
+      0.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6000000000000001
+     ],
+     "to": [
+      2.6,
+      0.6000000000000001
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.8
+     ],
+     "to": [
+      2.6,
+      0.8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      2.6,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.07
+     ],
+     "text": "0.5"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.07
+     ],
+     "text": "1.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.07
+     ],
+     "text": "1.5"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.07
+     ],
+     "text": "2.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.07
+     ],
+     "text": "2.5"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      0.2
+     ],
+     "text": "0.2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      0.4
+     ],
+     "text": "0.4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      0.6
+     ],
+     "text": "0.6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      0.8
+     ],
+     "text": "0.8"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.75,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.12
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "exp(-log(2)/h*x)",
+     "domain": [
+      0,
+      2.6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "exp(-mq*x)",
+     "domain": [
+      0,
+      2.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      "exp(-log(2)/h*2.45) + 0.05"
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      "exp(-mq*2.45) + 0.05"
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.78,
+      -0.07
+     ],
+     "text": "x / cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.12,
+      1.12
+     ],
+     "text": "I / I₀"
+    }
+   ],
+   "caption": "Figure 4.1",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "What is the half-value thickness of medium P?",
+    "answer": "{{h}} cm",
+    "steps": [
+     "Read $x$ where the curve for P falls to $I/I_0 = 0.5$: $x_{1/2} = {{h}}$ cm."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Find the linear attenuation coefficient of medium P.",
+    "answer": "{{mu|sf(3)}} m$^{-1}$",
+    "steps": [
+     "$I = I_0e^{-\\mu x}$; at the half-value thickness $0.5 = e^{-\\mu x_{1/2}}$.",
+     "$\\mu = \\dfrac{\\ln 2}{ {{h/100}} } = {{mu|sf(3)}}$ m$^{-1}$."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "Does medium Q have a density higher than, equal to or lower than that of medium P?",
+    "answer": "{{qf < 1 ? 'Lower' : 'Higher'}}.",
+    "steps": [
+     "{{qf < 1 ? 'The X-rays are attenuated less in Q (its curve lies above P), so Q has a lower density.' : 'The X-rays are attenuated more in Q (its curve lies below P), so Q has a higher density.'}}"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "An X-ray radiographic image of the chest is taken. Explain how the image is formed in terms of the effects on the passage of X-rays through different media including soft tissue and bone.",
+    "answer": "Bone attenuates X-rays more than soft tissue, so the film is lighter behind bone and darker behind soft tissue.",
+    "steps": [
+     "X-rays are attenuated (absorbed) as they pass through the body.",
+     "Attenuation in bone is much greater than in soft tissue, so less X-ray reaches the film behind bone: it appears lighter, while regions behind soft tissue appear darker."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Briefly explain why a computed tomography (CT) image provides more detailed structural information of the body than an X-ray radiographic image.",
+    "answer": "The tube and detectors rotate to take many projections, which are combined by computer into cross-sectional images.",
+    "steps": [
+     "In CT the X-ray tube and detectors rotate round the patient and take many projections from different directions.",
+     "A computer reconstructs (back-projects) them into tomographs — slices — so structures are not superimposed as in a single radiograph."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Although CT images have the advantage mentioned above, give TWO reasons (other than CT scanners being more expensive) why conventional X-ray radiographic imaging has not been completely replaced by CT imaging.",
+    "answer": "Much higher radiation dose in CT; CT scanners are not mobile / not as easily accessible (and take longer).",
+    "steps": [
+     "The radiation dose of a CT scan is much higher than that of a radiograph (e.g. 8 mSv vs 0.01 mSv for a chest X-ray).",
+     "X-ray machines are mobile and widely available, while CT scanners are large, fixed and less accessible."
+    ]
+   }
+  ]
+ }
+}

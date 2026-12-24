@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In which of the following situations would the r.m.s. speed of the molecules of a fixed mass of an ideal gas increase?\n(1) The gas is heated under constant volume.\n(2) The gas expands under constant pressure.\n(3) The gas is compressed under constant temperature.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$c_{rms} \\propto \\sqrt{T}$, so it increases only if the temperature rises.",
+   "(1) heating raises $T$. (2) $\\dfrac{pV}{T}$ constant: at constant $p$ a larger $V$ means a higher $T$. (3) constant $T$: no change."
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     25,
+     16,
+     9,
+     36,
+     49,
+     4,
+     64,
+     100
+    ]
+   },
+   "rt": {
+    "expr": "sqrt(k)"
+   }
+  },
+  "original": {
+   "k": 25
+  },
+  "stem": "Stars P and Q have the same luminosity. Star P is {{k}} times brighter than Star Q. We can deduce that",
+  "choices": [
+   "P's distance is {{rt}} times that of Q.",
+   "Q's distance is {{rt}} times that of P.",
+   "P's distance is {{k}} times that of Q.",
+   "Q's distance is {{k}} times that of P."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Apparent brightness $b = \\dfrac{L}{4\\pi d^2}$; with equal $L$, $\\dfrac{b_P}{b_Q} = \\dfrac{d_Q^2}{d_P^2} = {{k}}$.",
+   "$d_Q = \\sqrt{ {{k}} }\\,d_P = {{rt}}\\,d_P$: Q's distance is {{rt}} times that of P."
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     40,
+     30,
+     50,
+     60,
+     80
+    ]
+   },
+   "Tc": {
+    "choice": [
+     15,
+     10,
+     20
+    ]
+   },
+   "Th": {
+    "choice": [
+     65,
+     60,
+     70,
+     75
+    ]
+   },
+   "tm": {
+    "choice": [
+     75,
+     60,
+     90,
+     50,
+     45,
+     100
+    ]
+   },
+   "P": {
+    "expr": "V*4200*(Th-Tc)/(tm*60)"
+   }
+  },
+  "original": {
+   "V": 40,
+   "Tc": 15,
+   "Th": 65,
+   "tm": 75
+  },
+  "constraints": [
+   "P > 800",
+   "P < 6000"
+  ],
+  "stem": "An energy label of a storage type water heater reads: Rated Capacity: {{V}} L; Heating time ({{Tc}} °C → {{Th}} °C): {{tm}} min. Estimate the effective output power of the heater when it is filled to maximum capacity with {{V}} L (1 L = 1000 cm$^3$) of water at {{Tc}} °C. Given: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$, density of water = 1000 kg m$^{-3}$",
+  "choices": [
+   {
+    "text": "{{P|sf(3)}} W",
+    "value": "P"
+   },
+   {
+    "text": "{{V*4200*Th/(tm*60)|sf(3)}} W",
+    "value": "V*4200*Th/(tm*60)"
+   },
+   {
+    "text": "{{P*45.54|sf(3)}} W",
+    "value": "P*45.54"
+   },
+   {
+    "text": "{{P*60|sf(3)}} W",
+    "value": "P*60"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Mass of water $= {{V}}$ kg. Energy $= mc\\Delta T = {{V}} \\times 4200 \\times ({{Th}} - {{Tc}}) = {{V*4200*(Th-Tc)|sci(3)}}$ J.",
+   "$P = \\dfrac{ {{V*4200*(Th-Tc)|sci(3)}} }{ {{tm}} \\times 60} = {{P|sf(3)}}$ W."
+  ]
+ }
+}

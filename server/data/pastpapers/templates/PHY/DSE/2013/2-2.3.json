@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following spectra is/are continuous?\n(1) the spectrum from a burning candle\n(2) the spectrum from an incandescent lamp\n(3) the spectrum from a gas discharge tube",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Hot solids (glowing soot in a candle flame, the hot filament of a lamp) emit continuous spectra.",
+   "A gas discharge tube emits a line spectrum."
+  ]
+ }
+}

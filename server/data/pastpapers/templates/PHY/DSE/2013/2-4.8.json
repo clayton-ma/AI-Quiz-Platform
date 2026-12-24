@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The patient of a car accident was suspected to have internal bleeding in the brain. In order to locate where the bleeding might have occurred, which medical imaging method is the most suitable to be used?",
+  "choices": [
+   "Ultrasound scanning",
+   "Endoscope",
+   "X-ray radiography",
+   "Computed tomography (CT)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Ultrasound cannot pass through the skull well; an endoscope cannot enter the brain; X-ray radiography gives only a flat image with overlapping structures.",
+   "CT gives cross-sectional images of the brain that show and locate the bleeding quickly."
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about Ptolemy's geocentric model and Copernicus' heliocentric model of the universe is/are correct?\n(1) Orbits are circular in both models.\n(2) The Earth is at the centre of the Moon's orbit in both models.\n(3) Retrograde motion can be explained in both models.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Both models use circles (Ptolemy with epicycles, Copernicus with circular orbits about the Sun).",
+   "(2) In both models the Moon goes round the Earth.",
+   "(3) Ptolemy explains retrograde motion with epicycles; Copernicus with the Earth overtaking the outer planets. All three are correct."
+  ]
+ }
+}

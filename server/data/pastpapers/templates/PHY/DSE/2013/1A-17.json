@@ -1,0 +1,444 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     6,
+     4,
+     5
+    ]
+   },
+   "v": {
+    "int": [
+     40,
+     120
+    ],
+    "step": 20
+   },
+   "f": {
+    "expr": "v/40"
+   }
+  },
+  "original": {
+   "A": 6,
+   "v": 80
+  },
+  "stem": "Figure (1) shows the equilibrium positions of particles a to k separated by 5 cm from each other in a medium. A longitudinal wave is travelling from left to right with a speed of {{v}} cm s$^{-1}$. At a certain instant, the positions of the particles are shown in Figure (2). Determine the amplitude and frequency of the wave.\n| | amplitude | frequency |\n|---|---|---|\n| A. | {{A}} cm | {{f}} Hz |\n| B. | {{A}} cm | {{2*f}} Hz |\n| C. | {{1.5*A}} cm | {{f}} Hz |\n| D. | {{1.5*A}} cm | {{2*f}} Hz |",
+  "figure": {
+   "width": 340,
+   "view": [
+    -12,
+    55,
+    -3.5,
+    7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      5
+     ],
+     "text": "a"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      5
+     ],
+     "text": "b"
+    },
+    {
+     "type": "point",
+     "at": [
+      10,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      5
+     ],
+     "text": "c"
+    },
+    {
+     "type": "point",
+     "at": [
+      15,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      5
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      20,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      5
+     ],
+     "text": "e"
+    },
+    {
+     "type": "point",
+     "at": [
+      25,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      5
+     ],
+     "text": "f"
+    },
+    {
+     "type": "point",
+     "at": [
+      30,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      5
+     ],
+     "text": "g"
+    },
+    {
+     "type": "point",
+     "at": [
+      35,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      35,
+      5
+     ],
+     "text": "h"
+    },
+    {
+     "type": "point",
+     "at": [
+      40,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      5
+     ],
+     "text": "i"
+    },
+    {
+     "type": "point",
+     "at": [
+      45,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      45,
+      5
+     ],
+     "text": "j"
+    },
+    {
+     "type": "point",
+     "at": [
+      50,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      5
+     ],
+     "text": "k"
+    },
+    {
+     "type": "point",
+     "at": [
+      "0 - A*sin(2*pi*(0 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "0 - A*sin(2*pi*(0 - 5)/40)",
+      1
+     ],
+     "text": "a"
+    },
+    {
+     "type": "point",
+     "at": [
+      "5 - A*sin(2*pi*(5 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "5 - A*sin(2*pi*(5 - 5)/40)",
+      1
+     ],
+     "text": "b"
+    },
+    {
+     "type": "point",
+     "at": [
+      "10 - A*sin(2*pi*(10 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "10 - A*sin(2*pi*(10 - 5)/40)",
+      1
+     ],
+     "text": "c"
+    },
+    {
+     "type": "point",
+     "at": [
+      "15 - A*sin(2*pi*(15 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "15 - A*sin(2*pi*(15 - 5)/40)",
+      1
+     ],
+     "text": "d"
+    },
+    {
+     "type": "point",
+     "at": [
+      "20 - A*sin(2*pi*(20 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "20 - A*sin(2*pi*(20 - 5)/40)",
+      1
+     ],
+     "text": "e"
+    },
+    {
+     "type": "point",
+     "at": [
+      "25 - A*sin(2*pi*(25 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "25 - A*sin(2*pi*(25 - 5)/40)",
+      1
+     ],
+     "text": "f"
+    },
+    {
+     "type": "point",
+     "at": [
+      "30 - A*sin(2*pi*(30 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "30 - A*sin(2*pi*(30 - 5)/40)",
+      1
+     ],
+     "text": "g"
+    },
+    {
+     "type": "point",
+     "at": [
+      "35 - A*sin(2*pi*(35 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "35 - A*sin(2*pi*(35 - 5)/40)",
+      1
+     ],
+     "text": "h"
+    },
+    {
+     "type": "point",
+     "at": [
+      "40 - A*sin(2*pi*(40 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "40 - A*sin(2*pi*(40 - 5)/40)",
+      1
+     ],
+     "text": "i"
+    },
+    {
+     "type": "point",
+     "at": [
+      "45 - A*sin(2*pi*(45 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "45 - A*sin(2*pi*(45 - 5)/40)",
+      1
+     ],
+     "text": "j"
+    },
+    {
+     "type": "point",
+     "at": [
+      "50 - A*sin(2*pi*(50 - 5)/40)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "50 - A*sin(2*pi*(50 - 5)/40)",
+      1
+     ],
+     "text": "k"
+    },
+    {
+     "type": "text",
+     "at": [
+      -7,
+      4
+     ],
+     "text": "Figure (1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -7,
+      0
+     ],
+     "text": "Figure (2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -2.2
+     ],
+     "to": [
+      32,
+      -2.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      26,
+      -3.2
+     ],
+     "text": "direction of travel"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      6.3
+     ],
+     "to": [
+      5,
+      6.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      7
+     ],
+     "text": "5 cm"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Particles crowd together at b and at j (compressions) and spread out around f (rarefaction): compression to compression is 8 spacings, $\\lambda = 40$ cm.",
+   "The largest displacement from equilibrium is at d (and h), halfway between a compression and a rarefaction: amplitude = {{A}} cm.",
+   "$f = \\dfrac{v}{\\lambda} = \\dfrac{ {{v}} }{40} = {{f}}$ Hz."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

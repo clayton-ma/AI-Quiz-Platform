@@ -1,0 +1,218 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ke": {
+    "choice": [
+     0.81,
+     0.6,
+     0.9,
+     0.7,
+     0.5,
+     0.75
+    ]
+   },
+   "I": {
+    "choice": [
+     0.01,
+     0.02,
+     0.005,
+     0.05
+    ]
+   },
+   "Ap": {
+    "choice": [
+     0.0004,
+     0.0002,
+     0.0005,
+     0.0001
+    ]
+   },
+   "nper": {
+    "choice": [
+     10,
+     20,
+     5,
+     50
+    ]
+   },
+   "E": {
+    "expr": "2.30 + ke"
+   },
+   "t": {
+    "expr": "2.30*1.60e-19/(I*0.01e-18)"
+   },
+   "N": {
+    "expr": "I*Ap/(E*1.60e-19)"
+   },
+   "Ic": {
+    "expr": "N/nper*1.60e-19"
+   }
+  },
+  "original": {
+   "ke": 0.81,
+   "I": 0.01,
+   "Ap": 0.0004,
+   "nper": 10
+  },
+  "constraints": [
+   "E > 2.75",
+   "E < 3.27"
+  ],
+  "stem": "A potassium metal surface is illuminated by violet light of a certain wavelength and the maximum kinetic energy of the electrons emitted from the metal surface is {{ke}} eV. The work function of potassium is 2.30 eV. ($1 \\text{ eV} = 1.60 \\times 10^{-19}$ J)",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find the energy of a violet light photon in unit of eV.",
+    "answer": "{{E|dp(2)}} eV",
+    "steps": [
+     "$hf = \\phi + KE_{max} = 2.30 + {{ke}} = {{E|dp(2)}}$ eV."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Not all the electrons emitted can have maximum kinetic energy. Explain.",
+    "answer": "Only electrons at the surface need just the work function; others lose energy getting out.",
+    "steps": [
+     "The work function is the minimum energy needed to remove an electron; only (free) electrons at the surface escape with the maximum kinetic energy. Electrons from deeper inside lose energy on the way out."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The intensity of the violet light used is {{I}} W m$^{-2}$. According to classical wave theory, an atom has to absorb enough energy from light waves to eject an electron. Estimate the minimum time required for a potassium atom to absorb energy so as to eject an electron. Take the effective area of a potassium atom in absorbing energy as 0.01 nm$^2$ (1 nm $= 10^{-9}$ m).",
+    "answer": "{{t|sf(3)}} s",
+    "steps": [
+     "Energy absorbed = work function: $({{I}})(0.01 \\times 10^{-18})t = 2.30 \\times 1.60 \\times 10^{-19}$",
+     "$t = {{t|sf(3)}}$ s $\\approx {{t/60|sf(3)}}$ min."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Explain why in experiments almost no time delay is observed for electrons to be ejected from the metal surface even though the intensity of light is very weak.",
+    "answer": "One photon gives all its energy to one electron at once.",
+    "steps": [
+     "Light energy comes in photons; an electron absorbing a single photon of energy greater than the work function is ejected immediately (a one-to-one process), however weak the light."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "If the area of the potassium metal surface receiving violet light is ${{Ap|sci(2)}}$ m$^2$, how many photons hit the surface per second? Find the maximum photoelectric current if one electron is emitted for every {{nper}} photons hitting the surface.",
+    "answer": "${{N|sci(3)}}$ photons per second; ${{Ic|sci(3)}}$ A",
+    "steps": [
+     "Power received $= {{I}} \\times {{Ap|sci(2)}} = {{I*Ap|sci(3)}}$ W.",
+     "Photons per second $= \\dfrac{ {{I*Ap|sci(3)}} }{ {{E|dp(2)}} \\times 1.60 \\times 10^{-19}} = {{N|sci(3)}}$.",
+     "$I = \\dfrac{ {{N|sci(3)}} }{ {{nper}} } \\times 1.60 \\times 10^{-19} = {{Ic|sci(3)}}$ A."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "The curve of the photoelectric current $I$ against the potential difference $V$ across the cathode and the anode is shown. If the light intensity is reduced to half of its original value, describe the corresponding curve.",
+    "figure": {
+     "width": 320,
+     "equal": false,
+     "view": [
+      -2.6,
+      7,
+      -0.8,
+      4.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -2.4,
+        0
+       ],
+       "to": [
+        6.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "function",
+       "y": "3.2*(1-exp(-1.6*(x+ke)))",
+       "domain": [
+        "-ke",
+        6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -2,
+        -0.35
+       ],
+       "text": "−2.00"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        -0.35
+       ],
+       "text": "2.00"
+      },
+      {
+       "type": "text",
+       "at": [
+        4,
+        -0.35
+       ],
+       "text": "4.00"
+      },
+      {
+       "type": "text",
+       "at": [
+        6,
+        -0.35
+       ],
+       "text": "6.00"
+      },
+      {
+       "type": "text",
+       "at": [
+        6.6,
+        0.35
+       ],
+       "text": "V / V"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.3,
+        4.1
+       ],
+       "text": "I (arbitrary unit)"
+      }
+     ],
+     "vary": false
+    },
+    "answer": "Same stopping potential (−{{ke}} V), saturation current halved.",
+    "steps": [
+     "The photon energy is unchanged, so the maximum kinetic energy and hence the stopping potential (−{{ke}} V, where the curve meets the V-axis) stay the same.",
+     "Half as many photons arrive per second, so the saturation current is halved: the dotted curve starts at the same point and levels off at half the height."
+    ]
+   }
+  ]
+ }
+}

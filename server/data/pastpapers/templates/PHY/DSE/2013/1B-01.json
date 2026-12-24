@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     1.5,
+     1.2,
+     1.8,
+     2,
+     1,
+     2.5
+    ]
+   },
+   "T1": {
+    "choice": [
+     80,
+     75,
+     85,
+     70,
+     90
+    ]
+   },
+   "T2": {
+    "choice": [
+     60,
+     55,
+     50,
+     65
+    ]
+   },
+   "loss": {
+    "choice": [
+     15,
+     10,
+     20,
+     25,
+     12
+    ]
+   },
+   "Pk": {
+    "choice": [
+     4.5,
+     3.5,
+     4,
+     5,
+     6,
+     3
+    ]
+   },
+   "m": {
+    "expr": "V*1000"
+   },
+   "E0": {
+    "expr": "m*4200*(T1-T2)"
+   },
+   "E": {
+    "expr": "E0*(1-loss/100)"
+   },
+   "hrs": {
+    "expr": "E/(Pk*1000)/3600"
+   }
+  },
+  "original": {
+   "V": 1.5,
+   "T1": 80,
+   "T2": 60,
+   "loss": 15,
+   "Pk": 4.5
+  },
+  "constraints": [
+   "T1 - T2 >= 10",
+   "hrs > 2",
+   "hrs < 16"
+  ],
+  "stem": "A solar water heater is installed on the rooftop of a house. During the day, the heater heats up {{V}} m$^3$ of water to {{T1}}°C. At night, the hot water in the storage tank is circulated to the radiators in different rooms of the house to keep the rooms warm.\nGiven: density of water = 1000 kg m$^{-3}$; specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Given that {{loss}}% of the energy is lost during the transfer of water, how much heat can be released from the system to the rooms when the water temperature drops to {{T2}}°C?",
+    "answer": "${{E|sci(3)}}$ J",
+    "steps": [
+     "Mass of water $m = \\rho V = 1000 \\times {{V}} = {{m}}$ kg.",
+     "Heat given out by the water: $mc\\Delta T = {{m}} \\times 4200 \\times ({{T1}} - {{T2}}) = {{E0|sci(4)}}$ J.",
+     "Heat released to the rooms $= (1 - {{loss/100}}) \\times {{E0|sci(4)}} = {{E|sci(3)}}$ J."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Given that during night time the radiators maintain an average output power of {{Pk}} kW, how long can the radiators maintain this average power until the water temperature in the system drops to {{T2}}°C? Give your answer in hours.",
+    "answer": "{{hrs|sf(3)}} h",
+    "steps": [
+     "$t = \\dfrac{E}{P} = \\dfrac{ {{E|sci(4)}} }{ {{Pk*1000}} } = {{E/(Pk*1000)|sf(4)}}$ s",
+     "$= \\dfrac{ {{E/(Pk*1000)|sf(4)}} }{3600} = {{hrs|sf(3)}}$ h."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "The rate of heat released by the solar water heating system during the time period calculated in (b) is in fact not constant and gradually drops. Explain why this is so.",
+    "answer": "The temperature difference between the water and the rooms decreases.",
+    "steps": [
+     "As the water cools down (and the rooms warm up), the temperature difference between the radiators and the room air becomes smaller, so heat flows out of the radiators at a lower rate."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

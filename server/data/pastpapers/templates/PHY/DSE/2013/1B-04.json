@@ -1,0 +1,363 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "v": {
+    "expr": "[1.2e7, 1.0e7, 1.5e7, 0.8e7, 2.0e7, 1.6e7, 0.9e7, 1.2e7, 2.4e7, 1.8e7][ti]"
+   },
+   "B": {
+    "expr": "[0.01, 0.01, 0.02, 0.005, 0.02, 0.01, 0.005, 0.015, 0.03, 0.025][ti]"
+   },
+   "F": {
+    "expr": "1.6e-19*v*B"
+   },
+   "rr": {
+    "expr": "9.11e-31*v/(1.6e-19*B)"
+   },
+   "v2": {
+    "expr": "v/2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An electron moving with speed ${{v|sci(2)}}$ m s$^{-1}$ enters a square region ABCD with a uniform magnetic field of {{B}} T pointing into the paper as shown. The electron describes a quarter circle from A to C and it emerges from C with the same speed. Neglect the effects of gravity. (Charge of electron $= 1.60 \\times 10^{-19}$ C.)",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.4,
+    5.4,
+    -0.7,
+    4.6
+   ],
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     4,
+     4
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "P": [
+     2.828,
+     2.828
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      0.4
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      1.2000000000000002
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2.8000000000000003
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      3.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2000000000000002,
+      0.4
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2000000000000002,
+      1.2000000000000002
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2000000000000002,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2000000000000002,
+      2.8000000000000003
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2000000000000002,
+      3.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.4
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1.2000000000000002
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2.8000000000000003
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      3.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8000000000000003,
+      0.4
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8000000000000003,
+      1.2000000000000002
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8000000000000003,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8000000000000003,
+      2.8000000000000003
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8000000000000003,
+      3.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      0.4
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      1.2000000000000002
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      2.8000000000000003
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      3.6
+     ],
+     "text": "×"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 4,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "type": "point",
+     "at": "P",
+     "label": "P",
+     "pos": "ne"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      4
+     ],
+     "to": [
+      -0.1,
+      4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      4.35
+     ],
+     "text": "electron"
+    }
+   ],
+   "caption": "Figure 4.1",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the magnitude of the magnetic force acting on the electron at point P on its path.",
+    "answer": "${{F|sci(3)}}$ N",
+    "steps": [
+     "$F = qvB = (1.60 \\times 10^{-19})({{v|sci(2)}})({{B}}) = {{F|sci(3)}}$ N."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Indicate the direction of the electron’s acceleration at the point P.",
+    "answer": "Along PD, towards the centre D of the circular path.",
+    "steps": [
+     "The magnetic force is a centripetal force, so the acceleration at P points towards the centre of the circle, i.e. from P towards D."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Although the electron accelerates due to the magnetic force, explain why it emerges from the magnetic field with the same speed.",
+    "answer": "The force is always perpendicular to the velocity, so no work is done on the electron.",
+    "steps": [
+     "The magnetic force is always perpendicular to the electron’s velocity (direction of motion).",
+     "So the force does no work on the electron; its kinetic energy, and hence its speed, is unchanged — only the direction changes."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Deduce the speed of the electron when entering the magnetic field such that it would describe a semi-circle from A to D instead.",
+    "answer": "${{v2|sci(2)}}$ m s$^{-1}$",
+    "steps": [
+     "$qvB = \\dfrac{mv^2}{r} \\Rightarrow r = \\dfrac{mv}{qB}$, so $r \\propto v$.",
+     "Quarter circle A→C: $r = AD$. Semicircle A→D: diameter $= AD$, so $r' = \\tfrac{1}{2}AD$.",
+     "$v' = \\tfrac{1}{2} \\times {{v|sci(2)}} = {{v2|sci(2)}}$ m s$^{-1}$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

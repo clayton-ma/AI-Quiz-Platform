@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about ultrasound medical imaging is/are correct?\n(1) Ultrasound is potentially hazardous as it is a form of ionizing radiation.\n(2) Ultrasound is not suitable for lung scanning as it is almost totally reflected when it reaches the tissue-air boundary in the lungs.\n(3) High frequency ultrasound has a greater penetrating power but provides images of lower resolution.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: ultrasound is a mechanical wave, not ionizing.",
+   "(2) Correct: the acoustic impedances of tissue and air differ greatly, so almost all ultrasound is reflected.",
+   "(3) Incorrect: higher frequency gives better resolution but less penetration."
+  ]
+ }
+}

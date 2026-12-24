@@ -1,0 +1,196 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "N1": {
+    "choice": [
+     400,
+     300,
+     500,
+     600
+    ]
+   },
+   "N2": {
+    "choice": [
+     200,
+     100,
+     250
+    ]
+   },
+   "c1": {
+    "expr": "[\"green\", \"red\", \"red\"][ti]"
+   },
+   "c2": {
+    "expr": "[\"blue\", \"green\", \"blue\"][ti]"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "N1": 400,
+   "N2": 200
+  },
+  "constraints": [
+   "N1 > N2"
+  ],
+  "stem": "When monochromatic light passes through a diffraction grating, a pattern of bright fringes is formed. Which arrangement would produce the greatest angle θ between the central and first-order bright fringes?\n| | grating (lines per mm) | colour of light |\n|---|---|---|\n| A. | {{N1}} | {{c1}} |\n| B. | {{N1}} | {{c2}} |\n| C. | {{N2}} | {{c1}} |\n| D. | {{N2}} | {{c2}} |",
+  "figure": {
+   "width": 280,
+   "view": [
+    -3.4,
+    5.4,
+    -1.8,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      0
+     ],
+     "to": [
+      -0.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8,
+      0
+     ],
+     "to": [
+      -0.3,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       -0.6
+      ],
+      [
+       -0.1,
+       -0.6
+      ],
+      [
+       -0.1,
+       0.6
+      ],
+      [
+       -0.3,
+       0.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1,
+      0
+     ],
+     "to": [
+      3.8,
+      1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1,
+      0
+     ],
+     "to": [
+      3.8,
+      -1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      -0.35
+     ],
+     "text": "incident beam"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.9
+     ],
+     "text": "grating"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      0.3
+     ],
+     "text": "central"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      1.6
+     ],
+     "text": "first order"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      -1.6
+     ],
+     "text": "first order"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0.25
+     ],
+     "text": "θ"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$d\\sin\\theta = \\lambda$ for the first order, with $d = \\dfrac{1}{N}$: $\\sin\\theta = N\\lambda$.",
+   "The largest angle needs the most lines per mm ({{N1}}) and the longest wavelength: {{c1}} light is longer than {{c2}} light. So A."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

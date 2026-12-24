@@ -1,0 +1,363 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A galaxy's observed variation of rotation speed V with radius R from the galactic centre rises steeply and then stays roughly constant at large R. This curve suggests the existence of dark matter. Which of the following should be the expected rotation curve without the existence of dark matter?",
+  "figure": {
+   "width": 200,
+   "equal": false,
+   "view": [
+    -0.5,
+    5,
+    -0.6,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      -0.35
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      2.9
+     ],
+     "text": "V"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0.05,
+       0
+      ],
+      [
+       0.35,
+       2.6
+      ],
+      [
+       0.8,
+       2.3
+      ],
+      [
+       1.5,
+       2.35
+      ],
+      [
+       2.3,
+       2.25
+      ],
+      [
+       3.1,
+       2.35
+      ],
+      [
+       4,
+       2.3
+      ]
+     ]
+    }
+   ],
+   "caption": "observed rotation curve",
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.5,
+      5,
+      -0.6,
+      3.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        4.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        -0.35
+       ],
+       "text": "R"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        2.9
+       ],
+       "text": "V"
+      },
+      {
+       "type": "function",
+       "y": "2.6*(1-exp(-x))",
+       "domain": [
+        0.02,
+        4.2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.5,
+      5,
+      -0.6,
+      3.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        4.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        -0.35
+       ],
+       "text": "R"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        2.9
+       ],
+       "text": "V"
+      },
+      {
+       "type": "function",
+       "y": "2.8*exp(-0.6*x)",
+       "domain": [
+        0.02,
+        4.2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.5,
+      5,
+      -0.6,
+      3.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        4.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        -0.35
+       ],
+       "text": "R"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        2.9
+       ],
+       "text": "V"
+      },
+      {
+       "type": "function",
+       "y": "x < 0.5 ? 5.4*x : 2.7*sqrt(0.5/x)",
+       "domain": [
+        0.02,
+        4.2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.5,
+      5,
+      -0.6,
+      3.4
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        4.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.6,
+        -0.35
+       ],
+       "text": "R"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        2.9
+       ],
+       "text": "V"
+      },
+      {
+       "type": "function",
+       "y": "0.65*x",
+       "domain": [
+        0.02,
+        4.2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "If almost all the mass were the visible mass concentrated near the centre, a star far out would orbit as round a point mass:",
+   "$\\dfrac{mv^2}{R} = \\dfrac{GMm}{R^2} \\Rightarrow v = \\sqrt{\\dfrac{GM}{R}}$, falling off as $1/\\sqrt{R}$ (after rising through the central bulge).",
+   "So the expected curve rises and then decreases: C."
+  ]
+ }
+}

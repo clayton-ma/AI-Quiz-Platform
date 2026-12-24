@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The Overall Thermal Transfer Value (OTTV) of a building can be reduced by making its glass windows smaller because\n(1) glass has a much higher thermal conductivity than concrete.\n(2) heat can be transferred by convection if windows are open.\n(3) glass allows heat transfer by radiation.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: the thermal conductivity of glass (about 1 W m⁻¹ °C⁻¹) is similar to that of concrete; it is not 'much higher'.",
+   "(2) Correct: open windows let heat in by convection of the outside air.",
+   "(3) Correct: glass is transparent, so solar radiation passes straight through it into the building — the main reason windows raise the OTTV."
+  ]
+ }
+}

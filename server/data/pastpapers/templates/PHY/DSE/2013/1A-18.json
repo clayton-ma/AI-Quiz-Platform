@@ -1,0 +1,173 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A vibrator generates a stationary wave on a string which is fixed at one end. The figure shows the appearance of the string at a certain instant. Which of the following descriptions about the motion of particles P, Q and R must be correct?\n(1) P and Q are momentarily at rest at this instant.\n(2) Q and R take the same time to reach their respective equilibrium positions.\n(3) P and R are always in antiphase.",
+  "figure": {
+   "width": 300,
+   "view": [
+    -1.4,
+    8.6,
+    -1.5,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.2,
+       -1.3
+      ],
+      [
+       -0.4,
+       -1.3
+      ],
+      [
+       -0.4,
+       -0.7
+      ],
+      [
+       -1.2,
+       -0.7
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      -0.9
+     ],
+     "to": [
+      0,
+      -0.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.9
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.9*sin(pi*x/4)",
+     "domain": [
+      0,
+      8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8,
+       -1.3
+      ],
+      [
+       8.25,
+       -1.3
+      ],
+      [
+       8.25,
+       1.3
+      ],
+      [
+       8,
+       1.3
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.8,
+      "0.9*sin(pi*1.8/4)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      1.2
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.6,
+      "0.9*sin(pi*2.6/4)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      1.1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      5.6,
+      "0.9*sin(pi*5.6/4)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.8,
+      -1.2
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      -1.5
+     ],
+     "text": "vibrator"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The snapshot does not show whether this is the moment of maximum displacement, so (1) need not be true.",
+   "All particles of a stationary wave reach the equilibrium position at the same time, so (2) is correct.",
+   "P and R are in adjacent loops (separated by a node), so they always vibrate in antiphase (3)."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

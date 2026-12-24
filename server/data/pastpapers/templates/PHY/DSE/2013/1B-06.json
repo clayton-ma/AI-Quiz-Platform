@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "stem": "Read the following description about ‘Bungee jumping’ and answer the questions that follow.\nBungee jumping is an activity that involves jumping from a tall structure while the person is connected to it via a thick elastic cord. When the bungee jumper jumps, the cord stretches after falling a certain distance. The bungee jumper is momentarily at rest at the lowest point but then bounces back up into the air. The bungee jumper continues to oscillate up and down a few times before he comes to a complete stop.\nA simple ‘ankle attachment’ can be used to secure the player to the cord. However, due to accidents where the ankle attachment became detached from the bungee jumper, many operators now use a ‘full body harness’.\nWhen answering the following questions, neglect the effects of air resistance.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Describe the acceleration of the bungee jumper during the first downward fall to the lowest point.",
+    "answer": "g downwards until the cord becomes taut; then a decreasing downward acceleration; then an increasing upward acceleration (deceleration) to the lowest point.",
+    "steps": [
+     "Before the cord is stretched: free fall, constant acceleration $g$ downwards.",
+     "After the cord starts to stretch: the tension grows, so the downward acceleration decreases (to zero when tension = weight).",
+     "Below that point the tension exceeds the weight: the acceleration is upwards (deceleration) and increases until the lowest point."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "State the energy change during the period from the beginning of the jump to the moment when the bungee jumper is at the lowest point of his first downward fall.",
+    "answer": "Gravitational PE → KE → elastic PE of the cord.",
+    "steps": [
+     "Gravitational potential energy changes to kinetic energy, and then (once the cord stretches) to elastic potential energy stored in the cord; at the lowest point it is all elastic PE (plus less GPE)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "In terms of the net force acting on the bungee jumper, explain why the cord has to be elastic.",
+    "answer": "An elastic cord lengthens the stopping time, so the net force (rate of change of momentum) on the jumper is smaller.",
+    "steps": [
+     "The jumper’s momentum must be reduced to zero; net force = change in momentum / time.",
+     "An elastic cord stretches and so increases the time taken to stop, which reduces the net force on the jumper."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "In terms of contact area, explain why a ‘full body harness’ is less likely to cause injuries to or detach from the bungee jumper than a simple ‘ankle attachment’ during a fall.",
+    "answer": "The harness has a larger contact area, so the pressure on the body is smaller.",
+    "steps": [
+     "The force is spread over a larger contact area of the body with a full body harness.",
+     "So the pressure on the body is smaller, causing less injury, and the force is shared by several straps so it is less likely to detach."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM4"
+ ]
+}

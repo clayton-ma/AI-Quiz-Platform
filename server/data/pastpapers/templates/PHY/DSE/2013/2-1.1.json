@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "ua": {
+    "choice": [
+     19,
+     18,
+     20
+    ]
+   },
+   "sn": {
+    "expr": "['Sirius', 'Alpha Centauri', 'Procyon', 'Vega'][ti]"
+   },
+   "sd": {
+    "expr": "[8.6, 4.4, 11.5, 25][ti]"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "ua": 19
+  },
+  "stem": "Arrange the following celestial bodies in ascending order of distance from the Earth:\n(1) Sun\n(2) {{sn}}, which is {{sd}} ly from Earth\n(3) Uranus, which is {{ua}} AU from Earth",
+  "choices": [
+   "(1) (2) (3)",
+   "(1) (3) (2)",
+   "(3) (1) (2)",
+   "(3) (2) (1)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The Sun is 1 AU away; Uranus is {{ua}} AU.",
+   "1 ly $\\approx 6.3 \\times 10^4$ AU, so {{sn}} at {{sd}} ly is about ${{sd*63240|sci(2)}}$ AU — by far the farthest.",
+   "Order: (1), (3), (2)."
+  ]
+ }
+}

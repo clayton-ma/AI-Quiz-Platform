@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "LED usually produces monochromatic light because",
+  "choices": [
+   "the difference in energy levels of the p-layer and n-layer in an LED is fixed.",
+   "its surface is coated with only one type of fluorescent material.",
+   "the operating temperature of an LED is fixed.",
+   "current is only allowed to flow through an LED in one direction."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Light is emitted when electrons fall across the energy gap between the n-layer and the p-layer. The gap is fixed by the semiconductor material, so the photons have (nearly) one energy, i.e. one colour."
+  ]
+ }
+}

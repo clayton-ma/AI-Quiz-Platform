@@ -1,0 +1,367 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "W": {
+    "choice": [
+     8000,
+     6000,
+     10000,
+     9000,
+     7000,
+     12000
+    ]
+   },
+   "v": {
+    "choice": [
+     2,
+     1.5,
+     2.5,
+     3,
+     1.2
+    ]
+   },
+   "Pt": {
+    "choice": [
+     20,
+     15,
+     25,
+     30,
+     18
+    ]
+   },
+   "fc": {
+    "choice": [
+     0.875,
+     0.8,
+     0.75,
+     0.9,
+     0.85
+    ]
+   },
+   "Wc": {
+    "expr": "W*fc"
+   },
+   "Pa": {
+    "expr": "W*v/1000"
+   },
+   "Pl": {
+    "expr": "Pt - Pa"
+   },
+   "Pb": {
+    "expr": "Pl + (W-Wc)*v/1000"
+   }
+  },
+  "original": {
+   "W": 8000,
+   "v": 2,
+   "Pt": 20,
+   "fc": 0.875
+  },
+  "constraints": [
+   "Pl > 1",
+   "Pl < Pa",
+   "Wc == round(Wc/100)*100"
+  ],
+  "stem": "A lift car of weight {{W}} N is going up with constant speed {{v}} m s$^{-1}$. The upward force raising the lift car is provided by the cable wound on a drum which is driven by a motor. The other end of the cable is firmly attached to the drum at P. Neglect air resistance and the mass of the cable.",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -1.6,
+    9.2,
+    -1,
+    6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      1,
+      5
+     ],
+     "r": 0.6
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      5
+     ],
+     "to": [
+      0.4,
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      5
+     ],
+     "text": "motor"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      5
+     ],
+     "to": [
+      1.6,
+      2.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1,
+       0.6
+      ],
+      [
+       2.2,
+       0.6
+      ],
+      [
+       2.2,
+       2.6
+      ],
+      [
+       1,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0.2
+     ],
+     "to": [
+      1.6,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      -0.2
+     ],
+     "text": "{{v}} m/s"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      1.6
+     ],
+     "text": "{{W}} N"
+    },
+    {
+     "type": "circle",
+     "center": [
+      6,
+      5
+     ],
+     "r": 0.6
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      5
+     ],
+     "to": [
+      5.4,
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      5
+     ],
+     "text": "motor"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      5
+     ],
+     "to": [
+      6.6,
+      2.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6,
+       0.6
+      ],
+      [
+       7.2,
+       0.6
+      ],
+      [
+       7.2,
+       2.6
+      ],
+      [
+       6,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      0.2
+     ],
+     "to": [
+      6.6,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7.4,
+      -0.2
+     ],
+     "text": "{{v}} m/s"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      1.6
+     ],
+     "text": "{{W}} N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      5
+     ],
+     "to": [
+      5.4,
+      3.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.1,
+       2.6
+      ],
+      [
+       5.7,
+       2.6
+      ],
+      [
+       5.7,
+       3.6
+      ],
+      [
+       5.1,
+       3.6
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      3.1
+     ],
+     "text": "{{Wc}} N"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      -0.9
+     ],
+     "text": "Figure 3.1"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      -0.9
+     ],
+     "text": "Figure 3.2"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Calculate the mechanical power delivered to the rising lift car by the motor (Figure 3.1).",
+    "answer": "{{Pa|sf(3)}} kW",
+    "steps": [
+     "Constant speed, so the tension equals the weight: $T = {{W}}$ N.",
+     "$P = Fv = {{W}} \\times {{v}} = {{W*v}}$ W $= {{Pa|sf(3)}}$ kW."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "The total mechanical power output of the motor is {{Pt}} kW. How much power is lost due to overcoming friction between the movable parts?",
+    "answer": "{{Pl|sf(3)}} kW",
+    "steps": [
+     "Power lost $= {{Pt}} - {{Pa|sf(3)}} = {{Pl|sf(3)}}$ kW."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Now a {{Wc}} N counterweight is installed at the other end of the cable (Figure 3.2). The counterweight always moves in the opposite direction to the lift car, which again moves up at {{v}} m s$^{-1}$. Assume that there is no slipping between the cable and the drum. Calculate the total mechanical power output of the motor required in this case, assuming the same power loss in overcoming friction between movable parts as found in (a).",
+    "answer": "{{Pb|sf(3)}} kW",
+    "steps": [
+     "Net force the motor must supply $= {{W}} - {{Wc}} = {{W-Wc}}$ N.",
+     "Useful power $= {{W-Wc}} \\times {{v}} = {{(W-Wc)*v}}$ W.",
+     "Total output $= {{Pl|sf(3)}} + {{(W-Wc)*v/1000|sf(3)}} = {{Pb|sf(3)}}$ kW."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "State the advantage of having the counterweight installed.",
+    "answer": "Less power (and a smaller force) is required from the motor.",
+    "steps": [
+     "The falling counterweight supplies most of the energy needed to raise the car, so the motor needs a much smaller power output / smaller force."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "A claim is made that as power is lost due to friction, a drum with frictionless surface can further reduce the power required from the motor. Comment on this claim.",
+    "answer": "Not correct: the cable would slip on a frictionless drum.",
+    "steps": [
+     "The claim is not correct.",
+     "Friction between the cable and the drum is needed to drive the cable; with a frictionless drum the cable would slip and the drum could not exert a force on it to raise the lift car."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

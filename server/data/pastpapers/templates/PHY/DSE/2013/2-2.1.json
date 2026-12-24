@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In an α-particle scattering experiment, the electrons of the atoms have negligible effects on the path of the incident α-particles. The most probable reason is that",
+  "choices": [
+   "electrons are so small that α-particles do not collide with them.",
+   "electrons are uniformly distributed inside an atom, thus the resultant force on an α-particle is zero.",
+   "there is no electrical interaction between electrons and α-particles.",
+   "the kinetic energy change of α-particles colliding with electrons is negligible."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "An electron's mass is about 1/7300 of an α-particle's, so in a collision the α-particle loses only a negligible amount of kinetic energy and is hardly deflected."
+  ]
+ }
+}
