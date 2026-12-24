@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An X-ray beam of intensity $I_0$ is incident on a medium of linear attenuation coefficient μ. After travelling a distance x in that medium, the intensity of the beam becomes I. A graph of $\\ln\\dfrac{I}{I_0}$ is plotted against x. What does the magnitude of the slope of the graph represent?",
+  "figure": {
+   "width": 170,
+   "equal": false,
+   "view": [
+    -0.6,
+    3.4,
+    -2.6,
+    0.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2.4
+     ],
+     "to": [
+      0,
+      0.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.6,
+      -2.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      0.2
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      0.4
+     ],
+     "text": "ln(I/I₀)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.15
+     ],
+     "text": "0"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{\\mu}{2}$",
+   "$\\dfrac{\\ln 2}{\\mu}$",
+   "$\\dfrac{1}{\\mu}$",
+   "$\\mu$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$I = I_0e^{-\\mu x} \\Rightarrow \\ln\\dfrac{I}{I_0} = -\\mu x$.",
+   "The graph is a straight line through the origin with slope −μ, so the magnitude of the slope is μ."
+  ]
+ }
+}

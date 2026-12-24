@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A 10 Ω resistor in series with a variable resistor R (0 to 10 MΩ) is connected in parallel with a 10 kΩ resistor between terminals a and b. The variable resistor R can be adjusted over its full range from 0 to 10 MΩ. What is the approximate range of resistance between a and b?",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.8,
+    5.8,
+    -0.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      1
+     ],
+     "to": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      1
+     ],
+     "text": "a"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      0.5,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      0
+     ],
+     "to": [
+      4.5,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      1
+     ],
+     "to": [
+      5.5,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      1
+     ],
+     "text": "b"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0.5,
+      2
+     ],
+     "to": [
+      2.3,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      2.4
+     ],
+     "text": "10 Ω"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2.3,
+      2
+     ],
+     "to": [
+      4.5,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.9,
+      1.6
+     ],
+     "to": [
+      3.9,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      2.5
+     ],
+     "text": "R"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      4.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.4
+     ],
+     "text": "10 kΩ"
+    },
+    {
+     "type": "point",
+     "at": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.5,
+      1
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "0 to 10 kΩ",
+   "10 Ω to 10 kΩ",
+   "10 Ω to 10 MΩ",
+   "10 kΩ to 10 MΩ"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "R = 0: $10\\ \\Omega \\parallel 10\\ \\text{k}\\Omega \\approx 10\\ \\Omega$.",
+   "R = 10 MΩ: $10\\ \\text{M}\\Omega \\parallel 10\\ \\text{k}\\Omega \\approx 10\\ \\text{k}\\Omega$ (a parallel combination is smaller than its smallest branch)."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

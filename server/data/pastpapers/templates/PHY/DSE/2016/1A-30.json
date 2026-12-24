@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "fk": {
+    "expr": "['doubled', 'tripled', 'halved', 'doubled'][ti]"
+   },
+   "vk": {
+    "expr": "['halved', 'halved', 'doubled', 'reduced to one third'][ti]"
+   },
+   "c": {
+    "expr": "[0.5, 0.5, 2, 0.3333333333333333][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A sinusoidal a.c. of a certain frequency delivers a r.m.s. voltage $V_{rms}$. If its frequency is {{fk}} and its peak voltage is {{vk}}, what would be the r.m.s. voltage?",
+  "choices": [
+   {
+    "text": "${{c == 0.5 ? '\\\\tfrac{1}{2}' : (c == 2 ? '2' : '\\\\tfrac{1}{3}')}}V_{rms}$",
+    "value": "c"
+   },
+   {
+    "text": "${{c == 0.5 ? '\\\\tfrac{1}{4}' : (c == 2 ? '4' : '\\\\tfrac{1}{9}')}}V_{rms}$",
+    "value": "c^2"
+   },
+   {
+    "text": "$\\tfrac{1}{\\sqrt{2}}V_{rms}$",
+    "value": "0.7071"
+   },
+   {
+    "text": "$V_{rms}$",
+    "value": "1"
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$V_{rms} = \\dfrac{V_0}{\\sqrt{2}}$ for any frequency: the r.m.s. value is proportional to the peak voltage only.",
+   "So the new r.m.s. voltage is {{c == 0.5 ? 'one half of' : (c == 2 ? 'twice' : 'one third of')}} the original."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

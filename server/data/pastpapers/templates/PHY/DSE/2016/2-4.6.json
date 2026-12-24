@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "For scanning the liver which is located inside the body, which of the following choices of ultrasound, with a reason, is correct?",
+  "choices": [
+   "3 MHz ultrasound, as the image is of a higher resolution.",
+   "3 MHz ultrasound, as it can travel deeper inside the body.",
+   "12 MHz ultrasound, as the image is of a higher resolution.",
+   "12 MHz ultrasound, as it can travel deeper inside the body."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Attenuation in tissue increases with frequency, so low-frequency ultrasound penetrates deeper.",
+   "The liver is deep inside the body, so 3 MHz is used because it can travel deeper (at the cost of lower resolution)."
+  ]
+ }
+}

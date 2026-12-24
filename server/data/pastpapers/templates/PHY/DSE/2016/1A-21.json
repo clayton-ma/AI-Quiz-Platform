@@ -1,0 +1,157 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Loudspeakers $S_1$ and $S_2$ connected to a signal generator emit sound waves which are in phase. Point O is equidistant from the loudspeakers while at point P (further from $S_2$ than from $S_1$) maximum loudness is detected. The wavelength of the sound waves is λ. Which statement is INCORRECT?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.8,
+    8.6,
+    -1.6,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       0.6
+      ],
+      [
+       0,
+       0.6
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       -0.4,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      0.8
+     ],
+     "text": "S₁"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       -1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       -0.6
+      ],
+      [
+       -0.4,
+       -0.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -0.8
+     ],
+     "text": "S₂"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.8
+     ],
+     "to": [
+      8,
+      2.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.8
+     ],
+     "to": [
+      8,
+      2.8
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.3,
+      3.05
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.3,
+      0
+     ],
+     "text": "O"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Both $PS_1$ and $PS_2$ must be integral multiples of wavelength λ.",
+   "The definite value of the path difference $PS_2 - PS_1$ cannot be determined from the information given.",
+   "At least one point of minimum loudness can be detected between O and P.",
+   "Minimum loudness will be detected at P if the sound waves from $S_1$ and $S_2$ are in antiphase."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "For a maximum only the path difference must be a whole number of wavelengths, not each distance: A is incorrect.",
+   "We do not know which order of maximum P is, so the path difference is unknown (B true). Between the central maximum O and P there is at least one minimum (C true). In antiphase the maxima and minima swap (D true)."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

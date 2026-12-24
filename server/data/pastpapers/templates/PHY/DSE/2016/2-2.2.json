@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about wave-particle duality are correct?\n(1) Interference of light is evidence that light behaves as a wave.\n(2) Photoelectric effect is evidence that light behaves as a particle.\n(3) Electron diffraction by a crystal shows that electrons behave as a wave.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Interference is a wave property: (1) correct.",
+   "The photoelectric effect needs light to come in photons: (2) correct.",
+   "Diffraction of electrons shows matter waves: (3) correct."
+  ]
+ }
+}

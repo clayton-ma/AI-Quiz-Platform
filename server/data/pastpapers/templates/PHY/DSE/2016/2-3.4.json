@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about a solar cell is INCORRECT?",
+  "choices": [
+   "When sunlight shines on a solar cell, some electrons in the semiconductor are excited to be free electrons.",
+   "When a solar cell delivers power, current only flows in the interface at the p-n junction.",
+   "The output voltage of a solar cell remains more or less unchanged when the incident light intensity increases.",
+   "The efficiency of typical solar cells is about 10% to 20%."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Photons free electrons in the semiconductor (A true). The output voltage is roughly fixed by the junction (C true) and typical efficiency is 10–20% (D true).",
+   "When the cell delivers power, current flows round the whole external circuit, not only across the junction: B is incorrect."
+  ]
+ }
+}

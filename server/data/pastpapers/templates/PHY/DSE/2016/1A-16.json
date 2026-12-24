@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     20,
+     15,
+     24,
+     30,
+     12
+    ]
+   },
+   "h": {
+    "choice": [
+     4,
+     3,
+     2,
+     5
+    ]
+   },
+   "t": {
+    "choice": [
+     2,
+     3,
+     1.5,
+     4
+    ]
+   },
+   "v": {
+    "expr": "lam/(2*t)"
+   }
+  },
+  "original": {
+   "lam": 20,
+   "h": 4,
+   "t": 2
+  },
+  "stem": "A surfer reaches a crest of a water wave. The crests of the water wave are {{lam}} m apart and the surfer descends a vertical distance of {{h}} m from a crest to a trough in a time interval of {{t}} s. What is the speed of the wave?",
+  "choices": [
+   {
+    "text": "{{h/(2*t)|sf(2)}} m s$^{-1}$",
+    "value": "h/(2*t)"
+   },
+   {
+    "text": "{{h/t|sf(2)}} m s$^{-1}$",
+    "value": "h/t"
+   },
+   {
+    "text": "{{v|sf(2)}} m s$^{-1}$",
+    "value": "v"
+   },
+   {
+    "text": "{{lam/t|sf(2)}} m s$^{-1}$",
+    "value": "lam/t"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Crest to trough takes half a period: $T = 2 \\times {{t}} = {{2*t}}$ s.",
+   "$v = \\dfrac{\\lambda}{T} = \\dfrac{ {{lam}} }{ {{2*t}} } = {{v|sf(2)}}$ m s$^{-1}$ (the vertical drop is irrelevant)."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

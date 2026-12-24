@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about computed tomography (CT) scan is/are correct?\n(1) The grey levels in CT images correspond to X-ray attenuation coefficient of the body tissue.\n(2) CT image reconstruction involves back projecting the intensity readings of the X-ray beam across an image plane viewed at different angles.\n(3) The radiation dose received by a patient taking a CT scan is much higher than that received in conventional X-ray imaging.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Each pixel's grey level shows the attenuation coefficient (CT number) of the tissue.",
+   "(2) The image is reconstructed by back projection of readings taken at many angles.",
+   "(3) Many exposures are needed, so the dose is much higher than for a single radiograph. All three are correct."
+  ]
+ }
+}

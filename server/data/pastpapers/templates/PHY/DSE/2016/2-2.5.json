@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p1": {
+    "expr": "['a proton', 'a deuteron', 'an α-particle', 'a proton'][ti]"
+   },
+   "p2": {
+    "expr": "['an α-particle', 'an α-particle', 'a proton', 'a deuteron'][ti]"
+   },
+   "k": {
+    "expr": "[1, 3, 0, 3][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "If the de Broglie waves associated with {{p1}} and {{p2}} have the same wavelength, what is the ratio of the kinetic energy of {{p1}} to that of {{p2}}?",
+  "choices": [
+   "1 : 4",
+   "4 : 1",
+   "1 : 2",
+   "2 : 1"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Same $\\lambda = \\dfrac{h}{p}$ means the same momentum p.",
+   "$KE = \\dfrac{p^2}{2m}$, so $KE \\propto \\dfrac{1}{m}$ (masses: proton 1 u, deuteron 2 u, α-particle 4 u): the ratio is the inverse ratio of the masses."
+  ]
+ }
+}

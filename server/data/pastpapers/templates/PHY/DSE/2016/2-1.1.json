@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A spacecraft is orbiting the Earth (mass M) in a circular orbit of radius r. Inside the spacecraft, a spring balance is used to measure the weight of an object (mass m). Which of the following is correct? (reading of the spring balance ; force acting on the object due to gravity)",
+  "choices": [
+   "$0$ ; $0$",
+   "$0$ ; $\\dfrac{GMm}{r^2}$",
+   "$\\dfrac{GMm}{r^2}$ ; $0$",
+   "$\\dfrac{GMm}{r^2}$ ; $\\dfrac{GMm}{r^2}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Gravity still acts on the object: $F = \\dfrac{GMm}{r^2}$, and it provides the centripetal force for the orbit.",
+   "The object and the balance are in free fall together, so the balance exerts no force on the object: reading = 0."
+  ]
+ }
+}

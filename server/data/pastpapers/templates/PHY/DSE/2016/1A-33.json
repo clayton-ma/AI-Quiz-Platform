@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Tx": {
+    "expr": "[3, 2, 4, 3, 6][ti]"
+   },
+   "Ty": {
+    "expr": "[4, 3, 6, 6, 8][ti]"
+   },
+   "t": {
+    "expr": "[24, 12, 24, 18, 48][ti]"
+   },
+   "k": {
+    "expr": "t/Tx - t/Ty"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Two radionuclides X and Y are of half-lives {{Tx}} hours and {{Ty}} hours respectively and initially there are $N_X$ and $N_Y$ undecayed nuclei respectively. After {{t}} hours, the number of undecayed nuclei of both nuclides becomes the same. Find $N_X : N_Y$.",
+  "choices": [
+   {
+    "text": "{{2^(k + 1)}} : 1",
+    "value": "2^(k + 1)"
+   },
+   {
+    "text": "{{Ty/gcd(Tx, Ty)}} : {{Tx/gcd(Tx, Ty)}}",
+    "value": "Ty/Tx"
+   },
+   {
+    "text": "{{2^k}} : 1",
+    "value": "2^k"
+   },
+   {
+    "text": "{{2^(k - 1)}} : 1",
+    "value": "2^(k - 1)"
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$N_X\\left(\\tfrac{1}{2}\\right)^{ {{t}}/{{Tx}} } = N_Y\\left(\\tfrac{1}{2}\\right)^{ {{t}}/{{Ty}} }$: X goes through {{t/Tx}} half-lives and Y through {{t/Ty}}.",
+   "$\\dfrac{N_X}{N_Y} = 2^{ {{t/Tx}} - {{t/Ty}} } = 2^{ {{k}} } = {{2^k}}$, i.e. {{2^k}} : 1."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

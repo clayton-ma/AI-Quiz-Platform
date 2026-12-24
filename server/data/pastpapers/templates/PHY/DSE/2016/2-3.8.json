@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "O": {
+    "choice": [
+     25,
+     20,
+     30,
+     35,
+     40
+    ]
+   },
+   "H": {
+    "choice": [
+     2000,
+     1500,
+     2500,
+     3000
+    ]
+   },
+   "A": {
+    "expr": "4*10*3 + 10*10"
+   },
+   "Pn": {
+    "expr": "O*A + H"
+   }
+  },
+  "original": {
+   "O": 25,
+   "H": 2000
+  },
+  "constraints": [
+   "abs(Pn - 5000) > 400 and abs(Pn - 10000) > 400"
+  ],
+  "stem": "The Overall Thermal Transfer Value (OTTV) of the house shown (10 m × 10 m in plan and 3 m high, with windows on the walls; the envelope consists of the four walls and the roof) is {{O}} W m$^{-2}$ and the rate of heat generated due to human activities inside is {{H}} W. Which cooling capacity below for an air-conditioning system is the most appropriate choice for the house?",
+  "choices": [
+   "2 kW",
+   "5 kW",
+   "10 kW",
+   "15 kW"
+  ],
+  "correct": "Pn < 5000 ? 1 : (Pn < 10000 ? 2 : 3)",
+  "order": "fixed",
+  "steps": [
+   "Envelope area $= 4(10 \\times 3) + 10 \\times 10 = 220$ m$^2$.",
+   "Heat gain $= {{O}} \\times 220 + {{H}} = {{Pn}}$ W $= {{Pn/1000}}$ kW.",
+   "The most appropriate choice is the smallest capacity that exceeds this: {{Pn < 5000 ? 5 : (Pn < 10000 ? 10 : 15)}} kW."
+  ]
+ }
+}

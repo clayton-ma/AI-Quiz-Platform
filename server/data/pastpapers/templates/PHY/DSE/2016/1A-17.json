@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "n": {
+    "expr": "[1.33, 1.5, 1.36][ti]"
+   },
+   "liq": {
+    "expr": "['water', 'oil', 'alcohol'][ti]"
+   },
+   "th": {
+    "expr": "asin(1/n)*180/pi"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A parallel-sided glass sheet separates {{liq}} from air. A ray of light in {{liq}} is incident at an angle θ on the glass sheet and finally emerges into air along the glass–air interface. Find θ. Given: refractive index of {{liq}} is {{n|sfz(3)}}.",
+  "choices": [
+   {
+    "text": "{{90 - th|sf(3)}}°",
+    "value": "90 - th"
+   },
+   {
+    "text": "{{th|sf(3)}}°",
+    "value": "th"
+   },
+   {
+    "text": "{{atan(n)*180/pi|sf(3)}}°",
+    "value": "atan(n)*180/pi"
+   },
+   {
+    "text": "It depends on the refractive index of glass.",
+    "value": "1000"
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "For parallel boundaries $n\\sin\\theta$ is the same in every layer: ${{n}}\\sin\\theta = n_g\\sin\\theta_g = 1 \\times \\sin 90°$.",
+   "$\\sin\\theta = \\dfrac{1}{ {{n}} } \\Rightarrow \\theta = {{th|sf(3)}}°$ (the glass's index cancels out)."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

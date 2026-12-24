@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Some icy cold liquid is kept cold inside a vacuum flask. Which statements are correct?\n(1) The flask's cork stopper reduces heat gain from the surroundings.\n(2) The silver coating on the inner surface of the glass wall is a good reflector of infra-red.\n(3) The vacuum between the double glass walls reduces heat gain by radiation.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the cork is a poor conductor and stops convection through the opening.",
+   "(2) Correct: shiny silver surfaces reflect infra-red radiation.",
+   "(3) Incorrect: the vacuum stops conduction and convection; radiation can cross a vacuum."
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

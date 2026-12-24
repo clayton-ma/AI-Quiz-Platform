@@ -1,0 +1,272 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ep": {
+    "choice": [
+     3.4,
+     3,
+     3.8,
+     4,
+     3.6
+    ]
+   },
+   "Vs": {
+    "choice": [
+     0.8,
+     0.6,
+     1,
+     1.2
+    ]
+   },
+   "Vt": {
+    "expr": "1.0"
+   },
+   "phi": {
+    "expr": "Ep - Vs"
+   },
+   "l0": {
+    "expr": "6.63e-34*3e8/(phi*1.6e-19)"
+   },
+   "ey": {
+    "expr": "6.63e-34*3e8/(576e-9*1.6e-19)"
+   }
+  },
+  "original": {
+   "Ep": 3.4,
+   "Vs": 0.8
+  },
+  "constraints": [
+   "abs(phi - 2.16) > 0.15"
+  ],
+  "stem": "A photocell (photo-sensitive cathode X and anode Y) is connected in series with an ammeter and a variable supply. A monochromatic light beam with each photon of energy {{Ep}} eV is directed towards cathode X. The potential difference V across anode Y and cathode X can be changed by adjusting the variable supply. The graph shows how the photoelectric current I varies with V: I is zero at V = −{{Vs}} V, rises and becomes saturated at V = 1.0 V.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1.6,
+    3.5,
+    -0.25,
+    1.35
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.3
+     ],
+     "text": "I (arbitrary unit)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -0.15
+     ],
+     "text": "V / V"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       "-Vs",
+       0
+      ],
+      [
+       "-Vs*0.6",
+       0.22
+      ],
+      [
+       "-Vs*0.2",
+       0.4
+      ],
+      [
+       0,
+       0.48
+      ],
+      [
+       0.4,
+       0.58
+      ],
+      [
+       0.75,
+       0.63
+      ],
+      [
+       1,
+       0.65
+      ],
+      [
+       3,
+       0.66
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       "-Vs",
+       0
+      ],
+      [
+       "-Vs*0.6",
+       0.32
+      ],
+      [
+       "-Vs*0.2",
+       0.6
+      ],
+      [
+       0,
+       0.72
+      ],
+      [
+       0.4,
+       0.86
+      ],
+      [
+       0.75,
+       0.93
+      ],
+      [
+       1,
+       0.95
+      ],
+      [
+       3,
+       0.96
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -0.15
+     ],
+     "text": "−1.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.15
+     ],
+     "text": "1.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.15
+     ],
+     "text": "2.0"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-Vs - 0.25",
+      0.12
+     ],
+     "text": "−{{Vs}} V"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      0.56
+     ],
+     "text": "original curve"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      1.05
+     ],
+     "text": "new curve for part (c)"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "The photoelectric current I becomes saturated after V reaches a certain value. Explain why this is so.",
+    "answer": "All the photoelectrons emitted from X reach Y; the number emitted per second is limited by the light intensity.",
+    "steps": [
+     "Beyond this p.d. all photoelectrons emitted from X per second are collected by Y, and this number is limited by the intensity of the light, so I cannot increase further."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Hence deduce the maximum kinetic energy, in eV, of the photoelectrons reaching anode Y when I is just saturated.",
+    "answer": "{{Vs + Vt|sf(2)}} eV",
+    "steps": [
+     "The stopping potential is {{Vs}} V, so electrons leave X with at most ${{Vs}}$ eV.",
+     "They are accelerated through a further 1.0 V: maximum KE at Y $= {{Vs}} + 1.0 = {{Vs + Vt|sf(2)}}$ eV."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Find the work function, in eV, of the metal of cathode X and calculate the threshold wavelength for this metal.",
+    "answer": "{{phi|sf(2)}} eV; {{l0*1e9|sf(3)}} nm",
+    "steps": [
+     "$hf = \\phi + KE_{max} \\Rightarrow {{Ep}} = \\phi + {{Vs}} \\Rightarrow \\phi = {{phi|sf(2)}}$ eV.",
+     "$\\lambda_0 = \\dfrac{hc}{\\phi} = \\dfrac{(6.63 \\times 10^{-34})(3.0 \\times 10^8)}{ {{phi}} \\times 1.60 \\times 10^{-19}} = {{l0|sci(3)}}$ m $= {{l0*1e9|sf(3)}}$ nm."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Hence explain whether yellow light of wavelength 576 nm can have photoelectric effect on cathode X.",
+    "answer": "{{l0 > 576e-9 ? 'Yes' : 'No'}}",
+    "steps": [
+     "Photon energy of 576 nm light $= \\dfrac{hc}{\\lambda} = {{ey|sf(3)}}$ eV (or compare 576 nm with the threshold {{l0*1e9|sf(3)}} nm).",
+     "{{l0 > 576e-9 ? 'This exceeds the work function (576 nm is shorter than the threshold wavelength), so photoelectric effect occurs.' : 'This is less than the work function (576 nm is longer than the threshold wavelength), so no photoelectric effect occurs.'}}"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If the experiment is repeated with another light beam using the same photocell, a new curve (dotted) is obtained: it has the same stopping potential but a higher saturation current. What can be said about this light beam's frequency and intensity?",
+    "answer": "Same frequency, higher intensity.",
+    "steps": [
+     "The stopping potential is unchanged, so the maximum KE and hence the frequency are the same.",
+     "The saturation current is larger, so more photons arrive per second: the light is more intense."
+    ]
+   }
+  ]
+ }
+}

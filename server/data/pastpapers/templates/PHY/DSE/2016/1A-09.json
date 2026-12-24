@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A crane moves a load of weight W steadily from point P to point Q: the load is raised a vertical distance y and moved a horizontal distance x; the straight line PQ has length z and makes an angle θ with the horizontal. The work done on the load by the crane is",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.6,
+    5.6,
+    -0.6,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      2.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      0.7
+     ],
+     "text": "z"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      1
+     ],
+     "text": "y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      5,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      2.3
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      1.85
+     ],
+     "text": "θ"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Wy.",
+   "W(x + y).",
+   "Wz.",
+   "Wz cos θ."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Moving steadily, the crane's force on the load equals W, vertically upwards.",
+   "Only the vertical displacement y is along this force, so the work done is Wy (horizontal motion needs no work)."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

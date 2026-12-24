@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Endoscopes are widely used in the diagnosis of colon diseases rather than other medical imaging methods because\n(1) it can provide a direct picture with fairly good resolution and clarity.\n(2) tools can be inserted through the duct in the endoscope to obtain tissue for further tests.\n(3) its risk is lower than that of other imaging methods.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "An endoscope gives a direct colour view with good resolution (1), and biopsy tools can be passed through its channel (2).",
+   "It is invasive, with risks such as perforation and infection, so (3) is not a reason."
+  ]
+ }
+}

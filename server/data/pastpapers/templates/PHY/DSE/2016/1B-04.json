@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "choice": [
+     1000,
+     900,
+     1100,
+     1200,
+     800
+    ]
+   },
+   "v": {
+    "choice": [
+     10,
+     8,
+     12,
+     9
+    ]
+   },
+   "h": {
+    "choice": [
+     7.5,
+     5,
+     6,
+     8,
+     10
+    ]
+   },
+   "q": {
+    "expr": "F/(2*v)"
+   },
+   "PE": {
+    "expr": "q*9.81*h"
+   },
+   "KE": {
+    "expr": "0.5*q*v^2"
+   },
+   "Pw": {
+    "expr": "PE + KE"
+   }
+  },
+  "original": {
+   "F": 1000,
+   "v": 10,
+   "h": 7.5
+  },
+  "stem": "A person wears a water jetpack which enables him to stay 'afloat' in equilibrium in the air. A pump on the sea surface continuously pumps water to the jetpack via a hose and the water is then ejected downwards. Water enters the U-shape hose inside the jetpack moving upwards and is then ejected out vertically downwards.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Use Newton's law(s) of motion to explain why a lifting force acting on the person is produced.",
+    "answer": "The jetpack exerts a downward force on the water to change its momentum (Newton's 2nd law); by Newton's 3rd law the water exerts an equal upward force on the jetpack/person.",
+    "steps": [
+     "By Newton's second law, a net force acts on the water to change its momentum (its velocity changes from upwards to downwards).",
+     "This force acts downwards on the water (exerted by the jetpack).",
+     "By Newton's third law, the water exerts an equal and opposite (upward) reaction force on the jetpack / person."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Name all the forces acting on the person wearing the jetpack as a whole (neglect the pulling force due to the hose).",
+    "answer": "Weight W (downwards) and the upward force F from the water.",
+    "steps": [
+     "Weight W = mg acting downwards; lifting force F by the water acting upwards."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Suppose that water enters the jetpack with a speed of {{v}} m s$^{-1}$ vertically upwards and is then ejected out at the same speed vertically downwards. (g = 9.81 m s$^{-2}$) Just by considering the change of momentum of the water, estimate how much water, in kg, has to be ejected per second to provide a lifting force of {{F}} N.",
+    "answer": "{{q|sf(3)}} kg",
+    "steps": [
+     "$F = \\dfrac{m}{t}\\Delta v = \\dfrac{m}{t}[{{v}} - (-{{v}})]$",
+     "$\\dfrac{m}{t} = \\dfrac{ {{F}} }{ {{2*v}} } = {{q|sf(3)}}$ kg s$^{-1}$, i.e. {{q|sf(3)}} kg per second."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Water is pumped to the water jetpack at a height of {{h|sfz(2)}} m above sea surface and then ejected from it. By considering the gain in mechanical energy of the water, estimate the minimum output power of the pump.",
+    "answer": "{{Pw|sf(3)}} W",
+    "steps": [
+     "Gain in PE per second $= \\dfrac{m}{t}gh = {{q|sf(4)}} \\times 9.81 \\times {{h}} = {{PE|sf(5)}}$ W.",
+     "Gain in KE per second $= \\tfrac{1}{2}\\dfrac{m}{t}v^2 = \\tfrac{1}{2}({{q|sf(4)}})({{v}})^2 = {{KE|sf(5)}}$ W.",
+     "Minimum power $= {{PE|sf(5)}} + {{KE|sf(5)}} = {{Pw|sf(3)}}$ W."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "The person changes to staying 'afloat' in equilibrium at a higher position. If the speed by which water enters and is ejected from the jetpack remains the same, would the amount of water ejected per second be greater than, equal to or smaller than the result found in (c)(i)? Explain. (Neglect the weight of the hose.)",
+    "answer": "The same.",
+    "steps": [
+     "The same lifting force (equal to the weight) is still needed and the water speed is unchanged, so the rate of change of momentum, and hence the mass ejected per second, is the same."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

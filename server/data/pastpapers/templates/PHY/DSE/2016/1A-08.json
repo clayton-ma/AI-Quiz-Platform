@@ -1,0 +1,315 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An object at a certain height falls freely from rest under gravity. Which graph correctly shows the variation of its gravitational potential energy U with time t? Neglect air resistance and take U = 0 at the ground.",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "U"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.1
+       ],
+       "to": [
+        2.4,
+        2.4
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "U"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        2.5
+       ],
+       "to": [
+        2,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "U"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "2.5 - 2.5*(x/2)^2",
+       "domain": [
+        0,
+        2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "U"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "2.5*(1 - x/2)^2",
+       "domain": [
+        0,
+        2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Height $h = h_0 - \\tfrac{1}{2}gt^2$, so $U = mgh_0 - \\tfrac{1}{2}mg^2t^2$.",
+   "U falls along an inverted parabola, starting with zero slope (the object starts from rest) and getting steeper: graph C."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

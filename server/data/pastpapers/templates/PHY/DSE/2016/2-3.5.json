@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A room is cooled down by an air-conditioner and maintained at a steady temperature which is ΔT below the temperature outside. Which of the factors below would affect ΔT?\n(1) thermal conductivity of the wall material of the room\n(2) cooling capacity of the air-conditioner\n(3) specific heat capacity of air",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "At steady state, heat removed per second = heat conducted in: $P = \\dfrac{\\kappa A\\Delta T}{d}$.",
+   "So ΔT depends on the conductivity of the walls (1) and the cooling capacity P (2). The specific heat capacity of air only affects how fast the steady state is reached, not ΔT."
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following electron transitions between energy levels in a hydrogen atom will emit electromagnetic radiation of the longest wavelength?",
+  "choices": [
+   "n = 2 to n = 1",
+   "n = 3 to n = 2",
+   "n = 4 to n = 2",
+   "n = 5 to n = 2"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Longest wavelength means smallest photon energy $\\Delta E = 13.6\\left(\\dfrac{1}{n_f^2} - \\dfrac{1}{n_i^2}\\right)$ eV.",
+   "Energies: 10.2 eV, 1.89 eV, 2.55 eV, 2.86 eV; the smallest is n = 3 → 2."
+  ]
+ }
+}

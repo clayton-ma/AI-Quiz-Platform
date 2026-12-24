@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When an aircraft takes off, some people suffer from ear pain or temporary loss of hearing. Which of the following could be the cause?",
+  "choices": [
+   "The pressure on the eardrum increases drastically such that the three ear bones in middle ear cannot move.",
+   "The pressure on the eardrum increases drastically such that the oval window closes.",
+   "The pressure between the outer ear and middle ear is suddenly imbalanced and consequently the cochlea cannot function.",
+   "The pressure between the outer ear and middle ear is suddenly imbalanced and the eardrum cannot vibrate freely."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The cabin pressure changes quickly while the middle-ear pressure lags behind (until equalised through the Eustachian tube).",
+   "The pressure difference across the eardrum stretches it, causing pain, and it cannot vibrate freely, so hearing is reduced."
+  ]
+ }
+}

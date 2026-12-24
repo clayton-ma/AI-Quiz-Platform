@@ -1,0 +1,410 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tp": {
+    "choice": [
+     4,
+     3,
+     5,
+     6,
+     8
+    ]
+   },
+   "Tb": {
+    "choice": [
+     2,
+     3,
+     1.5,
+     4
+    ]
+   },
+   "M0": {
+    "choice": [
+     50,
+     40,
+     80,
+     60
+    ]
+   },
+   "Mf": {
+    "choice": [
+     10,
+     5,
+     20,
+     8
+    ]
+   },
+   "Te": {
+    "expr": "Tp*Tb/(Tp + Tb)"
+   },
+   "t": {
+    "expr": "Te*log(M0/Mf)/log(2)"
+   }
+  },
+  "original": {
+   "Tp": 4,
+   "Tb": 2,
+   "M0": 50,
+   "Mf": 10
+  },
+  "constraints": [
+   "M0/Mf >= 2.5",
+   "Tb < Tp"
+  ],
+  "stem": "Images A, B and C were obtained by different medical imaging methods: A is a grey-scale fan-shaped image of a kidney, B is a whole-body image showing dark 'hot spots' where the tracer has accumulated, and C is a chest radiograph showing the ribs and lungs.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "Which one is produced by radionuclide imaging? Explain how this image is formed. No need to describe the structure and mechanism of the detecting instrument used.",
+    "answer": "B. A radioactive tracer is injected or inhaled, carried by the blood and accumulates in particular organs; the gamma rays it emits are detected by gamma cameras to form the image.",
+    "steps": [
+     "Image B.",
+     "A radioactive (radiopharmaceutical) substance is injected into / inhaled by the patient and is transported in the blood stream to the rest of the body.",
+     "The substance accumulates in particular organs.",
+     "Gamma rays emitted by the radioisotope are detected by gamma cameras outside the body to build up the image."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "State ONE advantage of radionuclide imaging over the other two imaging methods.",
+    "answer": "It shows organ function: hot or cold spots (above or below normal uptake) reveal problems with the organ.",
+    "steps": [
+     "A hot spot (above normal uptake) or a cold spot (below normal uptake) indicates a problem with the organ, i.e. it gives functional (not just structural) information."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "A radioactive isotope of initial amount $N_0$ decays to become $N_t$ after time t. The graph shows the variation of the ratio $\\dfrac{N_t}{N_0}$ with time t. Use the graph to find the half-life of the radioactive isotope.",
+    "figure": {
+     "width": 300,
+     "equal": false,
+     "view": [
+      -1.2,
+      10,
+      -0.16,
+      1.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        9.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        1.15
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.7,
+        1.12
+       ],
+       "text": "Nₜ/N₀"
+      },
+      {
+       "type": "text",
+       "at": [
+        9.4,
+        -0.09
+       ],
+       "text": "t / day"
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -0.07
+       ],
+       "text": "0.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        1,
+        -0.07
+       ],
+       "text": "1.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        -0.07
+       ],
+       "text": "2.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        3,
+        -0.07
+       ],
+       "text": "3.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        4,
+        -0.07
+       ],
+       "text": "4.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        5,
+        -0.07
+       ],
+       "text": "5.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        6,
+        -0.07
+       ],
+       "text": "6.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        7,
+        -0.07
+       ],
+       "text": "7.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        8,
+        -0.07
+       ],
+       "text": "8.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        9,
+        -0.07
+       ],
+       "text": "9.0"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        0.2
+       ],
+       "text": "0.2"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        0.4
+       ],
+       "text": "0.4"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        0.6
+       ],
+       "text": "0.6"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        0.8
+       ],
+       "text": "0.8"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        1
+       ],
+       "text": "1"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.1
+       ],
+       "to": [
+        9,
+        0.1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.2
+       ],
+       "to": [
+        9,
+        0.2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.3
+       ],
+       "to": [
+        9,
+        0.3
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.4
+       ],
+       "to": [
+        9,
+        0.4
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.5
+       ],
+       "to": [
+        9,
+        0.5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.6
+       ],
+       "to": [
+        9,
+        0.6
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.7
+       ],
+       "to": [
+        9,
+        0.7
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.8
+       ],
+       "to": [
+        9,
+        0.8
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.9
+       ],
+       "to": [
+        9,
+        0.9
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        9,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "function",
+       "y": "2^(-x/Tp)",
+       "domain": [
+        0,
+        8.8
+       ]
+      }
+     ],
+     "vary": false
+    },
+    "answer": "{{Tp}} days",
+    "steps": [
+     "From the graph, $N_t/N_0 = 0.5$ at t = {{Tp}} days, so the half-life is {{Tp}} days."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "A chemical compound containing this radioactive isotope is used as a 'tracer' for injecting into a patient to study a physiological process. The biological half-life of this 'tracer' is {{Tb}} days. What is meant by the biological half-life of the 'tracer'?",
+    "answer": "The time needed for half of the tracer to be removed from the body (organ) by biological processes such as excretion.",
+    "steps": [
+     "It is the time required to reduce the amount of tracer in the body / organ to one-half of its original value due to biological elimination (excretion)."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 3,
+    "text": "If {{M0}} mg of this 'tracer' is injected initially, estimate the time taken for the amount of this radioactive chemical compound remaining in the body to drop to {{Mf}} mg.",
+    "answer": "{{t|sf(3)}} days",
+    "steps": [
+     "Effective half-life: $\\dfrac{1}{T_e} = \\dfrac{1}{T_p} + \\dfrac{1}{T_b} = \\dfrac{1}{ {{Tp}} } + \\dfrac{1}{ {{Tb}} } \\Rightarrow T_e = {{Te|sf(3)}}$ days.",
+     "${{Mf}} = {{M0}}\\left(\\tfrac{1}{2}\\right)^{t/T_e} \\Rightarrow t = {{Te|sf(4)}} \\times \\dfrac{\\ln({{M0}}/{{Mf}})}{\\ln 2} = {{t|sf(3)}}$ days."
+    ]
+   }
+  ]
+ }
+}

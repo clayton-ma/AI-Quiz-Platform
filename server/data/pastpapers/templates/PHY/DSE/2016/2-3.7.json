@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.5,
+     0.4,
+     0.25,
+     0.2
+    ]
+   },
+   "Q": {
+    "choice": [
+     1500,
+     1200,
+     2000,
+     1000,
+     3000
+    ]
+   }
+  },
+  "original": {
+   "k": 0.5,
+   "Q": 1500
+  },
+  "stem": "An air-conditioner can remove 1 J of heat from a room to the exterior for every {{k}} J it consumes. Estimate the total thermal energy released to the exterior when the air-conditioner removes {{Q}} J of heat from the room.",
+  "choices": [
+   {
+    "text": "{{Q*k|sf(4)}} J",
+    "value": "Q*k"
+   },
+   {
+    "text": "{{Q/(1 + k)|sf(4)}} J",
+    "value": "Q/(1 + k)"
+   },
+   {
+    "text": "{{Q*(1 + k)|sf(4)}} J",
+    "value": "Q*(1 + k)"
+   },
+   {
+    "text": "{{Q + Q/k|sf(4)}} J",
+    "value": "Q + Q/k"
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Energy consumed $= {{Q}} \\times {{k}} = {{Q*k}}$ J.",
+   "Heat released outside = heat removed + energy consumed $= {{Q}} + {{Q*k}} = {{Q*(1 + k)}}$ J."
+  ]
+ }
+}

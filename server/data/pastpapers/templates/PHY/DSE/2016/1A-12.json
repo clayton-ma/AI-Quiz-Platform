@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "On a smooth horizontal surface, a marble P moving with speed u collides head-on with another marble Q, which is at rest. After collision, P and Q move with different speeds. Which of the following statements about this collision is/are correct?\n(1) During collision, the force acting on Q by P is equal and opposite to that acting on P by Q.\n(2) The total momentum of the two marbles is conserved only when the collision is perfectly elastic.\n(3) The kinetic energy lost by P must be equal to that gained by Q.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: Newton's third law.",
+   "(2) Wrong: with no external horizontal force, momentum is conserved in every collision.",
+   "(3) Wrong: this holds only for an elastic collision; generally some KE is converted to other forms."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

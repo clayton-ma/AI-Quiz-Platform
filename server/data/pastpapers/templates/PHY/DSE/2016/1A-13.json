@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Particles P and Q are fixed at distances r and r/{{k}} respectively from the centre O of a horizontal circular platform which is rotating uniformly. The ratio of the acceleration of P to that of Q is",
+  "choices": [
+   "1 : {{k}}.",
+   "{{k}} : 1.",
+   "1 : {{k^2}}.",
+   "{{k^2}} : 1."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Both have the same angular speed ω: $a = \\omega^2 r$.",
+   "$a_P : a_Q = r : \\dfrac{r}{ {{k}} } = {{k}} : 1$."
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

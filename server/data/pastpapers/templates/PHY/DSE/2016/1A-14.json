@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "choice": [
+     7200000,
+     6800000,
+     8000000,
+     7500000,
+     10000000
+    ]
+   },
+   "Th": {
+    "expr": "2*pi*sqrt(R^3/(6.67e-11*6.0e24))/3600"
+   }
+  },
+  "original": {
+   "R": 7200000
+  },
+  "stem": "A satellite orbits the Earth in a circular path of radius ${{R|sci(2)}}$ m. What is the period of the satellite? Given: mass of the Earth = $6.0 \\times 10^{24}$ kg",
+  "choices": [
+   {
+    "text": "{{0.83*Th|sf(2)}} hours",
+    "value": "0.83*Th"
+   },
+   {
+    "text": "{{Th|sf(2)}} hours",
+    "value": "Th"
+   },
+   {
+    "text": "1 day",
+    "value": "24"
+   },
+   {
+    "text": "Answer cannot be found as the mass of the satellite is not known.",
+    "value": "-1"
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{GMm}{R^2} = m\\dfrac{4\\pi^2R}{T^2} \\Rightarrow T = 2\\pi\\sqrt{\\dfrac{R^3}{GM}}$ (independent of the satellite's mass).",
+   "$T = 2\\pi\\sqrt{\\dfrac{({{R|sci(2)}})^3}{(6.67 \\times 10^{-11})(6.0 \\times 10^{24})}} = {{Th*3600|sf(3)}}$ s $= {{Th|sf(2)}}$ hours."
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

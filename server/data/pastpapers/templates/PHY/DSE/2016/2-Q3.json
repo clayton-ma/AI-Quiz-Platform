@@ -1,0 +1,603 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lb": {
+    "choice": [
+     30,
+     25,
+     35,
+     40
+    ]
+   },
+   "h": {
+    "choice": [
+     120,
+     100,
+     150,
+     80
+    ]
+   },
+   "ef": {
+    "choice": [
+     80,
+     75,
+     85,
+     90
+    ]
+   },
+   "Pw": {
+    "expr": "0.5*1.23*pi*Lb^2*15^3"
+   },
+   "eta": {
+    "expr": "1600e3/Pw"
+   },
+   "q": {
+    "expr": "(80 - 40)*1e6*ef/100/(9.81*h)"
+   }
+  },
+  "original": {
+   "Lb": 30,
+   "h": 120,
+   "ef": 80
+  },
+  "constraints": [
+   "eta < 0.59"
+  ],
+  "stem": "A wind power station is backed up by a pumped hydroelectric storage system via a control centre. Excess electrical power from the wind farm can be used to pump water from the lower reservoir to the upper one ({{h}} m higher) during off-peak hours. During peak hours, water runs down from the upper reservoir to drive the turbine and generator to produce electricity. A rotor blade of each wind turbine is {{Lb}} m long. Each turbine can be automatically controlled so that the blades' rotational plane is always normal to the wind direction. Figure 3.2 shows how the electrical power output from each turbine varies with wind speed.",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "view": [
+    -5,
+    33,
+    -320,
+    2250
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      31,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2150
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      2200
+     ],
+     "text": "electrical power output / kW"
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      -200
+     ],
+     "text": "wind speed / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -90
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -90
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -90
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      -90
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -90
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      -90
+     ],
+     "text": "25"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -90
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      400
+     ],
+     "text": "400"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      800
+     ],
+     "text": "800"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      1200
+     ],
+     "text": "1200"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      1600
+     ],
+     "text": "1600"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      2000
+     ],
+     "text": "2000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      400
+     ],
+     "to": [
+      30,
+      400
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      800
+     ],
+     "to": [
+      30,
+      800
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1200
+     ],
+     "to": [
+      30,
+      1200
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1600
+     ],
+     "to": [
+      30,
+      1600
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2000
+     ],
+     "to": [
+      30,
+      2000
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       5,
+       0
+      ],
+      [
+       14,
+       1440
+      ],
+      [
+       15,
+       1600
+      ],
+      [
+       20,
+       1580
+      ],
+      [
+       25,
+       1550
+      ]
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "State the reason why practically there is no power output from the turbine when the wind speed is (I) lower than 5 m s$^{-1}$; and (II) higher than 25 m s$^{-1}$.",
+    "answer": "(I) Friction cannot be overcome by such weak wind. (II) The turbine is locked to prevent strong winds damaging the blades.",
+    "steps": [
+     "(I) Friction between the contact surfaces is too large to be overcome by the wind at such low speed.",
+     "(II) The turbine is automatically locked and stopped, otherwise the strong wind may damage the blades."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "The turbine attains maximum power output (1600 kW) when the wind speed is 15 m s$^{-1}$. Find the efficiency of the wind turbine in converting wind energy to electrical energy at such wind speed. Given: density of air = 1.23 kg m$^{-3}$.",
+    "answer": "{{100*eta|sf(3)}}%",
+    "steps": [
+     "Wind power $= \\tfrac{1}{2}\\rho A v^3 = \\tfrac{1}{2}(1.23)\\pi({{Lb}})^2(15)^3 = {{Pw|sci(3)}}$ W.",
+     "$\\eta = \\dfrac{1600 \\times 10^3}{ {{Pw|sci(4)}} } = {{100*eta|sf(3)}}\\%$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "There are 50 wind turbines in the wind farm for supplying electricity to a town. Figure 3.3 shows the variation of the town's electrical power demand with time of a day. Using the two graphs given, find the lowest wind speed needed to meet the town's minimum demand of electrical power in a day without using the pumped hydroelectric storage system.",
+    "figure": {
+     "width": 300,
+     "equal": false,
+     "view": [
+      -3,
+      26,
+      -18,
+      112
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        25,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        108
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        5,
+        108
+       ],
+       "text": "power demand / MW"
+      },
+      {
+       "type": "text",
+       "at": [
+        24,
+        -12
+       ],
+       "text": "time / hour"
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        -6
+       ],
+       "text": "0"
+      },
+      {
+       "type": "text",
+       "at": [
+        4,
+        -6
+       ],
+       "text": "4"
+      },
+      {
+       "type": "text",
+       "at": [
+        8,
+        -6
+       ],
+       "text": "8"
+      },
+      {
+       "type": "text",
+       "at": [
+        12,
+        -6
+       ],
+       "text": "12"
+      },
+      {
+       "type": "text",
+       "at": [
+        16,
+        -6
+       ],
+       "text": "16"
+      },
+      {
+       "type": "text",
+       "at": [
+        20,
+        -6
+       ],
+       "text": "20"
+      },
+      {
+       "type": "text",
+       "at": [
+        24,
+        -6
+       ],
+       "text": "24"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.5,
+        20
+       ],
+       "text": "20"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.5,
+        40
+       ],
+       "text": "40"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.5,
+        60
+       ],
+       "text": "60"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.5,
+        80
+       ],
+       "text": "80"
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.5,
+        100
+       ],
+       "text": "100"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        20
+       ],
+       "to": [
+        24,
+        20
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        40
+       ],
+       "to": [
+        24,
+        40
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        60
+       ],
+       "to": [
+        24,
+        60
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        80
+       ],
+       "to": [
+        24,
+        80
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        100
+       ],
+       "to": [
+        24,
+        100
+       ],
+       "dashed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         42
+        ],
+        [
+         0.5,
+         40
+        ],
+        [
+         7,
+         40
+        ],
+        [
+         8.5,
+         63
+        ],
+        [
+         10,
+         66
+        ],
+        [
+         12,
+         62
+        ],
+        [
+         13,
+         66
+        ],
+        [
+         15,
+         80
+        ],
+        [
+         17,
+         90
+        ],
+        [
+         19,
+         91
+        ],
+        [
+         21,
+         80
+        ],
+        [
+         23,
+         62
+        ],
+        [
+         24,
+         52
+        ]
+       ]
+      }
+     ],
+     "vary": false
+    },
+    "answer": "10 m s$^{-1}$",
+    "steps": [
+     "Minimum demand = 40 MW, so each turbine must supply $\\dfrac{40\\ \\text{MW}}{50} = 800$ kW.",
+     "From Figure 3.2, an output of 800 kW needs a wind speed of 10 m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "b(ii)(I)",
+    "marks": 2,
+    "text": "Suppose that on a certain day the wind speed is always 15 m s$^{-1}$. Estimate the total power output of the wind farm. Hence state the time period within which the pumped hydroelectric storage system needs to generate electricity for the town.",
+    "answer": "80 MW; from about 15:00 to 21:00",
+    "steps": [
+     "Total output $= 1600 \\text{ kW} \\times 50 = 80$ MW.",
+     "The demand exceeds 80 MW from about 15:00 to 21:00, so the pumped storage system must generate electricity then."
+    ]
+   },
+   {
+    "label": "b(ii)(II)",
+    "marks": 2,
+    "text": "During the period of minimum demand of electrical power by the town, at what flow rate, in kg s$^{-1}$, is water in the lower reservoir pumped back to the upper one at a vertical height of {{h}} m? The overall efficiency of the pump is {{ef}}%. (g = 9.81 m s$^{-2}$)",
+    "answer": "${{q|sci(3)}}$ kg s$^{-1}$",
+    "steps": [
+     "Excess power $= 80 - 40 = 40$ MW.",
+     "$(40 \\times 10^6)({{ef/100}}) = \\dfrac{m}{t}(9.81)({{h}}) \\Rightarrow \\dfrac{m}{t} = {{q|sci(3)}}$ kg s$^{-1}$."
+    ]
+   }
+  ]
+ }
+}

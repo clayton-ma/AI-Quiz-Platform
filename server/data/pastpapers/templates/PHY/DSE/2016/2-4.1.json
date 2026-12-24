@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The retina contains two types of light sensitive cells, namely, rods and cones. Which of the following statements about rods and cones is/are correct?\n(1) Rods are responsible for vision at low light levels.\n(2) Rods are less numerous than cones.\n(3) Both rods and cones are capable of colour vision.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Rods are very sensitive and work in dim light: (1) correct.",
+   "There are far more rods (about 120 million) than cones (about 6 million): (2) wrong.",
+   "Only cones give colour vision: (3) wrong."
+  ]
+ }
+}

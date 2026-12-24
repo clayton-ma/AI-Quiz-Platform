@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     2,
+     3,
+     4,
+     1.5
+    ]
+   },
+   "s": {
+    "choice": [
+     0.5,
+     1,
+     2,
+     0.75
+    ]
+   },
+   "a": {
+    "expr": "u^2/(2*s)"
+   }
+  },
+  "original": {
+   "u": 2,
+   "s": 0.5
+  },
+  "stem": "A block with initial speed {{u}} m s$^{-1}$ slides down a rough inclined plane and stops after travelling a distance of {{s}} m. What is the deceleration of the block?",
+  "choices": [
+   {
+    "text": "{{a/4|sf(3)}} m s$^{-2}$",
+    "value": "a/4"
+   },
+   {
+    "text": "{{a/2|sf(3)}} m s$^{-2}$",
+    "value": "a/2"
+   },
+   {
+    "text": "{{a|sf(3)}} m s$^{-2}$",
+    "value": "a"
+   },
+   {
+    "text": "Answer cannot be found as the angle of inclination of the plane is not given.",
+    "value": "-1"
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$v^2 = u^2 + 2as$: $0 = {{u}}^2 - 2a({{s}})$.",
+   "$a = \\dfrac{ {{u^2}} }{2 \\times {{s}} } = {{a|sf(3)}}$ m s$^{-2}$ (the kinematics does not need the angle)."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following applications in nanotechnology utilize(s) Lotus effect?\n(1) Water-repelling fabric used in swimming suits is manufactured by nano-coating.\n(2) Glass is made self-cleaning by coating it with a water-attracting material in nanoscale.\n(3) Nano-sized zinc oxide is added to fabric as a photocatalyst for protection from dirt.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The Lotus effect is superhydrophobicity from nano-scale surface roughness: water beads up and rolls off, carrying dirt: (1).",
+   "(2) uses a hydrophilic (water-attracting) coating and (3) uses photocatalysis: neither is the Lotus effect."
+  ]
+ }
+}

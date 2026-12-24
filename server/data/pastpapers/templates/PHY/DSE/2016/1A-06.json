@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A boy of weight W exerts a downward pulling force F on a rope of weight G hung vertically from the ceiling. He stands still on the ground. Which of the following gives the magnitude of the force exerted by (1) the boy on the ground; (2) the rope on the ceiling?",
+  "table": {
+   "header": [
+    "",
+    "(1)",
+    "(2)"
+   ],
+   "rows": [
+    [
+     "A.",
+     "W",
+     "G − F"
+    ],
+    [
+     "B.",
+     "W",
+     "G + F"
+    ],
+    [
+     "C.",
+     "W − F",
+     "G − F"
+    ],
+    [
+     "D.",
+     "W − F",
+     "G + F"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The rope pulls the boy up with F (Newton's third law), so the ground pushes up with W − F, and the boy presses on the ground with W − F.",
+   "The rope is in equilibrium under its weight G, the boy's pull F (down) and the ceiling's pull: the ceiling pulls with G + F, so the rope pulls the ceiling with G + F."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

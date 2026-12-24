@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The speedometer of a car indicates the car's",
+  "choices": [
+   "instantaneous speed.",
+   "instantaneous velocity.",
+   "average speed of the whole journey.",
+   "average velocity of the whole journey."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The needle shows how fast the car is going at that moment, without any direction: instantaneous speed."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

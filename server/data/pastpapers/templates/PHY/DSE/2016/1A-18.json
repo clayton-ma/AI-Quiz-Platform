@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A string is tied to a vibrator while the other end is fixed to a wall. A stationary wave with four loops is formed; particle X is in the third loop from the vibrator and particle Y is in the fourth loop. Which statement is correct when the frequency of the vibrator doubles (and a stationary wave is again formed)?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -1,
+    8.8,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.8,
+       -1.4
+      ],
+      [
+       0.2,
+       -1.4
+      ],
+      [
+       0.2,
+       -0.8
+      ],
+      [
+       -0.8,
+       -0.8
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.8
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "sin(pi*x/2)",
+     "domain": [
+      0,
+      8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -1.3
+     ],
+     "to": [
+      8,
+      1.3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.6,
+      "sin(pi*4.6/2)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      1.25
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      6.6,
+      "sin(pi*6.6/2)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      -1.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      1.3
+     ],
+     "text": "wall"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The wavelength will double.",
+   "The wave speed will double.",
+   "The amplitude will be halved.",
+   "Particles X and Y will become vibrating in phase."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The wave speed depends only on the string (tension and mass per length), so it is unchanged; $\\lambda = v/f$ halves.",
+   "Now there are eight loops, each half as long. X (in the old third loop, first half) lies in the new fifth loop and Y (old fourth loop, first half) in the new seventh loop.",
+   "Loops 5 and 7 are separated by an even number of loops, so X and Y vibrate in phase: D."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

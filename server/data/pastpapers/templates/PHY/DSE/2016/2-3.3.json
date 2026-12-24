@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Figures X, Y and Z show the energy flow of a hybrid car (battery, regenerative brake, motor/dynamo, engine and wheels) in three different situations.\nX: energy flows from the wheels through the motor/dynamo (regenerative brake) into the battery.\nY: the engine drives the wheels alone.\nZ: the engine drives the wheels and the battery also drives them through the motor.\nWhich of the following correctly matches the figures with these situations? (braking ; accelerating with full power ; cruising at a constant speed)",
+  "choices": [
+   "X ; Y ; Z",
+   "Y ; X ; Z",
+   "X ; Z ; Y",
+   "Y ; Z ; X"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Braking: kinetic energy of the car is converted by the dynamo and stored in the battery → X.",
+   "Full-power acceleration needs both the engine and the electric motor → Z.",
+   "Cruising needs only a small power, supplied by the engine → Y."
+  ]
+ }
+}

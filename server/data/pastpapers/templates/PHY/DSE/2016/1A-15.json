@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a snapshot of a transverse wave which travels along a string. R and P are just to the right of two crests, and Q is at the equilibrium position between them. Which statement is correct?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.3,
+    8.6,
+    -1.4,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8.3,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "sin(pi*x/2 - pi/2)",
+     "domain": [
+      0.5,
+      8
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.4,
+      "sin(pi*2.4/2 - pi/2)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      1.35
+     ],
+     "text": "R"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.75,
+      0.35
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      6.4,
+      "sin(pi*6.4/2 - pi/2)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      1.35
+     ],
+     "text": "P"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The wave is travelling to the left if particle P is moving upwards at this instant.",
+   "Particles P and R are moving in the same direction at this instant.",
+   "Particle Q is at rest at this instant.",
+   "Particle R vibrates with an amplitude larger than that of particle Q."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P and R are at corresponding positions one wavelength apart, so they are in phase and move in the same direction: B.",
+   "A: P is on the front slope of a crest; for P to move up the wave must travel to the right. C: Q at equilibrium has maximum speed. D: all particles have the same amplitude."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

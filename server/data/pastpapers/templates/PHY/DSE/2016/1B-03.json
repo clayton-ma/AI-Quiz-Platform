@@ -1,0 +1,274 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "expr": "[58, 50, 62, 65, 55][ti]"
+   },
+   "vm": {
+    "choice": [
+     6,
+     5,
+     4,
+     8
+    ]
+   },
+   "t1": {
+    "choice": [
+     2,
+     2.5,
+     4
+    ]
+   },
+   "t2": {
+    "choice": [
+     12,
+     10,
+     14,
+     15
+    ]
+   },
+   "a2": {
+    "choice": [
+     2,
+     1.5,
+     2.5,
+     1
+    ]
+   },
+   "g": {
+    "expr": "9.81"
+   },
+   "a1": {
+    "expr": "vm/t1"
+   },
+   "RA": {
+    "expr": "round(m*(g - a1))"
+   },
+   "RB": {
+    "expr": "round(m*g)"
+   },
+   "RC": {
+    "expr": "round(m*(g + a2))"
+   },
+   "Tt": {
+    "expr": "t2 + vm/a2"
+   },
+   "H": {
+    "expr": "vm*(Tt + t2 - t1)/2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "vm": 6,
+   "t1": 2,
+   "t2": 12,
+   "a2": 2
+  },
+  "constraints": [
+   "a1 <= 3",
+   "t2 - t1 >= 6"
+  ],
+  "stem": "A person of mass m stands on a balance inside a lift. The lift goes down from the top of a building at time t = 0 and it reaches the ground at t = T. The velocity–time (v–t) graph of the lift is shown in Figure 3.1: the speed rises uniformly from 0 to {{vm}} m s$^{-1}$ during 0 to {{t1}} s (stage A), stays constant until t = {{t2}} s (stage B) and then decreases uniformly to zero at t = T (stage C). (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1.5,
+    "Tt + 3",
+    -1.4,
+    "vm*1.35"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "Tt + 2",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      "vm*1.25"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      "vm*1.3"
+     ],
+     "text": "v / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      "Tt + 2.2",
+      -0.6
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "t1",
+       "vm"
+      ],
+      [
+       "t2",
+       "vm"
+      ],
+      [
+       "Tt",
+       0
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      "vm"
+     ],
+     "text": "{{vm}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -0.6
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t1",
+      -0.6
+     ],
+     "text": "{{t1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t2",
+      -0.6
+     ],
+     "text": "{{t2}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "t2",
+      0
+     ],
+     "to": [
+      "t2",
+      "vm"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "Tt",
+      -0.6
+     ],
+     "text": "T"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t1/2 + 0.4",
+      "vm*0.4"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(t1 + t2)/2",
+      "vm*0.5"
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(t2 + Tt)/2 - 0.3",
+      "vm*0.3"
+     ],
+     "text": "C"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate the acceleration of the lift from t = 0 to t = {{t1}} s.",
+    "answer": "{{a1|sf(3)}} m s$^{-2}$ (downwards)",
+    "steps": [
+     "$a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{ {{vm}} - 0}{ {{t1}} } = {{a1|sf(3)}}$ m s$^{-2}$ (downwards)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The reading of the balance changes during the person's ride on the lift and the readings registered are {{RC}} N, {{RB}} N and {{RA}} N. Match these readings with the three stages, A, B and C, of the ride. Hence deduce the mass of the person.",
+    "answer": "A: {{RA}} N, B: {{RB}} N, C: {{RC}} N; m = {{RB/9.81|sfz(3)}} kg",
+    "steps": [
+     "Stage A: accelerating downwards, reading < weight → {{RA}} N. Stage B: constant velocity, reading = weight → {{RB}} N. Stage C: decelerating (acceleration upwards), reading > weight → {{RC}} N.",
+     "In stage B (Newton's first law): $m \\times 9.81 = {{RB}} \\Rightarrow m = {{RB/9.81|sfz(3)}}$ kg."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Show that T = {{Tt|sf(3)}} s.",
+    "answer": "T = {{Tt|sf(3)}} s",
+    "steps": [
+     "Stage C (Newton's second law, upwards positive): ${{RC}} - {{RB}} = {{RB/9.81|sf(3)}}\\,a \\Rightarrow a = {{(RC - RB)/(RB/9.81)|sf(2)}}$ m s$^{-2}$.",
+     "Time to stop $= \\dfrac{ {{vm}} }{ {{a2}} } = {{vm/a2|sf(3)}}$ s, so $T = {{t2}} + {{vm/a2|sf(3)}} = {{Tt|sf(3)}}$ s."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Hence estimate the height of the building.",
+    "answer": "{{H|sf(3)}} m",
+    "steps": [
+     "Height = displacement = area under the v–t graph $= \\tfrac{1}{2}({{Tt|sf(3)}} + {{t2 - t1}})({{vm}}) = {{H|sf(3)}}$ m."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

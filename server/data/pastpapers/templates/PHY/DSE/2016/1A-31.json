@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "Pb": {
+    "choice": [
+     22,
+     11,
+     15
+    ]
+   },
+   "Ip": {
+    "choice": [
+     0.25,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "Pin": {
+    "expr": "220*Ip"
+   },
+   "e": {
+    "expr": "n*Pb/Pin*100"
+   }
+  },
+  "original": {
+   "n": 2,
+   "Pb": 22,
+   "Ip": 0.25
+  },
+  "constraints": [
+   "e > 50 and e < 96"
+  ],
+  "stem": "A transformer connected to a 220 V a.c. supply has {{n}} light bulbs connected in parallel across its secondary coil, and each light bulb works at its rated value '{{Pb}} W, 11 V'. The current in the primary coil is {{Ip}} A. Find the efficiency of the transformer.",
+  "choices": [
+   {
+    "text": "{{100 - e|sf(2)}}%",
+    "value": "100 - e"
+   },
+   {
+    "text": "{{e/n|sf(2)}}%",
+    "value": "e/n"
+   },
+   {
+    "text": "{{e^2/100|sf(2)}}%",
+    "value": "e^2/100"
+   },
+   {
+    "text": "{{e|sf(2)}}%",
+    "value": "e"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Output power $= {{n}} \\times {{Pb}} = {{n*Pb}}$ W; input power $= 220 \\times {{Ip}} = {{Pin}}$ W.",
+   "Efficiency $= \\dfrac{ {{n*Pb}} }{ {{Pin}} } \\times 100\\% = {{e|sf(3)}}\\%$."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.3,
+     0.25,
+     0.4,
+     0.2,
+     0.5
+    ]
+   },
+   "y": {
+    "choice": [
+     4,
+     3.5,
+     4.5,
+     3,
+     5
+    ]
+   },
+   "Dd": {
+    "choice": [
+     1.8,
+     2,
+     1.5,
+     2.5
+    ]
+   },
+   "Ng": {
+    "choice": [
+     500,
+     400,
+     300,
+     600
+    ]
+   },
+   "lam": {
+    "expr": "a*1e-3*y*1e-3/Dd"
+   },
+   "dg": {
+    "expr": "1e-3/Ng"
+   },
+   "s1": {
+    "expr": "lam/dg"
+   },
+   "th": {
+    "expr": "asin(s1)*180/pi"
+   },
+   "x1": {
+    "expr": "Dd*tan(asin(s1))"
+   }
+  },
+  "original": {
+   "a": 0.3,
+   "y": 4,
+   "Dd": 1.8,
+   "Ng": 500
+  },
+  "constraints": [
+   "lam > 4.0e-7 and lam < 7.0e-7",
+   "2*s1 < 0.95"
+  ],
+  "stem": "A laser beam is directed perpendicularly towards a double slit of separation a = {{a}} mm. The pattern of bright spots is projected on a screen {{Dd|sfz(2)}} m away from the slits; measured with a ruler with centimetre scale marks, adjacent bright spots are {{y|sfz(2)}} mm apart.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Find the wavelength of the laser beam.",
+    "answer": "${{lam|sci(3)}}$ m",
+    "steps": [
+     "$\\Delta y = \\dfrac{\\lambda D}{a} \\Rightarrow \\lambda = \\dfrac{a\\,\\Delta y}{D}$",
+     "$\\lambda = \\dfrac{({{a}} \\times 10^{-3})({{y}} \\times 10^{-3})}{ {{Dd}} } = {{lam|sci(3)}}$ m."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Explain why the slit width has to be very narrow in order for the above pattern to be observed.",
+    "answer": "So that light through each slit diffracts (spreads) enough for the two beams to overlap and interfere.",
+    "steps": [
+     "Narrow slits give significant diffraction, so the light from the two slits spreads out enough to overlap and interfere."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "The double slit is now replaced by a diffraction grating of {{Ng}} lines per mm. Find the separation between the central bright spot and the first-order bright spot of the pattern on the screen for the same experimental settings.",
+    "answer": "{{x1|sf(3)}} m",
+    "steps": [
+     "$d = \\dfrac{1 \\times 10^{-3}}{ {{Ng}} } = {{dg|sci(3)}}$ m; $d\\sin\\theta = \\lambda \\Rightarrow \\sin\\theta = \\dfrac{ {{lam|sci(4)}} }{ {{dg|sci(3)}} } \\Rightarrow \\theta = {{th|dp(2)}}°$.",
+     "Separation $= {{Dd}} \\tan {{th|dp(2)}}° = {{x1|sf(3)}}$ m."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Describe the pattern, up to the second order, that you would expect to see on the screen when using this diffraction grating.",
+    "answer": "Five bright spots symmetric about the centre; the 2nd-order spots are farther from the 1st-order spots than the 1st-order spots are from the centre.",
+    "steps": [
+     "The pattern is symmetrical about the central bright spot (orders 0, ±1, ±2).",
+     "$\\sin\\theta_2 = {{2*s1|sf(3)}}$, $\\theta_2 = {{asin(2*s1)*180/pi|dp(2)}}°$, at ${{Dd*tan(asin(2*s1))|sf(3)}}$ m from the centre, so the separation between the 2nd- and 1st-order spots is larger than that between the 1st-order and central spots."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

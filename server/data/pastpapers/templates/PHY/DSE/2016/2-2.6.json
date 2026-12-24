@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     4,
+     3,
+     5,
+     6
+    ]
+   }
+  },
+  "original": {
+   "d": 4
+  },
+  "stem": "The minimum angular separation between two points which can be resolved by the human eye (pupil diameter {{d}} mm) under normal lighting has the order of magnitude of",
+  "choices": [
+   "$10^{-1}$ rad.",
+   "$10^{-2}$ rad.",
+   "$10^{-3}$ rad.",
+   "$10^{-4}$ rad."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\theta = \\dfrac{1.22\\lambda}{d} \\approx \\dfrac{1.22 \\times 550 \\times 10^{-9}}{ {{d}} \\times 10^{-3}} = {{1.22*550e-9/(d*1e-3)|sci(2)}}$ rad, of order $10^{-4}$ rad."
+  ]
+ }
+}

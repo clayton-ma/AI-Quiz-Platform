@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A beam of white light is separated into different colours after entering a glass prism because lights of different colours",
+  "choices": [
+   "are diffracted to different extents by the prism.",
+   "undergo total internal reflection at different angles inside the prism.",
+   "travel at different speeds in vacuum.",
+   "travel at different speeds in glass."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Different colours travel at different speeds in glass, so glass has a different refractive index for each colour and they are refracted through different angles (dispersion)."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

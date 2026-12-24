@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     130,
+     100,
+     150,
+     120,
+     90,
+     110
+    ]
+   },
+   "t": {
+    "expr": "d*1.5e11/3e8"
+   }
+  },
+  "original": {
+   "d": 130
+  },
+  "stem": "A spacecraft sends a radio signal back to the Earth from {{d}} AU away. How long will it take for the signal to arrive at the Earth?",
+  "choices": [
+   {
+    "text": "500 s",
+    "value": "500"
+   },
+   {
+    "text": "{{5*d}} s",
+    "value": "5*d"
+   },
+   {
+    "text": "{{d/0.03|sf(4)}} s",
+    "value": "d/0.03"
+   },
+   {
+    "text": "{{t}} s",
+    "value": "t"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$t = \\dfrac{d}{c} = \\dfrac{ {{d}} \\times 1.50 \\times 10^{11} }{3.00 \\times 10^8} = {{t}}$ s."
+  ]
+ }
+}

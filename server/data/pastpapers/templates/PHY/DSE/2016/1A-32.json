@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about ionizing radiations is/are correct?\n(1) The ionizing power of α-particles is much stronger than that of β-particles.\n(2) γ-radiation can be completely shielded by a 10 cm thick concrete wall.\n(3) Ionizing radiations α, β and γ all undergo deflection in an electric field.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: α particles are massive and doubly charged, ionizing strongly.",
+   "(2) Wrong: γ intensity falls exponentially and is never completely stopped.",
+   "(3) Wrong: γ-rays are uncharged and are not deflected."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

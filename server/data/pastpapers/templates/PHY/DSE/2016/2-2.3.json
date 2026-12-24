@@ -1,0 +1,480 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows four energy levels of an atom drawn approximately to scale (n = 4 and n = 3 close together near the top, n = 2 a little lower and n = 1 far below). The four electron transitions indicated are n = 3 → 2, n = 4 → 2, n = 3 → 1 and n = 4 → 1. Which emission spectrum below best corresponds to the four transitions? (Frequency increases to the right.)",
+  "figure": {
+   "width": 200,
+   "equal": false,
+   "view": [
+    -1.6,
+    5.6,
+    -0.4,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      0
+     ],
+     "text": "n = 1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      3
+     ],
+     "text": "n = 2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.8
+     ],
+     "to": [
+      4,
+      3.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      3.8
+     ],
+     "text": "n = 3"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4.2
+     ],
+     "to": [
+      4,
+      4.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      4.2
+     ],
+     "text": "n = 4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      3.8
+     ],
+     "to": [
+      0.6,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      4.2
+     ],
+     "to": [
+      1.4,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      3.8
+     ],
+     "to": [
+      2.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      4.2
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "view": [
+      -0.3,
+      10.3,
+      -0.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.76,
+        0
+       ],
+       "to": [
+        1.76,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.64,
+        0
+       ],
+       "to": [
+        2.64,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.54,
+        0
+       ],
+       "to": [
+        3.54,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        9.24,
+        0
+       ],
+       "to": [
+        9.24,
+        1
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "view": [
+      -0.3,
+      10.3,
+      -0.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.76,
+        0
+       ],
+       "to": [
+        1.76,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        7.459999999999999,
+        0
+       ],
+       "to": [
+        7.459999999999999,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        8.36,
+        0
+       ],
+       "to": [
+        8.36,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        9.24,
+        0
+       ],
+       "to": [
+        9.24,
+        1
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "view": [
+      -0.3,
+      10.3,
+      -0.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.76,
+        0
+       ],
+       "to": [
+        1.76,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.64,
+        0
+       ],
+       "to": [
+        2.64,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        8.36,
+        0
+       ],
+       "to": [
+        8.36,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        9.24,
+        0
+       ],
+       "to": [
+        9.24,
+        1
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 200,
+     "equal": false,
+     "view": [
+      -0.3,
+      10.3,
+      -0.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         10,
+         0
+        ],
+        [
+         10,
+         1
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.5,
+        0
+       ],
+       "to": [
+        1.5,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        4,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        6.5,
+        0
+       ],
+       "to": [
+        6.5,
+        1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        9,
+        0
+       ],
+       "to": [
+        9,
+        1
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Photon energy (and frequency) equals the energy gap: 3→2 and 4→2 give two small, close frequencies; 3→1 and 4→1 give two large, close frequencies.",
+   "So the spectrum has a close pair of lines at low frequency and another close pair (with the same spacing) at high frequency."
+  ]
+ }
+}

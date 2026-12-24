@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 2
+  },
+  "stem": "Stars X and Y are of equal brightness to the naked eye. The measured parallax of star X is {{p == 2 ? 'twice' : (p == 3 ? 'three times' : 'four times')}} that of star Y. What is the ratio $\\dfrac{\\text{luminosity of star X}}{\\text{luminosity of star Y}}$?",
+  "choices": [
+   "$\\dfrac{1}{ {{p^2}} }$",
+   "$\\dfrac{1}{ {{p}} }$",
+   "${{p}}$",
+   "${{p^2}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Distance $\\propto \\dfrac{1}{\\text{parallax}}$, so $d_X = \\dfrac{d_Y}{ {{p}} }$.",
+   "Same brightness $\\dfrac{L}{4\\pi d^2}$ ⇒ $L \\propto d^2$: $\\dfrac{L_X}{L_Y} = \\left(\\dfrac{1}{ {{p}} }\\right)^2 = \\dfrac{1}{ {{p^2}} }$."
+  ]
+ }
+}

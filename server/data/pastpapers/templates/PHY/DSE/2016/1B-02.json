@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     6,
+     5,
+     4,
+     8,
+     7.5
+    ]
+   },
+   "p": {
+    "choice": [
+     1,
+     1.2,
+     0.9,
+     1.1
+    ]
+   },
+   "Tc": {
+    "choice": [
+     25,
+     20,
+     22,
+     28,
+     18
+    ]
+   },
+   "n": {
+    "expr": "p*1e5*V*1e-5/(8.31*(Tc + 273))"
+   },
+   "N": {
+    "expr": "n*6.02e23"
+   }
+  },
+  "original": {
+   "V": 6,
+   "p": 1,
+   "Tc": 25
+  },
+  "stem": "Judy uses a set-up consisting of a glass syringe with a piston, connected by rubber tubing to a pressure sensor and data-logger, to study the relationship between the pressure and volume of a fixed mass of gas at constant temperature. The volume V of the gas trapped is read directly from the syringe and the corresponding pressure p is measured by the data-logger via the pressure sensor.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "The initial volume and pressure of the gas are ${{V|sfz(2)}} \\times 10^{-5}$ m$^3$ and ${{p|sfz(2)}} \\times 10^5$ Pa respectively at a room temperature of {{Tc}} °C. Estimate the number of gas molecules trapped in the syringe.",
+    "answer": "${{N|sci(3)}}$",
+    "steps": [
+     "$pV = nRT \\Rightarrow n = \\dfrac{ ({{p}} \\times 10^5)({{V}} \\times 10^{-5}) }{8.31 \\times {{Tc + 273}} } = {{n|sci(3)}}$ mol.",
+     "Number of molecules $= nN_A = {{n|sci(4)}} \\times 6.02 \\times 10^{23} = {{N|sci(3)}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "The piston is then pushed in or pulled out to vary V and p, and a graph of V against $\\dfrac{1}{p}$ is plotted. State ONE experimental precaution for keeping the gas temperature constant.",
+    "answer": "Push or pull the piston slowly (or wait before taking readings / do not hold the syringe by hand for long).",
+    "steps": [
+     "Move the piston slowly; avoid taking readings immediately after moving it; do not grasp the syringe by hand for too long."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "The straight line graph does not pass through the origin but cuts the vertical axis at $V_0$ instead. Suggest what $V_0$ stands for.",
+    "answer": "The volume of gas trapped in the rubber tubing (connecting the syringe and the pressure sensor).",
+    "steps": [
+     "$V = \\dfrac{nRT}{p} - V_0$ since the gas in the tubing is not read on the syringe, so $V_0$ is the volume of gas in the rubber tubing / connection to the pressure sensor."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "If the experiment is repeated at a higher room temperature using this set-up with the same mass of the same gas, describe the expected graph compared with the original one.",
+    "answer": "A straight line with a greater slope, cutting the vertical axis at the same point ($-V_0$ intercept unchanged).",
+    "steps": [
+     "$V + V_0 = nRT\\cdot\\dfrac{1}{p}$: the slope $nRT$ increases with T.",
+     "The intercept due to the tubing volume is unchanged, so the new line starts from the same intercept with a steeper slope (a straight line, not a curve)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

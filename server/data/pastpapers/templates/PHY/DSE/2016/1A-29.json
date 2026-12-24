@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A student uses a search coil to study the strength of the magnetic field inside a long solenoid which is connected to an a.c. signal generator set at a certain frequency. Which of the following can improve the accuracy of this experiment?\n(1) Ensure the plane of the search coil is perpendicular to the field lines.\n(2) Increase the signal generator's frequency and use the same current as before.\n(3) Set the axis of the solenoid along an east–west direction to avoid the effects of the Earth's magnetic field.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) The induced e.m.f. depends on the coil's orientation; keeping it perpendicular to the field gives a consistent, maximum reading.",
+   "(2) A higher frequency gives a larger induced e.m.f. for the same field, so the reading is larger and its percentage error smaller.",
+   "(3) The Earth's field is steady and induces no e.m.f. in the search coil, so this has no effect."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

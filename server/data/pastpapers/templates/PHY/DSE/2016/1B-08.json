@@ -1,0 +1,232 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     2,
+     1.5,
+     2.5,
+     3,
+     1
+    ]
+   },
+   "I": {
+    "choice": [
+     30000,
+     20000,
+     25000,
+     40000
+    ]
+   },
+   "rr": {
+    "choice": [
+     1.5,
+     1,
+     2,
+     2.5,
+     3
+    ]
+   },
+   "V": {
+    "expr": "3e6*d*1000"
+   },
+   "B": {
+    "expr": "4*pi*1e-7*I/(2*pi*rr*1000)"
+   }
+  },
+  "original": {
+   "d": 2,
+   "I": 30000,
+   "rr": 1.5
+  },
+  "stem": "Read the following passage about lightning and answer the questions that follow.\nLightning occurs when charges accumulate in the clouds to such an extent that the electric field in the atmosphere is strong enough to cause the air to lose its insulating properties. The threshold electric field for 'breakdown' to occur is about $3 \\times 10^6$ V m$^{-1}$ above which electrons or ions in the atmosphere can pass through the air between clouds and the ground or between clouds and clouds. The peak current of a typical lightning bolt can reach about {{I}} A. How the charges are separated and accumulated in the clouds is not fully understood yet. In most cases, negative charges are at the base of the cloud and positive charges are induced on the ground.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "What is the meaning of 'breakdown' in the passage?",
+    "answer": "The air loses its insulating properties (electrons or ions can pass through the air).",
+    "steps": [
+     "Breakdown: the air loses its insulating properties so that electrons/ions can pass through it."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "The thundercloud's base and the ground can be modelled as two parallel plates with opposite charges. If the negative charges distributed at the cloud's base are about d = {{d}} km from the ground, find the potential difference between the cloud and the ground when the electric field in the atmosphere just reaches the threshold of 'breakdown'.",
+    "answer": "${{V|sci(2)}}$ V",
+    "steps": [
+     "$E = \\dfrac{V}{d} \\Rightarrow V = Ed = (3 \\times 10^6)({{d*1000}}) = {{V|sci(2)}}$ V."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "A lightning detector having a small square coil inside is placed at point O which is {{rr}} km to the right of the lightning bolt. The coil and the lightning's direction are in the same vertical plane. Assume that the lightning current flows vertically upwards to the thundercloud from the ground. State the direction of the magnetic field (to the left / to the right / into paper / out of paper) produced at O by the lightning current. Estimate the magnetic field strength's peak value at O.",
+    "figure": {
+     "width": 260,
+     "equal": true,
+     "view": [
+      -1,
+      6,
+      -0.6,
+      4.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -0.8,
+        0
+       ],
+       "to": [
+        5.8,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        4
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        2.4
+       ],
+       "text": "upward"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        2
+       ],
+       "text": "lightning"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.5,
+        1.6
+       ],
+       "text": "current"
+      },
+      {
+       "type": "point",
+       "at": [
+        4,
+        1.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        4.3,
+        1.8
+       ],
+       "text": "O"
+      },
+      {
+       "type": "polygon",
+       "points": [
+        [
+         3.75,
+         1.25
+        ],
+        [
+         4.25,
+         1.25
+        ],
+        [
+         4.25,
+         1.75
+        ],
+        [
+         3.75,
+         1.75
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        4.2,
+        2.4
+       ],
+       "text": "square coil"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1.5
+       ],
+       "to": [
+        3.7,
+        1.5
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        1.15
+       ],
+       "text": "{{rr}} km"
+      },
+      {
+       "type": "text",
+       "at": [
+        5,
+        -0.35
+       ],
+       "text": "ground"
+      }
+     ],
+     "vary": false
+    },
+    "answer": "Into the paper; ${{B|sci(2)}}$ T",
+    "steps": [
+     "By the right-hand grip rule, the field at O (to the right of the upward current) is into the paper.",
+     "$B = \\dfrac{\\mu_0 I}{2\\pi r} = \\dfrac{(4\\pi \\times 10^{-7})({{I}})}{2\\pi ({{rr*1000}})} = {{B|sci(2)}}$ T."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Explain why within the very short duration of lightning an induced current first flows in the coil in a certain direction and then reverses. Your answer should include the directions of the induced current in the coil.",
+    "answer": "While the current rises, the field into the paper increases and the induced current is anticlockwise; after the peak the field decreases and the induced current is clockwise.",
+    "steps": [
+     "When the lightning current increases, the magnetic flux (into paper) through the coil increases; by Lenz's law the induced current flows anticlockwise to oppose the increase.",
+     "After reaching its maximum the lightning current decreases, so the flux decreases and the induced current reverses (clockwise)."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Among the physical quantities related to lightning, electric field in the atmosphere, lightning current and magnetic field due to lightning, suggest which one can be monitored so as to give fore-warning of lightning. Explain your choice.",
+    "answer": "The electric field in the atmosphere: it builds up towards the threshold before lightning happens, whereas the current and magnetic field exist only during lightning.",
+    "steps": [
+     "Electric field: it increases (builds up to the threshold) before lightning occurs.",
+     "The lightning current and its magnetic field only exist during the lightning, so they cannot give a warning."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM1",
+  "EM3"
+ ]
+}

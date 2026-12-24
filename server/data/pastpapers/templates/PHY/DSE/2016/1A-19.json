@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Diffraction will occur when light\n(1) passes through a pinhole.\n(2) passes by a sharp edge.\n(3) passes through a slit.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Diffraction is the spreading of waves at any obstacle or opening: holes, edges and slits all diffract light (most noticeably when they are small)."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

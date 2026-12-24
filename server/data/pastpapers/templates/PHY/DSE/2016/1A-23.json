@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following are applications of ultrasound?\n(1) sterilizing drinking water\n(2) detecting cracks in railway tracks\n(3) breaking up kidney stones",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Intense ultrasound causes cavitation that kills bacteria, so it can sterilize water.",
+   "(2) Echoes from cracks reveal flaws in metal (non-destructive testing).",
+   "(3) Focused ultrasound shatters kidney stones (lithotripsy). All three."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

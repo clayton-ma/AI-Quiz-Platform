@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     10,
+     15,
+     20,
+     8
+    ]
+   },
+   "u": {
+    "choice": [
+     100,
+     80,
+     120,
+     60
+    ]
+   },
+   "v": {
+    "expr": "u*f/(u - f)"
+   }
+  },
+  "original": {
+   "f": 10,
+   "u": 100
+  },
+  "constraints": [
+   "u > 3*f"
+  ],
+  "stem": "An object is moving at constant speed towards a convex lens of focal length {{f}} cm. At the moment when it is at {{u}} cm from the lens, which of the following descriptions of the image is correct?",
+  "table": {
+   "header": [
+    "",
+    "direction of image movement",
+    "speed of the image"
+   ],
+   "rows": [
+    [
+     "A.",
+     "away from the lens",
+     "faster than that of the object"
+    ],
+    [
+     "B.",
+     "towards the lens",
+     "faster than that of the object"
+    ],
+    [
+     "C.",
+     "away from the lens",
+     "slower than that of the object"
+    ],
+    [
+     "D.",
+     "towards the lens",
+     "slower than that of the object"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$v = \\dfrac{uf}{u - f} = \\dfrac{ {{u}} \\times {{f}} }{ {{u - f}} } = {{v|sf(3)}}$ cm. As u decreases towards f, v increases: the image moves away from the lens.",
+   "The image speed is about $m^2$ times the object speed, with $m = \\dfrac{v}{u} = {{v/u|sf(2)}} < 1$: slower."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     6,
+     9,
+     12,
+     4.5,
+     3
+    ]
+   },
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "RI": {
+    "expr": "[10, 20, 5][ti]"
+   },
+   "R2": {
+    "choice": [
+     100,
+     50,
+     200
+    ]
+   },
+   "Rv": {
+    "expr": "RI*1000"
+   },
+   "VI": {
+    "expr": "E*(RI/2)/(RI + RI/2)"
+   },
+   "Rp": {
+    "expr": "R2*Rv/(R2 + Rv)"
+   },
+   "VII": {
+    "expr": "E*Rp/(R2 + Rp)"
+   },
+   "RA": {
+    "choice": [
+     1,
+     2,
+     0.5
+    ]
+   },
+   "Rr": {
+    "choice": [
+     10,
+     20,
+     5
+    ]
+   }
+  },
+  "original": {
+   "E": 6,
+   "ti": 1,
+   "R2": 100,
+   "RA": 1,
+   "Rr": 10
+  },
+  "stem": "The circuits in Figure 7.1 each contain two resistors connected in series with a {{E}} V battery of negligible internal resistance. The resistors in circuit I are {{RI}} kΩ each while those in circuit II are {{R2}} Ω each. A voltmeter of internal resistance $R_V$ = {{RI}} kΩ is used to measure the potential difference across one of the resistors as shown.",
+  "figure": {
+   "width": 380,
+   "equal": true,
+   "view": [
+    -0.8,
+    11,
+    -2.2,
+    4.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "label": "{{E}} V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      2,
+      2
+     ],
+     "label": "{{RI}} kΩ"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2,
+      2
+     ],
+     "to": [
+      4,
+      2
+     ],
+     "label": "{{RI}} kΩ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      2
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      2
+     ],
+     "to": [
+      2,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      2
+     ],
+     "to": [
+      4,
+      3.7
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      2,
+      3.7
+     ],
+     "to": [
+      4,
+      3.7
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -1.7
+     ],
+     "text": "circuit I"
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      9.2,
+      0
+     ],
+     "to": [
+      7.2,
+      0
+     ],
+     "label": "{{E}} V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.2,
+      0
+     ],
+     "to": [
+      6.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.2,
+      0
+     ],
+     "to": [
+      6.2,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      6.2,
+      2
+     ],
+     "to": [
+      8.2,
+      2
+     ],
+     "label": "{{R2}} Ω"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      8.2,
+      2
+     ],
+     "to": [
+      10.2,
+      2
+     ],
+     "label": "{{R2}} Ω"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.2,
+      2
+     ],
+     "to": [
+      10.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.2,
+      0
+     ],
+     "to": [
+      9.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.2,
+      2
+     ],
+     "to": [
+      8.2,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.2,
+      2
+     ],
+     "to": [
+      10.2,
+      3.7
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      8.2,
+      3.7
+     ],
+     "to": [
+      10.2,
+      3.7
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.2,
+      -1.7
+     ],
+     "text": "circuit II"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "What would be the respective voltmeter readings?",
+    "answer": "Circuit I: {{VI|sf(3)}} V; circuit II: {{VII|sf(3)}} V",
+    "steps": [
+     "Circuit I: ${{RI}} \\parallel {{RI}} = {{RI/2}}$ kΩ, so $V = {{E}} \\times \\dfrac{ {{RI/2}} }{ {{RI}} + {{RI/2}} } = {{VI|sf(3)}}$ V.",
+     "Circuit II: ${{R2}} \\parallel {{Rv}} = {{Rp|sf(4)}}$ Ω, so $V = {{E}} \\times \\dfrac{ {{Rp|sf(4)}} }{ {{R2}} + {{Rp|sf(4)}} } = {{VII|sf(3)}}$ V."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "In fact, the potential difference across each resistor before connecting the voltmeter is {{E/2}} V in both circuits. Explain why this voltmeter gives a relatively inaccurate value for circuit I. Hence state the general principle of selecting a suitable voltmeter for such measurement.",
+    "answer": "In circuit I the voltmeter's resistance is comparable to the resistor's, so connecting it lowers the resistance of that part significantly (loading effect). A voltmeter's resistance should be much higher than that of the part of the circuit under test.",
+    "steps": [
+     "In circuit I, $R_V$ equals the resistance being measured, so the parallel combination is much smaller than the resistor alone (loading effect) and the p.d. changes a lot.",
+     "The resistance of the voltmeter should be much higher than the resistance of the part of the circuit under study."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Circuit III shows a method for measuring resistance: the ammeter is in series with the resistor R and the voltmeter is connected across both the resistor and the ammeter. The internal resistances of the voltmeter and the ammeter are $R_V$ and $R_A$ respectively and their readings $V_m$ and $I_m$ give the measured resistance $R_m = \\dfrac{V_m}{I_m}$. State which reading(s) do(es) NOT give the true voltage across the resistor and/or the true current through it. Hence write down an equation relating $R_m$, $R_A$ and R.",
+    "answer": "$V_m$ is not the true voltage across R; $R_m = R + R_A$",
+    "steps": [
+     "$I_m$ is the true current through R, but $V_m$ includes the p.d. across the ammeter.",
+     "$R_m = \\dfrac{V_m}{I_m} = R + R_A$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the percentage error associated with $R_m$ when measuring the resistance of this resistor. Given: $R_V$ = 10 kΩ, $R_A$ = {{RA}} Ω and R = {{Rr}} Ω.",
+    "answer": "{{100*RA/Rr|sf(3)}}%",
+    "steps": [
+     "$R_m = {{Rr}} + {{RA}} = {{Rr + RA}}$ Ω.",
+     "Percentage error $= \\dfrac{ {{Rr + RA}} - {{Rr}} }{ {{Rr}} } \\times 100\\% = {{100*RA/Rr|sf(3)}}\\%$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "All the bulbs are identical. Bulbs P and Q are connected in parallel, and this pair is in series with bulb R; bulbs S and T are in series in another branch connected in parallel with P, Q and R across the supply voltage V. If the voltage V gradually increases, which bulb(s) will burn out first?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.6,
+    5,
+    -0.8,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      1.8,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      3.3
+     ],
+     "text": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      3
+     ],
+     "to": [
+      4.4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      3
+     ],
+     "to": [
+      4.4,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      1.6,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      2.45
+     ],
+     "text": "P"
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      1.2
+     ],
+     "to": [
+      1.6,
+      1.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      0.8
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      1.2
+     ],
+     "to": [
+      1.6,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      1.6,
+      2
+     ],
+     "to": [
+      4.4,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.45
+     ],
+     "text": "R"
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      -0.45
+     ],
+     "text": "T"
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      2.2,
+      0
+     ],
+     "to": [
+      4.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      -0.45
+     ],
+     "text": "S"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.4,
+      2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.6,
+      2
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P and Q",
+   "R",
+   "S",
+   "T"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Each bulb has resistance r. Branch 1: $\\tfrac{r}{2} + r = 1.5r$, current $\\dfrac{V}{1.5r}$; branch 2: $2r$, current $\\dfrac{V}{2r}$.",
+   "R carries $\\dfrac{V}{1.5r} = 0.67\\dfrac{V}{r}$, P and Q $0.33\\dfrac{V}{r}$ each, S and T $0.5\\dfrac{V}{r}$. R has the largest current and power, so it burns out first."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

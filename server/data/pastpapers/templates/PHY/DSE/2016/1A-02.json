@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mw": {
+    "choice": [
+     0.3,
+     0.25,
+     0.2,
+     0.35
+    ]
+   },
+   "Tw": {
+    "choice": [
+     50,
+     40,
+     60,
+     45
+    ]
+   },
+   "mi": {
+    "choice": [
+     0.2,
+     0.25,
+     0.3,
+     0.15
+    ]
+   },
+   "Qw": {
+    "expr": "mw*4200*Tw"
+   },
+   "Qi": {
+    "expr": "mi*3.34e5"
+   },
+   "dT": {
+    "expr": "(Qi - Qw)/((mw + mi)*4200)"
+   }
+  },
+  "original": {
+   "mw": 0.3,
+   "Tw": 50,
+   "mi": 0.2
+  },
+  "constraints": [
+   "Qw < Qi*0.98",
+   "Qw > Qi*0.6"
+  ],
+  "stem": "{{mw}} kg of water at temperature {{Tw}} °C is mixed with {{mi}} kg of ice at temperature 0 °C in an insulated container of negligible heat capacity. What is the final temperature of the mixture? Given: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$, specific latent heat of fusion of ice = $3.34 \\times 10^5$ J kg$^{-1}$",
+  "choices": [
+   "{{-dT|sf(2)}} °C",
+   "0 °C",
+   "{{dT|sf(2)}} °C",
+   "{{1.66*dT|sf(2)}} °C"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Heat released by the water cooling to 0 °C $= {{mw}} \\times 4200 \\times {{Tw}} = {{Qw}}$ J.",
+   "Heat needed to melt all the ice $= {{mi}} \\times 3.34 \\times 10^5 = {{Qi}}$ J.",
+   "{{Qw}} J < {{Qi}} J, so not all the ice melts: the mixture of ice and water stays at 0 °C."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

@@ -216,7 +216,8 @@ def find_starts(pages, part):
             if x0 > w * 0.22:
                 continue
             if part in ("1A", "1B"):
-                m = MC_START.match(text)
+                # OCR often reads a leading "1." as "l." / "I." / "|."
+                m = MC_START.match(re.sub(r"^(\s*\*?\s*)[lI|]([.,])", r"\g<1>1\2", text))
                 if m and int(m.group(1)) == expect:
                     starts.append((part, expect, pno, y0))
                     expect += 1

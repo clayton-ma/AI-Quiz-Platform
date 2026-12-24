@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Lx": {
+    "expr": "[126000, 50000, 80000, 200000, 30000][ti]"
+   },
+   "Tx": {
+    "expr": "[6100, 4000, 5000, 7000, 3500][ti]"
+   },
+   "R": {
+    "expr": "sqrt(Lx)*(5840/Tx)^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "R >= 10"
+  ],
+  "stem": "The Hertzsprung–Russell diagram (HR diagram) shows the 50 brightest stars as seen from the Earth, with luminosity $L/L_S$ (logarithmic scale, from $10^{-4}$ to $10^6$) on the vertical axis and surface temperature T (logarithmic scale, from 40000 K on the left to 1000 K on the right) on the horizontal axis. Two dash-dot lines, line S through the Sun and line X through star X, run from upper left to lower right. Stars A, B and C are also marked: A (T ≈ 15000 K, $L \\approx 400L_S$), B (T ≈ 6500 K, $L \\approx 3000L_S$) and C (T ≈ 4800 K, $L \\approx 40L_S$).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Explain qualitatively how absolute magnitude, apparent magnitude and luminosity of a star are related.",
+    "answer": "Apparent magnitude measures brightness, which depends on luminosity and distance; absolute magnitude is the apparent magnitude at a fixed distance (10 pc), so it depends on luminosity only.",
+    "steps": [
+     "Apparent magnitude is a measure of brightness (power per unit area at the observer $= \\dfrac{L}{4\\pi d^2}$), which depends on the star's luminosity and its distance from the Earth.",
+     "Absolute magnitude is the apparent magnitude the star would have at a fixed distance of 10 pc, so it depends only on the luminosity."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "L, R and T are the luminosity, radius and surface temperature of a star. Use Stefan's law to show that $\\dfrac{L}{L_S} = \\left(\\dfrac{R}{R_S}\\right)^2\\left(\\dfrac{T}{T_S}\\right)^4$ where $L_S$, $R_S$ and $T_S$ are the luminosity, radius and surface temperature of the Sun. State an assumption you made.",
+    "answer": "$L = 4\\pi R^2\\sigma T^4$ and $L_S = 4\\pi R_S^2\\sigma T_S^4$; divide. Assume the Sun and the star are black bodies.",
+    "steps": [
+     "$L = 4\\pi R^2\\sigma T^4$ and $L_S = 4\\pi R_S^2 \\sigma T_S^4$.",
+     "Dividing: $\\dfrac{L}{L_S} = \\left(\\dfrac{R}{R_S}\\right)^2\\left(\\dfrac{T}{T_S}\\right)^4$. Assumption: the Sun and the star are black bodies."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Star X in the HR diagram has surface temperature T = {{Tx}} K and luminosity L = {{Lx}} $L_S$. Find the radius R of star X in terms of the Sun's radius $R_S$. Hence name the type of star that it belongs to. Given: surface temperature of the Sun $T_S$ = 5840 K.",
+    "answer": "$R = {{R|sf(3)}}R_S$; {{R >= 100 ? 'a supergiant' : 'a giant'}}",
+    "steps": [
+     "$\\dfrac{R}{R_S} = \\sqrt{\\dfrac{L}{L_S}}\\left(\\dfrac{T_S}{T}\\right)^2 = \\sqrt{ {{Lx}} } \\times \\left(\\dfrac{5840}{ {{Tx}} }\\right)^2 = {{R|sf(3)}}$",
+     "Star X is {{R >= 100 ? 'a supergiant' : 'a giant'}} (very large radius and high luminosity)."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Taking the logarithm of the equation in (b)(i) yields $\\log\\left(\\dfrac{L}{L_S}\\right) = 4\\log T + 2\\log\\left(\\dfrac{R}{R_S}\\right) - 4\\log T_S$. Show that it represents a straight line in the HR diagram and all stars on the line are of the same size. (The scales on both axes are logarithmic; $R_S$ and $T_S$ are constants.)",
+    "answer": "With $y = \\log(L/L_S)$ and $x = \\log T$: $y = 4x + c$, a straight line of slope 4 whose intercept $c = 2\\log(R/R_S) - 4\\log T_S$ is fixed by R, so all stars on one line have the same radius.",
+    "steps": [
+     "Let $y = \\log\\dfrac{L}{L_S}$ and $x = \\log T$: $y = 4x + \\left[2\\log\\dfrac{R}{R_S} - 4\\log T_S\\right]$, of the form $y = mx + c$ with $m = 4$.",
+     "The intercept c depends only on R (since $R_S$ and $T_S$ are constants), so every star on the same line has the same radius."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "For stars A, B and C in the HR diagram, deduce which one is the largest.",
+    "answer": "B",
+    "steps": [
+     "$R/R_S = \\sqrt{L/L_S}\\,(5840/T)^2$: A ≈ $\\sqrt{400}(5840/15000)^2 \\approx 3.0$, B ≈ $\\sqrt{3000}(5840/6500)^2 \\approx 44$, C ≈ $\\sqrt{40}(5840/4800)^2 \\approx 9.4$.",
+     "B lies on the line of constant radius furthest towards the upper right, so B is the largest."
+    ]
+   }
+  ]
+ }
+}

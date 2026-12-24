@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Transmission electron microscope (TEM) is used to observe structures of nano-scale instead of an optical microscope. This is because electron wave compared to visible light can have",
+  "choices": [
+   "shorter wavelength so that its diffraction is less significant.",
+   "shorter wavelength so that its diffraction is more significant.",
+   "longer wavelength so that its diffraction is less significant.",
+   "longer wavelength so that its diffraction is more significant."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Fast electrons have de Broglie wavelengths much shorter than visible light.",
+   "Shorter wavelength means less diffraction, so the resolving power is higher."
+  ]
+ }
+}

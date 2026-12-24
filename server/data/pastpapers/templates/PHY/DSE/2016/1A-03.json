@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "T1": {
+    "expr": "[25, 20, 30, 50, 15][ti]"
+   },
+   "T2": {
+    "expr": "2*T1"
+   },
+   "k": {
+    "expr": "(T2 + 273)/(T1 + 273)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "When an ideal gas is heated from {{T1}} °C to {{T2}} °C, the average kinetic energy of the gas molecules will",
+  "choices": [
+   "double.",
+   "increase by {{(sqrt(T2/T1) - 1)*100|sf(2)}}%.",
+   "increase by {{(k - 1)*100|sf(2)}}%.",
+   "increase by {{(sqrt(k) - 1)*100|sf(2)}}%."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Average KE $= \\tfrac{3}{2}kT$ with T in kelvin: $\\dfrac{E_2}{E_1} = \\dfrac{ {{T2 + 273}} }{ {{T1 + 273}} } = {{k|sf(4)}}$.",
+   "So it increases by {{(k - 1)*100|sf(2)}}%. (Using °C would wrongly give ×{{T2/T1|sf(3)}}.)"
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

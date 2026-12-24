@@ -1,0 +1,228 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "v1": {
+    "expr": "[80, 60, 120, 40][ti]"
+   },
+   "v2": {
+    "expr": "[60, 80, 50, 30][ti]"
+   },
+   "dv": {
+    "expr": "sqrt(v1^2 + v2^2)"
+   },
+   "ang": {
+    "expr": "atan(v1/v2)*180/pi"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A car travelling at {{v1}} km h$^{-1}$ due east changes direction and travels at {{v2}} km h$^{-1}$ due north. Which diagram represents the change in velocity of the car? (North is up the page.)",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.5,
+      -0.2,
+      1.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.9,
+        1
+       ],
+       "text": "{{abs(v1 - v2)}} km h⁻¹"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.5,
+      -0.2,
+      1.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.9,
+        1
+       ],
+       "text": "{{dv|sf(3)}} km h⁻¹"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.5,
+      1.7,
+      -0.2,
+      1.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        "sin(ang*pi/180)",
+        "cos(ang*pi/180)"
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        1.1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        1.2
+       ],
+       "text": "{{ang|sf(2)}}°"
+      },
+      {
+       "type": "text",
+       "at": [
+        0.9,
+        0.2
+       ],
+       "text": "{{dv|sf(3)}} km h⁻¹"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 120,
+     "equal": true,
+     "view": [
+      -1.7,
+      1.5,
+      -0.2,
+      1.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        "-sin(ang*pi/180)",
+        "cos(ang*pi/180)"
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        1.1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        1.2
+       ],
+       "text": "{{ang|sf(2)}}°"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.9,
+        0.2
+       ],
+       "text": "{{dv|sf(3)}} km h⁻¹"
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\Delta\\vec v = \\vec v_2 - \\vec v_1 = ({{v2}}\\ \\text{N}) + ({{v1}}\\ \\text{W})$.",
+   "Magnitude $\\sqrt{ {{v1}}^2 + {{v2}}^2} = {{dv|sf(3)}}$ km h$^{-1}$, at $\\tan^{-1}\\tfrac{ {{v1}} }{ {{v2}} } = {{ang|sf(2)}}°$ west of north: diagram D."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the figure, the solid line is the trajectory of an α-particle scattered by a gold nucleus (not shown in figure). The dotted lines are tangents to the trajectory at points P and Q. The two dotted lines together with the trajectory divide the plane into five regions (I – V). In which region(s) can the gold nucleus be situated?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -0.5,
+    3.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "1.2 - 0.5333*x^2",
+     "domain": [
+      -1.5,
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      0
+     ],
+     "to": [
+      0.75,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0
+     ],
+     "to": [
+      -0.75,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      -1.5,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.75,
+      0
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      0
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.6
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.75
+     ],
+     "text": "II"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.3
+     ],
+     "text": "III"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      2.3
+     ],
+     "text": "IV"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      2.3
+     ],
+     "text": "V"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "I",
+   "II",
+   "III",
+   "IV or V"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The force on the α-particle is repulsive and directed away from the nucleus, so the path curves away from it: the nucleus is on the convex (outer) side of the trajectory.",
+   "Far from the nucleus the particle moves along the tangent lines; the asymptotes meet on the nucleus's side, so the nucleus lies beyond their intersection, in region III."
+  ]
+ }
+}

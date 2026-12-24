@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a computer room, there is a light source installed directly above each desk such that a concave reflector encloses most of the source (the reflector opens downwards towards the desk; a computer monitor stands on the desk). The purpose(s) of such arrangement is/are to\n(1) maximize the amount of light reaching the desk's surface.\n(2) reduce the amount of light reaching the computer monitor so that glare can be minimized.\n(3) increase the luminous flux of the light source.",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The reflector directs light downwards onto the desk: (1) correct.",
+   "Less light spreads sideways onto the monitor screen, reducing glare: (2) correct.",
+   "The luminous flux is a property of the source itself; a reflector only redistributes it: (3) wrong."
+  ]
+ }
+}

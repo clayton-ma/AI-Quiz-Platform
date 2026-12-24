@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following comparisons about the typical size of various celestial bodies are correct?\n(1) A star cluster is smaller than a galaxy.\n(2) A cluster of galaxies is larger than a galaxy.\n(3) A nebula is larger than a galaxy.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Star clusters (and nebulae) are parts of a galaxy, so they are smaller than a galaxy: (1) correct, (3) wrong.",
+   "A cluster of galaxies contains many galaxies: (2) correct."
+  ]
+ }
+}

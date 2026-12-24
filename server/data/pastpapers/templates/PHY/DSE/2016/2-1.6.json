@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L1": {
+    "choice": [
+     163000,
+     168000,
+     160000,
+     165000
+    ]
+   },
+   "L2": {
+    "choice": [
+     6500,
+     6000,
+     7500,
+     5000
+    ]
+   },
+   "dt": {
+    "expr": "L1 - L2 - (1987 - 1054)"
+   }
+  },
+  "original": {
+   "L1": 163000,
+   "L2": 6500
+  },
+  "stem": "The explosion of a massive star towards the end of its life results in a supernova which appears extremely bright in the sky for some time. In 1987, a supernova (SN1987A) appeared and was visible to the naked eye in the Large Magellanic Cloud which is {{L1}} light years away. In 1054, Chinese astronomers observed another supernova (SN1054) that appeared in the constellation of Taurus which is {{L2}} light years away. SN1987A happened about",
+  "choices": [
+   "933 years after SN1054.",
+   "{{dt}} years before SN1054.",
+   "{{L1 - L2}} years before SN1054.",
+   "{{L1 - 933}} years before SN1054."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "SN1987A happened in year $1987 - {{L1}} = {{1987 - L1}}$; SN1054 happened in year $1054 - {{L2}} = {{1054 - L2}}$.",
+   "Difference $= {{1054 - L2}} - ({{1987 - L1}}) = {{dt}}$ years, SN1987A being earlier."
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following expressions take(s) the unit watt (W)?\n(1) luminous flux × area\n(2) solar constant × area\n(3) thermal transmittance × area × temperature difference",
+  "choices": [
+   "(2) only",
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) lm × m$^2$ is not a power unit (luminous flux is in lumens).",
+   "(2) W m$^{-2}$ × m$^2$ = W.",
+   "(3) W m$^{-2}$ K$^{-1}$ × m$^2$ × K = W."
+  ]
+ }
+}

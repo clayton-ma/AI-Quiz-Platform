@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three galaxies are separated by distance D as shown below (the Milky Way, Galaxy X and Galaxy Y lie on a straight line, X between them). The $H_\\alpha$ line of Galaxy X when observed from the Milky Way shows a red shift of $\\Delta\\lambda$. Which of the following statements is/are correct?\n(1) The $H_\\alpha$ line of Galaxy Y when observed from the Milky Way shows a red shift greater than $\\Delta\\lambda$.\n(2) The $H_\\alpha$ line of the Milky Way when observed from Galaxy X shows no red shift.\n(3) The speed at which Galaxy X is moving away from Galaxy Y equals the speed at which Galaxy X is moving away from the Milky Way.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.6,
+    8.6,
+    -1,
+    1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.55
+     ],
+     "text": "Milky Way"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.55
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -0.55
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.35
+     ],
+     "to": [
+      0,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.35
+     ],
+     "to": [
+      4,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.7
+     ],
+     "text": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0.35
+     ],
+     "to": [
+      4,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0.35
+     ],
+     "to": [
+      8,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      0.7
+     ],
+     "text": "D"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Hubble's law: recession speed ∝ distance. Y is at 2D, so its red shift is about twice as large: (1) correct.",
+   "From X the Milky Way is receding at the same speed, so it shows the same red shift Δλ: (2) wrong.",
+   "X and Y are D apart, the same as X and the Milky Way, so the recession speeds are equal: (3) correct."
+  ]
+ }
+}

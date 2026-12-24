@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ms": {
+    "choice": [
+     0.8,
+     0.6,
+     1,
+     0.7,
+     0.9
+    ]
+   },
+   "mw": {
+    "choice": [
+     0.5,
+     0.4,
+     0.6,
+     0.3
+    ]
+   },
+   "Tb": {
+    "choice": [
+     80,
+     90,
+     70,
+     85
+    ]
+   }
+  },
+  "original": {
+   "ms": 0.8,
+   "mw": 0.5,
+   "Tb": 80
+  },
+  "stem": "The following experimental items are provided for estimating the specific heat capacity of bronze $c_b$:\n• a bronze sphere of mass {{ms|sfz(2)}} kg hung with a thread at room temperature $T_0$\n• a polystyrene cup containing {{mw|sfz(2)}} kg of water at room temperature $T_0$\n• a water bath maintained at {{Tb}} °C\n• a thermometer, a stirrer and a towel\nGiven: specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 6,
+    "text": "Describe the procedures of the experiment and state TWO experimental precautions to be taken. Write down an equation for finding $c_b$.",
+    "answer": "${{ms}} \\, c_b ({{Tb}} - T_f) = {{mw}} \\times 4200 \\, (T_f - T_0)$",
+    "steps": [
+     "Put the sphere into the water bath for a few minutes so that it reaches {{Tb}} °C.",
+     "Transfer the sphere quickly into the polystyrene cup of water.",
+     "Stir and measure the final (maximum) temperature $T_f$ of the water with the thermometer.",
+     "Energy lost by sphere = energy gained by water: ${{ms}} \\times c_b \\times ({{Tb}} - T_f) = {{mw}} \\times 4200 \\times (T_f - T_0)$.",
+     "Precautions (any two from different groups): dry the sphere quickly with the towel before putting it into the cup; make sure the sphere is fully immersed in the water; stir the water thoroughly."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The value of $c_b$ found in the experiment in (a) is lower than the actual value. Explain.",
+    "answer": "Heat is lost (e.g. during transfer/drying of the sphere, or to the cup, thermometer and surroundings), so the measured temperature rise of the water is smaller than it should be.",
+    "steps": [
+     "Heat is lost from the sphere during the transfer / drying, or is absorbed by the cup, thermometer and stirrer (or $T_f$ is read before the maximum is reached).",
+     "Thus the temperature rise of the water is lower than it should be, giving a smaller $c_b$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

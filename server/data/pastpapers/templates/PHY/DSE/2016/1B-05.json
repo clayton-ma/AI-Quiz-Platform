@@ -1,0 +1,241 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     12,
+     10,
+     15,
+     8,
+     14,
+     16,
+     9,
+     11,
+     20,
+     6
+    ]
+   },
+   "u": {
+    "expr": "1.5*f"
+   },
+   "v": {
+    "expr": "u*f/(u - f)"
+   },
+   "D": {
+    "expr": "u + v"
+   }
+  },
+  "original": {
+   "f": 12
+  },
+  "stem": "Kitty uses a set-up consisting of an illuminated object (letter 'P'), a lens and an opaque screen to study the image formation of a lens. The lens is placed at a distance u from the object. An opaque screen is placed at a distance D from the object so as to capture the image.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "State the kind of lens used. Explain your answer.",
+    "answer": "Convex lens: only a convex lens forms a real image that can be captured on a screen.",
+    "steps": [
+     "Convex lens.",
+     "The image is captured on a screen, so it is real; only a convex lens forms real images (a concave lens always forms virtual images)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Describe the image on the screen seen by the observer (standing behind the lens, looking at the screen).",
+    "answer": "An inverted 'P' (rotated through 180°: upside down and laterally inverted).",
+    "steps": [
+     "A real image formed by a convex lens is inverted both vertically and laterally, so the observer sees the letter P rotated by 180°."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The separation D is varied while the position of the lens is adjusted to form an image once again on the screen. The corresponding object distance u is obtained for plotting a graph of D against u (Figure 5.2). When the lens is placed at {{u}} cm from the object, use the graph to find the corresponding separation between the lens and the screen. Hence calculate the magnification of the image.",
+    "figure": {
+     "width": 300,
+     "equal": false,
+     "view": [
+      "f*1.0",
+      "f*3.55",
+      "f*3.7",
+      "f*4.75"
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        "f*1.15",
+        "f*3.85"
+       ],
+       "to": [
+        "f*3.4",
+        "f*3.85"
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        "f*1.15",
+        "f*3.85"
+       ],
+       "to": [
+        "f*1.15",
+        "f*4.65"
+       ],
+       "arrow": true
+      },
+      {
+       "type": "function",
+       "y": "x^2/(x - f)",
+       "domain": [
+        "f*1.48",
+        "f*3.1"
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*1.4",
+        "f*4.7"
+       ],
+       "text": "D / cm"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*3.35",
+        "f*3.75"
+       ],
+       "text": "u / cm"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*1.5",
+        "f*3.79"
+       ],
+       "text": "{{f*1.5}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*2",
+        "f*3.79"
+       ],
+       "text": "{{f*2}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*2.5",
+        "f*3.79"
+       ],
+       "text": "{{f*2.5}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*3",
+        "f*3.79"
+       ],
+       "text": "{{f*3}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*1.09",
+        "f*4"
+       ],
+       "text": "{{f*4}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*1.09",
+        "f*4.25"
+       ],
+       "text": "{{f*4.25}}"
+      },
+      {
+       "type": "text",
+       "at": [
+        "f*1.09",
+        "f*4.5"
+       ],
+       "text": "{{f*4.5}}"
+      },
+      {
+       "type": "segment",
+       "from": [
+        "f*1.5",
+        "f*3.85"
+       ],
+       "to": [
+        "f*1.5",
+        "f*4.5"
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        "f*1.15",
+        "f*4.5"
+       ],
+       "to": [
+        "f*1.5",
+        "f*4.5"
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    },
+    "answer": "{{v|sf(3)}} cm; magnification {{v/u|sf(2)}}",
+    "steps": [
+     "From the graph, at u = {{u}} cm, D = {{D|sf(3)}} cm.",
+     "Image distance $v = D - u = {{D|sf(3)}} - {{u}} = {{v|sf(3)}}$ cm.",
+     "Magnification $= \\dfrac{v}{u} = \\dfrac{ {{v|sf(3)}} }{ {{u}} } = {{v/u|sf(2)}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "AB represents the illuminated object which is at {{u}} cm from the lens L, with B on the principal axis. Ray p from A travels parallel to the principal axis, ray q passes from A towards the optical centre and ray r from B travels to the lens. Describe how to locate the image I of AB and the refracted rays of p, q and r.",
+    "answer": "I is real, inverted, {{v|sf(3)}} cm behind the lens and {{v/u|sf(2)}} times as tall; p refracts through F, q goes straight through the centre, r refracts to the image of B on the axis.",
+    "steps": [
+     "Ray q passes through the optical centre undeviated; it meets the image plane {{v|sf(3)}} cm behind the lens.",
+     "Ray p is refracted to pass through the focus and meets q at the top of the inverted image I.",
+     "Ray r from B (on the axis) refracts to pass through the image of B on the axis at {{v|sf(3)}} cm from the lens."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "Hence find the focal length of the lens.",
+    "answer": "{{f}} cm",
+    "steps": [
+     "Ray p crosses the principal axis at the focus: $f = \\dfrac{uv}{u + v} = \\dfrac{ {{u}} \\times {{v|sf(3)}} }{ {{D|sf(3)}} } = {{f}}$ cm."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 2,
+    "text": "Keeping the object and screen fixed in position, suggest where Kitty should move the lens to such that an image can be formed again on the screen. State the ratio $\\dfrac{\\text{height of this new image}}{\\text{height of the original image}}$.",
+    "answer": "Move the lens to {{v|sf(3)}} cm from the object (towards the screen); ratio = 1 : {{(v/u)^2|sf(2)}}",
+    "steps": [
+     "By the reversibility of light, the image is formed again when u and v are interchanged: u = {{v|sf(3)}} cm, v = {{u}} cm, i.e. move the lens towards the screen.",
+     "New magnification $= \\dfrac{ {{u}} }{ {{v|sf(3)}} } = {{u/v|sf(2)}}$, so the ratio $= \\dfrac{ {{u/v|sf(2)}} }{ {{v/u|sf(2)}} } = 1 : {{(v/u)^2|sf(2)}}$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

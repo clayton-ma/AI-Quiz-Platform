@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n": {
+    "expr": "[2, 3, 2, 3][ti]"
+   },
+   "d": {
+    "expr": "[15, 10, 12, 20][ti]"
+   },
+   "n2": {
+    "expr": "n^2"
+   },
+   "xo": {
+    "expr": "n*d/(n - 1)"
+   },
+   "xi": {
+    "expr": "n*d/(n + 1)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Point charges +{{n2}}Q and +Q are fixed on the x-axis with +{{n2}}Q at the origin O and +Q at x = {{d}} cm. The respective electric fields due to the two charges (as vectors) are equal at",
+  "choices": [
+   {
+    "text": "x = {{xi|sf(3)}} cm.",
+    "value": "xi"
+   },
+   {
+    "text": "x = {{0.8*d|sf(3)}} cm.",
+    "value": "0.8*d"
+   },
+   {
+    "text": "x = {{4*d/3|sf(3)}} cm.",
+    "value": "4*d/3"
+   },
+   {
+    "text": "x = {{xo|sf(3)}} cm.",
+    "value": "xo"
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Equal magnitudes: $\\dfrac{ {{n2}}Q}{x^2} = \\dfrac{Q}{(x - {{d}})^2} \\Rightarrow x = {{n}}|x - {{d}}| \\Rightarrow x = {{xi|sf(3)}}$ cm or ${{xo|sf(3)}}$ cm.",
+   "At x = {{xi|sf(3)}} cm (between the charges) the two fields point in opposite directions (they cancel there).",
+   "Beyond +Q, at x = {{xo|sf(3)}} cm, both fields point in the +x direction and are equal."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

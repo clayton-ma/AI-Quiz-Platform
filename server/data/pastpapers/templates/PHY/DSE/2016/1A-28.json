@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "choice": [
+     1.5,
+     2,
+     3,
+     1.2
+    ]
+   },
+   "h": {
+    "choice": [
+     16,
+     20,
+     12,
+     18
+    ]
+   },
+   "k": {
+    "choice": [
+     0.8,
+     0.7,
+     0.6
+    ]
+   },
+   "m": {
+    "expr": "P*h*30/1000*k"
+   }
+  },
+  "original": {
+   "P": 1.5,
+   "h": 16,
+   "k": 0.8
+  },
+  "stem": "A television set in stand-by mode consumes {{P}} W. If it is in this mode for {{h}} hours a day, estimate the carbon dioxide (CO$_2$) emission due to the electricity consumed in stand-by mode in a 30-day month. Given: 1 kW h of electricity consumed corresponds to {{k}} kg CO$_2$ emission from the power station.",
+  "choices": [
+   {
+    "text": "{{m|sf(3)}} kg",
+    "value": "m"
+   },
+   {
+    "text": "{{m/k|sf(3)}} kg",
+    "value": "m/k"
+   },
+   {
+    "text": "{{m*1000|sf(3)}} kg",
+    "value": "m*1000"
+   },
+   {
+    "text": "{{m/k*1000|sf(3)}} kg",
+    "value": "m/k*1000"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Energy $= {{P}} \\text{ W} \\times {{h}} \\text{ h} \\times 30 = {{P*h*30}}$ W h $= {{P*h*30/1000}}$ kW h.",
+   "CO$_2$ $= {{P*h*30/1000}} \\times {{k}} = {{m|sf(3)}}$ kg."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

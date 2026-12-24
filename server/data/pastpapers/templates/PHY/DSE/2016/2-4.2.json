@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     2,
+     1.5,
+     1,
+     0.8,
+     4
+    ]
+   },
+   "P": {
+    "expr": "4 - 1/N"
+   },
+   "Q": {
+    "expr": "4 + 1/N"
+   }
+  },
+  "original": {
+   "N": 2
+  },
+  "stem": "Tom suffers from an eye defect such that his near point of accommodation is {{N}} m from his eyes. Spectacle lens of what power is needed to correct his near point to 0.25 m?",
+  "choices": [
+   "+{{P|sf(3)}} D",
+   "−{{P|sf(3)}} D",
+   "+{{Q|sf(3)}} D",
+   "−{{Q|sf(3)}} D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "An object at 0.25 m must form a virtual image at {{N}} m: $u = 0.25$ m, $v = -{{N}}$ m.",
+   "$P = \\dfrac{1}{f} = \\dfrac{1}{0.25} + \\dfrac{1}{-{{N}}} = 4 - {{1/N|sf(3)}} = +{{P|sf(3)}}$ D (converging lens)."
+  ]
+ }
+}
