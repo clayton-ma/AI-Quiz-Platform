@@ -13,5 +13,12 @@
   "B": "DCCDABBA",
   "C": "ABCDBDAC",
   "D": "ACCADBBD"
+ },
+ "2014": {
+  "1A": "DACABDCCBB BBBACABCAC DDBCDADDBB DAC",
+  "A": "DACABDCB",
+  "B": "ADCCDBAB",
+  "C": "ACDCBDBA",
+  "D": "ADBCCDBA"
  }
 }

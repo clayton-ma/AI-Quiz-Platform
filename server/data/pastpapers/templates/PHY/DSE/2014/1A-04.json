@@ -1,0 +1,225 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "w1": {
+    "expr": "[30, 40, 25, 50, 35][ti]"
+   },
+   "w2": {
+    "expr": "[20, 30, 15, 30, 20][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A weight W is attached to two light strings which pass over two smooth pegs at the same height and with weights {{w1}} N and {{w2}} N attached to the respective ends of each string. The system is at equilibrium. Which deduction about W is correct?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -3.5,
+    4.5,
+    -3.2,
+    0.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -3.2,
+      0
+     ],
+     "to": [
+      4.2,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      -2.4,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.6,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      0
+     ],
+     "to": [
+      -1.1,
+      -1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      -1.1,
+      -1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.1,
+      -1.4
+     ],
+     "to": [
+      -1.1,
+      -2.4
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1.1,
+      -2.6
+     ],
+     "r": 0.22
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.65,
+      -2.7
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.55,
+      0
+     ],
+     "to": [
+      -2.55,
+      -2.2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.75,
+       -2.6
+      ],
+      [
+       -2.35,
+       -2.6
+      ],
+      [
+       -2.35,
+       -2.2
+      ],
+      [
+       -2.75,
+       -2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.1,
+      -2.4
+     ],
+     "text": "{{w1}} N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.75,
+      0
+     ],
+     "to": [
+      3.75,
+      -2.2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.55,
+       -2.6
+      ],
+      [
+       3.95,
+       -2.6
+      ],
+      [
+       3.95,
+       -2.2
+      ],
+      [
+       3.55,
+       -2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.25,
+      -2.4
+     ],
+     "text": "{{w2}} N"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      -0.3
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      -0.3
+     ],
+     "text": "φ"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "W is less than {{w1+w2}} N.",
+   "W is equal to {{w1+w2}} N.",
+   "W is greater than {{w1+w2}} N.",
+   "No information about W can be obtained as angles θ and φ are not known."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The tensions in the strings are {{w1}} N and {{w2}} N (smooth pegs). For equilibrium of the knot, $W = {{w1}}\\sin\\theta + {{w2}}\\sin\\phi$.",
+   "Since $\\sin\\theta < 1$ and $\\sin\\phi < 1$ (the strings are not vertical), $W < {{w1}} + {{w2}} = {{w1+w2}}$ N."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

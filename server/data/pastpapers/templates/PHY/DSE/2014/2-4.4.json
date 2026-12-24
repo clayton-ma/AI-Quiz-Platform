@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about fibre optic endoscopes is correct?",
+  "choices": [
+   "A coherent fibre bundle is mainly used for transporting light from a light source to the area under examination and back to the other end.",
+   "Non-coherent fibre bundles have a greater amount of light lost compared to coherent fibre bundles.",
+   "Both coherent and non-coherent fibre bundles can function normally when bent slightly.",
+   "Only black and white images can be displayed by fibre optic endoscopes."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The non-coherent bundle carries light in; the coherent bundle carries the image back, so A is wrong. Light loss does not depend on whether the fibres are ordered (B wrong).",
+   "Total internal reflection still occurs when the fibres bend slightly, so C is correct. Colour images can be transmitted (D wrong)."
+  ]
+ }
+}

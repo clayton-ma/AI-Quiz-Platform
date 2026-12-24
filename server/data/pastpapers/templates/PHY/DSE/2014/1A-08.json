@@ -1,0 +1,157 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "m1": {
+    "expr": "[5, 3, 9, 6, 10, 5, 4, 9][ti]"
+   },
+   "m2": {
+    "expr": "[3, 1, 7, 2, 6, 3, 2, 7][ti]"
+   },
+   "k": {
+    "expr": "(m1-m2)/(m1+m2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Two blocks of masses {{m1}} kg and {{m2}} kg respectively are connected by a light string passing over a frictionless fixed light pulley. Find the magnitude of the acceleration of the blocks in terms of the acceleration due to gravity $g$ when they are released. Neglect air resistance.",
+  "figure": {
+   "width": 150,
+   "equal": true,
+   "view": [
+    -1.5,
+    1.5,
+    -3.2,
+    1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.6
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      0,
+      0.95
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      -0.6,
+      -1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      0.6,
+      -1.2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.95,
+       -2.6
+      ],
+      [
+       -0.25,
+       -2.6
+      ],
+      [
+       -0.25,
+       -1.8
+      ],
+      [
+       -0.95,
+       -1.8
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.25,
+       -2
+      ],
+      [
+       0.95,
+       -2
+      ],
+      [
+       0.95,
+       -1.2
+      ],
+      [
+       0.25,
+       -1.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -2.9
+     ],
+     "text": "{{m1}} kg"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -2.3
+     ],
+     "text": "{{m2}} kg"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$g$",
+   "$\\dfrac{g}{2}$",
+   "$\\dfrac{g}{4}$",
+   "$\\dfrac{g}{8}$"
+  ],
+  "correct": "k == 0.5 ? 1 : (k == 0.25 ? 2 : 3)",
+  "order": "fixed",
+  "constraints": [
+   "k == 0.5 or k == 0.25 or k == 0.125"
+  ],
+  "steps": [
+   "Net force on the system $= ({{m1}} - {{m2}})g$; total mass $= {{m1}} + {{m2}} = {{m1+m2}}$ kg.",
+   "$a = \\dfrac{ {{m1-m2}}g}{ {{m1+m2}} } = {{k == 0.5 ? 'g/2' : (k == 0.25 ? 'g/4' : 'g/8')}}$."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

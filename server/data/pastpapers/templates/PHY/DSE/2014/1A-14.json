@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A transverse wave travels towards the left on a long string. P, Q, R and S are particles on the string: P is just to the left of a crest, Q just to the right of that crest, R at the equilibrium position between the crest and the next trough, and S between R and the trough. Which of the following statements correctly describe(s) their motions at the instant shown?\n(1) P is moving upwards.\n(2) Q and S are moving in opposite directions.\n(3) R is momentarily at rest.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.3,
+    6.6,
+    -1.5,
+    1.7
+   ],
+   "points": {
+    "P": [
+     0.55,
+     0.81
+    ],
+    "Q": [
+     1.45,
+     0.81
+    ],
+    "R": [
+     2,
+     0
+    ],
+    "S": [
+     2.45,
+     -0.64
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "function",
+     "y": "sin(pi*x/2)",
+     "domain": [
+      0,
+      6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": "P"
+    },
+    {
+     "type": "point",
+     "at": "Q"
+    },
+    {
+     "type": "point",
+     "at": "R"
+    },
+    {
+     "type": "point",
+     "at": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      1.45
+     ],
+     "to": [
+      2.5,
+      1.45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      1.45
+     ],
+     "text": "direction of travel"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "For a wave moving to the left, each particle will next take the displacement of the particle on its right.",
+   "(1) The particle to the right of P is higher (the crest), so P moves upwards. Correct.",
+   "(2) Q and S both have lower particles to their right, so both move downwards — the same direction. Incorrect.",
+   "(3) R is at the equilibrium position, where its speed is maximum. Incorrect."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

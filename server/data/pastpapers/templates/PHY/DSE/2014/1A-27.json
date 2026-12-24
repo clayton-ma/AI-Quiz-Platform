@@ -1,0 +1,183 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sd": {
+    "int": [
+     0,
+     1
+    ]
+   }
+  },
+  "original": {
+   "sd": 0
+  },
+  "stem": "A long straight current-carrying wire MN and a rectangular coil PQRS are fixed in the same plane, with the coil to the {{sd == 0 ? 'right' : 'left'}} of the wire (M at the bottom, N at the top). The current I is taken as positive when it flows from M to N; it decreases steadily from a positive value, becomes zero and then reverses, during the time interval 0 − T. The direction of the induced current in the coil during the time interval 0 − T is",
+  "figure": {
+   "width": 330,
+   "equal": false,
+   "view": [
+    -2.4,
+    7.6,
+    -1.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.55
+     ],
+     "text": "M"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      2.4
+     ],
+     "text": "N"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      0.6
+     ],
+     "text": "I"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "sd == 0 ? 0.6 : -1.6",
+       -0.4
+      ],
+      [
+       "sd == 0 ? 1.6 : -0.6",
+       -0.4
+      ],
+      [
+       "sd == 0 ? 1.6 : -0.6",
+       1.4
+      ],
+      [
+       "sd == 0 ? 0.6 : -1.6",
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0.5
+     ],
+     "to": [
+      7.4,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -1.2
+     ],
+     "to": [
+      4,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.6
+     ],
+     "to": [
+      6.9,
+      -0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      2.4
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.4,
+      0.2
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      0.2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.6,
+      0.5
+     ],
+     "to": [
+      6.6,
+      -0.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      0.75
+     ],
+     "text": "T"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "first anti-clockwise and then clockwise.",
+   "first clockwise and then anti-clockwise.",
+   "anti-clockwise throughout.",
+   "clockwise throughout."
+  ],
+  "correct": "sd == 0 ? 3 : 2",
+  "order": "fixed",
+  "steps": [
+   "{{sd == 0 ? 'With I upwards, the field at the coil (right of the wire) is into the paper.' : 'With I upwards, the field at the coil (left of the wire) is out of the paper.'}}",
+   "As I decreases this flux decreases, and after I reverses the flux in the opposite direction increases: both changes are opposed by an induced current in the same sense.",
+   "{{sd == 0 ? 'The induced current produces a field into the paper inside the coil: clockwise throughout.' : 'The induced current produces a field out of the paper inside the coil: anti-clockwise throughout.'}}"
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

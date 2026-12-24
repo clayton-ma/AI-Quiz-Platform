@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Glass with low-emissivity coating can reduce heat transfer into a building by reflecting mainly",
+  "choices": [
+   "ultra-violet radiation.",
+   "visible light.",
+   "infra-red radiation.",
+   "microwaves."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "A low-e coating is transparent to visible light but reflects infra-red radiation, which carries most of the radiant heat."
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a current flowing from right to left in a metal block with cross-section PQRS (PQ is the edge on the front side of the block, SR the edge on the back side). When a uniform magnetic field is applied to the block, the electric potential of the side PQ is found to be higher than that of the side SR. In which direction can the magnetic field be applied?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -2.6,
+    4.2,
+    -1.6,
+    1.6
+   ],
+   "points": {
+    "P": [
+     1.6,
+     0.7
+    ],
+    "Q": [
+     1.6,
+     -0.7
+    ],
+    "R": [
+     2.3,
+     -0.2
+    ],
+    "S": [
+     2.3,
+     1.2
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.6,
+       0.7
+      ],
+      [
+       1.6,
+       0.7
+      ],
+      [
+       1.6,
+       -0.7
+      ],
+      [
+       -1.6,
+       -0.7
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.6,
+       0.7
+      ],
+      [
+       2.3,
+       1.2
+      ],
+      [
+       2.3,
+       -0.2
+      ],
+      [
+       1.6,
+       -0.7
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0.7
+     ],
+     "to": [
+      -0.9,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9,
+      1.2
+     ],
+     "to": [
+      2.3,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      0.3
+     ],
+     "to": [
+      2.4,
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      0.6
+     ],
+     "text": "current"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      0
+     ],
+     "to": [
+      -2.5,
+      0
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "from P to Q",
+   "from Q to P",
+   "from P to S",
+   "from S to P"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The current flows to the left, so the electrons (charge carriers in a metal) drift to the right.",
+   "PQ is at the higher potential, so electrons must be pushed towards SR (the back face) by the magnetic force.",
+   "The magnetic force on the electrons must point from the front (PQ) to the back (SR). For electrons moving to the right, $\\vec F = -e\\,\\vec v \\times \\vec B$ points to the back when $\\vec B$ points upwards, i.e. from Q to P."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows two circular pulses produced by drops of water falling on a ripple tank (the outer pulse was produced first). The pulses move outwards and are then reflected by a straight barrier. Which diagram best shows the reflected pulses?",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -2.2,
+    3.2,
+    -2,
+    2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.4
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.9
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.3,
+       -1.8
+      ],
+      [
+       2.5,
+       -1.8
+      ],
+      [
+       2.5,
+       1.8
+      ],
+      [
+       2.3,
+       1.8
+      ]
+     ],
+     "fill": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0
+     ],
+     "to": [
+      1.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      -1.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.4
+     ],
+     "to": [
+      0,
+      1.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      -1.8
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.2,
+      2.4,
+      -1.8,
+      1.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1.8,
+         -1.6
+        ],
+        [
+         2,
+         -1.6
+        ],
+        [
+         2,
+         1.6
+        ],
+        [
+         1.8,
+         1.6
+        ]
+       ],
+       "fill": "#bbb"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.9,
+        -1.4
+       ],
+       "to": [
+        0.9,
+        1.4
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.4,
+        -1.4
+       ],
+       "to": [
+        1.4,
+        1.4
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.9,
+        0.8
+       ],
+       "to": [
+        0.4,
+        0.8
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.9,
+        -0.8
+       ],
+       "to": [
+        0.4,
+        -0.8
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.2,
+      2.4,
+      -1.8,
+      1.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1.8,
+         -1.6
+        ],
+        [
+         2,
+         -1.6
+        ],
+        [
+         2,
+         1.6
+        ],
+        [
+         1.8,
+         1.6
+        ]
+       ],
+       "fill": "#bbb"
+      },
+      {
+       "type": "arc",
+       "center": [
+        3,
+        0
+       ],
+       "r": 2.3,
+       "from": 146,
+       "to": 214
+      },
+      {
+       "type": "arc",
+       "center": [
+        3,
+        0
+       ],
+       "r": 1.55,
+       "from": 130,
+       "to": 230
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.7,
+        0
+       ],
+       "to": [
+        0.25,
+        0
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.2,
+      2.4,
+      -1.8,
+      1.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1.8,
+         -1.6
+        ],
+        [
+         2,
+         -1.6
+        ],
+        [
+         2,
+         1.6
+        ],
+        [
+         1.8,
+         1.6
+        ]
+       ],
+       "fill": "#bbb"
+      },
+      {
+       "type": "arc",
+       "center": [
+        3,
+        0
+       ],
+       "r": 1.55,
+       "from": 130,
+       "to": 230
+      },
+      {
+       "type": "arc",
+       "center": [
+        3,
+        0
+       ],
+       "r": 2.3,
+       "from": 146,
+       "to": 214
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.45,
+        0
+       ],
+       "to": [
+        0.55,
+        0
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -1.2,
+      2.4,
+      -1.8,
+      1.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         1.8,
+         -1.6
+        ],
+        [
+         2,
+         -1.6
+        ],
+        [
+         2,
+         1.6
+        ],
+        [
+         1.8,
+         1.6
+        ]
+       ],
+       "fill": "#bbb"
+      },
+      {
+       "type": "arc",
+       "center": [
+        -1,
+        0
+       ],
+       "r": 2.3,
+       "from": -34,
+       "to": 34
+      },
+      {
+       "type": "arc",
+       "center": [
+        -1,
+        0
+       ],
+       "r": 1.55,
+       "from": -50,
+       "to": 50
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.55,
+        0
+       ],
+       "to": [
+        1,
+        0
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The reflected pulses are arcs of circles centred on the image of the source behind the barrier, so they curve away from the barrier and move away from it.",
+   "The outer pulse reached the barrier first, so its reflected part has travelled further back and lies further from the barrier: diagram B."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

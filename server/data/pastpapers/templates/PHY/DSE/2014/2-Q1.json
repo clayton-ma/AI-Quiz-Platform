@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     0.84,
+     0.9,
+     1,
+     0.75,
+     1.1,
+     0.95
+    ]
+   },
+   "R": {
+    "choice": [
+     682000000,
+     696000000,
+     650000000,
+     720000000
+    ]
+   },
+   "Ts": {
+    "choice": [
+     5518,
+     5778,
+     5300,
+     6000
+    ]
+   },
+   "Tp": {
+    "expr": "sqrt(R/(2*d*1.50e11))*Ts"
+   }
+  },
+  "original": {
+   "d": 0.84,
+   "R": 682000000,
+   "Ts": 5518
+  },
+  "stem": "(a) A star of radius R and surface temperature $T_s$ (in K) emits radiation in all directions. A planet of radius r orbits the star at a distance d, which is much larger than both R and r. Assume that both the star and the planet behave like black bodies.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Taking the effective area that the planet absorbs radiation emitted from the star as $\\pi r^2$, show that the power absorbed by the planet is $\\pi\\sigma\\left(\\dfrac{rR}{d}\\right)^2T_s^4$ where $\\sigma$ is the Stefan constant. Assume that the planet is a perfect absorber of radiation.",
+    "answer": "$P = \\dfrac{4\\pi R^2\\sigma T_s^4}{4\\pi d^2} \\times \\pi r^2 = \\pi\\sigma\\left(\\dfrac{rR}{d}\\right)^2T_s^4$",
+    "steps": [
+     "Luminosity of the star $L = 4\\pi R^2\\sigma T_s^4$; at distance $d$ the power per unit area is $\\dfrac{L}{4\\pi d^2} = \\dfrac{R^2\\sigma T_s^4}{d^2}$.",
+     "Power absorbed $= \\pi r^2 \\times \\dfrac{R^2\\sigma T_s^4}{d^2} = \\pi\\sigma\\left(\\dfrac{rR}{d}\\right)^2T_s^4$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "The planet also radiates energy as it absorbs energy, so that an equilibrium state is maintained. Show that the equilibrium surface temperature of the planet is given by $T_p = \\sqrt{\\dfrac{R}{2d}}\\,T_s$.",
+    "answer": "$4\\pi r^2\\sigma T_p^4 = \\pi\\sigma(rR/d)^2T_s^4 \\Rightarrow T_p = \\sqrt{R/2d}\\,T_s$",
+    "steps": [
+     "Power radiated by the planet (whole surface) $= 4\\pi r^2\\sigma T_p^4$.",
+     "At equilibrium $4\\pi r^2\\sigma T_p^4 = \\pi\\sigma\\dfrac{r^2R^2}{d^2}T_s^4 \\Rightarrow T_p^4 = \\dfrac{R^2}{4d^2}T_s^4 \\Rightarrow T_p = \\sqrt{\\dfrac{R}{2d}}\\,T_s$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "A planet called Kepler-22b was discovered orbiting a Sun-like star with orbital radius {{d}} AU (1 AU $= 1.50 \\times 10^{11}$ m). The star has a radius of ${{R|sci(3)}}$ m and its surface temperature is {{Ts}} K. Estimate the equilibrium surface temperature of Kepler-22b using the results of (a).",
+    "answer": "{{Tp|sf(3)}} K",
+    "steps": [
+     "$T_p = \\sqrt{\\dfrac{ {{R|sci(3)}} }{2 \\times {{d}} \\times 1.50 \\times 10^{11}}} \\times {{Ts}} = {{Tp|sf(3)}}$ K ($\\approx {{Tp-273|dp(0)}}$ °C)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Liquid water is believed to be essential for life to exist on a planet. Based on the information found in (b)(i), explain whether Kepler-22b would be a favourable planet for life to exist or not.",
+    "answer": "{{Tp > 273 and Tp < 373 ? 'Favourable: the temperature is between 273 K and 373 K, so liquid water can exist.' : 'Not favourable: the temperature is outside 273 K – 373 K, so water would not be liquid.'}}",
+    "steps": [
+     "Water is liquid between 273 K and 373 K (at about 1 atm).",
+     "{{Tp > 273 and Tp < 373 ? 'The temperature found lies in this range, so liquid water is likely: favourable for life.' : 'The temperature found lies outside this range, so liquid water is unlikely: not favourable for life.'}}"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "If Kepler-22b orbits a class K star instead of a Sun-like star (which is a class G star) with the same orbital radius, would its equilibrium surface temperature increase, decrease or remain unchanged? State your reason. Given: the sequence of spectral classes is O B A F G K M.",
+    "answer": "Decrease: a class K star is cooler than a class G star.",
+    "steps": [
+     "A class K star has a lower surface temperature $T_s$ than a class G star (and is also generally smaller).",
+     "$T_p \\propto \\sqrt{R}\\,T_s$, so the planet's equilibrium temperature decreases."
+    ]
+   }
+  ]
+ }
+}

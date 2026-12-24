@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two light bulbs P and Q are connected in series to a cell of e.m.f. 6 V and negligible internal resistance through a switch S. A voltmeter is connected across P. The voltmeter reads 6 V when the switch S is closed. Which of the following is possible?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.5,
+    4.6,
+    -0.9,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      0.8,
+      2.4
+     ],
+     "to": [
+      1.6,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      0.8,
+      2.4
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      1.6,
+      2.4
+     ],
+     "to": [
+      3,
+      2.4
+     ],
+     "label": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      2.4
+     ],
+     "to": [
+      4,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      2.4
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "label": "P"
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ],
+     "label": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.2
+     ],
+     "to": [
+      0.6,
+      1.2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0.6,
+      1.2
+     ],
+     "to": [
+      1.4,
+      1.2
+     ],
+     "text": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      1.2
+     ],
+     "to": [
+      2,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      1.2
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      2.8
+     ],
+     "text": "6 V"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Both P and Q are short-circuited.",
+   "Both P and Q are burnt out and become open circuit.",
+   "P is short-circuited or Q is burnt out and becomes open circuit.",
+   "P is burnt out and becomes open circuit or Q is short-circuited."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The voltmeter across P reads the full 6 V only if there is no p.d. across Q.",
+   "That happens if Q is short-circuited (zero resistance), or if P is open: then no current flows, Q has no p.d., and the voltmeter is connected to the cell through Q."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     10,
+     12,
+     6,
+     20,
+     8,
+     16
+    ]
+   },
+   "f": {
+    "choice": [
+     0.5,
+     0.25
+    ]
+   },
+   "h": {
+    "expr": "V/2"
+   }
+  },
+  "original": {
+   "V": 10,
+   "f": 0.5
+  },
+  "stem": "When a heater is connected to a d.c. voltage of {{V}} V, the power dissipated is P. If the heater is connected to a sinusoidal a.c., the power dissipated becomes ${{f == 0.5 ? '\\tfrac{1}{2}' : '\\tfrac{1}{4}'}}P$. What is the r.m.s. voltage of this a.c. source? Assume that the resistance of the heater is constant.",
+  "choices": [
+   "{{h}} V",
+   "{{h}}√2 V",
+   "{{V}} V",
+   "{{V}}√2 V"
+  ],
+  "correct": "f == 0.5 ? 1 : 0",
+  "order": "fixed",
+  "steps": [
+   "$P = \\dfrac{V^2}{R}$, so $V_{rms} = V\\sqrt{\\dfrac{P_{ac}}{P}} = {{V}}\\sqrt{ {{f}} }$.",
+   "$= {{V*sqrt(f)|sf(3)}}$ V",
+   "{{f == 0.5 ? 'This is the d.c. voltage divided by √2.' : 'This is half the d.c. voltage.'}}"
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

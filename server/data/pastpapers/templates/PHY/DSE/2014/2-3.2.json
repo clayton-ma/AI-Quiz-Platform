@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "E0": {
+    "expr": "[672, 636, 612, 738, 624, 642, 816, 822, 660, 768][ti]"
+   },
+   "c0": {
+    "expr": "[2.44, 2.83, 2.36, 2.48, 2.84, 2.78, 2.71, 3.17, 2.39, 2.32][ti]"
+   },
+   "e0": {
+    "expr": "c0*1200/E0"
+   },
+   "E1": {
+    "expr": "[684, 732, 720, 618, 720, 750, 714, 636, 600, 654][ti]"
+   },
+   "c1": {
+    "expr": "[2.58, 2.79, 2.66, 2.65, 2.33, 2.73, 2.92, 2.83, 3.21, 3.27][ti]"
+   },
+   "e1": {
+    "expr": "c1*1200/E1"
+   },
+   "E2": {
+    "expr": "[696, 636, 810, 810, 726, 720, 642, 822, 768, 744][ti]"
+   },
+   "c2": {
+    "expr": "[2.89, 2.94, 3.25, 2.75, 2.22, 3.00, 3.00, 3.09, 2.41, 3.12][ti]"
+   },
+   "e2": {
+    "expr": "c2*1200/E2"
+   },
+   "E3": {
+    "expr": "[750, 738, 744, 744, 798, 828, 822, 750, 678, 732][ti]"
+   },
+   "c3": {
+    "expr": "[2.63, 2.64, 3.10, 2.22, 2.98, 3.34, 2.53, 3.13, 2.47, 3.36][ti]"
+   },
+   "e3": {
+    "expr": "c3*1200/E3"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The energy labels for air-conditioners show the annual energy consumption (based on 1200 hours of operation per year) and the cooling capacity. Which air-conditioner below is the most energy efficient?",
+  "table": {
+   "header": [
+    "",
+    "annual energy consumption / kW h",
+    "cooling capacity / kW"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{E0}}",
+     "{{c0|sfz(3)}}"
+    ],
+    [
+     "B.",
+     "{{E1}}",
+     "{{c1|sfz(3)}}"
+    ],
+    [
+     "C.",
+     "{{E2}}",
+     "{{c2|sfz(3)}}"
+    ],
+    [
+     "D.",
+     "{{E3}}",
+     "{{c3|sfz(3)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "e0 == max(e0, e1, e2, e3) ? 0 : (e1 == max(e0, e1, e2, e3) ? 1 : (e2 == max(e0, e1, e2, e3) ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "Coefficient of performance = cooling energy ÷ electrical energy $= \\dfrac{\\text{capacity} \\times 1200}{\\text{annual consumption}}$.",
+   "A: $\\dfrac{ {{c0|sfz(3)}} \\times 1200}{ {{E0}} } = {{e0|sf(3)}}$; B: ${{e1|sf(3)}}$; C: ${{e2|sf(3)}}$; D: ${{e3|sf(3)}}$.",
+   "The largest value is the most energy efficient: {{['A', 'B', 'C', 'D'][(e0 == max(e0, e1, e2, e3) ? 0 : (e1 == max(e0, e1, e2, e3) ? 1 : (e2 == max(e0, e1, e2, e3) ? 2 : 3))) + 1]}}."
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about Rutherford's atomic model is/are correct?\n(1) All the positive charges and nearly all of the atom's mass are concentrated in its tiny central nucleus.\n(2) Negatively charged electrons orbit around the nucleus.\n(3) The electrons can only move in certain orbits each having a definite energy and they do not radiate while accelerating.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) and (2) describe Rutherford's nuclear model.",
+   "(3) is Bohr's postulate, added later to explain the stability of atoms; it is not part of Rutherford's model."
+  ]
+ }
+}

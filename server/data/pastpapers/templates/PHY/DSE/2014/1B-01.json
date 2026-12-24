@@ -1,0 +1,500 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     0.8,
+     1,
+     0.6,
+     1.2,
+     0.5
+    ]
+   },
+   "V": {
+    "choice": [
+     12,
+     10,
+     9,
+     24
+    ]
+   },
+   "I": {
+    "choice": [
+     4,
+     3,
+     5,
+     2
+    ]
+   },
+   "ton": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "dT": {
+    "choice": [
+     25,
+     20,
+     30,
+     22
+    ]
+   },
+   "Toff": {
+    "expr": "round(20 + dT*(1 - cos(pi*ton/(ton+1)))/2)"
+   },
+   "c": {
+    "expr": "I*V*ton*60/(m*dT)"
+   }
+  },
+  "original": {
+   "m": 0.8,
+   "V": 12,
+   "I": 4,
+   "ton": 5,
+   "dT": 25
+  },
+  "constraints": [
+   "c > 350",
+   "c < 1000"
+  ],
+  "stem": "An experimental set-up is used to find the specific heat capacity of a metal. The metal block is wrapped by insulating material. A heater inserted in the block is connected to a power supply. It is switched on when the temperature of the metal block is 20 °C and then switched off when the temperature reaches {{Toff}} °C. The graph shows the variation of the temperature of the metal block with time.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -0.9,
+    8.4,
+    6,
+    54
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      0,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      10
+     ],
+     "to": [
+      1,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      10
+     ],
+     "to": [
+      2,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      10
+     ],
+     "to": [
+      3,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      10
+     ],
+     "to": [
+      4,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      10
+     ],
+     "to": [
+      5,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      10
+     ],
+     "to": [
+      6,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      10
+     ],
+     "to": [
+      7,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      10
+     ],
+     "to": [
+      8,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      8,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      15
+     ],
+     "to": [
+      8,
+      15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      20
+     ],
+     "to": [
+      8,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      25
+     ],
+     "to": [
+      8,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      30
+     ],
+     "to": [
+      8,
+      30
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      35
+     ],
+     "to": [
+      8,
+      35
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      40
+     ],
+     "to": [
+      8,
+      40
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      45
+     ],
+     "to": [
+      8,
+      45
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      50
+     ],
+     "to": [
+      8,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      8.2,
+      10
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      0,
+      53
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      8
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      8
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      8
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      8
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      8
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      8
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      8
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      8
+     ],
+     "text": "7"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      30
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      40
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      50
+     ],
+     "text": "50"
+    },
+    {
+     "type": "function",
+     "y": "x < ton + 1 ? 20 + dT*(1 - cos(pi*x/(ton+1)))/2 : 20 + dT",
+     "domain": [
+      0,
+      7.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.9,
+      7.6
+     ],
+     "text": "time / min"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      52.5
+     ],
+     "text": "temperature / °C"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Use the graph to find the duration that the heater is switched on.",
+    "answer": "{{ton}} min ({{ton*60}} s)",
+    "steps": [
+     "The heater is switched off when the temperature reaches {{Toff}} °C; from the graph this is at $t = {{ton}}$ min, so it is on for {{ton}} min."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "After the heater is switched off, the temperature of the metal block continues to rise for a while. Explain why.",
+    "answer": "The heater is hotter than the block, so heat keeps flowing into the block until they reach the same temperature.",
+    "steps": [
+     "When switched off, the heater is at a higher temperature than the metal, so heat continues to be conducted to the metal until they reach the same temperature."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Given: mass of the metal block = {{m|sfz(2)}} kg; heater voltage = {{V}} V; heater current = {{I|sfz(2)}} A. By considering the maximum temperature rise of the metal block, calculate the specific heat capacity of the metal as found from the experiment.",
+    "answer": "{{c|sf(3)}} J kg$^{-1}$ °C$^{-1}$",
+    "steps": [
+     "Maximum temperature $= 20 + {{dT}} = {{20+dT}}$ °C, so $\\Delta T = {{dT}}$ °C.",
+     "$mc\\Delta T = IVt$: $({{m}})c({{dT}}) = ({{I}})({{V}})({{ton}} \\times 60)$",
+     "$c = {{c|sf(3)}}$ J kg$^{-1}$ °C$^{-1}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Would your result be the same, higher, or lower than the actual value of the specific heat capacity of the metal? Explain.",
+    "answer": "Higher: not all the energy supplied goes to the metal block.",
+    "steps": [
+     "Higher.",
+     "Some of the energy from the heater is absorbed by the heater itself and the thermometer, or is lost to the surroundings, so the energy used in the calculation is more than that gained by the block."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 1,
+    "text": "This method is not suitable for measuring the specific heat capacity of a glass block. Explain.",
+    "answer": "Glass is a poor conductor of heat, so the block takes too long to reach a uniform temperature.",
+    "steps": [
+     "Glass is a poor conductor: the block would take a long time to reach a uniform temperature, and heat losses during that time would be appreciable."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

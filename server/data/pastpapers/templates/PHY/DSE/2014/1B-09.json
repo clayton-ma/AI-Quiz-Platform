@@ -1,0 +1,207 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "You are given a low voltage d.c. supply, an aluminium ring, a switch, a coil of 1100 turns and a retort stand with an iron rod. The coil sits at the bottom of the iron rod and the ring can slide on the rod.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.6,
+    3.4,
+    -0.4,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.15,
+       0.3
+      ],
+      [
+       0.15,
+       0.3
+      ],
+      [
+       0.15,
+       4.2
+      ],
+      [
+       -0.15,
+       4.2
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.5,
+       0
+      ],
+      [
+       1.5,
+       0
+      ],
+      [
+       1.5,
+       0.3
+      ],
+      [
+       -1.5,
+       0.3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.8,
+       0.3
+      ],
+      [
+       0.8,
+       0.3
+      ],
+      [
+       0.8,
+       1.5
+      ],
+      [
+       -0.8,
+       1.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      0.9
+     ],
+     "text": "coil"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.45,
+       1.8
+      ],
+      [
+       0.45,
+       1.8
+      ],
+      [
+       0.45,
+       2.05
+      ],
+      [
+       -0.45,
+       2.05
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      1.95
+     ],
+     "text": "ring"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.8,
+       0.2
+      ],
+      [
+       3.2,
+       0.2
+      ],
+      [
+       3.2,
+       1
+      ],
+      [
+       1.8,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      0.6
+     ],
+     "text": "d.c."
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      1.7,
+      2.2
+     ],
+     "to": [
+      2.9,
+      2.2
+     ],
+     "label": "switch"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      4.1
+     ],
+     "text": "retort stand (iron)"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 6,
+    "text": "Use three connecting leads to complete the connections among the apparatus and describe how to demonstrate Lenz's law in electromagnetic induction. State and explain the observation.",
+    "answer": "Coil in series with switch and d.c. supply; on closing the switch the ring jumps up once (induced current opposes the growing flux) and then falls back.",
+    "steps": [
+     "Connect the coil, the switch and the d.c. supply in series using the three leads.",
+     "Place the aluminium ring on the coil around the iron rod and close the switch.",
+     "The ring jumps up the rod once: the growing magnetic field of the coil induces a current in the ring.",
+     "By Lenz's law the induced current opposes the change, so the ring's field repels the coil's field.",
+     "When the current becomes steady, the field no longer changes, no current is induced and the ring falls back."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Describe what would be observed if the experiment is repeated with a low voltage a.c. supply.",
+    "answer": "The ring floats (levitates) above the coil.",
+    "steps": [
+     "The field changes continuously, so a repulsive induced current flows all the time: the ring floats in the air."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Describe what would be observed with a low voltage a.c. supply and an aluminium ring with a slit cut through it.",
+    "answer": "The ring stays at rest.",
+    "steps": [
+     "The slit breaks the circuit of the ring, so no induced current flows and there is no force: the ring remains stationary."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

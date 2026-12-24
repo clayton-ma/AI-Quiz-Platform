@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about sound waves is/are correct?\n(1) Sound waves are electromagnetic waves.\n(2) Sound waves cannot travel in a vacuum.\n(3) Sound waves cannot form stationary waves.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Sound is a mechanical (longitudinal) wave, not electromagnetic.",
+   "(2) Sound needs a medium, so it cannot travel in a vacuum. Correct.",
+   "(3) Sound can form stationary waves, e.g. in an air column."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

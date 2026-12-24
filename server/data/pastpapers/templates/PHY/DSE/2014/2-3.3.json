@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "d0": {
+    "expr": "[0.2, 0.1, 0.2, 0.3, 0.15, 0.2, 0.3, 0.1, 0.3, 0.15][ti]"
+   },
+   "e0": {
+    "expr": "d0/0.50"
+   },
+   "d1": {
+    "expr": "[0.05, 0.04, 0.04, 0.03, 0.06, 0.06, 0.02, 0.04, 0.02, 0.06][ti]"
+   },
+   "e1": {
+    "expr": "d1/0.15"
+   },
+   "d2": {
+    "expr": "[0.04, 0.006, 0.04, 0.006, 0.04, 0.04, 0.006, 0.01, 0.01, 0.004][ti]"
+   },
+   "e2": {
+    "expr": "d2/1.00"
+   },
+   "d3": {
+    "expr": "[0.1, 0.05, 0.05, 0.02, 0.12, 0.12, 0.05, 0.02, 0.02, 0.08][ti]"
+   },
+   "e3": {
+    "expr": "d3/0.24"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Which of the following building materials with thicknesses listed below give the best heat insulation?",
+  "table": {
+   "header": [
+    "",
+    "material",
+    "thermal conductivity / W m$^{-1}$ K$^{-1}$",
+    "thickness / m"
+   ],
+   "rows": [
+    [
+     "A.",
+     "concrete",
+     "0.50",
+     "{{d0|sfz(2)}}"
+    ],
+    [
+     "B.",
+     "wood",
+     "0.15",
+     "{{d1|sfz(2)}}"
+    ],
+    [
+     "C.",
+     "glass",
+     "1.00",
+     "{{d2|sfz(2)}}"
+    ],
+    [
+     "D.",
+     "plaster",
+     "0.24",
+     "{{d3|sfz(2)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "e0 == max(e0, e1, e2, e3) ? 0 : (e1 == max(e0, e1, e2, e3) ? 1 : (e2 == max(e0, e1, e2, e3) ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "Rate of heat conduction $\\dfrac{Q}{t} = \\dfrac{kA\\Delta T}{d}$, so for the same area and temperature difference the best insulator has the largest $\\dfrac{d}{k}$.",
+   "A: $\\dfrac{ {{d0}} }{0.50} = {{e0|sf(3)}}$; B: $\\dfrac{ {{d1}} }{0.15} = {{e1|sf(3)}}$; C: $\\dfrac{ {{d2}} }{1.00} = {{e2|sf(3)}}$; D: $\\dfrac{ {{d3}} }{0.24} = {{e3|sf(3)}}$ (m$^2$ K W$^{-1}$).",
+   "The largest is {{['A', 'B', 'C', 'D'][(e0 == max(e0, e1, e2, e3) ? 0 : (e1 == max(e0, e1, e2, e3) ? 1 : (e2 == max(e0, e1, e2, e3) ? 2 : 3))) + 1]}}."
+  ]
+ }
+}

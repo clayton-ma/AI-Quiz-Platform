@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Galileo's drawings in 1610 show the phases of Venus changing, from right to left, from a small, nearly full disc, through a half-lit disc, to a large thin crescent. The figure shows positions a, b, c, d of Venus on its orbit (moving anticlockwise) relative to the Earth. Which of the following parts of the orbit of Venus represent this change of phases?",
+  "figure": {
+   "width": 250,
+   "equal": true,
+   "view": [
+    -3.4,
+    3.4,
+    -3.6,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -0.3
+     ],
+     "r": 3
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      0.55,
+      0.3
+     ],
+     "text": "Sun"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      2.36,
+      0
+     ],
+     "text": "a"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      2
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      2.3
+     ],
+     "text": "b"
+    },
+    {
+     "type": "circle",
+     "center": [
+      -2,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.36,
+      0
+     ],
+     "text": "c"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -2
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      -2.3
+     ],
+     "text": "d"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -3.3
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      -3.35
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.1
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      1.2
+     ],
+     "to": [
+      1.3,
+      1.52
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "a → b → c",
+   "b → c → d",
+   "c → d → a",
+   "d → a → b"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "At b Venus is on the far side of the Sun: small and nearly fully lit (full phase).",
+   "At c it is to the side: half lit, and closer so larger.",
+   "Approaching d it is between the Sun and the Earth: a large thin crescent. So b → c → d."
+  ]
+ }
+}

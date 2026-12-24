@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "At a point P close to the Earth, two objects X, Y travel with the same speed $v = \\sqrt{\\dfrac{GM}{R}}$, with M and R being the mass and radius of the Earth and G the universal gravitational constant. X travels tangentially at P while Y travels radially outward from P. Which of the following statements about their subsequent motions is correct? Neglect air resistance.",
+  "table": {
+   "header": [
+    "",
+    "object X",
+    "object Y"
+   ],
+   "rows": [
+    [
+     "A.",
+     "will eventually return to the Earth.",
+     "will continue to fly in its orbit."
+    ],
+    [
+     "B.",
+     "will eventually return to the Earth.",
+     "will eventually return to the Earth."
+    ],
+    [
+     "C.",
+     "will continue to fly in its orbit.",
+     "will continue to fly in its orbit."
+    ],
+    [
+     "D.",
+     "will continue to fly in its orbit.",
+     "will eventually return to the Earth."
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$v = \\sqrt{GM/R}$ is exactly the speed for a circular orbit just above the surface, so X keeps orbiting.",
+   "Y moves radially; to escape it would need $\\sqrt{2GM/R}$, larger than $v$. It slows down and falls back."
+  ]
+ }
+}

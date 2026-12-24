@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Nucleus W decays to nucleus Z as follows: W →(α) X →(β) Y →(β) Z. Which of the following statements is/are correct?\n(1) Nucleus X has 1 more proton than nucleus Y.\n(2) Nucleus W has 2 more neutrons than nucleus X.\n(3) W and Z are isotopes of the same element.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "α-decay: Z falls by 2, N falls by 2. Each β-decay: Z rises by 1, N falls by 1.",
+   "(1) Y has one MORE proton than X. Incorrect.",
+   "(2) W → X loses 2 neutrons. Correct.",
+   "(3) Z has the same atomic number as W (−2 + 1 + 1 = 0): isotopes. Correct."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about hybrid vehicles is/are correct?\n(1) The battery of a hybrid vehicle needs to be recharged by an external electric source before the vehicle can run.\n(2) The power of the internal combustion engine of a hybrid vehicle is smaller than that of a conventional petrol vehicle of the same weight and performance.\n(3) The primary energy source of a hybrid vehicle is 100% petrol.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: the battery is charged by the engine and by regenerative braking.",
+   "(2) Correct: the electric motor assists, so a smaller engine is enough.",
+   "(3) Correct: all the energy ultimately comes from petrol."
+  ]
+ }
+}

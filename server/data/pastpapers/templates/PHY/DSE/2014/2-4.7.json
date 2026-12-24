@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What is the function of artificial contrast medium (ACM) when taking radiographic images?",
+  "choices": [
+   "It slows down the X-rays so that the X-rays stay longer in the organ.",
+   "It increases the absorption of some of the X-rays by the organ.",
+   "It increases the energy of X-rays before the X-rays leave the organ.",
+   "After injection, the ACM in aqueous form decreases the density of the organ that is undergoing radiographic imaging."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "ACM (e.g. barium or iodine compounds) has a high atomic number, so the organ absorbs more X-rays and shows up clearly against the surrounding tissue."
+  ]
+ }
+}

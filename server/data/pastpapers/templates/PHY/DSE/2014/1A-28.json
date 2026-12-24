@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A closely packed long solenoid has cross-sectional area A and length L and a total of N turns. If the solenoid carries a constant direct current throughout, which of the following changes can increase the magnetic flux density B at its central cross-section?",
+  "table": {
+   "header": [
+    "",
+    "length",
+    "cross-sectional area",
+    "total number of turns"
+   ],
+   "rows": [
+    [
+     "A.",
+     "2L",
+     "2A",
+     "2N"
+    ],
+    [
+     "B.",
+     "L",
+     "2A",
+     "N"
+    ],
+    [
+     "C.",
+     "2L",
+     "A",
+     "N"
+    ],
+    [
+     "D.",
+     "L",
+     "A",
+     "2N"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$B = \\dfrac{\\mu_0NI}{L}$: it depends on the turns per unit length $N/L$, not on the area.",
+   "A: N/L unchanged; B: unchanged; C: halved; D: doubled. Answer D."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

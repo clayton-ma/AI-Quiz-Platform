@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     23,
+     24,
+     16,
+     30,
+     40,
+     18
+    ]
+   },
+   "V": {
+    "choice": [
+     220,
+     230,
+     240
+    ]
+   },
+   "I": {
+    "choice": [
+     13,
+     10,
+     16,
+     15
+    ]
+   },
+   "t": {
+    "expr": "E*1000/(V*I)"
+   },
+   "ev": {
+    "choice": [
+     60,
+     65,
+     70,
+     55,
+     75
+    ]
+   },
+   "pe": {
+    "choice": [
+     20,
+     25,
+     22,
+     30
+    ]
+   },
+   "co": {
+    "choice": [
+     45,
+     40,
+     38,
+     42
+    ]
+   },
+   "nu": {
+    "choice": [
+     35,
+     33,
+     36,
+     32
+    ]
+   },
+   "m2": {
+    "expr": "co*ev/100"
+   },
+   "m3": {
+    "expr": "nu*ev/100"
+   },
+   "best": {
+    "expr": "pe > m2 and pe > m3 ? 1 : (m2 > m3 ? 2 : 3)"
+   }
+  },
+  "original": {
+   "E": 23,
+   "V": 220,
+   "I": 13,
+   "ev": 60,
+   "pe": 20,
+   "co": 45,
+   "nu": 35
+  },
+  "constraints": [
+   "abs(pe - m2) >= 1 and abs(pe - m3) >= 1 and abs(m2 - m3) >= 1"
+  ],
+  "stem": "Electric vehicles.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "A completely discharged battery of an electric vehicle is fully charged to store {{E}} kW h of energy with a terminal voltage of {{V}} V at an average current of {{I}} A. Estimate the time in hours required to fully charge the battery. Neglect the internal resistance of the battery.",
+    "answer": "{{t|sf(3)}} h",
+    "steps": [
+     "$E = VIt \\Rightarrow t = \\dfrac{E}{VI} = \\dfrac{ {{E}} \\times 1000}{ {{V}} \\times {{I}} } = {{t|sf(3)}}$ h."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "In the electric vehicle, energy flows from the rechargeable battery to the motor (component X) to drive the wheels when running; during braking, the regenerative braking system sends energy back towards the battery. What is the function of component X when the vehicle is accelerating forward? Describe how the regenerative braking system saves energy during braking.",
+    "answer": "X is a motor driving the car; during braking it acts as a generator converting kinetic energy to electrical energy, which charges the battery.",
+    "steps": [
+     "When accelerating, X works as an electric motor, converting electrical energy from the battery to kinetic energy of the vehicle.",
+     "During braking, some of the kinetic energy of the vehicle is converted by X (acting as a generator) into electrical energy.",
+     "This electrical energy is stored in the rechargeable battery instead of being wasted as heat."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Assuming that a fixed percentage of energy is dissipated into heat during braking, would the regenerative braking system be more effective when the electric vehicle is moving at a low speed or a high speed? Explain.",
+    "answer": "High speed: more kinetic energy, so more energy is recovered.",
+    "steps": [
+     "If a fraction α of the kinetic energy E becomes heat, the energy recovered is (1 − α)E.",
+     "At high speed E (∝ v²) is larger, so more energy is returned to the battery."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "Why is it necessary for an electric vehicle also be equipped with a mechanical braking system in addition to a regenerative braking system?",
+    "answer": "In case the regenerative system fails or the battery is full, and to hold the vehicle still.",
+    "steps": [
+     "The regenerative brake cannot work when the battery is fully charged, cannot hold the car stationary, and may fail; a mechanical brake is needed for safety."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Given that typical electric vehicles convert {{ev}}% of the electrical energy supplied into the vehicle's mechanical output, consider:\nMode 1 Conventional petrol vehicles: {{pe}}% of energy stored in petrol is converted to the vehicle's mechanical output.\nMode 2 Coal-fired power plants + electric vehicles: coal-fired power plants are {{co}}% efficient in converting energy stored in coal to electrical energy delivered at socket.\nMode 3 Nuclear power plants + electric vehicles: nuclear power plants are {{nu}}% efficient in converting energy stored in fuel rods to electrical energy delivered at socket.\nWhich mode has the highest overall energy efficiency? Does this mode have the minimum overall emission of air pollutants among the three modes? Explain your answer.",
+    "answer": "Mode {{best}}; {{best == 3 ? 'Yes: nuclear power has little or no emission of air pollutants.' : 'No: Mode 3 (nuclear) has little or no emission of air pollutants.'}}",
+    "steps": [
+     "Mode 1: {{pe}}%. Mode 2: ${{co}}\\% \\times {{ev}}\\% = {{m2|sf(3)}}\\%$. Mode 3: ${{nu}}\\% \\times {{ev}}\\% = {{m3|sf(3)}}\\%$.",
+     "Mode {{best}} has the highest overall efficiency.",
+     "{{best == 3 ? 'Yes: nuclear power plants practically emit no air pollutants, unlike burning petrol or coal.' : 'No: Mode 3 (nuclear) practically emits no air pollutants, so it has the minimum emission.'}}"
+    ]
+   }
+  ]
+ }
+}

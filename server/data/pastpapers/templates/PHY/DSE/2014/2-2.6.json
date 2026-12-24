@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A beam of light of frequency f falls on the cathode of a photocell so that photoelectrons are emitted. If the light beam is replaced by another one with the same intensity but having a frequency of 2f, how would the stopping potential $V_s$ and the magnitude of the saturation photoelectric current I change? Assume that each incident photon can emit one photoelectron.",
+  "table": {
+   "header": [
+    "",
+    "$V_s$",
+    "I"
+   ],
+   "rows": [
+    [
+     "A.",
+     "increases",
+     "increases"
+    ],
+    [
+     "B.",
+     "increases",
+     "decreases"
+    ],
+    [
+     "C.",
+     "remains unchanged",
+     "decreases"
+    ],
+    [
+     "D.",
+     "decreases",
+     "increases"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$eV_s = hf - \\phi$ increases with $f$.",
+   "Same intensity with photons of twice the energy means half as many photons per second, so fewer photoelectrons: I decreases."
+  ]
+ }
+}

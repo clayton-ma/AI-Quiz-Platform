@@ -1,0 +1,165 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "choice": [
+     8,
+     4.8,
+     3.2,
+     6.4,
+     1.6,
+     9.6
+    ]
+   },
+   "dn": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "E": {
+    "expr": "F*1e-18/1.6e-19"
+   }
+  },
+  "original": {
+   "F": 8,
+   "dn": 0
+  },
+  "stem": "Two parallel metal plates P and Q are maintained at a certain p.d. by a battery (not shown). An electron placed between the plates would experience an electrostatic force of ${{F|sfz(2)}} \\times 10^{-18}$ N towards {{dn == 0 ? 'P' : 'Q'}}. Which of the following descriptions about the electric field E between the plates is correct?",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.6,
+    -1.4,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1,
+       -1.2
+      ],
+      [
+       -0.9,
+       -1.2
+      ],
+      [
+       -0.9,
+       1.2
+      ],
+      [
+       -1,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.9,
+       -1.2
+      ],
+      [
+       1,
+       -1.2
+      ],
+      [
+       1,
+       1.2
+      ],
+      [
+       0.9,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.25,
+      1.1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      1.1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      0.2,
+      0.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      0.55
+     ],
+     "text": "e"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0.3
+     ],
+     "to": [
+      "dn == 0 ? -0.5 : 0.9",
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.4
+     ],
+     "text": "force on electron"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "E = {{1/E|sf(2)}} N C$^{-1}$ from Q to P.",
+    "value": "0"
+   },
+   {
+    "text": "E = {{1/E|sf(2)}} N C$^{-1}$ from P to Q.",
+    "value": "1"
+   },
+   {
+    "text": "E = {{E|sf(2)}} N C$^{-1}$ from Q to P.",
+    "value": "2"
+   },
+   {
+    "text": "E = {{E|sf(2)}} N C$^{-1}$ from P to Q.",
+    "value": "3"
+   }
+  ],
+  "correct": "dn == 0 ? 3 : 2",
+  "order": "fixed",
+  "steps": [
+   "$E = \\dfrac{F}{e} = \\dfrac{ {{F}} \\times 10^{-18}}{1.6 \\times 10^{-19}} = {{E|sf(2)}}$ N C$^{-1}$.",
+   "The electron is negative, so the field points opposite to the force: {{dn == 0 ? 'from P to Q' : 'from Q to P'}}."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

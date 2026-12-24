@@ -1,0 +1,207 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "o": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "on": {
+    "expr": "['P', 'Q', 'R', 'S'][o+1]"
+   },
+   "ins": {
+    "expr": "['Q, R and S', 'P, R and S', 'P, Q and S', 'P, Q and R'][o+1]"
+   }
+  },
+  "original": {
+   "o": 3
+  },
+  "stem": "Four long straight parallel wires P, Q, R and S carrying currents of equal magnitude are situated at the vertices of a square. {{ins}} each carries a current directed into the paper while {{on}} carries a current directed out of the paper. The direction of the resultant magnetic field at the centre O of the square is along",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -2.3,
+    2.3,
+    -2.2,
+    2.2
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.5,
+       1.5
+      ],
+      [
+       1.5,
+       1.5
+      ],
+      [
+       1.5,
+       -1.5
+      ],
+      [
+       -1.5,
+       -1.5
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      1.5
+     ],
+     "to": [
+      1.5,
+      -1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      1.5
+     ],
+     "to": [
+      -1.5,
+      -1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      0.15
+     ],
+     "text": "O"
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1.5,
+      1.5
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      1.5
+     ],
+     "text": "{{o == 0 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.9500000000000002,
+      1.9500000000000002
+     ],
+     "text": "P"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.5,
+      1.5
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.5
+     ],
+     "text": "{{o == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9500000000000002,
+      1.9500000000000002
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.5,
+      -1.5
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -1.5
+     ],
+     "text": "{{o == 2 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9500000000000002,
+      -1.9500000000000002
+     ],
+     "text": "R"
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1.5,
+      -1.5
+     ],
+     "r": 0.17
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      -1.5
+     ],
+     "text": "{{o == 3 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.9500000000000002,
+      -1.9500000000000002
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "OP.",
+   "OQ.",
+   "OR.",
+   "OS."
+  ],
+  "correct": "mod(o + 1, 4)",
+  "order": "fixed",
+  "steps": [
+   "The fields at O from the two wires on the diagonal not containing {{on}} are equal and opposite (both currents into the paper), so they cancel.",
+   "{{on}} (out of the paper) and the wire opposite it (into the paper) give fields in the same direction at O; by the right-hand grip rule this is along O{{['Q', 'R', 'S', 'P'][o+1]}}."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

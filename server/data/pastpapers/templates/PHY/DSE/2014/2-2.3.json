@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "n2": {
+    "expr": "n^2"
+   }
+  },
+  "original": {
+   "n": 3
+  },
+  "stem": "A hydrogen atom in the ground state absorbs a photon of wavelength λ so that it is excited from quantum number n = 1 to n = {{n}}. The ionization energy of a hydrogen atom in the ground state is given by (energy levels $E_n = -E_1/n^2$)",
+  "choices": [
+   "$\\dfrac{ {{n}}hc}{ {{n-1}}\\lambda}$",
+   "$\\dfrac{ {{n-1}}hc}{ {{n}}\\lambda}$",
+   "$\\dfrac{ {{n2}}hc}{ {{n2-1}}\\lambda}$",
+   "$\\dfrac{ {{n2-1}}hc}{ {{n2}}\\lambda}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Photon energy $\\dfrac{hc}{\\lambda} = E_{ion}\\left(1 - \\dfrac{1}{ {{n2}} }\\right) = \\dfrac{ {{n2-1}} }{ {{n2}} }E_{ion}$.",
+   "$E_{ion} = \\dfrac{ {{n2}}hc}{ {{n2-1}}\\lambda}$."
+  ]
+ }
+}

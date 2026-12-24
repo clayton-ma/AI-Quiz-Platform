@@ -1,0 +1,309 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The curve below shows the binding energy per nucleon of nuclides of different mass numbers. Which of the following statements is/are correct?\n(1) Nuclei of P can release energy by nuclear fusion.\n(2) Nuclei of Q can release energy by nuclear fission.\n(3) Nuclei of P are more stable than nuclei of Q.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -40,
+    300,
+    -2.6,
+    12
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      270,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      11
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      2
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      4
+     ],
+     "to": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      6
+     ],
+     "to": [
+      0,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      8
+     ],
+     "to": [
+      0,
+      8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      10
+     ],
+     "to": [
+      0,
+      10
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      0
+     ],
+     "to": [
+      50,
+      -0.25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -0.8
+     ],
+     "text": "50"
+    },
+    {
+     "type": "segment",
+     "from": [
+      100,
+      0
+     ],
+     "to": [
+      100,
+      -0.25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      100,
+      -0.8
+     ],
+     "text": "100"
+    },
+    {
+     "type": "segment",
+     "from": [
+      150,
+      0
+     ],
+     "to": [
+      150,
+      -0.25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      150,
+      -0.8
+     ],
+     "text": "150"
+    },
+    {
+     "type": "segment",
+     "from": [
+      200,
+      0
+     ],
+     "to": [
+      200,
+      -0.25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      200,
+      -0.8
+     ],
+     "text": "200"
+    },
+    {
+     "type": "segment",
+     "from": [
+      250,
+      0
+     ],
+     "to": [
+      250,
+      -0.25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      250,
+      -0.8
+     ],
+     "text": "250"
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      -0.8
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "9.2*(1 - exp(-x/12)) - 0.006*x",
+     "domain": [
+      3,
+      250
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      20,
+      7.05
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      28,
+      6.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      205,
+      8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      210,
+      8.8
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      150,
+      -1.9
+     ],
+     "text": "Mass number"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      11.2
+     ],
+     "text": "BE per nucleon / MeV"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(2) only",
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: P is a light nucleus on the rising part; fusing light nuclei raises the binding energy per nucleon and releases energy.",
+   "(2) Correct: Q is a heavy nucleus; splitting it gives products with higher binding energy per nucleon.",
+   "(3) Incorrect: P has a lower binding energy per nucleon than Q, so P is less stable."
+  ]
+ }
+}

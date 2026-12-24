@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two identical scoops of ice-cream are transferred from a refrigerator into paper cup X and vacuum flask Y. Under room temperature, the time required for the ice-cream in the containers to melt completely is $t_X$ and $t_Y$ respectively. What is the expected result and explanation?",
+  "choices": [
+   "$t_X > t_Y$ as the vacuum flask reduces heat loss to the surroundings.",
+   "$t_X > t_Y$ as the vacuum flask retains the heat.",
+   "$t_Y > t_X$ as the vacuum flask keeps things cold by releasing heat into the surroundings.",
+   "$t_Y > t_X$ as the vacuum flask reduces the rate of heat gain from the surroundings."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The ice-cream is colder than the room, so heat flows into it from the surroundings.",
+   "The vacuum flask cuts down conduction, convection and radiation, so heat is gained more slowly and the ice-cream in Y takes longer to melt: $t_Y > t_X$."
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

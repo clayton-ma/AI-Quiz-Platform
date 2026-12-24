@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "For monochromatic light sources, which of the following pairs appear(s) to be equally bright to our eyes?\n(1) 1 lumen of red light and 1 lumen of green light\n(2) red light of 1 watt and green light of 1 watt\n(3) red light of 1 watt and 1 lumen of red light",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The lumen measures luminous flux, which is weighted by the eye's sensitivity, so equal lumens look equally bright: (1) is correct.",
+   "The eye is more sensitive to green than red, so 1 W of green looks brighter than 1 W of red: (2) is wrong.",
+   "1 W of red light is far more than 1 lm of red light (1 W of 555 nm light ≈ 683 lm), so (3) is wrong."
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "tot": {
+    "expr": "[450, 400, 500, 350][ti]"
+   },
+   "bg": {
+    "expr": "[50, 40, 50, 30][ti]"
+   },
+   "g": {
+    "expr": "[300, 250, 350, 200][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A GM counter is placed close to and in front of a radioactive source which emits both α and γ radiations. The count rate recorded is {{tot}} counts per minute while the background count rate is {{bg}} counts per minute. Three different materials are placed in turn between the source and the counter: cardboard (count rate x), 1 mm of aluminium (count rate y) and 2 mm of lead (count rate z). Which of the following is the most suitable set of values for x, y and z (in counts per minute)?",
+  "table": {
+   "header": [
+    "",
+    "x",
+    "y",
+    "z"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{g}}",
+     "{{g}}",
+     "{{round(g/3/10)*10}}"
+    ],
+    [
+     "B.",
+     "{{g}}",
+     "{{round(g/3/10)*10}}",
+     "{{bg}}"
+    ],
+    [
+     "C.",
+     "{{round(g/3/10)*10}}",
+     "{{round(g/3/10)*10}}",
+     "0"
+    ],
+    [
+     "D.",
+     "{{round(g/3/10)*10}}",
+     "{{bg}}",
+     "{{bg}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Cardboard stops the α particles; γ rays (plus background) still reach the counter: x drops but stays well above background.",
+   "1 mm of aluminium hardly absorbs γ rays, so y ≈ x.",
+   "2 mm of lead absorbs some γ rays, so z is smaller but still above the background {{bg}} (it can never fall below background, so 0 is impossible): A."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

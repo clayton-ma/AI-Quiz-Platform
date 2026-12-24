@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     4,
+     8,
+     12,
+     16
+    ]
+   },
+   "sg": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "q": {
+    "expr": "n/4"
+   },
+   "h": {
+    "expr": "n/2"
+   }
+  },
+  "original": {
+   "n": 4,
+   "sg": -1
+  },
+  "stem": "Three point charges $Q_1$, $Q_2$ and $Q_3$ are fixed on a straight line with $Q_2$ at the mid-point of $Q_1$ and $Q_3$. The resultant electrostatic force on each charge is zero. Which of the following can be the sign and magnitude (in the same arbitrary units) of $Q_1$, $Q_2$ and $Q_3$?",
+  "table": {
+   "header": [
+    "",
+    "$Q_1$",
+    "$Q_2$",
+    "$Q_3$"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{sg > 0 ? '−' : '+'}}{{h}}",
+     "{{sg > 0 ? '−' : '+'}}{{q}}",
+     "{{sg > 0 ? '−' : '+'}}{{h}}"
+    ],
+    [
+     "B.",
+     "{{sg > 0 ? '−' : '+'}}{{h}}",
+     "{{sg > 0 ? '+' : '−'}}{{q}}",
+     "{{sg > 0 ? '−' : '+'}}{{h}}"
+    ],
+    [
+     "C.",
+     "{{sg > 0 ? '+' : '−'}}{{n}}",
+     "{{sg > 0 ? '−' : '+'}}{{q}}",
+     "{{sg > 0 ? '−' : '+'}}{{n}}"
+    ],
+    [
+     "D.",
+     "{{sg > 0 ? '+' : '−'}}{{n}}",
+     "{{sg > 0 ? '−' : '+'}}{{q}}",
+     "{{sg > 0 ? '+' : '−'}}{{n}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "For the middle charge to be in equilibrium, $Q_1$ and $Q_3$ must be equal (same sign, same size).",
+   "For $Q_1$: the repulsion from $Q_3$ at $2d$ must balance the attraction of $Q_2$ at $d$: $\\dfrac{kQ^2}{4d^2} = \\dfrac{kQq}{d^2} \\Rightarrow q = \\dfrac{Q}{4}$, of opposite sign.",
+   "So {{n}}, {{q}}, {{n}} with the middle one of opposite sign: D. (In A and B the ratio is 2 : 1, not 4 : 1; in C the outer charges differ in sign.)"
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

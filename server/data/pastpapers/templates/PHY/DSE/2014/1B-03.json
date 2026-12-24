@@ -1,0 +1,545 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "vA": {
+    "choice": [
+     15,
+     12,
+     10,
+     16,
+     14
+    ]
+   },
+   "tA": {
+    "choice": [
+     10,
+     8,
+     6,
+     12
+    ]
+   },
+   "vB": {
+    "choice": [
+     20,
+     24,
+     18,
+     25,
+     22
+    ]
+   },
+   "tB": {
+    "choice": [
+     10,
+     8,
+     12,
+     6
+    ]
+   },
+   "t1": {
+    "expr": "tB + 10"
+   },
+   "aA": {
+    "expr": "vA/tA"
+   },
+   "aB": {
+    "expr": "vB/10"
+   },
+   "sA": {
+    "expr": "vA*(t1 - tA/2)"
+   },
+   "sB": {
+    "expr": "vB*5"
+   },
+   "sep": {
+    "expr": "sA - sB"
+   },
+   "tc": {
+    "expr": "t1 + sep/(vB - vA)"
+   },
+   "ra": {
+    "expr": "vA^3"
+   },
+   "rb": {
+    "expr": "vB^3"
+   }
+  },
+  "original": {
+   "vA": 15,
+   "tA": 10,
+   "vB": 20,
+   "tB": 10
+  },
+  "constraints": [
+   "vB > vA + 3",
+   "aB > aA",
+   "tA < t1",
+   "sep > 0",
+   "tc < 58"
+  ],
+  "stem": "Two cars A and B initially at the same position start to travel along the same straight horizontal road. The graph shows how their velocities vary with time: A accelerates uniformly to {{vA}} m s$^{-1}$ in the first {{tA}} s and then moves steadily; B stays at rest until $t$ = {{tB}} s, accelerates uniformly to {{vB}} m s$^{-1}$ at $t$ = {{t1}} s, moves steadily until $t$ = 60 s and then slows down uniformly to rest at $t$ = 80 s.",
+  "figure": {
+   "width": 360,
+   "equal": false,
+   "view": [
+    -7,
+    92,
+    -3.5,
+    30
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      0
+     ],
+     "to": [
+      30,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      0
+     ],
+     "to": [
+      40,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      0
+     ],
+     "to": [
+      50,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      60,
+      0
+     ],
+     "to": [
+      60,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      70,
+      0
+     ],
+     "to": [
+      70,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      80,
+      0
+     ],
+     "to": [
+      80,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      80,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      80,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      80,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      15
+     ],
+     "to": [
+      80,
+      15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      20
+     ],
+     "to": [
+      80,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      25
+     ],
+     "to": [
+      80,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      88,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      29
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -2
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -2
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -2
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -2
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -2
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -2
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      70,
+      -2
+     ],
+     "text": "70"
+    },
+    {
+     "type": "text",
+     "at": [
+      80,
+      -2
+     ],
+     "text": "80"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      15
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      25
+     ],
+     "text": "25"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "tA",
+       "vA"
+      ],
+      [
+       80,
+       "vA"
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "tB",
+       0
+      ],
+      [
+       "t1",
+       "vB"
+      ],
+      [
+       60,
+       "vB"
+      ],
+      [
+       80,
+       0
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      74,
+      "vA + 1.5"
+     ],
+     "text": "car A"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      "vB + 1.5"
+     ],
+     "text": "car B"
+    },
+    {
+     "type": "text",
+     "at": [
+      87,
+      -2.2
+     ],
+     "text": "time / s"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      29
+     ],
+     "text": "velocity / m s⁻¹"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Describe the motion of car A along the whole journey from time $t$ = 0 to $t$ = 80 s.",
+    "answer": "Uniform acceleration from 0 to {{tA}} s; then constant velocity ({{vA}} m s$^{-1}$) from {{tA}} s to 80 s.",
+    "steps": [
+     "0 – {{tA}} s: uniform (constant) acceleration from rest.",
+     "{{tA}} – 80 s: uniform motion at a constant velocity of {{vA}} m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Which car attained the greatest acceleration throughout the journey? Find this acceleration.",
+    "answer": "Car B; {{aB|sf(3)}} m s$^{-2}$",
+    "steps": [
+     "Car B, between {{tB}} s and {{t1}} s, has the steepest slope.",
+     "$a = \\dfrac{ {{vB}} - 0}{ {{t1}} - {{tB}} } = {{aB|sf(3)}}$ m s$^{-2}$ (car A only reaches $\\dfrac{ {{vA}} }{ {{tA}} } = {{aA|sf(3)}}$ m s$^{-2}$)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Sketch (describe) the acceleration-time graph of car B from $t$ = 0 to $t$ = 80 s.",
+    "answer": "0 until {{tB}} s; +{{aB|sf(3)}} m s$^{-2}$ from {{tB}} s to {{t1}} s; 0 from {{t1}} s to 60 s; −{{vB/20|sf(3)}} m s$^{-2}$ from 60 s to 80 s.",
+    "steps": [
+     "Zero while B is at rest and while it moves steadily.",
+     "$+{{aB|sf(3)}}$ m s$^{-2}$ for {{tB}}–{{t1}} s and $-\\dfrac{ {{vB}} }{20} = -{{vB/20|sf(3)}}$ m s$^{-2}$ for 60–80 s: horizontal line segments."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "At $t$ = {{t1}} s, what is the separation between cars A and B?",
+    "answer": "{{sep|sf(3)}} m",
+    "steps": [
+     "Area under A: $\\tfrac{1}{2}({{tA}})({{vA}}) + {{vA}}({{t1}} - {{tA}}) = {{sA|sf(4)}}$ m. Area under B: $\\tfrac{1}{2}(10)({{vB}}) = {{sB}}$ m.",
+     "Separation $= {{sA|sf(4)}} - {{sB}} = {{sep|sf(3)}}$ m."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Deduce the time at which car B catches up with car A.",
+    "answer": "$t$ = {{tc|sf(3)}} s",
+    "steps": [
+     "After $t = {{t1}}$ s, B gains on A at ${{vB}} - {{vA}} = {{vB-vA}}$ m s$^{-1}$: $T = \\dfrac{ {{sep|sf(4)}} }{ {{vB-vA}} } = {{sep/(vB-vA)|sf(3)}}$ s.",
+     "B catches up at $t = {{t1}} + {{sep/(vB-vA)|sf(3)}} = {{tc|sf(3)}}$ s (before B starts slowing down at 60 s)."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Both cars are of similar size and shape. It is known that the total resistive force experienced by each car is proportional to the square of its velocity. Determine the ratio of power output of the engine of car A to that of car B within the period $t$ = {{t1}} s to $t$ = 60 s.",
+    "answer": "{{vA}}³ : {{vB}}³ = {{ra/gcd(ra, rb)}} : {{rb/gcd(ra, rb)}}",
+    "steps": [
+     "At constant velocity the driving force equals the resistance $\\propto v^2$, so $P = Fv \\propto v^3$.",
+     "$P_A : P_B = {{vA}}^3 : {{vB}}^3 = {{ra}} : {{rb}} = {{ra/gcd(ra, rb)}} : {{rb/gcd(ra, rb)}}$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM1",
+  "FM4"
+ ]
+}

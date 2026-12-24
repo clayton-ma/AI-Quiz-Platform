@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N0": {
+    "choice": [
+     3.2e+25,
+     2.8e+25,
+     3.6e+25,
+     4e+25,
+     2.5e+25
+    ]
+   },
+   "ty": {
+    "choice": [
+     36,
+     30,
+     40,
+     25,
+     45
+    ]
+   },
+   "k": {
+    "expr": "log(2)/(87.74*3.16e7)"
+   },
+   "A0": {
+    "expr": "k*N0"
+   },
+   "Pw": {
+    "expr": "A0*5.5e6*1.60e-19"
+   },
+   "pc": {
+    "expr": "100*0.5^(ty/87.74)"
+   }
+  },
+  "original": {
+   "N0": 3.2e+25,
+   "ty": 36
+  },
+  "stem": "Voyager I is a space probe designed by NASA to operate for over ten years in space. It was equipped with a radioisotope thermoelectric generator (RTG) which converts the energy released from the decay of a radioactive source into electrical power. Voyager I operates with a plutonium-238 source that undergoes α-decay.\nWhen Voyager I was launched, the number of plutonium-238 atoms in the source was ${{N0|sci(2)}}$. Given: half-life of plutonium-238 = 87.74 years. Take 1 year $= 3.16 \\times 10^7$ s.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "The plutonium-238 source is sealed inside a thin metallic casing of the RTG. A NASA staff member handles the RTG with bare hands. Explain why this is fine.",
+    "answer": "The α particles are stopped by the thin metal casing.",
+    "steps": [
+     "α particles have a very short range / low penetrating power and are completely absorbed by the casing."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Find the activity, in Bq, of the plutonium source at the time of launch.",
+    "answer": "${{A0|sci(3)}}$ Bq",
+    "steps": [
+     "$k = \\dfrac{\\ln 2}{t_{1/2}} = \\dfrac{0.693}{87.74 \\times 3.16 \\times 10^7} = {{k|sci(3)}}$ s$^{-1}$.",
+     "$A = kN = {{k|sci(3)}} \\times {{N0|sci(2)}} = {{A0|sci(3)}}$ Bq."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "When a plutonium-238 atom decays, it releases 5.5 MeV of energy. Estimate the power, in kW, delivered by the source at the time of launch.",
+    "answer": "{{Pw/1000|sf(3)}} kW",
+    "steps": [
+     "Power = energy per decay × activity $= 5.5 \\times 10^6 \\times 1.60 \\times 10^{-19} \\times {{A0|sci(3)}} = {{Pw|sf(4)}}$ W $\\approx {{Pw/1000|sf(3)}}$ kW."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Suppose the RTG of Voyager I is still in operation {{ty}} years after launch. Estimate the corresponding power delivered by the plutonium source, expressed as a percentage of the power delivered at the time of launch.",
+    "answer": "{{pc|sf(3)}}%",
+    "steps": [
+     "Power $\\propto$ activity $\\propto N$, and $N = N_0\\left(\\tfrac{1}{2}\\right)^{t/t_{1/2}}$.",
+     "Percentage $= \\left(\\tfrac{1}{2}\\right)^{ {{ty}}/87.74} \\times 100\\% = {{pc|sf(3)}}\\%$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mP": {
+    "choice": [
+     0.05,
+     0.1,
+     0.08,
+     0.2,
+     0.15
+    ]
+   },
+   "mQ": {
+    "choice": [
+     0.68,
+     0.5,
+     0.9,
+     0.35,
+     0.75
+    ]
+   }
+  },
+  "original": {
+   "mP": 0.05,
+   "mQ": 0.68
+  },
+  "stem": "An object is made up of two different materials P and Q of 1 cm equal thickness, side by side along the beam. The linear attenuation coefficients of P and Q for X-rays are {{mP}} cm$^{-1}$ and {{mQ}} cm$^{-1}$ respectively. An X-ray beam of intensity $I_0$ is incident on the object and emerges from the object with an intensity I. Which of the following expressions gives the ratio $\\dfrac{I}{I_0}$?",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -2.4,
+    4.6,
+    -0.6,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      1
+     ],
+     "to": [
+      -0.1,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      1.4
+     ],
+     "text": "I₀"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      1
+     ],
+     "to": [
+      4,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.4
+     ],
+     "text": "I"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{ {{mP}} }{ {{mQ}} }$",
+   "$\\dfrac{({{mQ}} - {{mP}})^2}{({{mQ}} + {{mP}})^2}$",
+   "$e^{-\\frac{ {{mP}} }{ {{mQ}} }}$",
+   "$e^{-({{mP}} + {{mQ}})}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Through P: $I_1 = I_0e^{-{{mP}}(1)}$. Through Q: $I = I_1e^{-{{mQ}}(1)}$.",
+   "$\\dfrac{I}{I_0} = e^{-({{mP}} + {{mQ}})} = {{exp(-(mP + mQ))|sf(3)}}$. (Option B is the reflection coefficient formula, which applies to impedances, not attenuation.)"
+  ]
+ }
+}

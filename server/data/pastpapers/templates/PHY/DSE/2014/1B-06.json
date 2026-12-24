@@ -1,0 +1,580 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     20,
+     15,
+     25,
+     30
+    ]
+   },
+   "m": {
+    "choice": [
+     0.4,
+     0.3,
+     0.5,
+     0.35
+    ]
+   },
+   "yA": {
+    "expr": "0.4*f"
+   },
+   "py": {
+    "expr": "f*m"
+   }
+  },
+  "original": {
+   "f": 20,
+   "m": 0.4
+  },
+  "constraints": [
+   "py + 2 < 24"
+  ],
+  "stem": "XY is the principal axis of a thin spherical lens L while A, B are two parallel rays coming from a point P of a distant object (NOT shown). Ray B passes through the optical centre of L; ray A meets the lens {{yA}} cm above the axis and part of its refracted path is shown. Ray R, parallel to A and B, meets the lens {{35*m}} cm above the axis. Each grid square is 5 cm.",
+  "figure": {
+   "width": 380,
+   "equal": true,
+   "view": [
+    -42,
+    42,
+    -22,
+    28
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      -20
+     ],
+     "to": [
+      -40,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -35,
+      -20
+     ],
+     "to": [
+      -35,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      -20
+     ],
+     "to": [
+      -30,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -25,
+      -20
+     ],
+     "to": [
+      -25,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -20,
+      -20
+     ],
+     "to": [
+      -20,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -15,
+      -20
+     ],
+     "to": [
+      -15,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -10,
+      -20
+     ],
+     "to": [
+      -10,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      -20
+     ],
+     "to": [
+      -5,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -20
+     ],
+     "to": [
+      0,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -20
+     ],
+     "to": [
+      5,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -20
+     ],
+     "to": [
+      10,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      -20
+     ],
+     "to": [
+      15,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -20
+     ],
+     "to": [
+      20,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      -20
+     ],
+     "to": [
+      25,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -20
+     ],
+     "to": [
+      30,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      -20
+     ],
+     "to": [
+      35,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      -20
+     ],
+     "to": [
+      40,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      -20
+     ],
+     "to": [
+      40,
+      -20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      -15
+     ],
+     "to": [
+      40,
+      -15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      -10
+     ],
+     "to": [
+      40,
+      -10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      -5
+     ],
+     "to": [
+      40,
+      -5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      0
+     ],
+     "to": [
+      40,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      5
+     ],
+     "to": [
+      40,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      10
+     ],
+     "to": [
+      40,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      15
+     ],
+     "to": [
+      40,
+      15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      20
+     ],
+     "to": [
+      40,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      25
+     ],
+     "to": [
+      40,
+      25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      0
+     ],
+     "to": [
+      40,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -41.5,
+      0
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      41.5,
+      0
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "component",
+     "kind": "lens",
+     "from": [
+      0,
+      -20
+     ],
+     "to": [
+      0,
+      25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      26.5
+     ],
+     "text": "L"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -35,
+      "-35*m"
+     ],
+     "to": [
+      -15,
+      "-15*m"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -15,
+      "-15*m"
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -37,
+      "-35*m"
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -35,
+      "yA - 35*m"
+     ],
+     "to": [
+      -15,
+      "yA - 15*m"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -15,
+      "yA - 15*m"
+     ],
+     "to": [
+      0,
+      "yA"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "yA"
+     ],
+     "to": [
+      "0.35*f",
+      "yA + 0.35*(py - yA)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -37,
+      "yA - 35*m"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -35,
+      0
+     ],
+     "to": [
+      -15,
+      "20*m"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -15,
+      "20*m"
+     ],
+     "to": [
+      0,
+      "35*m"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -36.5,
+      1.8
+     ],
+     "text": "R"
+    }
+   ],
+   "caption": "Figure 6.1",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "What kind of lens is L? Explain.",
+    "answer": "Convex (converging): the refracted ray A bends towards the principal axis / converges.",
+    "steps": [
+     "Ray A is bent towards the axis after passing through the lens, so the lens converges light: a convex lens."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Locate the image of P (denote it as point P′).",
+    "answer": "Where the refracted A meets B (undeviated): {{f}} cm behind the lens, {{py|sf(3)}} cm from the axis.",
+    "steps": [
+     "Ray B passes through the optical centre undeviated; extend it.",
+     "Extend the refracted ray A; the two meet at P′, {{f}} cm behind the lens and ${{f}} \\times {{m}} = {{py|sf(3)}}$ cm from the axis (on the line of B)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Hence, determine the focal length of the lens.",
+    "answer": "{{f}} cm",
+    "steps": [
+     "Parallel rays from a distant object meet in the focal plane, so the distance of P′ from the lens is the focal length: $f = {{f}}$ cm."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "R is a ray coming from the same point P; complete its path after passing through the lens.",
+    "answer": "From the lens it passes through P′.",
+    "steps": [
+     "All rays from P converge to its image, so R is refracted to pass through P′."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Based on the situation shown in the ray diagram, describe a simple experimental method to determine the focal length of lens L.",
+    "answer": "Form a sharp image of a distant object on a screen; the lens-to-screen distance is f.",
+    "steps": [
+     "Use the lens to form a sharp image of a distant object (e.g. a far window) on a screen.",
+     "Measure the distance between the lens and the screen: this is the focal length."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

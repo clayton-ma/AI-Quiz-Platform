@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dv": {
+    "choice": [
+     50,
+     30,
+     40,
+     20,
+     60
+    ]
+   },
+   "bl": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "dr": {
+    "expr": "656*dv/410"
+   },
+   "sg": {
+    "expr": "bl == 0 ? -1 : 1"
+   }
+  },
+  "original": {
+   "dv": 50,
+   "bl": 0
+  },
+  "stem": "The violet line (410 nm) of the hydrogen spectrum from a distant celestial body is {{bl == 0 ? 'blue' : 'red'}} shifted and its wavelength appears {{dv}} nm {{bl == 0 ? 'shorter' : 'longer'}} when observed. What is the observed wavelength of the red line (656 nm) from the same source?",
+  "choices": [
+   {
+    "text": "{{656 - dr|dp(0)}} nm",
+    "value": "656 - dr"
+   },
+   {
+    "text": "{{656 - dv}} nm",
+    "value": "656 - dv"
+   },
+   {
+    "text": "{{656 + dv}} nm",
+    "value": "656 + dv"
+   },
+   {
+    "text": "{{656 + dr|dp(0)}} nm",
+    "value": "656 + dr"
+   }
+  ],
+  "correct": "bl == 0 ? 0 : 3",
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{v}{c}$ is the same for every line: $\\dfrac{ {{dv}} }{410} = \\dfrac{\\Delta\\lambda_r}{656} \\Rightarrow \\Delta\\lambda_r = {{dr|dp(0)}}$ nm.",
+   "Observed wavelength $= 656 {{bl == 0 ? '-' : '+'}} {{dr|dp(0)}} = {{656 + sg*dr|dp(0)}}$ nm."
+  ]
+ }
+}

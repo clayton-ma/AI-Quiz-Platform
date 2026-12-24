@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Vb": {
+    "choice": [
+     6000,
+     5000,
+     7000,
+     7500
+    ]
+   },
+   "s": {
+    "choice": [
+     120,
+     100,
+     150,
+     200
+    ]
+   },
+   "p": {
+    "choice": [
+     156,
+     160,
+     150,
+     170,
+     155
+    ]
+   },
+   "V0": {
+    "expr": "p*Vb/100"
+   },
+   "Va": {
+    "expr": "V0 - Vb"
+   },
+   "n": {
+    "expr": "ceil(Va/s - 1e-9)"
+   }
+  },
+  "original": {
+   "Vb": 6000,
+   "s": 120,
+   "p": 156
+  },
+  "constraints": [
+   "n >= 10",
+   "n <= 45"
+  ],
+  "stem": "A basketball is connected to an air pump via a short rubber tubing. By pushing the piston inward, the pump can compress {{s}} cm$^3$ of air inside its barrel at atmospheric pressure and room temperature into the basketball for each stroke.\nInitially the volume of air inside the basketball is {{Vb}} cm$^3$ and is at equilibrium with the atmospheric pressure 100 kPa. The basketball has to be pumped to a pressure of {{p}} kPa for an official match. Throughout the pumping process, the temperature of the basketball and the surroundings is maintained at room temperature, which is constant. For each stroke, the valves of the pump allow the air in the barrel to be completely pumped into the basketball and prevent it from going back into the barrel when the piston is pulled outward.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Show that {{Va}} cm$^3$ of air, originally at atmospheric pressure, is required to be pumped into the basketball until its pressure is suitable for an official match. Assume that the volume of the basketball remains unchanged at {{Vb}} cm$^3$.",
+    "answer": "$V_0 = {{V0}}$ cm$^3$, so {{V0}} − {{Vb}} = {{Va}} cm$^3$",
+    "steps": [
+     "All the air finally in the ball, at 100 kPa, would occupy $V_0$: $p_1V_1 = p_0V_0 \\Rightarrow ({{p}})({{Vb}}) = (100)V_0$",
+     "$V_0 = {{V0}}$ cm$^3$.",
+     "Air to be pumped in $= {{V0}} - {{Vb}} = {{Va}}$ cm$^3$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Hence estimate the minimum number of strokes needed to pump the basketball to the required pressure.",
+    "answer": "{{n}}",
+    "steps": [
+     "$\\dfrac{ {{Va}} }{ {{s}} } = {{Va/s|sf(4)}}$, so at least {{n}} strokes."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Use kinetic theory of an ideal gas to explain the increase of pressure inside the basketball when air is pumped into it.",
+    "answer": "Same volume and temperature (same molecular speeds) but more molecules, so more collisions with the wall per unit time.",
+    "steps": [
+     "The volume and the temperature (hence the average kinetic energy / speed of the molecules) are unchanged.",
+     "The number of air molecules increases, so the molecules hit the inner wall more frequently: the force per unit area (pressure) increases."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

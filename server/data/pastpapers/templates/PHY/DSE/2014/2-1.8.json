@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "(For questions 1.7 and 1.8) The diagram shows the spectra of radiation from stars X and Y with their peaks lying at the same wavelength; X's curve is higher than Y's at every wavelength. Which statement is correct?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -0.3,
+    6.4,
+    -0.12,
+    1.25
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "150*(x^-5)/(exp(5/x) - 1)",
+     "domain": [
+      0.4,
+      6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "75*(x^-5)/(exp(5/x) - 1)",
+     "domain": [
+      0.4,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.08
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.56
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.08
+     ],
+     "text": "wavelength"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.2
+     ],
+     "text": "intensity"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Star X is smaller than star Y.",
+   "Star X is bigger than star Y.",
+   "Star X and star Y are of the same size.",
+   "The information is not sufficient to make a comparison of the size of stars X and Y."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The two stars have the same temperature (same peak wavelength), so each unit area emits the same power (Stefan's law).",
+   "X emits more radiation in total (larger area under the curve), so X has the larger surface area: X is bigger. (The spectra are taken as the stars' total emitted radiation.)"
+  ]
+ }
+}

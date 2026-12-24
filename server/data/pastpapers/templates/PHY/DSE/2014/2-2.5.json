@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     3.41,
+     3.2,
+     3.6,
+     3,
+     3.8
+    ]
+   },
+   "K": {
+    "choice": [
+     0.54,
+     0.8,
+     0.4,
+     0.65,
+     0.3
+    ]
+   },
+   "ph": {
+    "expr": "E - K"
+   },
+   "f0": {
+    "expr": "ph*1.6e-19/6.63e-34"
+   }
+  },
+  "original": {
+   "E": 3.41,
+   "K": 0.54
+  },
+  "stem": "When photons each of energy {{E}} eV are incident on a metal surface, the maximum kinetic energy of the photoelectrons emitted is {{K}} eV. What is the threshold frequency of this metal?",
+  "choices": [
+   {
+    "text": "${{ph/6.63e-34|sci(3)}}$ Hz",
+    "value": "ph/6.63e-34"
+   },
+   {
+    "text": "${{(E+K)*1.6e-19/6.63e-34|sci(3)}}$ Hz",
+    "value": "(E+K)*1.6e-19/6.63e-34"
+   },
+   {
+    "text": "${{E*1.6e-19/6.63e-34|sci(3)}}$ Hz",
+    "value": "E*1.6e-19/6.63e-34"
+   },
+   {
+    "text": "${{f0|sci(3)}}$ Hz",
+    "value": "f0"
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Work function $\\phi = {{E}} - {{K}} = {{ph|sf(3)}}$ eV.",
+   "$f_0 = \\dfrac{\\phi}{h} = \\dfrac{ {{ph|sf(3)}} \\times 1.6 \\times 10^{-19}}{6.63 \\times 10^{-34}} = {{f0|sci(3)}}$ Hz."
+  ]
+ }
+}

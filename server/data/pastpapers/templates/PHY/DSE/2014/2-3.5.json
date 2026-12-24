@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lb": {
+    "choice": [
+     20,
+     15,
+     25,
+     30,
+     10
+    ]
+   },
+   "v1": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     1.5,
+     3
+    ]
+   },
+   "t1": {
+    "choice": [
+     2,
+     1,
+     3,
+     4
+    ]
+   },
+   "t2": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "ef": {
+    "choice": [
+     30,
+     25,
+     40,
+     35
+    ]
+   },
+   "v2": {
+    "expr": "k*v1"
+   },
+   "Pa": {
+    "expr": "ef/100*0.5*Lb^2*(v1^3*t1 + v2^3*t2)/(t1 + t2)"
+   }
+  },
+  "original": {
+   "Lb": 20,
+   "v1": 1,
+   "k": 2,
+   "t1": 2,
+   "t2": 1,
+   "ef": 30
+  },
+  "constraints": [
+   "t1 != t2",
+   "v2 <= 6"
+  ],
+  "stem": "A wind turbine generator experiences wind blowing normal to it with variable speed such that the wind speed is {{v1}} m s$^{-1}$ for the first {{t1}} {{t1 == 1 ? 'minute' : 'minutes'}} and {{v2}} m s$^{-1}$ for the next {{t2}} {{t2 == 1 ? 'minute' : 'minutes'}}. What is its average power output, in W, for this period of {{t1 + t2}} minutes if the overall efficiency of the generator is {{ef}}% and the length of each blade is {{Lb}} m? Given: ρ = density of air in kg m$^{-3}$.",
+  "choices": [
+   {
+    "text": "${{0.9*Pa|sf(3)}}\\pi\\rho$",
+    "value": "0.9*Pa"
+   },
+   {
+    "text": "${{Pa|sf(3)}}\\pi\\rho$",
+    "value": "Pa"
+   },
+   {
+    "text": "${{3*Pa|sf(3)}}\\pi\\rho$",
+    "value": "3*Pa"
+   },
+   {
+    "text": "${{Pa*100/ef|sf(3)}}\\pi\\rho$",
+    "value": "Pa*100/ef"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Wind power through the swept area $A = \\pi L^2$: $P = \\tfrac{1}{2}\\rho A v^3 = \\tfrac{1}{2}\\rho\\pi({{Lb}})^2 v^3 = {{Lb^2/2}}\\pi\\rho v^3$.",
+   "Energy input in {{t1 + t2}} min (time in minutes) $\\propto {{Lb^2/2}}\\pi\\rho({{v1}}^3 \\times {{t1}} + {{v2}}^3 \\times {{t2}}) = {{Lb^2/2*(v1^3*t1 + v2^3*t2)|sf(4)}}\\pi\\rho$ (W min).",
+   "Average output $= {{ef/100}} \\times \\dfrac{ {{Lb^2/2*(v1^3*t1 + v2^3*t2)|sf(4)}}\\pi\\rho}{ {{t1 + t2}} } = {{Pa|sf(3)}}\\pi\\rho$ W. (Forgetting the efficiency gives ${{Pa*100/ef|sf(3)}}\\pi\\rho$.)"
+  ]
+ }
+}

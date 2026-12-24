@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "(For questions 1.7 and 1.8) The diagram shows the spectra of radiation from stars X and Y with their peaks lying at the same wavelength; X's curve is higher than Y's at every wavelength. Which statement is correct?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -0.3,
+    6.4,
+    -0.12,
+    1.25
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "150*(x^-5)/(exp(5/x) - 1)",
+     "domain": [
+      0.4,
+      6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "75*(x^-5)/(exp(5/x) - 1)",
+     "domain": [
+      0.4,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.08
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.56
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.08
+     ],
+     "text": "wavelength"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.2
+     ],
+     "text": "intensity"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Surface temperature of X > Surface temperature of Y",
+   "Surface temperature of X < Surface temperature of Y",
+   "Surface temperature of X = Surface temperature of Y",
+   "The information is not sufficient to make a comparison of the surface temperature of X and Y."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Wien's law: $\\lambda_{max}T = \\text{constant}$. The peaks are at the same wavelength, so the surface temperatures are equal."
+  ]
+ }
+}

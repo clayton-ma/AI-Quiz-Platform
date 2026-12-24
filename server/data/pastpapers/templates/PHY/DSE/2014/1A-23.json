@@ -1,0 +1,200 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "a": {
+    "expr": "[2, 1, 3, 1, 3, 2][ti]"
+   },
+   "b": {
+    "expr": "[3, 2, 4, 3, 2, 1][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The figure shows the location of an isolated point charge +Q at a corner of a square grid; Y is {{a}} square(s) from +Q along one grid line and X is {{b}} square(s) from +Q along the other. If the electric potential at X is V, what is the electric potential at Y?",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -0.8,
+    4.6,
+    -0.8,
+    4.4
+   ],
+   "points": {
+    "Y": [
+     0,
+     "a"
+    ],
+    "X": [
+     "b",
+     0
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.14
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      -0.45
+     ],
+     "text": "+Q"
+    },
+    {
+     "type": "point",
+     "at": "Y",
+     "label": "Y",
+     "pos": "ne"
+    },
+    {
+     "type": "point",
+     "at": "X",
+     "label": "X",
+     "pos": "ne"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{ {{a}} }{ {{b}} }V$",
+   "$\\dfrac{ {{b}} }{ {{a}} }V$",
+   "$\\dfrac{ {{a^2}} }{ {{b^2}} }V$",
+   "$\\dfrac{ {{b^2}} }{ {{a^2}} }V$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$V = \\dfrac{Q}{4\\pi\\varepsilon_0 r} \\propto \\dfrac{1}{r}$.",
+   "$\\dfrac{V_Y}{V} = \\dfrac{r_X}{r_Y} = \\dfrac{ {{b}} }{ {{a}} } \\Rightarrow V_Y = \\dfrac{ {{b}} }{ {{a}} }V$."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

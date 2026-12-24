@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "kc": {
+    "choice": [
+     2,
+     2.5,
+     4,
+     5
+    ]
+   },
+   "Wt": {
+    "choice": [
+     5,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "dh": {
+    "choice": [
+     0.5,
+     0.4,
+     0.8,
+     1,
+     0.6
+    ]
+   },
+   "ay": {
+    "choice": [
+     0.5,
+     0.6,
+     0.8,
+     0.9,
+     0.3
+    ]
+   },
+   "dF": {
+    "expr": "kc*dh"
+   },
+   "Tn": {
+    "expr": "Wt + dF"
+   },
+   "a": {
+    "expr": "dF/Wt*9.81"
+   }
+  },
+  "original": {
+   "kc": 2,
+   "Wt": 5,
+   "dh": 0.5,
+   "ay": 0.5
+  },
+  "constraints": [
+   "a < 6"
+  ],
+  "stem": "An accelerometer is a device for measuring acceleration. In a simple accelerometer, an object of mass M is suspended by a spring balance inside a box. If the box is at rest without acceleration, the object is h above the bottom of the box. When the box accelerates upward, h decreases; when the box accelerates downward, h increases. Since the tension of the spring balance is directly proportional to its extension, we can determine the magnitude and direction of the box's acceleration by measuring h.\nElectronic accelerometers employing similar principles are used in smart phones. A phone in vertical orientation senses the acceleration due to gravity along its Y axis, $a_Y = -g$. When the phone is rotated about a horizontal axis perpendicular to both its X and Y axes by more than 45°, ‘portrait display’ changes to ‘landscape display’.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Draw (describe) a labelled free-body diagram showing the forces acting on the object when the box accelerates upward with acceleration a. Explain why h decreases in this case.",
+    "answer": "Tension T upward, weight Mg downward, T > Mg; the larger tension stretches the spring more, so h decreases.",
+    "steps": [
+     "Two forces: the tension $T$ of the spring balance (upwards) and the weight $Mg$ (downwards).",
+     "Newton's second law: $T - Mg = Ma \\Rightarrow T = Mg + Ma > Mg$, the tension at rest.",
+     "A larger tension means a larger extension of the spring, so the object is lower and h decreases."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The scale of the spring balance is calibrated such that the pointer moves 1 cm for a change of {{kc}} N of force. The weight of the object is {{Wt}} N. If h decreases by {{dh}} cm compared to the situation at rest, what is the reading of the balance? Hence find the magnitude of the corresponding acceleration of the box. (acceleration due to gravity $g = 9.81$ m s$^{-2}$)",
+    "answer": "{{Tn|sf(3)}} N; {{a|sf(3)}} m s$^{-2}$ (upward)",
+    "steps": [
+     "Change in reading $= {{kc}} \\times {{dh}} = {{dF|sf(3)}}$ N, so the reading is ${{Wt}} + {{dF|sf(3)}} = {{Tn|sf(3)}}$ N.",
+     "$T - Mg = Ma$ with $M = \\dfrac{ {{Wt}} }{g}$: ${{dF|sf(3)}} = \\dfrac{ {{Wt}} }{9.81}a$",
+     "$a = {{a|sf(3)}}$ m s$^{-2}$ upwards."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "What would the kind of display be if the phone is rotated clockwise until the acceleration $a_Y$ sensed by the accelerometer along the rotated Y axis is $-{{ay}}g$? Explain.",
+    "answer": "{{ay < 0.7071 ? 'Landscape' : 'Portrait'}} display.",
+    "steps": [
+     "At a rotation of 45°, $a_Y = -g\\cos 45° = -0.71g$.",
+     "{{ay < 0.7071 ? 'Here |a_Y| is smaller than 0.71g, so the phone has turned through more than 45°: landscape display.' : 'Here |a_Y| is larger than 0.71g, so the phone has turned through less than 45°: portrait display remains.'}}"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Under normal operation, which of the following statements about a pressurized water reactor (PWR) of a nuclear power plant is/are correct?\n(1) The coolant which carries energy away from the reactor is radioactive.\n(2) The steam that drives the turbine is radioactive.\n(3) The cooling water discharged into the sea from the nuclear power plant contains some radioactive substances of the reactor.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the primary coolant passes through the core and becomes radioactive.",
+   "(2) Incorrect: the steam is in a separate secondary circuit, heated through the heat exchanger.",
+   "(3) Incorrect: the sea water in the condenser never mixes with the reactor water."
+  ]
+ }
+}

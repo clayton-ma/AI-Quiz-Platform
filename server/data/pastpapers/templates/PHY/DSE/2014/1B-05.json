@@ -1,0 +1,214 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "choice": [
+     30,
+     25,
+     35,
+     40,
+     20
+    ]
+   },
+   "be": {
+    "choice": [
+     54,
+     52,
+     56,
+     58,
+     50
+    ]
+   },
+   "n": {
+    "expr": "cosd(al)/cosd(be)"
+   },
+   "cr": {
+    "expr": "asin(1/n)*180/pi"
+   },
+   "xq": {
+    "expr": "tand(be)"
+   }
+  },
+  "original": {
+   "al": 30,
+   "be": 54
+  },
+  "constraints": [
+   "n > 1.4",
+   "n < 1.75",
+   "be > cr + 3",
+   "xq < 2.6"
+  ],
+  "stem": "The figure shows the cross-section of a glass block ABC. ABC is a quarter circle with its centre at A. A ray of red light is incident at P on face AB, making an angle of {{al}}° with AB, and the refracted ray, making an angle of {{be}}° with AB, strikes the face AC at Q.",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -1.4,
+    3.4,
+    -3.3,
+    0.6
+   ],
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     -3
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "P": [
+     0,
+     -1
+    ],
+    "Q": [
+     "xq",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -3
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3,
+     "from": 270,
+     "to": 360
+    },
+    {
+     "type": "point",
+     "at": "P",
+     "label": "P",
+     "pos": "w"
+    },
+    {
+     "type": "point",
+     "at": "Q",
+     "label": "Q",
+     "pos": "n"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-1.6*sind(al)",
+      "-1 - 1.6*cosd(al)"
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      "xq",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      -1.6
+     ],
+     "text": "{{al}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      -0.55
+     ],
+     "text": "{{be}}°"
+    }
+   ],
+   "caption": "Figure 5.1",
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate the refractive index of the glass for red light.",
+    "answer": "{{n|sf(3)}}",
+    "steps": [
+     "Angle of incidence $= 90° - {{al}}° = {{90-al}}°$; angle of refraction $= 90° - {{be}}° = {{90-be}}°$.",
+     "$n = \\dfrac{\\sin {{90-al}}°}{\\sin {{90-be}}°} = {{n|sf(3)}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Explain why the ray is totally reflected when it strikes the face AC at Q.",
+    "answer": "Angle of incidence {{be}}° > critical angle {{cr|sf(3)}}°.",
+    "steps": [
+     "Critical angle: $\\sin c = \\dfrac{1}{n} = \\dfrac{1}{ {{n|sf(3)}} } \\Rightarrow c = {{cr|sf(3)}}°$.",
+     "AC is perpendicular to AB, so the angle of incidence at Q is {{be}}°, greater than $c$: total internal reflection occurs."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Describe the subsequent path of the ray until it finally emerges from the block to the air.",
+    "answer": "Reflected at Q (angle of reflection {{be}}°) towards the curved face BC, where it emerges bending away from the normal (the radius).",
+    "steps": [
+     "At Q the angle of reflection equals the angle of incidence ({{be}}°).",
+     "The reflected ray meets the curved surface BC; the normal there is the radius through A. It leaves the glass bending away from that normal."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 1,
+    "text": "If the incident ray is a ray of white light, what can be observed when it finally emerges from the block?",
+    "answer": "A spectrum (dispersion into different colours).",
+    "steps": [
+     "Different colours have different refractive indices, so the white light splits into a spectrum."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

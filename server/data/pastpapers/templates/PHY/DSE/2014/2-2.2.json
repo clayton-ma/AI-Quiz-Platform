@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "There are dark lines in the spectrum of sunlight. Which of the following statements are correct?\n(1) They are due to the absorption of certain wavelengths of light by the atoms in the Sun's atmosphere.\n(2) Light absorbed by the atoms in the Sun's atmosphere is then re-emitted in all directions.\n(3) The kinds of atoms present in the Sun's atmosphere can be deduced by the characteristics of the dark lines.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Atoms in the cooler solar atmosphere absorb particular wavelengths.",
+   "(2) The energy is re-emitted in all directions, so little of it continues towards us: the lines look dark.",
+   "(3) Each element has its own set of lines, so the elements can be identified. All correct."
+  ]
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An ultrasound transducer is placed on the skin (with gel) to perform an A-scan through layers of fat, bone and fat; X is the fat–bone interface and Y is the bone–fat interface behind it. The signal received contains two spikes P and Q as shown. Which of the following statements is/are correct?\n(1) There is almost no reflection from interface Y because the bone absorbs nearly all of the ultrasound.\n(2) There is almost no reflection from interface Y because interface X reflects nearly all of the ultrasound.\n(3) The spikes P and Q correspond to the reflections at interfaces X and Y respectively.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -0.6,
+    10.4,
+    -3.6,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0.4
+      ],
+      [
+       0.7,
+       0.4
+      ],
+      [
+       0.7,
+       2.2
+      ],
+      [
+       0,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      2.6
+     ],
+     "text": "transducer"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.7,
+       0.4
+      ],
+      [
+       1.1,
+       0.4
+      ],
+      [
+       1.1,
+       2.2
+      ],
+      [
+       0.7,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      0
+     ],
+     "text": "gel"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.1,
+       0.4
+      ],
+      [
+       1.6,
+       0.4
+      ],
+      [
+       1.6,
+       2.2
+      ],
+      [
+       1.1,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.5
+     ],
+     "text": "skin"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.6,
+       0.4
+      ],
+      [
+       3.6,
+       0.4
+      ],
+      [
+       3.6,
+       2.2
+      ],
+      [
+       1.6,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1.3
+     ],
+     "text": "fat"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.6,
+       0.4
+      ],
+      [
+       6.4,
+       0.4
+      ],
+      [
+       6.4,
+       2.2
+      ],
+      [
+       3.6,
+       2.2
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      1.3
+     ],
+     "text": "bone"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.4,
+       0.4
+      ],
+      [
+       8.4,
+       0.4
+      ],
+      [
+       8.4,
+       2.2
+      ],
+      [
+       6.4,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.4,
+      1.3
+     ],
+     "text": "fat"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      2.6
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      2.6
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3
+     ],
+     "to": [
+      9.6,
+      -3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3
+     ],
+     "to": [
+      0,
+      -0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9.4,
+      -3.4
+     ],
+     "text": "time"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3
+     ],
+     "to": [
+      0.4,
+      -3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      -3
+     ],
+     "to": [
+      0.5,
+      -1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      -1.2
+     ],
+     "to": [
+      0.6,
+      -3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      -1.1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      -3
+     ],
+     "to": [
+      3.3,
+      -1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.3,
+      -1.4
+     ],
+     "to": [
+      3.4,
+      -3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.55,
+      -1.3
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The acoustic impedance of bone is much larger than that of fat, so interface X reflects nearly all the ultrasound and almost none reaches Y: (2) is correct and (1) is wrong.",
+   "P is the echo from the skin–fat boundary near the transducer and Q is the echo from X, so (3) is wrong."
+  ]
+ }
+}

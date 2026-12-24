@@ -1,0 +1,391 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T0": {
+    "choice": [
+     20,
+     10,
+     25,
+     15,
+     30
+    ]
+   },
+   "Tm": {
+    "choice": [
+     80,
+     70,
+     60,
+     90
+    ]
+   },
+   "t1": {
+    "choice": [
+     2,
+     3,
+     1,
+     4
+    ]
+   },
+   "t2": {
+    "choice": [
+     8,
+     9,
+     7,
+     10,
+     6
+    ]
+   },
+   "c": {
+    "choice": [
+     800,
+     900,
+     500,
+     600,
+     400
+    ]
+   },
+   "pm": {
+    "expr": "c*(Tm-T0)/(t1*60)"
+   },
+   "L": {
+    "expr": "pm*(t2-t1)*60/1000"
+   }
+  },
+  "original": {
+   "T0": 20,
+   "Tm": 80,
+   "t1": 2,
+   "t2": 8,
+   "c": 800
+  },
+  "constraints": [
+   "t2 - t1 >= 3",
+   "Tm - T0 >= 30",
+   "t2 <= 10"
+  ],
+  "stem": "An electric heater of constant power is used to heat a solid substance X which is insulated from the surroundings. The variation of its temperature $\\theta$ with time $t$ is shown: X is heated from {{T0}} °C to its melting point {{Tm}} °C in the first {{t1}} min, and its temperature stays at {{Tm}} °C until $t$ = {{t2}} min. X has a specific heat capacity of {{c}} J kg$^{-1}$ °C$^{-1}$ in its solid state. What is the specific latent heat of fusion of X?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -2.2,
+    13.5,
+    -14,
+    112
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      12.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      108
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -7
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -7
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -7
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -7
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -7
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      -7
+     ],
+     "text": "12"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      40
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      60
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      80
+     ],
+     "text": "80"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      100
+     ],
+     "text": "100"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      12,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      20
+     ],
+     "to": [
+      12,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      40
+     ],
+     "to": [
+      12,
+      40
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      60
+     ],
+     "to": [
+      12,
+      60
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      80
+     ],
+     "to": [
+      12,
+      80
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      100
+     ],
+     "to": [
+      12,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       "T0"
+      ],
+      [
+       "t1",
+       "Tm"
+      ],
+      [
+       "t2",
+       "Tm"
+      ],
+      [
+       "t2 + 2.5",
+       "Tm + 10"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      12.8,
+      -7
+     ],
+     "text": "t / min"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      109
+     ],
+     "text": "θ / °C"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{L|sf(3)}} kJ kg$^{-1}$",
+    "value": "L"
+   },
+   {
+    "text": "{{pm*t2*60/1000|sf(3)}} kJ kg$^{-1}$",
+    "value": "pm*t2*60/1000"
+   },
+   {
+    "text": "{{L*1.403|sf(3)}} kJ kg$^{-1}$",
+    "value": "L*1.403"
+   },
+   {
+    "text": "Answer cannot be found as both the mass of X and the power of the heater are not known.",
+    "value": "-1"
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Solid heating: $Pt_1 = mc\\Delta\\theta \\Rightarrow \\dfrac{P}{m} = \\dfrac{ {{c}} \\times ({{Tm}} - {{T0}})}{ {{t1}} \\times 60} = {{pm|sf(4)}}$ W kg$^{-1}$.",
+   "Melting lasts ${{t2}} - {{t1}} = {{t2-t1}}$ min: $l = \\dfrac{P}{m}\\,t = {{pm|sf(4)}} \\times {{(t2-t1)*60}} = {{L*1000|sf(4)}}$ J kg$^{-1}$ $= {{L|sf(3)}}$ kJ kg$^{-1}$."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

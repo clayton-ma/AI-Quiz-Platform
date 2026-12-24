@@ -1,0 +1,238 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     64,
+     60,
+     72,
+     80,
+     56
+    ]
+   },
+   "Tr": {
+    "choice": [
+     0.4,
+     0.45,
+     0.5,
+     0.36,
+     0.48
+    ]
+   },
+   "v": {
+    "expr": "340 - 2*d/Tr"
+   }
+  },
+  "original": {
+   "d": 64,
+   "Tr": 0.4
+  },
+  "constraints": [
+   "v > 5",
+   "v < 40"
+  ],
+  "stem": "A car travels with a uniform speed along a straight road away from a stationary ultrasound generator and detector at Y. When the car is {{d}} m from Y, the generator emits an ultrasound pulse towards the car. The pulse is reflected back to the detector at Y and displayed on a CRO: the reflected pulse appears {{Tr}} s after the emitted pulse. Estimate the speed of the car. Given: speed of ultrasound in air is 340 m s$^{-1}$",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -0.08,
+    0.72,
+    -0.35,
+    1.25
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      0
+     ],
+     "to": [
+      0.1,
+      -0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0
+     ],
+     "to": [
+      0.2,
+      -0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0
+     ],
+     "to": [
+      0.3,
+      -0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      0
+     ],
+     "to": [
+      0.4,
+      -0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      0.5,
+      -0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      0.6,
+      -0.06
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.18
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      -0.18
+     ],
+     "text": "0.2"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -0.18
+     ],
+     "text": "0.4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -0.18
+     ],
+     "text": "0.6"
+    },
+    {
+     "type": "function",
+     "y": "exp(-((x-0.0)/0.01)^2)",
+     "domain": [
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.6*exp(-((x-Tr)/0.012)^2)",
+     "domain": [
+      "Tr - 0.05",
+      "Tr + 0.05"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.07,
+      1.1
+     ],
+     "text": "emitted pulse"
+    },
+    {
+     "type": "text",
+     "at": [
+      "Tr",
+      0.8
+     ],
+     "text": "reflected pulse"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.66,
+      -0.3
+     ],
+     "text": "time / s"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{0.8*v|sfz(2)}} m s$^{-1}$",
+    "value": "0.8*v"
+   },
+   {
+    "text": "{{v|sfz(2)}} m s$^{-1}$",
+    "value": "v"
+   },
+   {
+    "text": "{{1.2*v|sfz(2)}} m s$^{-1}$",
+    "value": "1.2*v"
+   },
+   {
+    "text": "{{1.6*v|sfz(2)}} m s$^{-1}$",
+    "value": "1.6*v"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The pulse meets the car after $t = \\tfrac{ {{Tr}} }{2} = {{Tr/2}}$ s, travelling $340 \\times {{Tr/2}} = {{340*Tr/2|sf(4)}}$ m.",
+   "In that time the car moved ${{340*Tr/2|sf(4)}} - {{d}} = {{340*Tr/2 - d|sf(3)}}$ m, so $v = \\dfrac{ {{340*Tr/2 - d|sf(3)}} }{ {{Tr/2}} } = {{v|sf(2)}}$ m s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

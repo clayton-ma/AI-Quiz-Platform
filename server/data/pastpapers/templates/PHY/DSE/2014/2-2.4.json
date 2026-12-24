@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The lowest four energy levels of a hydrogen atom are −13.6 eV, −3.4 eV, −1.53 eV and −0.85 eV. Which statement about a hydrogen atom in the ground state is INCORRECT?",
+  "choices": [
+   "The collision between an electron of kinetic energy 10 eV and the atom is perfectly elastic.",
+   "The collision between an electron of kinetic energy 12 eV and the atom can be inelastic.",
+   "A photon of energy 12 eV can excite the atom to the first excited state.",
+   "A photon of energy 14 eV can ionize the atom."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The first excitation needs 13.6 − 3.4 = 10.2 eV.",
+   "A 10 eV electron cannot excite the atom (elastic); a 12 eV electron can give up 10.2 eV (inelastic).",
+   "A photon must be absorbed whole: 12 eV does not match any transition, so C is incorrect. 14 eV > 13.6 eV ionizes the atom."
+  ]
+ }
+}

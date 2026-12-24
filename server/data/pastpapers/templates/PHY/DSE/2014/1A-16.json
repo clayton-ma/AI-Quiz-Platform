@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A series of plane sea waves travel through a gap in a sea wall and are diffracted. Assuming that the frequency of the waves remains unchanged, which of the following will increase the degree of diffraction?\n(1) The gap in the sea wall becomes narrower.\n(2) The wavelength of the waves increases.\n(3) The amplitude of the waves becomes larger.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Diffraction is more obvious when the wavelength is comparable with (or larger than) the gap width: a narrower gap or a longer wavelength increases it.",
+   "The amplitude does not affect the degree of diffraction."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "choice": [
+     1,
+     1.2,
+     0.8,
+     1.5,
+     2
+    ]
+   },
+   "y": {
+    "choice": [
+     0.8,
+     0.5,
+     0.6,
+     1,
+     0.4
+    ]
+   },
+   "t": {
+    "expr": "sqrt(2*y/9.81)"
+   },
+   "u": {
+    "expr": "x/t"
+   }
+  },
+  "original": {
+   "x": 1,
+   "y": 0.8
+  },
+  "stem": "A particle is projected horizontally towards a vertical wall {{x|sfz(2)}} m away. It hits the wall at a position {{y}} m vertically below its point of projection. At what speed is it projected? Neglect air resistance. ($g = 9.81$ m s$^{-2}$)",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.4,
+    3.2,
+    -2.4,
+    0.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.6,
+       -2.3
+      ],
+      [
+       2.8,
+       -2.3
+      ],
+      [
+       2.8,
+       0.5
+      ],
+      [
+       2.6,
+       0.5
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "function",
+     "y": "-1.6*(x/2.6)^2",
+     "domain": [
+      0,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.7,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.3
+     ],
+     "to": [
+      2.6,
+      0.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0.48
+     ],
+     "text": "{{x}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      2.4,
+      -1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.95,
+      -0.8
+     ],
+     "text": "{{y}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -2
+     ],
+     "text": "wall"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{u*0.8|sfz(2)}} m s$^{-1}$",
+    "value": "u*0.8"
+   },
+   {
+    "text": "{{u|sfz(2)}} m s$^{-1}$",
+    "value": "u"
+   },
+   {
+    "text": "{{2*u|sfz(2)}} m s$^{-1}$",
+    "value": "2*u"
+   },
+   {
+    "text": "{{u*2.54|sfz(2)}} m s$^{-1}$",
+    "value": "u*2.54"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Vertical: ${{y}} = \\tfrac{1}{2}(9.81)t^2 \\Rightarrow t = {{t|sf(3)}}$ s.",
+   "Horizontal: $u = \\dfrac{ {{x}} }{ {{t|sf(3)}} } = {{u|sf(2)}}$ m s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

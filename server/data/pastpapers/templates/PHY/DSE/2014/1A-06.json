@@ -1,0 +1,143 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two small identical blocks slide down from rest on smooth incline planes from the same height H as shown in Figure (1) and Figure (2). Their respective speeds at the bottom of the incline planes are denoted by $v_1$ and $v_2$ and the respective times taken to reach the bottom are $t_1$ and $t_2$. Which of the following is correct? Neglect air resistance.",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -0.4,
+    9.6,
+    -0.9,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2.6,
+       0
+      ],
+      [
+       0,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.4,
+       0
+      ],
+      [
+       9.2,
+       0
+      ],
+      [
+       3.4,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.3
+     ],
+     "text": "H"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.65,
+      1.3
+     ],
+     "text": "H"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.05,
+       2.65
+      ],
+      [
+       0.4,
+       2.65
+      ],
+      [
+       0.4,
+       3
+      ],
+      [
+       0.05,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.45,
+       2.65
+      ],
+      [
+       3.8,
+       2.65
+      ],
+      [
+       3.8,
+       3
+      ],
+      [
+       3.45,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      -0.5
+     ],
+     "text": "Figure (1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -0.5
+     ],
+     "text": "Figure (2)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$v_1 > v_2$ and $t_1 = t_2$",
+   "$v_1 > v_2$ and $t_1 < t_2$",
+   "$v_1 = v_2$ and $t_1 = t_2$",
+   "$v_1 = v_2$ and $t_1 < t_2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Energy: $mgH = \\tfrac{1}{2}mv^2 \\Rightarrow v = \\sqrt{2gH}$ for both, so $v_1 = v_2$.",
+   "The steeper slope gives a larger acceleration $g\\sin\\theta$ and a shorter path, and both start from rest and end at the same speed, so $t_1 < t_2$."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Mr. Lee wears a pair of bifocal lenses. The respective powers of the upper half and the lower half of each lens are −1.5 D and +2.0 D. Which of the following statements is/are correct?\n(1) The upper half is for viewing distant objects while the lower half is for viewing objects at a close distance.\n(2) Mr. Lee only suffers from old sight (presbyopia).\n(3) Without the spectacles, Mr. Lee cannot see an object clearly no matter how far it is placed from him.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the diverging upper half corrects distant vision; the converging lower half is for reading.",
+   "(2) Incorrect: the −1.5 D part shows he is also short-sighted.",
+   "(3) Incorrect: his far point is about 1/1.5 ≈ 0.67 m and his near point is further than normal, so objects between these points are seen clearly."
+  ]
+ }
+}

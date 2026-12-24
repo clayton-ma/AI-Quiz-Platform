@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "mP": {
+    "expr": "[2, 3, 1, 3, 2][ti]"
+   },
+   "mQ": {
+    "expr": "[1, 1, 1, 2, 2][ti]"
+   },
+   "u": {
+    "expr": "[6, 4, 6, 5, 8][ti]"
+   },
+   "vi": {
+    "expr": "mP*u/(mP+mQ)"
+   },
+   "ve": {
+    "expr": "2*mP*u/(mP+mQ)"
+   },
+   "s1": {
+    "expr": "vi/2"
+   },
+   "s3": {
+    "expr": "(vi+ve)/2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A sphere P of mass {{mP}} kg makes a head-on collision with another sphere Q of mass {{mQ}} kg which is initially at rest. The speed of P just before collision is {{u}} m s$^{-1}$. If the two spheres move in the same direction after collision, which of the following could be the speed(s) of Q just after collision?\n(1) {{s1|sf(3)}} m s$^{-1}$\n(2) {{vi|sf(3)}} m s$^{-1}$\n(3) {{s3|sf(3)}} m s$^{-1}$",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Momentum: ${{mP}} \\times {{u}} = {{mP}}v_P + {{mQ}}v_Q$. Q is in front, so $v_Q \\ge v_P$; the least $v_Q$ is when they move together: $v = {{vi|sf(3)}}$ m s$^{-1}$.",
+   "Kinetic energy cannot increase; the largest $v_Q$ is for an elastic collision: $v_Q = \\dfrac{2m_Pu}{m_P + m_Q} = {{ve|sf(3)}}$ m s$^{-1}$.",
+   "So ${{vi|sf(3)}} \\le v_Q \\le {{ve|sf(3)}}$: (2) and (3) are possible; (1) would need P to pass through Q."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     300,
+     400,
+     250,
+     500,
+     350
+    ]
+   },
+   "x": {
+    "choice": [
+     0.38,
+     0.3,
+     0.45,
+     0.5,
+     0.25,
+     0.33,
+     0.42
+    ]
+   },
+   "th": {
+    "expr": "atan(x)*180/pi"
+   },
+   "d": {
+    "expr": "1e-3/N"
+   },
+   "lam": {
+    "expr": "d*sind(th)/2"
+   }
+  },
+  "original": {
+   "N": 300,
+   "x": 0.38
+  },
+  "constraints": [
+   "lam > 4.0e-7",
+   "lam < 7.0e-7"
+  ],
+  "stem": "An experimental set-up is used to determine the wavelength of monochromatic light from the vertical narrow slit of a discharge lamp. A and B are two mutually perpendicular metre rules on the bench with rule A pointing towards the lamp. A diffraction grating with vertical lines is placed on rule A, 1 m from rule B. A vertically mounted pin P is moved along rule B until the pin is in line with the diffracted image of the second order as seen by the observer. The corresponding distance x is measured for finding the diffraction angle θ.\nThe grating has {{N}} lines per mm and x is found to be {{x}} m for the second-order image.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -1.4,
+    1.4,
+    -0.7,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.4
+     ],
+     "to": [
+      0,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      1.4
+     ],
+     "to": [
+      1.2,
+      1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -0.3
+     ],
+     "text": "observer"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      2.3
+     ],
+     "text": "lamp"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.15,
+       0.35
+      ],
+      [
+       0.15,
+       0.35
+      ],
+      [
+       0.15,
+       0.45
+      ],
+      [
+       -0.15,
+       0.45
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      0.4
+     ],
+     "text": "grating"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.4
+     ],
+     "to": [
+      "x",
+      1.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      "x",
+      1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "x",
+      1.6
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      "x/2",
+      1.25
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.9
+     ],
+     "text": "1 m"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      1.55
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      2
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.12,
+      0.65
+     ],
+     "text": "θ"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Calculate the diffraction angle θ.",
+    "answer": "{{th|sf(3)}}°",
+    "steps": [
+     "$\\tan\\theta = \\dfrac{ {{x}} }{1} \\Rightarrow \\theta = {{th|sf(3)}}°$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Hence find the wavelength of the light from the lamp.",
+    "answer": "${{lam|sci(3)}}$ m ({{lam*1e9|sf(3)}} nm)",
+    "steps": [
+     "Grating spacing $d = \\dfrac{1}{ {{N}} }$ mm $= {{d|sci(3)}}$ m.",
+     "$d\\sin\\theta = n\\lambda$ with $n = 2$: $\\lambda = \\dfrac{ {{d|sci(3)}} \\times \\sin {{th|sf(3)}}°}{2} = {{lam|sci(3)}}$ m."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "Give ONE advantage of measuring the position of the second-order image instead of the first-order one.",
+    "answer": "x is larger, so the percentage error in x (and θ) is smaller.",
+    "steps": [
+     "The second-order image is further from the centre, so x is larger and its percentage error is smaller."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "In the experiment, the illuminated slit may not be well aligned along metre rule A. Suggest one way to reduce this error.",
+    "answer": "Measure x for the second-order image on both sides and take the average.",
+    "steps": [
+     "Repeat with the pin on the other side of rule A (the other second-order image).",
+     "Use the average of the two values of x to calculate θ and λ."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

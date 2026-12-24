@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The de Broglie wavelength of object X is shorter than that of object Y. Which of the following deductions must be correct?\n(1) X has a higher speed than Y.\n(2) X has a greater momentum than Y.\n(3) X has greater kinetic energy than Y.",
+  "choices": [
+   "(2) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{h}{p}$: a shorter wavelength means a greater momentum.",
+   "Speed and kinetic energy also depend on the masses, which are not given, so (1) and (3) need not be true."
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about the threshold of hearing is/are correct?\n(1) The intensity of sound of the threshold of hearing is 0 W m$^{-2}$.\n(2) The corresponding sound intensity level of the threshold of hearing is chosen as 0 dB.\n(3) The threshold of hearing depends on the frequency of sound.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Incorrect: the threshold intensity is $I_0 = 10^{-12}$ W m$^{-2}$, not zero.",
+   "(2) Correct: $10\\log(I_0/I_0) = 0$ dB.",
+   "(3) Correct: the ear is most sensitive around 1–4 kHz, so the threshold varies with frequency."
+  ]
+ }
+}

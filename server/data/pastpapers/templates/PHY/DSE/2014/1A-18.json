@@ -1,0 +1,251 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     10,
+     20,
+     8,
+     5,
+     12
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "d1": {
+    "choice": [
+     2.8,
+     2.5,
+     3.2,
+     2,
+     3.5
+    ]
+   },
+   "dd": {
+    "expr": "k*lam/2"
+   },
+   "d2": {
+    "expr": "d1 + dd/100"
+   }
+  },
+  "original": {
+   "lam": 10,
+   "k": 4,
+   "d1": 2.8
+  },
+  "stem": "S₁ and S₂ are two loudspeakers connected to a signal generator but the sound waves produced by them are in anti-phase. Point O is equidistant from the loudspeakers while point P is {{d1}} m from S₁ and {{d2|sf(4)}} m from S₂. What type of interference occurs at O and P if the wavelength of the sound waves is {{lam}} cm?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.6,
+    6.4,
+    -1.8,
+    2.4
+   ],
+   "points": {
+    "S1": [
+     0,
+     0.8
+    ],
+    "S2": [
+     0,
+     -0.8
+    ],
+    "P": [
+     5.6,
+     1.9
+    ],
+    "O": [
+     5.6,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       0.6
+      ],
+      [
+       0,
+       0.6
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       -0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       -1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       -0.6
+      ],
+      [
+       -0.3,
+       -0.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.8
+     ],
+     "text": "S₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      -0.8
+     ],
+     "text": "S₂"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.8
+     ],
+     "to": [
+      5.6,
+      1.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.8
+     ],
+     "to": [
+      5.6,
+      1.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      1.9
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": "P",
+     "label": "P",
+     "pos": "ne"
+    },
+    {
+     "type": "point",
+     "at": "O",
+     "label": "O",
+     "pos": "e"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      1.65
+     ],
+     "text": "{{d1}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      -0.15
+     ],
+     "text": "{{d2|sf(4)}} m"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "O",
+    "P"
+   ],
+   "rows": [
+    [
+     "A.",
+     "destructive",
+     "constructive"
+    ],
+    [
+     "B.",
+     "constructive",
+     "constructive"
+    ],
+    [
+     "C.",
+     "destructive",
+     "destructive"
+    ],
+    [
+     "D.",
+     "constructive",
+     "destructive"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "mod(k, 2) == 0 ? 2 : 0",
+  "order": "fixed",
+  "steps": [
+   "The sources are in anti-phase, so zero path difference (point O) gives destructive interference.",
+   "At P the path difference is ${{d2|sf(4)}} - {{d1}} = {{dd/100|sf(3)}}$ m $= {{dd}}$ cm $= {{k/2}}\\lambda$.",
+   "{{mod(k, 2) == 0 ? 'A whole number of wavelengths with anti-phase sources gives destructive interference at P.' : 'An odd number of half wavelengths with anti-phase sources gives constructive interference at P.'}}"
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

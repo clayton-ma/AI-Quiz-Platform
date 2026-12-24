@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "D": {
+    "choice": [
+     100000,
+     80000,
+     120000
+    ]
+   },
+   "h": {
+    "choice": [
+     1000,
+     2000,
+     1500
+    ]
+   },
+   "N": {
+    "choice": [
+     100000000000,
+     200000000000,
+     50000000000
+    ]
+   },
+   "Vs": {
+    "expr": "pi*(D/2)^2*h/N"
+   },
+   "s": {
+    "expr": "cbrt(Vs)"
+   }
+  },
+  "original": {
+   "D": 100000,
+   "h": 1000,
+   "N": 100000000000
+  },
+  "stem": "Given that a typical galaxy in the form of a circular disc is of diameter ${{D|sci(2)}}$ ly and thickness ${{h|sci(2)}}$ ly containing about ${{N|sci(1)}}$ stars, estimate the average separation between two neighbouring stars within the galaxy assuming that the stars are uniformly distributed.",
+  "choices": [
+   {
+    "text": "{{s|sf(2)}} ly",
+    "value": "s"
+   },
+   {
+    "text": "{{s*cbrt(4)|sf(2)}} ly",
+    "value": "s*cbrt(4)"
+   },
+   {
+    "text": "{{s*8.9/4.28|sf(2)}} ly",
+    "value": "s*8.9/4.28"
+   },
+   {
+    "text": "{{10*s|sf(2)}} ly",
+    "value": "10*s"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Volume of the disc $= \\pi\\left(\\tfrac{D}{2}\\right)^2 h = \\pi({{D/2|sci(2)}})^2({{h|sci(2)}}) = {{pi*(D/2)^2*h|sci(3)}}$ ly$^3$.",
+   "Each star occupies about $\\dfrac{ {{pi*(D/2)^2*h|sci(3)}} }{ {{N|sci(1)}} } = {{Vs|sf(3)}}$ ly$^3$, a cube of side $\\sqrt[3]{ {{Vs|sf(3)}} } = {{s|sf(2)}}$ ly. (Using the diameter as the radius gives the ×∛4 option.)"
+  ]
+ }
+}

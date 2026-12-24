@@ -1,0 +1,185 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R1": {
+    "choice": [
+     3,
+     2,
+     4,
+     6,
+     5
+    ]
+   },
+   "R2": {
+    "choice": [
+     6,
+     4,
+     8,
+     3,
+     10
+    ]
+   },
+   "I": {
+    "choice": [
+     3,
+     2,
+     1.5,
+     4,
+     2.5
+    ]
+   },
+   "lo": {
+    "expr": "I*R2/(R1+R2)"
+   }
+  },
+  "original": {
+   "R1": 3,
+   "R2": 6,
+   "I": 3
+  },
+  "constraints": [
+   "lo < 0.8*I"
+  ],
+  "stem": "A cell of constant e.m.f. and fixed internal resistance is connected in series with an ammeter, a {{R1}} Ω resistor and a {{R2}} Ω resistor. A switch S is connected across the {{R1}} Ω resistor. When S is closed, the ammeter reads {{I|sfz(2)}} A. When S is open, which of the following is a possible reading of the ammeter?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.7,
+    4.6,
+    -0.7,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      1.8,
+      1.6
+     ],
+     "label": "{{R1}} Ω"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      1.8,
+      1.6
+     ],
+     "to": [
+      4,
+      1.6
+     ],
+     "label": "{{R2}} Ω"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      0,
+      2.5
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      0,
+      2.5
+     ],
+     "to": [
+      1.8,
+      2.5
+     ],
+     "label": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      2.5
+     ],
+     "to": [
+      1.8,
+      1.6
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "text": "A"
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      1.6
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{0.8*lo|sfz(2)}} A",
+    "value": "0.8*lo"
+   },
+   {
+    "text": "{{lo|sfz(2)}} A",
+    "value": "lo"
+   },
+   {
+    "text": "{{lo + 0.4*(I-lo)|sfz(2)}} A",
+    "value": "lo + 0.4*(I-lo)"
+   },
+   {
+    "text": "{{I*16/15|sfz(2)}} A",
+    "value": "I*16/15"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "S closed: $I = \\dfrac{E}{ {{R2}} + r} = {{I}}$ A. S open: $I' = \\dfrac{E}{ {{R1+R2}} + r}$.",
+   "$\\dfrac{I'}{I} = \\dfrac{ {{R2}} + r}{ {{R1+R2}} + r}$, which lies between $\\dfrac{ {{R2}} }{ {{R1+R2}} }$ (when $r = 0$) and 1.",
+   "So ${{lo|sf(3)}} \\text{ A} < I' < {{I}} \\text{ A}$: only {{lo + 0.4*(I-lo)|sfz(2)}} A is possible."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

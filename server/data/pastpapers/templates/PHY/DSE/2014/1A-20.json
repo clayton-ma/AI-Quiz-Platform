@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two insulated uncharged metal spheres X and Y are placed in contact. A positively-charged rod is brought near X. X is then touched by a finger momentarily and the two spheres are then separated by removing Y. The charged rod is removed afterwards. Which of the following describes the charges on X and Y?",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -2.6,
+    2.2,
+    -1.6,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0.4
+     ],
+     "r": 0.55
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.1,
+      0.4
+     ],
+     "r": 0.55
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      0.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.12,
+       -1
+      ],
+      [
+       0.12,
+       -1
+      ],
+      [
+       0.12,
+       -0.15
+      ],
+      [
+       -0.12,
+       -0.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.98,
+       -1
+      ],
+      [
+       1.22,
+       -1
+      ],
+      [
+       1.22,
+       -0.15
+      ],
+      [
+       0.98,
+       -0.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8,
+      -1
+     ],
+     "to": [
+      1.9,
+      -1
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.4,
+       -0.4
+      ],
+      [
+       -0.8,
+       0.2
+      ],
+      [
+       -0.95,
+       0.5
+      ],
+      [
+       -2.55,
+       -0.1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      0.25
+     ],
+     "text": "+ + +"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "sphere X",
+    "sphere Y"
+   ],
+   "rows": [
+    [
+     "A.",
+     "uncharged",
+     "uncharged"
+    ],
+    [
+     "B.",
+     "uncharged",
+     "positive"
+    ],
+    [
+     "C.",
+     "negative",
+     "uncharged"
+    ],
+    [
+     "D.",
+     "negative",
+     "negative"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The rod induces negative charge on the near side (X) and positive charge on the far side (Y).",
+   "Touching X earths the spheres: electrons flow up from the earth and neutralise the positive charge on Y, while the negative charge on X is held by the rod.",
+   "After separation X keeps its negative charge and Y is uncharged."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

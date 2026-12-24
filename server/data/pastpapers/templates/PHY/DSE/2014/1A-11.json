@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An astronaut inside a spacecraft moving in a circular orbit around the Earth is apparently weightless because",
+  "choices": [
+   "the astronaut is too far from the Earth to feel the Earth's gravitational force.",
+   "the astronaut and the spacecraft are both moving with the same acceleration towards the Earth.",
+   "the Earth's gravitational force on the astronaut is balanced by the reaction force of the spacecraft's floor.",
+   "the Earth's gravitational force on the astronaut is balanced by the centripetal force."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Gravity still acts and provides the centripetal force; it is not balanced by anything.",
+   "Astronaut and spacecraft fall freely together with the same acceleration towards the Earth, so the floor exerts no reaction on the astronaut: apparent weightlessness."
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

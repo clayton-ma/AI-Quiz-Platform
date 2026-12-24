@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A patient is going to take a needle aspiration biopsy in which a fine needle is inserted into his liver through the skin to take a tiny living tissue for testing. In order to minimize the risk of internal bleeding, it is important to locate the large blood vessels of the liver near the place where the needle is inserted. Also, as the liver can displace slightly inside the body, real-time imaging is therefore needed during needle insertion. The most suitable imaging method is",
+  "choices": [
+   "X-ray planar imaging.",
+   "computed tomography.",
+   "ultrasound imaging.",
+   "radionuclide imaging."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Ultrasound gives real-time images of soft tissue (and blood flow with Doppler) without ionizing radiation, so it can guide the needle continuously."
+  ]
+ }
+}

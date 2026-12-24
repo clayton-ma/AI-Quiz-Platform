@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     4.9,
+     4.8,
+     5.3,
+     4.6,
+     6,
+     5.5
+    ]
+   },
+   "dm": {
+    "expr": "E*1e6*1.6e-19/9e16"
+   },
+   "dw": {
+    "expr": "E*1e6/9e16"
+   }
+  },
+  "original": {
+   "E": 4.9
+  },
+  "stem": "A radium nucleus decays to a radon nucleus by emitting an α-particle. The energy released in the process is {{E}} MeV. Compared to the mass of a radium nucleus, the total mass of a radon nucleus and an α-particle is",
+  "choices": [
+   "${{dw|sci(2)}}$ kg less.",
+   "${{dw|sci(2)}}$ kg more.",
+   "${{dm|sci(2)}}$ kg less.",
+   "${{dm|sci(2)}}$ kg more."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Energy is released, so mass is lost: $\\Delta m = \\dfrac{E}{c^2} = \\dfrac{ {{E}} \\times 10^6 \\times 1.6 \\times 10^{-19}}{(3 \\times 10^8)^2} = {{dm|sci(2)}}$ kg less.",
+   "(The first pair forget to convert MeV to joules.)"
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

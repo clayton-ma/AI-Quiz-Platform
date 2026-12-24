@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tb": {
+    "choice": [
+     2,
+     3,
+     4,
+     6,
+     1
+    ]
+   },
+   "Tp": {
+    "choice": [
+     3,
+     6,
+     2,
+     4,
+     12,
+     8
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "Te": {
+    "expr": "Tb*Tp/(Tb + Tp)"
+   }
+  },
+  "original": {
+   "Tb": 2,
+   "Tp": 3,
+   "n": 3
+  },
+  "constraints": [
+   "Tb != Tp"
+  ],
+  "stem": "The biological half-life and physical half-life of a radionuclide Y are {{Tb}} {{Tb == 1 ? 'day' : 'days'}} and {{Tp}} days respectively. A patient takes in a quantity of Y as tracer for radionuclide imaging. How long does it take for the amount of radionuclide Y left in the patient's body to reduce to 1/{{2^n}} of the original intake?",
+  "choices": [
+   {
+    "text": "{{n*Te|sf(3)}} days",
+    "value": "n*Te"
+   },
+   {
+    "text": "{{(n+1)*Te|sf(3)}} days",
+    "value": "(n+1)*Te"
+   },
+   {
+    "text": "{{n*(Tb+Tp)/2|sf(3)}} days",
+    "value": "n*(Tb+Tp)/2"
+   },
+   {
+    "text": "{{n*(Tb+Tp)|sf(3)}} days",
+    "value": "n*(Tb+Tp)"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Effective half-life: $\\dfrac{1}{T_e} = \\dfrac{1}{T_b} + \\dfrac{1}{T_p} \\Rightarrow T_e = \\dfrac{ {{Tb}} \\times {{Tp}} }{ {{Tb}} + {{Tp}} } = {{Te|sf(3)}}$ days.",
+   "$\\dfrac{1}{ {{2^n}} } = \\left(\\tfrac{1}{2}\\right)^{ {{n}} }$, i.e. {{n}} half-lives: ${{n}} \\times {{Te|sf(3)}} = {{n*Te|sf(3)}}$ days."
+  ]
+ }
+}

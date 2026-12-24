@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     10,
+     20,
+     5,
+     50,
+     100,
+     30
+    ]
+   },
+   "lam": {
+    "expr": "6.63e-34/sqrt(2*9.11e-31*1.60e-19*V*1000)"
+   }
+  },
+  "original": {
+   "V": 10
+  },
+  "stem": "In a Transmission Electron Microscope (TEM), electrons emitted from the cathode pass through the specimen and four functional parts before forming an image on a screen. In the block diagram the order is: cathode → A → B → specimen → C → D → screen.\nFunctional parts: (1) objective magnetic lens; (2) projection magnetic lens; (3) condensing magnetic lens; (4) anode.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Match the functional parts represented by A, B, C and D in the diagram.",
+    "answer": "A – (4) anode; B – (3) condensing lens; C – (1) objective lens; D – (2) projection lens",
+    "steps": [
+     "The anode accelerates the electrons first; the condensing lens focuses the beam onto the specimen.",
+     "After the specimen, the objective lens forms the first image and the projection lens magnifies it onto the screen."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "When an electron of mass $m$ and charge $e$ is accelerated from rest by a voltage $V$, show that its de Broglie wavelength $\\lambda$ is given by $\\lambda = \\dfrac{h}{\\sqrt{2meV}}$ where $h$ is the Planck constant.",
+    "answer": "$\\tfrac{p^2}{2m} = eV \\Rightarrow p = \\sqrt{2meV}$; $\\lambda = h/p$",
+    "steps": [
+     "Kinetic energy gained $\\tfrac{1}{2}mv^2 = eV \\Rightarrow (mv)^2 = 2meV \\Rightarrow p = \\sqrt{2meV}$.",
+     "$\\lambda = \\dfrac{h}{p} = \\dfrac{h}{\\sqrt{2meV}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "The accelerating voltage of a TEM is {{V}} kV. Find λ.",
+    "answer": "${{lam|sci(3)}}$ m",
+    "steps": [
+     "$\\lambda = \\dfrac{6.63 \\times 10^{-34}}{\\sqrt{2(9.11 \\times 10^{-31})(1.60 \\times 10^{-19})({{V*1000}})}} = {{lam|sci(3)}}$ m."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Explain why the resolving power of a TEM is higher compared with an optical microscope.",
+    "answer": "The electron wavelength (~$10^{-11}$ m) is far shorter than that of visible light (~$10^{-7}$ m), so there is much less diffraction.",
+    "steps": [
+     "The minimum resolvable angle is $\\theta \\approx \\dfrac{1.22\\lambda}{d}$.",
+     "The electrons' wavelength is about 10⁴ times shorter than visible light's, so θ is far smaller: much higher resolving power."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Both Scanning Tunnelling Microscopes (STM) and TEMs have very high resolving powers. If the internal structure of a slice of metallic specimen is to be studied, which of the microscopes would be suitable, or are both suitable? Explain.",
+    "answer": "TEM only: an STM reveals only the surface structure.",
+    "steps": [
+     "The TEM's electrons pass through the thin slice, showing its internal structure.",
+     "An STM scans only the surface, so it cannot show the internal structure."
+    ]
+   }
+  ]
+ }
+}

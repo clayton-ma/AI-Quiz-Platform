@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about nanotechnology are correct?\n(1) Glass can be made self-cleaning by coating it with titanium oxide in nanoscale.\n(2) Carbon nanotubes and diamonds have the same spatial arrangement of carbon atoms.\n(3) When gold is reduced to nanoscale, its melting point would be different from that of its bulk form.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: nano TiO₂ coatings break down dirt in sunlight.",
+   "(2) Incorrect: nanotubes are rolled graphene sheets (hexagonal layers), unlike the tetrahedral lattice of diamond.",
+   "(3) Correct: nanoparticles have a lower melting point than the bulk."
+  ]
+ }
+}
