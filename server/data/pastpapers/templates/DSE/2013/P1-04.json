@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a1": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b1": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "a2": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b2": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "P": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "O": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "T1": {
+    "expr": "a1*P + b1*O"
+   },
+   "T2": {
+    "expr": "a2*P + b2*O"
+   },
+   "m": {
+    "expr": "lcm(b1, b2)"
+   }
+  },
+  "original": {
+   "a1": 7,
+   "b1": 3,
+   "a2": 5,
+   "b2": 6,
+   "P": 5,
+   "O": 4
+  },
+  "constraints": [
+   "a1*b2 - a2*b1 != 0",
+   "a1 != a2",
+   "b1 != b2",
+   "P != O"
+  ],
+  "stem": "The price of ${{a1}}$ pears and ${{b1}}$ oranges is $\\${{T1}}$ while the price of ${{a2}}$ pears and ${{b2}}$ oranges is $\\${{T2}}$. Find the price of a pear.",
+  "answer": "$\\${{P}}$",
+  "steps": [
+   "Let $\\$x$ and $\\$y$ be the prices of a pear and an orange. Then ${{a1}}x+{{b1}}y={{T1}}$ and ${{a2}}x+{{b2}}y={{T2}}$.",
+   "Multiply to make the $y$ terms equal: ${{a1*m/b1}}x+{{m}}y={{T1*m/b1}}$ and ${{a2*m/b2}}x+{{m}}y={{T2*m/b2}}$.",
+   "Subtracting, ${{a1*m/b1 - a2*m/b2}}x={{T1*m/b1 - T2*m/b2}}$, so $x={{P}}$. The price of a pear is $\\${{P}}$."
+  ]
+ }
+}

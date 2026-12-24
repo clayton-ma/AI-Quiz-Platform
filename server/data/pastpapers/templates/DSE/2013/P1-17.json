@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "up": {
+    "choice": [
+     1,
+     0
+    ]
+   },
+   "L": {
+    "expr": "6*c"
+   },
+   "V": {
+    "expr": "c^2"
+   },
+   "Amax": {
+    "expr": "1.5*c^2"
+   },
+   "Kc": {
+    "expr": "up == 1 ? 100*ceil(Amax/100) : 100*floor(Amax/100)"
+   }
+  },
+  "original": {
+   "c": 18,
+   "up": 1
+  },
+  "constraints": [
+   "abs(Kc - Amax) >= 10",
+   "Kc > 0"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Let $\\mathrm{f}(x)={{2*c}}x-x^2$. Using the method of completing the square, find the coordinates of the vertex of the graph of $y=\\mathrm{f}(x)$.",
+    "answer": "$({{c}},{{V}})$",
+    "steps": [
+     "$\\mathrm{f}(x)=-(x^2-{{2*c}}x+{{c}}^2)+{{c}}^2=-(x-{{c}})^2+{{V}}$",
+     "The vertex is $({{c}},{{V}})$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The length of a piece of string is ${{L}}\\text{ m}$. A guard cuts the string into two pieces. One piece is used to enclose a rectangular restricted zone of area $A\\text{ m}^2$. The other piece of length $x\\text{ m}$ is used to divide this restricted zone into two rectangular regions as shown in Figure 2.\nExpress $A$ in terms of $x$.",
+    "figure": {
+     "width": 300,
+     "caption": "Figure 2",
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         8,
+         0
+        ],
+        [
+         8,
+         3.6
+        ],
+        [
+         0,
+         3.6
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.4,
+        0
+       ],
+       "to": [
+        3.4,
+        3.6
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.9,
+        1.8
+       ],
+       "to": [
+        3.9,
+        3.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        3.9,
+        1.8
+       ],
+       "to": [
+        3.9,
+        0.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        4.4,
+        1.8
+       ],
+       "text": "x m"
+      }
+     ]
+    },
+    "answer": "$A=\\dfrac{3}{2}({{2*c}}x-x^2)$",
+    "steps": [
+     "The rectangle has two sides of length $x\\text{ m}$; its other two sides have length $\\dfrac{ {{L}}-x-2x}{2}=\\dfrac{ {{L}}-3x}{2}\\text{ m}$.",
+     "$A=x\\cdot\\dfrac{ {{L}}-3x}{2}=\\dfrac{3}{2}({{2*c}}x-x^2)$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "The guard claims that the area of this restricted zone can be greater than ${{Kc}}\\text{ m}^2$. Do you agree? Explain your answer.",
+    "answer": "{{up == 1 ? \"No\" : \"Yes\"}}. The greatest area is ${{Amax}}\\text{ m}^2$.",
+    "steps": [
+     "$A=\\dfrac{3}{2}\\mathrm{f}(x)$, and by (a) the greatest value of $\\mathrm{f}(x)$ is ${{V}}$ (when $x={{c}}$).",
+     "Greatest area $=\\dfrac{3}{2}({{V}})={{Amax}}\\text{ m}^2$, which is {{up == 1 ? \"less\" : \"greater\"}} than ${{Kc}}\\text{ m}^2$. The claim is {{up == 1 ? \"disagreed\" : \"agreed\"}}."
+    ]
+   }
+  ]
+ }
+}

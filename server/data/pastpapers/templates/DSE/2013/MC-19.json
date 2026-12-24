@@ -1,0 +1,159 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     28,
+     42
+    ]
+   },
+   "e": {
+    "expr": "2*x"
+   },
+   "ans": {
+    "expr": "180 - 3*x"
+   },
+   "tA": {
+    "expr": "165"
+   },
+   "tB": {
+    "expr": "165 + 2*x"
+   },
+   "tC": {
+    "expr": "165 + 2*x + 360 - 6*x"
+   },
+   "tD": {
+    "expr": "165 + 360 - 2*x"
+   },
+   "Ax": {
+    "expr": "cosd(tA)"
+   },
+   "Ay": {
+    "expr": "sind(tA)"
+   },
+   "Bx": {
+    "expr": "cosd(tB)"
+   },
+   "By": {
+    "expr": "sind(tB)"
+   },
+   "Cx": {
+    "expr": "cosd(tC)"
+   },
+   "Cy": {
+    "expr": "sind(tC)"
+   },
+   "Dx": {
+    "expr": "cosd(tD)"
+   },
+   "Dy": {
+    "expr": "sind(tD)"
+   },
+   "s": {
+    "expr": "((Bx - Ax)*(Dy - By) - (By - Ay)*(Dx - Bx))/((Cx - Ax)*(Dy - By) - (Cy - Ay)*(Dx - Bx))"
+   }
+  },
+  "original": {
+   "x": 37
+  },
+  "constraints": [
+   "abs((ans) - (90 - x)) > 1e-9",
+   "abs((ans) - (ans - 12)) > 1e-9",
+   "abs((ans) - (e)) > 1e-9",
+   "abs((90 - x) - (ans - 12)) > 1e-9",
+   "abs((90 - x) - (e)) > 1e-9",
+   "abs((ans - 12) - (e)) > 1e-9"
+  ],
+  "stem": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at $E$. If $AB=AD$ and $AD\\parallel BC$, then $\\angle BAE=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     "Ax",
+     "Ay"
+    ],
+    "B": [
+     "Bx",
+     "By"
+    ],
+    "C": [
+     "Cx",
+     "Cy"
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ],
+    "E": [
+     "Ax + s*(Cx - Ax)",
+     "Ay + s*(Cy - Ay)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "C",
+     "to": "D",
+     "label": "{{e}}°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "E",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "${{90 - x}}^\\circ$.",
+   "${{ans - 12}}^\\circ$.",
+   "${{ans}}^\\circ$.",
+   "${{e}}^\\circ$."
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "Let $\\angle ADB=x$. $AB=AD$ gives $\\angle ABD=x$ (base $\\angle$s, isos. $\\triangle$); $AD\\parallel BC$ gives $\\angle DBC=x$ (alt. $\\angle$s).",
+   "$\\angle ACB=\\angle ADB=x$ ($\\angle$s in the same segment).",
+   "$\\angle DEC=\\angle EBC+\\angle ECB$ (ext. $\\angle$ of $\\triangle$): $2x={{e}}^\\circ$, so $x={{x}}^\\circ$.",
+   "In $\\triangle ABC$: $\\angle BAE=180^\\circ-2x-x={{ans}}^\\circ$"
+  ]
+ }
+}

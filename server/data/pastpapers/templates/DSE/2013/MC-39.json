@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $h$ and $k$ be constants. The figure shows the graph of $y=h+k\\tan 2x^\\circ$, where $0\\le x\\le\\alpha$. Which of the following are true?\nI. $h>0$\nII. $k<0$\nIII. $\\tan\\alpha^\\circ=\\dfrac{1}{k}$",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -5,
+    36,
+    -0.5,
+    2.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "2 - 1.5*tand(2*x)",
+     "domain": [
+      0,
+      26.57
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      26.6,
+      -0.25
+     ],
+     "text": "α"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      1.9
+     ],
+     "text": "y = h + k tan 2x°"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "At $x=0$: $y=h=2>0$. I is true.",
+   "$\\tan 2x^\\circ$ increases on the interval but $y$ decreases, so $k<0$. II is true.",
+   "At $x=\\alpha$: $0=2+k\\tan 2\\alpha^\\circ$, so $\\tan 2\\alpha^\\circ=-\\dfrac{2}{k}$, which does not give $\\tan\\alpha^\\circ=\\dfrac1k$ in general. III is not necessarily true."
+  ]
+ }
+}

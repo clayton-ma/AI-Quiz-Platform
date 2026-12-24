@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "expr": "[8, 5, 7, 20, 9][t]"
+   },
+   "b": {
+    "expr": "[15, 12, 24, 21, 40][t]"
+   },
+   "c": {
+    "expr": "[17, 13, 25, 29, 41][t]"
+   }
+  },
+  "original": {
+   "t": 1
+  },
+  "stem": "In $\\triangle ABC$, $AB:BC:AC={{a}}:{{b}}:{{c}}$. Find $\\cos A:\\cos C$.",
+  "choices": [
+   "${{a}}:{{b}}$",
+   "${{a}}:{{c}}$",
+   "${{b}}:{{a}}$",
+   "${{b}}:{{c}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{a}}^2+{{b}}^2={{c}}^2$, so $\\angle ABC=90^\\circ$ (converse of Pyth. theorem).",
+   "$\\cos A=\\dfrac{AB}{AC}=\\dfrac{ {{a}} }{ {{c}} }$ and $\\cos C=\\dfrac{BC}{AC}=\\dfrac{ {{b}} }{ {{c}} }$",
+   "$\\cos A:\\cos C={{a}}:{{b}}$"
+  ]
+ }
+}

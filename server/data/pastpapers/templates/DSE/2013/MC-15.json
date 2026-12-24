@@ -1,0 +1,218 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the regular octagon is divided into eight identical isosceles triangles and four of them are shaded. The number of axes of reflectional symmetry of the figure is",
+  "figure": {
+   "width": 180,
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3827,
+       0.9239
+      ],
+      [
+       -0.3827,
+       0.9239
+      ]
+     ]
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -0.9239,
+       0.3827
+      ],
+      [
+       -0.9239,
+       -0.3827
+      ]
+     ]
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       -0.3827,
+       -0.9239
+      ],
+      [
+       0.3827,
+       -0.9239
+      ]
+     ]
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.9239,
+       -0.3827
+      ],
+      [
+       0.9239,
+       0.3827
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.9239,
+       0.3827
+      ],
+      [
+       0.3827,
+       0.9239
+      ],
+      [
+       -0.3827,
+       0.9239
+      ],
+      [
+       -0.9239,
+       0.3827
+      ],
+      [
+       -0.9239,
+       -0.3827
+      ],
+      [
+       -0.3827,
+       -0.9239
+      ],
+      [
+       0.3827,
+       -0.9239
+      ],
+      [
+       0.9239,
+       -0.3827
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.9239,
+      0.3827
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.3827,
+      0.9239
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.3827,
+      0.9239
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.9239,
+      0.3827
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.9239,
+      -0.3827
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.3827,
+      -0.9239
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.3827,
+      -0.9239
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.9239,
+      -0.3827
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$2$.",
+   "$4$.",
+   "$8$.",
+   "$16$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The axes are the two lines through the centres of opposite shaded triangles and the two lines between them (through the centres of opposite unshaded triangles).",
+   "Lines through opposite vertices would swap shaded and unshaded triangles, so they are not axes. There are $4$ axes."
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the following system of inequalities:\n$\\begin{cases}x\\ge 2\\\\y\\ge 0\\\\x+4y\\le 22\\\\4x-y\\le 20\\end{cases}$\nLet $D$ be the region which represents the solution of the above system of inequalities. If $(x,y)$ is a point lying in $D$, then the greatest value of $3y-4x+15$ is",
+  "choices": [
+   "$3$.",
+   "$17$.",
+   "$22$.",
+   "$30$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The vertices of $D$ are $(2,0)$, $(5,0)$, $(6,4)$ and $(2,5)$.",
+   "Values of $3y-4x+15$: $7$, $-5$, $3$ and $22$.",
+   "The greatest value is $22$."
+  ]
+ }
+}

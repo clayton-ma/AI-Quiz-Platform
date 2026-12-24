@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The equation of the circle $C$ is $2x^2+2y^2-4x+8y-5=0$. The coordinates of the points $P$ and $Q$ are $(-1,2)$ and $(4,0)$ respectively. Which of the following is/are true?\nI. The radius of $C$ is $5$.\nII. The mid-point of $PQ$ lies outside $C$.\nIII. If $G$ is the centre of $C$, then $\\angle PGQ$ is an acute angle.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x^2+y^2-2x+4y-\\dfrac52=0$: centre $G=(1,-2)$, radius $=\\sqrt{1+4+\\dfrac52}=\\sqrt{7.5}\\neq 5$. I is false.",
+   "Mid-point of $PQ=(1.5,1)$; its distance from $G$ is $\\sqrt{0.25+9}=\\sqrt{9.25}>\\sqrt{7.5}$. II is true.",
+   "$GP^2=4+16=20$, $GQ^2=9+4=13$, $PQ^2=25+4=29<GP^2+GQ^2$, so $\\angle PGQ$ is acute. III is true."
+  ]
+ }
+}

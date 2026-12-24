@@ -1,0 +1,175 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=ab^x$, where $a$ and $b$ are constants. Which of the following graphs may represent the relation between $x$ and $\\log_7 y$?",
+  "figure": {
+   "width": 220,
+   "equal": false,
+   "view": [
+    -1.6,
+    3.4,
+    -0.6,
+    6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "3*0.45^x",
+     "domain": [
+      -1.2,
+      3.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      3
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      2.6
+     ],
+     "text": "y = abˣ"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.2,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "log₇ y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.8*x + 0.7",
+       "domain": [
+        -2.2,
+        2.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.2,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "log₇ y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-0.8*x + 0.7",
+       "domain": [
+        -2.2,
+        2.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.2,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "log₇ y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-0.8*x + -0.7",
+       "domain": [
+        -2.2,
+        2.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -2.4,
+      2.4,
+      -2.2,
+      2.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "log₇ y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.8*x + -0.7",
+       "domain": [
+        -2.2,
+        2.2
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "From the graph, $a=3$ and $0<b<1$ (decreasing).",
+   "$\\log_7 y=\\log_7 a+x\\log_7 b$: a straight line with slope $\\log_7 b<0$ and intercept $\\log_7 3>0$.",
+   "So the graph is B."
+  ]
+ }
+}

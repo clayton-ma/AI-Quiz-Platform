@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "t1": {
+    "int": [
+     0,
+     20
+    ]
+   },
+   "w": {
+    "choice": [
+     120,
+     90,
+     60
+    ]
+   },
+   "r1": {
+    "expr": "2*R"
+   },
+   "t2": {
+    "expr": "10*t1 + w"
+   },
+   "m": {
+    "expr": "10*t1 + w/2"
+   }
+  },
+  "original": {
+   "R": 13,
+   "t1": 1,
+   "w": 120
+  },
+  "constraints": [
+   "t2 < 360"
+  ],
+  "stem": "In a polar coordinate system, $O$ is the pole. The polar coordinates of the points $A$ and $B$ are $({{r1}},{{10*t1}}^\\circ)$ and $({{r1}},{{t2}}^\\circ)$ respectively. Let $L$ be the axis of reflectional symmetry of $\\triangle OAB$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Describe the geometric relationship between $L$ and $\\angle AOB$.",
+    "answer": "$L$ is the angle bisector of $\\angle AOB$.",
+    "steps": [
+     "$OA=OB={{r1}}$, so $\\triangle OAB$ is isosceles and its axis of symmetry $L$ bisects $\\angle AOB$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the polar coordinates of the point of intersection of $L$ and $AB$.",
+    "answer": "$({{R}}{{w == 120 ? \"\" : (w == 90 ? \"\\\\sqrt{2}\" : \"\\\\sqrt{3}\")}},{{m}}^\\circ)$",
+    "steps": [
+     "$\\angle AOB={{t2}}^\\circ-{{10*t1}}^\\circ={{w}}^\\circ$, so $L$ makes ${{w/2}}^\\circ$ with $OA$ and $L$ is perpendicular to $AB$.",
+     "Let the point be $S(r,\\theta)$. Then $r={{r1}}\\cos {{w/2}}^\\circ={{R}}{{w == 120 ? \"\" : (w == 90 ? \"\\\\sqrt{2}\" : \"\\\\sqrt{3}\")}}$ and $\\theta={{10*t1}}^\\circ+{{w/2}}^\\circ={{m}}^\\circ$.",
+     "The polar coordinates are $({{R}}{{w == 120 ? \"\" : (w == 90 ? \"\\\\sqrt{2}\" : \"\\\\sqrt{3}\")}},{{m}}^\\circ)$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "expr": "c + m^2 - 1"
+   },
+   "L1": {
+    "expr": "1 + m - c"
+   },
+   "L2": {
+    "expr": "1 - m - c"
+   },
+   "r1": {
+    "expr": "1 + m"
+   },
+   "r2": {
+    "expr": "1 - m"
+   }
+  },
+  "original": {
+   "c": 2,
+   "m": 3
+  },
+  "constraints": [
+   "L1 >= 1",
+   "L1 <= 4",
+   "L2 >= -6",
+   "L2 <= -1"
+  ],
+  "stem": "If $x-\\log y=x^2-\\log y^2-{{k}}={{c}}$, then $y=$",
+  "choices": [
+   "${{10^L1|sep}}$.",
+   "${{L1}}$ or ${{L2}}$.",
+   "$\\dfrac{1}{ {{10^L1|sep}} }$ or ${{10^(-L2)|sep}}$.",
+   "$\\dfrac{1}{ {{10^(-L2)|sep}} }$ or ${{10^L1|sep}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "From $x-\\log y={{c}}$: $\\log y=x-{{c}}$.",
+   "$x^2-2\\log y-{{k}}={{c}}\\Rightarrow x^2-2(x-{{c}})-{{k + c}}=0\\Rightarrow x^2-2x{{2*c - k - c|signed}}=0$",
+   "$x={{r1}}$ or $x={{r2}}$, so $\\log y={{L1}}$ or ${{L2}}$.",
+   "$y={{10^L1|sep}}$ or $\\dfrac{1}{ {{10^(-L2)|sep}} }$"
+  ]
+ }
+}

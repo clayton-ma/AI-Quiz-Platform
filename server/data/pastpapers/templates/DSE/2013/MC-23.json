@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0^\\circ<x<90^\\circ$, which of the following must be true?\nI. $\\tan x\\tan(90^\\circ-x)=1$\nII. $\\sin x-\\sin(90^\\circ-x)<0$\nIII. $\\cos x+\\cos(90^\\circ-x)>0$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\tan x\\tan(90^\\circ-x)=\\tan x\\cdot\\dfrac{1}{\\tan x}=1$. I is true.",
+   "$\\sin x-\\sin(90^\\circ-x)=\\sin x-\\cos x$, which is positive when $x=60^\\circ$. II is not necessarily true.",
+   "$\\cos x+\\cos(90^\\circ-x)=\\cos x+\\sin x>0$ since both are positive. III is true."
+  ]
+ }
+}

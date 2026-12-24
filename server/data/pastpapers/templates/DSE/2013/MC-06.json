@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "m": 2
+  },
+  "stem": "Let $k$ be a constant. Solve the equation $(x-k)^2={{m*m}}k^2$.",
+  "choices": [
+   "$x={{1 + m}}k$",
+   "$x={{1 + 2*m}}k$",
+   "$x={{1 - m|coef}}k$ or $x={{1 + m}}k$",
+   "$x={{-1 - m}}k$ or $x={{1 + 2*m}}k$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x-k=\\pm {{m}}k$",
+   "$x=k+{{m}}k={{1 + m}}k$ or $x=k-{{m}}k={{1 - m|coef}}k$"
+  ]
+ }
+}

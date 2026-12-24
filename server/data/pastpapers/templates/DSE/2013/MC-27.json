@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the mean and the mode of the nine numbers $14$, $6$, $4$, $5$, $7$, $5$, $x$, $y$ and $z$ are $8$ and $14$ respectively, then the median of these nine numbers is",
+  "choices": [
+   "$5$.",
+   "$6$.",
+   "$7$.",
+   "$8$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$14+6+4+5+7+5+x+y+z=9\\times 8=72$, so $x+y+z=31$.",
+   "$5$ already appears twice, so for the mode to be $14$, two of $x$, $y$, $z$ are $14$ and the other is $31-28=3$.",
+   "In ascending order: $3, 4, 5, 5, 6, 7, 14, 14, 14$. The median is $6$."
+  ]
+ }
+}

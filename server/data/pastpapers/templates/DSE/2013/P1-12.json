@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     2,
+     1,
+     3,
+     -1,
+     -2
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "B2": {
+    "expr": "b - a*p"
+   },
+   "kk": {
+    "expr": "c - b*p"
+   },
+   "D0": {
+    "expr": "-c*p"
+   },
+   "disc": {
+    "expr": "b^2 - 4*a*c"
+   }
+  },
+  "original": {
+   "p": 2,
+   "a": 3,
+   "b": -1,
+   "c": 4
+  },
+  "constraints": [
+   "disc < 0",
+   "B2 != 0",
+   "kk != 0"
+  ],
+  "stem": "Let $\\mathrm{f}(x)={{a}}x^3{{B2|sc}}x^2+kx{{D0|signed}}$, where $k$ is a constant. It is given that $\\mathrm{f}(x)\\equiv(x{{-p|signed}})(ax^2+bx+c)$, where $a$, $b$ and $c$ are constants.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $a$, $b$ and $c$.",
+    "answer": "$a={{a}}, b={{b}}, c={{c}}$",
+    "steps": [
+     "$\\mathrm{f}({{p}})=0$: ${{a}}({{p}})^3{{B2|signed}}({{p}})^2+{{p}}k{{D0|signed}}=0$, so $k={{kk}}$.",
+     "Comparing coefficients of $x^3$ and the constant terms: $a={{a}}$ and ${{-p}}c={{D0}}$, so $c={{c}}$.",
+     "Comparing coefficients of $x^2$: $b-{{a*p}}={{B2}}$, so $b={{b}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Someone claims that all the roots of the equation $\\mathrm{f}(x)=0$ are real numbers. Do you agree? Explain your answer.",
+    "answer": "No. The equation ${{a}}x^2{{b|sc}}x+{{c}}=0$ has no real roots.",
+    "steps": [
+     "$\\mathrm{f}(x)=0\\Rightarrow x={{p}}$ or ${{a}}x^2{{b|sc}}x+{{c}}=0$.",
+     "Discriminant $=({{b}})^2-4({{a}})({{c}})={{disc}}<0$, so the quadratic equation has no real roots.",
+     "So not all roots are real; the claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

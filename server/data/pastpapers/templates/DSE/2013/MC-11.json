@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "R": {
+    "choice": [
+     8,
+     6,
+     9,
+     12,
+     10,
+     4
+    ]
+   },
+   "PP": {
+    "expr": "10000*P"
+   },
+   "A1": {
+    "expr": "PP*R/100"
+   },
+   "A4": {
+    "expr": "round(PP*((1 + R/400)^4 - 1))"
+   },
+   "A6": {
+    "expr": "round(PP*((1 + R/600)^6 - 1))"
+   },
+   "A12": {
+    "expr": "round(PP*((1 + R/1200)^12 - 1))"
+   }
+  },
+  "original": {
+   "P": 5,
+   "R": 8
+  },
+  "constraints": [
+   "abs((A1) - (A4)) > 1e-9",
+   "abs((A1) - (A6)) > 1e-9",
+   "abs((A1) - (A12)) > 1e-9",
+   "abs((A4) - (A6)) > 1e-9",
+   "abs((A4) - (A12)) > 1e-9",
+   "abs((A6) - (A12)) > 1e-9"
+  ],
+  "stem": "A sum of $\\${{PP|sep}}$ is deposited at an interest rate of ${{R}}\\%$ per annum for $1$ year, compounded monthly. Find the interest correct to the nearest dollar.",
+  "choices": [
+   "$\\${{A1|sep}}$",
+   "$\\${{A4|sep}}$",
+   "$\\${{A6|sep}}$",
+   "$\\${{A12|sep}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Amount $={{PP}}\\left(1+\\dfrac{ {{R}}\\% }{12}\\right)^{12}$",
+   "Interest $={{PP}}\\left(1+\\dfrac{ {{R}}\\% }{12}\\right)^{12}-{{PP}}\\approx\\${{A12|sep}}$"
+  ]
+ },
+ "notes": "Distractor C differs from the paper."
+}

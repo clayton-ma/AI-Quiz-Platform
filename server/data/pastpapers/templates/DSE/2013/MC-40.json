@@ -1,0 +1,34 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "choice": [
+     2,
+     4,
+     6
+    ]
+   },
+   "v": {
+    "expr": "h^3/8"
+   }
+  },
+  "original": {
+   "h": 2
+  },
+  "stem": "If the height of a regular tetrahedron is ${{h}}\\text{ cm}$, then the volume of the tetrahedron is",
+  "choices": [
+   "${{2*v}}\\text{ cm}^3$.",
+   "${{v == 1 ? \"\" : v}}\\sqrt{3}\\text{ cm}^3$.",
+   "${{v == 1 ? \"\" : v}}\\sqrt{6}\\text{ cm}^3$.",
+   "${{3*v}}\\sqrt{3}\\text{ cm}^3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the side be $a\\text{ cm}$. The foot of the height is the centroid of the base, at distance $\\dfrac{a}{\\sqrt3}$ from each vertex.",
+   "$a^2=\\left(\\dfrac{a}{\\sqrt3}\\right)^2+{{h}}^2\\Rightarrow a^2={{3*h*h/2}}$",
+   "Volume $=\\dfrac13\\cdot\\dfrac{\\sqrt3}{4}a^2\\cdot {{h}}={{v == 1 ? \"\" : v}}\\sqrt{3}\\text{ cm}^3$"
+  ]
+ }
+}

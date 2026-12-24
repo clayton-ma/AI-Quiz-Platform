@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The development of public housing in a city is under study. It is given that the total floor area of all public housing flats at the end of the 1st year is $9\\times 10^6\\text{ m}^2$ and in subsequent years, the total floor area of public housing flats built each year is $r\\%$ of the total floor area of all public housing flats at the end of the previous year, where $r$ is a constant, and the total floor area of public housing flats pulled down each year is $3\\times 10^5\\text{ m}^2$. It is found that the total floor area of all public housing flats at the end of the 3rd year is $1.026\\times 10^7\\text{ m}^2$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Express, in terms of $r$, the total floor area of all public housing flats at the end of the 2nd year.",
+    "answer": "$(870+9r)\\times 10^4\\text{ m}^2$",
+    "steps": [
+     "Required area $=9\\times 10^6(1+r\\%)-3\\times 10^5=(870+9r)\\times 10^4\\text{ m}^2$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find $r$.",
+    "answer": "$r=10$",
+    "steps": [
+     "$(9\\times 10^6(1+r\\%)-3\\times 10^5)(1+r\\%)-3\\times 10^5=1.026\\times 10^7$",
+     "$150(1+r\\%)^2-5(1+r\\%)-176=0$",
+     "$1+r\\%=\\dfrac{11}{10}$ or $-\\dfrac{16}{15}$ (rejected), so $r=10$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Express, in terms of $n$, the total floor area of all public housing flats at the end of the $n$th year.",
+    "answer": "$(6(1.1)^{n-1}+3)\\times 10^6\\text{ m}^2$",
+    "steps": [
+     "Required area $=9\\times 10^6(1.1)^{n-1}-3\\times 10^5(1.1)^{n-2}-\\cdots-3\\times 10^5$",
+     "$=9\\times 10^6(1.1)^{n-1}-3\\times 10^5\\cdot\\dfrac{(1.1)^{n-1}-1}{1.1-1}$",
+     "$=(6(1.1)^{n-1}+3)\\times 10^6\\text{ m}^2$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "At the end of which year will the total floor area of all public housing flats first exceed $4\\times 10^7\\text{ m}^2$?",
+    "answer": "The $21$st year",
+    "steps": [
+     "$(6(1.1)^{n-1}+3)\\times 10^6>4\\times 10^7\\Rightarrow (1.1)^{n-1}>\\dfrac{37}{6}$",
+     "$n-1>\\dfrac{\\log(37/6)}{\\log 1.1}\\approx 19.09$, so $n>20.09$.",
+     "It first exceeds $4\\times 10^7\\text{ m}^2$ at the end of the $21$st year."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "It is assumed that the total floor area of public housing flats needed at the end of the $n$th year is $(a(1.21)^n+b)\\text{ m}^2$, where $a$ and $b$ are constants. Some research results reveal the following information:\nA research assistant claims that based on the above assumption, the total floor area of all public housing flats will be greater than the total floor area of public housing flats needed at the end of a certain year. Is the claim correct? Explain your answer.",
+    "table": {
+     "header": [
+      "n",
+      "The total floor area of public housing flats needed at the end of the nth year (m²)"
+     ],
+     "rows": [
+      [
+       "1",
+       "1×10⁷"
+      ],
+      [
+       "2",
+       "1.063×10⁷"
+      ]
+     ]
+    },
+    "answer": "No. $(6(1.1)^{n-1}+3)\\times 10^6<\\left(\\dfrac{300}{121}(1.21)^n+7\\right)\\times 10^6$ for all $n$.",
+    "steps": [
+     "$a(1.21)+b=1\\times 10^7$ and $a(1.21)^2+b=1.063\\times 10^7$, so $a=\\dfrac{300}{121}\\times 10^6$ and $b=7\\times 10^6$.",
+     "Suppose $(6(1.1)^{n-1}+3)\\times 10^6>\\left(\\dfrac{300}{121}(1.21)^n+7\\right)\\times 10^6$. Let $u=(1.1)^{n-1}$; since $(1.21)^n=1.21u^2$, this gives $3u^2-6u+4<0$.",
+     "Discriminant $=36-48<0$ and the leading coefficient is positive, so $3u^2-6u+4>0$ for all $u$: no solution.",
+     "The claim is incorrect."
+    ]
+   }
+  ]
+ }
+}

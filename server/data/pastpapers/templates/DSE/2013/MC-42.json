@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "kk": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "rr": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "A": {
+    "expr": "[3, 4, 5, 12][t]"
+   },
+   "B": {
+    "expr": "[-4, -3, -12, -5][t]"
+   },
+   "n": {
+    "expr": "[5, 5, 13, 13][t]"
+   },
+   "F": {
+    "expr": "h^2 + kk^2 - rr^2"
+   },
+   "s": {
+    "expr": "A*h + B*kk"
+   },
+   "lo": {
+    "expr": "-rr*n - s"
+   },
+   "hi": {
+    "expr": "rr*n - s"
+   }
+  },
+  "original": {
+   "h": -1,
+   "kk": 1,
+   "rr": 3,
+   "t": 1
+  },
+  "constraints": [
+   "lo != -hi",
+   "F != 0",
+   "h != 0",
+   "kk != 0"
+  ],
+  "stem": "Find the range of values of $k$ such that the circle $x^2+y^2{{-2*h|sc}}x{{-2*kk|sc}}y{{F|signed}}=0$ and the straight line ${{A}}x{{B|sc}}y+k=0$ intersect.",
+  "choices": [
+   "${{lo}}<k<{{hi}}$",
+   "${{lo}}\\le k\\le {{hi}}$",
+   "$k<{{-hi}}$ or $k>{{-lo}}$",
+   "$k\\le {{-hi}}$ or $k\\ge {{-lo}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Centre $=({{h}},{{kk}})$, radius $=\\sqrt{ {{h*h}}+{{kk*kk}}-({{F}})}={{rr}}$.",
+   "They intersect when the distance from the centre to the line is at most the radius: $\\dfrac{|{{s}}+k|}{ {{n}} }\\le {{rr}}$",
+   "$-{{rr*n}}\\le k{{s|signed}}\\le {{rr*n}}\\Rightarrow {{lo}}\\le k\\le {{hi}}$"
+  ]
+ }
+}

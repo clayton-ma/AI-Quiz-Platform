@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the straight line $x+ay+b=0$. Which of the following are true?\nI. $a<0$\nII. $b<0$\nIII. $a<b$",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -2.4,
+    3.2,
+    -1.5,
+    1.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "(x - 1)/2",
+     "domain": [
+      -2.2,
+      3.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.08,
+      -1
+     ],
+     "to": [
+      0.08,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -1
+     ],
+     "text": "-1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      1.15
+     ],
+     "text": "x + ay + b = 0"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$y=-\\dfrac{1}{a}x-\\dfrac{b}{a}$. The slope $-\\dfrac1a>0$, so $a<0$. I is true.",
+   "The $x$-intercept $-b>0$, so $b<0$. II is true.",
+   "The $y$-intercept satisfies $-1<-\\dfrac{b}{a}<0$. Multiplying $-\\dfrac{b}{a}>-1$ by $a<0$: $-b<-a$, i.e. $a<b$. III is true."
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 5
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "If $\\alpha\\neq\\beta$ and $\\begin{cases}{{p}}\\alpha=\\alpha^2-{{q}}\\\\{{p}}\\beta=\\beta^2-{{q}}\\end{cases}$, then $\\alpha\\beta=$",
+  "choices": [
+   "${{p}}$.",
+   "${{-p}}$.",
+   "${{q}}$.",
+   "${{-q}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha$ and $\\beta$ are the distinct roots of $t^2-{{p}}t-{{q}}=0$.",
+   "Product of roots: $\\alpha\\beta={{-q}}$"
+  ]
+ }
+}

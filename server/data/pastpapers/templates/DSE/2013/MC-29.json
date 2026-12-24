@@ -1,0 +1,334 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The stem-and-leaf diagram below shows the distribution of the hourly wages (in dollars) of some workers.\nWhich of the following box-and-whisker diagrams may represent the distribution of their hourly wages?",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "4",
+     "0  2  2  2  4  4  4  7"
+    ],
+    [
+     "5",
+     "0  0  1  2  2  6  8  9"
+    ],
+    [
+     "6",
+     "3  5  5  7"
+    ],
+    [
+     "7",
+     "0"
+    ],
+    [
+     "8",
+     "2  6"
+    ],
+    [
+     "9",
+     "5"
+    ]
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": false,
+     "view": [
+      36,
+      99,
+      -0.2,
+      1.2
+     ],
+     "axes": false,
+     "vary": false,
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         44,
+         0.15
+        ],
+        [
+         86,
+         0.15
+        ],
+        [
+         86,
+         0.85
+        ],
+        [
+         44,
+         0.85
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        52,
+        0.15
+       ],
+       "to": [
+        52,
+        0.85
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        40,
+        0.5
+       ],
+       "to": [
+        44,
+        0.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        86,
+        0.5
+       ],
+       "to": [
+        95,
+        0.5
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": false,
+     "view": [
+      36,
+      99,
+      -0.2,
+      1.2
+     ],
+     "axes": false,
+     "vary": false,
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         63,
+         0.15
+        ],
+        [
+         86,
+         0.15
+        ],
+        [
+         86,
+         0.85
+        ],
+        [
+         63,
+         0.85
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        70,
+        0.15
+       ],
+       "to": [
+        70,
+        0.85
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        40,
+        0.5
+       ],
+       "to": [
+        63,
+        0.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        86,
+        0.5
+       ],
+       "to": [
+        95,
+        0.5
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": false,
+     "view": [
+      36,
+      99,
+      -0.2,
+      1.2
+     ],
+     "axes": false,
+     "vary": false,
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         55,
+         0.15
+        ],
+        [
+         75,
+         0.15
+        ],
+        [
+         75,
+         0.85
+        ],
+        [
+         55,
+         0.85
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        65,
+        0.15
+       ],
+       "to": [
+        65,
+        0.85
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        40,
+        0.5
+       ],
+       "to": [
+        55,
+        0.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        75,
+        0.5
+       ],
+       "to": [
+        95,
+        0.5
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": false,
+     "view": [
+      36,
+      99,
+      -0.2,
+      1.2
+     ],
+     "axes": false,
+     "vary": false,
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         44,
+         0.15
+        ],
+        [
+         65,
+         0.15
+        ],
+        [
+         65,
+         0.85
+        ],
+        [
+         44,
+         0.85
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        52,
+        0.15
+       ],
+       "to": [
+        52,
+        0.85
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        40,
+        0.5
+       ],
+       "to": [
+        44,
+        0.5
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        65,
+        0.5
+       ],
+       "to": [
+        95,
+        0.5
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "There are $24$ wages. Minimum $=\\$40$, maximum $=\\$95$.",
+   "$Q_1=\\dfrac{44+44}{2}=\\$44$, median $=\\dfrac{52+52}{2}=\\$52$, $Q_3=\\dfrac{65+65}{2}=\\$65$.",
+   "So the left whisker is short, the box is narrow and the right whisker is long: diagram D."
+  ]
+ },
+ "notes": "Box-and-whisker choices are redrawn on a common scale."
+}

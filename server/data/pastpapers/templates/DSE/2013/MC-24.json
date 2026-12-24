@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -5,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     -5,
+     6
+    ]
+   },
+   "u": {
+    "choice": [
+     2,
+     4,
+     -2
+    ]
+   },
+   "m": {
+    "choice": [
+     3,
+     2
+    ]
+   },
+   "x2": {
+    "expr": "a + u"
+   },
+   "y2": {
+    "expr": "b - m*u"
+   },
+   "Mx": {
+    "expr": "a + u/2"
+   },
+   "My": {
+    "expr": "b - m*u/2"
+   },
+   "c": {
+    "expr": "m*My - Mx"
+   },
+   "cAB": {
+    "expr": "-(m*a + b)"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 5,
+   "u": 2,
+   "m": 3
+  },
+  "constraints": [
+   "c != 0",
+   "cAB != 0",
+   "abs(c) <= 30"
+  ],
+  "stem": "The coordinates of the points $A$ and $B$ are $({{a}},{{b}})$ and $({{x2}},{{y2}})$ respectively. Let $P$ be a moving point in the rectangular coordinate plane such that $AP=BP$. Find the equation of the locus of $P$.",
+  "choices": [
+   "$x-{{m}}y{{c|signed}}=0$",
+   "$x-{{m}}y{{c - 10|signed}}=0$",
+   "$x-{{m}}y{{c + 10|signed}}=0$",
+   "${{m}}x+y{{cAB|signed}}=0$"
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "The locus is the perpendicular bisector of $AB$. Mid-point of $AB=({{Mx}},{{My}})$; slope of $AB=\\dfrac{ {{y2}}-({{b}}) }{ {{x2}}-({{a}}) }={{-m}}$.",
+   "Slope of the locus $=\\dfrac{1}{ {{m}} }$: $y-({{My}})=\\dfrac{1}{ {{m}} }(x-({{Mx}}))$",
+   "$x-{{m}}y{{c|signed}}=0$"
+  ]
+ }
+}

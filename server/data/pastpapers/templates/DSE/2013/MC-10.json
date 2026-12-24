@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "Sk": {
+    "int": [
+     40,
+     150
+    ]
+   },
+   "p": {
+    "expr": "[0.3, 0.2, 0.1, 0.4][t]"
+   },
+   "base": {
+    "expr": "[910, 60, 990, 105][t]"
+   },
+   "S": {
+    "expr": "base*round(1000*Sk/base)"
+   },
+   "L": {
+    "expr": "2*S*p^2/(1 - p^2)"
+   },
+   "G1": {
+    "expr": "S*p^2/(1 + p)"
+   },
+   "G2": {
+    "expr": "S*p^2/(1 - p)"
+   }
+  },
+  "original": {
+   "t": 1,
+   "Sk": 80
+  },
+  "constraints": [
+   "abs(L - round(L)) < 1e-9",
+   "abs(G1 - round(G1)) < 1e-9",
+   "abs(G2 - round(G2)) < 1e-9"
+  ],
+  "stem": "Susan sells two cars for $\\${{S|sep}}$ each. She gains ${{100*p}}\\%$ on one and loses ${{100*p}}\\%$ on the other. After the two transactions, Susan",
+  "choices": [
+   "loses $\\${{L|sep}}$.",
+   "gains $\\${{G1|sep}}$.",
+   "gains $\\${{G2|sep}}$.",
+   "has no gain and no loss."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Cost of the first car $=\\dfrac{ {{S}} }{1+{{p}}}=\\${{S/(1 + p)|sep}}$; cost of the second car $=\\dfrac{ {{S}} }{1-{{p}}}=\\${{S/(1 - p)|sep}}$.",
+   "Total cost $=\\${{S/(1 + p) + S/(1 - p)|sep}}$; total selling price $=\\${{2*S|sep}}$.",
+   "She loses $\\${{S/(1 + p) + S/(1 - p)|sep}}-\\${{2*S|sep}}=\\${{L|sep}}$."
+  ]
+ }
+}

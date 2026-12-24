@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "v": {
+    "expr": "2*q - p"
+   },
+   "s": {
+    "expr": "v + 2"
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 5
+  },
+  "constraints": [
+   "v > 1"
+  ],
+  "stem": "The solution of $x-\\dfrac{x-{{p}}}{2}>{{q}}$ or $1<x-{{s}}$ is",
+  "choices": [
+   "$x>{{v}}$",
+   "$x>{{v + 1}}$",
+   "$x>{{v + 2}}$",
+   "$x>{{v + 3}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x-\\dfrac{x-{{p}}}{2}>{{q}}\\Rightarrow 2x-x+{{p}}>{{2*q}}\\Rightarrow x>{{v}}$",
+   "$1<x-{{s}}\\Rightarrow x>{{s + 1}}$",
+   "\"or\" means the union of the two solutions: $x>{{v}}$"
+  ]
+ }
+}

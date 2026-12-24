@@ -1,0 +1,158 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c4": {
+    "int": [
+     28,
+     34
+    ]
+   },
+   "c": {
+    "expr": "4*c4"
+   },
+   "ans": {
+    "expr": "c - 90"
+   },
+   "D1": {
+    "expr": "ans - 8"
+   },
+   "D2": {
+    "expr": "90 - c/2"
+   },
+   "D3": {
+    "expr": "c/4"
+   },
+   "tB": {
+    "expr": "270 + c"
+   },
+   "tC": {
+    "expr": "270 + 2*c"
+   }
+  },
+  "original": {
+   "c4": 31
+  },
+  "constraints": [
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9",
+   "D1 > 0"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $AB$ is the angle bisector of $\\angle CAE$, then $\\angle ACO=$",
+  "figure": {
+   "width": 230,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     -1
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     1.1,
+     -1
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "B",
+     "to": "C",
+     "label": "{{c}}°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "O"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}^\\circ$.",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}^\\circ$.",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}^\\circ$.",
+    "value": "D3"
+   },
+   {
+    "text": "${{ans}}^\\circ$.",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\angle BAC=\\dfrac12\\angle BOC={{c/2}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference).",
+   "$\\angle BAE=\\angle BAC={{c/2}}^\\circ$ (given), and $\\angle ACB=\\angle BAE={{c/2}}^\\circ$ ($\\angle$ in alt. segment).",
+   "$OB=OC$, so $\\angle OCB=\\dfrac{180^\\circ-{{c}}^\\circ}{2}={{D2}}^\\circ$.",
+   "$\\angle ACO={{c/2}}^\\circ-{{D2}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

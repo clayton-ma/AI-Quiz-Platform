@@ -1,0 +1,191 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Figure 3(a) shows a piece of triangular paper card $ABC$ with $AB=28\\text{ cm}$, $BC=21\\text{ cm}$ and $AC=35\\text{ cm}$. Let $M$ be a point lying on $AC$ such that $\\angle BMC=75^\\circ$.\nFind $\\angle BCM$.",
+    "figure": {
+     "width": 300,
+     "caption": "Figure 3(a)",
+     "points": {
+      "C": [
+       0,
+       0
+      ],
+      "A": [
+       35,
+       0
+      ],
+      "B": [
+       12.6,
+       -16.8
+      ],
+      "M": [
+       17.102,
+       0
+      ]
+     },
+     "labels": [
+      "A",
+      "B",
+      "C",
+      "M"
+     ],
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        "A",
+        "B",
+        "C"
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "B",
+       "to": "M",
+       "dashed": true
+      }
+     ]
+    },
+    "answer": "$\\approx 53.1^\\circ$",
+    "steps": [
+     "$21^2+28^2=35^2$, so $\\angle ABC=90^\\circ$.",
+     "$\\tan\\angle BCM=\\dfrac{28}{21}$, so $\\angle BCM\\approx 53.1^\\circ$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Find $CM$.",
+    "answer": "$\\approx 17.1\\text{ cm}$",
+    "steps": [
+     "By the sine formula, $\\dfrac{CM}{\\sin\\angle MBC}=\\dfrac{BC}{\\sin\\angle BMC}$",
+     "$CM=\\dfrac{21\\sin(180^\\circ-75^\\circ-53.130^\\circ)}{\\sin 75^\\circ}\\approx 17.1\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Peter folds the triangular paper card described in (a) along $BM$ such that $AB$ and $BC$ lie on the horizontal ground as shown in Figure 3(b). It is given that $\\angle AMC=107^\\circ$.\nFind the distance between $A$ and $C$ on the horizontal ground.",
+    "figure": {
+     "width": 300,
+     "caption": "Figure 3(b)",
+     "view3d": {
+      "turn": 200,
+      "tilt": 0.45
+     },
+     "points": {
+      "B": [
+       0,
+       0,
+       0
+      ],
+      "C": [
+       21,
+       0,
+       0
+      ],
+      "A": [
+       10.314,
+       26.031,
+       0
+      ],
+      "M": [
+       10.739,
+       10.461,
+       8.817
+      ],
+      "G1": [
+       -6,
+       -6,
+       0
+      ],
+      "G2": [
+       32,
+       -6,
+       0
+      ],
+      "G3": [
+       32,
+       30,
+       0
+      ],
+      "G4": [
+       -6,
+       30,
+       0
+      ]
+     },
+     "labels": [
+      "A",
+      "B",
+      "C",
+      "M"
+     ],
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+       ],
+       "dashed": true
+      },
+      {
+       "type": "solid",
+       "faces": [
+        [
+         "A",
+         "B",
+         "C"
+        ],
+        [
+         "A",
+         "B",
+         "M"
+        ],
+        [
+         "B",
+         "C",
+         "M"
+        ],
+        [
+         "A",
+         "C",
+         "M"
+        ]
+       ]
+      }
+     ]
+    },
+    "answer": "$\\approx 28.1\\text{ cm}$",
+    "steps": [
+     "$AM=35-CM\\approx 17.899\\text{ cm}$",
+     "By the cosine formula, $AC^2=AM^2+CM^2-2(AM)(CM)\\cos 107^\\circ$",
+     "$AC\\approx 28.1\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Let $N$ be a point lying on $BC$ such that $MN$ is perpendicular to $BC$. Peter claims that the angle between the face $BCM$ and the horizontal ground is $\\angle ANM$. Do you agree? Explain your answer.",
+    "answer": "No. $\\angle ANC$ is not a right angle.",
+    "steps": [
+     "$CN=CM\\cos\\angle BCM\\approx 10.261\\text{ cm}$",
+     "On the ground, by the cosine formula, $\\cos\\angle ACB=\\dfrac{21^2+AC^2-28^2}{2(AC)(21)}$, so $\\angle ACB\\approx 67.68^\\circ$.",
+     "$AN^2=CN^2+AC^2-2(CN)(AC)\\cos\\angle ACB$, so $AN\\approx 26.03\\text{ cm}$.",
+     "$CN^2+AN^2\\approx 783.1$ but $AC^2\\approx 791.8$, so $\\angle ANC$ is not a right angle.",
+     "Hence $AN$ is not perpendicular to $BC$, and $\\angle ANM$ is not the angle between the face $BCM$ and the horizontal ground. The claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "f": {
+    "int": [
+     6,
+     40
+    ]
+   },
+   "g": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "expr": "c*e - b"
+   },
+   "L": {
+    "expr": "(c*d - a)/k"
+   },
+   "lo": {
+    "expr": "floor(L) + 1"
+   },
+   "hi": {
+    "expr": "floor(f/g)"
+   }
+  },
+  "original": {
+   "a": 19,
+   "b": 7,
+   "c": 3,
+   "d": 23,
+   "e": 5,
+   "f": 18,
+   "g": 2
+  },
+  "constraints": [
+   "k > 0",
+   "c*d - a > 0",
+   "hi - lo == 2",
+   "gcd(c, b) == 1"
+  ],
+  "stem": "Consider the inequalities $\\dfrac{ {{a}}-{{b}}x}{ {{c}} }>{{d}}-{{e}}x$ and ${{f}}-{{g}}x\\ge 0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Solve the inequality $\\dfrac{ {{a}}-{{b}}x}{ {{c}} }>{{d}}-{{e}}x$.",
+    "answer": "$x>{{L|frac}}$",
+    "steps": [
+     "${{a}}-{{b}}x>{{c*d}}-{{c*e}}x$",
+     "${{k|coef}}x>{{c*d - a}}$",
+     "$x>{{L|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find all integers satisfying both the inequalities $\\dfrac{ {{a}}-{{b}}x}{ {{c}} }>{{d}}-{{e}}x$ and ${{f}}-{{g}}x\\ge 0$.",
+    "answer": "${{lo}}, {{lo + 1}}, {{hi}}$",
+    "steps": [
+     "${{f}}-{{g}}x\\ge 0\\Rightarrow x\\le {{f/g|frac}}$",
+     "Combining with (a): ${{L|frac}}<x\\le {{f/g|frac}}$, so the integers are ${{lo}}$, ${{lo + 1}}$ and ${{hi}}$."
+    ]
+   }
+  ]
+ }
+}

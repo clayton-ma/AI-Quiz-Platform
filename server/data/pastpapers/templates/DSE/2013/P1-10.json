@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The ages of the members of Committee $A$ are shown as follows:\n$17\\quad 18\\quad 21\\quad 21\\quad 22\\quad 22\\quad 23\\quad 23\\quad 23\\quad 31$\n$31\\quad 34\\quad 35\\quad 36\\quad 47\\quad 47\\quad 58\\quad 68\\quad 69\\quad 69$",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the median and the mode of the ages of the members of Committee $A$.",
+    "answer": "Median $=31$, mode $=23$",
+    "steps": [
+     "There are $20$ members; the $10$th and $11$th ages are both $31$, so the median is $31$.",
+     "$23$ occurs most often ($3$ times), so the mode is $23$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The stem-and-leaf diagram below shows the distribution of the ages of the members of Committee $B$. It is given that the range of this distribution is $47$.\nFind $a$ and $b$.",
+    "table": {
+     "header": [
+      "Stem (tens)",
+      "Leaf (units)"
+     ],
+     "rows": [
+      [
+       "2",
+       "a  5  6  7"
+      ],
+      [
+       "3",
+       "3  3  8"
+      ],
+      [
+       "4",
+       "3"
+      ],
+      [
+       "5",
+       "1  2  9"
+      ],
+      [
+       "6",
+       "7  b"
+      ]
+     ]
+    },
+    "answer": "$a=0, b=7$ or $a=1, b=8$ or $a=2, b=9$",
+    "steps": [
+     "Note that $0\\le a\\le 5$ and $7\\le b\\le 9$.",
+     "Range $=(60+b)-(20+a)=47$, so $b-a=7$.",
+     "Hence $a=0, b=7$ or $a=1, b=8$ or $a=2, b=9$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "From each committee, a member is randomly selected as the representative of that committee. The two representatives can join a competition when the difference of their ages exceeds $40$. Find the probability that these two representatives can join the competition.",
+    "answer": "$\\dfrac{8}{65}$",
+    "steps": [
+     "There are $20\\times 13=260$ pairs of representatives.",
+     "For each member of Committee $B$, count the members of Committee $A$ whose ages differ by more than $40$. For each possible pair $(a,b)$ the total is $32$ pairs (e.g. for $a=0, b=7$: $3+3+3+3+2+9+9=32$, from the ages $20, 25, 26, 27, 59, 67, 67$).",
+     "Required probability $=\\dfrac{32}{260}=\\dfrac{8}{65}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     13,
+     11,
+     15,
+     17,
+     19,
+     21
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "k": {
+    "expr": "1 - c"
+   },
+   "R": {
+    "expr": "2 - 2*c"
+   }
+  },
+  "original": {
+   "n": 13,
+   "c": 2
+  },
+  "stem": "Let $\\mathrm{f}(x)=x^{ {{n}} }-{{c}}x+k$, where $k$ is a constant. If $\\mathrm{f}(x)$ is divisible by $x+1$, find the remainder when $\\mathrm{f}(x)$ is divided by $x-1$.",
+  "choices": [
+   "$0$",
+   "${{k}}$",
+   "${{-R}}$",
+   "${{R}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\mathrm{f}(-1)=0$: $(-1)^{ {{n}} }+{{c}}+k=0$, so $k={{k}}$.",
+   "Remainder $=\\mathrm{f}(1)=1-{{c}}{{k|signed}}={{R}}$"
+  ]
+ }
+}

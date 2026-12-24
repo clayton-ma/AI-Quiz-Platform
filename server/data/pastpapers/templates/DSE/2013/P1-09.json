@@ -1,0 +1,336 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g1": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g2": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g3": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g4": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g5": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g6": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "g7": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "f1": {
+    "expr": "4*g1"
+   },
+   "f2": {
+    "expr": "4*g2"
+   },
+   "f3": {
+    "expr": "4*g3"
+   },
+   "f4": {
+    "expr": "4*g4"
+   },
+   "f5": {
+    "expr": "4*g5"
+   },
+   "f6": {
+    "expr": "4*g6"
+   },
+   "f7": {
+    "expr": "4*g7"
+   },
+   "N": {
+    "expr": "f1 + f2 + f3 + f4 + f5 + f6 + f7"
+   },
+   "S": {
+    "expr": "1*f1 + 2*f2 + 3*f3 + 4*f4 + 5*f5 + 6*f6 + 7*f7"
+   },
+   "S2": {
+    "expr": "1*f1 + 4*f2 + 9*f3 + 16*f4 + 25*f5 + 36*f6 + 49*f7"
+   },
+   "mu": {
+    "expr": "S/N"
+   },
+   "sd": {
+    "expr": "sqrt(S2/N - mu^2)"
+   },
+   "Q1": {
+    "expr": "((1 + ((f1) < N/4) + ((f1 + f2) < N/4) + ((f1 + f2 + f3) < N/4) + ((f1 + f2 + f3 + f4) < N/4) + ((f1 + f2 + f3 + f4 + f5) < N/4) + ((f1 + f2 + f3 + f4 + f5 + f6) < N/4)) + (1 + ((f1) < N/4 + 1) + ((f1 + f2) < N/4 + 1) + ((f1 + f2 + f3) < N/4 + 1) + ((f1 + f2 + f3 + f4) < N/4 + 1) + ((f1 + f2 + f3 + f4 + f5) < N/4 + 1) + ((f1 + f2 + f3 + f4 + f5 + f6) < N/4 + 1)))/2"
+   },
+   "Q3": {
+    "expr": "((1 + ((f1) < 3*N/4) + ((f1 + f2) < 3*N/4) + ((f1 + f2 + f3) < 3*N/4) + ((f1 + f2 + f3 + f4) < 3*N/4) + ((f1 + f2 + f3 + f4 + f5) < 3*N/4) + ((f1 + f2 + f3 + f4 + f5 + f6) < 3*N/4)) + (1 + ((f1) < 3*N/4 + 1) + ((f1 + f2) < 3*N/4 + 1) + ((f1 + f2 + f3) < 3*N/4 + 1) + ((f1 + f2 + f3 + f4) < 3*N/4 + 1) + ((f1 + f2 + f3 + f4 + f5) < 3*N/4 + 1) + ((f1 + f2 + f3 + f4 + f5 + f6) < 3*N/4 + 1)))/2"
+   },
+   "mu2": {
+    "expr": "(S - 7)/(N - 1)"
+   },
+   "sd2": {
+    "expr": "sqrt((S2 - 49)/(N - 1) - mu2^2)"
+   },
+   "dsd": {
+    "expr": "sd - sd2"
+   }
+  },
+  "original": {
+   "g1": 1,
+   "g2": 4,
+   "g3": 5,
+   "g4": 4,
+   "g5": 2,
+   "g6": 1,
+   "g7": 1
+  },
+  "constraints": [
+   "abs(dsd) >= 0.0005",
+   "g1 + g2 + g3 + g4 + g5 + g6 + g7 >= 14"
+  ],
+  "stem": "The bar chart below shows the distribution of the numbers of family members of the employees of company $D$.",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "view": [
+    -1.4,
+    8.2,
+    -1.8,
+    7
+   ],
+   "axes": false,
+   "vary": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       7.8,
+       0
+      ],
+      [
+       7.8,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      7.8,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      7.8,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      7.8,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      7.8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5
+     ],
+     "to": [
+      7.8,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      1
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      2
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      3
+     ],
+     "text": "12"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      4
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      6
+     ],
+     "text": "24"
+    },
+    {
+     "type": "bars",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "heights": [
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5",
+      "g6",
+      "g7"
+     ],
+     "width": 0.7,
+     "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      -1.3
+     ],
+     "text": "Number of family members"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      6.55
+     ],
+     "text": "Number of employees"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the mean, the inter-quartile range and the standard deviation of the above distribution.",
+    "answer": "Mean $={{mu|sf(3)}}$, inter-quartile range $={{Q3 - Q1}}$, standard deviation $\\approx {{sd|sf(3)}}$",
+    "steps": [
+     "There are ${{N}}$ employees. Mean $=\\dfrac{ {{S}} }{ {{N}} }={{mu|sf(3)}}$",
+     "$Q_1$ is the mean of the ${{N/4}}$th and ${{N/4 + 1}}$th data: $Q_1={{Q1}}$. $Q_3$ is the mean of the ${{3*N/4}}$th and ${{3*N/4 + 1}}$th data: $Q_3={{Q3}}$.",
+     "Inter-quartile range $={{Q3}}-{{Q1}}={{Q3 - Q1}}$",
+     "Standard deviation $=\\sqrt{\\dfrac{ {{S2}} }{ {{N}} }-({{mu|sf(4)}})^2}\\approx {{sd|sf(3)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "An employee leaves company $D$. The number of family members of this employee is $7$. Find the change in the standard deviation of the numbers of family members of the employees of company $D$ due to the leaving of this employee.",
+    "answer": "The standard deviation {{dsd > 0 ? \"decreases\" : \"increases\"}} by about ${{abs(dsd)|sf(3)}}$.",
+    "steps": [
+     "New mean $=\\dfrac{ {{S - 7}} }{ {{N - 1}} }$; new standard deviation $=\\sqrt{\\dfrac{ {{S2 - 49}} }{ {{N - 1}} }-\\left(\\dfrac{ {{S - 7}} }{ {{N - 1}} }\\right)^2}\\approx {{sd2|sf(6)}}$",
+     "Change $\\approx {{sd2|sf(6)}}-{{sd|sf(6)}}$, so the standard deviation {{dsd > 0 ? \"decreases\" : \"increases\"}} by about ${{abs(dsd)|sf(3)}}$."
+    ]
+   }
+  ]
+ }
+}

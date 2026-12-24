@@ -1,0 +1,202 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "R": {
+    "expr": "d/2"
+   },
+   "th": {
+    "expr": "2*asin(c/d)*180/pi"
+   },
+   "ans": {
+    "expr": "0.5*R^2*(th*pi/180 - sind(th))"
+   },
+   "segB": {
+    "expr": "0.5*R^2*((180 - th)*pi/180 - sind(180 - th))"
+   },
+   "ABC": {
+    "expr": "0.5*c*sqrt(d^2 - c^2)"
+   },
+   "semi": {
+    "expr": "0.5*pi*R^2"
+   },
+   "D2": {
+    "expr": "semi - ABC"
+   },
+   "D3": {
+    "expr": "(semi - ABC)/2"
+   },
+   "D1": {
+    "expr": "ans/2"
+   }
+  },
+  "original": {
+   "d": 3,
+   "c": 2
+  },
+  "constraints": [
+   "c < d",
+   "abs((round(100*ans)) - (round(100*D1))) > 1e-9",
+   "abs((round(100*ans)) - (round(100*D2))) > 1e-9",
+   "abs((round(100*ans)) - (round(100*D3))) > 1e-9",
+   "abs((round(100*D1)) - (round(100*D2))) > 1e-9",
+   "abs((round(100*D1)) - (round(100*D3))) > 1e-9",
+   "abs((round(100*D2)) - (round(100*D3))) > 1e-9"
+  ],
+  "stem": "In the figure, the diameter of the semicircle $ABC$ is ${{d}}\\text{ cm}$. If $AC={{c}}\\text{ cm}$, find the area of the shaded region correct to the nearest $0.01\\text{ cm}^2$.",
+  "figure": {
+   "width": 230,
+   "points": {
+    "A": [
+     "-R",
+     0
+    ],
+    "B": [
+     "R",
+     0
+    ],
+    "C": [
+     "R*cosd(180 - th)",
+     "R*sind(180 - th)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       "R*cosd(180 - th*0/16)",
+       "R*sind(180 - th*0/16)"
+      ],
+      [
+       "R*cosd(180 - th*1/16)",
+       "R*sind(180 - th*1/16)"
+      ],
+      [
+       "R*cosd(180 - th*2/16)",
+       "R*sind(180 - th*2/16)"
+      ],
+      [
+       "R*cosd(180 - th*3/16)",
+       "R*sind(180 - th*3/16)"
+      ],
+      [
+       "R*cosd(180 - th*4/16)",
+       "R*sind(180 - th*4/16)"
+      ],
+      [
+       "R*cosd(180 - th*5/16)",
+       "R*sind(180 - th*5/16)"
+      ],
+      [
+       "R*cosd(180 - th*6/16)",
+       "R*sind(180 - th*6/16)"
+      ],
+      [
+       "R*cosd(180 - th*7/16)",
+       "R*sind(180 - th*7/16)"
+      ],
+      [
+       "R*cosd(180 - th*8/16)",
+       "R*sind(180 - th*8/16)"
+      ],
+      [
+       "R*cosd(180 - th*9/16)",
+       "R*sind(180 - th*9/16)"
+      ],
+      [
+       "R*cosd(180 - th*10/16)",
+       "R*sind(180 - th*10/16)"
+      ],
+      [
+       "R*cosd(180 - th*11/16)",
+       "R*sind(180 - th*11/16)"
+      ],
+      [
+       "R*cosd(180 - th*12/16)",
+       "R*sind(180 - th*12/16)"
+      ],
+      [
+       "R*cosd(180 - th*13/16)",
+       "R*sind(180 - th*13/16)"
+      ],
+      [
+       "R*cosd(180 - th*14/16)",
+       "R*sind(180 - th*14/16)"
+      ],
+      [
+       "R*cosd(180 - th*15/16)",
+       "R*sind(180 - th*15/16)"
+      ],
+      [
+       "R*cosd(180 - th*16/16)",
+       "R*sind(180 - th*16/16)"
+      ]
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": "R",
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1|dp(2)}}\\text{ cm}^2$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans|dp(2)}}\\text{ cm}^2$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D3|dp(2)}}\\text{ cm}^2$",
+    "value": "D3"
+   },
+   {
+    "text": "${{D2|dp(2)}}\\text{ cm}^2$",
+    "value": "D2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $O$ be the centre; $OA=OC={{R}}\\text{ cm}$. $\\sin\\dfrac{\\angle AOC}{2}=\\dfrac{ {{c}}/2}{ {{R}} }$, so $\\angle AOC\\approx {{th|dp(3)}}^\\circ$.",
+   "Shaded area $=\\dfrac12({{R}})^2\\left(\\dfrac{ {{th|dp(3)}}\\pi}{180}\\right)-\\dfrac12({{R}})^2\\sin {{th|dp(3)}}^\\circ\\approx {{ans|dp(2)}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

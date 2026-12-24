@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     4,
+     2,
+     3,
+     5
+    ]
+   },
+   "n": {
+    "expr": "2*(k + 1)"
+   },
+   "ex": {
+    "expr": "180/(k + 1)"
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "If an interior angle of a regular $n$-sided polygon is ${{k}}$ times an exterior angle of the polygon, which of the following is/are true?\nI. The value of $n$ is ${{n}}$.\nII. The number of diagonals of the polygon is ${{n}}$.\nIII. The number of folds of rotational symmetry of the polygon is ${{n}}$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Exterior angle $+$ interior angle $=180^\\circ$: ${{k + 1}}\\times$ exterior angle $=180^\\circ$, so the exterior angle is ${{ex}}^\\circ$ and $n=\\dfrac{360^\\circ}{ {{ex}}^\\circ}={{n}}$. I is true.",
+   "Number of diagonals $=\\dfrac{ {{n}}({{n}}-3)}{2}={{n*(n - 3)/2}}$. II is false.",
+   "A regular ${{n}}$-sided polygon has ${{n}}$ folds of rotational symmetry. III is true."
+  ]
+ }
+}

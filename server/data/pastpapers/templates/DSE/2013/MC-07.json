@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "r2": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "c": {
+    "expr": "2*r1*r2"
+   },
+   "ax": {
+    "expr": "(r1 + r2)/2"
+   },
+   "vy": {
+    "expr": "2*((r2 - r1)/2)^2"
+   },
+   "aa": {
+    "expr": "2*(r1 + r2)"
+   }
+  },
+  "original": {
+   "r1": 1,
+   "r2": 5
+  },
+  "constraints": [
+   "abs(ax - round(ax)) < 1e-9",
+   "(r2 - r1)/2 != ax",
+   "r2 != ax",
+   "c <= 40"
+  ],
+  "stem": "The figure shows the graph of $y=-2x^2+ax+b$, where $a$ and $b$ are constants. The equation of the axis of symmetry of the graph is",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -1.6,
+    "r2 + 1.8",
+    "-c - 3",
+    "vy + 4"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-2*(x - r1)*(x - r2)",
+     "domain": [
+      -0.35,
+      "r2 + 0.35"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "r1 + 0.25",
+      -1.6
+     ],
+     "text": "{{r1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      "-c"
+     ],
+     "text": "{{-c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "ax + 1.6",
+      "vy + 2.2"
+     ],
+     "text": "y = −2x² + ax + b"
+    }
+   ]
+  },
+  "choices": [
+   "$x={{(r2 - r1)/2}}$",
+   "$x={{ax}}$",
+   "$x={{r2}}$",
+   "$y={{vy}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The graph passes through $(0,{{-c}})$, so $b={{-c}}$.",
+   "It passes through $({{r1}},0)$: $-2({{r1}})^2+{{r1}}a{{-c|signed}}=0$, so $a={{aa}}$.",
+   "Axis of symmetry: $x=\\dfrac{-a}{2(-2)}=\\dfrac{ {{aa}} }{4}={{ax}}$"
+  ]
+ }
+}

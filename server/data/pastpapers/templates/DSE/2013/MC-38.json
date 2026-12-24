@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     19,
+     11,
+     13,
+     15,
+     17,
+     21,
+     23,
+     25
+    ]
+   },
+   "v": {
+    "choice": [
+     25,
+     15,
+     21,
+     27,
+     31,
+     35,
+     39
+    ]
+   }
+  },
+  "original": {
+   "b": 19,
+   "v": 25
+  },
+  "stem": "The $n$th term of a sequence is $2n-{{b}}$. Which of the following is/are true?\nI. ${{v}}$ is a term of the sequence.\nII. The sequence has ${{(b + 1)/2}}$ negative terms.\nIII. The sum of the first $n$ terms of the sequence is $n^2-{{b - 1}}n$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$2n-{{b}}={{v}}\\Rightarrow n={{(v + b)/2}}$, a positive integer. I is true.",
+   "$2n-{{b}}<0\\Rightarrow n<{{b/2}}$, so there are ${{(b - 1)/2}}$ negative terms. II is false.",
+   "It is an arithmetic sequence with first term ${{2 - b}}$ and common difference $2$: $S(n)=\\dfrac{n}{2}[2({{2 - b}})+2(n-1)]=n^2-{{b - 1}}n$. III is true."
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "k": {
+    "int": [
+     -20,
+     20
+    ]
+   },
+   "rho": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "t": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     8,
+     40
+    ]
+   },
+   "A": {
+    "expr": "[4, 3, 5, 12][t]"
+   },
+   "B": {
+    "expr": "[3, 4, 12, 5][t]"
+   },
+   "nn": {
+    "expr": "[5, 5, 13, 13][t]"
+   },
+   "C0": {
+    "expr": "d*nn - A*h - B*k"
+   },
+   "F": {
+    "expr": "h^2 + k^2 - rho^2"
+   },
+   "g": {
+    "expr": "gcd(d - rho, rho)"
+   }
+  },
+  "original": {
+   "h": 6,
+   "k": 17,
+   "rho": 10,
+   "t": 1,
+   "d": 25
+  },
+  "constraints": [
+   "d > rho",
+   "h != 0",
+   "k != 0",
+   "F != 0",
+   "C0 != 0",
+   "abs(A*0 + B*0 + C0) > 0"
+  ],
+  "stem": "The equation of the circle $C$ is $x^2+y^2{{-2*h|sc}}x{{-2*k|sc}}y{{F|signed}}=0$. Denote the centre of $C$ by $R$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Write down the coordinates of $R$.",
+    "answer": "$({{h}},{{k}})$",
+    "steps": [
+     "$R=({{h}},{{k}})$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "The equation of the straight line $L$ is ${{A}}x+{{B}}y{{C0|signed}}=0$. It is found that $C$ and $L$ do not intersect. Let $P$ be a point lying on $L$ such that $P$ is nearest to $R$. Find the distance between $P$ and $R$.",
+    "answer": "${{d}}$",
+    "steps": [
+     "$PR$ is the perpendicular distance from $R$ to $L$.",
+     "$PR=\\dfrac{|{{A}}({{h}})+{{B}}({{k}}){{C0|signed}}|}{\\sqrt{ {{A}}^2+{{B}}^2} }=\\dfrac{ {{d*nn}} }{ {{nn}} }={{d}}$"
+    ]
+   },
+   {
+    "label": "b(ii)(1)",
+    "marks": 1,
+    "text": "Let $Q$ be a moving point on $C$. When $Q$ is nearest to $P$, describe the geometric relationship between $P$, $Q$ and $R$.",
+    "answer": "$P$, $Q$ and $R$ are collinear.",
+    "steps": [
+     "The point of $C$ nearest to $P$ lies on the line segment $PR$, so $P$, $Q$ and $R$ are collinear."
+    ]
+   },
+   {
+    "label": "b(ii)(2)",
+    "marks": 3,
+    "text": "Find the ratio of the area of $\\triangle OPQ$ to the area of $\\triangle OQR$, where $O$ is the origin.",
+    "answer": "${{(d - rho)/g}}:{{rho/g}}$",
+    "steps": [
+     "Radius of $C$ $=\\sqrt{ {{h}}^2+{{k}}^2-({{F}})}={{rho}}$, so $QR={{rho}}$ and $PQ={{d}}-{{rho}}={{d - rho}}$.",
+     "$\\triangle OPQ$ and $\\triangle OQR$ have the same height from $O$, so the ratio of areas $=PQ:QR={{d - rho}}:{{rho}}={{(d - rho)/g}}:{{rho/g}}$."
+    ]
+   }
+  ]
+ }
+}

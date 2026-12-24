@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "k": {
+    "choice": [
+     500,
+     200,
+     300,
+     400,
+     600,
+     800
+    ]
+   },
+   "A": {
+    "expr": "s^2"
+   },
+   "Act": {
+    "expr": "s^2*k^2/10000"
+   }
+  },
+  "original": {
+   "s": 6,
+   "k": 500
+  },
+  "stem": "The actual area of a playground is ${{Act|sep}}\\text{ m}^2$. If the area of the playground on a map is ${{A}}\\text{ cm}^2$, then the scale of the map is",
+  "choices": [
+   "$1:{{k^2/10000}}$.",
+   "$1:{{k/10}}$.",
+   "$1:{{k|sep}}$.",
+   "$1:{{k^2|sep}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{Act|sep}}\\text{ m}^2={{Act*10000|sep}}\\text{ cm}^2$",
+   "$\\left(\\dfrac{\\text{map length}}{\\text{actual length}}\\right)^2=\\dfrac{ {{A}} }{ {{Act*10000|sep}} }=\\dfrac{1}{ {{k^2|sep}} }$",
+   "Scale $=1:{{k|sep}}$"
+  ]
+ }
+}

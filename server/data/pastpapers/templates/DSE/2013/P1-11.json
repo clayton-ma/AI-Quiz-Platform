@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     50,
+     250
+    ]
+   },
+   "k": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "la": {
+    "choice": [
+     1.2,
+     1.5,
+     0.8,
+     1.4,
+     2.5
+    ]
+   },
+   "lb": {
+    "choice": [
+     2.75,
+     2.5,
+     1.5,
+     2.25,
+     1.75,
+     3.25,
+     3.5
+    ]
+   },
+   "W1": {
+    "expr": "h + k"
+   },
+   "W2": {
+    "expr": "2*h + 4*k"
+   },
+   "Wa": {
+    "expr": "h*la + k*la^2"
+   },
+   "Wb": {
+    "expr": "h*lb + k*lb^2"
+   },
+   "lo": {
+    "expr": "-h/k - lb"
+   }
+  },
+  "original": {
+   "h": 161,
+   "k": 20,
+   "la": 1.2,
+   "lb": 2.75
+  },
+  "constraints": [
+   "abs(Wb - round(Wb)) < 1e-9",
+   "abs(10*Wa - round(10*Wa)) < 1e-9"
+  ],
+  "stem": "The weight of a tray of perimeter $\\ell$ metres is $W$ grams. It is given that $W$ is the sum of two parts, one part varies directly as $\\ell$ and the other part varies directly as $\\ell^2$. When $\\ell=1$, $W={{W1}}$ and when $\\ell=2$, $W={{W2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find the weight of a tray of perimeter ${{la}}$ metres.",
+    "answer": "${{Wa}}$ grams",
+    "steps": [
+     "Let $W=h\\ell+k\\ell^2$, where $h$ and $k$ are non-zero constants.",
+     "$h+k={{W1}}$ and $2h+4k={{W2}}$, so $h={{h}}$ and $k={{k}}$.",
+     "Required weight $={{h}}({{la}})+{{k}}({{la}})^2={{Wa}}$ grams"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the weight of a tray is ${{Wb}}$ grams, find the perimeter of the tray.",
+    "answer": "${{lb|frac}}$ metres",
+    "steps": [
+     "${{k}}\\ell^2+{{h}}\\ell-{{Wb}}=0$",
+     "$\\ell={{lb|frac}}$ or $\\ell={{lo|frac}}$ (rejected)",
+     "The perimeter of the tray is ${{lb|frac}}$ metres."
+    ]
+   }
+  ]
+ }
+}

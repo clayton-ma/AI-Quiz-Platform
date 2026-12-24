@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "V": {
+    "int": [
+     5,
+     20
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 4,
+   "V": 13
+  },
+  "constraints": [
+   "a*V + b != a*a*V",
+   "a*a*V + b != a*V"
+  ],
+  "stem": "If the variance of the five numbers $x_1$, $x_2$, $x_3$, $x_4$ and $x_5$ is ${{V}}$, then the variance of the five numbers ${{a}}x_1+{{b}}$, ${{a}}x_2+{{b}}$, ${{a}}x_3+{{b}}$, ${{a}}x_4+{{b}}$ and ${{a}}x_5+{{b}}$ is",
+  "choices": [
+   {
+    "text": "${{a*V}}$.",
+    "value": "a*V"
+   },
+   {
+    "text": "${{a*V + b}}$.",
+    "value": "a*V + b"
+   },
+   {
+    "text": "${{a*a*V}}$.",
+    "value": "a*a*V"
+   },
+   {
+    "text": "${{a*a*V + b}}$.",
+    "value": "a*a*V + b"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Adding ${{b}}$ does not change the variance; multiplying by ${{a}}$ multiplies it by ${{a}}^2$.",
+   "New variance $={{a}}^2\\times {{V}}={{a*a*V}}$"
+  ]
+ }
+}

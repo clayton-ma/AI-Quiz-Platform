@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     8,
+     25
+    ]
+   },
+   "b": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "a": 20,
+   "b": 13,
+   "c": 5,
+   "n": 6
+  },
+  "constraints": [
+   "c*n > a",
+   "b > n"
+  ],
+  "stem": "Simplify $\\dfrac{x^{ {{a}} }y^{ {{b}} } }{(x^{ {{c}} }y)^{ {{n}} } }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{y^{ {{b - n}} } }{x^{ {{c*n - a}} } }$",
+  "steps": [
+   "$(x^{ {{c}} }y)^{ {{n}} }=x^{ {{c*n}} }y^{ {{n}} }$",
+   "$\\dfrac{x^{ {{a}} }y^{ {{b}} } }{x^{ {{c*n}} }y^{ {{n}} } }=x^{ {{a - c*n}} }y^{ {{b - n}} }=\\dfrac{y^{ {{b - n}} } }{x^{ {{c*n - a}} } }$"
+  ]
+ }
+}

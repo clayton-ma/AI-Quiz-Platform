@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     3,
+     2,
+     4
+    ]
+   },
+   "n": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   }
+  },
+  "original": {
+   "m": 3,
+   "n": 5
+  },
+  "constraints": [
+   "m + n <= 9"
+  ],
+  "stem": "If the first {{m == 2 ? \"two\" : (m == 3 ? \"three\" : \"four\")}} digits and the last {{n == 4 ? \"four\" : (n == 5 ? \"five\" : \"six\")}} digits of a{{m + n == 8 ? \"n\" : \"\"}} {{m + n == 7 ? \"seven\" : (m + n == 8 ? \"eight\" : (m + n == 9 ? \"nine\" : \"six\"))}}-digit phone number are formed by a permutation of ${{m == 2 ? \"5, 9\" : (m == 3 ? \"5, 6, 9\" : \"1, 5, 6, 9\")}}$ and a permutation of ${{n == 4 ? \"2, 3, 7, 8\" : (n == 5 ? \"2, 3, 4, 7, 8\" : \"0, 2, 3, 4, 7, 8\")}}$ respectively, how many different phone numbers can be formed?",
+  "choices": [
+   "${{m*n}}$",
+   "${{factorial(m) + factorial(n)}}$",
+   "${{factorial(m)*factorial(n)|sep}}$",
+   "${{factorial(m + n)|sep}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The first {{m}} digits can be arranged in ${{m}}!={{factorial(m)}}$ ways and the last {{n}} digits in ${{n}}!={{factorial(n)}}$ ways.",
+   "Number of phone numbers $={{factorial(m)}}\\times {{factorial(n)}}={{factorial(m)*factorial(n)|sep}}$"
+  ]
+ }
+}

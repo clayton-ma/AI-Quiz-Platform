@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "g": {
+    "expr": "1"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2
+  },
+  "constraints": [
+   "p != q",
+   "gcd(p, q) == 1"
+  ],
+  "stem": "If $a$, $b$ and $c$ are non-zero constants such that $x(x+{{p}}a)+a\\equiv x^2+{{q}}(bx+c)$, then $a:b:c=$",
+  "choices": [
+   "${{q}}:{{p}}:1$",
+   "${{q}}:{{p}}:{{2*q}}$",
+   "${{p}}:{{q}}:{{p*q}}$",
+   "${{p*q}}:{{q*q}}:{{p}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x^2+{{p}}ax+a\\equiv x^2+{{q}}bx+{{q}}c$",
+   "Comparing coefficients: ${{p}}a={{q}}b$ and $a={{q}}c$.",
+   "So $a={{q}}c$ and $b={{p}}c$, giving $a:b:c={{q}}:{{p}}:1$."
+  ]
+ }
+}

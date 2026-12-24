@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "real": [
+     2.6,
+     3.4
+    ],
+    "dp": 1
+   },
+   "b": {
+    "real": [
+     2,
+     2.6
+    ],
+    "dp": 1
+   },
+   "h": {
+    "real": [
+     2.2,
+     3.2
+    ],
+    "dp": 1
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 2.4,
+   "h": 3
+  },
+  "stem": "In Figure 1, $ABCD$ is a quadrilateral. The diagonals $AC$ and $BD$ intersect at $E$. It is given that $BE=CE$ and $\\angle BAC=\\angle BDC$.",
+  "figure": {
+   "width": 300,
+   "caption": "Figure 1",
+   "points": {
+    "A": [
+     "-a",
+     "h"
+    ],
+    "D": [
+     "a",
+     "h"
+    ],
+    "B": [
+     "-b",
+     0
+    ],
+    "C": [
+     "b",
+     0
+    ],
+    "E": [
+     0,
+     "h*b/(a + b)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ABC\\cong\\triangle DCB$.",
+    "answer": "See the proof.",
+    "steps": [
+     "In $\\triangle ABC$ and $\\triangle DCB$: $\\angle BCE=\\angle CBE$ (base $\\angle$s, isos. $\\triangle$)",
+     "$\\angle BAC=\\angle BDC$ (given)",
+     "$BC=CB$ (common side)",
+     "$\\therefore\\ \\triangle ABC\\cong\\triangle DCB$ (AAS)"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Consider the triangles in Figure 1. How many pairs of congruent triangles are there?",
+    "answer": "$3$",
+    "steps": [
+     "$\\triangle ABC\\cong\\triangle DCB$, $\\triangle ABD\\cong\\triangle DCA$ and $\\triangle ABE\\cong\\triangle DCE$: $3$ pairs."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "How many pairs of similar triangles are there?",
+    "answer": "$4$",
+    "steps": [
+     "The $3$ congruent pairs are also similar, and $\\triangle AED\\sim\\triangle CEB$ ($AE=DE$, $BE=CE$, vert. opp. $\\angle$s): $4$ pairs."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     10,
+     80
+    ]
+   },
+   "k": {
+    "choice": [
+     3,
+     2,
+     4
+    ]
+   },
+   "hs": {
+    "int": [
+     4,
+     20
+    ]
+   },
+   "H": {
+    "expr": "m*hs/(n*k^2)"
+   },
+   "sim": {
+    "expr": "abs(H/hs - k) < 1e-9 ? 1 : 0"
+   }
+  },
+  "original": {
+   "n": 2,
+   "m": 27,
+   "k": 3,
+   "hs": 10
+  },
+  "constraints": [
+   "abs(H - round(H)) < 1e-9",
+   "m > n",
+   "sim == 0"
+  ],
+  "stem": "In a workshop, ${{n}}$ identical solid metal right circular cylinders of base radius $R\\text{ cm}$ are melted and recast into ${{m}}$ smaller identical solid right circular cylinders of base radius $r\\text{ cm}$ and height ${{hs}}\\text{ cm}$. It is given that the base area of a larger circular cylinder is ${{k^2}}$ times that of a smaller one.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find $r:R$.",
+    "answer": "$1:{{k}}$",
+    "steps": [
+     "$\\dfrac{\\pi R^2}{\\pi r^2}={{k^2}}$, so $\\dfrac{R}{r}={{k}}$ and $r:R=1:{{k}}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the height of a larger circular cylinder.",
+    "answer": "${{H}}\\text{ cm}$",
+    "steps": [
+     "Let $H\\text{ cm}$ be the height. ${{n}}\\pi R^2H={{m}}\\pi r^2({{hs}})$",
+     "${{n}}({{k^2}})H={{m*hs}}$, so $H={{H}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "A craftsman claims that a smaller circular cylinder and a larger circular cylinder are similar. Do you agree? Explain your answer.",
+    "answer": "No. $\\dfrac{R}{r}={{k}}$ but $\\dfrac{ {{H}} }{ {{hs}} }={{H/hs|frac}}\\neq {{k}}$.",
+    "steps": [
+     "Ratio of radii $={{k}}$; ratio of heights $=\\dfrac{ {{H}} }{ {{hs}} }={{H/hs|frac}}$.",
+     "The ratios are different, so the cylinders are not similar. The claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

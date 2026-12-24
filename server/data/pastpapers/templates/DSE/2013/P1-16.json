@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "W": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "B": {
+    "int": [
+     6,
+     14
+    ]
+   },
+   "n": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "T": {
+    "expr": "W + B"
+   },
+   "kw": {
+    "expr": "n - 2"
+   },
+   "kb": {
+    "expr": "3"
+   },
+   "num": {
+    "expr": "combinations(W, n - 2)*B*(B - 1)/2 + combinations(W, n - 1)*B + combinations(max(W, n), n)*(W >= n ? 1 : 0)"
+   },
+   "tot": {
+    "expr": "combinations(W + B, n)"
+   },
+   "Pa": {
+    "expr": "num/tot"
+   },
+   "Pb": {
+    "expr": "1 - Pa"
+   }
+  },
+  "original": {
+   "W": 5,
+   "B": 11,
+   "n": 6
+  },
+  "constraints": [
+   "W >= n - 1",
+   "B >= n",
+   "n == 6 or n == 5",
+   "W != B"
+  ],
+  "stem": "A box contains ${{W}}$ white cups and ${{B}}$ blue cups. If ${{n}}$ cups are randomly drawn from the box at the same time,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "find the probability that at least ${{n - 2}}$ white cups are drawn;",
+    "answer": "${{Pa|frac}}$",
+    "steps": [
+     "Required probability $=\\dfrac{C^{ {{W}} }_{ {{n - 2}} }C^{ {{B}} }_{2}+C^{ {{W}} }_{ {{n - 1}} }C^{ {{B}} }_{1}{{W >= n ? \"+C^{\" : \"\"}}{{W >= n ? W : \"\"}}{{W >= n ? \"}_{\" : \"\"}}{{W >= n ? n : \"\"}}{{W >= n ? \"}\" : \"\"}} }{C^{ {{T}} }_{ {{n}} } }=\\dfrac{ {{num}} }{ {{tot}} }={{Pa|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "find the probability that at least $3$ blue cups are drawn.",
+    "answer": "${{Pb|frac}}$",
+    "steps": [
+     "\"At least $3$ blue cups\" is the complement of \"at most $2$ blue cups\", i.e. of \"at least ${{n - 2}}$ white cups\".",
+     "Required probability $=1-{{Pa|frac}}={{Pb|frac}}$"
+    ]
+   }
+  ]
+ }
+}

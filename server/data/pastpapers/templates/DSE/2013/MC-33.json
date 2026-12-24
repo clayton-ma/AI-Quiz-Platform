@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d1": {
+    "int": [
+     10,
+     14
+    ]
+   },
+   "d2": {
+    "int": [
+     10,
+     14
+    ]
+   },
+   "L1": {
+    "expr": "[\"A\", \"B\", \"C\", \"D\", \"E\"][d1 - 9]"
+   },
+   "L2": {
+    "expr": "[\"A\", \"B\", \"C\", \"D\", \"E\"][d2 - 9]"
+   }
+  },
+  "original": {
+   "d1": 10,
+   "d2": 14
+  },
+  "stem": "$\\mathrm{ {{L1}}00000{{L2}}00011}_{16}=$",
+  "choices": [
+   "${{d1}}\\times 16^{11}+{{d2}}\\times 16^5+17$.",
+   "${{d1 + 1}}\\times 16^{11}+{{d2 + 1}}\\times 16^5+17$.",
+   "${{d1}}\\times 16^{12}+{{d2}}\\times 16^6+272$.",
+   "${{d1 + 1}}\\times 16^{12}+{{d2 + 1}}\\times 16^6+272$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The digits from the left are in the places $16^{11}, 16^{10},\\dots,16^1,16^0$.",
+   "$\\text{ {{L1}} }_{16}={{d1}}$ and $\\text{ {{L2}} }_{16}={{d2}}$; the last two digits give $1\\times 16+1=17$.",
+   "So the number is ${{d1}}\\times 16^{11}+{{d2}}\\times 16^5+17$."
+  ]
+ }
+}

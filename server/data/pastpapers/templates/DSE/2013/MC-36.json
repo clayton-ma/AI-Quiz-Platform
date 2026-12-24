@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "re": {
+    "expr": "d - b"
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 2,
+   "c": 3,
+   "d": 4
+  },
+  "constraints": [
+   "re != 0",
+   "b + d != abs(re)"
+  ],
+  "stem": "The real part of ${{a|coef}}i+{{b|coef}}i^2+{{c|coef}}i^3+{{d|coef}}i^4$ is",
+  "choices": [
+   "${{re}}$.",
+   "${{-re}}$.",
+   "${{b + d}}$.",
+   "${{-b - d}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$i^2=-1$, $i^3=-i$, $i^4=1$",
+   "${{a|coef}}i+{{b|coef}}i^2+{{c|coef}}i^3+{{d|coef}}i^4={{a|coef}}i-{{b}}-{{c|coef}}i+{{d}}={{re}}{{a - c|sc}}i$",
+   "The real part is ${{re}}$."
+  ]
+ }
+}

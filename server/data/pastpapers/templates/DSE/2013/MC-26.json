@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     5,
+     12
+    ]
+   },
+   "o": {
+    "expr": "ceil(n/2)"
+   },
+   "P": {
+    "expr": "o*(o - 1)/(n*(n - 1))"
+   }
+  },
+  "original": {
+   "n": 7
+  },
+  "stem": "Two numbers are randomly drawn at the same time from {{n}} cards numbered $1$, $2$, …, ${{n}}$ respectively. Find the probability that the product of the numbers drawn is an odd number.",
+  "choices": [
+   "${{P|frac}}$",
+   "${{o/n|frac}}$",
+   "${{o*(o - 1)/n^2|frac}}$",
+   "${{(o/n)^2|frac}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The product is odd only when both numbers are odd. There are ${{o}}$ odd numbers among the ${{n}}$ cards.",
+   "Required probability $=\\dfrac{C^{ {{o}} }_2}{C^{ {{n}} }_2}=\\dfrac{ {{o*(o - 1)/2}} }{ {{n*(n - 1)/2}} }={{P|frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "S": {
+    "int": [
+     4,
+     80
+    ]
+   },
+   "p": {
+    "expr": "[2, 1, 3, 2, 3, 1][t]"
+   },
+   "q": {
+    "expr": "[3, 2, 4, 5, 5, 3][t]"
+   },
+   "AEF": {
+    "expr": "S*2*p/q"
+   },
+   "AEC": {
+    "expr": "S + AEF"
+   },
+   "ABC": {
+    "expr": "2*AEC"
+   },
+   "ACD": {
+    "expr": "ABC*p/q"
+   },
+   "ADF": {
+    "expr": "S*(2*p/q)^2"
+   },
+   "ans": {
+    "expr": "ABC + ACD"
+   },
+   "D1": {
+    "expr": "ABC + AEF"
+   },
+   "D2": {
+    "expr": "ABC + 2*AEF"
+   },
+   "D3": {
+    "expr": "ABC + 2*ADF"
+   },
+   "u": {
+    "expr": "1"
+   },
+   "ax": {
+    "expr": "0.9"
+   },
+   "Cx": {
+    "expr": "q"
+   },
+   "Dx": {
+    "expr": "ax + p"
+   },
+   "h": {
+    "expr": "0.75*q"
+   },
+   "k": {
+    "expr": "2*p/(2*p + q)"
+   }
+  },
+  "original": {
+   "t": 1,
+   "S": 36
+  },
+  "constraints": [
+   "abs(AEF - round(AEF)) < 1e-9",
+   "abs(ACD - round(ACD)) < 1e-9",
+   "abs(ADF - round(ADF)) < 1e-9",
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "In the figure, $ABCD$ is a trapezium with $AD\\parallel BC$ and $AD:BC={{p}}:{{q}}$. Let $E$ be the mid-point of $BC$. $AC$ and $DE$ intersect at $F$. If the area of $\\triangle CEF$ is ${{S}}\\text{ cm}^2$, then the area of the trapezium $ABCD$ is",
+  "figure": {
+   "width": 250,
+   "points": {
+    "A": [
+     "ax",
+     "h"
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     "Cx",
+     0
+    ],
+    "D": [
+     "Dx",
+     "h"
+    ],
+    "E": [
+     "Cx/2",
+     0
+    ],
+    "F": [
+     "ax + k*(Cx - ax)",
+     "h - k*h"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}\\text{ cm}^2$.",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}^2$.",
+    "value": "D2"
+   },
+   {
+    "text": "${{ans}}\\text{ cm}^2$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}^2$.",
+    "value": "D3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$EC=\\dfrac12BC$, so $AD:EC={{2*p}}:{{q}}$. $\\triangle AFD\\sim\\triangle CFE$, so $AF:FC={{2*p}}:{{q}}$.",
+   "Area of $\\triangle AEF=\\dfrac{ {{2*p}} }{ {{q}} }\\times {{S}}={{AEF}}\\text{ cm}^2$; area of $\\triangle AEC={{AEC}}\\text{ cm}^2$; area of $\\triangle ABC=2\\times {{AEC}}={{ABC}}\\text{ cm}^2$.",
+   "$\\triangle ACD$ and $\\triangle ABC$ have the same height, so area of $\\triangle ACD=\\dfrac{ {{p}} }{ {{q}} }\\times {{ABC}}={{ACD}}\\text{ cm}^2$.",
+   "Area of $ABCD={{ABC}}+{{ACD}}={{ans}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractor D differs from the paper."
+}

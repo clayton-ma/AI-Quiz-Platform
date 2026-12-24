@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 5,
+   "c": 3
+  },
+  "constraints": [
+   "gcd(a, b) == 1"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "${{a*a}}m^2-{{b*b}}n^2$",
+    "answer": "$({{a}}m-{{b}}n)({{a}}m+{{b}}n)$",
+    "steps": [
+     "${{a*a}}m^2-{{b*b}}n^2=({{a}}m)^2-({{b}}n)^2=({{a}}m-{{b}}n)({{a}}m+{{b}}n)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "${{a*a}}m^2-{{b*b}}n^2+{{a*c}}m-{{b*c}}n$",
+    "answer": "$({{a}}m-{{b}}n)({{a}}m+{{b}}n+{{c}})$",
+    "steps": [
+     "${{a*a}}m^2-{{b*b}}n^2+{{a*c}}m-{{b*c}}n=({{a}}m-{{b}}n)({{a}}m+{{b}}n)+{{c}}({{a}}m-{{b}}n)$",
+     "$=({{a}}m-{{b}}n)({{a}}m+{{b}}n+{{c}})$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "W": {
+    "choice": [
+     100,
+     50,
+     200,
+     250,
+     500
+    ]
+   },
+   "n": {
+    "int": [
+     12,
+     40
+    ]
+   },
+   "lo": {
+    "expr": "n*(W - 0.5)"
+   },
+   "hi": {
+    "expr": "n*(W + 0.5)"
+   },
+   "T10": {
+    "expr": "floor((lo - 50)/100)"
+   }
+  },
+  "original": {
+   "W": 100,
+   "n": 32
+  },
+  "constraints": [
+   "lo >= 100*T10 + 50",
+   "lo < 100*T10 + 150"
+  ],
+  "stem": "A pack of sea salt is termed $\\textit{regular}$ if its weight is measured as ${{W}}\\text{ g}$ correct to the nearest $\\text{g}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the least possible weight of a $\\textit{regular}$ pack of sea salt.",
+    "answer": "${{W - 0.5}}\\text{ g}$",
+    "steps": [
+     "The maximum absolute error is $0.5\\text{ g}$.",
+     "Least possible weight $={{W}}-0.5={{W - 0.5}}\\text{ g}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Is it possible that the total weight of ${{n}}$ $\\textit{regular}$ packs of sea salt is measured as ${{T10/10|dp(1)}}\\text{ kg}$ correct to the nearest $0.1\\text{ kg}$? Explain your answer.",
+    "answer": "No. The least possible total weight is ${{lo/1000}}\\text{ kg}$, which is at least ${{T10/10 + 0.05}}\\text{ kg}$.",
+    "steps": [
+     "Least possible total weight $=({{W - 0.5}})({{n}})={{lo}}\\text{ g}={{lo/1000}}\\text{ kg}$",
+     "A weight measured as ${{T10/10|dp(1)}}\\text{ kg}$ (nearest $0.1\\text{ kg}$) is less than ${{T10/10 + 0.05}}\\text{ kg}$, but ${{lo/1000}}\\ge {{T10/10 + 0.05}}$.",
+     "So it is impossible."
+    ]
+   }
+  ]
+ }
+}
