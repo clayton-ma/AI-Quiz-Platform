@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     20,
+     50
+    ]
+   },
+   "Q": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "v": {
+    "int": [
+     9,
+     36
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "m": 32,
+   "Q": 27,
+   "v": 25,
+   "a": 3,
+   "k": 2
+  },
+  "stem": "A set of numbers has a mode of ${{m}}$, an inter-quartile range of ${{Q}}$ and a variance of ${{v}}$. If ${{a}}$ is added to each number of the set and each resulting number is then {{k == 2 ? \"doubled\" : \"tripled\"}} to form a new set of numbers, find the mode, the inter-quartile range and the variance of the new set of numbers.",
+  "table": {
+   "header": [
+    "",
+    "Mode",
+    "Inter-quartile range",
+    "Variance"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{k*m}}",
+     "{{k*(Q + a)}}",
+     "{{k*v}}"
+    ],
+    [
+     "B.",
+     "{{k*(m + a)}}",
+     "{{k*(Q + a)}}",
+     "{{k^2*v}}"
+    ],
+    [
+     "C.",
+     "{{k*(m + a)}}",
+     "{{k*Q}}",
+     "{{k*v}}"
+    ],
+    [
+     "D.",
+     "{{k*(m + a)}}",
+     "{{k*Q}}",
+     "{{k^2*v}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "New number $={{k}}(x+{{a}})$.",
+   "New mode $={{k}}({{m}}+{{a}})={{k*(m + a)}}$",
+   "Adding a constant does not change the inter-quartile range or the variance; multiplying by ${{k}}$ multiplies the inter-quartile range by ${{k}}$ and the variance by ${{k^2}}$.",
+   "New inter-quartile range $={{k*Q}}$, new variance $={{k^2*v}}$"
+  ]
+ }
+}

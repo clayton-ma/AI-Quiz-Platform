@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     -4,
+     -1
+    ]
+   },
+   "r2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "a": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "B": {
+    "expr": "-(r1 + r2)"
+   },
+   "C": {
+    "expr": "r1*r2"
+   },
+   "f3": {
+    "expr": "p"
+   },
+   "f2": {
+    "expr": "p*B + q"
+   },
+   "f1": {
+    "expr": "p*C + q*B + a"
+   },
+   "f0": {
+    "expr": "q*C + b"
+   }
+  },
+  "original": {
+   "r1": -3,
+   "r2": 1,
+   "p": 5,
+   "q": 2,
+   "a": 2,
+   "b": -1
+  },
+  "constraints": [
+   "q != 0",
+   "a != 0",
+   "b != 0",
+   "gcd(p, q) == 1",
+   "abs(q) != p"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the quotient when ${{poly(\"x\", f3, f2, f1, f0)}}$ is divided by ${{poly(\"x\", 1, B, C)}}$.",
+    "answer": "${{poly(\"x\", p, q)}}$",
+    "steps": [
+     "By long division, ${{poly(\"x\", f3, f2, f1, f0)}}=({{poly(\"x\", 1, B, C)}})({{poly(\"x\", p, q)}})+({{poly(\"x\", a, b)}})$.",
+     "The quotient is ${{poly(\"x\", p, q)}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Let $g(x)=({{poly(\"x\", f3, f2, f1, f0)}})-(ax+b)$, where $a$ and $b$ are constants. It is given that $g(x)$ is divisible by ${{poly(\"x\", 1, B, C)}}$. Write down the values of $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "By (a), the remainder is ${{poly(\"x\", a, b)}}$, so $a={{a}}$ and $b={{b}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Solve the equation $g(x)=0$.",
+    "answer": "$x={{r1}}$, ${{-q/p|frac}}$ or ${{r2}}$",
+    "steps": [
+     "$g(x)=({{poly(\"x\", 1, B, C)}})({{poly(\"x\", p, q)}})=(x-({{r1}}))(x-{{r2}})({{poly(\"x\", p, q)}})$",
+     "$g(x)=0\\Rightarrow x={{r1}}$, $x={{r2}}$ or $x={{-q/p|frac}}$"
+    ]
+   }
+  ]
+ }
+}

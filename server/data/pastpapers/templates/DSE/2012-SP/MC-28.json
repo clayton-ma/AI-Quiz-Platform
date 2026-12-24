@@ -1,0 +1,110 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u1": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d2": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d3": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d4": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d5": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d6": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d7": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "d8": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "M": {
+    "expr": "160 + u1 + d2 + d3 + d4 + d5"
+   }
+  },
+  "original": {
+   "u1": 1,
+   "d2": 1,
+   "d3": 0,
+   "d4": 1,
+   "d5": 2,
+   "d6": 1,
+   "d7": 0,
+   "d8": 2
+  },
+  "constraints": [
+   "u1 + d2 + d3 + d4 + d5 + d6 + d7 + d8 <= 9",
+   "d5 >= 1"
+  ],
+  "stem": "The stem-and-leaf diagram below shows the distribution of heights (in cm) of $23$ staff members in an office. Find the median of the distribution.",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "15",
+     "3  3  4  5  6  7  9"
+    ],
+    [
+     "16",
+     "{{u1}}  {{u1 + d2}}  {{u1 + d2 + d3}}  {{u1 + d2 + d3 + d4}}  {{u1 + d2 + d3 + d4 + d5}}  {{u1 + d2 + d3 + d4 + d5 + d6}}  {{u1 + d2 + d3 + d4 + d5 + d6 + d7}}  {{u1 + d2 + d3 + d4 + d5 + d6 + d7 + d8}}"
+    ],
+    [
+     "17",
+     "1  2  6  7  9"
+    ],
+    [
+     "18",
+     "2  6  7"
+    ]
+   ]
+  },
+  "choices": [
+   "${{M - 1}}\\text{ cm}$",
+   "${{M}}\\text{ cm}$",
+   "${{M + 0.5}}\\text{ cm}$",
+   "${{M + 1}}\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "There are $23$ data, so the median is the $12$th datum.",
+   "The stem $15$ has $7$ data, so the $12$th datum is the $5$th datum of the stem $16$.",
+   "Median $={{M}}\\text{ cm}$"
+  ]
+ }
+}

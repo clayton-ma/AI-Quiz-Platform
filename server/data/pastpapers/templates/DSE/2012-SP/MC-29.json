@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "$\\{\\,a-{{7*k}},\\ a-{{k|coef}},\\ a,\\ a+{{2*k}},\\ a+{{4*k}},\\ a+{{8*k}}\\,\\}$ and $\\{\\,a-{{9*k}},\\ a-{{2*k}},\\ a-{{k|coef}},\\ a+{{3*k}},\\ a+{{4*k}},\\ a+{{6*k}}\\,\\}$ are two groups of numbers. Which of the following is/are true?\nI. The two groups of numbers have the same mean.\nII. The two groups of numbers have the same median.\nIII. The two groups of numbers have the same range.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Means: $\\dfrac{6a+{{6*k}}}{6}=a+{{k|coef}}$ and $\\dfrac{6a+{{k}}}{6}=a+{{k/6|frac}}$, so I is false.",
+   "Medians: $\\dfrac{a+(a+{{2*k}})}{2}=a+{{k|coef}}$ and $\\dfrac{(a-{{k|coef}})+(a+{{3*k}})}{2}=a+{{k|coef}}$, so II is true.",
+   "Ranges: ${{15*k}}$ and ${{15*k}}$, so III is true."
+  ]
+ }
+}

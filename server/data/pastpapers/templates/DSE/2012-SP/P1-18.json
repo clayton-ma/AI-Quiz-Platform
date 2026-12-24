@@ -1,0 +1,200 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In Figure 8(a), $ABC$ is a triangular paper card. $D$ is a point lying on $AB$ such that $CD$ is perpendicular to $AB$. It is given that $AC=20\\text{ cm}$, $\\angle CAD=45^\\circ$ and $\\angle CBD=30^\\circ$.",
+  "figure": {
+   "width": 330,
+   "vary": false,
+   "caption": "Figure 8(a)",
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     14.142,
+     0
+    ],
+    "C": [
+     14.142,
+     14.142
+    ],
+    "B": [
+     38.637,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "C",
+     "label": "45°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "D",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      9.2
+     ],
+     "text": "20 cm"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find, in surd form, $BC$ and $BD$.",
+    "answer": "$BC=20\\sqrt2\\text{ cm}$, $BD=10\\sqrt6\\text{ cm}$",
+    "steps": [
+     "By the sine formula, $\\dfrac{BC}{\\sin45^\\circ}=\\dfrac{20}{\\sin30^\\circ}$, so $BC=20\\sqrt2\\text{ cm}$.",
+     "$BD=BC\\cos30^\\circ=20\\sqrt2\\cdot\\dfrac{\\sqrt3}{2}=10\\sqrt6\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "The triangular paper card in Figure 8(a) is folded along $CD$ such that $\\triangle ACD$ lies on the horizontal plane as shown in Figure 8(b). If the distance between $A$ and $B$ is $18\\text{ cm}$, find the angle between the plane $BCD$ and the horizontal plane.",
+    "figure": {
+     "width": 330,
+     "vary": false,
+     "caption": "Figure 8(b)",
+     "points": {
+      "A": [
+       -2.3,
+       -1.3
+      ],
+      "D": [
+       1.2,
+       -1.4
+      ],
+      "C": [
+       2.8,
+       0.2
+      ],
+      "B": [
+       0.5,
+       3.4
+      ]
+     },
+     "labels": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -4.6,
+         -2.6
+        ],
+        [
+         3,
+         -2.6
+        ],
+        [
+         5.6,
+         1.6
+        ],
+        [
+         -2,
+         1.6
+        ]
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "A",
+       "to": "D"
+      },
+      {
+       "type": "segment",
+       "from": "D",
+       "to": "C"
+      },
+      {
+       "type": "segment",
+       "from": "A",
+       "to": "C",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "B",
+       "to": "D"
+      },
+      {
+       "type": "segment",
+       "from": "B",
+       "to": "C"
+      },
+      {
+       "type": "segment",
+       "from": "B",
+       "to": "A",
+       "dashed": true
+      }
+     ]
+    },
+    "answer": "$46.6^\\circ$",
+    "steps": [
+     "$CD\\perp AD$ and $CD\\perp BD$, so the required angle is $\\angle ADB$.",
+     "$AD=20\\cos45^\\circ=10\\sqrt2\\text{ cm}$",
+     "$\\cos\\angle ADB=\\dfrac{(10\\sqrt6)^2+(10\\sqrt2)^2-18^2}{2(10\\sqrt6)(10\\sqrt2)}$, so $\\angle ADB\\approx46.6^\\circ$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Describe how the volume of the tetrahedron $ABCD$ varies when $\\angle ADB$ increases from $40^\\circ$ to $140^\\circ$. Explain your answer.",
+    "answer": "The volume increases and then decreases.",
+    "steps": [
+     "Volume $=\\dfrac13\\left(\\dfrac12(AD)(BD)\\sin\\angle ADB\\right)(CD)=\\dfrac{1000\\sqrt6\\sin\\angle ADB}{3}$",
+     "The volume varies as $\\sin\\angle ADB$: it increases as $\\angle ADB$ increases from $40^\\circ$ to $90^\\circ$, and decreases from $90^\\circ$ to $140^\\circ$."
+    ]
+   }
+  ]
+ }
+}

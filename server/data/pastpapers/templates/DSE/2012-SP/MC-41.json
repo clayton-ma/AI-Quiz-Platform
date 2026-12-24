@@ -1,0 +1,172 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g": {
+    "int": [
+     14,
+     26
+    ]
+   },
+   "BC": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "R": {
+    "expr": "BC/(2*cosd(2*g))"
+   },
+   "ax": {
+    "expr": "R*cosd(180 - g)"
+   },
+   "ay": {
+    "expr": "R*sind(180 - g)"
+   },
+   "bx": {
+    "expr": "R*cosd(180 - 3*g)"
+   },
+   "by": {
+    "expr": "R*sind(180 - 3*g)"
+   },
+   "cx": {
+    "expr": "R*cosd(g)"
+   },
+   "cy": {
+    "expr": "R*sind(g)"
+   },
+   "ux": {
+    "expr": "(bx - cx)/BC"
+   },
+   "uy": {
+    "expr": "(by - cy)/BC"
+   },
+   "tt": {
+    "expr": "(ax - cx)*ux + (ay - cy)*uy"
+   },
+   "V1": {
+    "expr": "round(10*BC/(2*cosd(g)))"
+   },
+   "V2": {
+    "expr": "round(10*R)"
+   },
+   "V3": {
+    "expr": "round(10*BC/sqrt(2))"
+   },
+   "V4": {
+    "expr": "round(10*BC/(2*sind(2*g)))"
+   }
+  },
+  "original": {
+   "g": 20,
+   "BC": 6
+  },
+  "constraints": [
+   "abs((V1) - (V2)) > 1e-9",
+   "abs((V1) - (V3)) > 1e-9",
+   "abs((V1) - (V4)) > 1e-9",
+   "abs((V2) - (V3)) > 1e-9",
+   "abs((V2) - (V4)) > 1e-9",
+   "abs((V3) - (V4)) > 1e-9"
+  ],
+  "stem": "In the figure, $A$, $B$ and $C$ are points lying on the circle. $TA$ is the tangent to the circle at $A$. The straight line $CBT$ is perpendicular to $TA$. If $BC={{BC}}\\text{ cm}$ and $\\angle ACB={{g}}^\\circ$, find the radius of the circle correct to the nearest $0.1\\text{ cm}$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view": [
+    "-1.25*R",
+    "1.25*R",
+    "-1.15*R",
+    "1.45*R"
+   ],
+   "points": {
+    "A": [
+     "ax",
+     "ay"
+    ],
+    "B": [
+     "bx",
+     "by"
+    ],
+    "C": [
+     "cx",
+     "cy"
+    ],
+    "T": [
+     "cx + tt*ux",
+     "cy + tt*uy"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": "R"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "label": "{{g}}°"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{V1/10|dp(1)}}\\text{ cm}$",
+    "value": "V1"
+   },
+   {
+    "text": "${{V2/10|dp(1)}}\\text{ cm}$",
+    "value": "V2"
+   },
+   {
+    "text": "${{V3/10|dp(1)}}\\text{ cm}$",
+    "value": "V3"
+   },
+   {
+    "text": "${{V4/10|dp(1)}}\\text{ cm}$",
+    "value": "V4"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\angle TAB=\\angle ACB={{g}}^\\circ$ (∠ in alt. segment)",
+   "In $\\triangle ATC$: $\\angle TAC=90^\\circ-{{g}}^\\circ={{90 - g}}^\\circ$, so $\\angle BAC={{90 - g}}^\\circ-{{g}}^\\circ={{90 - 2*g}}^\\circ$.",
+   "Sine formula: $\\dfrac{BC}{\\sin\\angle BAC}=2r$, so $r=\\dfrac{ {{BC}} }{2\\sin {{90 - 2*g}}^\\circ}\\approx {{R|dp(1)}}\\text{ cm}$."
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "T": {
+    "expr": "combinations(a + b, 4)"
+   },
+   "P": {
+    "expr": "combinations(a, 2)*combinations(b, 2)/T"
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 4
+  },
+  "constraints": [
+   "a != b"
+  ],
+  "stem": "A committee consists of ${{a}}$ teachers from school $A$ and ${{b}}$ teachers from school $B$. Four teachers are randomly selected from the committee.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that only $2$ of the selected teachers are from school $A$.",
+    "answer": "${{P|frac}}$",
+    "steps": [
+     "Required probability $=\\dfrac{C^{ {{a}} }_2C^{ {{b}} }_2}{C^{ {{a + b}} }_4}=\\dfrac{ {{combinations(a, 2)*combinations(b, 2)}} }{ {{T}} }={{P|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the numbers of selected teachers from school $A$ and school $B$ are different.",
+    "answer": "${{1 - P|frac}}$",
+    "steps": [
+     "The numbers are the same only when $2$ are from each school.",
+     "Required probability $=1-{{P|frac}}={{1 - P|frac}}$"
+    ]
+   }
+  ]
+ }
+}

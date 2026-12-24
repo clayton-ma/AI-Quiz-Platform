@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "c": 1
+  },
+  "constraints": [
+   "q != p",
+   "gcd(p, q) == 1"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "${{p}}m^2{{q - p|sc}}mn-{{q|coef}}n^2$,",
+    "answer": "$(m-n)({{p}}m+{{q|coef}}n)$",
+    "steps": [
+     "${{p}}m^2{{q - p|sc}}mn-{{q|coef}}n^2=(m-n)({{p}}m+{{q|coef}}n)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "${{p}}m^2{{q - p|sc}}mn-{{q|coef}}n^2-{{c|coef}}m+{{c|coef}}n$.",
+    "answer": "$(m-n)({{p}}m+{{q|coef}}n-{{c}})$",
+    "steps": [
+     "$=(m-n)({{p}}m+{{q|coef}}n)-{{c|coef}}(m-n)$",
+     "$=(m-n)({{p}}m+{{q|coef}}n-{{c}})$"
+    ]
+   }
+  ]
+ }
+}

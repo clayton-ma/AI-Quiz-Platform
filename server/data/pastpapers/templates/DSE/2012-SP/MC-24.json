@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "be": {
+    "int": [
+     35,
+     60
+    ]
+   },
+   "AB": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "BD": {
+    "expr": "AB*sind(al)/sind(be - al)"
+   },
+   "BC": {
+    "expr": "2*BD*cosd(be)"
+   },
+   "Ans": {
+    "expr": "round(BC)"
+   }
+  },
+  "original": {
+   "al": 20,
+   "be": 40,
+   "AB": 10
+  },
+  "constraints": [
+   "be - al >= 12",
+   "BC >= 9",
+   "BC <= 30",
+   "abs(BC - round(BC)) < 0.4"
+  ],
+  "stem": "In the figure, $ABC$ is a straight line. If $BD=CD$, $\\angle DBC={{be}}^\\circ$, $\\angle DAB={{al}}^\\circ$ and $AB={{AB}}\\text{ cm}$, find $BC$ correct to the nearest $\\text{cm}$.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "points": {
+    "A": [
+     "AB",
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     "-BC",
+     0
+    ],
+    "D": [
+     "-BD*cosd(be)",
+     "BD*sind(be)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "C",
+      "A",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "D",
+     "label": "{{be}}°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "{{al}}°"
+    }
+   ]
+  },
+  "choices": [
+   "${{Ans - 7}}\\text{ cm}$",
+   "${{Ans - 2}}\\text{ cm}$",
+   "${{Ans - 1}}\\text{ cm}$",
+   "${{Ans}}\\text{ cm}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ABD=180^\\circ-{{be}}^\\circ={{180 - be}}^\\circ$, so $\\angle ADB=180^\\circ-{{180 - be}}^\\circ-{{al}}^\\circ={{be - al}}^\\circ$.",
+   "Sine formula in $\\triangle ABD$: $BD=\\dfrac{ {{AB}}\\sin {{al}}^\\circ}{\\sin {{be - al}}^\\circ}\\approx {{BD|dp(3)}}\\text{ cm}$",
+   "$\\triangle BCD$ is isosceles with $\\angle DCB=\\angle DBC={{be}}^\\circ$, so $BC=2BD\\cos {{be}}^\\circ\\approx {{BC|dp(2)}}\\text{ cm}$.",
+   "$BC\\approx {{Ans}}\\text{ cm}$"
+  ]
+ }
+}

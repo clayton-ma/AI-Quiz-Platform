@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "p1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "p2": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "c2": {
+    "expr": "3*p1 + 4*p2"
+   },
+   "Ax": {
+    "expr": "(3*c2 - 12*k)/25"
+   },
+   "Ay": {
+    "expr": "(4*c2 + 9*k)/25"
+   },
+   "m": {
+    "expr": "(c2 + 4*k)/2"
+   },
+   "X": {
+    "expr": "c2/3"
+   }
+  },
+  "original": {
+   "k": 4,
+   "p1": 4,
+   "p2": 9
+  },
+  "constraints": [
+   "mod(c2, 2) == 0",
+   "3*c2 > 12*k + 25",
+   "4*p1 - 3*p2 + 3*k != 0"
+  ],
+  "stem": "In Figure 6, the straight line $L_1: 4x-3y+{{3*k}}=0$ and the straight line $L_2$ are perpendicular to each other and intersect at $A$. It is given that $L_1$ cuts the $y$-axis at $B$ and $L_2$ passes through the point $({{p1}},{{p2}})$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "caption": "Figure 6",
+   "view": [
+    "-0.3*X",
+    "1.15*X",
+    "-0.15*X",
+    "1.05*X"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     "Ax",
+     "Ay"
+    ],
+    "B": [
+     0,
+     "k"
+    ],
+    "U1": [
+     "Ax + 1",
+     "Ay + 4/3"
+    ],
+    "U2": [
+     "Ax - 1",
+     "Ay + 0.75"
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "function",
+     "y": "(4*x + 3*k)/3",
+     "domain": [
+      "-0.75*k - 0.3*X/4",
+      "(3*X - 3*k)/4"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "(c2 - 3*x)/4",
+     "domain": [
+      "-0.2*X",
+      "1.1*X"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "U2",
+     "to": "U1",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "(3*X - 3*k)/4 + 0.06*X",
+      "0.98*X"
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.14*X",
+      "(c2 + 0.6*X)/4 + 0.05*X"
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the equation of $L_2$.",
+    "answer": "$3x+4y-{{c2}}=0$",
+    "steps": [
+     "Slope of $L_1=\\dfrac43$, so slope of $L_2=-\\dfrac34$.",
+     "$y-{{p2}}=-\\dfrac34(x-{{p1}})$",
+     "$3x+4y-{{c2}}=0$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "$Q$ is a moving point in the coordinate plane such that $AQ=BQ$. Denote the locus of $Q$ by $\\Gamma$. Describe the geometric relationship between $\\Gamma$ and $L_2$. Explain your answer.",
+    "answer": "$\\Gamma$ is parallel to $L_2$.",
+    "steps": [
+     "$\\Gamma$ is the perpendicular bisector of $AB$, so $\\Gamma\\perp AB$.",
+     "$AB$ lies on $L_1$ and $L_1\\perp L_2$, so $\\Gamma\\parallel L_2$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "Find the equation of $\\Gamma$.",
+    "answer": "$3x+4y-{{m}}=0$",
+    "steps": [
+     "$B=(0,{{k}})$. Solving $L_1$ and $L_2$: $A=\\left({{Ax}},{{Ay}}\\right)$.",
+     "Mid-point of $AB=\\left({{Ax/2}},{{(Ay + k)/2}}\\right)$",
+     "$\\Gamma$ is parallel to $L_2$: $3x+4y+c=0$ through the mid-point, so $c=-{{m}}$.",
+     "$\\Gamma: 3x+4y-{{m}}=0$"
+    ]
+   }
+  ]
+ }
+}

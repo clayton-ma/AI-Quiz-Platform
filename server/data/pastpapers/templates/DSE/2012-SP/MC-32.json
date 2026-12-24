@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "s": {
+    "choice": [
+     0.5,
+     0.8,
+     1
+    ]
+   }
+  },
+  "original": {
+   "k": 5,
+   "m": 2,
+   "s": 0.8
+  },
+  "constraints": [
+   "m != k"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $x$ and $\\log_{ {{k}} } y$. If $y=ab^x$, then $a=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -3,
+    5,
+    -1.2,
+    6.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "-m/s - 0.5",
+      "-0.5*s"
+     ],
+     "to": [
+      "(5.5 - m)/s",
+      5.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      "m"
+     ],
+     "text": "{{m}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      5.9
+     ],
+     "text": "log{{k}} y"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "$1$.",
+    "value": "1"
+   },
+   {
+    "text": "${{m}}$.",
+    "value": "m"
+   },
+   {
+    "text": "${{k}}$.",
+    "value": "k"
+   },
+   {
+    "text": "${{k^m}}$.",
+    "value": "k^m"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\log_{ {{k}} } y=\\log_{ {{k}} } a+x\\log_{ {{k}} } b$",
+   "The intercept on the vertical axis is $\\log_{ {{k}} } a={{m}}$.",
+   "$a={{k}}^{ {{m}} }={{k^m}}$"
+  ]
+ }
+}

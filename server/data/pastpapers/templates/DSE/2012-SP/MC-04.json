@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r0": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "p": {
+    "expr": "s - r0"
+   }
+  },
+  "original": {
+   "r0": 2,
+   "s": 5
+  },
+  "constraints": [
+   "p != 0",
+   "abs((-s^2) - (-r0*s)) > 1e-9",
+   "abs((-s^2) - (p)) > 1e-9",
+   "abs((-s^2) - (s)) > 1e-9",
+   "abs((-r0*s) - (p)) > 1e-9",
+   "abs((-r0*s) - (s)) > 1e-9",
+   "abs((p) - (s)) > 1e-9"
+  ],
+  "stem": "Let $p$ and $q$ be constants. If $x^2+p(x+{{s}})+q\\equiv(x-{{r0}})(x+{{s}})$, then $q=$",
+  "choices": [
+   {
+    "text": "${{-s^2}}$.",
+    "value": "-s^2"
+   },
+   {
+    "text": "${{-r0*s}}$.",
+    "value": "-r0*s"
+   },
+   {
+    "text": "${{p}}$.",
+    "value": "p"
+   },
+   {
+    "text": "${{s}}$.",
+    "value": "s"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$(x-{{r0}})(x+{{s}})=x^2{{p|sc}}x-{{r0*s}}$",
+   "Comparing coefficients of $x$: $p={{p}}$.",
+   "Comparing constant terms: ${{s}}p+q=-{{r0*s}}$, so $q=-{{r0*s}}-{{s*p}}={{-s^2}}$."
+  ]
+ }
+}

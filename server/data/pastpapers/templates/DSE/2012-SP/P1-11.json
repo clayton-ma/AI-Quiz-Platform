@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     50,
+     200
+    ]
+   },
+   "b": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "s1": {
+    "choice": [
+     2,
+     1,
+     3
+    ]
+   },
+   "s2": {
+    "choice": [
+     5,
+     4,
+     6,
+     8
+    ]
+   },
+   "s3": {
+    "choice": [
+     6,
+     7,
+     9,
+     10
+    ]
+   },
+   "s4": {
+    "choice": [
+     2.75,
+     3.5,
+     1.5,
+     2.5,
+     4.5,
+     2.25
+    ]
+   },
+   "C1": {
+    "expr": "a*s1 + b*s1^2"
+   },
+   "C2": {
+    "expr": "a*s2 + b*s2^2"
+   },
+   "C3": {
+    "expr": "a*s3 + b*s3^2"
+   },
+   "C4": {
+    "expr": "a*s4 + b*s4^2"
+   }
+  },
+  "original": {
+   "a": 130,
+   "b": 24,
+   "s1": 2,
+   "s2": 5,
+   "s3": 6,
+   "s4": 2.75
+  },
+  "constraints": [
+   "abs(C4 - round(C4)) < 1e-9",
+   "s3 != s2"
+  ],
+  "stem": "In a factory, the production cost of a carpet of perimeter $s$ metres is $\\$C$. It is given that $C$ is a sum of two parts, one part varies as $s$ and the other part varies as the square of $s$. When $s={{s1}}$, $C={{C1}}$; when $s={{s2}}$, $C={{C2|sep}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find the production cost of a carpet of perimeter ${{s3}}$ metres.",
+    "answer": "$\\${{C3|sep}}$",
+    "steps": [
+     "Let $C=as+bs^2$, where $a$ and $b$ are non-zero constants.",
+     "${{s1}}a+{{s1^2}}b={{C1}}$ and ${{s2}}a+{{s2^2}}b={{C2}}$",
+     "Solving, $a={{a}}$ and $b={{b}}$.",
+     "When $s={{s3}}$: $C={{a}}({{s3}})+{{b}}({{s3}})^2={{C3|sep}}$. The cost is $\\${{C3|sep}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the production cost of a carpet is $\\${{C4|sep}}$, find the perimeter of the carpet.",
+    "answer": "${{s4}}$ m",
+    "steps": [
+     "${{b}}s^2+{{a}}s-{{C4}}=0$",
+     "$s={{s4}}$ or $s={{-C4/(b*s4)|frac}}$ (rejected, since $s>0$)",
+     "The perimeter is ${{s4}}\\text{ m}$."
+    ]
+   }
+  ]
+ }
+}

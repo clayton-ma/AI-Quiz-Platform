@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     -9,
+     -2
+    ]
+   },
+   "T2": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "T3": {
+    "expr": "T2 + d"
+   },
+   "T6": {
+    "expr": "T2 + 4*d"
+   }
+  },
+  "original": {
+   "d": -8,
+   "T2": 26
+  },
+  "constraints": [
+   "abs((d) - (T2 + 2*d)) > 1e-9",
+   "abs((d) - (T2)) > 1e-9",
+   "abs((d) - (T2 - d)) > 1e-9",
+   "abs((T2 + 2*d) - (T2)) > 1e-9",
+   "abs((T2 + 2*d) - (T2 - d)) > 1e-9",
+   "abs((T2) - (T2 - d)) > 1e-9"
+  ],
+  "stem": "If the 3rd term and the 6th term of an arithmetic sequence are ${{T3}}$ and ${{T6}}$ respectively, then the 2nd term of the sequence is",
+  "choices": [
+   {
+    "text": "${{d}}$.",
+    "value": "d"
+   },
+   {
+    "text": "${{T2 + 2*d}}$.",
+    "value": "T2 + 2*d"
+   },
+   {
+    "text": "${{T2}}$.",
+    "value": "T2"
+   },
+   {
+    "text": "${{T2 - d}}$.",
+    "value": "T2 - d"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$T(6)-T(3)=3d$, so $3d={{T6}}-{{T3}}={{3*d}}$ and $d={{d}}$.",
+   "$T(2)=T(3)-d={{T3}}-({{d}})={{T2}}$"
+  ]
+ }
+}

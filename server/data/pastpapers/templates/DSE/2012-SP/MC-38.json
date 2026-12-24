@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     40,
+     60
+    ]
+   },
+   "be": {
+    "int": [
+     50,
+     70
+    ]
+   },
+   "ga": {
+    "expr": "180 - al - be"
+   }
+  },
+  "original": {
+   "al": 47,
+   "be": 56
+  },
+  "constraints": [
+   "al != be",
+   "ga != al",
+   "ga != be",
+   "ga >= 50"
+  ],
+  "stem": "In the figure, $y=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     "sind(al)",
+     0
+    ],
+    "T": [
+     "sind(ga)*cosd(be)",
+     "sind(ga)*sind(be)"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "L",
+     "to": "R",
+     "label": "{{al}}°"
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "{{be}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "sind(ga)*cosd(be)/2 - 0.06",
+      "sind(ga)*sind(be)/2 + 0.04"
+     ],
+     "text": "y"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(sind(al) + sind(ga)*cosd(be))/2 + 0.06",
+      "sind(ga)*sind(be)/2 + 0.04"
+     ],
+     "text": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{x\\sin {{ga}}^\\circ}{\\sin {{be}}^\\circ}$.",
+   "$\\dfrac{x\\sin {{al}}^\\circ}{\\sin {{be}}^\\circ}$.",
+   "$\\dfrac{x\\sin {{be}}^\\circ}{\\sin {{ga}}^\\circ}$.",
+   "$\\dfrac{x\\sin {{ga}}^\\circ}{\\sin {{al}}^\\circ}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The third angle of the triangle $=180^\\circ-{{al}}^\\circ-{{be}}^\\circ={{ga}}^\\circ$, which is opposite $y$; $x$ is opposite ${{be}}^\\circ$.",
+   "Sine formula: $\\dfrac{y}{\\sin {{ga}}^\\circ}=\\dfrac{x}{\\sin {{be}}^\\circ}$, so $y=\\dfrac{x\\sin {{ga}}^\\circ}{\\sin {{be}}^\\circ}$."
+  ]
+ }
+}

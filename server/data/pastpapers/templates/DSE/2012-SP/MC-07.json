@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "L": {
+    "expr": "h^2 + c"
+   },
+   "M": {
+    "expr": "h^2 - c"
+   }
+  },
+  "original": {
+   "h": 3,
+   "c": 2
+  },
+  "constraints": [
+   "M > 0"
+  ],
+  "stem": "Find the range of values of $k$ such that the quadratic equation $x^2-{{2*h}}x={{c}}-k$ has no real roots.",
+  "choices": [
+   "$k<{{-M}}$",
+   "$k>{{-M}}$",
+   "$k<{{L}}$",
+   "$k>{{L}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x^2-{{2*h}}x+(k-{{c}})=0$",
+   "No real roots: $\\Delta=(-{{2*h}})^2-4(1)(k-{{c}})<0$",
+   "${{4*h^2}}-4k+{{4*c}}<0$, so $k>{{L}}$."
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     20,
+     70
+    ],
+    "step": 10
+   },
+   "X": {
+    "expr": "180 - b"
+   }
+  },
+  "original": {
+   "A": 3,
+   "b": 40
+  },
+  "stem": "Let $a$ be a constant and $-90^\\circ<b<90^\\circ$. If the figure shows the graph of $y=a\\cos(x^\\circ+b)$, then",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -60,
+    400,
+    "-1.4*A",
+    "1.5*A"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-A*cosd(x + b)",
+     "domain": [
+      -25,
+      370
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "A"
+     ],
+     "to": [
+      "X",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "X",
+      0
+     ],
+     "to": [
+      "X",
+      "A"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      "A"
+     ],
+     "text": "{{A}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "X + 22",
+      "-0.3*A"
+     ],
+     "text": "{{X}}"
+    }
+   ]
+  },
+  "choices": [
+   "$a={{-A}}$ and $b=-{{b}}^\\circ$.",
+   "$a={{-A}}$ and $b={{b}}^\\circ$.",
+   "$a={{A}}$ and $b=-{{b}}^\\circ$.",
+   "$a={{A}}$ and $b={{b}}^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The maximum value is ${{A}}$, so $|a|={{A}}$. At $x=0$, $y<0$ while $\\cos b>0$ for $-90^\\circ<b<90^\\circ$, so $a<0$, i.e. $a={{-A}}$.",
+   "$y={{-A}}\\cos(x^\\circ+b)$ is greatest when $x^\\circ+b=180^\\circ$. The maximum is at $x={{X}}$, so $b=180^\\circ-{{X}}^\\circ={{b}}^\\circ$."
+  ]
+ }
+}

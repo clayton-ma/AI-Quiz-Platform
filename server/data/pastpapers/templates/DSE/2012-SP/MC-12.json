@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     10,
+     20,
+     25,
+     40,
+     50
+    ]
+   },
+   "x": {
+    "choice": [
+     10,
+     20,
+     25,
+     40,
+     50
+    ]
+   },
+   "q": {
+    "expr": "(100 + p)*(100 + x)/100 - 100"
+   }
+  },
+  "original": {
+   "p": 20,
+   "x": 25
+  },
+  "constraints": [
+   "mod((100 + p)*(100 + x), 100) == 0",
+   "p*x/100 >= 2"
+  ],
+  "stem": "If the length and the width of a rectangle are increased by ${{p}}\\%$ and $x\\%$ respectively so that its area is increased by ${{q}}\\%$, then $x=$",
+  "choices": [
+   "${{x - 5}}$.",
+   "${{x}}$.",
+   "${{q - p}}$.",
+   "${{q - p + 5}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$(1+{{p}}\\%)(1+x\\%)=1+{{q}}\\%$",
+   "$1+x\\%=\\dfrac{ {{(100 + q)/100}} }{ {{(100 + p)/100}} }={{(100 + x)/100}}$",
+   "$x={{x}}$"
+  ]
+ }
+}

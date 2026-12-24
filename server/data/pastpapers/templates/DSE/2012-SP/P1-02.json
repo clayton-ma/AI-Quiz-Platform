@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "c": 7
+  },
+  "stem": "Make $b$ the subject of the formula $a(b+{{c}})=a+b$.",
+  "answer": "$b=\\dfrac{ {{c - 1|coef}}a}{1-a}$",
+  "steps": [
+   "$ab+{{c}}a=a+b$",
+   "$ab-b=a-{{c}}a$, so $b(a-1)={{1 - c}}a$.",
+   "$b=\\dfrac{ {{1 - c}}a}{a-1}=\\dfrac{ {{c - 1|coef}}a}{1-a}$"
+  ]
+ }
+}

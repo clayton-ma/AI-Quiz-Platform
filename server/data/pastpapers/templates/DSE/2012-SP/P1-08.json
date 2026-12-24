@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": -2,
+   "b": 5
+  },
+  "constraints": [
+   "abs(a) != b"
+  ],
+  "stem": "In Figure 3, the coordinates of the point $A$ are $({{a}},{{b}})$. $A$ is rotated clockwise about the origin $O$ through $90^\\circ$ to $A'$. $A''$ is the reflection image of $A$ with respect to the $y$-axis.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "caption": "Figure 3",
+   "view": [
+    -7,
+    7,
+    -7,
+    7
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "a + 0.4",
+      "b + 0.7"
+     ],
+     "text": "A({{a}}, {{b}})"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the coordinates of $A'$ and $A''$.",
+    "answer": "$A'=({{b}},{{-a}})$, $A''=({{-a}},{{b}})$",
+    "steps": [
+     "Rotating clockwise through $90^\\circ$: $(x,y)\\to(y,-x)$, so $A'=({{b}},{{-a}})$.",
+     "Reflecting in the $y$-axis: $(x,y)\\to(-x,y)$, so $A''=({{-a}},{{b}})$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Is $OA''$ perpendicular to $AA'$? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Slope of $OA''=\\dfrac{ {{b}} }{ {{-a}} }={{b/(-a)|frac}}$",
+     "Slope of $AA'=\\dfrac{ {{-a}}-{{b}} }{ {{b}}-({{a}})}={{(-a - b)/(b - a)|frac}}$",
+     "Product of slopes $={{b/(-a)*(-a - b)/(b - a)|frac}}\\ne-1$, so $OA''$ is not perpendicular to $AA'$."
+    ]
+   }
+  ]
+ }
+}

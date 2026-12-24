@@ -1,0 +1,140 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "u": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "w": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "X": {
+    "expr": "p + w + u"
+   },
+   "Y": {
+    "expr": "2*w"
+   },
+   "D": {
+    "expr": "sqrt(X^2 + Y^2)"
+   }
+  },
+  "original": {
+   "p": 1,
+   "u": 3,
+   "w": 2
+  },
+  "constraints": [
+   "abs((round(D*10)) - (round(D*10) - 8)) > 1e-9",
+   "abs((round(D*10)) - (round(D*10) - 6)) > 1e-9",
+   "abs((round(D*10)) - (round(D*10) + 1)) > 1e-9",
+   "abs((round(D*10) - 8) - (round(D*10) - 6)) > 1e-9",
+   "abs((round(D*10) - 8) - (round(D*10) + 1)) > 1e-9",
+   "abs((round(D*10) - 6) - (round(D*10) + 1)) > 1e-9"
+  ],
+  "stem": "In the figure, $AB={{p}}\\text{ cm}$, $BC=CD=DE={{w}}\\text{ cm}$ and $EF={{u}}\\text{ cm}$. Find the distance between $A$ and $F$ correct to the nearest $0.1\\text{ cm}$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "p",
+     0
+    ],
+    "C": [
+     "p",
+     "-w"
+    ],
+    "D": [
+     "p + w",
+     "-w"
+    ],
+    "E": [
+     "p + w",
+     "-2*w"
+    ],
+    "F": [
+     "p + w + u",
+     "-2*w"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "E",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "F",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{round(D*10)/10|dp(1)}}\\text{ cm}$",
+   "${{(round(D*10) + 2)/10|dp(1)}}\\text{ cm}$",
+   "${{(round(D*10) + 8)/10|dp(1)}}\\text{ cm}$",
+   "${{(round(D*10) + 9)/10|dp(1)}}\\text{ cm}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Horizontal distance from $A$ to $F$ $={{p}}+{{w}}+{{u}}={{X}}\\text{ cm}$",
+   "Vertical distance $={{w}}+{{w}}={{Y}}\\text{ cm}$",
+   "$AF=\\sqrt{ {{X}}^2+{{Y}}^2}=\\sqrt{ {{X^2 + Y^2}} }\\approx {{D|dp(1)}}\\text{ cm}$"
+  ]
+ }
+}

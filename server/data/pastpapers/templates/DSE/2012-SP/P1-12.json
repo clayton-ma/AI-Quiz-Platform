@@ -1,0 +1,276 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "t1": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "c": {
+    "int": [
+     14,
+     22
+    ]
+   },
+   "v2": {
+    "choice": [
+     56,
+     48,
+     60,
+     42,
+     72
+    ]
+   },
+   "d": {
+    "int": [
+     24,
+     36
+    ]
+   },
+   "T": {
+    "choice": [
+     30,
+     40,
+     36
+    ]
+   },
+   "t2": {
+    "expr": "t1 + 60*(c - b)/v2"
+   },
+   "s1": {
+    "expr": "60*b/t1"
+   },
+   "s3": {
+    "expr": "60*(d - c)/(T - t2)"
+   },
+   "ms": {
+    "expr": "d*1000/(60*T)"
+   },
+   "low": {
+    "expr": "s1 < v2 and s1 < s3 ? 1 : (v2 < s3 ? 2 : 3)"
+   }
+  },
+  "original": {
+   "b": 4,
+   "t1": 11,
+   "c": 18,
+   "v2": 56,
+   "d": 27,
+   "T": 30
+  },
+  "constraints": [
+   "abs(t2 - round(t2)) < 1e-9",
+   "T - t2 >= 3",
+   "abs(ms - round(ms)) < 1e-9",
+   "d - c >= 4",
+   "abs(s1 - v2) > 3",
+   "abs(s1 - s3) > 3",
+   "abs(v2 - s3) > 3"
+  ],
+  "stem": "Figure 5 shows the graph for John driving from town $A$ to town $D$ (via town $B$ and town $C$) in a morning. The journey is divided into three parts: Part I (from $A$ to $B$), Part II (from $B$ to $C$) and Part III (from $C$ to $D$).",
+  "figure": {
+   "width": 330,
+   "equal": false,
+   "vary": false,
+   "caption": "Figure 5",
+   "view": [
+    -9,
+    38,
+    "-0.22*d",
+    "1.12*d"
+   ],
+   "axes": {
+    "x": "",
+    "y": "Distance travelled (km)",
+    "origin": false,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "t1",
+       "b"
+      ],
+      [
+       "t2",
+       "c"
+      ],
+      [
+       "T",
+       "d"
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "b"
+     ],
+     "to": [
+      "t1",
+      "b"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "c"
+     ],
+     "to": [
+      "t2",
+      "c"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "d"
+     ],
+     "to": [
+      "T",
+      "d"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "t1",
+      0
+     ],
+     "to": [
+      "t1",
+      "b"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "T",
+      0
+     ],
+     "to": [
+      "T",
+      "d"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.5,
+      0
+     ],
+     "text": "A  0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.5,
+      "b"
+     ],
+     "text": "B  {{b}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.5,
+      "c"
+     ],
+     "text": "C  {{c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.5,
+      "d"
+     ],
+     "text": "D  {{d}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      "-0.08*d"
+     ],
+     "text": "8:00"
+    },
+    {
+     "type": "text",
+     "at": [
+      "t1",
+      "-0.08*d"
+     ],
+     "text": "8:{{(t1) < 10 ? \"0\" : \"\"}}{{t1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "T",
+      "-0.08*d"
+     ],
+     "text": "8:{{(T) < 10 ? \"0\" : \"\"}}{{T}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "T/2",
+      "-0.17*d"
+     ],
+     "text": "Time"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "For which part of the journey is the average speed the lowest? Explain your answer.",
+    "answer": "Part {{low == 1 ? \"I\" : (low == 2 ? \"II\" : \"III\")}}",
+    "steps": [
+     "Average speeds: Part I $=\\dfrac{ {{b}} }{ {{t1}}/60}\\approx{{s1|sf(3)}}\\text{ km/h}$, Part II $=\\dfrac{ {{c - b}} }{ {{t2 - t1}}/60}={{v2}}\\text{ km/h}$, Part III $=\\dfrac{ {{d - c}} }{ {{T - t2}}/60}\\approx{{s3|sf(3)}}\\text{ km/h}$.",
+     "So the average speed is the lowest for Part {{low == 1 ? \"I\" : (low == 2 ? \"II\" : \"III\")}}."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the average speed for Part II of the journey is ${{v2}}\\text{ km/h}$, when is John at $C$?",
+    "answer": "8:{{(t2) < 10 ? \"0\" : \"\"}}{{t2}}",
+    "steps": [
+     "Time for Part II $=\\dfrac{ {{c - b}} }{ {{v2}} }\\text{ h}={{t2 - t1}}$ minutes",
+     "John is at $C$ at 8:{{(t2) < 10 ? \"0\" : \"\"}}{{t2}}."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find the average speed for John driving from $A$ to $D$ in $\\text{m/s}$.",
+    "answer": "${{ms}}\\text{ m/s}$",
+    "steps": [
+     "Average speed $=\\dfrac{ {{d}}\\times1000\\text{ m} }{ {{T}}\\times60\\text{ s} }={{ms}}\\text{ m/s}$"
+    ]
+   }
+  ]
+ }
+}

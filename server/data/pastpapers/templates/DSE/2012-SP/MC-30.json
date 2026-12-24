@@ -1,0 +1,31 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     800,
+     1200
+    ],
+    "step": 50
+   }
+  },
+  "original": {
+   "n": 950
+  },
+  "stem": "The students' union of a school of ${{n}}$ students wants to investigate the opinions of students in the school on the services provided by the tuck shop. A questionnaire is designed by the students' union and only the chairperson and vice-chairperson of the students' union are selected as a sample to fill in the questionnaire. Which of the following are the disadvantages of this sampling method?\nI. The sample size is very small.\nII. Not all students in the school are selected.\nIII. Not all students in the school have an equal chance of being selected.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Only $2$ of the ${{n}}$ students are chosen: the sample is very small (I).",
+   "Only the union's office-bearers can be chosen, so the sample is biased (III).",
+   "Selecting only some students is the purpose of sampling, so II is not a disadvantage."
+  ]
+ }
+}

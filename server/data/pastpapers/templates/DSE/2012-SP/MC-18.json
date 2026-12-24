@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "ty": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "AT": {
+    "expr": "s*(ty == 1 ? 3 : (ty == 2 ? 4 : (ty == 3 ? 5 : 12)))"
+   },
+   "DT": {
+    "expr": "s*(ty == 1 ? 4 : (ty == 2 ? 3 : (ty == 3 ? 12 : 5)))"
+   },
+   "AD": {
+    "expr": "sqrt(AT^2 + DT^2)"
+   },
+   "AB": {
+    "expr": "AT*(1 + m)"
+   },
+   "P": {
+    "expr": "2*(AB + AD)"
+   }
+  },
+  "original": {
+   "s": 1,
+   "ty": 1,
+   "m": 2
+  },
+  "constraints": [
+   "AB <= 30"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram. $T$ is a point lying on $AB$ such that $DT$ is perpendicular to $AB$. It is given that $CD={{AB}}\\text{ cm}$ and $AT:TB=1:{{m}}$. If the area of the parallelogram $ABCD$ is ${{AB*DT}}\\text{ cm}^2$, then the perimeter of the parallelogram $ABCD$ is",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "AB",
+     0
+    ],
+    "C": [
+     "AB + AT",
+     "DT"
+    ],
+    "D": [
+     "AT",
+     "DT"
+    ],
+    "T": [
+     "AT",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "T",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "B",
+     "to": "D",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{P - 2}}\\text{ cm}$.",
+   "${{P}}\\text{ cm}$.",
+   "${{P + 2}}\\text{ cm}$.",
+   "${{P + 4}}\\text{ cm}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$AB=CD={{AB}}\\text{ cm}$, so $AT=\\dfrac{1}{ {{1 + m}} }({{AB}})={{AT}}\\text{ cm}$.",
+   "$DT=\\dfrac{ {{AB*DT}} }{ {{AB}} }={{DT}}\\text{ cm}$",
+   "$AD=\\sqrt{ {{AT}}^2+{{DT}}^2}={{AD}}\\text{ cm}$",
+   "Perimeter $=2({{AB}}+{{AD}})={{P}}\\text{ cm}$"
+  ]
+ }
+}

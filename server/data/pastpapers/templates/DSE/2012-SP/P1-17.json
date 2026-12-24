@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "N": {
+    "choice": [
+     6.4,
+     4.8,
+     5.2,
+     3.6,
+     7.2
+    ]
+   },
+   "p": {
+    "expr": "i == 1 ? 2 : (i == 2 ? 1 : (i == 3 ? 3 : (i == 4 ? 1 : 4)))"
+   },
+   "q": {
+    "expr": "i == 1 ? 3 : (i == 2 ? 3 : (i == 3 ? 4 : (i == 4 ? 2 : 3)))"
+   },
+   "bA": {
+    "expr": "2^p"
+   },
+   "bB": {
+    "expr": "2^q"
+   },
+   "ans": {
+    "expr": "round(N*q/p, 6)"
+   }
+  },
+  "original": {
+   "i": 1,
+   "N": 6.4
+  },
+  "stem": "A researcher defined Scale $A$ and Scale $B$ to represent the magnitude of an explosion as shown in the following table:\n\nIt is given that $M$ and $N$ are the magnitudes of an explosion on Scale $A$ and Scale $B$ respectively while $E$ is the relative energy released by the explosion. If the magnitude of an explosion is ${{N}}$ on Scale $B$, find the magnitude of the explosion on Scale $A$.",
+  "table": {
+   "header": [
+    "Scale",
+    "Formula"
+   ],
+   "rows": [
+    [
+     "$A$",
+     "$M=\\log_{ {{bA}} }E$"
+    ],
+    [
+     "$B$",
+     "$N=\\log_{ {{bB}} }E$"
+    ]
+   ]
+  },
+  "answer": "${{ans}}$",
+  "steps": [
+   "${{N}}=\\log_{ {{bB}} }E$, so $E={{bB}}^{ {{N}} }=2^{ {{round(q*N, 6)}} }$.",
+   "$M=\\log_{ {{bA}} }E=\\dfrac{\\log 2^{ {{round(q*N, 6)}} } }{\\log 2^{ {{p}} } }=\\dfrac{ {{round(q*N, 6)}} }{ {{p}} }={{ans}}$"
+  ]
+ }
+}

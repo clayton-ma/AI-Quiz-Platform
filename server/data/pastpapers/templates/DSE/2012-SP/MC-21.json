@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     20,
+     40
+    ],
+    "step": 2
+   },
+   "x": {
+    "expr": "(90 - t)/2"
+   },
+   "Ans": {
+    "expr": "135 - t/2"
+   }
+  },
+  "original": {
+   "t": 28
+  },
+  "stem": "In the figure, $ABCD$ is a semi-circle. If $BC=CD$ and $\\angle ACD={{t}}^\\circ$, then $\\angle ADC=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view": [
+    -1.15,
+    1.15,
+    -0.15,
+    1.15
+   ],
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     "cosd(2*x)",
+     "sind(2*x)"
+    ],
+    "D": [
+     "cosd(4*x)",
+     "sind(4*x)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "A",
+     "label": "{{t}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "${{Ans - 3}}^\\circ$.",
+   "${{Ans}}^\\circ$.",
+   "${{Ans + 3}}^\\circ$.",
+   "${{Ans + 5}}^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Since $BC=CD$, $\\angle CAB=\\angle DAC=x$ (equal chords, equal angles).",
+   "$\\angle ACB=90^\\circ$ (angle in semi-circle) and $\\angle ABC=180^\\circ-\\angle ADC=\\angle ACD+\\angle DAC={{t}}^\\circ+x$ (opp. ∠s, cyclic quad.)",
+   "In $\\triangle ABC$: $x+90^\\circ+{{t}}^\\circ+x=180^\\circ$, so $x={{x}}^\\circ$.",
+   "$\\angle ADC=180^\\circ-{{t}}^\\circ-{{x}}^\\circ={{Ans}}^\\circ$"
+  ]
+ }
+}

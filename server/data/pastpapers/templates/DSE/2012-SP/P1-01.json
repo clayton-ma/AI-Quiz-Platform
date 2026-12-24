@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 2,
+   "a": 5,
+   "b": 6
+  },
+  "constraints": [
+   "b > k"
+  ],
+  "stem": "Simplify $\\dfrac{(xy)^{ {{k}} } }{x^{ {{-a}} }y^{ {{b}} } }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{x^{ {{k + a}} } }{y^{ {{b - k}} } }$",
+  "steps": [
+   "$\\dfrac{(xy)^{ {{k}} } }{x^{ {{-a}} }y^{ {{b}} } }=\\dfrac{x^{ {{k}} }y^{ {{k}} } }{x^{ {{-a}} }y^{ {{b}} } }=x^{ {{k}}+{{a}} }y^{ {{k}}-{{b}} }=\\dfrac{x^{ {{k + a}} } }{y^{ {{b - k}} } }$"
+  ]
+ }
+}

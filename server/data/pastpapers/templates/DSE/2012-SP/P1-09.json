@@ -1,0 +1,220 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     40,
+     70
+    ],
+    "step": 5
+   },
+   "D": {
+    "int": [
+     20,
+     40
+    ],
+    "step": 2
+   },
+   "E": {
+    "int": [
+     90,
+     130
+    ],
+    "step": 2
+   },
+   "A": {
+    "expr": "1.2*x"
+   },
+   "C": {
+    "expr": "360 - A - x - D - E"
+   },
+   "b1": {
+    "expr": "105 - x"
+   },
+   "b2": {
+    "expr": "105 - x - C"
+   },
+   "b3": {
+    "expr": "105 - x - C - D"
+   },
+   "b4": {
+    "expr": "105 - x - C - D - E"
+   }
+  },
+  "original": {
+   "x": 60,
+   "D": 30,
+   "E": 120
+  },
+  "constraints": [
+   "abs(A - round(A)) < 1e-9",
+   "C >= 30",
+   "abs(C - A) >= 4"
+  ],
+  "stem": "In Figure 4, the pie chart shows the distribution of the numbers of traffic accidents occurred in a city in a year. In that year, the number of traffic accidents occurred in District $A$ is $20\\%$ greater than that in District $B$.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "caption": "Figure 4: The distribution of the numbers of traffic accidents occurred in the city",
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "cosd(105)",
+      "sind(105)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "cosd(b1)",
+      "sind(b1)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "cosd(b2)",
+      "sind(b2)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "cosd(b3)",
+      "sind(b3)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "cosd(b4)",
+      "sind(b4)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.62*cosd((105 + b1)/2)",
+      "0.62*sind((105 + b1)/2)"
+     ],
+     "text": "District B"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.62*cosd((b1 + b2)/2)",
+      "0.62*sind((b1 + b2)/2)"
+     ],
+     "text": "District C"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.66*cosd((b2 + b3)/2)",
+      "0.66*sind((b2 + b3)/2)"
+     ],
+     "text": "District D"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.6*cosd((b3 + b4)/2)",
+      "0.6*sind((b3 + b4)/2)"
+     ],
+     "text": "District E"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.6*cosd((b4 + 105 - 360)/2)",
+      "0.6*sind((b4 + 105 - 360)/2)"
+     ],
+     "text": "District A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.22*cosd((105 + b1)/2)",
+      "0.22*sind((105 + b1)/2)"
+     ],
+     "text": "x°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.26*cosd((b2 + b3)/2)",
+      "0.26*sind((b2 + b3)/2)"
+     ],
+     "text": "{{D}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.2*cosd((b3 + b4)/2)",
+      "0.2*sind((b3 + b4)/2)"
+     ],
+     "text": "{{E}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.22*cosd((b4 + 105 - 360)/2)",
+      "0.22*sind((b4 + 105 - 360)/2)"
+     ],
+     "text": "{{A}}°"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $x$.",
+    "answer": "$x={{x}}$",
+    "steps": [
+     "${{A}}=(1+20\\%)x$, so $x=\\dfrac{ {{A}} }{1.2}={{x}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Is the number of traffic accidents occurred in District $A$ greater than that in District $C$? Explain your answer.",
+    "answer": "{{A > C ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "The angle of the sector for District $C=360^\\circ-{{A}}^\\circ-{{x}}^\\circ-{{D}}^\\circ-{{E}}^\\circ={{C}}^\\circ$",
+     "Since ${{A}}^\\circ{{A > C ? \">\" : \"<\"}}{{C}}^\\circ$, the number of traffic accidents in District $A$ is {{A > C ? \"greater\" : \"not greater\"}} than that in District $C$."
+    ]
+   }
+  ]
+ }
+}

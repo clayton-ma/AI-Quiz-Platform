@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "choice": [
+     20,
+     25
+    ]
+   },
+   "m": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "P": {
+    "expr": "rr == 20 ? 12*m : 15*m"
+   },
+   "C1": {
+    "expr": "P/(1 + rr/100)"
+   },
+   "C2": {
+    "expr": "P/(1 - rr/100)"
+   },
+   "L": {
+    "expr": "C1 + C2 - 2*P"
+   }
+  },
+  "original": {
+   "rr": 20,
+   "m": 20
+  },
+  "constraints": [
+   "mod(L, 2) == 0"
+  ],
+  "stem": "Mary sold two bags for $\\$ {{P}}$ each. She gained ${{rr}}\\%$ on one and lost ${{rr}}\\%$ on the other. After the two transactions, Mary",
+  "choices": [
+   "lost $\\$ {{L}}$.",
+   "gained $\\$ {{L/2}}$.",
+   "gained $\\$ {{3*L}}$.",
+   "had no gain and no loss."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Cost of the first bag $=\\dfrac{ {{P}} }{1+{{rr}}\\%}=\\$ {{C1}}$",
+   "Cost of the second bag $=\\dfrac{ {{P}} }{1-{{rr}}\\%}=\\$ {{C2}}$",
+   "Total cost $=\\$ {{C1 + C2}}$ and total selling price $=\\$ {{2*P}}$, so she lost $\\$ {{L}}$."
+  ]
+ }
+}

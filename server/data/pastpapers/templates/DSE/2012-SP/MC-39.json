@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "choice": [
+     3,
+     4,
+     6,
+     8,
+     9,
+     12
+    ]
+   },
+   "T": {
+    "int": [
+     5000,
+     20000
+    ],
+    "step": 1000
+   },
+   "i": {
+    "expr": "rr/1200"
+   },
+   "S": {
+    "expr": "((1 + i)^12 - 1)/i"
+   },
+   "P": {
+    "expr": "T/((1 + i)*S)"
+   }
+  },
+  "original": {
+   "rr": 6,
+   "T": 10000
+  },
+  "stem": "Peter invests $\\$P$ at the beginning of each month in a year at an interest rate of ${{rr}}\\%$ per annum, compounded monthly. If he gets $\\$ {{T}}$ at the end of the year, find $P$ correct to 2 decimal places.",
+  "choices": [
+   "${{P|dp(2)}}$",
+   "${{T/(12*(1 + i))|dp(2)}}$",
+   "${{T/12|dp(2)}}$",
+   "${{T/(S - 1)|dp(2)}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Monthly rate $=\\dfrac{ {{rr}}\\%}{12}={{i*100|frac}}\\%$; let $R=1+{{i*100|frac}}\\%$.",
+   "Amount at the end of the year $=PR+PR^2+\\cdots+PR^{12}=\\dfrac{PR(R^{12}-1)}{R-1}$",
+   "$\\dfrac{PR(R^{12}-1)}{R-1}={{T}}$ gives $P\\approx {{P|dp(2)}}$."
+  ]
+ }
+}

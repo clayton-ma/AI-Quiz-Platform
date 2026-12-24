@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 4,
+   "c": 6
+  },
+  "stem": "If $k$ is a real number, then ${{a}}k-\\dfrac{ {{c}}+ki}{i}=$",
+  "choices": [
+   "${{a - 1|coef}}k+{{c}}i$.",
+   "${{a - 1|coef}}k-{{c}}i$.",
+   "${{a + 1}}k+{{c}}i$.",
+   "${{a + 1}}k-{{c}}i$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{c}}+ki}{i}=\\dfrac{({{c}}+ki)i}{i^2}=\\dfrac{ {{c}}i-k}{-1}=k-{{c}}i$",
+   "${{a}}k-(k-{{c}}i)={{a - 1|coef}}k+{{c}}i$"
+  ]
+ }
+}

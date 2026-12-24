@@ -1,0 +1,367 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mn": {
+    "int": [
+     30,
+     40
+    ],
+    "step": 5
+   },
+   "q1": {
+    "int": [
+     45,
+     55
+    ],
+    "step": 5
+   },
+   "md": {
+    "int": [
+     60,
+     70
+    ],
+    "step": 5
+   },
+   "q3": {
+    "int": [
+     75,
+     85
+    ],
+    "step": 5
+   },
+   "mx": {
+    "int": [
+     85,
+     90
+    ],
+    "step": 5
+   }
+  },
+  "original": {
+   "mn": 35,
+   "q1": 50,
+   "md": 70,
+   "q3": 80,
+   "mx": 90
+  },
+  "constraints": [
+   "mn < q1",
+   "q3 < mx",
+   "md != 75",
+   "md != 50"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the scores (in marks) of the students of a class in a test. If the passing score of the test is ${{q1}}$ marks, then the passing percentage of the class is",
+  "figure": {
+   "width": 440,
+   "equal": false,
+   "vary": false,
+   "view": [
+    26,
+    112,
+    -0.7,
+    2.2
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -0.12
+     ],
+     "to": [
+      30,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      -0.12
+     ],
+     "to": [
+      35,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      -0.12
+     ],
+     "to": [
+      40,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      -0.12
+     ],
+     "to": [
+      45,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      -0.12
+     ],
+     "to": [
+      50,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      55,
+      -0.12
+     ],
+     "to": [
+      55,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      60,
+      -0.12
+     ],
+     "to": [
+      60,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      65,
+      -0.12
+     ],
+     "to": [
+      65,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      70,
+      -0.12
+     ],
+     "to": [
+      70,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      75,
+      -0.12
+     ],
+     "to": [
+      75,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      80,
+      -0.12
+     ],
+     "to": [
+      80,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      85,
+      -0.12
+     ],
+     "to": [
+      85,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      90,
+      -0.12
+     ],
+     "to": [
+      90,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -0.4
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -0.4
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -0.4
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -0.4
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      70,
+      -0.4
+     ],
+     "text": "70"
+    },
+    {
+     "type": "text",
+     "at": [
+      80,
+      -0.4
+     ],
+     "text": "80"
+    },
+    {
+     "type": "text",
+     "at": [
+      90,
+      -0.4
+     ],
+     "text": "90"
+    },
+    {
+     "type": "segment",
+     "from": [
+      26,
+      0
+     ],
+     "to": [
+      94,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      103,
+      0
+     ],
+     "text": "Score (marks)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       0.7
+      ],
+      [
+       "q3",
+       0.7
+      ],
+      [
+       "q3",
+       1.6
+      ],
+      [
+       "q1",
+       1.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      0.7
+     ],
+     "to": [
+      "md",
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mn",
+      1.15
+     ],
+     "to": [
+      "q1",
+      1.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      1.15
+     ],
+     "to": [
+      "mx",
+      1.15
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$25\\%$.",
+   "$50\\%$.",
+   "${{md}}\\%$.",
+   "$75\\%$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The lower quartile is ${{q1}}$ marks, so $25\\%$ of the students scored below ${{q1}}$ marks.",
+   "Passing percentage $=100\\%-25\\%=75\\%$"
+  ]
+ }
+}

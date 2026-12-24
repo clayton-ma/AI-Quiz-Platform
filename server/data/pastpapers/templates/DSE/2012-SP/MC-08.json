@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x1": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "x2": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "s": {
+    "expr": "(x1 + x2)/2 - 1"
+   }
+  },
+  "original": {
+   "x1": 1,
+   "x2": 7
+  },
+  "constraints": [
+   "x2 - x1 >= 4",
+   "mod(x1 + x2, 2) == 0"
+  ],
+  "stem": "In the figure, the quadratic graph of $y=f(x)$ intersects the straight line $L$ at $A({{x1}},k)$ and $B({{x2}},k)$. Which of the following are true?\nI. The solution of the inequality $f(x)>k$ is $x<{{x1}}$ or $x>{{x2}}$.\nII. The roots of the equation $f(x)=k$ are ${{x1}}$ and ${{x2}}$.\nIII. The equation of the axis of symmetry of the quadratic graph of $y=f(x)$ is $x={{s}}$.",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -1.2,
+    "(x1 + x2)/2 + sqrt((x2 - x1)^2/4 + 8) + 3.2",
+    -2.6,
+    6.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "2 + 0.5*(x - x1)*(x - x2)",
+     "domain": [
+      "(x1 + x2)/2 - sqrt((x2 - x1)^2/4 + 8)",
+      "(x1 + x2)/2 + sqrt((x2 - x1)^2/4 + 8)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8,
+      2
+     ],
+     "to": [
+      "x2 + 2.3",
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "x2 + 2.6",
+      2
+     ],
+     "text": "L"
+    },
+    {
+     "type": "point",
+     "at": [
+      "x1",
+      2
+     ],
+     "label": "A",
+     "pos": "nw"
+    },
+    {
+     "type": "point",
+     "at": [
+      "x2",
+      2
+     ],
+     "label": "B",
+     "pos": "ne"
+    },
+    {
+     "type": "text",
+     "at": [
+      "(x1 + x2)/2 + sqrt((x2 - x1)^2/4 + 8) + 1.6",
+      5.6
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The graph lies above $L$ (i.e. $f(x)>k$) when $x<{{x1}}$ or $x>{{x2}}$. I is true.",
+   "The graph meets $L$ at $x={{x1}}$ and $x={{x2}}$. II is true.",
+   "The axis of symmetry is $x=\\dfrac{ {{x1}}+{{x2}} }{2}={{(x1 + x2)/2}}$. III is false."
+  ]
+ }
+}

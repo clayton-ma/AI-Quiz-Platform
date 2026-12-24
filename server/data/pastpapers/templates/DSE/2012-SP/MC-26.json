@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "p": -4,
+   "q": 3
+  },
+  "constraints": [
+   "abs(p) != abs(q)"
+  ],
+  "stem": "If the point $({{p}},{{q}})$ is rotated anti-clockwise about the origin through $180^\\circ$, then the coordinates of its image are",
+  "choices": [
+   "$({{-q}},{{p}})$.",
+   "$({{q}},{{-p}})$.",
+   "$({{p}},{{-q}})$.",
+   "$({{-p}},{{-q}})$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A rotation through $180^\\circ$ about the origin maps $(x,y)$ to $(-x,-y)$.",
+   "Image $=({{-p}},{{-q}})$"
+  ]
+ }
+}

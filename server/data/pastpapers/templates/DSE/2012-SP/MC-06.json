@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "c": 1
+  },
+  "stem": "Let $a$ be a constant. Solve the equation $(x-a)(x-a-{{c}})=(x-a)$.",
+  "choices": [
+   "$x=a+{{c}}$",
+   "$x=a+{{c + 1}}$",
+   "$x=a$ or $x=a+{{c}}$",
+   "$x=a$ or $x=a+{{c + 1}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(x-a)(x-a-{{c}})-(x-a)=0$",
+   "$(x-a)(x-a-{{c + 1}})=0$",
+   "$x=a$ or $x=a+{{c + 1}}$ (do not cancel $x-a$: it may be zero)"
+  ]
+ }
+}

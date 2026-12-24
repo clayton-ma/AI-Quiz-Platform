@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In Figure 9, the circle passes through four points $A$, $B$, $C$ and $D$. $PQ$ is the tangent to the circle at $C$ and is parallel to $BD$. $AC$ and $BD$ intersect at $E$. It is given that $AB=AD$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "caption": "Figure 9",
+   "points": {
+    "A": [
+     14,
+     4
+    ],
+    "B": [
+     8,
+     12
+    ],
+    "C": [
+     4,
+     9
+    ],
+    "D": [
+     4,
+     4
+    ],
+    "E": [
+     6,
+     8
+    ],
+    "P": [
+     6,
+     13
+    ],
+    "Q": [
+     1.6,
+     4.2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      9,
+      6.5
+     ],
+     "r": 5.59
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Prove that $\\triangle ABE\\cong\\triangle ADE$.",
+    "answer": "See the proof.",
+    "steps": [
+     "$\\angle PCB=\\angle CBD$ (alt. $\\angle$s, $PQ\\parallel BD$) and $\\angle PCB=\\angle CAB$ ($\\angle$ in alt. segment), so $\\angle CAB=\\angle CBD$.",
+     "$\\angle CBD=\\angle CAD$ ($\\angle$s in the same segment), so $\\angle BAE=\\angle DAE$.",
+     "$AB=AD$ (given) and $AE=AE$ (common side), so $\\triangle ABE\\cong\\triangle ADE$ (SAS)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Are the in-centre, the orthocentre, the centroid and the circumcentre of $\\triangle ABD$ collinear? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "By (i), $BE=DE$ and $\\angle AEB=\\angle AED=90^\\circ$, so $AE$ is the perpendicular bisector of $BD$, an angle bisector, an altitude and a median of $\\triangle ABD$.",
+     "So the in-centre, the orthocentre, the centroid and the circumcentre all lie on $AE$. They are collinear."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 7,
+    "text": "A rectangular coordinate system is introduced in Figure 9 so that the coordinates of $A$, $B$ and $D$ are $(14,4)$, $(8,12)$ and $(4,4)$ respectively. Find the equation of the tangent $PQ$.",
+    "answer": "$2x-y+1=0$",
+    "steps": [
+     "Let the circle be $x^2+y^2+Dx+Ey+F=0$. Substituting $A$, $B$, $D$: $D=-18$, $E=-13$, $F=92$. Centre $=\\left(9,\\dfrac{13}{2}\\right)$.",
+     "By (a), $AC$ passes through the centre and $AC\\perp BD$, so $C$ is the other end of the diameter through $A$: $C=(2(9)-14,2(6.5)-4)=(4,9)$.",
+     "Slope of $PQ=$ slope of $BD=\\dfrac{12-4}{8-4}=2$.",
+     "$PQ: y-9=2(x-4)$, i.e. $2x-y+1=0$."
+    ]
+   }
+  ]
+ }
+}

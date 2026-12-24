@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "h": 2,
+   "k": 3
+  },
+  "stem": "If the figure shows the graph of $y=\\mathrm{f}(x)$ and the graph of $y=\\mathrm{g}(x)$ on the same rectangular coordinate system, then",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    "-h - 2.6",
+    2.6,
+    "-k - 1.2",
+    4.5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "V": [
+     "-h",
+     "-k"
+    ]
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "x^2",
+     "domain": [
+      -2,
+      2
+     ]
+    },
+    {
+     "type": "function",
+     "y": "(x + h)^2 - k",
+     "domain": [
+      "-h - sqrt(k + 4)",
+      "-h + sqrt(k + 4)"
+     ]
+    },
+    {
+     "type": "point",
+     "at": "V",
+     "label": "({{-h}}, {{-k}})",
+     "pos": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      4.3
+     ],
+     "text": "y = f(x)"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-h - 1.9",
+      3.3
+     ],
+     "text": "y = g(x)"
+    }
+   ]
+  },
+  "choices": [
+   "$\\mathrm{g}(x)=\\mathrm{f}(x-{{h}})-{{k}}$.",
+   "$\\mathrm{g}(x)=\\mathrm{f}(x-{{h}})+{{k}}$.",
+   "$\\mathrm{g}(x)=\\mathrm{f}(x+{{h}})-{{k}}$.",
+   "$\\mathrm{g}(x)=\\mathrm{f}(x+{{h}})+{{k}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The vertex moves from $(0,0)$ to $({{-h}},{{-k}})$: ${{h}}$ units to the left and ${{k}}$ units down.",
+   "Translating left by ${{h}}$: $\\mathrm{f}(x+{{h}})$; then down by ${{k}}$: $\\mathrm{g}(x)=\\mathrm{f}(x+{{h}})-{{k}}$."
+  ]
+ }
+}

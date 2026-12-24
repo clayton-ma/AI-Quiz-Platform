@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     6,
+     36
+    ]
+   },
+   "x1": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "y1": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "x2": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "y2": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "z1": {
+    "expr": "k*x1/y1"
+   },
+   "z2": {
+    "expr": "k*x2/y2"
+   }
+  },
+  "original": {
+   "k": 24,
+   "x1": 3,
+   "y1": 4,
+   "x2": 2,
+   "y2": 6
+  },
+  "constraints": [
+   "mod(k*x1, y1) == 0",
+   "mod(k*x2, y2) == 0",
+   "x1 != x2",
+   "z1 != z2"
+  ],
+  "stem": "It is given that $z$ varies directly as $x$ and inversely as $y$. When $x={{x1}}$ and $y={{y1}}$, $z={{z1}}$. When $x={{x2}}$ and $z={{z2}}$, $y=$",
+  "choices": [
+   {
+    "text": "${{y2 - 5}}$.",
+    "value": "y2 - 5"
+   },
+   {
+    "text": "${{y2 - 3}}$.",
+    "value": "y2 - 3"
+   },
+   {
+    "text": "${{y2}}$.",
+    "value": "y2"
+   },
+   {
+    "text": "${{y2 + 3}}$.",
+    "value": "y2 + 3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $z=\\dfrac{kx}{y}$. Then ${{z1}}=\\dfrac{ {{x1}}k}{ {{y1}} }$, so $k={{k}}$.",
+   "${{z2}}=\\dfrac{ {{k}}({{x2}})}{y}$, so $y={{y2}}$."
+  ]
+ }
+}

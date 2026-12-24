@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The data below show the percentages of customers who bought newspaper $A$ from a magazine stall in city $H$ for five days randomly selected in a certain week:\n$62\\%\\qquad 63\\%\\qquad 55\\%\\qquad 62\\%\\qquad 58\\%$",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the median and the mean of the above data.",
+    "answer": "Median $=62\\%$, mean $=60\\%$",
+    "steps": [
+     "Arranged: $55, 58, 62, 62, 63$. Median $=62\\%$.",
+     "Mean $=\\dfrac{55+58+62+62+63}{5}\\%=60\\%$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Let $a\\%$ and $b\\%$ be the percentages of customers who bought newspaper $A$ from the stall for the other two days in that week. The two percentages are combined with the above data to form a set of seven data. Write down the least possible value of the median of the combined set of seven data.",
+    "answer": "$58\\%$",
+    "steps": [
+     "If $a$ and $b$ are both less than $58$, the data are $a, b, 55, 58, 62, 62, 63$ (in some order) and the median is $58\\%$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "It is known that the median and the mean of the combined set of seven data are the same as that found in (a). Write down one pair of possible values of $a$ and $b$.",
+    "answer": "e.g. $a=58$, $b=62$",
+    "steps": [
+     "Mean $=60$: $300+a+b=420$, so $a+b=120$.",
+     "Median $=62$: at most one of $a, b$ is less than $62$. For example, $a=58$ and $b=62$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "The stall-keeper claims that since the median and the mean found in (a) exceed $50\\%$, newspaper $A$ has the largest market share among the newspapers in city $H$. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "The data come from one magazine stall only and five days only, so they cannot represent the whole city $H$. The claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

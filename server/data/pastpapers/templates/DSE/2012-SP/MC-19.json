@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "c": 1
+  },
+  "stem": "$\\dfrac{\\sin\\theta}{ {{c == 1 ? \"\\\\cos 60^\\\\circ\" : \"\\\\sin 30^\\\\circ\"}} }+\\dfrac{\\cos(270^\\circ-\\theta)}{\\tan 45^\\circ}=$",
+  "choices": [
+   "$\\sin\\theta$.",
+   "$3\\sin\\theta$.",
+   "$2\\sin\\theta-\\cos\\theta$.",
+   "$2\\sin\\theta+\\cos\\theta$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{c == 1 ? \"\\\\cos 60^\\\\circ\" : \"\\\\sin 30^\\\\circ\"}}=\\dfrac12$, $\\tan 45^\\circ=1$ and $\\cos(270^\\circ-\\theta)=-\\sin\\theta$.",
+   "Expression $=2\\sin\\theta-\\sin\\theta=\\sin\\theta$"
+  ]
+ }
+}

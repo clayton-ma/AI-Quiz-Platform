@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "G": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "w": {
+    "int": [
+     5,
+     35
+    ]
+   },
+   "P": {
+    "expr": "2*w + G"
+   }
+  },
+  "original": {
+   "G": 36,
+   "w": 24
+  },
+  "constraints": [
+   "w < G - 2"
+  ],
+  "stem": "In a football league, each team gains $3$ points for a win, $1$ point for a draw and $0$ point for a loss. The champion of the league plays ${{G}}$ games and gains a total of ${{P}}$ points. Given that the champion does not lose any games, find the number of games that the champion wins.",
+  "answer": "${{w}}$",
+  "steps": [
+   "Let $w$ be the number of wins. The number of draws is ${{G}}-w$.",
+   "$3w+({{G}}-w)={{P}}$, so $2w={{P - G}}$.",
+   "$w={{w}}$"
+  ]
+ }
+}

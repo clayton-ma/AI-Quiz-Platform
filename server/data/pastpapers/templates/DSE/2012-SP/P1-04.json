@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "choice": [
+     40,
+     20,
+     25,
+     30,
+     50
+    ]
+   },
+   "q": {
+    "choice": [
+     15,
+     10,
+     5,
+     20,
+     12
+    ]
+   },
+   "W": {
+    "expr": "100*C"
+   },
+   "M": {
+    "expr": "W*(1 + p/100)"
+   },
+   "S": {
+    "expr": "W*(1 + q/100)"
+   }
+  },
+  "original": {
+   "C": 4,
+   "p": 40,
+   "q": 15
+  },
+  "constraints": [
+   "abs(M - round(M)) < 1e-9",
+   "abs(S - round(S)) < 1e-9",
+   "q < p"
+  ],
+  "stem": "The marked price of a handbag is $\\${{M}}$. It is given that the marked price of the handbag is ${{p}}\\%$ higher than the cost.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the cost of the handbag.",
+    "answer": "$\\${{W}}$",
+    "steps": [
+     "Cost $=\\dfrac{ {{M}} }{1+{{p}}\\%}=\\${{W}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the handbag is sold at $\\${{S}}$, find the percentage profit.",
+    "answer": "${{q}}\\%$",
+    "steps": [
+     "Profit $=\\${{S}}-\\${{W}}=\\${{S - W}}$",
+     "Percentage profit $=\\dfrac{ {{S - W}} }{ {{W}} }\\times100\\%={{q}}\\%$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "c": 5,
+   "p": 3,
+   "q": 2
+  },
+  "constraints": [
+   "p != q",
+   "gcd(c, p) == 1"
+  ],
+  "stem": "If ${{c}}-{{p}}m={{q}}n$, then $m=$",
+  "choices": [
+   "$n$.",
+   "$\\dfrac{ {{q}}n-{{c}} }{ {{p}} }$.",
+   "$\\dfrac{-{{q}}n+{{c}} }{ {{p}} }$.",
+   "$\\dfrac{-{{q}}n+{{p*c}} }{ {{p}} }$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{c}}-{{q}}n={{p}}m$",
+   "$m=\\dfrac{-{{q}}n+{{c}} }{ {{p}} }$"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "X": {
+    "expr": "b*c"
+   },
+   "Y": {
+    "expr": "a*c"
+   },
+   "Z": {
+    "expr": "b"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "c": 2
+  },
+  "constraints": [
+   "gcd(a, b) == 1",
+   "abs((X/(X + Y)) - (X/(Y + Z))) > 1e-9",
+   "abs((X/(X + Y)) - ((X + Z)/(Y + Z))) > 1e-9",
+   "abs((X/(X + Y)) - ((X + Z)/(X + Y))) > 1e-9",
+   "abs((X/(Y + Z)) - ((X + Z)/(Y + Z))) > 1e-9",
+   "abs((X/(Y + Z)) - ((X + Z)/(X + Y))) > 1e-9",
+   "abs(((X + Z)/(Y + Z)) - ((X + Z)/(X + Y))) > 1e-9"
+  ],
+  "stem": "If $x$, $y$ and $z$ are non-zero numbers such that ${{a}}x={{b}}y$ and $x={{c}}z$, then $(x+z):(x+y)=$",
+  "choices": [
+   "${{(X)/gcd(X, X + Y)}}:{{(X + Y)/gcd(X, X + Y)}}$.",
+   "${{(X)/gcd(X, Y + Z)}}:{{(Y + Z)/gcd(X, Y + Z)}}$.",
+   "${{(X + Z)/gcd(X + Z, Y + Z)}}:{{(Y + Z)/gcd(X + Z, Y + Z)}}$.",
+   "${{(X + Z)/gcd(X + Z, X + Y)}}:{{(X + Y)/gcd(X + Z, X + Y)}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $x={{X}}k$. Then $y=\\dfrac{ {{a}}x}{ {{b}} }={{Y}}k$ and $z=\\dfrac{x}{ {{c}} }={{Z}}k$.",
+   "$(x+z):(x+y)={{X + Z}}k:{{X + Y}}k={{(X + Z)/gcd(X + Z, X + Y)}}:{{(X + Y)/gcd(X + Z, X + Y)}}$"
+  ]
+ }
+}

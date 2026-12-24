@@ -1,0 +1,145 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "int": [
+     20,
+     40
+    ],
+    "step": 5
+   },
+   "be": {
+    "int": [
+     95,
+     125
+    ],
+    "step": 5
+   },
+   "Ans": {
+    "expr": "2*be - 2*al"
+   },
+   "tA": {
+    "expr": "270 + 0.45*Ans"
+   },
+   "tE": {
+    "expr": "tA + 2*al"
+   },
+   "tC": {
+    "expr": "tE + 360 - 2*be"
+   },
+   "tD": {
+    "expr": "(tE + tC)/2"
+   }
+  },
+  "original": {
+   "al": 30,
+   "be": 105
+  },
+  "constraints": [
+   "Ans >= 120",
+   "Ans <= 170"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABCDE$. If $\\angle ABE={{al}}^\\circ$ and $\\angle CDE={{be}}^\\circ$, then $\\angle AOC=$",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "view": [
+    -1.2,
+    1.2,
+    -1.2,
+    1.2
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(tA)",
+     "sind(tA)"
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ],
+    "E": [
+     "cosd(tE)",
+     "sind(tE)"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "C",
+      "D",
+      "E",
+      "B",
+      "A"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "C",
+      "O",
+      "A"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C",
+     "label": "{{be}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "E",
+     "label": "{{al}}°"
+    }
+   ]
+  },
+  "choices": [
+   "${{Ans - 30}}^\\circ$.",
+   "${{Ans - 15}}^\\circ$.",
+   "${{Ans}}^\\circ$.",
+   "${{Ans + 15}}^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle CBE=180^\\circ-{{be}}^\\circ={{180 - be}}^\\circ$ (opp. ∠s, cyclic quad.)",
+   "$\\angle ABC=\\angle ABE+\\angle CBE={{al}}^\\circ+{{180 - be}}^\\circ={{180 + al - be}}^\\circ$",
+   "Reflex $\\angle AOC=2\\angle ABC={{360 + 2*al - 2*be}}^\\circ$ (∠ at centre twice ∠ at circumference)",
+   "$\\angle AOC=360^\\circ-{{360 + 2*al - 2*be}}^\\circ={{Ans}}^\\circ$"
+  ]
+ }
+}

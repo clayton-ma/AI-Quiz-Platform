@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "g1": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "w": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "y": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "N": {
+    "expr": "(r1 + g1 + w)*(r1 + g1 + y)"
+   },
+   "S": {
+    "expr": "r1^2 + g1^2"
+   }
+  },
+  "original": {
+   "r1": 2,
+   "g1": 3,
+   "w": 4,
+   "y": 4
+  },
+  "constraints": [
+   "r1 != g1",
+   "abs((S/N) - ((S + w*y)/N)) > 1e-9",
+   "abs((S/N) - ((N - S - w*y)/N)) > 1e-9",
+   "abs((S/N) - ((N - S)/N)) > 1e-9",
+   "abs(((S + w*y)/N) - ((N - S - w*y)/N)) > 1e-9",
+   "abs(((S + w*y)/N) - ((N - S)/N)) > 1e-9",
+   "abs(((N - S - w*y)/N) - ((N - S)/N)) > 1e-9"
+  ],
+  "stem": "Bag $A$ contains ${{r1}}$ red balls, ${{g1}}$ green balls and ${{w}}$ white balls while bag $B$ contains ${{r1}}$ red balls, ${{g1}}$ green balls and ${{y}}$ yellow balls. If one ball is drawn randomly from each bag, then the probability that the two balls drawn are of different colours is",
+  "choices": [
+   "${{S/N|frac}}$.",
+   "${{(S + w*y)/N|frac}}$.",
+   "${{(N - S - w*y)/N|frac}}$.",
+   "${{(N - S)/N|frac}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "P(same colour) $=P(\\text{both red})+P(\\text{both green})=\\dfrac{ {{r1}} }{ {{r1 + g1 + w}} }\\cdot\\dfrac{ {{r1}} }{ {{r1 + g1 + y}} }+\\dfrac{ {{g1}} }{ {{r1 + g1 + w}} }\\cdot\\dfrac{ {{g1}} }{ {{r1 + g1 + y}} }=\\dfrac{ {{S}} }{ {{N}} }$",
+   "P(different colours) $=1-\\dfrac{ {{S}} }{ {{N}} }={{(N - S)/N|frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "n": {
+    "expr": "b + 2"
+   }
+  },
+  "original": {
+   "b": 5
+  },
+  "stem": "If $2$ girls and ${{b}}$ boys randomly form a queue, find the probability that the two girls are next to each other in the queue.",
+  "choices": [
+   "${{1/n|frac}}$",
+   "${{2/n|frac}}$",
+   "${{(n - 1)/n|frac}}$",
+   "${{2/(n*(n - 1))|frac}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Treat the two girls as one unit: there are ${{n - 1}}!\\times 2$ arrangements with the girls together.",
+   "Total arrangements $={{n}}!$",
+   "Probability $=\\dfrac{2\\times{{n - 1}}!}{ {{n}}!}=\\dfrac{2}{ {{n}} }={{2/n|frac}}$"
+  ]
+ }
+}

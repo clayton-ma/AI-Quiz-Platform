@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "b": {
+    "int": [
+     16,
+     30
+    ]
+   },
+   "c": {
+    "int": [
+     20,
+     35
+    ]
+   },
+   "P": {
+    "expr": "a + b + c"
+   }
+  },
+  "original": {
+   "a": 15,
+   "b": 24,
+   "c": 25
+  },
+  "constraints": [
+   "a < b",
+   "b < c",
+   "a + b > c"
+  ],
+  "stem": "The lengths of the three sides of a triangle are measured as ${{a}}\\text{ cm}$, ${{b}}\\text{ cm}$ and ${{c}}\\text{ cm}$ respectively. If the three measurements are correct to the nearest $\\text{cm}$, find the percentage error in calculating the perimeter of the triangle correct to the nearest $0.1\\%$.",
+  "choices": [
+   "${{50/P|dp(1)}}\\%$",
+   "${{150/P|dp(1)}}\\%$",
+   "${{300/P|dp(1)}}\\%$",
+   "${{400/P|dp(1)}}\\%$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The maximum error of each side is $0.5\\text{ cm}$, so the maximum error of the perimeter is $1.5\\text{ cm}$.",
+   "Measured perimeter $={{P}}\\text{ cm}$",
+   "Percentage error $=\\dfrac{1.5}{ {{P}} }\\times 100\\%\\approx {{150/P|dp(1)}}\\%$"
+  ]
+ }
+}

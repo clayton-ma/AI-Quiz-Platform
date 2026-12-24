@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "c": 2,
+   "d": 1
+  },
+  "constraints": [
+   "d < c"
+  ],
+  "stem": "$\\dfrac{1}{ {{c}}-x}+\\dfrac{x-{{d}}}{(x-{{c}})^2}=$",
+  "choices": [
+   "$\\dfrac{ {{-(c + d)}} }{({{c}}-x)^2}$.",
+   "$\\dfrac{ {{c - d}} }{({{c}}-x)^2}$.",
+   "$\\dfrac{-2x+{{c + d}} }{({{c}}-x)^2}$.",
+   "$\\dfrac{2x-{{c + d}} }{({{c}}-x)^2}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$(x-{{c}})^2=({{c}}-x)^2$",
+   "$\\dfrac{1}{ {{c}}-x}+\\dfrac{x-{{d}}}{({{c}}-x)^2}=\\dfrac{({{c}}-x)+(x-{{d}})}{({{c}}-x)^2}=\\dfrac{ {{c - d}} }{({{c}}-x)^2}$"
+  ]
+ }
+}

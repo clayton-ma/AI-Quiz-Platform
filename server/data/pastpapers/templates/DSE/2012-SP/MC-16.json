@@ -1,0 +1,203 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     12,
+     25
+    ]
+   },
+   "d": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "e": {
+    "int": [
+     4,
+     15
+    ]
+   },
+   "thD": {
+    "expr": "acos(d/R)*180/pi"
+   },
+   "thC": {
+    "expr": "-atan(e/d)*180/pi"
+   },
+   "h": {
+    "expr": "sqrt(R^2 - d^2)"
+   },
+   "S": {
+    "expr": "(thD - thC)/360*pi*R^2 - d*(h + e)/2"
+   }
+  },
+  "original": {
+   "R": 20,
+   "d": 10,
+   "e": 10
+  },
+  "constraints": [
+   "d <= 0.6*R",
+   "d >= 0.35*R",
+   "d^2 + e^2 <= 0.7*R^2",
+   "e >= 0.6*d",
+   "e <= 1.4*d"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle. $C$ and $D$ are points lying on the circle. $OBC$ and $BAD$ are straight lines. If $OC={{R}}\\text{ cm}$ and $OA={{d}}\\text{ cm}$, $AB={{e}}\\text{ cm}$, find the area of the shaded region $BCD$ correct to the nearest $\\text{cm}^2$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    "-1.15*R",
+    "1.15*R",
+    "-1.15*R",
+    "1.15*R"
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "d",
+     0
+    ],
+    "D": [
+     "d",
+     "h"
+    ],
+    "B": [
+     "d",
+     "-e"
+    ],
+    "C": [
+     "R*cosd(thC)",
+     "R*sind(thC)"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       "R*cosd(thD + (thC - thD)*0/14)",
+       "R*sind(thD + (thC - thD)*0/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*1/14)",
+       "R*sind(thD + (thC - thD)*1/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*2/14)",
+       "R*sind(thD + (thC - thD)*2/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*3/14)",
+       "R*sind(thD + (thC - thD)*3/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*4/14)",
+       "R*sind(thD + (thC - thD)*4/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*5/14)",
+       "R*sind(thD + (thC - thD)*5/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*6/14)",
+       "R*sind(thD + (thC - thD)*6/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*7/14)",
+       "R*sind(thD + (thC - thD)*7/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*8/14)",
+       "R*sind(thD + (thC - thD)*8/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*9/14)",
+       "R*sind(thD + (thC - thD)*9/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*10/14)",
+       "R*sind(thD + (thC - thD)*10/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*11/14)",
+       "R*sind(thD + (thC - thD)*11/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*12/14)",
+       "R*sind(thD + (thC - thD)*12/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*13/14)",
+       "R*sind(thD + (thC - thD)*13/14)"
+      ],
+      [
+       "R*cosd(thD + (thC - thD)*14/14)",
+       "R*sind(thD + (thC - thD)*14/14)"
+      ],
+      [
+       "d",
+       "-e"
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": "R"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "O",
+     "to": "D",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   "${{round(0.93*S)}}\\text{ cm}^2$",
+   "${{round(S)}}\\text{ cm}^2$",
+   "${{round(1.07*S)}}\\text{ cm}^2$",
+   "${{round(1.174*S)}}\\text{ cm}^2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\cos\\angle AOD=\\dfrac{ {{d}} }{ {{R}} }$, so $\\angle AOD\\approx {{thD|dp(2)}}^\\circ$; $\\tan\\angle AOB=\\dfrac{ {{e}} }{ {{d}} }$, so $\\angle AOB\\approx {{-thC|dp(2)}}^\\circ$.",
+   "$AD=\\sqrt{ {{R}}^2-{{d}}^2}\\approx {{h|dp(3)}}\\text{ cm}$, so $BD\\approx {{h + e|dp(3)}}\\text{ cm}$.",
+   "Area $=\\text{sector }OCD-\\triangle OBD=\\dfrac{ {{thD - thC|dp(2)}}^\\circ}{360^\\circ}\\pi({{R}})^2-\\dfrac12({{h + e|dp(3)}})({{d}})\\approx {{round(S)}}\\text{ cm}^2$"
+  ]
+ }
+}
