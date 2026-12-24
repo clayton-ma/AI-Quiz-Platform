@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "V2": {
+    "expr": "[110, 120, 100, 127][ti]"
+   },
+   "f2": {
+    "expr": "[60, 60, 50, 60][ti]"
+   },
+   "P": {
+    "expr": "[1800, 2000, 1500, 1200][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An electric iron of {{P}} W sold in Hong Kong (220 V 50 Hz) is connected to a {{V2}} V {{f2}} Hz mains socket in another country. How does its performance compare on the same ironing setting?",
+  "choices": [
+   "{{f2 == 50 ? 'The electric iron does not work because the supply voltage is not 220 V.' : 'The electric iron does not work because the a.c. supply is 60 Hz instead of 50 Hz.'}}",
+   "The electric iron is as hot as when it is used in Hong Kong.",
+   "The electric iron is hotter than when it is used in Hong Kong.",
+   "The electric iron is colder than when it is used in Hong Kong."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The heating element's resistance is fixed: $P = \\dfrac{V^2}{R}$.",
+   "$P' = {{P}} \\times \\left(\\dfrac{ {{V2}} }{220}\\right)^2 = {{P*(V2/220)^2|sf(3)}}$ W, much less, so the iron is colder. The frequency does not matter for a resistive heater."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

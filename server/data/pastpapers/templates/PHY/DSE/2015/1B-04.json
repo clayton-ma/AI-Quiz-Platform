@@ -1,0 +1,281 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "vA": {
+    "choice": [
+     2,
+     3,
+     2.5,
+     1.5
+    ]
+   },
+   "t1": {
+    "choice": [
+     1,
+     1.5,
+     0.75
+    ]
+   },
+   "a2": {
+    "choice": [
+     0.5,
+     0.4,
+     0.8,
+     1,
+     0.6
+    ]
+   },
+   "m": {
+    "choice": [
+     1,
+     2,
+     0.5,
+     1.5
+    ]
+   },
+   "a1": {
+    "expr": "vA/t1"
+   },
+   "ts": {
+    "expr": "0.5 + t1"
+   },
+   "te": {
+    "expr": "ts + 2"
+   },
+   "vB": {
+    "expr": "-a2*2"
+   },
+   "f": {
+    "expr": "m*(a1 - a2)/2"
+   },
+   "s": {
+    "expr": "(a1 + a2)/2/9.81"
+   },
+   "ap": {
+    "expr": "vA/0.5"
+   }
+  },
+  "original": {
+   "vA": 2,
+   "t1": 1,
+   "a2": 0.5,
+   "m": 1
+  },
+  "constraints": [
+   "a1 > a2 + 0.5",
+   "(a1 + a2)/2 < 9"
+  ],
+  "stem": "The motion of a block on an inclined plane is investigated using a motion sensor connected to a computer. A block is given a push up a rough inclined plane and then released. In the recorded velocity–time graph, the block speeds up uniformly from rest to {{vA}} m s$^{-1}$ (point A, at t = 0.5 s, when the push is removed), slows uniformly to rest at t = {{ts}} s and then moves down the plane, reaching {{vB|sf(2)}} m s$^{-1}$ at t = {{te}} s (point B). Assume that the frictional force acting on the block is constant in magnitude throughout the motion. Neglect air resistance. (g = 9.81 m s$^{-2}$; up the plane is positive.)",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "view": [
+    -0.5,
+    "te + 0.8",
+    -2.6,
+    3.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "te + 0.5",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2.2
+     ],
+     "to": [
+      0,
+      3.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      3.6
+     ],
+     "text": "v / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      "te + 0.5",
+      -0.4
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       "vA"
+      ],
+      [
+       "ts",
+       0
+      ],
+      [
+       "te",
+       "vB"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      "vA + 0.35"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "te",
+      "vB - 0.4"
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.35
+     ],
+     "text": "0.5"
+    },
+    {
+     "type": "text",
+     "at": [
+      "ts",
+      0.35
+     ],
+     "text": "{{ts}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "te",
+      0.35
+     ],
+     "text": "{{te}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "vA"
+     ],
+     "to": [
+      0.5,
+      "vA"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      "vA"
+     ],
+     "text": "{{vA}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "vB"
+     ],
+     "to": [
+      "te",
+      "vB"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      "vB"
+     ],
+     "text": "{{vB|sf(2)}}"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Describe the block's motion from A to B.",
+    "answer": "Uniform deceleration up the plane to rest at t = {{ts}} s, then uniform acceleration down the plane.",
+    "steps": [
+     "From A the block moves up the plane with uniform deceleration until it stops at t = {{ts}} s.",
+     "It then moves down the plane with a smaller uniform acceleration until B."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Find the magnitude of the block's acceleration from t = {{ts}} s to t = {{te}} s.",
+    "answer": "{{a2}} m s$^{-2}$",
+    "steps": [
+     "$a = \\dfrac{ {{vB|sf(2)}} - 0}{ {{te}} - {{ts}} } = {{-a2}}$ m s$^{-2}$, magnitude {{a2}} m s$^{-2}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Describe the corresponding acceleration–time (a–t) graph of the block (up the plane positive; from 0 to 0.5 s it is +{{ap}} m s$^{-2}$).",
+    "answer": "−{{a1|sf(3)}} m s$^{-2}$ from 0.5 s to {{ts}} s; −{{a2}} m s$^{-2}$ from {{ts}} s to {{te}} s",
+    "steps": [
+     "From A to rest: $a = \\dfrac{0 - {{vA}} }{ {{t1}} } = -{{a1|sf(3)}}$ m s$^{-2}$ (horizontal line).",
+     "From {{ts}} s to {{te}} s: a = −{{a2}} m s$^{-2}$ (another horizontal line, closer to the axis)."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Identify the forces acting on the block as it moves up the inclined plane after the push is removed.",
+    "answer": "Weight mg (vertically down), normal reaction R (perpendicular to the plane), friction f (down the plane).",
+    "steps": [
+     "Weight mg acting vertically downwards; normal reaction R perpendicular to the plane.",
+     "Friction f acts down the plane, opposing the upward motion."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "If the mass of the block is {{m|sfz(2)}} kg, find the magnitude of the frictional force.",
+    "answer": "{{f|sf(3)}} N",
+    "steps": [
+     "Moving up: $-mg\\sin\\theta - f = m(-{{a1|sf(3)}})$ …(1)",
+     "Moving down: $-mg\\sin\\theta + f = m(-{{a2}})$ …(2)",
+     "(2) − (1): $2f = m({{a1|sf(3)}} - {{a2}}) \\Rightarrow f = \\dfrac{ {{m}}({{a1 - a2|sf(3)}})}{2} = {{f|sf(3)}}$ N (and $\\sin\\theta = {{s|sf(3)}}$)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

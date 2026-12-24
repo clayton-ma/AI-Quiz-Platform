@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "expr": "[2, 3, 4, 2, 5][ti]"
+   },
+   "k": {
+    "expr": "[3, 2, 2, 5, 2][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An X-ray beam passes through a metal block of linear attenuation coefficient μ. Its intensity is reduced from I to $\\dfrac{I}{ {{a}} }$. If the metal block is replaced by another one of the same thickness but having a linear attenuation coefficient of {{k}}μ, what would the intensity of the emergent X-ray beam be?",
+  "choices": [
+   {
+    "text": "$\\dfrac{I}{ {{a*k}} }$",
+    "value": "1/(a*k)"
+   },
+   {
+    "text": "$\\dfrac{I}{ {{a^k}} }$",
+    "value": "1/a^k"
+   },
+   {
+    "text": "$\\dfrac{I}{ {{k^2}} }$",
+    "value": "1/k^2"
+   },
+   {
+    "text": "$\\dfrac{I}{ {{a^(k+1)}} }$",
+    "value": "1/a^(k+1)"
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$e^{-\\mu x} = \\dfrac{1}{ {{a}} }$.",
+   "With {{k}}μ: $e^{-{{k}}\\mu x} = \\left(e^{-\\mu x}\\right)^{ {{k}} } = \\left(\\dfrac{1}{ {{a}} }\\right)^{ {{k}} } = \\dfrac{1}{ {{a^k}} }$, so the intensity is $\\dfrac{I}{ {{a^k}} }$."
+  ]
+ }
+}

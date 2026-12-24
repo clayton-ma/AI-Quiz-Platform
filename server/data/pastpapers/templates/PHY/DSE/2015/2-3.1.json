@@ -1,0 +1,168 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "choice": [
+     2.5,
+     3,
+     2
+    ]
+   },
+   "d": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "E0": {
+    "choice": [
+     600,
+     500,
+     800,
+     400
+    ]
+   },
+   "c": {
+    "expr": "h/d"
+   },
+   "s": {
+    "expr": "sqrt(1 - c^2)"
+   },
+   "E": {
+    "expr": "E0*c^3"
+   }
+  },
+  "original": {
+   "h": 2.5,
+   "d": 5,
+   "E0": 600
+  },
+  "constraints": [
+   "d > 1.5*h"
+  ],
+  "stem": "A lamp is fixed on the ceiling of a room as the only light source. The illuminance on the floor directly under the lamp ({{h|sfz(2)}} m below it) is {{E0}} lux. Assuming that the lamp emits light uniformly in all directions, what is the illuminance on the floor around point X, which is {{d|sfz(2)}} m from the lamp? Neglect any reflections of the walls and the ceiling.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -5.6,
+    1.6,
+    -0.9,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -5.4,
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      "h"
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      "h + 0.2"
+     ],
+     "text": "lamp"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "h"
+     ],
+     "to": [
+      0,
+      0.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      "h/2"
+     ],
+     "text": "{{h}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "h"
+     ],
+     "to": [
+      "-sqrt(d^2 - h^2)",
+      0.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-sqrt(d^2 - h^2)/2 - 0.4",
+      "h/2 + 0.3"
+     ],
+     "text": "{{d}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-sqrt(d^2 - h^2)",
+      -0.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.45
+     ],
+     "text": "{{E0}} lux"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{E|sf(2)}} lux",
+    "value": "E"
+   },
+   {
+    "text": "{{E0*c^2*s|sf(2)}} lux",
+    "value": "E0*c^2*s"
+   },
+   {
+    "text": "{{E0*c^2|sf(2)}} lux",
+    "value": "E0*c^2"
+   },
+   {
+    "text": "{{E0*c|sf(2)}} lux",
+    "value": "E0*c"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Inverse square: at distance {{d}} m (rather than {{h}} m) the illuminance on a surface facing the lamp is ${{E0}} \\times \\left(\\dfrac{ {{h}} }{ {{d}} }\\right)^2 = {{E0*c^2|sf(3)}}$ lux.",
+   "The floor at X is tilted: the light arrives at $\\theta$ to the normal with $\\cos\\theta = \\dfrac{ {{h}} }{ {{d}} }$, so $E = {{E0*c^2|sf(3)}} \\times {{c|sf(3)}} = {{E|sf(2)}}$ lux."
+  ]
+ }
+}

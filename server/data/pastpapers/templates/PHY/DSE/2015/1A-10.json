@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the rear view of a car of mass m which travels along a circular road banked with an angle θ to the horizontal. The car moves at a certain speed such that it experiences **no frictional force** along the inclined surface. Which of the following represents the centripetal force on the car?",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -0.5,
+    6.5,
+    -0.5,
+    3.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      0
+     ],
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.3,
+       1.4
+      ],
+      [
+       5.3,
+       1.4
+      ],
+      [
+       5.3,
+       1.9
+      ],
+      [
+       4.3,
+       1.9
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.65
+     ],
+     "to": [
+      4.3,
+      1.65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      0.18
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2.8
+     ],
+     "text": "axis"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$mg\\sin\\theta$",
+   "$mg\\sin\\theta\\cos\\theta$",
+   "$\\dfrac{mg\\cos\\theta}{\\sin\\theta}$",
+   "$\\dfrac{mg\\sin\\theta}{\\cos\\theta}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Only the weight and the normal reaction N act. Vertically: $N\\cos\\theta = mg$.",
+   "Horizontally (towards the centre): $F_c = N\\sin\\theta = mg\\tan\\theta = \\dfrac{mg\\sin\\theta}{\\cos\\theta}$."
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

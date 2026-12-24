@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "MX": {
+    "choice": [
+     2.8,
+     1.5,
+     4,
+     6.2,
+     3.3
+    ]
+   },
+   "MY": {
+    "choice": [
+     5.4,
+     3.1,
+     0.9,
+     4.6
+    ]
+   },
+   "mX": {
+    "choice": [
+     4.7,
+     2.1,
+     6,
+     3.8
+    ]
+   },
+   "mY": {
+    "choice": [
+     3.2,
+     5.5,
+     1.4,
+     4.9
+    ]
+   },
+   "s1": {
+    "expr": "MX < MY ? 1 : 0"
+   },
+   "s2": {
+    "expr": "mX < mY ? 1 : 0"
+   }
+  },
+  "original": {
+   "MX": 2.8,
+   "MY": 5.4,
+   "mX": 4.7,
+   "mY": 3.2
+  },
+  "constraints": [
+   "MX != MY and mX != mY"
+  ],
+  "stem": "Star X has absolute magnitude {{MX}} and apparent magnitude {{mX}}; star Y has absolute magnitude {{MY}} and apparent magnitude {{mY}}. According to this information, which of the following about stars X and Y is/are correct?\n(1) Luminosity of star X is greater than that of star Y.\n(2) A telescope collects more energy per unit area per unit time from star X than from star Y.",
+  "table": {
+   "header": [
+    "",
+    "absolute magnitude",
+    "apparent magnitude"
+   ],
+   "rows": [
+    [
+     "star X",
+     "{{MX}}",
+     "{{mX}}"
+    ],
+    [
+     "star Y",
+     "{{MY}}",
+     "{{mY}}"
+    ]
+   ]
+  },
+  "choices": [
+   "Only (1) is correct.",
+   "Only (2) is correct.",
+   "Both (1) and (2) are correct.",
+   "Both (1) and (2) are incorrect."
+  ],
+  "correct": "s1 == 1 and s2 == 0 ? 0 : (s1 == 0 and s2 == 1 ? 1 : (s1 == 1 ? 2 : 3))",
+  "order": "fixed",
+  "steps": [
+   "A smaller magnitude means brighter. Absolute magnitude compares luminosity: {{MX < MY ? 'X has the smaller absolute magnitude, so (1) is correct.' : 'Y has the smaller absolute magnitude, so (1) is incorrect.'}}",
+   "Apparent magnitude compares the energy received per unit area per unit time: {{mX < mY ? 'X has the smaller apparent magnitude, so (2) is correct.' : 'Y has the smaller apparent magnitude, so (2) is incorrect.'}}"
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A solar cell under sunlight: incident light photons reach the cell's junction of p-type and n-type semiconductor layers, and electrons flow through an external load. Which of the following sequences correctly explains how electrical energy can be supplied to the load?\n(1) The electric field developed within the junction draws free electrons and holes to the n-type and p-type layers respectively.\n(2) Free electrons flow to the p-type layer through the load and rejoin the holes there.\n(3) Incident light photons knock out electrons from atoms in the junction such that free electrons result, leaving the holes behind.",
+  "choices": [
+   "(1) → (2) → (3)",
+   "(1) → (3) → (2)",
+   "(3) → (2) → (1)",
+   "(3) → (1) → (2)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "First photons create electron–hole pairs in the junction (3).",
+   "The junction field separates them, electrons to the n-side and holes to the p-side (1).",
+   "The electrons then flow through the load back to the p-type layer and recombine with holes (2)."
+  ]
+ }
+}

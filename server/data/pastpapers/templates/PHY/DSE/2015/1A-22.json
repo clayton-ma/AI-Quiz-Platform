@@ -1,0 +1,316 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "n": {
+    "expr": "[2, 3, 3, 4, 4, 2, 2, 3, 3, 2][ti]"
+   },
+   "xn": {
+    "expr": "[4, 3, 2, 3, 2, 2, 6, 7, 8, 7][ti]"
+   },
+   "xp": {
+    "expr": "[7, 5, 6, 6, 8, 6, 3, 5, 4, 5][ti]"
+   },
+   "p1": {
+    "expr": "[1, 1, 0, 1, 0, 0, 0, 4, 2, 3][ti]"
+   },
+   "p2": {
+    "expr": "[6, 4, 4, 5, 5, 4, 2, 6, 5, 6][ti]"
+   },
+   "p3": {
+    "expr": "[8, 6, 8, 7, 9, 7, 4, 8, 7, 8][ti]"
+   },
+   "p4": {
+    "expr": "[10, 9, 10, 9, 10, 10, 9, 10, 9, 10][ti]"
+   },
+   "k": {
+    "expr": "[3, 2, 2, 2, 3, 3, 0, 0, 0, 0][ti]"
+   },
+   "n2": {
+    "expr": "n^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Two point charges −{{n2}}Q and +Q are fixed as shown (the grid spacing is uniform). At which point indicated in the figure is the resultant electric field due to these two charges zero?",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -0.6,
+    10.6,
+    -1,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.3
+     ],
+     "to": [
+      0,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.3
+     ],
+     "to": [
+      1,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.3
+     ],
+     "to": [
+      2,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -0.3
+     ],
+     "to": [
+      3,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.3
+     ],
+     "to": [
+      4,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -0.3
+     ],
+     "to": [
+      5,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.3
+     ],
+     "to": [
+      6,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      -0.3
+     ],
+     "to": [
+      7,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -0.3
+     ],
+     "to": [
+      8,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      -0.3
+     ],
+     "to": [
+      9,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -0.3
+     ],
+     "to": [
+      10,
+      0.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      "xn",
+      0
+     ],
+     "r": 0.12,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      "xn",
+      0.75
+     ],
+     "text": "−{{n2}}Q"
+    },
+    {
+     "type": "circle",
+     "center": [
+      "xp",
+      0
+     ],
+     "r": 0.12,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      "xp",
+      0.75
+     ],
+     "text": "+Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p1",
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p1",
+      -0.7
+     ],
+     "text": "W"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p2",
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p2",
+      -0.7
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p3",
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p3",
+      -0.7
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p4",
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      "p4",
+      -0.7
+     ],
+     "text": "Z"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "The charges have opposite signs, so the fields cancel only outside the pair, on the side of the smaller charge +Q.",
+   "At distance $d$ beyond +Q: $\\dfrac{ {{n2}}Q}{(d + {{abs(xp - xn)}})^2} = \\dfrac{Q}{d^2} \\Rightarrow d + {{abs(xp - xn)}} = {{n}}d \\Rightarrow d = {{abs(xp - xn)/(n - 1)}}$ units.",
+   "That point is {{['W', 'X', 'Y', 'Z'][k + 1]}}."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

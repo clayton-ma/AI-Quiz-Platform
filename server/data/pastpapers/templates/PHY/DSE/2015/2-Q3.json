@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     20,
+     15,
+     25,
+     18
+    ]
+   },
+   "h": {
+    "choice": [
+     3,
+     2.8,
+     2.5
+    ]
+   },
+   "T1": {
+    "choice": [
+     33,
+     32,
+     35,
+     30
+    ]
+   },
+   "T2": {
+    "choice": [
+     25,
+     24,
+     26
+    ]
+   },
+   "E": {
+    "choice": [
+     2525,
+     2100,
+     1850,
+     2800
+    ]
+   },
+   "cap": {
+    "choice": [
+     6.8,
+     5.6,
+     7.1,
+     4.8
+    ]
+   },
+   "Q": {
+    "expr": "A*h*1.2*1000*(T1 - T2)"
+   },
+   "t": {
+    "expr": "Q/(cap*1000)"
+   },
+   "Pin": {
+    "expr": "E/1200"
+   },
+   "cop": {
+    "expr": "cap/Pin"
+   }
+  },
+  "original": {
+   "A": 20,
+   "h": 3,
+   "T1": 33,
+   "T2": 25,
+   "E": 2525,
+   "cap": 6.8
+  },
+  "constraints": [
+   "cop > 1.8 and cop < 5"
+  ],
+  "stem": "The Energy Efficiency Label of an air-conditioner X shows: Annual Energy Consumption (cooling, based on 1200 hours operation per year) {{E}} kW h; Cooling Capacity {{cap|sfz(3)}} kW.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "This air-conditioner is installed in a room of floor area of {{A|sfz(3)}} m$^2$ and height of {{h|sfz(2)}} m. Given: density of air = 1.2 kg m$^{-3}$, specific heat capacity of air = 1000 J kg$^{-1}$ °C$^{-1}$. Estimate the time required to cool the room from {{T1}} °C to {{T2}} °C. Assume that the density and specific heat capacity of air remain constant throughout.",
+    "answer": "{{t|sf(3)}} s",
+    "steps": [
+     "Mass of air $= {{A}} \\times {{h}} \\times 1.2 = {{A*h*1.2|sf(4)}}$ kg; heat to remove $= mc\\Delta T = {{A*h*1.2|sf(4)}} \\times 1000 \\times {{T1 - T2}} = {{Q|sf(4)}}$ J.",
+     "$t = \\dfrac{ {{Q|sf(4)}} }{ {{cap*1000}} } = {{t|sf(3)}}$ s."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Suggest a reason why the actual time for cooling from {{T1}} °C to {{T2}} °C is longer than the result found in (a)(i).",
+    "answer": "Heat must also be removed from the walls and furniture, and heat keeps entering from outside.",
+    "steps": [
+     "Any one: heat must also be removed from the walls, furniture and people; heat flows into the room from outside / through doors and windows; sunlight enters the room."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Find the average electrical power input (in kW) of air-conditioner X during operation.",
+    "answer": "{{Pin|sf(3)}} kW",
+    "steps": [
+     "$P_{in} = \\dfrac{ {{E}} }{1200} = {{Pin|sf(3)}}$ kW."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find the value of $\\dfrac{\\text{cooling capacity}}{\\text{electrical power input}}$ for this air-conditioner. A student comments that this ratio having a value greater than 1 violates the principle of conservation of energy because the amount of heat removed by the air-conditioner is greater than the electrical power input. Discuss the student's comment.",
+    "answer": "{{cop|sf(3)}}; energy is still conserved.",
+    "steps": [
+     "Ratio $= \\dfrac{ {{cap}} }{ {{Pin|sf(3)}} } = {{cop|sf(3)}}$.",
+     "The comment is wrong: the air-conditioner does not create the heat, it transfers (pumps) heat from the room to the outside.",
+     "For each joule of electrical energy used, {{cop|sf(3)}} J of heat is moved out; the heat released outdoors equals the heat removed plus the electrical energy, so energy is conserved."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "A reverse-cycle air-conditioner (RCAC) has four components: A is the expansion valve, C is the compressor, D is the outdoor coil and B is the indoor coil. If the RCAC operates in a mode to warm air during winter time, give the direction of the flow of refrigerant starting from compressor C using the letters A, B, C and D. State in which component, A, B or D, the refrigerant has the highest temperature.",
+    "answer": "C → B → A → D; highest temperature in B.",
+    "steps": [
+     "To warm the room, the hot compressed gas must release heat indoors: C → B (indoor coil acts as the condenser) → A (expansion valve) → D (outdoor coil, evaporator) → back to C.",
+     "The refrigerant is hottest just after compression, in B."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "Suggest ONE modification that can convert a cool-only air-conditioner into an RCAC.",
+    "answer": "Reverse the direction of flow of the refrigerant.",
+    "steps": [
+     "Add a reversing valve so the refrigerant flows the opposite way, i.e. swap the roles of the condenser and the evaporator."
+    ]
+   }
+  ]
+ }
+}

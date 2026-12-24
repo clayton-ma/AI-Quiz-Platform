@@ -1,0 +1,436 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A rubber ball is released and bounces vertically up and down from the ground. Which graph best shows the variation of its velocity v with time t if the collisions are elastic? Take upward as positive and neglect air resistance.",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      7,
+      -1.6,
+      1.7
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        1.5
+       ],
+       "text": "v"
+      },
+      {
+       "type": "text",
+       "at": [
+        6.6,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.2
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "-1.2*abs(sin(pi*x/2))",
+       "domain": [
+        0,
+        6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      7,
+      -1.6,
+      1.7
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        1.5
+       ],
+       "text": "v"
+      },
+      {
+       "type": "text",
+       "at": [
+        6.6,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.2
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        1,
+        -1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        -1.2
+       ],
+       "to": [
+        1,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        1.2
+       ],
+       "to": [
+        3,
+        -1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        -1.2
+       ],
+       "to": [
+        3,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        1.2
+       ],
+       "to": [
+        5,
+        -1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        -1.2
+       ],
+       "to": [
+        5,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        1.2
+       ],
+       "to": [
+        6,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      7,
+      -1.6,
+      1.7
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        1.5
+       ],
+       "text": "v"
+      },
+      {
+       "type": "text",
+       "at": [
+        6.6,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.2
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.2*abs(sin(pi*x/2))",
+       "domain": [
+        0,
+        6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": false,
+     "view": [
+      -0.6,
+      7,
+      -1.6,
+      1.7
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.5
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        6.6,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        1.5
+       ],
+       "text": "v"
+      },
+      {
+       "type": "text",
+       "at": [
+        6.6,
+        -0.3
+       ],
+       "text": "t"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        -0.2
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        1,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        1.2
+       ],
+       "to": [
+        2,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2,
+        0
+       ],
+       "to": [
+        3,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        3,
+        1.2
+       ],
+       "to": [
+        4,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        0
+       ],
+       "to": [
+        5,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        5,
+        1.2
+       ],
+       "to": [
+        6,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In the air the only force is gravity, so v changes at the constant rate −g: straight lines of the same negative slope.",
+   "At each elastic bounce the velocity reverses instantly from −u to +u (a vertical jump). Graph B."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

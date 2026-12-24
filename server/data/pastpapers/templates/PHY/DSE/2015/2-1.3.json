@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "pl": {
+    "expr": "['Pluto', 'Neptune', 'Saturn', 'Uranus', 'Jupiter'][ti]"
+   },
+   "d": {
+    "expr": "[40, 30, 9.5, 19, 5.2][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The Earth receives solar radiation of power $P_0$ per unit area. Estimate the power of solar radiation received per unit area on {{pl}} which is {{d}} AU from the Sun.",
+  "choices": [
+   "$\\sqrt{\\dfrac{1}{ {{d}} }}\\,P_0$",
+   "$\\dfrac{1}{ {{d}} }P_0$",
+   "$\\left(\\dfrac{1}{ {{2*d}} }\\right)^2P_0$",
+   "$\\left(\\dfrac{1}{ {{d}} }\\right)^2P_0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The Sun's power spreads over a sphere of area $4\\pi d^2$, so the intensity $\\propto \\dfrac{1}{d^2}$.",
+   "At {{d}} AU: $P = \\left(\\dfrac{1}{ {{d}} }\\right)^2P_0 = {{1/d^2|sf(3)}}P_0$."
+  ]
+ }
+}

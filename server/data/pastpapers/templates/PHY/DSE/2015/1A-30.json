@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "ps": {
+    "expr": "['½', '½', '⅓', '½', '2', '⅓', '¼', '3'][ti]"
+   },
+   "qs": {
+    "expr": "['½', '⅓', '½', '¼', '⅓', '⅓', '½', '¼'][ti]"
+   },
+   "IA": {
+    "expr": "['I/4', 'I/6', 'I/6', 'I/8', '2I/3', 'I/9', 'I/8', '3I/4'][ti]"
+   },
+   "VA": {
+    "expr": "['V/4', 'V/6', 'V/6', 'V/8', '2V/3', 'V/9', 'V/8', '3V/4'][ti]"
+   },
+   "VC": {
+    "expr": "['V/2', 'V/3', 'V/2', 'V/4', 'V/3', 'V/3', 'V/2', 'V/4'][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A slice of conductor (with a certain resistivity) of thickness t, breadth b and length L is connected to a battery of constant e.m.f. and negligible internal resistance. A steady current I passes through it along its length. When a uniform magnetic field is applied normally to the slice (through its thickness), a Hall voltage V is set up between two of its opposite faces. If the thickness and the breadth of the slice are changed to {{ps}}t and {{qs}}b respectively, what would be the following quantities be?",
+  "table": {
+   "header": [
+    "",
+    "current passing through the slice",
+    "Hall voltage developed"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{IA}}",
+     "{{VA}}"
+    ],
+    [
+     "B.",
+     "I",
+     "{{VA}}"
+    ],
+    [
+     "C.",
+     "{{IA}}",
+     "{{VC}}"
+    ],
+    [
+     "D.",
+     "I",
+     "{{VC}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$R = \\dfrac{\\rho L}{tb}$: the cross-section becomes {{ps}} × {{qs}} of its value, so with the same e.m.f. the current becomes {{IA}}.",
+   "Hall voltage $V_H = \\dfrac{BI}{nQt}$: $I$ is multiplied by ({{ps}} × {{qs}}) and $t$ by {{ps}}, so $V_H$ becomes {{VC}}."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

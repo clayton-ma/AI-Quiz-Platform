@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A doctor decides to conduct radionuclide imaging of a patient's kidneys. Which of the following is the main reason for choosing radionuclide imaging rather than other imaging methods?",
+  "choices": [
+   "Diagnosis of the kidneys' function can be made.",
+   "Fine details of the kidneys' structure can be seen.",
+   "The image produced has the highest resolution compared to the other methods.",
+   "Diagnosis will give highly specific information of the kind of kidney disease."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The tracer's uptake and clearance show how well the kidneys are working (function); radionuclide images have poor resolution and are not specific about the disease."
+  ]
+ }
+}

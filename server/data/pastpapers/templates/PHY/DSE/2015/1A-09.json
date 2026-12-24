@@ -1,0 +1,159 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the velocity–time (v–t) graph of two cars P and Q travelling along the same straight road. At t = 0, the cars are at the same position. Which deductions about the cars between t = 0 and $t = t_2$ are correct?\n(1) P and Q are always travelling in the same direction.\n(2) At $t = t_1$, the separation between P and Q is at a maximum.\n(3) At $t = t_2$, Q lags behind P.",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -0.8,
+    10,
+    -1.2,
+    9.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      9.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      8.8
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.3,
+      -0.6
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      -0.5
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      7
+     ],
+     "to": [
+      8,
+      2.6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "4 - 0.4*x + 0.064*x^2",
+     "domain": [
+      0,
+      8.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      6.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      2.2
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.77,
+      0
+     ],
+     "to": [
+      5.77,
+      3.83
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.9,
+      0
+     ],
+     "to": [
+      7.9,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.77,
+      -0.6
+     ],
+     "text": "t₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.9,
+      -0.6
+     ],
+     "text": "t₂"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Both velocities stay positive, so both move in the same direction.",
+   "(2) P is faster until $t_1$, so the gap grows until the velocities are equal at $t_1$, then shrinks: maximum at $t_1$.",
+   "(3) The area under P's graph up to $t_2$ is still larger, so Q is behind P. All correct."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

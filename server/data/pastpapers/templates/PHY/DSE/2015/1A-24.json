@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A rectangular metal frame is made to rotate steadily about its axis XY in a uniform magnetic field (pointing to the right). At the instant shown, the frame is in the plane of the paper and side P is moving out of the paper while side Q is moving into the paper. Which statement is **INCORRECT at this instant**?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.6,
+    3.4,
+    -2.2,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      -1.6
+     ],
+     "to": [
+      2.4,
+      -1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      -0.9
+     ],
+     "to": [
+      2.4,
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      -0.2
+     ],
+     "to": [
+      2.4,
+      -0.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      0.5
+     ],
+     "to": [
+      2.4,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      1.2
+     ],
+     "to": [
+      2.4,
+      1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      1.9
+     ],
+     "to": [
+      2.4,
+      1.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.9,
+       -1.2
+      ],
+      [
+       0.9,
+       -1.2
+      ],
+      [
+       0.9,
+       1.2
+      ],
+      [
+       -0.9,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      0,
+      2.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      2.2
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      -2
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      0
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      0.5
+     ],
+     "text": "B"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The induced e.m.f. in the frame is at a maximum.",
+   "The induced current produced in the frame is flowing in anti-clockwise direction.",
+   "The magnetic force acting on side P is in a direction pointing into the paper.",
+   "The magnetic forces acting on the frame produce a moment opposing the frame's rotation."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The plane of the frame is parallel to B, so the sides cut the field lines fastest: e.m.f. is maximum (A true).",
+   "Using F = qv × B on the charges: in P (moving out of the paper, B to the right) the current flows upwards, and in Q downwards, i.e. clockwise as seen. So B is incorrect.",
+   "By Lenz's law the forces oppose the motion: on P (moving out) the force points into the paper (C, D true)."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

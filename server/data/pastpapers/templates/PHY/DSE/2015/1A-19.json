@@ -1,0 +1,259 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     20,
+     10,
+     15,
+     25,
+     30
+    ]
+   },
+   "t": {
+    "choice": [
+     5,
+     4,
+     6,
+     3,
+     8
+    ]
+   },
+   "v": {
+    "choice": [
+     340,
+     330
+    ]
+   },
+   "H": {
+    "expr": "(v - u)*t/2"
+   }
+  },
+  "original": {
+   "u": 20,
+   "t": 5,
+   "v": 340
+  },
+  "stem": "A balloon is rising at a uniform speed of {{u}} m s$^{-1}$. When the balloon is at an altitude H, it sends a sound signal towards the ground. After {{t}} s, the balloon receives the echo of the signal. Estimate H. Given: speed of sound in air = {{v}} m s$^{-1}$",
+  "figure": {
+   "width": 150,
+   "equal": true,
+   "view": [
+    -1.6,
+    2.4,
+    -0.6,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.7999999999999999,
+      0
+     ],
+     "to": [
+      -1.05,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3999999999999999,
+      0
+     ],
+     "to": [
+      -0.6499999999999999,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.1102230246251565e-16,
+      0
+     ],
+     "to": [
+      -0.24999999999999992,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.40000000000000024,
+      0
+     ],
+     "to": [
+      0.15000000000000022,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8000000000000002,
+      0
+     ],
+     "to": [
+      0.5500000000000002,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2000000000000002,
+      0
+     ],
+     "to": [
+      0.9500000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6000000000000005,
+      0
+     ],
+     "to": [
+      1.3500000000000003,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.0000000000000004,
+      0
+     ],
+     "to": [
+      1.7500000000000002,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      2.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.7
+     ],
+     "to": [
+      0,
+      0.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.7
+     ],
+     "to": [
+      0,
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      1.7
+     ],
+     "text": "H"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.35,
+      3.6
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.75,
+      3.4
+     ],
+     "to": [
+      0.75,
+      4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      3.8
+     ],
+     "text": "{{u}} m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.3
+     ],
+     "text": "ground"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "{{2*H|sf(3)}} m",
+    "value": "2*H"
+   },
+   {
+    "text": "{{v*t/2|sf(3)}} m",
+    "value": "v*t/2"
+   },
+   {
+    "text": "{{H|sf(3)}} m",
+    "value": "H"
+   },
+   {
+    "text": "{{H - u*t/2|sf(3)}} m",
+    "value": "H - u*t/2"
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The sound goes down H and back up to the balloon, which has risen ${{u}} \\times {{t}} = {{u*t}}$ m: $2H + {{u*t}} = {{v}} \\times {{t}}$.",
+   "$H = \\dfrac{ {{v*t}} - {{u*t}} }{2} = {{H|sf(3)}}$ m."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What is the function of the moderator in a nuclear fission reactor?",
+  "choices": [
+   "It slows down neutrons and this helps increase the rate of nuclear fission.",
+   "It slows down neutrons and this helps reduce the rate of nuclear fission.",
+   "It absorbs neutrons and this helps reduce the rate of nuclear fission.",
+   "It generates neutrons for nuclear fission."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Fission neutrons are fast; slow (thermal) neutrons are much more likely to cause fission of U-235.",
+   "The moderator slows them down, so the fission rate increases. (Absorbing neutrons is the job of the control rods.)"
+  ]
+ }
+}

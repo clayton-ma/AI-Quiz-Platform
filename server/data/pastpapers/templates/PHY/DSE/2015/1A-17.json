@@ -1,0 +1,469 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which diagrams below correctly show the spectra formed from white light by a glass prism and a diffraction grating respectively? It is known that red light travels faster than violet light in glass. (R = red, V = violet, W = white)",
+  "figure": {
+   "width": 420,
+   "equal": true,
+   "view": [
+    -1.2,
+    11.5,
+    -5.2,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.5,
+       0
+      ],
+      [
+       2.5,
+       0
+      ],
+      [
+       1.5,
+       1.7
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8999999999999999,
+      0.4
+     ],
+     "to": [
+      1,
+      0.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      0.75
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.85
+     ],
+     "to": [
+      3.5820337246976677,
+      0.6108989880422412
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.85
+     ],
+     "to": [
+      3.440715363764283,
+      0.15405514542203158
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.829226494181678,
+      0.5735394549238414
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6658271393524524,
+      0.04531376189422398
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      2
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       8,
+       1.7
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      0.4
+     ],
+     "to": [
+      7.5,
+      0.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      0.75
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0.85
+     ],
+     "to": [
+      9.940715363764284,
+      0.15405514542203158
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0.85
+     ],
+     "to": [
+      10.082033724697668,
+      0.6108989880422412
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.165827139352452,
+      0.04531376189422398
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.329226494181679,
+      0.5735394549238414
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      2
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -4.2
+     ],
+     "to": [
+      1.8,
+      -2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.19999999999999996,
+      -3.3
+     ],
+     "to": [
+      1.8,
+      -3.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.19999999999999996,
+      -3
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -3.3
+     ],
+     "to": [
+      3.6,
+      -3.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9000000000000004,
+      -3.3
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -3.3
+     ],
+     "to": [
+      3.0237474996551814,
+      -2.2692517004196944
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -3.3
+     ],
+     "to": [
+      3.2041320990245965,
+      -2.532919138233275
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.214958046476304,
+      -2.1081972786102714
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4235277394971897,
+      -2.413062753582224
+     ],
+     "text": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -3.3
+     ],
+     "to": [
+      3.0237474996551814,
+      -4.330748299580305
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -3.3
+     ],
+     "to": [
+      3.2041320990245965,
+      -4.0670808617667245
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.214958046476304,
+      -4.491802721389728
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4235277394971897,
+      -4.186937246417775
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      -1.8
+     ],
+     "text": "(3)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.3,
+      -4.2
+     ],
+     "to": [
+      8.3,
+      -2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.700000000000001,
+      -3.3
+     ],
+     "to": [
+      8.3,
+      -3.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.700000000000001,
+      -3
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.3,
+      -3.3
+     ],
+     "to": [
+      10.100000000000001,
+      -3.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.4,
+      -3.3
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.3,
+      -3.3
+     ],
+     "to": [
+      9.704132099024598,
+      -2.532919138233275
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.3,
+      -3.3
+     ],
+     "to": [
+      9.523747499655183,
+      -2.2692517004196944
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      9.92352773949719,
+      -2.413062753582224
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.714958046476305,
+      -2.1081972786102714
+     ],
+     "text": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.3,
+      -3.3
+     ],
+     "to": [
+      9.704132099024598,
+      -4.0670808617667245
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.3,
+      -3.3
+     ],
+     "to": [
+      9.523747499655183,
+      -4.330748299580305
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      9.92352773949719,
+      -4.186937246417775
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.714958046476305,
+      -4.491802721389728
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.7,
+      -1.8
+     ],
+     "text": "(4)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (3) only",
+   "(1) and (4) only",
+   "(2) and (3) only",
+   "(2) and (4) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Red travels faster in glass, so its refractive index is smaller and it is deviated less than violet: violet is bent furthest towards the base, as in (1).",
+   "For a grating $d\\sin\\theta = n\\lambda$: red has the longer wavelength, so it is diffracted through the larger angle, with white at the centre: (3)."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

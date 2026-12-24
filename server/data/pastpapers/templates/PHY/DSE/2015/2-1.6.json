@@ -1,0 +1,189 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the Sun, the Earth in January (on its orbit, moving anticlockwise as viewed from above the north pole) and the constellations of the zodiac. Which constellations and in what sequence can be seen to pass the Earth's meridian at night in January?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -4.6,
+    4.6,
+    -4.3,
+    4.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3.4,
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.6
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.5
+     ],
+     "text": "Sun"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -1.6
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.1
+     ],
+     "text": "Earth in January"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      -0.1
+     ],
+     "to": [
+      1.6,
+      0.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2962127484012875e-16,
+      3.75
+     ],
+     "text": "Sagittarius"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8749999999999991,
+      3.247595264191645
+     ],
+     "text": "Capricorn"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.247595264191645,
+      1.8749999999999998
+     ],
+     "text": "Aquarius"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.75,
+      4.592425496802575e-16
+     ],
+     "text": "Pisces"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.2475952641916446,
+      -1.8750000000000004
+     ],
+     "text": "Aries"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8750000000000018,
+      -3.247595264191644
+     ],
+     "text": "Taurus"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.13087311263438117,
+      -3.747715601321609
+     ],
+     "text": "Gemini"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6438918004590404,
+      -3.3704776736218762
+     ],
+     "text": "Cancer"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.955040326025206,
+      -2.3087305324712206
+     ],
+     "text": "Leo"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.668053502751771,
+      -0.7796688405665995
+     ],
+     "text": "Virgo"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5664619361068257,
+      1.1588137289060527
+     ],
+     "text": "Libra"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1509116363164225,
+      3.0718201660837194
+     ],
+     "text": "Scorpio"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Capricorn, Sagittarius, Scorpio",
+   "Scorpio, Sagittarius, Capricorn",
+   "Taurus, Gemini, Cancer",
+   "Cancer, Gemini, Taurus"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At night we face away from the Sun, so the constellations behind the Earth (Taurus, Gemini, Cancer) are visible; those near Sagittarius are in the daytime sky.",
+   "The Earth spins in the same sense as it orbits, so the sky turns east to west and the constellations cross the meridian in the order Taurus, Gemini, Cancer."
+  ]
+ }
+}

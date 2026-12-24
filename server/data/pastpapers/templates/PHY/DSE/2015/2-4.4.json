@@ -1,0 +1,17 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Ultrasound scanning is NOT suitable for the lungs because air in the lungs",
+  "choices": [
+   "has a high attenuation coefficient and can absorb almost all the ultrasound.",
+   "has a low attenuation coefficient and can absorb almost all the ultrasound.",
+   "has high acoustic impedance compared to soft tissue and can reflect almost all the ultrasound.",
+   "has low acoustic impedance compared to soft tissue and can reflect almost all the ultrasound."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Air's acoustic impedance $Z = \\rho v$ is tiny compared with soft tissue, so $\\alpha = \\left(\\dfrac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2 \\approx 1$: almost all the ultrasound is reflected at the tissue–air boundary."
+  ]
+ }
+}

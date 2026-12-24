@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Zinc oxide (ZnO) is used in some suntan lotion. Which of the following statements is/are correct?\n(1) Nano-sized ZnO can block ultra-violet radiation while bulk-sized ZnO cannot.\n(2) Nano-sized ZnO is more effective in reflecting visible light than bulk-sized ZnO.\n(3) Suntan lotion with nano-sized ZnO appears transparent when applied to the skin.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Both bulk and nano ZnO absorb UV, so (1) is wrong.",
+   "Nanoparticles are much smaller than the wavelength of visible light, so they scatter it very little: the lotion looks transparent. (2) wrong, (3) correct."
+  ]
+ }
+}

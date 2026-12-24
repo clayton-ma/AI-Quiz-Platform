@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When an object P is in contact with another object Q, heat flows from P to Q. P must have a higher\n(1) temperature.\n(2) internal energy.\n(3) specific heat capacity.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Heat flows from a higher temperature to a lower temperature, so P must be hotter.",
+   "Internal energy also depends on mass, and specific heat capacity is unrelated to the direction of heat flow: only (1)."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

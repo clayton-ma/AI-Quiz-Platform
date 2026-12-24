@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     100,
+     80,
+     120,
+     60
+    ]
+   },
+   "ef": {
+    "choice": [
+     15,
+     20,
+     12,
+     18
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     20,
+     40,
+     25
+    ]
+   },
+   "P": {
+    "expr": "1370*A*cos(th*pi/180)*ef/100/1000"
+   }
+  },
+  "original": {
+   "A": 100,
+   "ef": 15,
+   "th": 30
+  },
+  "stem": "A satellite is powered by a solar panel of an area of {{A}} m$^2$ and having a conversion efficiency of {{ef}}%. Sunlight falls from a direction {{th}}° to the normal of the panel. The solar constant is 1370 W m$^{-2}$. Estimate the electrical power output of this solar panel.",
+  "choices": [
+   {
+    "text": "{{1370*A*sin(th*pi/180)*ef/100/1000|sf(3)}} kW",
+    "value": "1370*A*sin(th*pi/180)*ef/100/1000"
+   },
+   {
+    "text": "{{P|sf(3)}} kW",
+    "value": "P"
+   },
+   {
+    "text": "{{1370*A*ef/100/1000|sf(3)}} kW",
+    "value": "1370*A*ef/100/1000"
+   },
+   {
+    "text": "{{1370*A*sin(th*pi/180)*(1 - ef/100)/1000|sf(3)}} kW",
+    "value": "1370*A*sin(th*pi/180)*(1 - ef/100)/1000"
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Effective area facing the Sun $= A\\cos\\theta = {{A}}\\cos{{th}}° = {{A*cos(th*pi/180)|sf(3)}}$ m$^2$.",
+   "$P = 1370 \\times {{A*cos(th*pi/180)|sf(3)}} \\times {{ef/100}} = {{P*1000|sf(3)}}$ W $= {{P|sf(3)}}$ kW."
+  ]
+ }
+}

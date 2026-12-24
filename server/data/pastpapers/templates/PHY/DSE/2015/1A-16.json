@@ -1,0 +1,442 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A student uses a convex lens to investigate the variation of image distance v with object distance u for real images. The graph of $\\tfrac{1}{v}$ plotted against $\\tfrac{1}{u}$ is shown (a straight line of slope −1). If a convex lens of longer focal length is used, what would be the expected result (in dotted lines)?",
+  "figure": {
+   "width": 150,
+   "equal": true,
+   "view": [
+    -0.6,
+    3.6,
+    -0.5,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      3.3
+     ],
+     "text": "1/v"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      -0.3
+     ],
+     "text": "1/u"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      2.4
+     ],
+     "to": [
+      2.4,
+      1.2
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3.3
+       ],
+       "text": "1/v"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "1/u"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        2.4
+       ],
+       "to": [
+        2.4,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.6,
+        2.6
+       ],
+       "to": [
+        1.5,
+        0.8
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3.3
+       ],
+       "text": "1/v"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "1/u"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        2.4
+       ],
+       "to": [
+        2.4,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.6,
+        1.9
+       ],
+       "to": [
+        2.2,
+        1.1
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3.3
+       ],
+       "text": "1/v"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "1/u"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        2.4
+       ],
+       "to": [
+        2.4,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.6,
+        2.8
+       ],
+       "to": [
+        2.8,
+        1.6
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.6
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3.3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3.3
+       ],
+       "text": "1/v"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "1/u"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        2.4
+       ],
+       "to": [
+        2.4,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.8,
+        2
+       ],
+       "to": [
+        2,
+        0.8
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{f}$: $\\dfrac{1}{v} = -\\dfrac{1}{u} + \\dfrac{1}{f}$, a line of slope −1 with both intercepts equal to $\\dfrac{1}{f}$.",
+   "A longer $f$ gives smaller intercepts with the same slope: a parallel line closer to the origin (D)."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lr": {
+    "choice": [
+     8,
+     6,
+     10,
+     7
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     25,
+     35,
+     20
+    ]
+   },
+   "t": {
+    "choice": [
+     1.25,
+     1.2,
+     1.3,
+     1.4
+    ]
+   },
+   "g": {
+    "expr": "9.81"
+   },
+   "vB": {
+    "expr": "sqrt(2*g*Lr*cos(th*pi/180))"
+   },
+   "x": {
+    "expr": "vB*cos(th*pi/180)*t"
+   },
+   "uy": {
+    "expr": "vB*sin(th*pi/180)"
+   },
+   "y": {
+    "expr": "uy*t - 0.5*g*t^2"
+   }
+  },
+  "original": {
+   "Lr": 8,
+   "th": 30,
+   "t": 1.25
+  },
+  "constraints": [
+   "y < -0.2"
+  ],
+  "stem": "Figure 3.1 shows two horizontal platforms with end points A and C. An acrobat tries to swing from A to C by using a light rope of {{Lr}} m long and with one end fixed at point O, which is at the same level as A. He leaves A by holding the end of the rope and then releases it when reaching point B at which the angle between the rope and the vertical is {{th}}° (past the lowest point). The acrobat can be treated as a point mass and the rope remains taut and not extended throughout the motion. Neglect air resistance. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -9.5,
+    4.5,
+    -9.5,
+    1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -9.2,
+      0
+     ],
+     "to": [
+      -8,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -9.4,
+       -0.6
+      ],
+      [
+       -8,
+       -0.6
+      ],
+      [
+       -8,
+       0
+      ],
+      [
+       -9.4,
+       0
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "text",
+     "at": [
+      -8,
+      0.4
+     ],
+     "text": "A"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      0.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -8,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2,
+      -6.928
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      -1.4
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      -6.93
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      -6.7
+     ],
+     "text": "B"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.8,
+       -8.6
+      ],
+      [
+       4.4,
+       -8.6
+      ],
+      [
+       4.4,
+       -8.2
+      ],
+      [
+       1.8,
+       -8.2
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      -8
+     ],
+     "text": "C"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 8,
+     "from": 180,
+     "to": 300,
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "State the direction of the velocity $v_B$ of the acrobat at B. If the speed of the acrobat when leaving A is zero, find the magnitude of $v_B$.",
+    "answer": "{{vB|sf(3)}} m s$^{-1}$, perpendicular to OB ({{th}}° above the horizontal)",
+    "steps": [
+     "The velocity is tangential to the circular path, i.e. perpendicular to the rope OB, pointing {{th}}° above the horizontal.",
+     "B is ${{Lr}}\\cos{{th}}° = {{Lr*cos(th*pi/180)|sf(3)}}$ m below A. Energy conservation: $\\tfrac{1}{2}mv_B^2 = mgh$.",
+     "$v_B = \\sqrt{2 \\times 9.81 \\times {{Lr*cos(th*pi/180)|sf(4)}}} = {{vB|sf(3)}}$ m s$^{-1}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "It takes {{t}} s for the acrobat to reach C after releasing the rope at B. By considering his horizontal motion, find the horizontal separation x between B and C.",
+    "answer": "{{x|sf(3)}} m",
+    "steps": [
+     "Horizontal velocity $= v_B\\cos{{th}}° = {{vB*cos(th*pi/180)|sf(3)}}$ m s$^{-1}$ (constant).",
+     "$x = {{vB*cos(th*pi/180)|sf(3)}} \\times {{t}} = {{x|sf(3)}}$ m."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Calculate the vertical distance of C below B.",
+    "answer": "{{-y|sf(2)}} m",
+    "steps": [
+     "Initial vertical velocity $u_y = v_B\\sin{{th}}° = {{uy|sf(3)}}$ m s$^{-1}$ (upwards).",
+     "$s_y = u_yt - \\tfrac{1}{2}gt^2 = {{uy|sf(3)}}({{t}}) - \\tfrac{1}{2}(9.81)({{t}})^2 = {{y|sf(2)}}$ m.",
+     "So C is {{-y|sf(2)}} m below B."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Before reaching the lower platform, is there any change to the acrobat's mechanical energy among the points A, B and C?",
+    "answer": "No: the mechanical energy is unchanged.",
+    "steps": [
+     "The rope tension is always perpendicular to the motion and air resistance is neglected, so only gravity does work: mechanical energy is conserved."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

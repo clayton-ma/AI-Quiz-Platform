@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pm": {
+    "choice": [
+     1800,
+     2000,
+     1500
+    ]
+   },
+   "Pd": {
+    "choice": [
+     600,
+     800,
+     500
+    ]
+   },
+   "tl": {
+    "choice": [
+     14,
+     12,
+     10,
+     16
+    ]
+   },
+   "H": {
+    "choice": [
+     300,
+     250,
+     400,
+     500
+    ]
+   },
+   "m": {
+    "expr": "(Pm - Pd)*1e6*tl*3600/(9.81*H)"
+   }
+  },
+  "original": {
+   "Pm": 1800,
+   "Pd": 600,
+   "tl": 14,
+   "H": 300
+  },
+  "constraints": [
+   "2*Pd != Pm and Pd < Pm/2"
+  ],
+  "stem": "A power plant is always running at its maximum output power of {{Pm}} MW. However, as the demand of electricity fluctuates greatly within a day, a hydroelectric storage system is designed to increase the output in the high demand period. During the {{tl}} hours of low demand period in a day, the average demand is only {{Pd}} MW and the excess output is used to pump water from the lower reservoir to the upper one, {{H}} m higher. When the demand is higher than {{Pm}} MW, the water returns to the lower reservoir through a turbine to generate electricity. Assume that the hydroelectric storage system is 100% efficient, find the minimum capacity (in kg of water) of the upper reservoir required. (g = 9.81 m s$^{-2}$)",
+  "choices": [
+   {
+    "text": "${{Pd*1e6*tl*3600/(9.81*H)|sci(3)}}$ kg",
+    "value": "Pd*1e6*tl*3600/(9.81*H)"
+   },
+   {
+    "text": "${{(Pm - Pd)*1e6*(24 - tl)*3600/(9.81*H)|sci(3)}}$ kg",
+    "value": "(Pm - Pd)*1e6*(24 - tl)*3600/(9.81*H)"
+   },
+   {
+    "text": "${{m|sci(3)}}$ kg",
+    "value": "m"
+   },
+   {
+    "text": "${{Pm*1e6*tl*3600/(9.81*H)|sci(3)}}$ kg",
+    "value": "Pm*1e6*tl*3600/(9.81*H)"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Excess power $= {{Pm}} - {{Pd}} = {{Pm - Pd}}$ MW for {{tl}} h: $E = {{Pm - Pd}} \\times 10^6 \\times {{tl*3600}} = {{(Pm - Pd)*1e6*tl*3600|sci(3)}}$ J.",
+   "$mgh = E \\Rightarrow m = \\dfrac{ {{(Pm - Pd)*1e6*tl*3600|sci(3)}} }{9.81 \\times {{H}} } = {{m|sci(3)}}$ kg."
+  ]
+ }
+}

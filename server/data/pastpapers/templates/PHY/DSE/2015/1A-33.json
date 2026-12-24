@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R0": {
+    "choice": [
+     15.6,
+     15.3,
+     16,
+     14.8
+    ]
+   },
+   "Rr": {
+    "choice": [
+     11,
+     8.5,
+     6.2,
+     12.4,
+     9.8,
+     4.5
+    ]
+   },
+   "t": {
+    "expr": "5730*log(R0/Rr)/log(2)"
+   }
+  },
+  "original": {
+   "R0": 15.6,
+   "Rr": 11
+  },
+  "constraints": [
+   "Rr < R0*0.9"
+  ],
+  "stem": "A piece of wood found in an archaeological site is dated using carbon-14 dating method. It registers a corrected count rate of {{Rr|sfz(3)}} counts per minute while a fresh wood sample cut from the same kind of trees gives a corrected count rate of {{R0|sfz(3)}} counts per minute. What is the approximate age of the wood found in the archaeological site? Given: half-life of carbon-14 is 5730 years.",
+  "choices": [
+   {
+    "text": "{{5730*log10(R0/Rr)|sf(2)}} years",
+    "value": "5730*log10(R0/Rr)"
+   },
+   {
+    "text": "{{0.45*t|sf(2)}} years",
+    "value": "0.45*t"
+   },
+   {
+    "text": "{{5730*log(R0/Rr)|sf(2)}} years",
+    "value": "5730*log(R0/Rr)"
+   },
+   {
+    "text": "{{t|sf(2)}} years",
+    "value": "t"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$R = R_0\\left(\\tfrac{1}{2}\\right)^{t/T} \\Rightarrow \\dfrac{t}{5730} = \\dfrac{\\ln({{R0}}/{{Rr}})}{\\ln 2} = {{log(R0/Rr)/log(2)|sf(3)}}$.",
+   "$t = {{t|sf(4)}} \\approx {{t|sf(2)}}$ years."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

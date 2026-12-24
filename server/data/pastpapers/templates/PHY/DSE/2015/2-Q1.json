@@ -1,0 +1,230 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v1": {
+    "choice": [
+     180,
+     150,
+     200,
+     160
+    ]
+   },
+   "v2": {
+    "choice": [
+     120,
+     100,
+     90,
+     80
+    ]
+   },
+   "Th": {
+    "choice": [
+     40,
+     30,
+     48,
+     36
+    ]
+   },
+   "r1": {
+    "expr": "v1*1e3*Th*3600/(2*pi)"
+   },
+   "r2": {
+    "expr": "v2*1e3*Th*3600/(2*pi)"
+   },
+   "m2": {
+    "expr": "(v1*1e3)^2*(r1 + r2)^2/(6.67e-11*r1)"
+   },
+   "dl": {
+    "expr": "v1*1e3*656.28/3e8"
+   }
+  },
+  "original": {
+   "v1": 180,
+   "v2": 120,
+   "Th": 40
+  },
+  "constraints": [
+   "v1 > v2"
+  ],
+  "stem": "A distant binary star system is viewed by an observer on Earth who is also on the orbital plane of the two stars. Stars 1 and 2 with masses $m_1$ and $m_2$ orbit in uniform circular motion about their centre of mass O under their mutual gravitational force, with the same period, in orbits of radii $r_1$ and $r_2$ with orbital speeds $v_1$ and $v_2$. At the instant shown in Figure 1.1, star 1 lies on the line of sight between the observer and O, moving perpendicular to the line of sight, and is about to start moving away from the observer. The radial velocity curves (Figure 1.2, away from the observer positive) are sinusoidal: star 1 (solid) has amplitude {{v1}} km s$^{-1}$ and star 2 (dashed) has amplitude {{v2}} km s$^{-1}$, with a period of {{Th}} hours. Points A (maximum), B (zero, decreasing), C (minimum) and D (zero, increasing) are marked on star 1's curve.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -6,
+    "Th*1.3",
+    -250,
+    250
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "Th*1.25",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -220
+     ],
+     "to": [
+      0,
+      230
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      225
+     ],
+     "text": "vᵣ / km s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      "Th*1.2",
+      -25
+     ],
+     "text": "t / h"
+    },
+    {
+     "type": "function",
+     "y": "v1*cos(2*pi*(x - Th/8)/Th)",
+     "domain": [
+      0,
+      "Th*1.2"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-v2*cos(2*pi*(x - Th/8)/Th)",
+     "domain": [
+      0,
+      "Th*1.2"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "Th/8",
+      "v1 + 22"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "3*Th/8 + 1.5",
+      22
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      "5*Th/8",
+      "-v1 - 25"
+     ],
+     "text": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      "7*Th/8 + 1.5",
+      22
+     ],
+     "text": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      "v1"
+     ],
+     "text": "{{v1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      "-v1"
+     ],
+     "text": "−{{v1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "Th",
+      -25
+     ],
+     "text": "{{Th}}"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "What does it mean by radial velocity $v_r$ of a star observed on Earth?",
+    "answer": "The component of the star's velocity along the observer's line of sight.",
+    "steps": [
+     "Radial velocity is the component of the star's velocity along the line joining the star and the observer (towards or away from the observer)."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Identify which point, A, B, C or D, marked on the radial velocity curve corresponds to the orbital position of star 1 at the instant described.",
+    "answer": "D",
+    "steps": [
+     "Star 1 is moving perpendicular to the line of sight, so its radial velocity is zero, and it is about to move away (radial velocity becoming positive): the zero crossing where the curve rises, D."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Find, from Figure 1.2, the orbital speed $v_1$ of star 1 and calculate its orbital radius $r_1$. Using a similar method, or otherwise, find the orbital radius $r_2$ of star 2.",
+    "answer": "$v_1$ = {{v1}} km s$^{-1}$; $r_1 = {{r1|sci(3)}}$ m; $r_2 = {{r2|sci(3)}}$ m",
+    "steps": [
+     "The maximum radial velocity is the orbital speed: $v_1 = {{v1}}$ km s$^{-1}$. Period $T = {{Th}}$ h $= {{Th*3600}}$ s.",
+     "$v_1 = \\dfrac{2\\pi r_1}{T} \\Rightarrow r_1 = \\dfrac{ {{v1}} \\times 10^3 \\times {{Th*3600}} }{2\\pi} = {{r1|sci(3)}}$ m.",
+     "Similarly $v_2 = {{v2}}$ km s$^{-1}$: $r_2 = \\dfrac{ {{v2}} \\times 10^3 \\times {{Th*3600}} }{2\\pi} = {{r2|sci(3)}}$ m."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "By considering the circular motion of star 1, calculate the mass $m_2$ of star 2.",
+    "answer": "${{m2|sci(3)}}$ kg",
+    "steps": [
+     "The gravitational force provides the centripetal force: $\\dfrac{Gm_1m_2}{(r_1 + r_2)^2} = \\dfrac{m_1v_1^2}{r_1}$.",
+     "$m_2 = \\dfrac{v_1^2(r_1 + r_2)^2}{Gr_1} = \\dfrac{({{v1}} \\times 10^3)^2({{r1 + r2|sci(4)}})^2}{(6.67 \\times 10^{-11})({{r1|sci(4)}})} = {{m2|sci(3)}}$ kg."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "A spectrometer can only measure a change of wavelength larger than 0.5 nm. Explain whether this instrument is suitable to measure the Doppler shift Δλ of the hydrogen-alpha line ($\\lambda_0$ = 656.28 nm) of the two stars.",
+    "answer": "{{dl > 0.5 ? 'Suitable' : 'Not suitable'}}: the largest shift is {{dl|sf(3)}} nm.",
+    "steps": [
+     "Largest shift (star 1): $\\Delta\\lambda = \\dfrac{v}{c}\\lambda_0 = \\dfrac{ {{v1}} \\times 10^3}{3 \\times 10^8} \\times 656.28 = {{dl|sf(3)}}$ nm.",
+     "{{dl > 0.5 ? 'This is larger than 0.5 nm, so the shift of star 1 can be measured (the star 2 smaller shift may not).' : 'This is smaller than 0.5 nm (the star 2 shift is even smaller), so the instrument is not suitable.'}}"
+    ]
+   }
+  ]
+ }
+}

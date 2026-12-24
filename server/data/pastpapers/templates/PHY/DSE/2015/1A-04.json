@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "v1": {
+    "expr": "[2, 2, 3, 5, 4, 6, 1.5, 4][ti]"
+   },
+   "t1": {
+    "expr": "[1.5, 3, 1, 1, 3, 1, 2, 1.5][ti]"
+   },
+   "v2": {
+    "expr": "[4, 4, 2, 4, 6, 4, 4, 2][ti]"
+   },
+   "t2": {
+    "expr": "[1, 2, 2, 3, 1, 2, 1, 4][ti]"
+   },
+   "s1": {
+    "expr": "v1*t1"
+   },
+   "s2": {
+    "expr": "v2*t2"
+   },
+   "d": {
+    "expr": "sqrt(s1^2 + s2^2)"
+   },
+   "va": {
+    "expr": "d/(t1 + t2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A particle travels at {{v1|sfz(2)}} m s$^{-1}$ due east for {{t1|sfz(2)}} s and then travels at {{v2|sfz(2)}} m s$^{-1}$ due north for {{t2|sfz(2)}} s. What is the magnitude of its average velocity for the whole journey?",
+  "choices": [
+   {
+    "text": "{{va|sfz(2)}} m s$^{-1}$",
+    "value": "va"
+   },
+   {
+    "text": "{{(s1+s2)/(t1+t2)|sfz(2)}} m s$^{-1}$",
+    "value": "(s1+s2)/(t1+t2)"
+   },
+   {
+    "text": "{{(v1+v2)/2|sfz(2)}} m s$^{-1}$",
+    "value": "(v1+v2)/2"
+   },
+   {
+    "text": "{{d|sfz(2)}} m s$^{-1}$",
+    "value": "d"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Displacements: ${{v1}} \\times {{t1}} = {{s1}}$ m east and ${{v2}} \\times {{t2}} = {{s2}}$ m north; resultant $\\sqrt{ {{s1}}^2 + {{s2}}^2} = {{d|sf(3)}}$ m.",
+   "Average velocity $= \\dfrac{ {{d|sf(3)}} }{ {{t1}} + {{t2}} } = {{va|sfz(2)}}$ m s$^{-1}$. (Total distance ÷ time gives the average speed {{(s1+s2)/(t1+t2)|sfz(2)}} m s$^{-1}$ instead.)"
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

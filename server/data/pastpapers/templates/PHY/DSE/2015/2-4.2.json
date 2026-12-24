@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following are disadvantages of a fibre optic endoscope?\n(1) Anesthesia is sometimes required.\n(2) It can only be used for viewing the inner surface of an organ with cavity.\n(3) It may cause internal bleeding.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The tube is inserted into the body, which may need anaesthesia and can damage tissue and cause bleeding.",
+   "It only shows surfaces of hollow organs it can reach. All three are disadvantages."
+  ]
+ }
+}

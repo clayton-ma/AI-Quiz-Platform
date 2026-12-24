@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "G": {
+    "choice": [
+     25,
+     22,
+     30,
+     24
+    ]
+   },
+   "R": {
+    "choice": [
+     20,
+     17,
+     18
+    ]
+   },
+   "I1": {
+    "choice": [
+     80,
+     50,
+     100,
+     20
+    ]
+   },
+   "I2": {
+    "choice": [
+     0.000025,
+     0.00001,
+     0.00004,
+     0.000005
+    ]
+   },
+   "dB": {
+    "expr": "10*log10(I1/I2)"
+   }
+  },
+  "original": {
+   "G": 25,
+   "R": 20,
+   "I1": 80,
+   "I2": 0.000025
+  },
+  "constraints": [
+   "G > R"
+  ],
+  "stem": "The structure of the human ear: A is the eardrum, then the ossicles lead to D, the oval window; B is the semi-circular canals and C the cochlea, connected to the auditory nerve.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Match the letters with the parts of the ear (eardrum, oval window, semi-circular canals, cochlea) and state the function of C.",
+    "answer": "A eardrum, B semi-circular canals, C cochlea, D oval window; the cochlea converts the vibrations into nerve signals (and distinguishes frequencies).",
+    "steps": [
+     "A: eardrum; B: semi-circular canals; C: cochlea; D: oval window.",
+     "The cochlea contains hair cells that respond to different frequencies and convert the vibrations into nerve signals sent to the brain."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "The ratio of area of A to that of D is {{R}}. If the ear amplifies the pressure of a sound signal by {{G}} times totally after passing D, find the gain of pressure contributed by the lever action of the ossicles.",
+    "answer": "{{G/R|sf(3)}}",
+    "steps": [
+     "Total gain = (area ratio) × (lever gain): lever gain $= \\dfrac{ {{G}} }{ {{R}} } = {{G/R|sf(3)}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "An equal loudness curve of people with normal hearing passes through 60 dB at 1 kHz, and rises at both low and high frequencies. State the loudness, in phons, represented by this curve. State the physical significance of the curve being higher up at both ends.",
+    "answer": "60 phons; the ear is less sensitive at low and high frequencies.",
+    "steps": [
+     "The loudness in phons equals the sound intensity level at 1 kHz: 60 phons.",
+     "At low and high frequencies a higher intensity level is needed for the same loudness: the ear is less sensitive there (most sensitive around 1–4 kHz)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "A worker has suffered from hearing loss due to prolonged exposure to a noisy environment and the loss is most severe for sounds around kHz frequencies. If the worker is tested for the threshold of hearing, which of three curves best represents his response: A (shifted up mainly at low frequencies), B (almost the same as normal), or C (shifted up mainly in the kHz range)? Explain.",
+    "answer": "Curve C.",
+    "steps": [
+     "Hearing loss means a higher intensity level is needed to just hear a sound, so the threshold curve moves up.",
+     "The loss is worst around kHz frequencies, so the curve rises most in that range: curve C."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "An engineer working near an operating engine is exposed to noise of sound intensity {{I1}} W m$^{-2}$. After putting on earmuffs, the sound intensity of the noise heard is reduced to ${{I2|sci(2)}}$ W m$^{-2}$. Estimate the decrease in sound intensity level of the noise, in dB, heard after wearing the earmuffs.",
+    "answer": "{{dB|sf(2)}} dB",
+    "steps": [
+     "$L = 10\\log\\dfrac{I}{I_0}$, so $L_1 - L_2 = 10\\log\\dfrac{I_1}{I_2}$.",
+     "$= 10\\log\\dfrac{ {{I1}} }{ {{I2|sci(2)}} } = {{dB|sf(3)}} \\approx {{dB|sf(2)}}$ dB."
+    ]
+   }
+  ]
+ }
+}

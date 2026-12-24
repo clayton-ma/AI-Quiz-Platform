@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "nm": {
+    "expr": "['D–T', 'D–D'][ti]"
+   },
+   "eq": {
+    "expr": "['²₁H + ³₁H → ⁴₂He + ¹₀n', '²₁H + ²₁H → ³₂He + ¹₀n'][ti]"
+   },
+   "gv": {
+    "expr": "['mass of a tritium nucleus = 3.016049 u, mass of a helium-4 nucleus = 4.002602 u', 'mass of a helium-3 nucleus = 3.014932 u'][ti]"
+   },
+   "mi": {
+    "expr": "[5.030151, 4.028204][ti]"
+   },
+   "mf": {
+    "expr": "[5.011267, 4.023597][ti]"
+   },
+   "si": {
+    "expr": "['2.014102 + 3.016049', '2(2.014102)'][ti]"
+   },
+   "sf2": {
+    "expr": "['4.002602 + 1.008665', '3.014932 + 1.008665'][ti]"
+   },
+   "W0": {
+    "expr": "0.4"
+   },
+   "dm": {
+    "expr": "mi - mf"
+   },
+   "E": {
+    "expr": "dm*931"
+   },
+   "Tk": {
+    "expr": "W0*1e6*1.6e-19/(3*1.38e-23)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Scientists have been experimenting with controlled fusion in a nuclear reactor in which deuterium nuclei undergo the following {{nm}} nuclear fusion: {{eq}} + energy released. Given: mass of a deuterium nucleus = 2.014102 u, {{gv}}, mass of a neutron = 1.008665 u.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate the energy released, in MeV, in the above nuclear fusion. (1 u ≡ 931 MeV)",
+    "answer": "{{E|sf(3)}} MeV",
+    "steps": [
+     "Mass defect $= ({{si}}) - ({{sf2}}) = {{dm|sf(5)}}$ u.",
+     "Energy released $= {{dm|sf(5)}} \\times 931 = {{E|sf(4)}}$ MeV."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The two nuclei have to be within $10^{-15}$ m for nuclear fusion to occur, and a large amount of work (about {{W0}} MeV) is needed to bring two well-separated nuclei to such a close distance. Explain why a large amount of work is needed and state the kind of energy this work done has become.",
+    "answer": "To overcome the electrostatic repulsion between the positive nuclei; it becomes electric potential energy.",
+    "steps": [
+     "Both nuclei are positively charged and repel each other strongly at small separations.",
+     "The work done against this repulsion is stored as electric potential energy of the nuclei."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "In the reactor the fuel exists as plasma, a mixture of ions at a very high temperature. Explain why a very high temperature is needed for nuclear fusion to occur.",
+    "answer": "So that the nuclei have enough kinetic energy to overcome the repulsion.",
+    "steps": [
+     "At a high temperature the nuclei move fast enough to have the kinetic energy needed to approach within $10^{-15}$ m against the repulsion."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Estimate the order of magnitude of the minimum temperature at which this fusion would be possible if the plasma can be regarded as an ideal gas. (Hint: for an ideal gas, each particle has an average kinetic energy $\\tfrac{3}{2}kT$, with $k = 1.38 \\times 10^{-23}$ J K$^{-1}$.)",
+    "answer": "$10^9$ K (about ${{Tk|sci(2)}}$ K)",
+    "steps": [
+     "The two nuclei together must bring {{W0}} MeV $= {{W0*1.6e-13|sci(2)}}$ J of kinetic energy: $2 \\times \\tfrac{3}{2}kT = {{W0*1.6e-13|sci(2)}}$.",
+     "$T = \\dfrac{ {{W0*1.6e-13|sci(2)}} }{3 \\times 1.38 \\times 10^{-23}} = {{Tk|sci(2)}}$ K, of order $10^9$ K."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following provides experimental evidence for discrete energy levels in atoms?\n(1) the spectrum of a sodium discharge tube\n(2) the spectrum of a tungsten filament lamp\n(3) the diffraction of electrons by atomic spacing in crystals",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) A line spectrum shows only definite photon energies, i.e. discrete energy levels.",
+   "(2) A hot filament gives a continuous spectrum. (3) Electron diffraction shows the wave nature of electrons, not energy levels."
+  ]
+ }
+}

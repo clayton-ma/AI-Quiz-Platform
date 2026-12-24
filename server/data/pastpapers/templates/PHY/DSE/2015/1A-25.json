@@ -1,0 +1,622 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "For safety purposes, the driver seat of a car is equipped with a seat belt warning light. When the driver seat is occupied, the switch $S_1$ under his seat will close. If the seat belt is not yet fastened, switch $S_2$ will remain open and the warning light will light up. If the seat belt is fastened, the switch $S_2$ will close and the warning light will shut off. Which circuit design below is the best design?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -0.6,
+      4.6,
+      -0.4,
+      3.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "component",
+       "kind": "battery",
+       "from": [
+        1.6,
+        3
+       ],
+       "to": [
+        2.4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        1.6,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.4,
+        3
+       ],
+       "to": [
+        4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        0,
+        0.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        3
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "bulb",
+       "from": [
+        0,
+        1.6
+       ],
+       "to": [
+        1.6,
+        1.6
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        1.6,
+        1.6
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2.8,
+        2.1
+       ],
+       "text": "S₁"
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        0,
+        0.2
+       ],
+       "to": [
+        1.6,
+        0.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.8,
+        0.7
+       ],
+       "text": "S₂"
+      },
+      {
+       "type": "component",
+       "kind": "resistor",
+       "from": [
+        1.6,
+        0.2
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        1.6
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        4,
+        1.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -0.6,
+      4.6,
+      -0.4,
+      3.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "component",
+       "kind": "battery",
+       "from": [
+        1.6,
+        3
+       ],
+       "to": [
+        2.4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        1.6,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.4,
+        3
+       ],
+       "to": [
+        4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        0,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        4,
+        3
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        4.4,
+        2.3
+       ],
+       "text": "S₁"
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        1.6
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "bulb",
+       "from": [
+        0,
+        1.6
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        0,
+        0.2
+       ],
+       "to": [
+        1.6,
+        0.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        0.8,
+        0.7
+       ],
+       "text": "S₂"
+      },
+      {
+       "type": "component",
+       "kind": "resistor",
+       "from": [
+        1.6,
+        0.2
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        1.6
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        4,
+        1.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -0.6,
+      4.6,
+      -0.4,
+      3.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "component",
+       "kind": "battery",
+       "from": [
+        1.6,
+        3
+       ],
+       "to": [
+        2.4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        1.6,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.4,
+        3
+       ],
+       "to": [
+        4,
+        3
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "resistor",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        0,
+        1.6
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1.6
+       ],
+       "to": [
+        0,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        4,
+        3
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        4.4,
+        2.3
+       ],
+       "text": "S₁"
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        1.6
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "bulb",
+       "from": [
+        0,
+        1.6
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        0,
+        0.2
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        0.7
+       ],
+       "text": "S₂"
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        1.6
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        4,
+        1.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "equal": true,
+     "view": [
+      -0.6,
+      4.6,
+      -0.4,
+      3.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "component",
+       "kind": "battery",
+       "from": [
+        1.6,
+        3
+       ],
+       "to": [
+        2.4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        1.6,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        2.4,
+        3
+       ],
+       "to": [
+        4,
+        3
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        3
+       ],
+       "to": [
+        0,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        4,
+        3
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        4.4,
+        2.3
+       ],
+       "text": "S₁"
+      },
+      {
+       "type": "segment",
+       "from": [
+        4,
+        1.6
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "bulb",
+       "from": [
+        0,
+        1.6
+       ],
+       "to": [
+        2,
+        1.6
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "resistor",
+       "from": [
+        2,
+        1.6
+       ],
+       "to": [
+        4,
+        1.6
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "switch",
+       "from": [
+        0,
+        0.2
+       ],
+       "to": [
+        4,
+        0.2
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        0.7
+       ],
+       "text": "S₂"
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        1.6
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        4,
+        1.6
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "S₁ must be in the main circuit so nothing happens when the seat is empty.",
+   "Closing S₂ must turn the light off: S₂ should be connected in parallel with the lamp so that it short-circuits the lamp.",
+   "A resistor in the main circuit is needed so that closing S₂ does not short-circuit the battery. Only C does all three (in A S₂ does not affect the lamp, in B the lamp stays on, in D closing S₂ shorts the battery)."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

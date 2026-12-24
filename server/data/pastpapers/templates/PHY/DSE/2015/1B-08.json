@@ -1,0 +1,147 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     0.000013,
+     0.00001,
+     0.00002,
+     0.000015
+    ]
+   },
+   "rho": {
+    "choice": [
+     2.6e-8,
+     2.8e-8,
+     1.7e-8
+    ]
+   },
+   "n": {
+    "choice": [
+     40,
+     30,
+     50
+    ]
+   },
+   "P": {
+    "choice": [
+     180,
+     200,
+     150,
+     240
+    ]
+   },
+   "V": {
+    "choice": [
+     400,
+     500,
+     275
+    ]
+   },
+   "k": {
+    "choice": [
+     12,
+     10,
+     16
+    ]
+   },
+   "R1": {
+    "expr": "rho*1000/A"
+   },
+   "Rc": {
+    "expr": "R1/n"
+   },
+   "I": {
+    "expr": "P*1e6/(V*1e3)"
+   },
+   "pl": {
+    "expr": "I^2*Rc*10/(P*1e6)*100"
+   }
+  },
+  "original": {
+   "A": 0.000013,
+   "rho": 2.6e-8,
+   "n": 40,
+   "P": 180,
+   "V": 400,
+   "k": 12
+  },
+  "constraints": [
+   "pl < 0.1"
+  ],
+  "stem": "Electricity generated from power plants is transmitted at a high voltage through overhead cables in suburban areas. Each overhead cable consists of {{n}} strands of identical transmission lines bundled together.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "One single strand of transmission line has a cross-sectional area of ${{A|sci(2)}}$ m$^2$ and resistivity ${{rho|sci(2)}}$ Ω m. Find the resistance per km of a single strand of transmission line.",
+    "answer": "{{R1|sf(3)}} Ω km$^{-1}$",
+    "steps": [
+     "$R = \\dfrac{\\rho l}{A} = \\dfrac{ {{rho|sci(2)}} \\times 1000}{ {{A|sci(2)}} } = {{R1|sf(3)}}$ Ω per km."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Explain why the resistance per km of an overhead cable is much smaller than that of a single strand of transmission line. Estimate the resistance per km of an overhead cable.",
+    "answer": "{{Rc|sf(3)}} Ω km$^{-1}$",
+    "steps": [
+     "The strands are in parallel, so the effective cross-sectional area is {{n}} times larger.",
+     "$R_{cable} = \\dfrac{ {{R1|sf(3)}} }{ {{n}} } = {{Rc|sf(3)}}$ Ω per km."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Hence, explain why a bird can stand with both feet on a high-voltage cable without getting an electric shock.",
+    "answer": "The bird is in parallel with a tiny length of cable whose p.d. is negligible.",
+    "steps": [
+     "The bird is in parallel with the short segment of cable between its feet, which has a very small resistance.",
+     "The p.d. across its feet is therefore tiny and the bird's resistance is much larger, so negligible current flows through it."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Electrical power of {{P}} MW is transmitted at a voltage of {{V}} kV through an overhead cable. Calculate the current carried by the overhead cable.",
+    "answer": "{{I|sf(3)}} A",
+    "steps": [
+     "$I = \\dfrac{P}{V} = \\dfrac{ {{P}} \\times 10^6}{ {{V}} \\times 10^3} = {{I|sf(3)}}$ A."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Show that less than 0.1% of the electrical power is lost after being transmitted through a total of 10 km of overhead cable.",
+    "answer": "{{pl|sf(3)}}% < 0.1%",
+    "steps": [
+     "Resistance of 10 km of cable $= 10 \\times {{Rc|sf(3)}} = {{10*Rc|sf(3)}}$ Ω.",
+     "Power loss $= I^2R = ({{I|sf(3)}})^2({{10*Rc|sf(3)}}) = {{I^2*Rc*10|sf(3)}}$ W.",
+     "Percentage $= \\dfrac{ {{I^2*Rc*10|sf(3)}} }{ {{P}} \\times 10^6} \\times 100\\% = {{pl|sf(3)}}\\% < 0.1\\%$."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "As the voltage drop across this overhead cable is negligible, a voltage of {{V}} kV at the cable's end is stepped down by an ideal transformer with turns ratio {{k}} : 1. Find the secondary voltage from the transformer.",
+    "answer": "{{V/k|sf(3)}} kV",
+    "steps": [
+     "$\\dfrac{V_s}{V_p} = \\dfrac{N_s}{N_p} \\Rightarrow V_s = \\dfrac{ {{V}} }{ {{k}} } = {{V/k|sf(3)}}$ kV."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 2,
+    "text": "State ONE factor leading to energy loss in a practical transformer and suggest the corresponding measure for improvement.",
+    "answer": "e.g. eddy currents in the core — use a laminated core.",
+    "steps": [
+     "Any one: resistance of the coils → thicker (low-resistance) copper wire; eddy currents in the core → laminated core; magnetisation and demagnetisation (hysteresis) → soft-iron core; flux leakage → wind the coils on top of each other on a closed core."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

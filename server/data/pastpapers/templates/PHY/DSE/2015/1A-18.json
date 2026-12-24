@@ -1,0 +1,264 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A string is set to vibrate at frequency f such that a standing wave with two loops is formed between two fixed supports X and Y (the string passes over a pulley at Y and carries a weight). If the tension in the string is increased by adding weight gradually while the frequency is kept at f, which of the following is a possible mode of vibration at a steady state?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.5,
+    10.6,
+    -0.8,
+    0.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "0.5*sin(2*pi*x/10)",
+     "domain": [
+      0,
+      10
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-0.5*sin(2*pi*x/10)",
+     "domain": [
+      0,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.65
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      0.65
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.6,
+      -0.8,
+      0.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "0.5*sin(4*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.5*sin(4*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.65
+       ],
+       "text": "X"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        0.65
+       ],
+       "text": "Y"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.6,
+      -0.8,
+      0.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "0.5*sin(3*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.5*sin(3*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.65
+       ],
+       "text": "X"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        0.65
+       ],
+       "text": "Y"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.6,
+      -0.8,
+      0.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "0.5*sin(2*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.5*sin(2*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.65
+       ],
+       "text": "X"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        0.65
+       ],
+       "text": "Y"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 280,
+     "equal": false,
+     "view": [
+      -0.5,
+      10.6,
+      -0.8,
+      0.8
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "function",
+       "y": "0.5*sin(1*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.5*sin(1*pi*x/10)",
+       "domain": [
+        0,
+        10
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0,
+        0.65
+       ],
+       "text": "X"
+      },
+      {
+       "type": "text",
+       "at": [
+        10,
+        0.65
+       ],
+       "text": "Y"
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Greater tension makes the wave speed $v$ larger; at fixed $f$, $\\lambda = \\dfrac{v}{f}$ increases.",
+   "A longer wavelength means fewer loops between X and Y, so only the one-loop mode (D) is possible."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

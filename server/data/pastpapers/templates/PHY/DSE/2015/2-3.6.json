@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A wall is composed of two layers X and Y of equal thicknesses. The thermal conductivity of the material of X is higher than that of Y. The two sides of the wall are maintained at different temperatures $T_1$ and $T_2$. Which of the following statements is/are correct?\n(1) The thermal transmittance of layer X is higher than that of layer Y.\n(2) The energy flowing through layer X per second is greater than that through layer Y.\n(3) The temperature drop across layer X is smaller than that across layer Y.",
+  "figure": {
+   "width": 150,
+   "equal": true,
+   "view": [
+    -1.2,
+    3.2,
+    -0.8,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      -0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      1
+     ],
+     "text": "T₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1
+     ],
+     "text": "T₂"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) U-value $= \\dfrac{k}{d}$: same thickness, larger k, so X has the higher transmittance.",
+   "(2) In the steady state the same energy per second passes through both layers in series: wrong.",
+   "(3) $\\dfrac{Q}{t} = UA\\Delta T$ is the same, so the layer with the larger U has the smaller temperature drop: correct."
+  ]
+ }
+}

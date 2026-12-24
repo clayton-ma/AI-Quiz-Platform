@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An object falls from P to Q. Throughout the motion, air resistance increases with the speed of the object. Which of the following descriptions is/are correct?\n(1) The net force acting on the object is constant throughout the motion.\n(2) The magnitude of the object's acceleration decreases from P to Q.\n(3) The kinetic energy gained by the object from P to Q is equal to its loss in gravitational potential energy.",
+  "figure": {
+   "width": 90,
+   "equal": true,
+   "view": [
+    -1,
+    1.4,
+    -2.4,
+    0.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.25,
+     "fill": "#555"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      0
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.3
+     ],
+     "to": [
+      0,
+      -1.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -2
+     ],
+     "r": 0.25
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -2
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "As speed increases, air resistance increases, so the net force mg − R decreases: (1) wrong, (2) correct.",
+   "Some potential energy is converted to internal energy by air resistance, so the KE gained is less than the PE lost: (3) wrong."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

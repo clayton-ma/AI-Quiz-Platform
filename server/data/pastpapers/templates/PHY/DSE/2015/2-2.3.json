@@ -1,0 +1,342 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a photoelectric experiment, monochromatic light of frequency f is incident upon a metal surface and the stopping potential for the photoelectrons emitted is $V_s$. If the frequency f is changed, how would $V_s$ vary with f?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "Vₛ"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "f"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        1,
+        0.7
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        0.7
+       ],
+       "to": [
+        3,
+        2.1
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "Vₛ"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "f"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        2
+       ],
+       "to": [
+        3,
+        2
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        2
+       ],
+       "to": [
+        3,
+        2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "Vₛ"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "f"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.8
+       ],
+       "to": [
+        3,
+        2.4
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": true,
+     "view": [
+      -0.6,
+      3.6,
+      -0.5,
+      3.2
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        3.3,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        3
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        3
+       ],
+       "text": "Vₛ"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -0.3
+       ],
+       "text": "f"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.25,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        1,
+        0
+       ],
+       "to": [
+        3,
+        2.4
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$eV_s = hf - \\phi \\Rightarrow V_s = \\dfrac{h}{e}f - \\dfrac{\\phi}{e}$: a straight line of slope $h/e$.",
+   "No electrons are emitted below the threshold frequency $f_0 = \\phi/h$, so the line starts on the f-axis at $f_0$: graph D."
+  ]
+ }
+}

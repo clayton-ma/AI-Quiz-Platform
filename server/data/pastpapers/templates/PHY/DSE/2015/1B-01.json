@@ -1,0 +1,236 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "R0": {
+    "expr": "[102, 100, 110, 98, 105][ti]"
+   },
+   "R1": {
+    "expr": "[140.51, 138.5, 152.2, 135.8, 145.1][ti]"
+   },
+   "Tc": {
+    "choice": [
+     60,
+     40,
+     50,
+     70,
+     30
+    ]
+   },
+   "R": {
+    "expr": "R0 + (R1 - R0)*Tc/100"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "Tc": 60
+  },
+  "stem": "The solid curve in Figure 1.1 shows how the resistance of a metallic resistance thermometer varies with temperature. This thermometer is calibrated at standard atmospheric pressure for the melting point of ice and the steam point of boiling water. The dotted calibration line represents how the resistance of the thermometer varies with temperature if a linear resistance–temperature relationship is assumed (the actual curve lies above the line between 0 °C and 100 °C; the deviation has been exaggerated). At 0 °C the resistance is {{R0|sfz(5)}} Ω and at 100 °C it is {{R1|sfz(5)}} Ω.",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -30,
+    135,
+    -0.25,
+    1.25
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -25,
+      0
+     ],
+     "to": [
+      125,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -25,
+      0.27
+     ],
+     "to": [
+      120,
+      0.92
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "0.38 + 0.0062*x - 0.000016*x^2",
+     "domain": [
+      -20,
+      115
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -20,
+      -0.1
+     ],
+     "text": "-20"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -0.1
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -0.1
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -0.1
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      80,
+      -0.1
+     ],
+     "text": "80"
+    },
+    {
+     "type": "text",
+     "at": [
+      100,
+      -0.1
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      120,
+      -0.1
+     ],
+     "text": "120"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.1
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      100,
+      0
+     ],
+     "to": [
+      100,
+      0.83
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      1.2
+     ],
+     "text": "resistance"
+    },
+    {
+     "type": "text",
+     "at": [
+      118,
+      0.08
+     ],
+     "text": "θ / °C"
+    },
+    {
+     "type": "text",
+     "at": [
+      55,
+      0.95
+     ],
+     "text": "metallic resistance"
+    },
+    {
+     "type": "text",
+     "at": [
+      75,
+      0.45
+     ],
+     "text": "calibration line"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Using the resistances at the calibration points, calculate the expected resistance at {{Tc}} °C if the resistance varies linearly with temperature.",
+    "answer": "{{R|sf(3)}} Ω",
+    "steps": [
+     "$\\dfrac{R - {{R0}} }{ {{Tc}} - 0} = \\dfrac{ {{R1}} - {{R0}} }{100 - 0}$",
+     "$R = {{R0}} + ({{R1}} - {{R0}}) \\times \\dfrac{ {{Tc}} }{100} = {{R|sf(5)}} \\approx {{R|sf(3)}}$ Ω."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Now if the resistance of the resistance thermometer is the value found in (a)(i), is the actual temperature higher than, lower than or equal to {{Tc}} °C?",
+    "answer": "Lower than {{Tc}} °C",
+    "steps": [
+     "Between 0 °C and 100 °C the actual curve is above the calibration line, so the actual resistance reaches this value at a lower temperature: lower than {{Tc}} °C."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "In an experiment to determine the specific heat capacity of water $c_w$, Peter used this calibrated resistance thermometer to measure the temperature of water being heated from 0 °C to {{Tc}} °C. Heating was stopped when this thermometer's resistance reached the value found in (a)(i). Assuming negligible heat exchange with the surroundings, no error in measuring the energy supplied and the mass of water, explain whether the experimental value of $c_w$ found is higher than, lower than or the same as the actual value.",
+    "answer": "Lower than the actual value.",
+    "steps": [
+     "$c_w = \\dfrac{E}{m\\Delta T}$, calculated with $\\Delta T = {{Tc}}$ °C.",
+     "The actual temperature rise is less than {{Tc}} °C, so the energy supplied is less than that needed for a {{Tc}} °C rise; dividing it by {{Tc}} °C gives a value of $c_w$ that is too small."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

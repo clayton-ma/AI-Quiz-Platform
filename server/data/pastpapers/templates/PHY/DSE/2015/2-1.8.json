@@ -1,0 +1,372 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dir": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "dx": {
+    "choice": [
+     1,
+     0.8,
+     0.5,
+     0.3
+    ]
+   },
+   "dy": {
+    "choice": [
+     0.6,
+     0.4,
+     0.9,
+     0.2
+    ]
+   },
+   "sx": {
+    "expr": "-dir*dx"
+   },
+   "sy": {
+    "expr": "dir*dy"
+   }
+  },
+  "original": {
+   "dir": 1,
+   "dx": 1,
+   "dy": 0.6
+  },
+  "constraints": [
+   "dx != dy"
+  ],
+  "stem": "The respective absorption spectra of hydrogen from Galaxy X, in the laboratory, and Galaxy Y are shown below (violet on the left, red on the right). Which of the following descriptions about the motions of Galaxy X and Galaxy Y and their velocities $v_X$ and $v_Y$ relative to the Earth is correct?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.3,
+    11.8,
+    -0.5,
+    4.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       2.8
+      ],
+      [
+       9,
+       2.8
+      ],
+      [
+       9,
+       3.6
+      ],
+      [
+       0,
+       3.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "3+sx",
+      2.8
+     ],
+     "to": [
+      "3+sx",
+      3.5999999999999996
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "4+sx",
+      2.8
+     ],
+     "to": [
+      "4+sx",
+      3.5999999999999996
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "5.6+sx",
+      2.8
+     ],
+     "to": [
+      "5.6+sx",
+      3.5999999999999996
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "6.2+sx",
+      2.8
+     ],
+     "to": [
+      "6.2+sx",
+      3.5999999999999996
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "7+sx",
+      2.8
+     ],
+     "to": [
+      "7+sx",
+      3.5999999999999996
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.3,
+      3.2
+     ],
+     "text": "Galaxy X"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       1.5
+      ],
+      [
+       9,
+       1.5
+      ],
+      [
+       9,
+       2.3
+      ],
+      [
+       0,
+       2.3
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "3+0",
+      1.5
+     ],
+     "to": [
+      "3+0",
+      2.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "4+0",
+      1.5
+     ],
+     "to": [
+      "4+0",
+      2.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "5.6+0",
+      1.5
+     ],
+     "to": [
+      "5.6+0",
+      2.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "6.2+0",
+      1.5
+     ],
+     "to": [
+      "6.2+0",
+      2.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "7+0",
+      1.5
+     ],
+     "to": [
+      "7+0",
+      2.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.3,
+      1.9
+     ],
+     "text": "laboratory"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0.2
+      ],
+      [
+       9,
+       0.2
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "3+sy",
+      0.2
+     ],
+     "to": [
+      "3+sy",
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "4+sy",
+      0.2
+     ],
+     "to": [
+      "4+sy",
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "5.6+sy",
+      0.2
+     ],
+     "to": [
+      "5.6+sy",
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "6.2+sy",
+      0.2
+     ],
+     "to": [
+      "6.2+sy",
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "7+sy",
+      0.2
+     ],
+     "to": [
+      "7+sy",
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.3,
+      0.6
+     ],
+     "text": "Galaxy Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      4
+     ],
+     "text": "violet"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      4
+     ],
+     "text": "red"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Galaxy X",
+    "velocities",
+    "Galaxy Y"
+   ],
+   "rows": [
+    [
+     "A.",
+     "moving away from Earth",
+     "$|v_X| < |v_Y|$",
+     "moving towards Earth"
+    ],
+    [
+     "B.",
+     "moving away from Earth",
+     "$|v_X| > |v_Y|$",
+     "moving towards Earth"
+    ],
+    [
+     "C.",
+     "moving towards Earth",
+     "$|v_X| < |v_Y|$",
+     "moving away from Earth"
+    ],
+    [
+     "D.",
+     "moving towards Earth",
+     "$|v_X| > |v_Y|$",
+     "moving away from Earth"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "dir == 1 ? (dx > dy ? 3 : 2) : (dx > dy ? 1 : 0)",
+  "order": "fixed",
+  "steps": [
+   "{{dir == 1 ? 'the lines of X are shifted towards violet (blueshift): X is moving towards the Earth. those of Y are redshifted: Y is moving away.' : 'the lines of X are shifted towards red (redshift): X is moving away from the Earth. those of Y are blueshifted: Y is moving towards the Earth.'}}",
+   "$\\dfrac{\\Delta\\lambda}{\\lambda} = \\dfrac{v}{c}$: {{dx > dy ? 'X has the larger shift, so |v_X| > |v_Y|.' : 'Y has the larger shift, so |v_X| < |v_Y|.'}}"
+  ]
+ }
+}

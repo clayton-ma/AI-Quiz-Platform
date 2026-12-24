@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Where is the best location on Earth to build an observatory so as to observe most of the celestial sphere?",
+  "choices": [
+   "latitude 90° N",
+   "latitude 90° S",
+   "latitude 0°",
+   "It is the same for any latitude."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At a pole only one celestial hemisphere is ever above the horizon.",
+   "At the equator the Earth's rotation carries every part of the celestial sphere above the horizon at some time, so nearly the whole sky can be seen."
+  ]
+ }
+}

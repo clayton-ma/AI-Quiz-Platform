@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following can increase the resolving power of a transmission electron microscope (TEM)?\n(1) increasing the anode voltage in the electron gun\n(2) decreasing the aperture of the magnetic objective lens\n(3) increasing the separation between the magnetic projection lens and the fluorescent screen",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A higher voltage gives faster electrons with a shorter de Broglie wavelength $\\lambda = h/\\sqrt{2meV}$, so the minimum angle $1.22\\lambda/d$ is smaller: (1) works.",
+   "A smaller aperture d increases diffraction (worse); moving the screen only changes magnification, not resolution."
+  ]
+ }
+}

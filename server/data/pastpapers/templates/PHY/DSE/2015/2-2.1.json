@@ -1,0 +1,195 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A beam of α-particles with the same initial kinetic energy are scattered by a heavy nucleus N. Paths P, Q and R start above the line of N (P furthest, R nearest) and path S starts just below it. P is slightly deflected upwards; Q and R continue straight; S is deflected sharply downwards. If P is a possible path for one of the α-particles, which of the paths, Q, R and S, is/are possible for these α-particles?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.6,
+    8.6,
+    -2.4,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.4
+     ],
+     "to": [
+      1,
+      1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "1.4 + 0.25*(x > 3 ? (x - 3)/5 : 0)",
+     "domain": [
+      1,
+      8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1.4
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.9
+     ],
+     "to": [
+      1,
+      0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0.9
+     ],
+     "to": [
+      8,
+      0.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.9
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.45
+     ],
+     "to": [
+      1,
+      0.45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0.45
+     ],
+     "to": [
+      8,
+      0.45
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.45
+     ],
+     "text": "R"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      0.25
+     ],
+     "text": "N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.3
+     ],
+     "to": [
+      1,
+      -0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       1,
+       -0.3
+      ],
+      [
+       3.5,
+       -0.35
+      ],
+      [
+       4.6,
+       -0.6
+      ],
+      [
+       5.3,
+       -1.3
+      ],
+      [
+       5.7,
+       -2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.3
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Q and R only",
+   "R and S only",
+   "Q only",
+   "S only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The α-particles are repelled by the nucleus; the closer a particle passes, the larger its deflection.",
+   "Since P (furthest) is deflected, Q and R (closer) must be deflected even more: going straight is impossible.",
+   "S passes very close below N and is strongly deflected away from it: possible. Only S."
+  ]
+ }
+}

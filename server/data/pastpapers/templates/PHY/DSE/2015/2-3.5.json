@@ -1,0 +1,145 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The graph shows the percentage of absorption of different electromagnetic radiations when passing through two types of glasses X and Y. Both absorb strongly in the ultra-violet; in the visible region (400–700 nm) Y absorbs slightly less than X; beyond 700 nm (infra-red) Y absorbs much more than X. One of them is to be chosen for windows of buildings in Hong Kong. With the consideration of energy efficiency of buildings, which statement is correct?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    200,
+    1150,
+    -22,
+    115
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      300,
+      0
+     ],
+     "to": [
+      1050,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      300,
+      0
+     ],
+     "to": [
+      300,
+      105
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      330,
+      110
+     ],
+     "text": "% absorption"
+    },
+    {
+     "type": "text",
+     "at": [
+      980,
+      -12
+     ],
+     "text": "λ / nm"
+    },
+    {
+     "type": "function",
+     "y": "x < 400 ? 90 : (x < 700 ? 25 + 20*sin(pi*(x - 400)/150)^2 : 25 + 70*(1 - exp(-(x - 700)/60)))",
+     "domain": [
+      320,
+      1000
+     ]
+    },
+    {
+     "type": "function",
+     "y": "x < 400 ? 85 : (x < 700 ? 30 + 25*sin(pi*(x - 400)/300) : 30 + 35*(1 - exp(-(x - 700)/80)))",
+     "domain": [
+      320,
+      1000
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      400,
+      0
+     ],
+     "to": [
+      400,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      700,
+      0
+     ],
+     "to": [
+      700,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      400,
+      -12
+     ],
+     "text": "400"
+    },
+    {
+     "type": "text",
+     "at": [
+      700,
+      -12
+     ],
+     "text": "700"
+    },
+    {
+     "type": "text",
+     "at": [
+      1080,
+      95
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      1080,
+      65
+     ],
+     "text": "X"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "X should be chosen as it is better than Y in reducing the need of air conditioning and the amount of lighting.",
+   "Y should be chosen as it is better than X in reducing the need of air conditioning and the amount of lighting.",
+   "X should be chosen as it can greatly reduce the need of air conditioning although it needs a bit more amount of lighting than Y.",
+   "Y should be chosen as it can greatly reduce the need of air conditioning although it needs a bit more amount of lighting than X."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Y absorbs much more infra-red, so less heat enters: less air conditioning is needed.",
+   "Y also absorbs less visible light, letting more daylight in: less artificial lighting. So Y is better in both respects."
+  ]
+ }
+}

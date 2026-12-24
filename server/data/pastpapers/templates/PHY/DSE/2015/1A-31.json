@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following nuclear reactions is/are **spontaneous** reaction(s)?\n(1) $^{24}_{11}\\text{Na} \\rightarrow\\, ^{24}_{12}\\text{Mg} + \\,^{0}_{-1}\\text{e}$\n(2) $^{10}_{5}\\text{B} + \\,^{1}_{0}\\text{n} \\rightarrow\\, ^{7}_{3}\\text{Li} + \\,^{4}_{2}\\text{He}$\n(3) $^{2}_{1}\\text{H} + \\,^{3}_{1}\\text{H} \\rightarrow\\, ^{4}_{2}\\text{He} + \\,^{1}_{0}\\text{n}$",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) is β⁻ decay, which happens by itself.",
+   "(2) needs a neutron to hit the boron nucleus (induced); (3) is fusion, which needs extremely high temperature. Only (1)."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "choice": [
+     5,
+     3,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "a": {
+    "expr": "9.81*tan(th*pi/180)"
+   }
+  },
+  "original": {
+   "th": 5
+  },
+  "stem": "You are given a long light string, a protractor and a metal ball with a hook. Suppose you are inside a train which is at rest initially and later it travels along a straight horizontal track with constant acceleration.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 6,
+    "text": "With the aid of a diagram, describe how to measure the acceleration of the train. Show your working including mathematical derivation.",
+    "answer": "Hang the ball from the protractor's centre; measure the angle θ of the string from the vertical; a = g tan θ.",
+    "steps": [
+     "Tie one end of the string to the ball and the other end through the centre of the protractor. Hold the protractor fixed, in the vertical plane along the direction of motion, with the string on the 90° mark when the train is at rest.",
+     "When the train accelerates, the string swings back and stays at an angle θ to the vertical. Measure θ.",
+     "Vertically: $T\\cos\\theta = mg$. Horizontally: $T\\sin\\theta = ma$.",
+     "Dividing: $\\tan\\theta = \\dfrac{a}{g} \\Rightarrow a = g\\tan\\theta$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "(Extension) If the string makes an angle of {{th}}° with the vertical, what is the acceleration of the train?",
+    "answer": "{{a|sf(3)}} m s$^{-2}$",
+    "steps": [
+     "$a = 9.81 \\tan {{th}}° = {{a|sf(3)}}$ m s$^{-2}$."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

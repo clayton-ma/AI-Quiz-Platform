@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Workers in nuclear power plants wear clothes with film badges to measure the dosage of radiation received over a period of time. Which type of radiation below **CANNOT** be monitored by the film badges?",
+  "choices": [
+   "α-radiation",
+   "β-radiation",
+   "γ-radiation",
+   "X-rays"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "α particles are stopped by the clothing and the badge's plastic holder, so they never reach the film.",
+   "β, γ and X-rays penetrate and blacken the film (through windows of different filters)."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

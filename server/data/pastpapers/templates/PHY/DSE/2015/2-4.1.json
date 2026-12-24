@@ -1,0 +1,220 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     0.8,
+     0.5,
+     0.4,
+     2,
+     0.25
+    ]
+   }
+  },
+  "original": {
+   "d": 0.8
+  },
+  "stem": "Peter suffers from a certain eye defect and needs to wear spectacles. Parallel rays from a point of a distant object pass through the spectacle lens (close to the eye) and diverge as if coming from a point X in front of the lens, and then focus on the retina. Which statements are correct?\n(1) Peter is suffering from short sightedness.\n(2) Point X is the near point of his unaided eye.\n(3) If X is {{d}} m from the spectacle lens, the power of the lens should be {{-1/d|sf(3)}} D.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -6,
+    3.2,
+    -1.5,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -5.8,
+      0.6
+     ],
+     "to": [
+      -2.5,
+      0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5.8,
+      0
+     ],
+     "to": [
+      -2.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5.8,
+      -0.6
+     ],
+     "to": [
+      -2.5,
+      -0.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      0.6
+     ],
+     "to": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      -0.6
+     ],
+     "to": [
+      0,
+      -0.6
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "lens",
+     "from": [
+      0,
+      -1.1
+     ],
+     "to": [
+      0,
+      1.1
+     ],
+     "concave": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      0.8,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.6
+     ],
+     "to": [
+      0.8,
+      -0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      0
+     ],
+     "to": [
+      0,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      0
+     ],
+     "to": [
+      0,
+      -0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      -2.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      -0.35
+     ],
+     "text": "X"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.9,
+      0
+     ],
+     "r": 1.1
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0.8
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      -0.8
+     ],
+     "to": [
+      3,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A diverging lens is used, so Peter is short-sighted: (1) correct.",
+   "The lens makes parallel rays appear to come from X, so X is his far point (not the near point): (2) wrong.",
+   "(3) Focal length $-{{d}}$ m: $P = \\dfrac{1}{f} = \\dfrac{1}{-{{d}} } = {{-1/d|sf(3)}}$ D: correct."
+  ]
+ }
+}

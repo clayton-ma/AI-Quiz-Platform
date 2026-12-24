@@ -1,0 +1,314 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "choice": [
+     0.00072,
+     0.0006,
+     0.0009,
+     0.00054
+    ]
+   },
+   "I": {
+    "choice": [
+     3.2,
+     2.5,
+     4,
+     3
+    ]
+   },
+   "d0": {
+    "choice": [
+     6,
+     5,
+     4
+    ]
+   },
+   "hb": {
+    "choice": [
+     6,
+     4,
+     8
+    ]
+   },
+   "d": {
+    "expr": "(d0 + hb/2)/100"
+   },
+   "F": {
+    "expr": "M/d"
+   },
+   "B": {
+    "expr": "F/(I*hb/100)"
+   }
+  },
+  "original": {
+   "M": 0.00072,
+   "I": 3.2,
+   "d0": 6,
+   "hb": 6
+  },
+  "stem": "A light metal rod hangs vertically and is free to rotate about point P at its upper end, while its lower end just touches some conducting liquid in a metallic container; the rod, the liquid and a battery with switch S form a circuit in which the current flows down the rod. A uniform magnetic field pointing into the paper is applied over the region ABCD containing part of the rod: the top edge AB is {{d0}} cm below P and the region is {{hb}} cm tall. When switch S is closed, the rod 'kicks' out and leaves the liquid surface.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -5,
+    6,
+    -15,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.4
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -13
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -3,
+       "-d0 - hb"
+      ],
+      [
+       3,
+       "-d0 - hb"
+      ],
+      [
+       3,
+       "-d0"
+      ],
+      [
+       -3,
+       "-d0"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.3,
+      "-d0 + 0.4"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      "-d0 + 0.4"
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      "-d0 - hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      "-d0 - 2*hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      "-d0 - hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      "-d0 - 2*hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      "-d0 - hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      "-d0 - 2*hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      "-d0 - hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      "-d0 - 2*hb/3"
+     ],
+     "text": "×"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -4,
+       -14.5
+      ],
+      [
+       4,
+       -14.5
+      ],
+      [
+       4,
+       -12.6
+      ],
+      [
+       -4,
+       -12.6
+      ]
+     ],
+     "fill": "#e6f2ff"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      -13.6
+     ],
+     "text": "liquid"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -4.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.6,
+      0
+     ],
+     "to": [
+      -4.6,
+      -14
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "battery",
+     "from": [
+      -4.6,
+      -10
+     ],
+     "to": [
+      -4.6,
+      -8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.6,
+      -14
+     ],
+     "to": [
+      -4,
+      -14
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "State the direction (to the left / to the right / into the paper / out of the paper) that the rod 'kicks' and describe the subsequent motion of the rod.",
+    "answer": "To the right; it falls back, touches the liquid and kicks out again repeatedly.",
+    "steps": [
+     "Current flows down the rod and B points into the paper; by Fleming's left-hand rule the force is to the right.",
+     "Once the rod leaves the liquid the circuit is broken, the force disappears and the rod swings back.",
+     "When it touches the liquid again the force reappears, so the rod keeps 'kicking' out and returning."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "When switch S is closed, the initial moment about point P that makes the rod 'kick' out is ${{M|sci(2)}}$ N m. Assume that the magnetic force acts at the midpoint of the part of the rod within the magnetic field. Calculate the magnetic force acting on the rod at that instant.",
+    "answer": "${{F|sci(3)}}$ N",
+    "steps": [
+     "The force acts ${{d0}} + \\tfrac{ {{hb}} }{2} = {{d*100}}$ cm $= {{d}}$ m from P.",
+     "$F = \\dfrac{M}{d} = \\dfrac{ {{M|sci(2)}} }{ {{d}} } = {{F|sci(3)}}$ N."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Hence, find the strength B of the magnetic field if the current flowing through the rod is {{I}} A when the circuit is closed.",
+    "answer": "{{B|sf(3)}} T",
+    "steps": [
+     "$F = BIl$ with $l = {{hb/100}}$ m: $B = \\dfrac{ {{F|sci(3)}} }{ {{I}} \\times {{hb/100}} } = {{B|sf(3)}}$ T."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Now the uniform magnetic field is removed and a bar magnet is placed vertically underneath the container (north pole up). The rod is held tilted at an angle to the vertical but with its lower end still in the conducting liquid. Describe the field lines around the rod due to the magnet, and describe the subsequent motion of the rod viewed from above after closing switch S and releasing it from rest.",
+    "answer": "Field lines spread upwards and outwards from the magnet; the rod rotates continuously (anticlockwise viewed from above), tracing out a cone.",
+    "steps": [
+     "Above the north pole the field lines diverge upwards and outwards, so the field has a horizontal component across the tilted rod.",
+     "The force on the current is perpendicular to both the rod and the field, i.e. tangential to a horizontal circle, so the rod keeps rotating about the vertical through P (anticlockwise viewed from above), like a conical pendulum."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

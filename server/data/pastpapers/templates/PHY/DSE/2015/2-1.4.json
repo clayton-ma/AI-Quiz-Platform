@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following observations by Galileo contradict with the geocentric model of the universe?\n(1) the discovery of satellites of Jupiter\n(2) the retrograde motion of Mars\n(3) the changing phase of Venus",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Moons orbiting Jupiter show not everything orbits the Earth.",
+   "(3) Venus shows a full set of phases, possible only if it orbits the Sun.",
+   "(2) Retrograde motion was already explained by epicycles in the geocentric model, so it is not a contradiction."
+  ]
+ }
+}

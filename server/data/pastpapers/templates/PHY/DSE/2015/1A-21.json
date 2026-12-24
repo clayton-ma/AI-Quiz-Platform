@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three conducting balls are suspended by insulating threads. Any two of them are found to attract each other if brought close to each other. Which conclusion below is correct?",
+  "choices": [
+   "Only one ball is uncharged while the other two carry like charges.",
+   "Only one ball is uncharged while the other two carry unlike charges.",
+   "Only one ball is charged.",
+   "All three balls are charged."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "If all three were charged, two would have like charges and repel. If only one were charged, the two neutral balls would not attract each other.",
+   "So one ball is neutral (attracted by induction to both) and the other two carry unlike charges."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

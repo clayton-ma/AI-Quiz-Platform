@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A photocell is connected to a d.c. source (accelerating the photoelectrons from cathode C to anode A). Monochromatic light is incident on cathode C of the photocell so that photoelectrons are emitted. The maximum kinetic energy of photoelectrons reaching anode A depends on\n(1) the kind of metal making the cathode surface.\n(2) the voltage of the d.c. source.\n(3) the intensity of the monochromatic light used.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At A: $KE_{max} = (hf - \\phi) + eV$.",
+   "It depends on the work function (the metal) and the source voltage V; intensity only changes the number of electrons."
+  ]
+ }
+}

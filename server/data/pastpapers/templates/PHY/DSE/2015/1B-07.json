@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     650,
+     532,
+     600,
+     633
+    ]
+   },
+   "a": {
+    "choice": [
+     0.325,
+     0.25,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "D": {
+    "choice": [
+     3,
+     2,
+     2.5,
+     1.5
+    ]
+   },
+   "dy": {
+    "expr": "lam*1e-9*D/(a*1e-3)"
+   }
+  },
+  "original": {
+   "lam": 650,
+   "a": 0.325,
+   "D": 3
+  },
+  "stem": "Interference of light and water waves.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "A laser light beam of wavelength {{lam}} nm is incident normally on a pair of slits separated by a = {{a}} mm. An interference pattern is observed on a screen at a distance D = {{D|sfz(2)}} m from the slits. What is the separation between adjacent first- and second-order bright fringes?",
+    "answer": "{{dy*1000|sf(3)}} mm",
+    "steps": [
+     "$\\Delta y = \\dfrac{\\lambda D}{a} = \\dfrac{({{lam}} \\times 10^{-9})({{D}})}{ {{a}} \\times 10^{-3}} = {{dy|sci(3)}}$ m $= {{dy*1000|sf(3)}}$ mm."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The slits are replaced by two small LEDs separated by 6 mm, both emitting light of wavelength {{lam}} nm. State and explain what you would expect to see on the screen.",
+    "answer": "Uniform illumination: the LEDs are incoherent.",
+    "steps": [
+     "The screen is uniformly illuminated (no stable fringes).",
+     "The two LEDs are independent sources with no fixed phase relationship (incoherent), so any interference pattern changes too rapidly to be seen."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Circular water waves in a ripple tank come from two point sources $S_1$ and $S_2$, 40 mm apart, driven by the same vibrator; the wavelength is 10 mm. Describe the lines of all points P with path difference $PS_1 - PS_2$ equal to 10 mm ($L_1$) and 20 mm ($L_2$), and state the kind of interference that occurs at these points.",
+    "answer": "Two hyperbola-shaped curves on the $S_2$ side of the centre line, through crest-crest crossings; constructive interference.",
+    "steps": [
+     "The points with a constant path difference lie on a hyperbola-like curve curving away from the perpendicular bisector of $S_1S_2$, towards $S_2$; $L_2$ (20 mm) lies further from the bisector than $L_1$ (10 mm).",
+     "Path differences of 1λ and 2λ mean the waves arrive in phase: constructive interference."
+    ]
+   },
+   {
+    "label": "d(i)",
+    "marks": 1,
+    "text": "If the interference pattern is observed along a line XY at 50 mm from the sources, the first- and second-order maxima are measured at about 14 mm and 31 mm from the centre line. What is the separation Δy between them?",
+    "answer": "17 mm",
+    "steps": [
+     "Δy = 31 mm − 14 mm = 17 mm."
+    ]
+   },
+   {
+    "label": "d(ii)",
+    "marks": 2,
+    "text": "However, using the calculation method in (a) would obtain 12.5 mm for this separation. Why does this calculated value differ from the measurement in (d)(i)?",
+    "answer": "D ≫ a is not satisfied, so the small-angle approximation fails.",
+    "steps": [
+     "The formula $\\Delta y = \\dfrac{\\lambda D}{a} = \\dfrac{10 \\times 50}{40} = 12.5$ mm uses $\\sin\\theta \\approx \\tan\\theta$, valid only when $D \\gg a$ (and $D \\gg y$).",
+     "Here D = 50 mm is comparable with a = 40 mm, so the angles are large and the approximation fails."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "a": {
+    "expr": "[20, 10, 20, 30, 10, 20, 10, 30, 20, 10][ti]"
+   },
+   "b": {
+    "expr": "[40, 40, 50, 50, 30, 60, 50, 40, 30, 20][ti]"
+   },
+   "Tm": {
+    "expr": "[60, 70, 80, 70, 50, 70, 60, 60, 50, 40][ti]"
+   },
+   "g1": {
+    "expr": "gcd(Tm - b, Tm - a)"
+   },
+   "g2": {
+    "expr": "gcd(Tm, a)"
+   },
+   "g3": {
+    "expr": "gcd(b, Tm)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "Tm/a != (Tm-a)/(Tm-b) and b/Tm != (Tm-a)/(Tm-b) and Tm/a != (Tm-b)/(Tm-a)"
+  ],
+  "stem": "Two objects X and Y are made of the same material. They are heated separately by heaters of the same power. The graph shows the variation of temperature θ of X and Y with time t: X starts at {{a}} °C, Y starts at {{b}} °C, and both reach {{Tm}} °C at the same instant. What is the ratio of mass of X to that of Y?",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -1.3,
+    6.6,
+    -14,
+    108
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      102
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -7
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      105
+     ],
+     "text": "θ / °C"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -7
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "a"
+     ],
+     "to": [
+      4.5,
+      "a + (Tm - a)*1.5"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "b"
+     ],
+     "to": [
+      4.5,
+      "b + (Tm - b)*1.5"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "Tm"
+     ],
+     "to": [
+      5,
+      "Tm"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      "a"
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      "b"
+     ],
+     "text": "{{b}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      "Tm"
+     ],
+     "text": "{{Tm}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      "a + (Tm - a)*1.5 + 6"
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      "b + (Tm - b)*1.5"
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{Tm/g2}} : {{a/g2}}",
+   "{{(Tm-a)/g1}} : {{(Tm-b)/g1}}",
+   "{{(Tm-b)/g1}} : {{(Tm-a)/g1}}",
+   "{{b/g3}} : {{Tm/g3}}"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Same power for the same time, so both receive the same energy: $m_Xc({{Tm}} - {{a}}) = m_Yc({{Tm}} - {{b}})$.",
+   "$m_X : m_Y = {{Tm - b}} : {{Tm - a}} = {{(Tm-b)/g1}} : {{(Tm-a)/g1}}$."
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A satellite is orbiting the Earth at a distance h from the Earth's surface. What is the gain in gravitational potential energy of the satellite in the orbit with respect to the Earth's surface? (m = mass of the satellite, R = radius of the Earth, g = acceleration due to gravity on the Earth's surface)",
+  "choices": [
+   "$mgh\\left(\\dfrac{R}{R+h}\\right)$",
+   "$mgh\\left(\\dfrac{R}{R+h}\\right)^2$",
+   "$mgh\\left(\\dfrac{R+h}{R}\\right)$",
+   "$mgh\\left(\\dfrac{R+h}{R}\\right)^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\Delta U = GMm\\left(\\dfrac{1}{R} - \\dfrac{1}{R+h}\\right) = \\dfrac{GMmh}{R(R+h)}$.",
+   "With $GM = gR^2$: $\\Delta U = \\dfrac{gR^2mh}{R(R+h)} = mgh\\left(\\dfrac{R}{R+h}\\right)$."
+  ]
+ }
+}

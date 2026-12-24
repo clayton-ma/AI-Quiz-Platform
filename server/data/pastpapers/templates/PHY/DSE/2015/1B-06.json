@@ -1,0 +1,523 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n1": {
+    "choice": [
+     1.000261,
+     1.00027,
+     1.000255
+    ]
+   },
+   "n4": {
+    "choice": [
+     1.000221,
+     1.00023,
+     1.000215,
+     1.00021
+    ]
+   },
+   "h": {
+    "choice": [
+     1.5,
+     1.6,
+     1.7,
+     1.4
+    ]
+   },
+   "th": {
+    "expr": "asin(n4/n1)*180/pi"
+   },
+   "Ld": {
+    "expr": "h*tan(th*pi/180)"
+   }
+  },
+  "original": {
+   "n1": 1.000261,
+   "n4": 1.000221,
+   "h": 1.5
+  },
+  "constraints": [
+   "n1 - n4 > 0.00002"
+  ],
+  "stem": "A mirage is often seen on highways during hot summers: pools of water seem to cover the roadway far ahead. The refractive index of cool air is greater than that of hot air near the road. Air of different temperatures is modelled as parallel horizontal layers with refractive indices $n_1$ (top, at the observer's eye) to $n_4$ (bottom, hot air next to the road); $\\theta_1, \\theta_2, \\theta_3, \\theta_4$ are the angles of incidence at the boundaries. A light ray from a distant object travels down from the observer's eye level, is totally reflected at R near the road and reaches the observer's eye at height h; the apparent water W is a horizontal distance L away.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.5,
+    10.5,
+    -0.6,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      0
+     ],
+     "to": [
+      0.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0
+     ],
+     "to": [
+      0.55,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2000000000000002,
+      0
+     ],
+     "to": [
+      0.9500000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0
+     ],
+     "to": [
+      1.35,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      1.75,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      2.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.8000000000000003,
+      0
+     ],
+     "to": [
+      2.5500000000000003,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      2.95,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      3.35,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      3.75,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0
+     ],
+     "to": [
+      4.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.800000000000001,
+      0
+     ],
+     "to": [
+      4.550000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.200000000000001,
+      0
+     ],
+     "to": [
+      4.950000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6000000000000005,
+      0
+     ],
+     "to": [
+      5.3500000000000005,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.000000000000001,
+      0
+     ],
+     "to": [
+      5.750000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.4,
+      0
+     ],
+     "to": [
+      6.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.800000000000001,
+      0
+     ],
+     "to": [
+      6.550000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.200000000000001,
+      0
+     ],
+     "to": [
+      6.950000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.6000000000000005,
+      0
+     ],
+     "to": [
+      7.3500000000000005,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      7.750000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.4,
+      0
+     ],
+     "to": [
+      8.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.8,
+      0
+     ],
+     "to": [
+      8.55,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9.200000000000001,
+      0
+     ],
+     "to": [
+      8.950000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9.600000000000001,
+      0
+     ],
+     "to": [
+      9.350000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.000000000000002,
+      0
+     ],
+     "to": [
+      9.750000000000002,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.45
+     ],
+     "to": [
+      10,
+      0.45
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.9
+     ],
+     "to": [
+      10,
+      0.9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.35
+     ],
+     "to": [
+      10,
+      1.35
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0.2,
+       1.8
+      ],
+      [
+       3.5,
+       1.35
+      ],
+      [
+       4.3,
+       0.9
+      ],
+      [
+       4.7,
+       0.45
+      ],
+      [
+       5,
+       0.15
+      ],
+      [
+       5.3,
+       0.45
+      ],
+      [
+       5.7,
+       0.9
+      ],
+      [
+       6.5,
+       1.35
+      ],
+      [
+       9.8,
+       1.8
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.35
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.8,
+      2.05
+     ],
+     "text": "eye"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      2.05
+     ],
+     "text": "ray from distant object"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      1.55
+     ],
+     "text": "n₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      1.1
+     ],
+     "text": "n₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      0.65
+     ],
+     "text": "n₃"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      0.22
+     ],
+     "text": "n₄ (hot air)"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "State ONE essential condition for a mirage to be observed.",
+    "answer": "A high temperature gradient above the road (or long light paths / total internal reflection).",
+    "steps": [
+     "A large temperature difference over a short height (high temperature gradient), and light paths that are long enough, so that the ray bends enough to be totally reflected."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Deduce the relationship between $\\theta_1$, $\\theta_4$ and the refractive indices $n_1$, $n_4$. For total internal reflection just to occur at R, $\\theta_4$ can be taken as 90°. Hence, find the corresponding value of $\\theta_1$ if $n_1$ = {{n1}} and $n_4$ = {{n4}}.",
+    "answer": "$n_1\\sin\\theta_1 = n_4\\sin\\theta_4$; $\\theta_1$ = {{th|sf(4)}}°",
+    "steps": [
+     "Snell's law at each boundary: $n_1\\sin\\theta_1 = n_2\\sin\\theta_2 = n_3\\sin\\theta_3 = n_4\\sin\\theta_4$.",
+     "With $\\theta_4 = 90°$: $\\sin\\theta_1 = \\dfrac{n_4}{n_1} = \\dfrac{ {{n4}} }{ {{n1}} }$.",
+     "$\\theta_1 = {{th|sf(5)}}° \\approx {{th|sf(4)}}°$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find L if h = {{h}} m. (Treat the ray as a straight line from W to the eye at the angle $\\theta_1$ to the vertical.)",
+    "answer": "{{Ld|sf(3)}} m",
+    "steps": [
+     "The ray makes an angle $90° - \\theta_1 = {{90 - th|sf(3)}}°$ with the horizontal: $\\tan(90° - \\theta_1) = \\dfrac{h}{L}$.",
+     "$L = h\\tan\\theta_1 = {{h}} \\times \\tan {{th|sf(5)}}° = {{Ld|sf(3)}}$ m."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "A thirsty traveller in a vast desert sees similar mirages such that a 'water source' appears at W which is distance L away. If he walks a distance L towards that 'water source', how far would the 'water source' appear to him? Explain your answer.",
+    "answer": "Still {{Ld|sf(3)}} m away.",
+    "steps": [
+     "The 'water' is an image of the sky formed by rays totally reflected at the same fixed angle, which depends only on the air layers.",
+     "As long as the conditions stay the same, the 'water source' always appears the same distance L ≈ {{Ld|sf(3)}} m ahead of him."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

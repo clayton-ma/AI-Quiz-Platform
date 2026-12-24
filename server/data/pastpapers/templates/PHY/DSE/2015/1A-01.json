@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A driver turns off the engine after parking his car outdoors under the sun. Two hours later when getting into the car, he feels that the inside of the car is far hotter than outside. The best explanation is",
+  "choices": [
+   "the car's engine is still generating heat after the engine has been switched off.",
+   "the car's metal parts absorb infra-red radiation at a faster rate than the surroundings.",
+   "the glass windows of the car trap infra-red radiation and a greenhouse effect results.",
+   "the surrounding air is a good insulator of heat which reduces heat loss by conduction."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Sunlight passes through the windows and warms the inside of the car.",
+   "The warm interior emits long-wavelength infra-red, which the glass does not let out easily, so energy is trapped (greenhouse effect)."
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

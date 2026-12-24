@@ -1,0 +1,588 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "An object O placed in front of a concave lens forms an image I as shown. F and F′ are the foci of the lens. Which ray diagram is correct? (Dashed lines are construction lines.)",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": true,
+     "view": [
+      -3.6,
+      3,
+      -1.6,
+      2.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -3.4,
+        0
+       ],
+       "to": [
+        2.8,
+        0
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "lens",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.4
+       ],
+       "concave": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        0
+       ],
+       "to": [
+        -3,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.25,
+        0.7
+       ],
+       "text": "O"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        -1,
+        0.4
+       ],
+       "arrow": true,
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -1,
+        -0.3
+       ],
+       "text": "I"
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.6,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "point",
+       "at": [
+        1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -0.3
+       ],
+       "text": "F′"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        1.2
+       ],
+       "to": [
+        0,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1.2
+       ],
+       "to": [
+        1.5,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.5,
+        0
+       ],
+       "to": [
+        2.4,
+        -0.72
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": true,
+     "view": [
+      -3.6,
+      3,
+      -1.6,
+      2.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -3.4,
+        0
+       ],
+       "to": [
+        2.8,
+        0
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "lens",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.4
+       ],
+       "concave": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        0
+       ],
+       "to": [
+        -3,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.25,
+        0.7
+       ],
+       "text": "O"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        -1,
+        0.4
+       ],
+       "arrow": true,
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -1,
+        -0.3
+       ],
+       "text": "I"
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.6,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "point",
+       "at": [
+        1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -0.3
+       ],
+       "text": "F′"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        1.2
+       ],
+       "to": [
+        0,
+        1.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1.2
+       ],
+       "to": [
+        1.4,
+        2.32
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.5,
+        0
+       ],
+       "to": [
+        0,
+        1.2
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": true,
+     "view": [
+      -3.6,
+      3,
+      -1.6,
+      2.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -3.4,
+        0
+       ],
+       "to": [
+        2.8,
+        0
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "lens",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.4
+       ],
+       "concave": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        0
+       ],
+       "to": [
+        -3,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.25,
+        0.7
+       ],
+       "text": "O"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        -1,
+        0.4
+       ],
+       "arrow": true,
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -1,
+        -0.3
+       ],
+       "text": "I"
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.6,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "point",
+       "at": [
+        1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -0.3
+       ],
+       "text": "F′"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        1.2
+       ],
+       "to": [
+        0,
+        0.4
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.4
+       ],
+       "to": [
+        2.6,
+        0.4
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.5,
+        0
+       ],
+       "to": [
+        -3,
+        1.2
+       ],
+       "dashed": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 230,
+     "equal": true,
+     "view": [
+      -3.6,
+      3,
+      -1.6,
+      2.5
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -3.4,
+        0
+       ],
+       "to": [
+        2.8,
+        0
+       ]
+      },
+      {
+       "type": "component",
+       "kind": "lens",
+       "from": [
+        0,
+        -1.4
+       ],
+       "to": [
+        0,
+        1.4
+       ],
+       "concave": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        0
+       ],
+       "to": [
+        -3,
+        1.2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -3.25,
+        0.7
+       ],
+       "text": "O"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        -1,
+        0.4
+       ],
+       "arrow": true,
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        -1,
+        -0.3
+       ],
+       "text": "I"
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.6,
+        -0.3
+       ],
+       "text": "F"
+      },
+      {
+       "type": "point",
+       "at": [
+        1.5,
+        0
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.5,
+        -0.3
+       ],
+       "text": "F′"
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        1.2
+       ],
+       "to": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2.4,
+        -0.4
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "For a concave lens, a ray parallel to the axis is refracted away from the axis as if it came from the near focus F: diagram B (its backward extension passes through the top of I).",
+   "A bends the parallel ray through F′ (convex-lens behaviour); C uses the convex-lens rule for a ray towards F; D bends the ray through the optical centre, which should pass straight on."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

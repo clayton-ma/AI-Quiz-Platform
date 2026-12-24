@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "S": {
+    "expr": "[32, 32, 32, 25.6, 25.6, 25.6][ti]"
+   },
+   "N": {
+    "expr": "[512, 256, 1024, 512, 256, 128][ti]"
+   },
+   "pa": {
+    "expr": "(S*10/N)^2"
+   },
+   "k": {
+    "expr": "log(N/128)/log(2)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The image of a computed tomography (CT) scan is of size {{S}} cm × {{S}} cm and the size of each pixel of the image is {{pa|sf(3)}} mm$^2$. Which matrix size below corresponds to the resolution of this CT scan image?",
+  "choices": [
+   "128 × 128",
+   "256 × 256",
+   "512 × 512",
+   "1024 × 1024"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Pixel side $= \\sqrt{ {{pa|sf(3)}} } = {{S*10/N|sf(3)}}$ mm.",
+   "Pixels per side $= \\dfrac{ {{S*10}} }{ {{S*10/N|sf(3)}} } = {{N}}$: a {{N}} × {{N}} matrix."
+  ]
+ }
+}

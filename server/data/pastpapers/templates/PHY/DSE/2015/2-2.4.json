@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "H": {
+    "choice": [
+     10,
+     8,
+     12,
+     15
+    ]
+   },
+   "D": {
+    "choice": [
+     10,
+     15,
+     20,
+     8
+    ]
+   },
+   "lam": {
+    "choice": [
+     500,
+     550,
+     450
+    ]
+   },
+   "s": {
+    "expr": "lam*1e-9*H*1e3/(D/100)"
+   }
+  },
+  "original": {
+   "H": 10,
+   "D": 10,
+   "lam": 500
+  },
+  "stem": "A spy aircraft is cruising at a height of {{H}} km above the Earth's surface. It is equipped with a camera having an objective lens of aperture {{D}} cm. Estimate the minimum separation of two small objects on the Earth's surface to be distinguished by this camera. Assume that both objects emit light of wavelength {{lam}} nm.",
+  "choices": [
+   {
+    "text": "{{s|sf(3)}} m",
+    "value": "s"
+   },
+   {
+    "text": "{{1.22*s|sf(3)}} m",
+    "value": "1.22*s"
+   },
+   {
+    "text": "{{2*s|sf(3)}} m",
+    "value": "2*s"
+   },
+   {
+    "text": "{{2.44*s|sf(3)}} m",
+    "value": "2.44*s"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Rayleigh criterion: $\\theta = \\dfrac{1.22\\lambda}{D} = \\dfrac{1.22 \\times {{lam}} \\times 10^{-9}}{ {{D/100}} } = {{1.22*lam*1e-9/(D/100)|sci(3)}}$ rad.",
+   "Separation $= \\theta H = {{1.22*lam*1e-9/(D/100)|sci(3)}} \\times {{H*1000}} = {{1.22*s|sf(3)}}$ m."
+  ]
+ }
+}

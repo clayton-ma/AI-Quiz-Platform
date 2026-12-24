@@ -1,0 +1,211 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two pulses of the same shape travel to the right along a stretched string with one end fixed to the wall: the first is upright (a vertical rise then a sloping fall) and the second is inverted. Which of the following can be the resultant waveform at different instants later?",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -0.5,
+    15.5,
+    -4.2,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3.2,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       7.2,
+       -1
+      ],
+      [
+       7.2,
+       0
+      ],
+      [
+       8.4,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.4,
+      -1.2
+     ],
+     "to": [
+      8.4,
+      1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      1.4
+     ],
+     "to": [
+      2.8,
+      1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.4,
+      -1.4
+     ],
+     "to": [
+      7.2,
+      -1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       -3.5
+      ],
+      [
+       3,
+       -3.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -2.5
+     ],
+     "text": "(1)"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       5,
+       -3.5
+      ],
+      [
+       6,
+       -3.5
+      ],
+      [
+       7.2,
+       -2.5
+      ],
+      [
+       7.2,
+       -3.5
+      ],
+      [
+       7.6,
+       -3.5
+      ],
+      [
+       7.6,
+       -2.5
+      ],
+      [
+       8.8,
+       -3.5
+      ],
+      [
+       9.6,
+       -3.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.3,
+      -1.9
+     ],
+     "text": "(2)"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       11,
+       -3.5
+      ],
+      [
+       12,
+       -3.5
+      ],
+      [
+       12,
+       -2.5
+      ],
+      [
+       13.2,
+       -2.5
+      ],
+      [
+       13.2,
+       -3.5
+      ],
+      [
+       14.4,
+       -3.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      12.6,
+      -1.9
+     ],
+     "text": "(3)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "At the fixed end the inverted pulse is reflected upside down, so it returns upright, travelling left with its shape reversed.",
+   "Two upright pulses can never cancel to a flat string: (1) is impossible.",
+   "When they partly overlap, waveform (2) can occur; when they exactly overlap, the rising slope of one fills the falling slope of the other, giving the rectangle (3)."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

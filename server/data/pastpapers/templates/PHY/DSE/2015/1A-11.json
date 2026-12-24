@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The gravitational force exerted on the Earth by the Sun is $F_0$. The gravitational force exerted on the Sun by the Earth is",
+  "choices": [
+   "equal to $F_0$ and in the same direction.",
+   "equal to $F_0$ and in the opposite direction.",
+   "much smaller than $F_0$ and in the same direction.",
+   "much smaller than $F_0$ and in the opposite direction."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The two forces are an action–reaction pair (Newton's third law): equal in magnitude and opposite in direction."
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The following radioactive sources are all non-toxic and readily absorbed by a certain organ. Which one is the most suitable to be used as a tracer for radionuclide imaging of that organ?",
+  "choices": [
+   "a γ-source of half-life 16 hours",
+   "a γ-source of half-life 8 months",
+   "a β-source of half-life 20 seconds",
+   "a β-source of half-life 12 hours"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "γ-rays escape the body to reach the gamma camera, while β particles are absorbed and cause damage.",
+   "A half-life of hours is long enough to complete the scan but short enough to limit the dose: 16 hours."
+  ]
+ }
+}

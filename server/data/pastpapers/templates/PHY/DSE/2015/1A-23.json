@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "b": {
+    "choice": [
+     1,
+     2
+    ]
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 1
+  },
+  "stem": "Point charges $+{{a == 1 ? '' : a}}Q$ and $-{{a == 1 ? '' : a}}Q$ are fixed respectively at two vertices of an equilateral triangle with sides of length L. What is the minimum energy required for bringing another point charge $+{{b == 1 ? '' : b}}Q$ from infinity to the third vertex?",
+  "figure": {
+   "width": 150,
+   "equal": true,
+   "view": [
+    -0.8,
+    2.8,
+    -0.5,
+    2.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1.73
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      0.15
+     ],
+     "text": "+"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.15
+     ],
+     "text": "−"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      1
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      1
+     ],
+     "text": "L"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "0",
+   "$\\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{ {{a*b == 1 ? '' : a*b}}Q^2}{L}\\right)$",
+   "$\\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{ {{2*a*b}}Q^2}{L}\\right)$",
+   "$\\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{ {{3*a*b}}Q^2}{L}\\right)$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Potential at the third vertex: $V = \\dfrac{1}{4\\pi\\varepsilon_0}\\left(\\dfrac{ {{a}}Q}{L} - \\dfrac{ {{a}}Q}{L}\\right) = 0$.",
+   "Work needed = qV = 0."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two waves P and Q travel in the same direction and meet at a point. The graph shows the variation of the displacement of each wave with time at that point. Which of the following statements is/are correct?\n(1) P and Q have the same frequency.\n(2) The oscillation due to P is in anti-phase with that due to Q.\n(3) The amplitude of the resultant wave at that point is four times the amplitude of P.",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -0.6,
+    9.2,
+    -3.6,
+    3.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.3
+     ],
+     "to": [
+      0,
+      3.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      3.6
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      -0.5
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.4
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "sin(pi*x/2)",
+     "domain": [
+      0,
+      8
+     ]
+    },
+    {
+     "type": "function",
+     "y": "3*sin(pi*x/2 - pi/2)",
+     "domain": [
+      0,
+      8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      1.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      3.3
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Both have the same period, so the same frequency: (1) correct.",
+   "Q reaches its peaks a quarter period after P, so they are not in anti-phase: (2) wrong.",
+   "They are not in phase, so the resultant amplitude is less than 1 + 3 = 4 times P's amplitude: (3) wrong."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

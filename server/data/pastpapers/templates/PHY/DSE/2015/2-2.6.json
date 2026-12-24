@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "col": {
+    "expr": "['green', 'red', 'violet'][ti]"
+   },
+   "lam": {
+    "expr": "[558, 630, 428][ti]"
+   },
+   "E": {
+    "expr": "6.63e-34*3e8/(lam*1e-9)"
+   },
+   "v": {
+    "expr": "sqrt(2*E/9.11e-31)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Aurora Borealis (Northern lights) are often observed in skies at high latitudes. When energetic electrons from outer space collide with atoms in the upper atmosphere, the atoms are excited. The subsequent emission of light is usually {{col}} light of wavelength {{lam}} nm. The minimum speed of these energetic electrons is of order of magnitude",
+  "choices": [
+   "$10^2$ m s$^{-1}$.",
+   "$10^4$ m s$^{-1}$.",
+   "$10^6$ m s$^{-1}$.",
+   "$10^8$ m s$^{-1}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Photon energy $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^8)}{ {{lam}} \\times 10^{-9}} = {{E|sci(3)}}$ J; the electron must give at least this energy.",
+   "$\\tfrac{1}{2}m_ev^2 = E \\Rightarrow v = \\sqrt{\\dfrac{2({{E|sci(3)}})}{9.11 \\times 10^{-31}}} = {{v|sci(2)}}$ m s$^{-1}$, of order $10^6$ m s$^{-1}$."
+  ]
+ }
+}

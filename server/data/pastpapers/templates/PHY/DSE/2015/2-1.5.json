@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When the Earth lines up with the Sun and Mars as shown (Earth between them, both orbiting anticlockwise viewed from above the north pole), how does Mars appear to move across the night sky as viewed from Earth?",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -3.4,
+    3.8,
+    -3.4,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.5
+     ],
+     "text": "Sun"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.45
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      0.5
+     ],
+     "text": "Mars"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.73,
+      -1
+     ],
+     "to": [
+      1.5,
+      -1.32
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      -1.5
+     ],
+     "to": [
+      2.3,
+      -1.93
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Mars moves from west to east against the background stars.",
+   "Mars moves from east to west against the background stars.",
+   "Mars does not move against the background stars.",
+   "The movement of Mars cannot be determined because the east and west directions are not known."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The Earth moves faster on its inner orbit and overtakes Mars at this position (opposition).",
+   "So Mars appears to move backwards (retrograde), from east to west against the background stars."
+  ]
+ }
+}
