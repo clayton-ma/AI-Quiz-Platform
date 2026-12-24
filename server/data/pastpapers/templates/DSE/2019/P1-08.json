@@ -78,10 +78,10 @@
    "width": 300,
    "axes": false,
    "view": [
-    -1.2,
-    1.2,
-    -1.2,
-    1.2
+    -1.15,
+    1.15,
+    -1.1,
+    1.1
    ],
    "points": {
     "O": [
@@ -158,14 +158,6 @@
      "from": "PA",
      "to": "PB",
      "label": "{{B}}°"
-    },
-    {
-     "type": "text",
-     "at": [
-      0,
-      -1.15
-     ],
-     "text": "Distribution of the numbers of rings owned by the girls in the group"
     }
    ]
   },
