@@ -2,7 +2,8 @@ import { createElement, Fragment, memo } from "react";
 import katex from "katex";
 import "katex/dist/katex.min.css";
 
-const MATH = /(\$\$[\s\S]+?\$\$|\$[^$]+?\$)/g;
+// Inline math may contain an escaped dollar (\$ for money), which must not end it.
+const MATH = /(\$\$[\s\S]+?\$\$|\$(?:\\[\s\S]|[^$\\])+?\$)/g;
 
 function renderMath(src, display) {
   return katex.renderToString(src, { displayMode: display, throwOnError: false, strict: "ignore" });
