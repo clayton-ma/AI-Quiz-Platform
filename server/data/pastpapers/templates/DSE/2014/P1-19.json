@@ -124,16 +124,9 @@
       8,
       2
      ]
-    },
-    {
-     "type": "text",
-     "at": [
-      4,
-      -0.6
-     ],
-     "text": "Figure 8"
     }
-   ]
+   ],
+   "caption": "Figure 8"
   },
   "parts": [
    {

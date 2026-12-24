@@ -78,16 +78,9 @@
       52
      ],
      "text": "L₂"
-    },
-    {
-     "type": "text",
-     "at": [
-      100,
-      -18
-     ],
-     "text": "Figure 7"
     }
-   ]
+   ],
+   "caption": "Figure 7"
   },
   "parts": [
    {

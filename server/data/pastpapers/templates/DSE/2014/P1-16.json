@@ -175,16 +175,9 @@
       0.35
      ],
      "text": "..."
-    },
-    {
-     "type": "text",
-     "at": [
-      5.5,
-      -0.7
-     ],
-     "text": "Figure 5"
     }
-   ]
+   ],
+   "caption": "Figure 5"
   },
   "answer": "${{m}}$",
   "steps": [

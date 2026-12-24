@@ -71,16 +71,9 @@
      "type": "segment",
      "from": "B",
      "to": "D"
-    },
-    {
-     "type": "text",
-     "at": [
-      "AC/2",
-      "-0.12*AC"
-     ],
-     "text": "Figure 1"
     }
-   ]
+   ],
+   "caption": "Figure 1"
   },
   "parts": [
    {

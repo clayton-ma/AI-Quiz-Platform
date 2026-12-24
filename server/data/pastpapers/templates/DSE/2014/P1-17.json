@@ -173,16 +173,9 @@
       "N",
       "M"
      ]
-    },
-    {
-     "type": "text",
-     "at": [
-      3,
-      -0.6
-     ],
-     "text": "Figure 6"
     }
-   ]
+   ],
+   "caption": "Figure 6"
   },
   "parts": [
    {
