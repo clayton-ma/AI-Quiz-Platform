@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c0": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "s": {
+    "int": [
+     5,
+     30
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "A2": {
+    "expr": "p*(1 + m^2)"
+   },
+   "B0": {
+    "expr": "2*p*m*c0 + q*m"
+   },
+   "cst": {
+    "expr": "p*c0^2 + q*c0 - s"
+   },
+   "k": {
+    "expr": "-2*h*A2 - B0"
+   }
+  },
+  "original": {
+   "m": 3,
+   "c0": -2,
+   "p": 5,
+   "q": 4,
+   "s": 20,
+   "h": 2
+  },
+  "constraints": [
+   "cst < 0",
+   "k != 0"
+  ],
+  "stem": "Let $k$ be a constant. The straight line ${{m|coef}}x-y{{c0|signed}}=0$ and the circle ${{p}}x^2+{{p}}y^2+kx{{q|sc}}y-{{s}}=0$ intersect at the points $P$ and $Q$. If the $x$-coordinate of the mid-point of $PQ$ is ${{h}}$, find $k$.",
+  "choices": [
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{-h*A2 - B0}}$",
+    "value": "-h*A2 - B0"
+   },
+   {
+    "text": "${{h*A2 - B0}}$",
+    "value": "h*A2 - B0"
+   },
+   {
+    "text": "${{2*h*A2 - B0}}$",
+    "value": "2*h*A2 - B0"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Substitute $y={{m|coef}}x{{c0|signed}}$: ${{A2}}x^2+(k{{B0|signed}})x{{cst|signed}}=0$.",
+   "Sum of roots $=-\\dfrac{k{{B0|signed}}}{ {{A2}} }=2({{h}})\\Rightarrow k={{k}}$"
+  ]
+ }
+}

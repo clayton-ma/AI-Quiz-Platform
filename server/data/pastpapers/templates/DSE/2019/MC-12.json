@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "a": {
+    "int": [
+     8,
+     30
+    ]
+   },
+   "t": {
+    "int": [
+     5,
+     50
+    ],
+    "step": 5
+   },
+   "A": {
+    "expr": "a*10"
+   },
+   "M": {
+    "expr": "A + q*t"
+   },
+   "B": {
+    "expr": "M + p*t"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "a": 14,
+   "t": 35
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "p != q"
+  ],
+  "stem": "The costs of tea of brand $A$ and brand $B$ are $\\${{A}}/\\text{kg}$ and $\\${{B}}/\\text{kg}$ respectively. If $x\\text{ kg}$ of tea of brand $A$ and $y\\text{ kg}$ of tea of brand $B$ are mixed so that the cost of the mixture is $\\${{M}}/\\text{kg}$, then $x:y=$",
+  "choices": [
+   "${{q}}:{{p}}$",
+   "${{p}}:{{q}}$",
+   "${{q^2}}:{{p^2}}$",
+   "${{p^2}}:{{q^2}}$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "${{A}}x+{{B}}y={{M}}(x+y)\\Rightarrow {{M - A}}x={{B - M}}y$",
+   "$x:y={{B - M}}:{{M - A}}={{p}}:{{q}}$"
+  ]
+ }
+}

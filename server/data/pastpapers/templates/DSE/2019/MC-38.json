@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "int": [
+     6,
+     20
+    ]
+   },
+   "OD": {
+    "expr": "R*sind(45)/sind(105)"
+   },
+   "tOCD": {
+    "expr": "R*OD*sind(30)/2"
+   },
+   "sec": {
+    "expr": "pi*R^2/12"
+   },
+   "tOBC": {
+    "expr": "R^2/4"
+   },
+   "sh": {
+    "expr": "round(sec - tOCD)"
+   },
+   "bcd": {
+    "expr": "round(tOBC - tOCD)"
+   },
+   "w1": {
+    "expr": "round(tOCD)"
+   },
+   "w2": {
+    "expr": "round(sec)"
+   },
+   "od": {
+    "expr": "OD/R"
+   }
+  },
+  "original": {
+   "R": 12
+  },
+  "constraints": [
+   "sh != bcd"
+  ],
+  "stem": "In the figure, $O$ is the centre of the sector $OABC$. It is given that $\\triangle OAB$ is an equilateral triangle. $AC$ and $OB$ intersect at the point $D$. If $OA={{R}}\\text{ cm}$ and $\\angle AOC=90^\\circ$, find the area of the shaded region $BCD$ correct to the nearest $\\text{cm}^2$.",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "B": [
+     "cosd(60)",
+     "sind(60)"
+    ],
+    "D": [
+     "od*cosd(60)",
+     "od*sind(60)"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      "C",
+      "D",
+      "B",
+      [
+       "cosd(66)",
+       "sind(66)"
+      ],
+      [
+       "cosd(72)",
+       "sind(72)"
+      ],
+      [
+       "cosd(78)",
+       "sind(78)"
+      ],
+      [
+       "cosd(84)",
+       "sind(84)"
+      ]
+     ]
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 1,
+     "from": 0,
+     "to": 90
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{sh}}\\text{ cm}^2$",
+    "value": "sh"
+   },
+   {
+    "text": "${{bcd}}\\text{ cm}^2$",
+    "value": "bcd"
+   },
+   {
+    "text": "${{w1}}\\text{ cm}^2$",
+    "value": "w1"
+   },
+   {
+    "text": "${{w2}}\\text{ cm}^2$",
+    "value": "w2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\angle BOC=90^\\circ-60^\\circ=30^\\circ$ and $\\angle OCD=45^\\circ$ ($OA=OC$), so $\\angle ODC=105^\\circ$.",
+   "$OD=\\dfrac{ {{R}}\\sin 45^\\circ}{\\sin 105^\\circ}\\approx {{OD|dp(4)}}\\text{ cm}$ (sine formula)",
+   "Area of $\\triangle OCD=\\dfrac12({{R}})(OD)\\sin 30^\\circ\\approx {{tOCD|dp(4)}}\\text{ cm}^2$; area of sector $OBC=\\pi({{R}})^2\\times\\dfrac{30}{360}\\approx {{sec|dp(4)}}\\text{ cm}^2$",
+   "Shaded area $\\approx {{sec - tOCD|dp(4)}}\\approx {{sh}}\\text{ cm}^2$"
+  ]
+ }
+}

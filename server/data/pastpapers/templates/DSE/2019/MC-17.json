@@ -1,0 +1,119 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     31,
+     42
+    ]
+   },
+   "e": {
+    "expr": "180 - 3*x"
+   },
+   "ans": {
+    "expr": "180 - 4*x"
+   },
+   "Dx": {
+    "expr": "2*cosd(x)^2"
+   },
+   "Dy": {
+    "expr": "2*cosd(x)*sind(x)"
+   },
+   "c": {
+    "expr": "(Dx^2 + Dy^2 - 1)/(2*(Dx - 1))"
+   }
+  },
+  "original": {
+   "x": 38
+  },
+  "stem": "In the figure, $ABC$ and $ADE$ are straight lines. It is given that $AB=BD$ and $BC=CD$. If $\\angle CDE={{e}}^\\circ$, then $\\angle ACD=$",
+  "figure": {
+   "width": 320,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     "c",
+     0
+    ],
+    "D": [
+     "Dx",
+     "Dy"
+    ],
+    "E": [
+     "1.25*Dx",
+     "1.25*Dy"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{e/2}}^\\circ$",
+    "value": "e/2"
+   },
+   {
+    "text": "${{x - 2}}^\\circ$",
+    "value": "x - 2"
+   },
+   {
+    "text": "${{x}}^\\circ$",
+    "value": "x"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let $\\angle BAD=y$. $\\angle BDA=y$ (base $\\angle$s, isos. $\\triangle$), so $\\angle CBD=2y$ (ext. $\\angle$ of $\\triangle$).",
+   "$\\angle CDB=\\angle CBD=2y$ (base $\\angle$s, isos. $\\triangle$).",
+   "$y+2y+{{e}}^\\circ=180^\\circ$ (adj. $\\angle$s on st. line), so $y={{x}}^\\circ$.",
+   "$\\angle ACD=180^\\circ-2(2y)={{ans}}^\\circ$ ($\\angle$ sum of $\\triangle BCD$)"
+  ]
+ }
+}

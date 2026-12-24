@@ -1,0 +1,128 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "X": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "Y": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "expr": "lcm(X, Y)*m"
+   },
+   "tx": {
+    "expr": "c/X"
+   },
+   "ty": {
+    "expr": "c/Y"
+   }
+  },
+  "original": {
+   "X": 5,
+   "Y": 3,
+   "m": 1
+  },
+  "constraints": [
+   "X > Y",
+   "c <= 40"
+  ],
+  "stem": "In the figure, the equation of the straight line $L$ is $ax+by+{{c}}=0$. Which of the following are true?\nI. $a>b$\nII. $a>-{{tx}}$\nIII. $b>-{{ty}}$",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1,
+    "1.45*X",
+    "-0.35*Y",
+    "1.3*Y"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O"
+   },
+   "points": {
+    "P": [
+     -0.8,
+     "0.82*Y + 0.8*0.82*Y/(1.15*X)"
+    ],
+    "Q": [
+     "1.4*X",
+     "0.82*Y - 1.4*X*0.82*Y/(1.15*X)"
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q",
+     "label": "L"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.12,
+      "Y"
+     ],
+     "to": [
+      0.12,
+      "Y"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      "Y"
+     ],
+     "text": "{{Y}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "X",
+      "-0.06*Y"
+     ],
+     "to": [
+      "X",
+      "0.06*Y"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "X",
+      "-0.18*Y"
+     ],
+     "text": "{{X}}"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y$-intercept $=-\\dfrac{ {{c}} }{b}$: from the figure $0<-\\dfrac{ {{c}} }{b}<{{Y}}$, so $b<-{{ty}}$ (III is false).",
+   "$x$-intercept $=-\\dfrac{ {{c}} }{a}>{{X}}$, so $-{{tx}}<a<0$ (II is true).",
+   "So $a>-{{tx}}>-{{ty}}>b$ (I is true)."
+  ]
+ }
+}

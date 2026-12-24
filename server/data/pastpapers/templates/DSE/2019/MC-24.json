@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "k": {
+    "expr": "-b*c/a"
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 2,
+   "c": 12,
+   "d": 6
+  },
+  "constraints": [
+   "abs(k/2 - round(k/2)) < 1e-9",
+   "gcd(a, b) == 1"
+  ],
+  "stem": "Find the constant $k$ such that the straight lines ${{a}}x+{{b|coef}}y+k=0$ and $kx+{{c}}y-{{d}}=0$ are perpendicular to each other.",
+  "choices": [
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{k/2}}$",
+    "value": "k/2"
+   },
+   {
+    "text": "${{-k/2}}$",
+    "value": "-k/2"
+   },
+   {
+    "text": "${{-k}}$",
+    "value": "-k"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Slopes: $-\\dfrac{ {{a}} }{ {{b}} }$ and $-\\dfrac{k}{ {{c}} }$.",
+   "$\\left(-\\dfrac{ {{a}} }{ {{b}} }\\right)\\left(-\\dfrac{k}{ {{c}} }\\right)=-1\\Rightarrow k={{k}}$"
+  ]
+ }
+}

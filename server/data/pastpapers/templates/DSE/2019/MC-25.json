@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -9,
+     -1
+    ]
+   },
+   "q": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "y": {
+    "expr": "p + h"
+   }
+  },
+  "original": {
+   "p": -5,
+   "q": -2,
+   "h": 9
+  },
+  "constraints": [
+   "y != 0",
+   "abs(y) != abs(q)"
+  ],
+  "stem": "The coordinates of the point $A$ are $({{p}}, {{q}})$. $A$ is translated rightwards by ${{h}}$ units to the point $B$. $B$ is then rotated anticlockwise about the origin through $90^\\circ$ to the point $C$. Find the $y$-coordinate of $C$.",
+  "choices": [
+   {
+    "text": "${{-y}}$",
+    "value": "-y"
+   },
+   {
+    "text": "${{q}}$",
+    "value": "q"
+   },
+   {
+    "text": "${{-q}}$",
+    "value": "-q"
+   },
+   {
+    "text": "${{y}}$",
+    "value": "y"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$B=({{y}}, {{q}})$",
+   "Rotating $(x, y)$ anticlockwise about $O$ through $90^\\circ$ gives $(-y, x)$, so $C=({{-q}}, {{y}})$. The $y$-coordinate is ${{y}}$."
+  ]
+ }
+}

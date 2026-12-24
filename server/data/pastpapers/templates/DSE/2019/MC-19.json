@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     19
+    ]
+   },
+   "a": {
+    "expr": "[18, 15, 9, 16, 35, 20, 36, 21, 48, 10, 32, 32, 45, 45, 40, 56, 48, 30, 42][ti]"
+   },
+   "h": {
+    "expr": "[24, 8, 12, 12, 12, 15, 15, 20, 20, 24, 24, 24, 24, 24, 30, 33, 36, 40, 40][ti]"
+   },
+   "c": {
+    "expr": "[10, 6, 5, 9, 9, 8, 20, 15, 21, 7, 7, 18, 10, 32, 16, 44, 15, 9, 30][ti]"
+   },
+   "ad": {
+    "expr": "[30, 17, 15, 20, 37, 25, 39, 29, 52, 26, 40, 40, 51, 51, 50, 65, 60, 50, 58][ti]"
+   },
+   "bc": {
+    "expr": "[26, 10, 13, 15, 15, 17, 25, 25, 29, 25, 25, 30, 26, 40, 34, 55, 39, 41, 50][ti]"
+   },
+   "X1": {
+    "expr": "(a + c)*h/2"
+   },
+   "X2": {
+    "expr": "(a + c)*bc/2"
+   },
+   "X3": {
+    "expr": "(a + c)*ad/2"
+   },
+   "X4": {
+    "expr": "(a + h)*h/2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "X4 != X3",
+   "X4 != X2"
+  ],
+  "stem": "In the figure, $ABCD$ is a trapezium with $AB\\parallel DC$ and $\\angle ABD=90^\\circ$. If $AB={{a}}\\text{ cm}$, $BC={{bc}}\\text{ cm}$ and $AD={{ad}}\\text{ cm}$, find the area of the trapezium $ABCD$.",
+  "figure": {
+   "width": 240,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     "a"
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "D": [
+     "h",
+     0
+    ],
+    "C": [
+     "h",
+     "-c"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "D",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{X1}}\\text{ cm}^2$",
+    "value": "X1"
+   },
+   {
+    "text": "${{X2}}\\text{ cm}^2$",
+    "value": "X2"
+   },
+   {
+    "text": "${{X3}}\\text{ cm}^2$",
+    "value": "X3"
+   },
+   {
+    "text": "${{X4}}\\text{ cm}^2$",
+    "value": "X4"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$BD=\\sqrt{ {{ad}}^2-{{a}}^2}={{h}}\\text{ cm}$ (Pythagoras' theorem)",
+   "$AB\\parallel DC$ gives $\\angle BDC=90^\\circ$ (alt. $\\angle$s), so $DC=\\sqrt{ {{bc}}^2-{{h}}^2}={{c}}\\text{ cm}$.",
+   "Area $=\\dfrac12({{a}}+{{c}})({{h}})={{X1}}\\text{ cm}^2$"
+  ]
+ }
+}

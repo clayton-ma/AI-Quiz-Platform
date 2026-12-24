@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     20,
+     76
+    ],
+    "step": 4,
+    "not": [
+     36,
+     60
+    ]
+   },
+   "td": {
+    "expr": "90 + c/2"
+   },
+   "tc": {
+    "expr": "90 - c/2"
+   },
+   "ans": {
+    "expr": "45 - c/4"
+   }
+  },
+  "original": {
+   "c": 48
+  },
+  "stem": "In the figure, $O$ is the centre of the semi-circle $ABCD$. If $AC=BD$ and $\\angle COD={{c}}^\\circ$, then $\\angle ABD=$",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "C": [
+     "cosd(tc)",
+     "sind(tc)"
+    ],
+    "D": [
+     "cosd(td)",
+     "sind(td)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans - 2}}^\\circ$",
+    "value": "ans - 2"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{90 - c}}^\\circ$",
+    "value": "90 - c"
+   },
+   {
+    "text": "${{c}}^\\circ$",
+    "value": "c"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$AC=BD$, so $\\angle AOC=\\angle BOD$ (equal chords, equal $\\angle$s at centre).",
+   "$\\angle AOD=\\angle BOC=\\dfrac{180^\\circ-{{c}}^\\circ}{2}={{90 - c/2}}^\\circ$",
+   "$\\angle ABD=\\dfrac12\\angle AOD={{ans}}^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference)"
+  ]
+ }
+}

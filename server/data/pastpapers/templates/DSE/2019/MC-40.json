@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     40,
+     60
+    ]
+   },
+   "b": {
+    "int": [
+     40,
+     60
+    ]
+   },
+   "q": {
+    "int": [
+     90,
+     140
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "QR": {
+    "expr": "1/tand(a)"
+   },
+   "QS": {
+    "expr": "1/tand(b)"
+   },
+   "RS2": {
+    "expr": "QR^2 + QS^2 - 2*QR*QS*cosd(q)"
+   },
+   "PR": {
+    "expr": "1/sind(a)"
+   },
+   "PS": {
+    "expr": "1/sind(b)"
+   },
+   "ang": {
+    "expr": "acosd((PR^2 + PS^2 - RS2)/(2*PR*PS))"
+   },
+   "ans": {
+    "expr": "round(ang)"
+   }
+  },
+  "original": {
+   "a": 47,
+   "b": 53,
+   "q": 120,
+   "sh": 2
+  },
+  "constraints": [
+   "abs(ang - round(ang)) < 0.4",
+   "a != b"
+  ],
+  "stem": "The figure shows a tetrahedron $PQRS$ with the base $QRS$ lying on the horizontal ground. It is given that $Q$ is vertically below $P$. If $\\angle PRQ={{a}}^\\circ$, $\\angle PSQ={{b}}^\\circ$ and $\\angle RQS={{q}}^\\circ$, find $\\angle RPS$ correct to the nearest degree.",
+  "figure": {
+   "width": 280,
+   "axes": false,
+   "points": {
+    "P": [
+     0.4,
+     1
+    ],
+    "Q": [
+     0.4,
+     0.5
+    ],
+    "R": [
+     0,
+     0
+    ],
+    "S": [
+     1,
+     0
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "S",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "${{ans - 8*sh}}^\\circ$",
+   "${{ans + 8 - 8*sh}}^\\circ$",
+   "${{ans + 16 - 8*sh}}^\\circ$",
+   "${{ans + 24 - 8*sh}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Let $PQ=1$. $QR=\\dfrac{1}{\\tan {{a}}^\\circ}$, $QS=\\dfrac{1}{\\tan {{b}}^\\circ}$, $PR=\\dfrac{1}{\\sin {{a}}^\\circ}$, $PS=\\dfrac{1}{\\sin {{b}}^\\circ}$.",
+   "$RS^2=QR^2+QS^2-2(QR)(QS)\\cos {{q}}^\\circ\\approx {{RS2|dp(4)}}$ (cosine formula)",
+   "$\\cos\\angle RPS=\\dfrac{PR^2+PS^2-RS^2}{2(PR)(PS)}$, so $\\angle RPS\\approx {{ang|dp(2)}}^\\circ\\approx {{ans}}^\\circ$."
+  ]
+ }
+}

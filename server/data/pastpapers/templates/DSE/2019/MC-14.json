@@ -1,0 +1,324 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     6,
+     15
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "ans": {
+    "expr": "4*n + 2"
+   }
+  },
+  "original": {
+   "n": 9,
+   "sh": 2
+  },
+  "stem": "In the figure, the 1st pattern consists of $6$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $4$ dots to the $n$th pattern. Find the number of dots in the ${{n}}$th pattern.",
+  "figure": {
+   "width": 420,
+   "axes": false,
+   "view": [
+    -0.5,
+    24.3,
+    -3.5,
+    3.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      1
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      -1
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      6,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      7,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      8,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      9,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      10,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      11,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      7,
+      1
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      10,
+      -1
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      7,
+      2
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      10,
+      -2
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "segment",
+     "from": [
+      12.2,
+      0
+     ],
+     "to": [
+      13.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      14,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      15,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      16,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      17,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      18,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      19,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      20,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      21,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      15,
+      1
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      19,
+      -1
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      15,
+      2
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      19,
+      -2
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      15,
+      3
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      19,
+      -3
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "text",
+     "at": [
+      23.4,
+      0
+     ],
+     "text": "…"
+    }
+   ]
+  },
+  "choices": [
+   "${{ans - 4*sh}}$",
+   "${{ans + 4 - 4*sh}}$",
+   "${{ans + 8 - 4*sh}}$",
+   "${{ans + 12 - 4*sh}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "The numbers of dots form an arithmetic sequence with first term $6$ and common difference $4$.",
+   "Number of dots in the ${{n}}$th pattern $=6+({{n}}-1)(4)={{ans}}$"
+  ]
+ }
+}

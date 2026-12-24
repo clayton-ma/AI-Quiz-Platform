@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "g": {
+    "expr": "gcd(2*p, q)"
+   },
+   "ex": {
+    "expr": "2*p/g"
+   },
+   "ey": {
+    "expr": "q/g"
+   },
+   "E": {
+    "expr": "2*p*q/g"
+   }
+  },
+  "original": {
+   "p": 7,
+   "q": 8
+  },
+  "constraints": [
+   "p != q",
+   "ex != ey",
+   "ex != p or ey != q"
+  ],
+  "stem": "It is given that $\\log_9 y$ is a linear function of $\\log_3 x$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are ${{p}}$ and ${{q}}$ respectively. Which of the following must be true?",
+  "choices": [
+   "$x^{ {{ey}} }y^{ {{ex}} }=3^{ {{E}} }$",
+   "$x^{ {{ex}} }y^{ {{ey}} }=3^{ {{E}} }$",
+   "$x^{ {{p}} }y^{ {{q}} }=3^{ {{E}} }$",
+   "$x^{ {{q}} }y^{ {{p}} }=3^{ {{E}} }$"
+  ],
+  "correct": 1,
+  "order": "shuffle",
+  "steps": [
+   "$\\log_9 y={{p}}-\\dfrac{ {{p}} }{ {{q}} }\\log_3 x$ and $\\log_9 y=\\dfrac{\\log_3 y}{2}$.",
+   "${{q}}\\log_3 y={{2*p*q}}-{{2*p}}\\log_3 x\\Rightarrow {{ex}}\\log_3 x+{{ey}}\\log_3 y={{E}}$",
+   "$x^{ {{ex}} }y^{ {{ey}} }=3^{ {{E}} }$"
+  ]
+ }
+}

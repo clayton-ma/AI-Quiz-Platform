@@ -1,0 +1,168 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "u": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "W": {
+    "expr": "p + s + q"
+   },
+   "tX": {
+    "expr": "p/(p + W)"
+   },
+   "tY": {
+    "expr": "(p + s)/(p + W)"
+   },
+   "Xy": {
+    "expr": "s*(1 - tX)"
+   },
+   "Yy": {
+    "expr": "s*(1 - tY)"
+   },
+   "ABX": {
+    "expr": "u^2*p*Xy/2"
+   },
+   "CDYF": {
+    "expr": "u^2*abs((-(s + q))*0 - (-W)*s + (-W)*Yy - (-s)*0 + (-s)*s - (-s)*Yy + (-s)*s - (-(s + q))*s)/2"
+   },
+   "o0": {
+    "expr": "[-33, -10, -6, 0][sh + 1]"
+   }
+  },
+  "original": {
+   "p": 2,
+   "s": 7,
+   "q": 3,
+   "u": 2,
+   "sh": 3
+  },
+  "constraints": [
+   "abs(ABX - round(ABX)) < 1e-9",
+   "abs(CDYF - round(CDYF)) < 1e-9",
+   "CDYF > 40",
+   "gcd(p, gcd(s, q)) == 1"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram and $AEFG$ is a square. It is given that $BE:EF:FC={{p}}:{{s}}:{{q}}$. $BD$ cuts $AE$ and $FG$ at the points $X$ and $Y$ respectively. If the area of $\\triangle ABX$ is ${{ABX}}\\text{ cm}^2$, then the area of the quadrilateral $CDYF$ is",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "E": [
+     0,
+     "s"
+    ],
+    "F": [
+     "-s",
+     "s"
+    ],
+    "G": [
+     "-s",
+     0
+    ],
+    "B": [
+     "p",
+     "s"
+    ],
+    "C": [
+     "-(s + q)",
+     "s"
+    ],
+    "D": [
+     "-W",
+     0
+    ],
+    "X": [
+     0,
+     "Xy"
+    ],
+    "Y": [
+     "-s",
+     "Yy"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "X",
+    "Y"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "${{CDYF - 33 - o0}}\\text{ cm}^2$",
+   "${{CDYF - 10 - o0}}\\text{ cm}^2$",
+   "${{CDYF - 6 - o0}}\\text{ cm}^2$",
+   "${{CDYF - o0}}\\text{ cm}^2$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "Let $BE={{p}}k$, $EF=AE={{s}}k$, $FC={{q}}k$, so $AD=BC={{W}}k$.",
+   "$\\triangle BXE\\sim\\triangle DXA$: $\\dfrac{EX}{AX}=\\dfrac{BE}{DA}=\\dfrac{ {{p}} }{ {{W}} }$, so $AX={{Xy|frac}}k$ and area of $\\triangle ABX=\\dfrac12({{Xy|frac}}k)({{p}}k)={{p*Xy/2|frac}}k^2={{ABX}}$, giving $k^2={{u^2}}$.",
+   "Similarly $\\dfrac{FY}{GY}=\\dfrac{BF}{DG}=\\dfrac{ {{p + s}} }{ {{W - s}} }$, so $GY={{Yy|frac}}k$.",
+   "Area of $CDYF=$ area of trapezium $CDGF$ − area of $\\triangle DGY=\\dfrac12({{q}}k+{{W - s}}k)({{s}}k)-\\dfrac12({{W - s}}k)({{Yy|frac}}k)={{CDYF}}\\text{ cm}^2$"
+  ]
+ }
+}

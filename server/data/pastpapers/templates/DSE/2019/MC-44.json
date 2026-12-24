@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sd": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "mu": {
+    "int": [
+     40,
+     75
+    ]
+   },
+   "zM": {
+    "choice": [
+     -1.5,
+     -1,
+     -0.5,
+     0.5,
+     1,
+     1.5,
+     2
+    ]
+   },
+   "zJ": {
+    "choice": [
+     -2,
+     -1.5,
+     -1,
+     -0.5,
+     0.5,
+     1,
+     1.5,
+     2
+    ]
+   },
+   "xM": {
+    "expr": "mu + zM*sd"
+   },
+   "ans": {
+    "expr": "mu + zJ*sd"
+   },
+   "d1": {
+    "expr": "xM + 2*zJ*sd"
+   },
+   "d3": {
+    "expr": "mu - zJ*sd"
+   }
+  },
+  "original": {
+   "sd": 8,
+   "mu": 65,
+   "zM": 0.5,
+   "zJ": -1.5
+  },
+  "constraints": [
+   "abs(xM - round(xM)) < 1e-9",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(d1 - round(d1)) < 1e-9",
+   "zM != zJ",
+   "d1 != mu",
+   "d1 != d3",
+   "d1 != ans",
+   "d1 > 0",
+   "d3 <= 100"
+  ],
+  "stem": "In an examination, the standard deviation of the examination scores is ${{sd}}$ marks. The examination score of Mary is ${{xM}}$ marks and her standard score is ${{zM}}$. If the standard score of John in the examination is ${{zJ}}$, then his examination score is",
+  "choices": [
+   {
+    "text": "${{d1}}\\text{ marks}$",
+    "value": "d1"
+   },
+   {
+    "text": "${{ans}}\\text{ marks}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{mu}}\\text{ marks}$",
+    "value": "mu"
+   },
+   {
+    "text": "${{d3}}\\text{ marks}$",
+    "value": "d3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $\\mu$ be the mean. $\\dfrac{ {{xM}}-\\mu}{ {{sd}} }={{zM}}\\Rightarrow \\mu={{mu}}$",
+   "John's score $={{mu}}+({{zJ}})({{sd}})={{ans}}$ marks"
+  ]
+ }
+}

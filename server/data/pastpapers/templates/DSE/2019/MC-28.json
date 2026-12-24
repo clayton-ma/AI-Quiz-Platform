@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     5,
+     20
+    ],
+    "not": [
+     8
+    ]
+   }
+  },
+  "original": {
+   "N": 9
+  },
+  "stem": "Two numbers are randomly drawn at the same time from ${{N}}$ balls numbered $1$, $2$, $3$, …, ${{N}}$ respectively. Find the probability that the two numbers drawn are consecutive integers.",
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac14$",
+   "${{2/N|frac}}$",
+   "${{1 - 2/N|frac}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "Number of ways to draw two balls $=C^{ {{N}} }_2={{N*(N - 1)/2}}$; there are ${{N - 1}}$ pairs of consecutive integers.",
+   "Required probability $=\\dfrac{ {{N - 1}} }{ {{N*(N - 1)/2}} }={{2/N|frac}}$"
+  ]
+ }
+}

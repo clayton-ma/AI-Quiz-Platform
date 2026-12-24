@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "h0": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k0": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "III": {
+    "expr": "w >= 2"
+   },
+   "h": {
+    "expr": "III ? h0 : -h0"
+   },
+   "k": {
+    "expr": "III ? -k0 : k0"
+   },
+   "R2": {
+    "expr": "n/2"
+   },
+   "D": {
+    "expr": "-4*h"
+   },
+   "E": {
+    "expr": "-4*k"
+   },
+   "F": {
+    "expr": "2*(h^2 + k^2) - n"
+   },
+   "I": {
+    "expr": "mod(w, 2) == 0"
+   },
+   "claim": {
+    "expr": "I ? R2 : 10*R2"
+   },
+   "dx": {
+    "expr": "I ? -1 : -(floor(sqrt(R2)) + 1)"
+   }
+  },
+  "original": {
+   "w": 1,
+   "h0": 1,
+   "k0": 3,
+   "n": 5
+  },
+  "constraints": [
+   "F != 0"
+  ],
+  "stem": "Denote the circle $2x^2+2y^2{{D|sc}}x{{E|sc}}y{{F|signed}}=0$ by $C$. Which of the following is/are true?\nI. The area of $C$ is ${{claim|frac}}\\pi$.\nII. The point $({{h + dx}}, {{k}})$ lies outside $C$.\nIII. The centre of $C$ lies in the fourth quadrant.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": "w",
+  "order": "fixed",
+  "steps": [
+   "$x^2+y^2{{D/2|sc}}x{{E/2|sc}}y{{F/2|signed}}=0$: centre $({{h}}, {{k}})$, radius$^2={{h}}^2+{{k}}^2-({{F/2}})={{R2}}$.",
+   "I: area $={{R2|frac}}\\pi$, so I is {{I ? \"true\" : \"false\"}}.",
+   "II: distance$^2$ from the centre $=({{dx}})^2={{dx^2}}$ {{I ? \"<\" : \">\"}} ${{R2}}$, so II is {{I ? \"false\" : \"true\"}}.",
+   "III: the centre $({{h}}, {{k}})$ lies in the {{III ? \"fourth\" : \"second\"}} quadrant, so III is {{III ? \"true\" : \"false\"}}."
+  ]
+ }
+}

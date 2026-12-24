@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 5
+  },
+  "stem": "The mean, the range and the variance of a set of numbers are $m$, $r$ and $v$ respectively. Each number of the set is multiplied by ${{a}}$ and then ${{b}}$ is added to each resulting number to form a new set of numbers. Which of the following is/are true?\nI. The mean of the new set of numbers is ${{a}}m+{{b}}$.\nII. The range of the new set of numbers is ${{a}}r+{{b}}$.\nIII. The variance of the new set of numbers is ${{a}}v+{{b}}$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "New mean $={{a}}m+{{b}}$ (I true).",
+   "Adding a constant does not change the range or the variance: new range $={{a}}r$ (II false), new variance $={{a^2}}v$ (III false)."
+  ]
+ }
+}

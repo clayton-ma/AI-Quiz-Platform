@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     16
+    ]
+   },
+   "a": {
+    "expr": "[9, 3, 6, 5, 8, 12, 12, 8, 15, 12, 16, 4, 6, 10, 20, 15][ti]"
+   },
+   "h": {
+    "expr": "[12, 4, 8, 12, 6, 9, 5, 15, 8, 16, 12, 3, 4.5, 24, 15, 20][ti]"
+   },
+   "l": {
+    "expr": "[15, 5, 10, 13, 10, 15, 13, 17, 17, 20, 20, 5, 7.5, 26, 25, 25][ti]"
+   },
+   "s": {
+    "expr": "2*a"
+   },
+   "X1": {
+    "expr": "4*a*h"
+   },
+   "X2": {
+    "expr": "4*a*l"
+   },
+   "X3": {
+    "expr": "s^2 + 4*a*h"
+   },
+   "X4": {
+    "expr": "s^2 + 4*a*l"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The base of a solid right pyramid is a square of side ${{s}}\\text{ cm}$. If the height of the pyramid is ${{h}}\\text{ cm}$, then the total surface area of the pyramid is",
+  "choices": [
+   {
+    "text": "${{X1}}\\text{ cm}^2$",
+    "value": "X1"
+   },
+   {
+    "text": "${{X2}}\\text{ cm}^2$",
+    "value": "X2"
+   },
+   {
+    "text": "${{X3}}\\text{ cm}^2$",
+    "value": "X3"
+   },
+   {
+    "text": "${{X4}}\\text{ cm}^2$",
+    "value": "X4"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Slant height of each triangular face $=\\sqrt{ {{h}}^2+{{a}}^2}={{l}}\\text{ cm}$",
+   "Total surface area $={{s}}^2+4\\times\\dfrac12({{s}})({{l}})={{X4}}\\text{ cm}^2$"
+  ]
+ }
+}

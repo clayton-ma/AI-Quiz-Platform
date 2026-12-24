@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "D": {
+    "expr": "p*q*s"
+   },
+   "all": {
+    "expr": "1/D"
+   },
+   "ex2": {
+    "expr": "((s - 1) + (q - 1) + (p - 1))/D"
+   },
+   "ge2": {
+    "expr": "all + ex2"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 5,
+   "s": 7
+  },
+  "constraints": [
+   "p < q",
+   "q < s",
+   "ge2 < 0.5"
+  ],
+  "stem": "There are three questions in a mathematics competition. The probabilities that Susan answers the first question correctly, the second question correctly and the third question correctly are $\\dfrac1{ {{p}} }$, $\\dfrac1{ {{q}} }$ and $\\dfrac1{ {{s}} }$ respectively. The probability that Susan answers at most $2$ questions correctly in the competition is",
+  "choices": [
+   {
+    "text": "${{all|frac}}$",
+    "value": "all"
+   },
+   {
+    "text": "${{ge2|frac}}$",
+    "value": "ge2"
+   },
+   {
+    "text": "${{1 - ge2|frac}}$",
+    "value": "1 - ge2"
+   },
+   {
+    "text": "${{1 - all|frac}}$",
+    "value": "1 - all"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$P(\\text{all 3 correct})=\\dfrac1{ {{p}} }\\times\\dfrac1{ {{q}} }\\times\\dfrac1{ {{s}} }={{all|frac}}$",
+   "$P(\\text{at most 2 correct})=1-{{all|frac}}={{1 - all|frac}}$"
+  ]
+ }
+}

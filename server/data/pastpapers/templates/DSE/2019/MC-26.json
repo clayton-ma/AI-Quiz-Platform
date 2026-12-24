@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     20
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 7,
+   "c": 14,
+   "d": 3
+  },
+  "constraints": [
+   "gcd(a, b) == 1"
+  ],
+  "stem": "The equation of the straight line $L$ is ${{a|coef}}x-{{b|coef}}y-{{c}}=0$. If $P$ is a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $L$ is equal to ${{d}}$, then the locus of $P$ is",
+  "choices": [
+   "a sector.",
+   "a square.",
+   "a parabola.",
+   "a pair of straight lines."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The points at a fixed distance ${{d}}$ from a straight line lie on two straight lines parallel to $L$, one on each side."
+  ]
+ }
+}

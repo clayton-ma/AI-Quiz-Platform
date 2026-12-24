@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f1": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "f2": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "f3": {
+    "int": [
+     10,
+     35
+    ]
+   },
+   "f4": {
+    "int": [
+     5,
+     25
+    ]
+   },
+   "f5": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "N": {
+    "expr": "f1 + f2 + f3 + f4 + f5"
+   },
+   "c1": {
+    "expr": "f1"
+   },
+   "c2": {
+    "expr": "f1 + f2"
+   },
+   "c3": {
+    "expr": "f1 + f2 + f3"
+   },
+   "c4": {
+    "expr": "f1 + f2 + f3 + f4"
+   },
+   "q1a": {
+    "expr": "(N/4 <= c1 ? 6 : (N/4 <= c2 ? 7 : (N/4 <= c3 ? 8 : (N/4 <= c4 ? 9 : 10))))"
+   },
+   "q1b": {
+    "expr": "(N/4 + 1 <= c1 ? 6 : (N/4 + 1 <= c2 ? 7 : (N/4 + 1 <= c3 ? 8 : (N/4 + 1 <= c4 ? 9 : 10))))"
+   },
+   "ma": {
+    "expr": "(N/2 <= c1 ? 6 : (N/2 <= c2 ? 7 : (N/2 <= c3 ? 8 : (N/2 <= c4 ? 9 : 10))))"
+   },
+   "mb": {
+    "expr": "(N/2 + 1 <= c1 ? 6 : (N/2 + 1 <= c2 ? 7 : (N/2 + 1 <= c3 ? 8 : (N/2 + 1 <= c4 ? 9 : 10))))"
+   },
+   "q3a": {
+    "expr": "(3*N/4 <= c1 ? 6 : (3*N/4 <= c2 ? 7 : (3*N/4 <= c3 ? 8 : (3*N/4 <= c4 ? 9 : 10))))"
+   },
+   "q3b": {
+    "expr": "(3*N/4 + 1 <= c1 ? 6 : (3*N/4 + 1 <= c2 ? 7 : (3*N/4 + 1 <= c3 ? 8 : (3*N/4 + 1 <= c4 ? 9 : 10))))"
+   },
+   "fm": {
+    "expr": "max(f1, f2, f3, f4, f5)"
+   }
+  },
+  "original": {
+   "f1": 32,
+   "f2": 36,
+   "f3": 28,
+   "f4": 18,
+   "f5": 2
+  },
+  "constraints": [
+   "mod(N, 4) == 0",
+   "q1a == q1b",
+   "ma == mb",
+   "q3a == q3b",
+   "count([f1, f2, f3, f4, f5], fm) == 1",
+   "q3a < 10"
+  ],
+  "stem": "The table below shows the distribution of the numbers of merits obtained by some students in a year.\n\nWhich of the following is true?",
+  "table": {
+   "header": [
+    "Number of merits obtained",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "rows": [
+    [
+     "Number of students",
+     "{{f1}}",
+     "{{f2}}",
+     "{{f3}}",
+     "{{f4}}",
+     "{{f5}}"
+    ]
+   ]
+  },
+  "choices": [
+   "The mode of the distribution is ${{fm}}$.",
+   "The median of the distribution is ${{ma + 1}}$.",
+   "The lower quartile of the distribution is ${{q1a}}$.",
+   "The upper quartile of the distribution is ${{q3a + 1}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "There are ${{N}}$ students. Cumulative frequencies: ${{c1}}, {{c2}}, {{c3}}, {{c4}}, {{N}}$.",
+   "Lower quartile = mean of the ${{N/4}}$th and ${{N/4 + 1}}$th data $={{q1a}}$; median $={{ma}}$; upper quartile $={{q3a}}$.",
+   "The mode is the number of merits with the greatest frequency, not the frequency ${{fm}}$. So only the statement about the lower quartile is true."
+  ]
+ }
+}

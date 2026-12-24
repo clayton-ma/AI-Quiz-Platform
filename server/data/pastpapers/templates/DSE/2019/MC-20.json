@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "int": [
+     32,
+     80
+    ],
+    "step": 4,
+    "not": [
+     60
+    ]
+   },
+   "al": {
+    "expr": "90 - e/2"
+   },
+   "ans": {
+    "expr": "45 + e/4"
+   },
+   "BF": {
+    "expr": "2.4*cosd(al)"
+   }
+  },
+  "original": {
+   "e": 56
+  },
+  "stem": "In the figure, $ABCD$ is a rhombus. $ABE$ and $BCF$ are straight lines such that $BE=EF$. If $\\angle BEF={{e}}^\\circ$, then $\\angle BDC=$",
+  "figure": {
+   "width": 340,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "D": [
+     "cosd(al)",
+     "sind(al)"
+    ],
+    "C": [
+     "1 + cosd(al)",
+     "sind(al)"
+    ],
+    "E": [
+     2.2,
+     0
+    ],
+    "F": [
+     "1 + BF*cosd(al)",
+     "BF*sind(al)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{e - 8}}^\\circ$",
+    "value": "e - 8"
+   },
+   {
+    "text": "${{e}}^\\circ$",
+    "value": "e"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{al}}^\\circ$",
+    "value": "al"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle EBF=\\angle EFB=\\dfrac{180^\\circ-{{e}}^\\circ}{2}={{al}}^\\circ$ (base $\\angle$s, isos. $\\triangle$)",
+   "$\\angle ABC=180^\\circ-{{al}}^\\circ={{180 - al}}^\\circ$ (adj. $\\angle$s on st. line)",
+   "$\\angle BCD=180^\\circ-{{180 - al}}^\\circ={{al}}^\\circ$ (int. $\\angle$s, $AB\\parallel DC$) and $CB=CD$, so $\\angle BDC=\\dfrac{180^\\circ-{{al}}^\\circ}{2}={{ans}}^\\circ$."
+  ]
+ }
+}

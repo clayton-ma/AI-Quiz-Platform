@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "rd": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "k": {
+    "int": [
+     4,
+     6
+    ]
+   },
+   "N": {
+    "expr": "g + b + rd"
+   },
+   "T": {
+    "expr": "combinations(N, k)"
+   },
+   "P1": {
+    "expr": "1 - combinations(N - g, k)/T"
+   },
+   "P2": {
+    "expr": "b*combinations(N - b, k - 1)/T"
+   },
+   "P3": {
+    "expr": "1 - combinations(N - b, k)/T"
+   },
+   "P4": {
+    "expr": "1 - combinations(b, k)/T"
+   }
+  },
+  "original": {
+   "g": 2,
+   "b": 8,
+   "rd": 9,
+   "k": 6
+  },
+  "constraints": [
+   "b >= k"
+  ],
+  "stem": "There are ${{g}}$ green cups, ${{b}}$ blue cups and ${{rd}}$ red cups in a bag. If ${{k}}$ cups are randomly drawn from the bag at the same time, find the probability that at least $1$ blue cup is drawn.",
+  "choices": [
+   "${{P1|frac}}$",
+   "${{P2|frac}}$",
+   "${{P3|frac}}$",
+   "${{P4|frac}}$"
+  ],
+  "correct": 2,
+  "order": "shuffle",
+  "steps": [
+   "$P(\\text{no blue cups})=\\dfrac{C^{ {{N - b}} }_{ {{k}} }}{C^{ {{N}} }_{ {{k}} }}={{combinations(N - b, k)/T|frac}}$",
+   "Required probability $=1-{{combinations(N - b, k)/T|frac}}={{P3|frac}}$"
+  ]
+ }
+}

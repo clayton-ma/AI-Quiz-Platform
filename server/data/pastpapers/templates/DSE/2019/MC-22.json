@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangle. $E$ is a point lying on $AD$. Find $\\dfrac{CE}{AC}$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     3,
+     2
+    ],
+    "D": [
+     0,
+     2
+    ],
+    "E": [
+     0,
+     0.8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "α"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "D",
+     "label": "β"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\sin\\alpha}{\\sin\\beta}$",
+   "$\\dfrac{\\cos\\alpha}{\\cos\\beta}$",
+   "$\\sin\\alpha\\sin\\beta$",
+   "$\\cos\\alpha\\cos\\beta$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABC$, $AB=AC\\cos\\alpha$. In $\\triangle CDE$, $CD=CE\\cos\\beta$.",
+   "$AB=CD$, so $CE\\cos\\beta=AC\\cos\\alpha$ and $\\dfrac{CE}{AC}=\\dfrac{\\cos\\alpha}{\\cos\\beta}$."
+  ]
+ }
+}

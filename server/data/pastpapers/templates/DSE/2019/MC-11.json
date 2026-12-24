@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     20,
+     90
+    ]
+   },
+   "rt": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "PP": {
+    "expr": "P*1000"
+   },
+   "S": {
+    "expr": "round(PP*(1 + rt*n/100))"
+   },
+   "Y": {
+    "expr": "round(PP*(1 + rt/100)^n)"
+   },
+   "Q": {
+    "expr": "round(PP*(1 + rt/400)^(4*n))"
+   },
+   "M": {
+    "expr": "round(PP*(1 + rt/1200)^(12*n))"
+   }
+  },
+  "original": {
+   "P": 65,
+   "rt": 7,
+   "n": 8
+  },
+  "stem": "A sum of $\\${{PP|sep}}$ is deposited at an interest rate of ${{rt}}\\%$ per annum for ${{n}}$ years, compounded quarterly. Find the amount correct to the nearest dollar.",
+  "choices": [
+   {
+    "text": "$\\${{S|sep}}$",
+    "value": "S"
+   },
+   {
+    "text": "$\\${{Y|sep}}$",
+    "value": "Y"
+   },
+   {
+    "text": "$\\${{Q|sep}}$",
+    "value": "Q"
+   },
+   {
+    "text": "$\\${{M|sep}}$",
+    "value": "M"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Amount $={{PP|sep}}\\left(1+\\dfrac{ {{rt}}\\% }{4}\\right)^{4\\times {{n}} }\\approx \\${{Q|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "int": [
+     0,
+     2
+    ]
+   }
+  },
+  "original": {
+   "v": 1
+  },
+  "stem": "If $\\triangle ABC$ is a right-angled triangle with $\\angle {{[\"BAC\", \"ABC\", \"BCA\"][v + 1]}}=90^\\circ$, which of the following is/are true?\nI. The orthocentre of $\\triangle ABC$ lies on ${{[\"BC\", \"AC\", \"AB\"][v + 1]}}$.\nII. The centroid of $\\triangle ABC$ lies inside $\\triangle ABC$.\nIII. The in-centre of $\\triangle ABC$ lies outside $\\triangle ABC$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: the orthocentre of a right-angled triangle is the vertex of the right angle, ${{[\"A\", \"B\", \"C\"][v + 1]}}$, which is not on ${{[\"BC\", \"AC\", \"AB\"][v + 1]}}$. False.",
+   "II: the centroid of any triangle lies inside it. True.",
+   "III: the in-centre of any triangle lies inside it. False."
+  ]
+ }
+}

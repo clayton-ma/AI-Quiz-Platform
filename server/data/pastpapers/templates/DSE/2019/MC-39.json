@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     50,
+     75
+    ]
+   },
+   "t": {
+    "int": [
+     25,
+     45
+    ]
+   },
+   "c": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "ans": {
+    "expr": "180 - b - t - c"
+   },
+   "tA": {
+    "expr": "-60"
+   },
+   "tE": {
+    "expr": "tA + 2*t"
+   },
+   "tD": {
+    "expr": "tE + 2*c"
+   },
+   "tB": {
+    "expr": "tD + 2*b"
+   },
+   "tC": {
+    "expr": "tD + b"
+   }
+  },
+  "original": {
+   "b": 64,
+   "t": 38,
+   "c": 22
+  },
+  "constraints": [
+   "ans >= 35",
+   "ans <= 80",
+   "t + c != ans - 4",
+   "t + c != ans + 12",
+   "t + c != ans"
+  ],
+  "stem": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. If $\\angle BAD={{b}}^\\circ$, $\\angle EAT={{t}}^\\circ$ and $\\angle DCE={{c}}^\\circ$, then $\\angle ADB=$",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(tA)",
+     "sind(tA)"
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ],
+    "E": [
+     "cosd(tE)",
+     "sind(tE)"
+    ],
+    "T": [
+     "cosd(tA) - 0.7*sind(tA)",
+     "sind(tA) + 0.7*cosd(tA)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans - 4}}^\\circ$",
+    "value": "ans - 4"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{t + c}}^\\circ$",
+    "value": "t + c"
+   },
+   {
+    "text": "${{ans + 12}}^\\circ$",
+    "value": "ans + 12"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\angle ADE=\\angle EAT={{t}}^\\circ$ ($\\angle$ in alt. segment) and $\\angle DAE=\\angle DCE={{c}}^\\circ$ ($\\angle$s in the same segment).",
+   "$\\angle AED=180^\\circ-{{t}}^\\circ-{{c}}^\\circ={{180 - t - c}}^\\circ$, so $\\angle ABD=180^\\circ-{{180 - t - c}}^\\circ={{t + c}}^\\circ$ (opp. $\\angle$s, cyclic quad.)",
+   "$\\angle ADB=180^\\circ-{{b}}^\\circ-{{t + c}}^\\circ={{ans}}^\\circ$ ($\\angle$ sum of $\\triangle$)"
+  ]
+ }
+}

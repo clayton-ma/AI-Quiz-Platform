@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following can be obtained from any box-and-whisker diagram?\nI. Range\nII. Standard deviation\nIII. Inter-quartile range",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A box-and-whisker diagram shows the minimum, lower quartile, median, upper quartile and maximum.",
+   "So the range (max − min) and the inter-quartile range ($Q_3-Q_1$) can be found, but not the standard deviation."
+  ]
+ }
+}

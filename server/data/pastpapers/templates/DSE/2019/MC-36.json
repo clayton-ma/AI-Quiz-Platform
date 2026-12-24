@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "g": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "n": {
+    "int": [
+     12,
+     20
+    ]
+   },
+   "a": {
+    "choice": [
+     0.5,
+     1,
+     1.5,
+     2,
+     3
+    ]
+   },
+   "j": {
+    "expr": "i + g"
+   },
+   "S1": {
+    "expr": "a*(2^(i - 1) + 2^(j - 1))"
+   },
+   "S2": {
+    "expr": "S1*2^d"
+   },
+   "T": {
+    "expr": "a*2^(n - 1)"
+   }
+  },
+  "original": {
+   "i": 2,
+   "g": 3,
+   "d": 5,
+   "n": 20,
+   "a": 0.5
+  },
+  "constraints": [
+   "abs(S1 - round(S1)) < 1e-9",
+   "abs(T/4 - round(T/4)) < 1e-9",
+   "S2 < 100000"
+  ],
+  "stem": "The sum of the {{i == 2 ? \"2nd\" : \"3rd\"}} term and the {{j}}th term of a geometric sequence is ${{S1}}$ while the sum of the {{i + d}}th term and the {{j + d}}th term of the sequence is ${{S2|sep}}$. Find the {{n}}th term of the sequence.",
+  "choices": [
+   {
+    "text": "${{T/4|sep}}$",
+    "value": "T/4"
+   },
+   {
+    "text": "${{T/2|sep}}$",
+    "value": "T/2"
+   },
+   {
+    "text": "${{T|sep}}$",
+    "value": "T"
+   },
+   {
+    "text": "${{2*T|sep}}$",
+    "value": "2*T"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $a$ and $r$ be the first term and common ratio. $ar^{ {{i - 1}} }(1+r^{ {{g}} })={{S1}}$ and $ar^{ {{i + d - 1}} }(1+r^{ {{g}} })={{S2|sep}}$.",
+   "Dividing: $r^{ {{d}} }={{2^d}}\\Rightarrow r=2$, so $a={{a}}$.",
+   "{{n}}th term $={{a}}\\times 2^{ {{n - 1}} }={{T|sep}}$"
+  ]
+ }
+}
