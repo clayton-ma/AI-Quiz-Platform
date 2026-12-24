@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Point charge Y is placed in the middle of two identical positive point charges X and Z, with Z being fixed (X is on the left). Both X and Y are in equilibrium and at rest initially. What would happen to X if Y is slightly pushed towards Z?",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -2.6,
+    2.6,
+    -0.5,
+    0.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      0
+     ],
+     "to": [
+      2.5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1.6,
+      0
+     ],
+     "r": 0.1
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.1,
+     "fill": "#bbb"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.6,
+      0
+     ],
+     "r": 0.1
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "text": "Z (fixed)"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "It moves towards the left.",
+   "It moves towards the right.",
+   "It remains at rest.",
+   "It cannot be determined as the sign of Y is not known."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "X is repelled to the left by Z, so for X to be in equilibrium Y must attract it: Y is negative (of magnitude q/4).",
+   "When Y moves towards Z, it moves further from X, so its attraction on X decreases while the repulsion from Z is unchanged.",
+   "The net force on X is to the left, so X moves towards the left."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

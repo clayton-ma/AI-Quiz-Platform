@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A retort stand and a coil connected to a d.c. power supply are arranged so that an aluminium ring threaded through the stand is placed on top of the coil. When the switch S is closed, the aluminium ring jumps up momentarily and then falls back down. Which of the following modifications would enable the ring to rise up and float in the air?",
+  "choices": [
+   "using a ring made from a lighter material",
+   "using a ring made from a metal of smaller resistivity",
+   "using a coil with the number of turns doubled",
+   "using an a.c. power supply instead of a d.c. power supply"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "With d.c., the magnetic flux through the ring changes only when the switch is closed, so an induced current (and repulsion) exists only momentarily.",
+   "With a.c. the flux changes continuously, so there is a continuous induced current opposing the change (Lenz’s law) and a repulsive force that can support the ring."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Eb": {
+    "choice": [
+     25,
+     30,
+     40,
+     50,
+     20
+    ]
+   },
+   "P": {
+    "choice": [
+     12.5,
+     10,
+     15,
+     20
+    ]
+   },
+   "eta": {
+    "choice": [
+     0.8,
+     0.75,
+     0.85,
+     0.9
+    ]
+   },
+   "t": {
+    "expr": "Eb*eta/P"
+   }
+  },
+  "original": {
+   "Eb": 25,
+   "P": 12.5,
+   "eta": 0.8
+  },
+  "constraints": [
+   "t >= 0.8 and t <= 4"
+  ],
+  "stem": "The battery pack of an electric vehicle can store {{Eb}} kW h of energy when fully charged. The output mechanical power of the vehicle is {{P}} kW and its end-use energy efficiency is {{eta*100}}%. Estimate the maximum duration of travel of the vehicle at this output power.",
+  "choices": [
+   "{{t*eta|sf(2)}} hours",
+   "{{t|sf(2)}} hours",
+   "{{Eb/P|sf(2)}} hours",
+   "{{Eb/(P*eta)|sf(2)}} hours"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Useful mechanical energy $= {{eta*100}}\\% \\times {{Eb}} = {{Eb*eta|sf(3)}}$ kW h.",
+   "Time $= \\dfrac{ {{Eb*eta|sf(3)}} }{ {{P}} } = {{t|sf(2)}}$ hours."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

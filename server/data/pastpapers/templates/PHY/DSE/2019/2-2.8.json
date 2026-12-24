@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A metal is broken up into nano-sized particles which are then closely packed. Which of the following statements is/are correct?\n(1) The total volume remains more or less unchanged but the total surface area increases.\n(2) The shape changes but the arrangement of atoms remains unchanged.\n(3) The chemical properties change but the physical properties remain unchanged.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Breaking into nanoparticles keeps the amount of material (volume about the same) but greatly increases the surface area: (1) correct.",
+   "Many atoms are now at surfaces, so the arrangement of atoms is not unchanged: (2) wrong.",
+   "Both chemical and physical properties (e.g. melting point, colour) can change at the nanoscale: (3) wrong."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

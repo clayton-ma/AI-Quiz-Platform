@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "k": {
+    "expr": "[0, 3][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In the above figure, a {{ti == 1 ? 'horizontal force' : 'force'}} F {{ti == 1 ? 'is' : 'parallel to the incline is'}} applied to a block of mass m so as to keep it at rest on a smooth incline making an angle θ with the horizontal. Find the magnitude of F.",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -0.4,
+    4.6,
+    -0.5,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.2,
+      1.6
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.9,
+     "from": 0,
+     "to": 20.85
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      0.18
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.9,
+       0.72
+      ],
+      [
+       2.6,
+       0.99
+      ],
+      [
+       2.44,
+       1.42
+      ],
+      [
+       1.74,
+       1.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      1.07
+     ],
+     "text": "m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ti == 1 ? 0.6 : 0.8",
+      "ti == 1 ? 1.1 : 0.5"
+     ],
+     "to": [
+      "ti == 1 ? 1.78 : 1.82",
+      "ti == 1 ? 1.1 : 0.89"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "ti == 1 ? 0.4 : 0.6",
+      "ti == 1 ? 1.1 : 0.62"
+     ],
+     "text": "F"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{mg\\sin\\theta}{\\cos\\theta}$",
+   "$mg\\sin\\theta\\cos\\theta$",
+   "$\\dfrac{mg\\cos\\theta}{\\sin\\theta}$",
+   "$mg\\sin\\theta$"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Resolve forces along the smooth incline (the normal reaction has no component along it).",
+   "{{ti == 1 ? 'The component of F along the incline, F cos θ, balances the component of weight mg sin θ.' : 'F acts along the incline, so F balances the component of weight mg sin θ directly.'}}",
+   "{{ti == 1 ? 'F cos θ = mg sin θ, so F = mg sin θ / cos θ (= mg tan θ).' : 'F = mg sin θ.'}}"
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

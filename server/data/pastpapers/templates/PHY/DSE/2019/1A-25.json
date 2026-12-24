@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the circuit shown, bulb $L_1$ is in series with the cell, and bulbs $L_2$ and $L_3$ are connected in parallel with each other. The cell has negligible internal resistance. Which of the following changes will make $L_3$ brighter?\n(1) $L_1$ is faulty and becomes a short circuit.\n(2) $L_2$ is faulty and becomes a short circuit.\n(3) $L_2$ is faulty and becomes an open circuit.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -0.9,
+    3.5,
+    -0.5,
+    2.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      1.3,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      1.7,
+      2
+     ],
+     "to": [
+      1.3,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7,
+      2
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      1.6
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      3,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.35
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.35
+     ],
+     "text": "L₃"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      1
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) With $L_1$ shorted, the full e.m.f. is across the parallel pair, so $L_3$ becomes brighter: correct.",
+   "(2) With $L_2$ shorted, $L_3$ is also shorted and goes out: wrong.",
+   "(3) With $L_2$ open, the resistance of the parallel part increases, so $L_3$ takes a larger share of the e.m.f. (it is now in series with $L_1$ only): brighter, correct."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

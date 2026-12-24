@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dL": {
+    "choice": [
+     0.5,
+     1,
+     0.3,
+     0.2,
+     0.8
+    ]
+   },
+   "pc": {
+    "expr": "(10^(dL/10) - 1)*100"
+   }
+  },
+  "original": {
+   "dL": 0.5
+  },
+  "stem": "The maximum sensitivity of human ear to sound of frequency 3 kHz is about {{dL}} dB, which is the minimum change in sound intensity level that can be detected by the ear. This corresponds to a change of sound intensity of approximately",
+  "choices": [
+   "{{pc|sf(2)}}%.",
+   "{{pc/2|sf(1)}}%.",
+   "{{pc/4|sf(1)}}%.",
+   "{{pc/12|sf(1)}}%."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\Delta L = 10\\log\\dfrac{I_2}{I_1}$: ${{dL}} = 10\\log\\dfrac{I_2}{I_1}$.",
+   "$\\dfrac{I_2}{I_1} = 10^{ {{dL/10}} } = {{10^(dL/10)|sf(4)}}$, an increase of about {{pc|sf(2)}}%."
+  ]
+ },
+ "topics": [
+  "MED",
+  "WM4"
+ ]
+}

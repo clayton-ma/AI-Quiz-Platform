@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following can be directly inferred from the binding energy curve (binding energy per nucleon against mass number, rising steeply for light nuclei to a peak at iron and then falling slowly)?\n(1) The negative slope of the curve indicates that the total mass of the nuclides produced after fission is larger than the mass of the heavy nucleus before fission.\n(2) The positive steep slope of the curve characterises that nuclear fusion in general produces much more energy per nucleon than nuclear fission.\n(3) Iron being at the peak of the curve indicates that this element has the most stable atomic nucleus.",
+  "figure": {
+   "width": 240,
+   "equal": false,
+   "view": [
+    -0.6,
+    4.6,
+    -0.5,
+    3.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      -0.3
+     ],
+     "text": "mass number"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      2.8
+     ],
+     "text": "binding energy per nucleon"
+    },
+    {
+     "type": "function",
+     "y": "x < 0.9 ? 2.2*(1 - exp(-6*x))/(1 - exp(-5.4)) : 2.2 - 0.12*(x - 0.9)",
+     "domain": [
+      0.05,
+      3.9
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.9,
+      2.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      2.45
+     ],
+     "text": "iron"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Fission of a heavy nucleus moves towards higher binding energy per nucleon, so energy is released and the products have less total mass: wrong.",
+   "(2) The curve rises much more steeply for light nuclei, so fusion releases more energy per nucleon than fission: correct.",
+   "(3) Iron has the highest binding energy per nucleon, so its nucleus is the most stable: correct."
+  ]
+ },
+ "topics": [
+  "ENE",
+  "RN3"
+ ]
+}

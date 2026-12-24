@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     200,
+     180,
+     150,
+     160,
+     220,
+     190
+    ]
+   },
+   "Eph": {
+    "expr": "6.63e-34*3e8/(lam*1e-9)/1.6e-19"
+   },
+   "K": {
+    "expr": "Eph - 5.30"
+   }
+  },
+  "original": {
+   "lam": 200
+  },
+  "stem": "What is the maximum kinetic energy of the photoelectrons emitted if gold is illuminated by electromagnetic radiation of wavelength {{lam}} nm? The work function of gold is 5.30 eV.",
+  "choices": [
+   "{{K|sf(3)}} eV",
+   "5.30 eV",
+   "{{Eph|sf(3)}} eV",
+   "{{Eph*1.818|sf(3)}} eV"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Photon energy $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^8)}{ {{lam}} \\times 10^{-9}} = {{Eph*1.6e-19|sci(3)}}$ J $= {{Eph|sf(3)}}$ eV.",
+   "$KE_{max} = hf - \\phi = {{Eph|sf(4)}} - 5.30 = {{K|sf(3)}}$ eV."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

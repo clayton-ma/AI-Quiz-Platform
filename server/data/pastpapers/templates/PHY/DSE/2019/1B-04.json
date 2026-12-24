@@ -1,0 +1,214 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "choice": [
+     5,
+     4.5,
+     6,
+     5.5
+    ]
+   },
+   "l": {
+    "choice": [
+     1,
+     0.8,
+     1.2
+    ]
+   },
+   "mg": {
+    "choice": [
+     30,
+     40,
+     50,
+     25
+    ]
+   },
+   "th": {
+    "expr": "asind(9.81/(w^2*l))"
+   },
+   "Fc": {
+    "expr": "mg/1000*w^2*l*cosd(th)"
+   },
+   "Tn": {
+    "expr": "mg/1000*w^2*l"
+   }
+  },
+  "original": {
+   "w": 5,
+   "l": 1,
+   "mg": 30
+  },
+  "constraints": [
+   "9.81/(w^2*l) < 0.6"
+  ],
+  "stem": "(a) A pendulum bob of mass {{mg}} g is tied to a fixed point O by a {{l}} m long inextensible light string. It is swirled to describe a horizontal circle uniformly at an angular velocity of {{w}} rad s$^{-1}$ as shown in Figure 4.1; the string makes an angle of {{th|sf(3)}}° with the horizontal. Neglect air resistance. (g = 9.81 m s$^{-2}$)\n(b) The moon is orbiting around the Earth uniformly in a circular path under the influence of the Earth’s gravitational attraction.",
+  "figure": {
+   "caption": "Figure 4.1",
+   "width": 260,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.8,
+    -1,
+    0.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.5,
+       0
+      ],
+      [
+       1.5,
+       0
+      ],
+      [
+       1.5,
+       0.12
+      ],
+      [
+       -1.5,
+       0.12
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "l*cosd(th)",
+      "-l*sind(th)"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      "l*cosd(th)",
+      "-l*sind(th)"
+     ],
+     "r": 0.06,
+     "fill": "#444"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "-l*sind(th)"
+     ],
+     "to": [
+      "l*cosd(th)",
+      "-l*sind(th)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.35,
+     "from": "-th",
+     "to": 0
+    },
+    {
+     "type": "text",
+     "at": [
+      0.55,
+      -0.12
+     ],
+     "text": "{{th|sf(3)}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      "l*cosd(th)/2 + 0.1",
+      "-l*sind(th)/2 + 0.12"
+     ],
+     "text": "{{l}} m"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "What is the bob’s rotation rate (in revolutions per second)?",
+    "answer": "{{w/(2*pi)|sfz(2)}} rev s⁻¹",
+    "steps": [
+     "Rotation rate $= \\dfrac{\\omega}{2\\pi} = \\dfrac{ {{w}} }{2\\pi} = {{w/(2*pi)|sf(3)}}$ rev s$^{-1}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Indicate the centripetal force $F_C$ required for the motion of the bob. Find $F_C$.",
+    "answer": "{{Fc|sfz(3)}} N, horizontally towards the centre of the circle",
+    "steps": [
+     "F_C acts horizontally towards the centre of the circle (directly below O); it is the horizontal component of the tension.",
+     "Radius $r = {{l}}\\cos {{th|sf(3)}}° = {{l*cosd(th)|sf(3)}}$ m.",
+     "$F_C = mr\\omega^2 = ({{mg/1000}})({{l*cosd(th)|sf(4)}})({{w}})^2 = {{Fc|sf(3)}}$ N."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Explain whether the magnitude of the tension in the string is greater than, equal to or smaller than the centripetal force $F_C$ found in (a)(ii).",
+    "answer": "Greater: only the horizontal component of the tension provides F_C (T = {{Tn|sfz(3)}} N).",
+    "steps": [
+     "$T\\cos\\theta = F_C$ and $T\\sin\\theta = mg$; only the horizontal component of tension provides the centripetal force.",
+     "So $T > F_C$ ($T = mg/\\sin\\theta = {{Tn|sf(3)}}$ N)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Explain why the speed of the moon remains unchanged although it is acted upon by gravitational force.",
+    "answer": "The gravitational force is always perpendicular to the moon’s velocity, so it does no work and the KE is unchanged.",
+    "steps": [
+     "The gravitational force on the moon points towards the Earth, perpendicular to its velocity along the circular orbit.",
+     "So no work is done on the moon and its kinetic energy (speed) is unchanged; the force only changes the direction of motion."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "A student claimed that as the moon is much less massive than the Earth, it exerts negligible force on the Earth. Comment on the student’s claim.",
+    "answer": "Incorrect: by Newton’s third law, the moon pulls the Earth with a force of the same magnitude in the opposite direction.",
+    "steps": [
+     "The claim is incorrect.",
+     "By Newton’s third law, the gravitational forces between the Earth and the moon form an action–reaction pair: equal in magnitude, opposite in direction."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM7",
+  "FM8"
+ ]
+}

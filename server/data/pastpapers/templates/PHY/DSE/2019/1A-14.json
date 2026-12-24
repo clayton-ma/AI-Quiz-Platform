@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the displacement-distance graph at a certain instant of a longitudinal wave which travels to the right. Displacement to the right is taken to be positive. At the instant shown, which of the following statements is/are correct?\n(1) P is a centre of compression.\n(2) A particle with its equilibrium position at Q is at rest.\n(3) A particle with its equilibrium position at R is moving downwards.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.8,
+    7.6,
+    -1.6,
+    2.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "sin(pi*x/1.5)",
+     "domain": [
+      0.25,
+      6.25
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.3,
+      0
+     ],
+     "text": "distance"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.85
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.25,
+      0
+     ],
+     "to": [
+      2.25,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      0.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.15,
+      -0.3
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      1.6
+     ],
+     "to": [
+      4.6,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      1.9
+     ],
+     "text": "direction of wave propagation"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Just left of P the displacement is positive (particles shifted right towards P) and just right of P it is negative (shifted left towards P), so P is a centre of compression: (1) correct.",
+   "Q is at a position of maximum displacement, where a particle is momentarily at rest: (2) correct.",
+   "Particles in a longitudinal wave vibrate along the direction of propagation (left–right), never up and down: (3) wrong."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What can we infer about the location of dark matter from the rotation curve of galaxies in the figure below?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -0.5,
+    4.6,
+    -0.6,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      -0.35
+     ],
+     "text": "distance from the galactic centre"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.95,
+      3.2
+     ],
+     "text": "rotation velocity"
+    },
+    {
+     "type": "function",
+     "y": "x < 0.7 ? 3.4*x : 2.38 + 0.06*sin(3*x)",
+     "domain": [
+      0.05,
+      3.9
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Dark matter is mainly distributed near the galactic centre.",
+   "Dark matter is distributed uniformly throughout the galaxy.",
+   "Dark matter is distributed more at a large distance from the galactic centre.",
+   "The rotation curve suggests dark matter exists but does not give us information about its distribution."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "For a star in circular orbit $v = \\sqrt{GM(r)/r}$; visible matter is concentrated near the centre, so v should fall off at large r.",
+   "The observed curve stays flat at large distances, so the enclosed mass M(r) keeps increasing in proportion to r far beyond the visible matter: much dark matter lies at large distances from the centre."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

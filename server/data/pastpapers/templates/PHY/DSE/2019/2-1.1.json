@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "obj": {
+    "expr": "['an atomic nucleus', 'an atomic nucleus', 'an atom'][ti]"
+   },
+   "a": {
+    "expr": "[-14, -15, -10][ti]"
+   },
+   "b": {
+    "choice": [
+     6,
+     7
+    ]
+   },
+   "e": {
+    "expr": "floor(a - b - log10(3.09e16))"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "b": 6
+  },
+  "stem": "The size of {{obj}} is of the order of $10^{ {{a}} }$ m. The size of a cluster of galaxies is of the order of $10^{ {{b}} }$ pc. The volume ratio of {{obj}} to a cluster of galaxies is about ______.",
+  "choices": [
+   "$10^{ {{e}} }$",
+   "$10^{ {{round(e*60/37)}} }$",
+   "$10^{ {{2*e}} }$",
+   "$10^{ {{3*e}} }$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$10^{ {{b}} }$ pc $= 10^{ {{b}} } \\times 3.09 \\times 10^{16}$ m $\\approx 10^{ {{b + 16}} }$ m (a few times this).",
+   "Ratio of sizes $\\approx \\dfrac{10^{ {{a}} }}{3 \\times 10^{ {{b + 16}} }} \\sim 10^{ {{e}} }$.",
+   "Volume ∝ size³, so the volume ratio $\\sim (10^{ {{e}} })^3 = 10^{ {{3*e}} }$."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

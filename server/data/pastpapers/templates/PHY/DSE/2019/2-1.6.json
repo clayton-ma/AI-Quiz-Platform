@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The arrangement of spectral classes of stars in order of increasing surface temperature is",
+  "choices": [
+   "KGFAO.",
+   "OKGFA.",
+   "AFGKO.",
+   "OAFGK."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The sequence from hottest to coolest is O B A F G K M.",
+   "In increasing temperature the given classes are K, G, F, A, O."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

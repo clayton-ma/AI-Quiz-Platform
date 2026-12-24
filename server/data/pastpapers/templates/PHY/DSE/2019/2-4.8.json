@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "D0": {
+    "choice": [
+     24,
+     32,
+     40,
+     16,
+     48
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     5,
+     3
+    ]
+   },
+   "x": {
+    "choice": [
+     242,
+     200,
+     180,
+     150,
+     300
+    ]
+   },
+   "D1": {
+    "expr": "D0/2^n"
+   }
+  },
+  "original": {
+   "D0": 24,
+   "n": 4,
+   "x": 242
+  },
+  "stem": "A gamma source Y is used externally for treatment of cancer. At a certain point from source Y the equivalent dose rate is {{D0}} µSv per hour. It is found that {{x}} mm of concrete shielding is needed to reduce the equivalent dose rate to {{D1}} µSv per hour at the same point. The half-value thickness of concrete for gamma radiation is",
+  "choices": [
+   "{{x/(n + 1)|dp(1)}} mm.",
+   "{{x/n|dp(1)}} mm.",
+   "{{floor(x/(n - 1)*10)/10|dp(1)}} mm.",
+   "{{x/(n - 2)|dp(1)}} mm."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{ {{D1}} }{ {{D0}} } = \\dfrac{1}{ {{2^n}} } = \\left(\\tfrac{1}{2}\\right)^{ {{n}} }$, so the concrete is {{n}} half-value thicknesses.",
+   "Half-value thickness $= \\dfrac{ {{x}} }{ {{n}} } = {{x/n|dp(1)}}$ mm."
+  ]
+ },
+ "topics": [
+  "MED",
+  "RN1"
+ ]
+}

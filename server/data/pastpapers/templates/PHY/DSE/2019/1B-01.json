@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     1.5,
+     1.2,
+     2,
+     0.8,
+     1
+    ]
+   },
+   "T0": {
+    "choice": [
+     60,
+     70,
+     80,
+     90,
+     65
+    ]
+   },
+   "Tf": {
+    "choice": [
+     10,
+     5,
+     15,
+     20
+    ]
+   },
+   "mi": {
+    "expr": "m*4200*(T0 - Tf)/(3.34e5 + 4200*Tf)"
+   }
+  },
+  "original": {
+   "m": 1.5,
+   "T0": 60,
+   "Tf": 10
+  },
+  "constraints": [
+   "T0 - Tf >= 40"
+  ],
+  "stem": "(a) An insulated container of negligible heat capacity contains {{m}} kg of tea at a temperature of {{T0}} °C. Given: specific latent heat of fusion of ice = 3.34 × $10^5$ J kg$^{-1}$, specific heat capacity of water = 4200 J kg$^{-1}$ °C$^{-1}$.\n(b) Some ice cream at −10 °C is put into a ‘thermal bag’, of which the inner layer is made of polyethylene foam coated with aluminium foil. The bag is also equipped with a zipper at the top. The thermal bag is then brought outdoors on a hot sunny day.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "What mass of ice at 0 °C should be added to the tea so that the final temperature of the mixture is lowered to {{Tf}} °C? Assume that the specific heat capacity of tea is the same as that of water.",
+    "answer": "{{mi|sf(3)}} kg",
+    "steps": [
+     "Energy lost by tea = energy to melt the ice + energy to warm the melted ice to {{Tf}} °C.",
+     "$({{m}})(4200)({{T0}} - {{Tf}}) = m(3.34 \\times 10^5) + m(4200)({{Tf}} - 0)$",
+     "${{m*4200*(T0 - Tf)}} = m({{3.34e5 + 4200*Tf}})$, so $m = {{mi|sf(3)}}$ kg."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "If the heat capacity of the container is not negligible, explain whether more ice, less ice or the same amount of ice is needed to obtain the final temperature of {{Tf}} °C.",
+    "answer": "More ice, because the container also cools down and releases heat that the ice must absorb.",
+    "steps": [
+     "The container, initially at {{T0}} °C, also cools to {{Tf}} °C and releases heat (thermal energy).",
+     "This extra energy must also be absorbed by the ice, so more ice is needed."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Referring to the heat transfer processes, explain ONE feature of this bag that helps keep the ice cream at a low temperature.",
+    "answer": "e.g. The foam is a poor conductor of heat, reducing conduction of heat from the surroundings to the ice cream.",
+    "steps": [
+     "Any one: the foam is a poor conductor, which minimises conduction from the surroundings into the bag;",
+     "or the zipper prevents convection between the hot air outside and the cool contents;",
+     "or the shiny aluminium surface reduces heat transfer by radiation."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Suggest ONE modification to this bag that would enhance its ability to keep things stored inside at a low temperature.",
+    "answer": "e.g. Make the outer surface of the bag shiny (or thicken the foam layer).",
+    "steps": [
+     "A shiny outer surface reflects radiation from the Sun, reducing heat absorbed by radiation (thickening the insulating layer is also acceptable)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P0": {
+    "choice": [
+     800,
+     600,
+     1000,
+     500,
+     1200
+    ]
+   },
+   "v1": {
+    "choice": [
+     4,
+     5,
+     3
+    ]
+   },
+   "v2": {
+    "choice": [
+     6,
+     8,
+     7,
+     9,
+     10
+    ]
+   },
+   "P2": {
+    "expr": "P0*(v2/v1)^3"
+   }
+  },
+  "original": {
+   "P0": 800,
+   "v1": 4,
+   "v2": 6
+  },
+  "constraints": [
+   "v2 - v1 >= 2",
+   "P0*(v2 - v1)^2 != P2",
+   "P0*(v2 - v1)^2 != P0*(v2/v1)^2"
+  ],
+  "stem": "A wind turbine delivers a power of {{P0}} W at a wind speed of {{v1}} m s$^{-1}$ blowing normal to its blades. Estimate the power delivered by the turbine if the wind speed increases to {{v2}} m s$^{-1}$ blowing in the same direction.",
+  "choices": [
+   "{{P0*v2/v1|sf(3)}} W",
+   "{{P0*(v2/v1)^2|sf(3)}} W",
+   "{{P2|sf(3)}} W",
+   "{{P0*(v2 - v1)^2|sf(3)}} W"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Kinetic energy of the air passing per second $= \\tfrac{1}{2}(\\rho Av)v^2 = \\tfrac{1}{2}\\rho Av^3$, so $P \\propto v^3$.",
+   "$P = {{P0}} \\times \\left(\\dfrac{ {{v2}} }{ {{v1}} }\\right)^3 = {{P2|sf(3)}}$ W."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

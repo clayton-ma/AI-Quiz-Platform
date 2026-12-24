@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   }
+  },
+  "original": {
+   "n": 2
+  },
+  "stem": "The de Broglie wavelength of a neutron with kinetic energy 1 keV is λ. If the kinetic energy of the neutron becomes {{n}} keV, what is its de Broglie wavelength?",
+  "choices": [
+   "$\\sqrt{ {{n}} }\\,\\lambda$",
+   "λ",
+   "$\\dfrac{\\lambda}{ {{n}} }$",
+   "$\\dfrac{\\lambda}{\\sqrt{ {{n}} }}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{h}{p} = \\dfrac{h}{\\sqrt{2mE_k}}$, so $\\lambda \\propto \\dfrac{1}{\\sqrt{E_k}}$.",
+   "Multiplying $E_k$ by {{n}} divides λ by $\\sqrt{ {{n}} }$."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P1": {
+    "choice": [
+     300,
+     200,
+     400,
+     500,
+     250
+    ]
+   },
+   "P2": {
+    "choice": [
+     450,
+     600,
+     350,
+     800,
+     500
+    ]
+   },
+   "I": {
+    "expr": "(P1 + P2)/220"
+   },
+   "fz": {
+    "expr": "I < 3 ? 3 : (I < 5 ? 5 : (I < 10 ? 10 : 13))"
+   },
+   "hf": {
+    "choice": [
+     8,
+     10,
+     12,
+     24
+    ]
+   },
+   "hk": {
+    "choice": [
+     0.5,
+     0.25,
+     1
+    ]
+   },
+   "hc": {
+    "choice": [
+     2,
+     1.5,
+     1,
+     2.5
+    ]
+   },
+   "c": {
+    "choice": [
+     0.9,
+     1.1,
+     1.2,
+     0.95
+    ]
+   },
+   "E": {
+    "expr": "0.5*hf + 2*hk + 3*hc"
+   }
+  },
+  "original": {
+   "P1": 300,
+   "P2": 450,
+   "hf": 8,
+   "hk": 0.5,
+   "hc": 2,
+   "c": 0.9
+  },
+  "constraints": [
+   "abs(I - fz) > 0.4"
+  ],
+  "stem": "Figure 8.1 shows a household electrical wiring circuit. The mains cable (containing live wire L and neutral wire N, 220 V) is connected to a consumer unit via a kilowatt-hour meter M. At the consumer unit, the wires branch out into a number of parallel circuits: lighting circuits, a 15 A circuit to a mains socket, and a 30 A kitchen unit. The mains socket has three holes X (top), Y and Z which are to be connected to the earth, neutral and live wires.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "State how the mains socket (front view) should be connected to wires X, Y and Z.",
+    "answer": "X to Earth, Y to Neutral, Z to Live",
+    "steps": [
+     "Looking at the front of a socket: the top hole is earth (X), the left hole is neutral (Y) and the right hole is live (Z)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Lighting sets L1 and L2 of power ratings {{P1}} W and {{P2}} W respectively are connected in parallel to the branch with fuse K. State one advantage of connecting L1 and L2 in parallel instead of in series to the branch.",
+    "answer": "Each works independently (if one fails the other still works) and both receive the rated 220 V.",
+    "steps": [
+     "In parallel, each lighting set gets the full 220 V and so works at its rated power; if one fails, the other can still operate."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "If fuses marked 3 A, 5 A, 10 A and 13 A are available, which one is the most suitable to be fuse K? Explain your choice.",
+    "answer": "{{fz}} A (current = {{I|sf(3)}} A)",
+    "steps": [
+     "Total current $I = \\dfrac{P}{V} = \\dfrac{ {{P1}} + {{P2}} }{220} = {{I|sf(3)}}$ A.",
+     "The fuse rating should be slightly higher than the normal operating current, so the {{fz}} A fuse is the most suitable."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "The kitchen unit includes: a refrigerator (220 V, 500 W, {{hf}} hours per day), an electric kettle (220 V, 2000 W, {{hk}} hour per day) and an induction cooker (220 V, 3000 W, {{hc}} hours per day), each operated at its rated value for the time stated. How much should be paid per day to run these appliances if 1 kW h of electrical energy costs ${{c}}?",
+    "answer": "${{E*c|dp(2)}}",
+    "steps": [
+     "Energy per day $= 0.5 \\times {{hf}} + 2 \\times {{hk}} + 3 \\times {{hc}} = {{E}}$ kW h.",
+     "Cost $= {{E}} \\times {{c}} = {{E*c|dp(2)}}$ dollars."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

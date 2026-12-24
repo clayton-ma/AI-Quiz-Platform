@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "A1": {
+    "expr": "[141, 144, 140, 140, 139][ti]"
+   },
+   "Z1": {
+    "expr": "[56, 56, 54, 56, 54][ti]"
+   },
+   "E1": {
+    "expr": "['Ba', 'Ba', 'Xe', 'Ba', 'Xe'][ti]"
+   },
+   "A2": {
+    "expr": "[92, 89, 94, 93, 95][ti]"
+   },
+   "Z2": {
+    "expr": "[36, 36, 38, 36, 38][ti]"
+   },
+   "E2": {
+    "expr": "['Kr', 'Kr', 'Sr', 'Kr', 'Sr'][ti]"
+   },
+   "x": {
+    "expr": "236 - A1 - A2"
+   },
+   "M": {
+    "choice": [
+     10,
+     5,
+     20,
+     8,
+     12
+    ]
+   },
+   "m5": {
+    "expr": "0.006*M"
+   },
+   "m8": {
+    "expr": "0.994*M"
+   },
+   "m0": {
+    "expr": "m5*2^(2e9/7.04e8)"
+   },
+   "m80": {
+    "expr": "m8*2^(2e9/4.468e9)"
+   },
+   "cc": {
+    "expr": "m0/(m0 + m80)*100"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "M": 10
+  },
+  "stem": "(a) The equation below represents nuclear fission of uranium-235 (U-235).\n$^{235}_{92}mathrm{U} + ^{1}_{0}mathrm{n} \rightarrow ^{ {{A1}} }_{ {{Z1}} }mathrm{ {{E1}} } + ^{ {{A2}} }_{ {{Z2}} }mathrm{ {{E2}} } + x,^{1}_{0}mathrm{n} + 200 mathrm{MeV}$\nScientists found evidence in Oklo, Africa that natural nuclear fission occurred two billion (2 × $10^9$) years ago. A sample of uranium mineral ore mined from Oklo at present contains {{m5|sf(3)}} kg of U-235 (0.6% concentration by mass) and {{m8|sf(4)}} kg of U-238 (99.4%); 2 × $10^9$ years ago it contained $m_0$ kg of U-235 and {{m80|sf(5)}} kg of U-238. Given: half-life of U-235 = 7.04 × $10^8$ years.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "What is the value of x?",
+    "answer": "{{x}}",
+    "steps": [
+     "Mass numbers: $235 + 1 = {{A1}} + {{A2}} + x$, so $x = {{x}}$ (the atomic numbers already balance: 92 = {{Z1}} + {{Z2}})."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "State a necessary condition for chain reaction of fission to occur.",
+    "answer": "On average more than one neutron from each fission must go on to cause another fission (e.g. mass above the critical mass).",
+    "steps": [
+     "Each fission must release neutrons that trigger at least one further fission on average (x > 1, critical mass / enough U-235)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Estimate the amount $m_0$ (in kg) of U-235 in the sample 2 × $10^9$ years ago.",
+    "answer": "{{m0|sfz(3)}} kg",
+    "steps": [
+     "Decay constant $k = \\dfrac{\\ln 2}{7.04 \\times 10^8} = 9.85 \\times 10^{-10}$ yr$^{-1}$.",
+     "${{m5|sf(3)}} = m_0e^{-k(2 \\times 10^9)}$, so $m_0 = {{m5|sf(3)}} \\times 2^{2 \\times 10^9 / 7.04 \\times 10^8} = {{m0|sf(3)}}$ kg."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Hence determine whether natural nuclear fission of U-235 was possible 2 × $10^9$ years ago. For fission of U-235 to happen, its concentration by mass in the uranium mineral ore has to be at least 3%.",
+    "answer": "Concentration = {{cc|sf(2)}}% > 3%, so fission was possible.",
+    "steps": [
+     "Concentration $= \\dfrac{ {{m0|sf(3)}} }{ {{m0|sf(3)}} + {{m80|sf(5)}} } \\times 100\\% = {{cc|sf(2)}}\\%$.",
+     "This is greater than 3%, so natural fission was possible."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "There must be underground water near the deposit for natural fission to be possible, since water slows down the fast neutrons so that they are easily captured by U-235. In fact the chain reaction stopped even before the concentration by mass of U-235 dropped to 3%. Explain why this occurred.",
+    "answer": "The energy released boiled away / dried up the underground water, so there was no moderator to slow the neutrons and fission stopped.",
+    "steps": [
+     "The underground water might run dry (the energy released by fission heats and evaporates it).",
+     "Without water to slow the fast neutrons, they are not easily captured by U-235, so the chain reaction stops."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN3"
+ ]
+}

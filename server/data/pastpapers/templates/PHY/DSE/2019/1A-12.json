@@ -1,0 +1,245 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m1": {
+    "choice": [
+     2,
+     1,
+     3,
+     2.5
+    ]
+   },
+   "m2": {
+    "choice": [
+     5,
+     4,
+     6,
+     7
+    ]
+   },
+   "h": {
+    "choice": [
+     3,
+     2,
+     2.5,
+     4
+    ]
+   },
+   "ans": {
+    "expr": "sqrt(2*9.81*h*(m2 - m1)/(m1 + m2))"
+   }
+  },
+  "original": {
+   "m1": 2,
+   "m2": 5,
+   "h": 3
+  },
+  "constraints": [
+   "m2 >= m1 + 2"
+  ],
+  "stem": "Two blocks of respective masses {{m1}} kg and {{m2}} kg are connected by a light inextensible string which passes over a smooth fixed light pulley as shown. The system is released from rest when the {{m2}}-kg block is {{h}} m above the ground. What is the speed of the {{m2}}-kg block just when reaching the ground? Neglect air resistance. (g = 9.81 m s$^{-2}$)",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -1.8,
+    3.2,
+    -0.4,
+    4.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.5,
+       4
+      ],
+      [
+       0.5,
+       4
+      ],
+      [
+       0.5,
+       4.15
+      ],
+      [
+       -0.5,
+       4.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      0,
+      3.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      3.4
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      3.4
+     ],
+     "to": [
+      -0.3,
+      0.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.55,
+       0.1
+      ],
+      [
+       -0.05,
+       0.1
+      ],
+      [
+       -0.05,
+       0.6
+      ],
+      [
+       -0.55,
+       0.6
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      3.4
+     ],
+     "to": [
+      0.3,
+      2.3
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.05,
+       1.8
+      ],
+      [
+       0.55,
+       1.8
+      ],
+      [
+       0.55,
+       2.3
+      ],
+      [
+       0.05,
+       2.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.05,
+      0.35
+     ],
+     "text": "{{m1}} kg"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      2.05
+     ],
+     "text": "{{m2}} kg"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9,
+      0
+     ],
+     "to": [
+      0.9,
+      1.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9,
+      1.75
+     ],
+     "to": [
+      0.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0.9
+     ],
+     "text": "{{h}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.25
+     ],
+     "text": "ground"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{ans|sfz(2)}} m s$^{-1}$",
+   "{{ans*1.2|sfz(2)}} m s$^{-1}$",
+   "{{sqrt(2*9.81*h*m2/(m1 + m2))|sfz(2)}} m s$^{-1}$",
+   "{{sqrt(2*9.81*h)|sfz(2)}} m s$^{-1}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Loss in PE of the system $= ({{m2}} - {{m1}})(9.81)({{h}}) = {{(m2 - m1)*9.81*h|sf(4)}}$ J.",
+   "Gain in KE $= \\tfrac{1}{2}({{m1}} + {{m2}})v^2$.",
+   "$v = \\sqrt{\\dfrac{2({{(m2 - m1)*9.81*h|sf(4)}})}{ {{m1 + m2}} }} = {{ans|sf(3)}}$ m s$^{-1}$."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

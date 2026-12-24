@@ -1,0 +1,493 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "col": {
+    "expr": "['green', 'red', 'green', 'red'][ti]"
+   },
+   "dev": {
+    "expr": "['diffraction grating', 'diffraction grating', 'double slit', 'double slit'][ti]"
+   },
+   "k": {
+    "expr": "[3, 2, 1, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A double slit and a diffraction grating are used in turns in a set-up in which a laser beam passes through the double slit or diffraction grating onto a screen. Red and green laser lights are directed one after the other on each of them. The four resulting patterns of bright spots obtained on the screen are shown below. Which one belongs to the pattern formed by {{col}} light incident on the {{dev}}?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.3,
+    7.6,
+    -1.4,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -0.15
+      ],
+      [
+       1.2,
+       -0.15
+      ],
+      [
+       1.2,
+       0.15
+      ],
+      [
+       0,
+       0.15
+      ]
+     ],
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -0.5
+     ],
+     "text": "laser source"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0
+     ],
+     "to": [
+      2.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3,
+       -0.35
+      ],
+      [
+       3.15,
+       -0.35
+      ],
+      [
+       3.15,
+       0.35
+      ],
+      [
+       3,
+       0.35
+      ]
+     ],
+     "fill": "#666"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.15,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.8,
+       -1.2
+      ],
+      [
+       7.2,
+       1.6
+      ],
+      [
+       7.2,
+       0.6
+      ],
+      [
+       5.8,
+       -1.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      1.3
+     ],
+     "text": "double slit OR"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      0.9
+     ],
+     "text": "diffraction grating"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      1.95
+     ],
+     "text": "screen"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 260,
+     "equal": true,
+     "view": [
+      -2.7,
+      2.7,
+      -0.35,
+      0.35
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         0.25
+        ],
+        [
+         -2.6,
+         0.25
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.8,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.2,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -0.6,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.6,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        1.2,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        1.8,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 260,
+     "equal": true,
+     "view": [
+      -2.7,
+      2.7,
+      -0.35,
+      0.35
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         0.25
+        ],
+        [
+         -2.6,
+         0.25
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.35,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -0.9,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -0.45,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.45,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.9,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        1.35,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 260,
+     "equal": true,
+     "view": [
+      -2.7,
+      2.7,
+      -0.35,
+      0.35
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         0.25
+        ],
+        [
+         -2.6,
+         0.25
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -2.5,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -1.1,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        1.1,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2.5,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 260,
+     "equal": true,
+     "view": [
+      -2.7,
+      2.7,
+      -0.35,
+      0.35
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "polygon",
+       "points": [
+        [
+         -2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         -0.25
+        ],
+        [
+         2.6,
+         0.25
+        ],
+        [
+         -2.6,
+         0.25
+        ]
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -2,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        -0.85,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        0.85,
+        0
+       ]
+      },
+      {
+       "type": "point",
+       "at": [
+        2,
+        0
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "A grating has a very small slit separation, so its bright spots are sharp and widely spaced (C and D); the double-slit fringes are closely and evenly spaced (A and B).",
+   "Spacing increases with wavelength ($\\Delta y = \\lambda D/a$ for the double slit, $d\\sin\\theta = n\\lambda$ for the grating), and red light has a longer wavelength than green.",
+   "So red light gives the wider pattern of each pair: double slit red A, green B; grating red C, green D. The answer for {{col}} light and the {{dev}} is {{['A', 'B', 'C', 'D'][k + 1]}}."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     50,
+     60
+    ]
+   }
+  },
+  "original": {
+   "f": 50
+  },
+  "stem": "The figure in the paper shows a simple motor: a coil PQRS with a commutator, placed between two electromagnets with soft iron cores. The coil PQRS and the two electromagnets are connected to a battery so that the coil rotates continuously. If a sinusoidal a.c. source of frequency {{f}} Hz is used instead of a battery, the coil will",
+  "choices": [
+   "remain at rest.",
+   "oscillate at a frequency {{f}} Hz.",
+   "rotate to a vertical position and then stop.",
+   "rotate continuously."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The coil and the electromagnets are connected to the same supply, so when the a.c. reverses, the current in the coil and the magnetic field of the electromagnets reverse together.",
+   "The direction of the torque on the coil is therefore unchanged, and the commutator still reverses the coil current every half turn, so the coil keeps rotating continuously."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

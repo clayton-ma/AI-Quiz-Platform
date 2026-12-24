@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "How does the speed of propagation of waves along a stretched string change if the tension in the string is increased or the string is replaced by a more massive one of the same length and tension?",
+  "table": {
+   "header": [
+    "",
+    "tension increased",
+    "using a more massive string of the same length and tension"
+   ],
+   "rows": [
+    [
+     "A.",
+     "speed increases",
+     "speed decreases"
+    ],
+    [
+     "B.",
+     "speed increases",
+     "speed increases"
+    ],
+    [
+     "C.",
+     "speed decreases",
+     "speed decreases"
+    ],
+    [
+     "D.",
+     "speed decreases",
+     "speed increases"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Wave speed on a string $v = \\sqrt{T/\\mu}$, where μ is the mass per unit length.",
+   "Increasing the tension increases the speed; a more massive string of the same length has larger μ, so the speed decreases."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

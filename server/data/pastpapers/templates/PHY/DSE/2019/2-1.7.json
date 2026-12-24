@@ -1,0 +1,169 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure below shows the radiation curves from different stars. P and Q denote the lower and upper wavelength limits of the visible spectrum respectively (the shaded band). $T_1$ and $T_2$ are temperatures of the respective radiation curves with one of them belonging to the Sun. Which of the following is correct?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.3,
+    4.8,
+    -0.5,
+    4.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.4,
+       0
+      ],
+      [
+       0.7,
+       0
+      ],
+      [
+       0.7,
+       3.3
+      ],
+      [
+       0.4,
+       3.3
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.25,
+      0
+     ],
+     "text": "wavelength"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8199999999999998,
+      3.6999999999999997
+     ],
+     "text": "relative intensity"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "14/(x^5*(exp(14388/(x*5800)) - 1))",
+     "domain": [
+      0.15,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "14/(x^5*(exp(14388/(x*4500)) - 1))",
+     "domain": [
+      0.15,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "14/(x^5*(exp(14388/(x*4000)) - 1))",
+     "domain": [
+      0.15,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "14/(x^5*(exp(14388/(x*3500)) - 1))",
+     "domain": [
+      0.15,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -0.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      -0.25
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.95,
+      2.6
+     ],
+     "text": "T₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.05
+     ],
+     "text": "T₂"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P = red; Q = violet; $T_1$ is the Sun’s temperature",
+   "P = red; Q = violet; $T_2$ is the Sun’s temperature",
+   "P = violet; Q = red; $T_1$ is the Sun’s temperature",
+   "P = violet; Q = red; $T_2$ is the Sun’s temperature"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Violet has the shortest visible wavelength and red the longest, so P = violet and Q = red.",
+   "The Sun (about 5800 K) has its peak intensity within the visible band; the curve whose peak lies in the band is $T_1$."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

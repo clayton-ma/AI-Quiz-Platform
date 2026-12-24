@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "st": {
+    "expr": "['Rigel', 'Polaris', 'Antares', 'Deneb'][ti]"
+   },
+   "d": {
+    "expr": "[260, 133, 170, 800][ti]"
+   },
+   "p": {
+    "expr": "1/d"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "{{st}} is a star {{d}} pc from the Sun. What is the shift in angle on photographs of {{st}} taken six months apart?",
+  "choices": [
+   "{{p|sf(2)}}″",
+   "{{2*p|sf(2)}}″",
+   "{{d/2}}″",
+   "{{d}}″"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Parallax angle $p = \\dfrac{1}{d\\text{ (pc)}} = \\dfrac{1}{ {{d}} } = {{p|sf(3)}}″$.",
+   "Six months apart the Earth is on opposite sides of its orbit, so the apparent shift is 2p = {{2*p|sf(2)}}″."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

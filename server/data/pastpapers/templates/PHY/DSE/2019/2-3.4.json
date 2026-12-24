@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cP": {
+    "choice": [
+     3.2,
+     3.5,
+     2.8,
+     4
+    ]
+   },
+   "dq": {
+    "choice": [
+     0.2,
+     0.3,
+     0.1
+    ]
+   },
+   "oP": {
+    "choice": [
+     2.2,
+     2.5,
+     3,
+     2.8
+    ]
+   },
+   "dc": {
+    "choice": [
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "cQ": {
+    "expr": "cP - dq"
+   },
+   "oQ": {
+    "expr": "oP - dc"
+   }
+  },
+  "original": {
+   "cP": 3.2,
+   "dq": 0.2,
+   "oP": 2.2,
+   "dc": 0.3
+  },
+  "constraints": [
+   "cP/oP < cQ/oQ",
+   "cP + cP/oP > cQ + cQ/oQ"
+  ],
+  "stem": "Air-conditioners P and Q below are used respectively for cooling two identical rooms under the same environmental conditions. Which statement is INCORRECT?",
+  "table": {
+   "header": [
+    "air-conditioner",
+    "cooling capacity / kW",
+    "coefficient of performance (COP)"
+   ],
+   "rows": [
+    [
+     "P",
+     "{{cP|sfz(2)}}",
+     "{{oP|sfz(2)}}"
+    ],
+    [
+     "Q",
+     "{{cQ|sfz(2)}}",
+     "{{oQ|sfz(2)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "The room with air-conditioner P cools down quicker.",
+   "P is more energy efficient.",
+   "The rate of releasing total amount of thermal energy to the outside is larger for P.",
+   "P consumes more power."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "P has the larger cooling capacity, so its room cools faster: A is correct. P has the larger COP, so it is more energy efficient: B is correct.",
+   "Input power $= \\dfrac{\\text{cooling capacity}}{\\text{COP}}$: P: ${{cP}}/{{oP}} = {{cP/oP|sf(3)}}$ kW; Q: ${{cQ}}/{{oQ}} = {{cQ/oQ|sf(3)}}$ kW. So P consumes less power: D is incorrect.",
+   "Heat released outside = cooling capacity + input power: P {{cP + cP/oP|sf(3)}} kW > Q {{cQ + cQ/oQ|sf(3)}} kW, so C is correct."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

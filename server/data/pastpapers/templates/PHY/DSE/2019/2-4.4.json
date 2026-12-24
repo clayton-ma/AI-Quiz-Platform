@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following is/are non-invasive medical imaging method(s)?\n(1) endoscopy\n(2) computed tomography (CT) scan\n(3) radioactive tracers",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "An endoscope is inserted into the body, so endoscopy is invasive.",
+   "CT scans and radionuclide imaging with tracers do not need any instrument to be inserted into the body: (2) and (3)."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

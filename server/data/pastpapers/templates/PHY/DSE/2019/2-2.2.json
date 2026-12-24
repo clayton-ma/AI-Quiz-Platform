@@ -1,0 +1,316 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a set-up for investigating the maximum kinetic energy of photoelectrons in photoelectric effect, a p.d. V is applied across a photocell by a potential divider so that the anode A is negative relative to the cathode C (a retarding p.d.), and the photocurrent I is measured with a microammeter. Monochromatic light of fixed intensity is shone on the cathode C. The p.d. V is adjusted and the corresponding current I is measured. What will be the graph of I against V?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": false,
+     "view": [
+      -0.5,
+      2.8,
+      -0.5,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2.4,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        2.1
+       ],
+       "text": "I"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.4,
+        -0.3
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.2,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2,
+        1.7
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": false,
+     "view": [
+      -0.5,
+      2.8,
+      -0.5,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2.4,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        2.1
+       ],
+       "text": "I"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.4,
+        -0.3
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.2,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.4 - 0.8*exp(-12*x)",
+       "domain": [
+        0.02,
+        2
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": false,
+     "view": [
+      -0.5,
+      2.8,
+      -0.5,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2.4,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        2.1
+       ],
+       "text": "I"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.4,
+        -0.3
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.2,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0.5,
+        0
+       ],
+       "to": [
+        2.2,
+        1.7
+       ]
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "equal": false,
+     "view": [
+      -0.5,
+      2.8,
+      -0.5,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        2
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        2.4,
+        0
+       ],
+       "arrow": true
+      },
+      {
+       "type": "text",
+       "at": [
+        0.25,
+        2.1
+       ],
+       "text": "I"
+      },
+      {
+       "type": "text",
+       "at": [
+        2.4,
+        -0.3
+       ],
+       "text": "V"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.2,
+        -0.25
+       ],
+       "text": "0"
+      },
+      {
+       "type": "function",
+       "y": "1.5*(1 - (x/1.4)^2)",
+       "domain": [
+        0,
+        1.4
+       ]
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "With V = 0 a current flows, since photoelectrons leave the cathode with kinetic energy.",
+   "As the retarding p.d. increases, fewer photoelectrons have enough kinetic energy to reach the anode, so I decreases.",
+   "I becomes zero at the stopping potential, when eV equals the maximum kinetic energy: graph D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

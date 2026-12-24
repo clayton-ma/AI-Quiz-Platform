@@ -1,0 +1,197 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     6,
+     12,
+     9,
+     3,
+     4.5,
+     8
+    ]
+   }
+  },
+  "original": {
+   "E": 6
+  },
+  "stem": "The figure shows a {{E}} V cell of negligible internal resistance connected to three identical resistors. Both ammeter and voltmeter are ideal. Find the voltmeter reading.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.5,
+    4.5,
+    -0.5,
+    2.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      1.6,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      2.4,
+      2
+     ],
+     "to": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      2
+     ],
+     "to": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      2,
+      1
+     ],
+     "to": [
+      4,
+      1
+     ],
+     "text": "V"
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "text": "A"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{E}} V",
+   "{{2*E/3|sf(3)}} V",
+   "{{E/2|sf(3)}} V",
+   "{{E/3|sf(3)}} V"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The ideal ammeter has zero resistance, so it short-circuits the middle resistor (both its ends are at the same potential). No current flows in that resistor.",
+   "The circuit is then the cell with the top resistor and the bottom right resistor in series; the voltmeter is across the bottom right resistor.",
+   "Two equal resistors share the e.m.f. equally: reading $= \\dfrac{ {{E}} }{2} = {{E/2|sf(3)}}$ V."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

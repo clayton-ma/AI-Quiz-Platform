@@ -1,0 +1,213 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A radioactive source emits α, β and γ radiations. They pass in turn through a piece of cardboard, a 5 mm thick aluminium sheet and a 10 mm thick lead sheet. X is between the cardboard and the aluminium, Y is between the aluminium and the lead, and Z is after the lead. Which statement about the radiation(s) detected at positions X, Y, Z is correct?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.6,
+    -1.2,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -0.4
+      ],
+      [
+       0.5,
+       -0.4
+      ],
+      [
+       0.5,
+       0.4
+      ],
+      [
+       0,
+       0.4
+      ]
+     ],
+     "fill": "#bbb"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -0.75
+     ],
+     "text": "source"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      6.8,
+      0
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.8,
+       -0.9
+      ],
+      [
+       1.9,
+       -0.9
+      ],
+      [
+       1.9,
+       0.9
+      ],
+      [
+       1.8,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.4,
+       -0.9
+      ],
+      [
+       3.7,
+       -0.9
+      ],
+      [
+       3.7,
+       0.9
+      ],
+      [
+       3.4,
+       0.9
+      ]
+     ],
+     "fill": "#aaa"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5,
+       -0.9
+      ],
+      [
+       5.6,
+       -0.9
+      ],
+      [
+       5.6,
+       0.9
+      ],
+      [
+       5,
+       0.9
+      ]
+     ],
+     "fill": "#666"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.3,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      6.3,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      0.3
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      0.3
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      0.3
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      1.15
+     ],
+     "text": "cardboard"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.55,
+      -1.1
+     ],
+     "text": "5 mm Al"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      1.15
+     ],
+     "text": "10 mm Pb"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "No radiation from the radioactive source is detected at Z.",
+   "Both β and γ radiations can be detected at Y.",
+   "α radiation can only be detected at X but not at Y and Z.",
+   "β radiation can only be detected at X but not at Y and Z."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "α is stopped by the cardboard, so no α reaches X: C wrong.",
+   "β passes through the cardboard but is stopped by 5 mm of aluminium, so β is detected only at X: D correct, B wrong.",
+   "γ is only partly absorbed by 10 mm of lead, so some γ reaches Z: A wrong."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

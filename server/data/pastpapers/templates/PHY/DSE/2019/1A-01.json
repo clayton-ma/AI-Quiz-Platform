@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tb": {
+    "choice": [
+     80,
+     90,
+     85,
+     75,
+     95
+    ]
+   },
+   "Tw": {
+    "choice": [
+     40,
+     30,
+     20,
+     35,
+     25
+    ]
+   },
+   "fr": {
+    "choice": [
+     0.75,
+     0.8,
+     0.7,
+     0.6
+    ]
+   },
+   "Tf": {
+    "expr": "Tw + (Tb - Tw)*fr"
+   }
+  },
+  "original": {
+   "Tb": 80,
+   "Tw": 40,
+   "fr": 0.75
+  },
+  "constraints": [
+   "Tb - Tw >= 40",
+   "(Tb - Tw)*fr == round((Tb - Tw)*fr)"
+  ],
+  "stem": "A block measuring {{Tb}} °C is put into water at a temperature of {{Tw}} °C. The final temperature of the mixture is {{Tf}} °C. Which of the following deductions must be correct? Assume that there is no heat loss to the surroundings.",
+  "choices": [
+   "The energy gained by the water is greater than the energy lost by the block.",
+   "The mass of the water is greater than the mass of the block.",
+   "The specific heat capacity of water is smaller than that of the block’s material.",
+   "The heat capacity of the water is smaller than that of the block."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "With no heat loss, energy gained by water = energy lost by block, so A is wrong.",
+   "$C_w({{Tf}} - {{Tw}}) = C_b({{Tb}} - {{Tf}})$, i.e. $C_w \\times {{Tf - Tw}} = C_b \\times {{Tb - Tf}}$.",
+   "The water has the larger temperature change, so its heat capacity C = mc is smaller than that of the block. Mass and specific heat capacity cannot be deduced separately."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

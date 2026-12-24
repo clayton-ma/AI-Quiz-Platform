@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A0": {
+    "choice": [
+     1520,
+     2000,
+     1200,
+     800,
+     1600
+    ]
+   },
+   "t": {
+    "choice": [
+     6,
+     7,
+     5.5,
+     8
+    ]
+   },
+   "At": {
+    "expr": "A0*2^(-t/2.6)"
+   }
+  },
+  "original": {
+   "A0": 1520,
+   "t": 6
+  },
+  "stem": "The half-lives of some radioisotopes are tabulated below. Which of the following statements is/are correct?\n(1) The activity of carbon-11 must be the highest.\n(2) The decay constant of phosphorus-32 is larger than that of carbon-11.\n(3) If the initial activity of sodium-22 is {{A0}} Bq, its activity would be lower than {{A0/4}} Bq after {{t}} years.",
+  "table": {
+   "header": [
+    "radioisotope",
+    "half-life"
+   ],
+   "rows": [
+    [
+     "carbon-11",
+     "20.3 minutes"
+    ],
+    [
+     "phosphorus-32",
+     "14.3 days"
+    ],
+    [
+     "sodium-22",
+     "2.60 years"
+    ]
+   ]
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Activity depends on the number of nuclei present as well as the half-life, so (1) need not be true.",
+   "$k = \\ln 2 / t_{1/2}$: phosphorus-32 has the longer half-life, so its decay constant is smaller: (2) wrong.",
+   "$A = {{A0}} \\times 2^{-{{t}}/2.60} = {{At|sf(3)}}$ Bq, which is lower than {{A0/4}} Bq ({{t}} years is more than two half-lives): (3) correct."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

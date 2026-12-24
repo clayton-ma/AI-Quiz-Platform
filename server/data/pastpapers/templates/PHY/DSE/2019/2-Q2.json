@@ -1,0 +1,222 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "nu": {
+    "expr": "[8, 7, 6, 5, 9][ti]"
+   },
+   "ex": {
+    "expr": "['7th', '6th', '5th', '4th', '8th'][ti]"
+   },
+   "tj": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "ni": {
+    "expr": "[4, 3, 5][tj]"
+   },
+   "ei": {
+    "expr": "['3rd', '2nd', '4th'][tj]"
+   },
+   "E": {
+    "expr": "13.6*(1/4 - 1/nu^2)"
+   },
+   "lam": {
+    "expr": "6.63e-34*3e8/(E*1.6e-19)"
+   },
+   "Ei": {
+    "expr": "13.6/ni^2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "tj": 1
+  },
+  "stem": "(a) In Thomson’s ‘plum-pudding’ model of atoms, an atom consists of a lump of positive material embedded with negatively-charged electrons distributed throughout.\n(b) Figure 2.1 represents some energy levels of a hydrogen atom: $E_0$ (ground state, n = 1), $E_1$ (1st excited state, n = 2), …, the {{ex}} excited state (n = {{nu}}) and $E_infty$ = 0 eV. The ground state energy $E_0$ of hydrogen atom is −13.6 eV.",
+  "figure": {
+   "caption": "Figure 2.1",
+   "width": 260,
+   "equal": false,
+   "view": [
+    -1.4,
+    4.6,
+    -0.4,
+    4.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.3
+     ],
+     "to": [
+      3,
+      3.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      2.7
+     ],
+     "text": "…"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      0
+     ],
+     "text": "n = 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2
+     ],
+     "text": "n = 2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      3.3
+     ],
+     "text": "n = {{nu}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      0.25
+     ],
+     "text": "E₀ (ground)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.75,
+      2.25
+     ],
+     "text": "E₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.75,
+      3.5
+     ],
+     "text": "E₍{{nu - 1}}₎"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.85,
+      4.2
+     ],
+     "text": "E∞ = 0 eV"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "In order to test this atomic model, an experiment was performed such that a beam of α particles was shot at a gold foil and the deflections of the α particles were measured. State the result(s) of this scattering experiment.",
+    "answer": "Most α particles passed straight through or were slightly deflected; a small number were scattered through large angles, some even bouncing back.",
+    "steps": [
+     "Most α particles went straight through the foil (some deflected slightly).",
+     "A very small number were deflected through large angles, a few even rebounding backwards."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Thomson’s atomic model cannot account for the results of the scattering experiment in (a)(i). Why?",
+    "answer": "In Thomson’s model the mass and positive charge are spread out evenly, so the field is too weak to deflect α particles through large angles.",
+    "steps": [
+     "With charge and mass evenly distributed, no region of the atom has a strong enough electric field (or enough mass) to turn back a fast, massive α particle, so large-angle scattering cannot happen."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "All energy levels of a hydrogen atom take negative values except $E_infty$. State the physical significance of energy levels having ‘negative values’ and the implication of an electron being at $E_infty$.",
+    "answer": "Negative energy means the electron is bound to the nucleus (energy must be supplied to remove it); at E∞ = 0 the electron is free (the atom is ionised).",
+    "steps": [
+     "A negative energy means the electron is bound by the nucleus: energy must be supplied to remove it.",
+     "An electron at E∞ is no longer bound, i.e. it is free and the atom is ionised."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "What is the wavelength of electromagnetic wave emitted from a hydrogen atom which undergoes a transition from its {{ex}} excited state (n = {{nu}}) to the 1st excited state (n = 2)?",
+    "answer": "${{lam|sci(2)}}$ m",
+    "steps": [
+     "$E = 13.6\\left(\\dfrac{1}{2^2} - \\dfrac{1}{ {{nu}}^2}\\right) = {{E|sf(4)}}$ eV $= {{E*1.6e-19|sci(3)}}$ J.",
+     "$\\lambda = \\dfrac{hc}{E} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^8)}{ {{E*1.6e-19|sci(3)}} } = {{lam|sci(2)}}$ m ({{lam*1e9|sf(3)}} nm)."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Find the minimum energy required to ionize a hydrogen atom from its {{ei}} excited state (not shown).",
+    "answer": "{{Ei|sf(3)}} eV",
+    "steps": [
+     "The {{ei}} excited state is n = {{ni}}: $E_{ {{ni - 1}} } = -\\dfrac{13.6}{ {{ni}}^2} = -{{Ei|sf(3)}}$ eV.",
+     "Energy required $= 0 - (-{{Ei|sf(3)}}) = {{Ei|sf(3)}}$ eV $= {{Ei*1.6e-19|sci(3)}}$ J."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

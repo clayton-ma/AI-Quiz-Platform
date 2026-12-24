@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     1.65,
+     1.6,
+     1.8,
+     2,
+     1.7
+    ]
+   },
+   "Po": {
+    "choice": [
+     300,
+     280,
+     320,
+     350,
+     260
+    ]
+   },
+   "Ah": {
+    "choice": [
+     100,
+     80,
+     120,
+     150,
+     60
+    ]
+   },
+   "ls": {
+    "choice": [
+     20,
+     25,
+     10,
+     15
+    ]
+   },
+   "I0": {
+    "expr": "3.86e26/(4*pi*(1.5e11)^2)"
+   },
+   "ef": {
+    "expr": "Po/(1000*A)*100"
+   },
+   "t": {
+    "expr": "Ah*12/(Po*(1 - ls/100))"
+   }
+  },
+  "original": {
+   "A": 1.65,
+   "Po": 300,
+   "Ah": 100,
+   "ls": 20
+  },
+  "constraints": [
+   "ef >= 14 and ef <= 23"
+  ],
+  "stem": "(a) The total power of the Sun is about 3.86 × $10^{26}$ W, which radiates evenly in all directions. The Earth is at a mean distance of 1.50 × $10^{11}$ m from the Sun.\n(b) In a domestic energy storage system, energy from the Sun reaching a solar panel can be stored in a battery (Figure 3.1). The solar panel of area {{A}} m$^2$ is connected to the battery via a charger controller. The solar panel delivers {{Po}} W when it is normal to the Sun on a sunny day. Given: solar radiation power per unit area received on the Earth’s surface = 1000 W m$^{-2}$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Estimate the solar radiation power per unit area that can be obtained at the same distance of the Earth from the Sun.",
+    "answer": "{{I0|sf(4)}} W m⁻²",
+    "steps": [
+     "The power spreads over a sphere of radius $1.50 \\times 10^{11}$ m: area $= 4\\pi(1.50 \\times 10^{11})^2 = 2.83 \\times 10^{23}$ m$^2$.",
+     "$I = \\dfrac{3.86 \\times 10^{26}}{2.83 \\times 10^{23}} = {{I0|sf(4)}}$ W m$^{-2}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "State a reason why the maximum solar radiation power per unit area received on the Earth’s surface normal to the Sun is only around 70% of that found in (a)(i).",
+    "answer": "Some radiation is absorbed, reflected or scattered by the atmosphere (e.g. the ozone layer, clouds).",
+    "steps": [
+     "Part of the solar radiation is absorbed / reflected / scattered by the atmosphere before reaching the ground."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Describe the energy conversions during charging in this domestic energy storage system.",
+    "answer": "Solar (light) energy → electrical energy → chemical energy (in the battery)",
+    "steps": [
+     "The solar panel converts light energy into electrical energy; charging the battery converts electrical energy into chemical energy."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the efficiency of the solar panel.",
+    "answer": "{{ef|sf(3)}}%",
+    "steps": [
+     "Input power $= 1000 \\times {{A}} = {{1000*A}}$ W.",
+     "Efficiency $= \\dfrac{ {{Po}} }{ {{1000*A}} } \\times 100\\% = {{ef|sf(3)}}\\%$."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 3,
+    "text": "The capacity of the storage battery is ‘{{Ah}} Ah 12 V’. How long would it take for the solar panel to fully charge the battery, which is completely discharged initially, if {{ls}}% energy loss occurs during charging? State one assumption in your calculation.",
+    "answer": "{{t|sf(3)}} hours (assuming the Sun’s rays stay normal to the panel / clear sky)",
+    "steps": [
+     "Energy stored $= {{Ah}} \\text{ A h} \\times 12 \\text{ V} = {{Ah*12}}$ W h.",
+     "Useful charging power $= {{100 - ls}}\\% \\times {{Po}} = {{Po*(1 - ls/100)}}$ W.",
+     "Time $= \\dfrac{ {{Ah*12}} }{ {{Po*(1 - ls/100)}} } = {{t|sf(3)}}$ hours.",
+     "Assumption: the solar panel delivers {{Po}} W throughout, i.e. the Sun’s rays are always normal to it and the sky is clear."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which microscope(s) below can be used to manipulate individual atoms on conductive surfaces?\n(1) optical microscope\n(2) scanning tunneling microscope\n(3) transmission electron microscope",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The tip of a scanning tunnelling microscope can be brought close enough to a conductive surface to pick up and move individual atoms.",
+   "Optical and transmission electron microscopes only form images; they cannot move atoms."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

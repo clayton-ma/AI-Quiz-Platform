@@ -1,0 +1,328 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A small sphere suspended by a light inextensible string is released from point H as shown. The string remains taut when the sphere swings downward. Which free-body diagram below best shows all the forces acting on the sphere at K? Neglect air resistance.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.4,
+    1.8,
+    -2.2,
+    0.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.4,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       1.6,
+       0.15
+      ],
+      [
+       -1.4,
+       0.15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      -0.4,
+      -1.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      -1.6,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1.6,
+      -1
+     ],
+     "r": 0.13,
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      -0.4,
+      -1.9
+     ],
+     "r": 0.13
+    },
+    {
+     "type": "arc",
+     "center": [
+      0.6,
+      0
+     ],
+     "r": 2.1,
+     "from": 207,
+     "to": 238,
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.95,
+      -1.15
+     ],
+     "text": "H"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -2.15
+     ],
+     "text": "K"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "equal": true,
+     "view": [
+      -1.3,
+      1.3,
+      -1.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0.45,
+        1.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        1,
+        -0.4
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "equal": true,
+     "view": [
+      -1.3,
+      1.3,
+      -1.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        1,
+        -0.4
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        -1.1
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "equal": true,
+     "view": [
+      -1.3,
+      1.3,
+      -1.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0.45,
+        1.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        -1,
+        0.4
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        -1.1
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "equal": true,
+     "view": [
+      -1.3,
+      1.3,
+      -1.3,
+      1.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "r": 0.15
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0.45,
+        1.1
+       ],
+       "arrow": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        0,
+        -1.1
+       ],
+       "arrow": true
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Only two bodies interact with the sphere: the Earth (weight, vertically downwards) and the string (tension, along the string towards the point of suspension).",
+   "There is no separate ‘force of motion’ or ‘centripetal force’; the resultant of tension and weight provides the required acceleration. So D."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

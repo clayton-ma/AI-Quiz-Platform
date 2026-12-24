@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "D": {
+    "choice": [
+     160,
+     120,
+     200,
+     240,
+     100,
+     140
+    ]
+   }
+  },
+  "original": {
+   "D": 160
+  },
+  "stem": "Two point sources of red light at a distance of {{D}} m from an observer can just be resolved by the naked eyes. If they are replaced by point sources of violet light, how should the observer move from the original position such that the two sources can just be resolved?",
+  "choices": [
+   "move about {{D*7/4}} m further away from the sources",
+   "move about {{D*3/4}} m further away from the sources",
+   "move about {{D*3/4}} m towards the sources",
+   "move about {{round(D*3/70)*10}} m towards the sources"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Rayleigh criterion: $\\theta = \\dfrac{1.22\\lambda}{d} = \\dfrac{s}{D}$, so the distance at which they are just resolved $D \\propto 1/\\lambda$.",
+   "Taking $\\lambda_{red} \\approx 700$ nm and $\\lambda_{violet} \\approx 400$ nm: $D' = {{D}} \\times \\dfrac{700}{400} = {{D*7/4}}$ m.",
+   "So the observer should move about {{D*3/4}} m further away."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

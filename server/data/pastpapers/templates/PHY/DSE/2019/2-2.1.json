@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "There are dark lines in the Sun’s spectrum because lights at certain wavelengths emitted by the Sun are",
+  "choices": [
+   "completely absorbed by the Sun’s atmosphere.",
+   "completely absorbed by the Earth’s atmosphere.",
+   "partly absorbed by the Sun’s atmosphere.",
+   "partly absorbed by the Earth’s atmosphere."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Atoms in the cooler solar atmosphere absorb light of their characteristic wavelengths and re-emit it in all directions.",
+   "Less light of those wavelengths reaches us, so the lines appear dark against the bright background: the light is only partly removed (the lines are not completely black)."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

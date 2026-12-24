@@ -1,0 +1,306 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "ga": {
+    "expr": "[30, 270, 150, 30, 270, 150][ti]"
+   },
+   "gr": {
+    "expr": "[0.25, 0.25, 0.25, 0.4, 0.4, 0.4][ti]"
+   },
+   "gx": {
+    "expr": "gr*cosd(ga)"
+   },
+   "gy": {
+    "expr": "gr*sind(ga)"
+   },
+   "ph1": {
+    "expr": "-pi/2 - atan2(gy - 1, gx)"
+   },
+   "ph2": {
+    "expr": "-pi/2 - atan2(gy - (-0.5), gx - (-0.866))"
+   },
+   "k": {
+    "expr": "[3, 2, 1, 3, 2, 1][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "O is the centre of a metal plate PQR in the form of an equilateral triangle with non-uniform mass distribution. The plate is suspended from the ceiling at P and then at Q as shown. The centre of gravity of the metal plate is",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -1.7,
+    5,
+    -0.8,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "0 + cos(ph1)*(0) - sin(ph1)*(0)",
+       "1.4 + sin(ph1)*(0) + cos(ph1)*(0)"
+      ],
+      [
+       "0 + cos(ph1)*(-0.866) - sin(ph1)*(-1.5)",
+       "1.4 + sin(ph1)*(-0.866) + cos(ph1)*(-1.5)"
+      ],
+      [
+       "0 + cos(ph1)*(0.866) - sin(ph1)*(-1.5)",
+       "1.4 + sin(ph1)*(0.866) + cos(ph1)*(-1.5)"
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.6,
+       1.7999999999999998
+      ],
+      [
+       0.6,
+       1.7999999999999998
+      ],
+      [
+       0.6,
+       1.95
+      ],
+      [
+       -0.6,
+       1.95
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.7999999999999998
+     ],
+     "to": [
+      0,
+      1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "0 + cos(ph1)*(0) - sin(ph1)*(0)",
+      "1.4 + sin(ph1)*(0) + cos(ph1)*(0)"
+     ],
+     "to": [
+      "0 + cos(ph1)*(0) - sin(ph1)*(-1)",
+      "1.4 + sin(ph1)*(0) + cos(ph1)*(-1)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "0 + cos(ph1)*(-0.866) - sin(ph1)*(-1.5)",
+      "1.4 + sin(ph1)*(-0.866) + cos(ph1)*(-1.5)"
+     ],
+     "to": [
+      "0 + cos(ph1)*(0) - sin(ph1)*(-1)",
+      "1.4 + sin(ph1)*(0) + cos(ph1)*(-1)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "0 + cos(ph1)*(0.866) - sin(ph1)*(-1.5)",
+      "1.4 + sin(ph1)*(0.866) + cos(ph1)*(-1.5)"
+     ],
+     "to": [
+      "0 + cos(ph1)*(0) - sin(ph1)*(-1)",
+      "1.4 + sin(ph1)*(0) + cos(ph1)*(-1)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "0 + cos(ph1)*(0) - sin(ph1)*(-1)+0.18",
+      "1.4 + sin(ph1)*(0) + cos(ph1)*(-1)+0.15"
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0 + cos(ph1)*(-1.1258) - sin(ph1)*(-1.65)",
+      "1.4 + sin(ph1)*(-1.1258) + cos(ph1)*(-1.65)"
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0 + cos(ph1)*(1.1258) - sin(ph1)*(-1.65)",
+      "1.4 + sin(ph1)*(1.1258) + cos(ph1)*(-1.65)"
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.5499999999999998
+     ],
+     "text": "P"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "3.2 + cos(ph2)*(0.866) - sin(ph2)*(1.5)",
+       "1.4 + sin(ph2)*(0.866) + cos(ph2)*(1.5)"
+      ],
+      [
+       "3.2 + cos(ph2)*(0) - sin(ph2)*(0)",
+       "1.4 + sin(ph2)*(0) + cos(ph2)*(0)"
+      ],
+      [
+       "3.2 + cos(ph2)*(1.7321) - sin(ph2)*(0)",
+       "1.4 + sin(ph2)*(1.7321) + cos(ph2)*(0)"
+      ]
+     ],
+     "fill": "#ddd"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.6,
+       1.7999999999999998
+      ],
+      [
+       3.8000000000000003,
+       1.7999999999999998
+      ],
+      [
+       3.8000000000000003,
+       1.95
+      ],
+      [
+       2.6,
+       1.95
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      1.7999999999999998
+     ],
+     "to": [
+      3.2,
+      1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "3.2 + cos(ph2)*(0.866) - sin(ph2)*(1.5)",
+      "1.4 + sin(ph2)*(0.866) + cos(ph2)*(1.5)"
+     ],
+     "to": [
+      "3.2 + cos(ph2)*(0.866) - sin(ph2)*(0.5)",
+      "1.4 + sin(ph2)*(0.866) + cos(ph2)*(0.5)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "3.2 + cos(ph2)*(0) - sin(ph2)*(0)",
+      "1.4 + sin(ph2)*(0) + cos(ph2)*(0)"
+     ],
+     "to": [
+      "3.2 + cos(ph2)*(0.866) - sin(ph2)*(0.5)",
+      "1.4 + sin(ph2)*(0.866) + cos(ph2)*(0.5)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "3.2 + cos(ph2)*(1.7321) - sin(ph2)*(0)",
+      "1.4 + sin(ph2)*(1.7321) + cos(ph2)*(0)"
+     ],
+     "to": [
+      "3.2 + cos(ph2)*(0.866) - sin(ph2)*(0.5)",
+      "1.4 + sin(ph2)*(0.866) + cos(ph2)*(0.5)"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "3.2 + cos(ph2)*(0.866) - sin(ph2)*(0.5)+0.18",
+      "1.4 + sin(ph2)*(0.866) + cos(ph2)*(0.5)+0.15"
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      "3.2 + cos(ph2)*(0.866) - sin(ph2)*(1.8)",
+      "1.4 + sin(ph2)*(0.866) + cos(ph2)*(1.8)"
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      "3.2 + cos(ph2)*(1.9919) - sin(ph2)*(-0.15)",
+      "1.4 + sin(ph2)*(1.9919) + cos(ph2)*(-0.15)"
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.45,
+      1.5499999999999998
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "at O.",
+   "within the region POQ.",
+   "within the region ROQ.",
+   "within the region POR."
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "A freely suspended body hangs with its centre of gravity vertically below the point of suspension.",
+   "Draw the vertical line through P in the first figure and through Q in the second; the centre of gravity is where these two lines cross.",
+   "{{k == 3 ? 'Below P the vertical passes on the R side of O, and below Q it passes on the P side of O, so the centre of gravity lies in region POR.' : (k == 2 ? 'Below P the vertical passes on the R side of O, and below Q it passes on the R side of O, so the centre of gravity lies in region ROQ.' : 'Below P the vertical passes on the Q side of O, and below Q it passes on the P side of O, so the centre of gravity lies in region POQ.')}}"
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "choice": [
+     12,
+     10,
+     15,
+     18,
+     14
+    ]
+   },
+   "m": {
+    "choice": [
+     70,
+     60,
+     80,
+     65,
+     75
+    ]
+   },
+   "ts": {
+    "choice": [
+     0.3,
+     0.25,
+     0.4,
+     0.35
+    ]
+   },
+   "v": {
+    "expr": "sqrt(2*9.81*h)"
+   },
+   "t": {
+    "expr": "sqrt(2*h/9.81)"
+   },
+   "F": {
+    "expr": "m*v/ts + m*9.81"
+   }
+  },
+  "original": {
+   "h": 12,
+   "m": 70,
+   "ts": 0.3
+  },
+  "stem": "A life net is a rescue equipment formerly used by firefighters. It gives people on the upper floors of a burning building an opportunity to jump to safety. Firemen hold the rim of the net. When a person hits the net, it deforms and puts the person to a stop in a longer time as compared to hitting the solid ground. The practical height limit for successful use of life nets is about six storeys.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "A person falls from a height of {{h}} m above a life net with negligible initial speed. Neglect air resistance and the size of the person. (g = 9.81 m s$^{-2}$) Estimate (1) the vertical speed v and (2) the time of fall t of the person just before hitting the life net.",
+    "answer": "v = {{v|sf(3)}} m s⁻¹; t = {{t|sf(3)}} s",
+    "steps": [
+     "$v^2 = u^2 + 2as = 0 + 2(9.81)({{h}})$, $v = {{v|sf(3)}}$ m s$^{-1}$.",
+     "$s = \\tfrac{1}{2}gt^2$: ${{h}} = \\tfrac{1}{2}(9.81)t^2$, $t = {{t|sf(3)}}$ s."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "If this falling person of mass {{m}} kg is stopped in {{ts}} s by the life net, estimate the average force acting on the person by the net within this time interval.",
+    "answer": "{{F|sf(3)}} N",
+    "steps": [
+     "Rate of change of momentum: $\\dfrac{mv - 0}{t} = \\dfrac{ {{m}} \\times {{v|sf(4)}} }{ {{ts}} } = {{m*v/ts|sf(4)}}$ N (upwards net force).",
+     "$F - mg = \\dfrac{mv}{t}$, so $F = {{m*v/ts|sf(4)}} + {{m*9.81|sf(4)}} = {{F|sf(3)}}$ N."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "What form of energy is stored by the life net during the deceleration of the falling person?",
+    "answer": "Elastic potential energy",
+    "steps": [
+     "The net is stretched elastically, storing elastic potential (strain) energy."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Give a reason why there exists a height limit of using life nets.",
+    "answer": "From a greater height the speed is too high, so the decelerating force is very large: the net may tear, the person may be injured or the firemen cannot hold the net.",
+    "steps": [
+     "The higher the fall, the larger the impact speed and the larger the force needed to stop the person.",
+     "Then the net may be torn, the person may be injured, or the firemen may not be able to hold the net tight."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "The falling person might hit the rim of the net, thus the person or the firemen holding the rim would be injured. Explain why it is not easy for a person jumping from a height to reach the life net’s central part.",
+    "answer": "The jumper has some horizontal velocity (projectile motion); the long time of fall makes the horizontal displacement hard to judge.",
+    "steps": [
+     "A jumping person has a horizontal velocity component and so follows a projectile path.",
+     "The horizontal displacement depends on the time of fall, which is long from a height, so it is difficult to estimate where the person will land."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM1",
+  "FM5"
+ ]
+}

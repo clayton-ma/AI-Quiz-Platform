@@ -1,0 +1,581 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     20,
+     50,
+     30,
+     25,
+     40
+    ]
+   },
+   "A": {
+    "choice": [
+     0.005,
+     0.004,
+     0.006,
+     0.008
+    ]
+   },
+   "B": {
+    "choice": [
+     0.3,
+     0.2,
+     0.4,
+     0.5
+    ]
+   },
+   "t": {
+    "choice": [
+     0.5,
+     0.2,
+     0.4,
+     0.25
+    ]
+   },
+   "ph": {
+    "expr": "N*B*A"
+   }
+  },
+  "original": {
+   "N": 20,
+   "A": 0.005,
+   "B": 0.3,
+   "t": 0.5
+  },
+  "stem": "A rectangular coil PQRS of {{N}} turns, each having an area of {{A}} m$^2$, is placed in a uniform magnetic field B of strength {{B}} T pointing into the paper as shown in Figure 9.1 (P top left, Q top right, R bottom right, S bottom left).",
+  "figure": {
+   "caption": "Figure 9.1",
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.4,
+    5.2,
+    -0.4,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      0,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.5
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      3
+     ],
+     "text": "×"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.75,
+       0.75
+      ],
+      [
+       2.25,
+       0.75
+      ],
+      [
+       2.25,
+       2.25
+      ],
+      [
+       0.75,
+       2.25
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      2.45
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      2.45
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.55
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      0.55
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      3
+     ],
+     "text": "uniform field B"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "The strength of the magnetic field decreases uniformly to zero within {{t}} s. Explain why a current would be induced in the coil.",
+    "answer": "The magnetic flux through the coil decreases; by Faraday’s/Lenz’s law an e.m.f. is induced (opposing the decrease), driving a current in the closed coil.",
+    "steps": [
+     "The flux linking the coil changes (decreases), so an e.m.f. is induced (Faraday’s law).",
+     "By Lenz’s law it opposes the decrease of flux into the paper, so a clockwise current flows in the complete coil."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Calculate the change in total magnetic flux linkage through the coil and the value of the induced e.m.f. ε in the coil.",
+    "answer": "{{ph|sf(3)}} Wb; ε = {{ph/t|sf(3)}} V",
+    "steps": [
+     "Change in flux linkage $= NBA = {{N}} \\times {{B}} \\times {{A}} = {{ph|sf(3)}}$ Wb.",
+     "$\\varepsilon = \\dfrac{\\Delta(N\\Phi)}{\\Delta t} = \\dfrac{ {{ph|sf(3)}} }{ {{t}} } = {{ph/t|sf(3)}}$ V."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Now, with the field back at {{B}} T, the coil is rotated uniformly about an axis in its plane through 180° within {{t}} s. State the value of the change in total magnetic flux linkage through the coil in this case.",
+    "answer": "{{2*ph|sf(3)}} Wb",
+    "steps": [
+     "The flux reverses from +NBA to −NBA relative to the coil, so the change is 2NBA = {{2*ph|sf(3)}} Wb."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "At the moment when the coil has rotated through 90°, would the induced current flow in the direction PQRS, PSRQ or is there no induced current in the coil?",
+    "answer": "PQRS",
+    "steps": [
+     "At 90° the flux is zero but changing at its maximum rate, so the induced current is maximum.",
+     "Applying Lenz’s law to the rotation shown in the paper gives the direction PQRS."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "A thin rectangular aluminium plate is suspended by a long string. The plate is partly inside a uniform magnetic field (into the paper) provided by a strong magnet. The magnet, which is not in contact with the plate, is suddenly shifted to the right. State where eddy currents are induced on the plate and their direction.",
+    "answer": "Just inside the edge of the field on the plate; clockwise.",
+    "steps": [
+     "The flux through the part of the plate near the edge of the field decreases as the field moves away.",
+     "Eddy currents flow in a loop there, clockwise (to oppose the decrease of flux into the paper)."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "Describe the subsequent motion of the aluminium plate, if any.",
+    "answer": "It swings to the right momentarily (dragged after the magnet).",
+    "steps": [
+     "By Lenz’s law the plate tends to oppose the relative motion, so it is pulled along: it moves (swings) to the right briefly."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

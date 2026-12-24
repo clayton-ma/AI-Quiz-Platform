@@ -1,0 +1,342 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "original": {
+   "n": 4
+  },
+  "stem": "{{n == 4 ? 'Four' : (n == 5 ? 'Five' : 'Six')}} identical uniform blocks, each of mass m and height h, are first placed on a horizontal table. If the blocks are stacked on top of one another as shown, what is the minimum work done?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.3,
+    9.3,
+    -0.5,
+    "n + 0.6"
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      9,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.85,
+       0
+      ],
+      [
+       0.85,
+       "0 < n ? 0.9 : 0"
+      ],
+      [
+       0,
+       "0 < n ? 0.9 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.95,
+       0
+      ],
+      [
+       1.7999999999999998,
+       0
+      ],
+      [
+       1.7999999999999998,
+       "1 < n ? 0.9 : 0"
+      ],
+      [
+       0.95,
+       "1 < n ? 0.9 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.9,
+       0
+      ],
+      [
+       2.75,
+       0
+      ],
+      [
+       2.75,
+       "2 < n ? 0.9 : 0"
+      ],
+      [
+       1.9,
+       "2 < n ? 0.9 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.8499999999999996,
+       0
+      ],
+      [
+       3.6999999999999997,
+       0
+      ],
+      [
+       3.6999999999999997,
+       "3 < n ? 0.9 : 0"
+      ],
+      [
+       2.8499999999999996,
+       "3 < n ? 0.9 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.8,
+       0
+      ],
+      [
+       4.6499999999999995,
+       0
+      ],
+      [
+       4.6499999999999995,
+       "4 < n ? 0.9 : 0"
+      ],
+      [
+       3.8,
+       "4 < n ? 0.9 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.75,
+       0
+      ],
+      [
+       5.6,
+       0
+      ],
+      [
+       5.6,
+       "5 < n ? 0.9 : 0"
+      ],
+      [
+       4.75,
+       "5 < n ? 0.9 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       0
+      ],
+      [
+       8.4,
+       0
+      ],
+      [
+       8.4,
+       "0 < n ? 1 : 0"
+      ],
+      [
+       7.5,
+       "0 < n ? 1 : 0"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       1
+      ],
+      [
+       8.4,
+       1
+      ],
+      [
+       8.4,
+       "1 < n ? 2 : 1"
+      ],
+      [
+       7.5,
+       "1 < n ? 2 : 1"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       2
+      ],
+      [
+       8.4,
+       2
+      ],
+      [
+       8.4,
+       "2 < n ? 3 : 2"
+      ],
+      [
+       7.5,
+       "2 < n ? 3 : 2"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       3
+      ],
+      [
+       8.4,
+       3
+      ],
+      [
+       8.4,
+       "3 < n ? 4 : 3"
+      ],
+      [
+       7.5,
+       "3 < n ? 4 : 3"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       4
+      ],
+      [
+       8.4,
+       4
+      ],
+      [
+       8.4,
+       "4 < n ? 5 : 4"
+      ],
+      [
+       7.5,
+       "4 < n ? 5 : 4"
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       5
+      ],
+      [
+       8.4,
+       5
+      ],
+      [
+       8.4,
+       "5 < n ? 6 : 5"
+      ],
+      [
+       7.5,
+       "5 < n ? 6 : 5"
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.7,
+      0
+     ],
+     "to": [
+      8.7,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.7,
+      1
+     ],
+     "to": [
+      8.7,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9,
+      0.5
+     ],
+     "text": "h"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{n^2/2}} mgh",
+   "{{n*(n - 1)/2}} mgh",
+   "{{n}} mgh",
+   "{{n - 1}} mgh"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The bottom block stays put; the others are raised by h, 2h, 3h, … .",
+   "Minimum work = gain in PE = $mg(h + 2h + \\dots + {{n - 1}}h) = {{n*(n - 1)/2}} mgh$."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about a ‘hot spot’ and a ‘cold spot’ in a radionuclide image is correct?",
+  "choices": [
+   "A cold spot indicates the degree of abnormality of a particular organ but a hot spot does not.",
+   "Both indicate the concentration of artificial contrast medium in a particular organ.",
+   "Both indicate the concentration of the radioactive tracer in a particular organ.",
+   "Both indicate the degree of reflection of the radiation by the abnormal part of an organ."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "A hot spot is a region of high uptake (concentration) of the radioactive tracer and a cold spot a region of low uptake.",
+   "Both can indicate abnormality; no contrast medium or reflection is involved."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "John suffers from long-sightedness. After wearing suitable corrective spectacles, how would his near-point distance and far-point distance be affected?",
+  "table": {
+   "header": [
+    "",
+    "near-point distance",
+    "far-point distance"
+   ],
+   "rows": [
+    [
+     "A.",
+     "increased",
+     "increased"
+    ],
+    [
+     "B.",
+     "increased",
+     "unchanged"
+    ],
+    [
+     "C.",
+     "decreased",
+     "decreased"
+    ],
+    [
+     "D.",
+     "decreased",
+     "unchanged"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Long-sightedness is corrected with a converging lens, which brings the near point closer: the near-point distance decreases.",
+   "The converging lens also makes the eye unable to focus very distant objects (parallel rays now converge too strongly), so the far point moves from infinity to a finite distance: the far-point distance decreases."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

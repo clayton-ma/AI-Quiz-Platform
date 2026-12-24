@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "You are provided with a battery (of fixed e.m.f. ε and internal resistance r), a variable resistor (with several known resistance values R to be selected), a switch, a voltmeter (assumed ideal) and a few connecting wires.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "With the aid of a circuit diagram, describe the procedure of an experiment to study how the terminal voltage V delivered by the battery depends on the resistance R connected to it. State ONE precaution of the experiment.",
+    "answer": "Connect the battery, switch and variable resistor in series with the voltmeter across the battery terminals; record V for each R; precaution e.g. open the switch after each reading.",
+    "steps": [
+     "Circuit: battery, switch and variable resistor in series; the voltmeter is connected across the battery terminals (positive to positive).",
+     "Close the switch and record the voltmeter reading V and the resistance R.",
+     "Change R to other values and repeat.",
+     "Precaution (any one): start with R at a large value; open the switch after each measurement so the battery does not run down or heat up."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Describe the variation of V with R and express V in terms of ε, r and R.",
+    "answer": "V increases with R, approaching ε for large R; V = εR/(R + r).",
+    "steps": [
+     "Current $I = \\dfrac{\\varepsilon}{R + r}$, so $V = IR = \\dfrac{\\varepsilon R}{R + r}$.",
+     "V increases with R (not proportionally) and tends to ε when R is much larger than r."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

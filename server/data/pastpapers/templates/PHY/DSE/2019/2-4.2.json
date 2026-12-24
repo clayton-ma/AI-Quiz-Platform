@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     20,
+     30,
+     40,
+     25,
+     50
+    ]
+   },
+   "m": {
+    "choice": [
+     0.5,
+     0.25,
+     0.4,
+     0.6,
+     0.8
+    ]
+   },
+   "v": {
+    "expr": "m*u"
+   },
+   "f": {
+    "expr": "u*m/(1 - m)"
+   },
+   "Pw": {
+    "expr": "-100/f"
+   }
+  },
+  "original": {
+   "u": 20,
+   "m": 0.5
+  },
+  "constraints": [
+   "abs(f - 10) > 0.5",
+   "f >= 5 and f <= 60"
+  ],
+  "stem": "An object is placed {{u}} cm in front of a concave lens. The magnification of the image is {{m}}. Find the power of the lens.",
+  "choices": [
+   "+{{f|sf(3)}} D",
+   "{{Pw|sf(3)}} D",
+   "{{-100/v|sf(3)}} D",
+   "{{-f|sf(3)}} D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$m = \\dfrac{v}{u}$: the virtual image is $v = {{m}} \\times {{u}} = {{v}}$ cm from the lens (same side as the object).",
+   "$\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{ {{u}} } + \\dfrac{1}{-{{v}} }$ (real-is-positive), so $f = -{{f|sf(3)}}$ cm.",
+   "Power $P = \\dfrac{1}{f\\text{ (m)}} = \\dfrac{1}{-{{f/100|sf(3)}}} = {{Pw|sf(3)}}$ D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

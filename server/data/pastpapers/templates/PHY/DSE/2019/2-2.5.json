@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The energy diagram for an atom is shown below. The electron transitions shown give rise to emission lines of wavelengths $lambda_1$, $lambda_2$, $lambda_3$ and $lambda_4$ respectively. Which of the following is/are correct?\n(1) $dfrac{1}{lambda_3} < dfrac{1}{lambda_4}$\n(2) $lambda_1 < lambda_2$\n(3) $lambda_1 + lambda_3 = lambda_2$",
+  "figure": {
+   "width": 240,
+   "equal": false,
+   "view": [
+    -1.4,
+    3.4,
+    -0.3,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      3
+     ],
+     "text": "Energy"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      1.6
+     ],
+     "to": [
+      3.2,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      2.6
+     ],
+     "to": [
+      3.2,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      3
+     ],
+     "to": [
+      3.2,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      1.6
+     ],
+     "to": [
+      0.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.8
+     ],
+     "text": "λ₁"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      2.6
+     ],
+     "to": [
+      1.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      0.8
+     ],
+     "text": "λ₂"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      2.6
+     ],
+     "to": [
+      2.1,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      2.1
+     ],
+     "text": "λ₃"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.7,
+      3
+     ],
+     "to": [
+      2.7,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      2.1
+     ],
+     "text": "λ₄"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Photon energy $= hc/\\lambda$, so $1/\\lambda$ is proportional to the energy gap.",
+   "(1) The λ₄ transition has the larger energy gap than λ₃, so 1/λ₃ < 1/λ₄: correct.",
+   "(2) The λ₁ gap is smaller than the λ₂ gap, so λ₁ > λ₂: wrong.",
+   "(3) Energies add (1/λ₁ + 1/λ₃ = 1/λ₂), not wavelengths: wrong."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

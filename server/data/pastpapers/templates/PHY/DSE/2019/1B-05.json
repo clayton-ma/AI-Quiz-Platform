@@ -1,0 +1,247 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     10,
+     8,
+     12,
+     5,
+     6
+    ]
+   },
+   "N": {
+    "choice": [
+     7,
+     5,
+     6,
+     9
+    ]
+   },
+   "D": {
+    "choice": [
+     6,
+     4,
+     5,
+     3,
+     8
+    ]
+   },
+   "lam": {
+    "expr": "D/(N - 1)"
+   }
+  },
+  "original": {
+   "f": 10,
+   "N": 7,
+   "D": 6
+  },
+  "constraints": [
+   "lam >= 0.5 and lam <= 2"
+  ],
+  "stem": "A ripple tank has a shallow region P and a deep region Q. A straight water wave of frequency {{f}} Hz is travelling in the shallow region as shown in Figure 5.1 when viewed from above, with its wavefronts oblique to the boundary. The separation between {{N}} crests in the shallow region is found to be {{D}} cm.",
+  "figure": {
+   "caption": "Figure 5.1",
+   "width": 280,
+   "equal": true,
+   "view": [
+    -0.3,
+    8.3,
+    -0.5,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.8,
+      0
+     ],
+     "to": [
+      4.8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      4.3
+     ],
+     "text": "shallow region P"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      4.3
+     ],
+     "text": "deep region Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0.3
+     ],
+     "to": [
+      1.6,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0.3
+     ],
+     "to": [
+      2.2,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7999999999999998,
+      0.3
+     ],
+     "to": [
+      2.8,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0.3
+     ],
+     "to": [
+      3.4,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.3
+     ],
+     "to": [
+      4,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0.3
+     ],
+     "to": [
+      4.6,
+      3.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      2.4
+     ],
+     "to": [
+      2.4,
+      2.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0.1
+     ],
+     "text": "Top view"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find the wavelength of the wave in the shallow region.",
+    "answer": "{{lam|sf(3)}} cm",
+    "steps": [
+     "{{N}} crests span {{N - 1}} wavelengths: $\\lambda = \\dfrac{ {{D}} }{ {{N - 1}} } = {{lam|sf(3)}}$ cm."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "What is the wave speed in the shallow region?",
+    "answer": "{{f*lam|sf(3)}} cm s⁻¹",
+    "steps": [
+     "$v = f\\lambda = {{f}} \\times {{lam|sf(3)}} = {{f*lam|sf(3)}}$ cm s$^{-1}$ ({{f*lam/100|sf(3)}} m s$^{-1}$)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "The water wave then propagates into the deep region where the wavelength of the wave is double that in the shallow region. State the frequency of the water wave in the deep region.",
+    "answer": "{{f}} Hz",
+    "steps": [
+     "The frequency is set by the source and does not change on crossing the boundary: {{f}} Hz."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Sketch the wave pattern in the deep region.",
+    "answer": "Straight wavefronts with double the spacing ({{2*lam|sf(3)}} cm), continuous with the shallow-region wavefronts at the boundary and bent away from the normal.",
+    "steps": [
+     "The wavefronts in Q are straight, spaced {{2*lam|sf(3)}} cm apart (double wavelength).",
+     "They join the wavefronts in P at the boundary, so the wave direction bends away from the normal (the wave speeds up)."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Name the phenomenon occurred across the boundary and explain its cause.",
+    "answer": "Refraction, caused by the change in wave speed (wavelength) in water of different depth.",
+    "steps": [
+     "Refraction.",
+     "It is caused by the change of wave speed (and wavelength) when the wave passes into water of a different depth."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

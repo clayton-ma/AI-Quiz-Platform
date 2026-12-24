@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows an inexpansible container with an opening. When the gas inside the container is being heated slowly by a heater, which statements about the gas molecules in the container are correct?\n(1) The number of molecules decreases.\n(2) The average kinetic energy of molecules increases.\n(3) The average separation between molecules remains unchanged.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -2,
+    2.4,
+    -1.6,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       -0.25,
+       1.4
+      ],
+      [
+       -1.2,
+       1.4
+      ],
+      [
+       -1.2,
+       -0.6
+      ],
+      [
+       1.2,
+       -0.6
+      ],
+      [
+       1.2,
+       1.4
+      ],
+      [
+       0.25,
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.75
+     ],
+     "text": "opening"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.4
+     ],
+     "text": "gas"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      1.6
+     ],
+     "text": "container"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      -1.4
+     ],
+     "to": [
+      -0.5,
+      -0.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4
+     ],
+     "to": [
+      0,
+      -0.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      -1.4
+     ],
+     "to": [
+      0.5,
+      -0.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      -1.2
+     ],
+     "text": "heat"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The pressure stays at atmospheric pressure (the container is open) while T rises, so by $pV = NkT$ the number of molecules inside decreases: (1) correct.",
+   "Temperature rises, so the average KE increases: (2) correct.",
+   "With fewer molecules in the same volume, the average separation increases: (3) wrong."
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

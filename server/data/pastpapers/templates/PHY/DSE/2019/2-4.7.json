@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Te": {
+    "choice": [
+     6.9,
+     5,
+     4.5,
+     6,
+     8
+    ]
+   },
+   "Tb": {
+    "choice": [
+     2,
+     1.5,
+     3,
+     1
+    ]
+   },
+   "Tp": {
+    "expr": "1/(1/Te - 1/(24*Tb))"
+   }
+  },
+  "original": {
+   "Te": 6.9,
+   "Tb": 2
+  },
+  "constraints": [
+   "24*Tb > 2*Te"
+  ],
+  "stem": "The effective half-life of a certain radioactive tracer X is {{Te}} hours. If the biological half-life of X is {{Tb}} days, find its physical half-life.",
+  "choices": [
+   "{{Tp*0.347|sf(2)}} hours",
+   "{{Te*24*Tb/(Te + 24*Tb)|sfz(2)}} hours",
+   "{{Tp*0.906|sf(2)}} hours",
+   "{{Tp|sf(2)}} hours"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{T_E} = \\dfrac{1}{T_P} + \\dfrac{1}{T_B}$ with $T_B = {{Tb}} \\times 24 = {{24*Tb}}$ hours.",
+   "$\\dfrac{1}{T_P} = \\dfrac{1}{ {{Te}} } - \\dfrac{1}{ {{24*Tb}} }$, so $T_P = {{Tp|sf(3)}}$ hours."
+  ]
+ },
+ "topics": [
+  "MED",
+  "RN1"
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     10,
+     15,
+     7.5,
+     12.5,
+     5
+    ]
+   },
+   "m": {
+    "choice": [
+     0.4,
+     0.5,
+     0.25,
+     0.6
+    ]
+   },
+   "hi": {
+    "choice": [
+     2,
+     1.5,
+     1
+    ]
+   },
+   "u": {
+    "expr": "v/m"
+   },
+   "ho": {
+    "expr": "hi/m"
+   },
+   "f": {
+    "expr": "u*v/(u - v)"
+   }
+  },
+  "original": {
+   "v": 10,
+   "m": 0.4,
+   "hi": 2
+  },
+  "constraints": [
+   "u <= 30",
+   "ho <= 5",
+   "f <= 30"
+  ],
+  "stem": "In Figure 6.1, AB represents the virtual image of an object formed by lens L. The image AB is upright, {{v}} cm from the lens, with B on the principal axis and A {{hi}} squares above it. The magnification of the image is {{m}}. The horizontal scale is 1 cm to 5 cm (each tick on the axis is 5 cm); the vertical scale is drawn in squares.",
+  "figure": {
+   "caption": "Figure 6.1",
+   "width": 330,
+   "equal": true,
+   "view": [
+    -6.8,
+    7.8,
+    -1.2,
+    5.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -6.5,
+      0
+     ],
+     "to": [
+      6.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -6,
+      -0.08
+     ],
+     "to": [
+      -6,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      -0.08
+     ],
+     "to": [
+      -5,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      -0.08
+     ],
+     "to": [
+      -4,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      -0.08
+     ],
+     "to": [
+      -3,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.08
+     ],
+     "to": [
+      -2,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.08
+     ],
+     "to": [
+      -1,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.08
+     ],
+     "to": [
+      0,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.08
+     ],
+     "to": [
+      1,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.08
+     ],
+     "to": [
+      2,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -0.08
+     ],
+     "to": [
+      3,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.08
+     ],
+     "to": [
+      4,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -0.08
+     ],
+     "to": [
+      5,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.08
+     ],
+     "to": [
+      6,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      0,
+      5.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      5.35
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -0.4
+     ],
+     "text": "principal axis"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-v/5",
+      0
+     ],
+     "to": [
+      "-v/5",
+      "hi"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-v/5 + 0.25",
+      "hi"
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-v/5",
+      -0.4
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      4.7
+     ],
+     "text": "observer"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      3.9
+     ],
+     "text": "1 tick = 5 cm"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "What kind of lens is used? Explain.",
+    "answer": "Diverging (concave) lens: only a concave lens forms a diminished virtual image.",
+    "steps": [
+     "The image is virtual, upright and diminished (magnification {{m}} < 1).",
+     "Only a diverging (concave) lens forms a diminished virtual image, so L is concave."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Indicate the position and height of the object.",
+    "answer": "Object {{u|sf(3)}} cm from the lens (on the same side as the image), height {{ho|sf(3)}} squares",
+    "steps": [
+     "Magnification $m = \\dfrac{v}{u} = \\dfrac{h_i}{h_o}$: $u = \\dfrac{ {{v}} }{ {{m}} } = {{u|sf(3)}}$ cm ({{u/5|sf(3)}} ticks from L), on the same side as the image.",
+     "Height $= \\dfrac{ {{hi}} }{ {{m}} } = {{ho|sf(3)}}$ squares, upright like the image."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "By drawing a suitable light ray, locate the position of the focus, F, of the lens. Find the focal length of the lens.",
+    "answer": "{{f|sf(3)}} cm",
+    "steps": [
+     "Draw a ray from the tip of the object parallel to the principal axis; after the lens it diverges as if coming from F. Extended back, it passes through the tip A of the image and meets the principal axis at F.",
+     "By calculation: $\\dfrac{1}{f} = \\dfrac{1}{u} - \\dfrac{1}{v} = \\dfrac{1}{ {{u|sf(4)}} } - \\dfrac{1}{ {{v}} }$ (virtual image), so $|f| = {{f|sf(3)}}$ cm."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Draw a light ray emerging from the object to illustrate how the observer in the figure can see the tip A of the image.",
+    "answer": "A ray from the tip of the object to the lens, refracted so that it enters the observer’s eye and appears to come from A.",
+    "steps": [
+     "Draw a ray from the tip of the object to the lens along the line pointing to where the line from A to the observer meets the lens.",
+     "After refraction it travels to the observer; extended backwards it passes through A, so the observer sees A."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

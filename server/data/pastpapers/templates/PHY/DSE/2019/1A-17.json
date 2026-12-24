@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Peter is standing next to the door of a room. He can hear the sound emitted by the television inside the room but cannot see the television pictures. Which of the following is/are the possible reason(s)?\n(1) Sound wave diffracts while light wave does not.\n(2) Sound wave is mechanical in nature while light wave is electromagnetic.\n(3) Sound wave has a much longer wavelength than visible light.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Light also diffracts, so (1) is wrong.",
+   "Being mechanical or electromagnetic does not decide how much a wave spreads round the door: (2) is not a reason.",
+   "Sound wavelengths (about a metre) are comparable to the doorway, so sound diffracts significantly; light wavelengths are far too short: (3) correct."
+  ]
+ },
+ "topics": [
+  "WM1",
+  "WM4"
+ ]
+}

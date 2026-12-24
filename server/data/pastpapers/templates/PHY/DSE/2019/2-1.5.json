@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dl": {
+    "choice": [
+     0.5,
+     0.3,
+     0.8,
+     0.4,
+     0.6
+    ]
+   },
+   "s": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "lo": {
+    "expr": "486.1 + s*dl"
+   },
+   "v1": {
+    "expr": "3e5*dl/lo"
+   },
+   "v0": {
+    "expr": "3e5*dl/486.1"
+   },
+   "k": {
+    "expr": "s > 0 ? 3 : 2"
+   }
+  },
+  "original": {
+   "dl": 0.5,
+   "s": 1
+  },
+  "stem": "The hydrogen β line ($H_\beta$, λ = 486.1 nm) of a star observed from the Earth is {{lo|dp(1)}} nm. What is the velocity of the star relative to the Earth?",
+  "choices": [
+   "{{v1|dp(1)}} km s$^{-1}$ towards the Earth",
+   "{{v1|dp(1)}} km s$^{-1}$ away from the Earth",
+   "{{v0|dp(1)}} km s$^{-1}$ towards the Earth",
+   "{{v0|dp(1)}} km s$^{-1}$ away from the Earth"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{\\Delta\\lambda}{\\lambda_0} = \\dfrac{v}{c}$ with $\\lambda_0$ the rest wavelength 486.1 nm.",
+   "$v = \\dfrac{ {{dl}} }{486.1} \\times 3 \\times 10^5 = {{v0|dp(1)}}$ km s$^{-1}$.",
+   "The observed wavelength is {{s > 0 ? 'longer (red shift), so the star is moving away from the Earth' : 'shorter (blue shift), so the star is moving towards the Earth'}}."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

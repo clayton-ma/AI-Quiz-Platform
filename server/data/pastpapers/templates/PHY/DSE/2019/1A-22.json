@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about infra-red radiation is/are correct?\n(1) It bends towards the normal when it travels from air to water.\n(2) It travels faster in water than in air.\n(3) It is used for satellite communication.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Like visible light, infra-red slows down in water, so it bends towards the normal: (1) correct, (2) wrong.",
+   "Satellite communication uses microwaves, which pass through the ionosphere: (3) wrong."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

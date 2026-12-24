@@ -1,0 +1,273 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Vp": {
+    "choice": [
+     240,
+     220,
+     120,
+     230
+    ]
+   },
+   "Vb": {
+    "choice": [
+     12,
+     6,
+     24,
+     10,
+     20
+    ]
+   },
+   "Pb": {
+    "expr": "2*Vb"
+   },
+   "n": {
+    "expr": "Vp/Vb"
+   }
+  },
+  "original": {
+   "Vp": 240,
+   "Vb": 12
+  },
+  "constraints": [
+   "n == round(n*2)/2"
+  ],
+  "stem": "In the circuit below, each light bulb works at rated power ‘{{Vb}} V {{Pb}} W’. What should be the turns ratio ($N_p : N_s$) of the transformer?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -1.8,
+    6.4,
+    -0.4,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "ac",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.05,
+      1
+     ],
+     "text": "{{Vp}} V a.c."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      1.6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.6,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "coil",
+     "from": [
+      1.6,
+      1.8
+     ],
+     "to": [
+      1.6,
+      0.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      2
+     ],
+     "to": [
+      1.6,
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0
+     ],
+     "to": [
+      1.6,
+      0.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.95,
+      1.9
+     ],
+     "to": [
+      1.95,
+      0.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.05,
+      1.9
+     ],
+     "to": [
+      2.05,
+      0.1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "coil",
+     "from": [
+      2.4,
+      1.8
+     ],
+     "to": [
+      2.4,
+      0.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      2
+     ],
+     "to": [
+      2.4,
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      2.4,
+      0.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.4
+     ],
+     "text": "Nₚ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      1.4
+     ],
+     "text": "Nₛ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      2
+     ],
+     "to": [
+      5.8,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      5.8,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      4,
+      2
+     ],
+     "to": [
+      4,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      4.9,
+      2
+     ],
+     "to": [
+      4.9,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "bulb",
+     "from": [
+      5.8,
+      2
+     ],
+     "to": [
+      5.8,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{2*n}} : 1",
+   "{{1.5*n}} : 1",
+   "{{n}} : 1",
+   "{{n/2}} : 1"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The bulbs are in parallel across the secondary, so each needs {{Vb}} V: $V_s = {{Vb}}$ V.",
+   "$\\dfrac{N_p}{N_s} = \\dfrac{V_p}{V_s} = \\dfrac{ {{Vp}} }{ {{Vb}} } = {{n}}$, i.e. {{n}} : 1."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

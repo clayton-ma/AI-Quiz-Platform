@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "choice": [
+     4,
+     3,
+     5,
+     6,
+     2
+    ]
+   },
+   "Tr": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "Lr": {
+    "expr": "R^2*Tr^4"
+   }
+  },
+  "original": {
+   "R": 4,
+   "Tr": 2
+  },
+  "constraints": [
+   "R != Tr"
+  ],
+  "stem": "The luminosity of star X is {{Lr}} times that of the Sun and the surface temperature of star X is {{Tr}} times that of the Sun. The radius of star X is",
+  "choices": [
+   "{{R}} times that of the Sun.",
+   "{{sqrt(Lr)/Tr}} times that of the Sun.",
+   "{{R^2}} times that of the Sun.",
+   "{{Lr/Tr^2}} times that of the Sun."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$L = 4\\pi R^2\\sigma T^4$, so $\\dfrac{L_X}{L_S} = \\left(\\dfrac{R_X}{R_S}\\right)^2\\left(\\dfrac{T_X}{T_S}\\right)^4$.",
+   "${{Lr}} = \\left(\\dfrac{R_X}{R_S}\\right)^2 \\times {{Tr^4}}$, so $\\dfrac{R_X}{R_S} = \\sqrt{ {{R^2}} } = {{R}}$."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

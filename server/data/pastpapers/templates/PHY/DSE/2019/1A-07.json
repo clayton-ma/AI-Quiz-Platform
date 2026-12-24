@@ -1,0 +1,429 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A tree blown by strong wind is found leaning to one side. In order to give the tree some support, a rope is wrapped around its trunk and tied to a fixed lamp post nearby. P is near the top of the trunk and Q is lower down. In A and B the rope is horizontal; in C it runs from P up to the top of the post; in D it runs from Q perpendicular to the trunk. In which of the following arrangements would the rope have the highest chance of breaking?",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -1.6,
+    2.6,
+    -0.3,
+    2.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      1.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.5,
+      1.3
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -0.6,
+      1.5
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0
+     ],
+     "to": [
+      1.2,
+      2.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.25,
+      1.55
+     ],
+     "text": "tree"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1.9
+     ],
+     "text": "lamp post"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "equal": true,
+     "view": [
+      -1.2,
+      1.8,
+      -0.3,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        1.6,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        -0.5,
+        1.3
+       ]
+      },
+      {
+       "type": "circle",
+       "center": [
+        -0.6,
+        1.5
+       ],
+       "r": 0.3
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        0
+       ],
+       "to": [
+        1.2,
+        2.1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.35,
+        0.9
+       ],
+       "to": [
+        1.2,
+        0.9
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0.95
+       ],
+       "text": "P"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.38,
+        0.45
+       ],
+       "text": "Q"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "equal": true,
+     "view": [
+      -1.2,
+      1.8,
+      -0.3,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        1.6,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        -0.5,
+        1.3
+       ]
+      },
+      {
+       "type": "circle",
+       "center": [
+        -0.6,
+        1.5
+       ],
+       "r": 0.3
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        0
+       ],
+       "to": [
+        1.2,
+        2.1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.18,
+        0.47
+       ],
+       "to": [
+        1.2,
+        0.47
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0.95
+       ],
+       "text": "P"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.38,
+        0.45
+       ],
+       "text": "Q"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "equal": true,
+     "view": [
+      -1.2,
+      1.8,
+      -0.3,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        1.6,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        -0.5,
+        1.3
+       ]
+      },
+      {
+       "type": "circle",
+       "center": [
+        -0.6,
+        1.5
+       ],
+       "r": 0.3
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        0
+       ],
+       "to": [
+        1.2,
+        2.1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.35,
+        0.9
+       ],
+       "to": [
+        1.2,
+        1.9
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0.95
+       ],
+       "text": "P"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.38,
+        0.45
+       ],
+       "text": "Q"
+      }
+     ],
+     "vary": false
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "equal": true,
+     "view": [
+      -1.2,
+      1.8,
+      -0.3,
+      2.3
+     ],
+     "points": {},
+     "items": [
+      {
+       "type": "segment",
+       "from": [
+        -1,
+        0
+       ],
+       "to": [
+        1.6,
+        0
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        -0.5,
+        1.3
+       ]
+      },
+      {
+       "type": "circle",
+       "center": [
+        -0.6,
+        1.5
+       ],
+       "r": 0.3
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.2,
+        0
+       ],
+       "to": [
+        1.2,
+        2.1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -0.18,
+        0.47
+       ],
+       "to": [
+        1.2,
+        1
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.6,
+        0.95
+       ],
+       "text": "P"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.38,
+        0.45
+       ],
+       "text": "Q"
+      }
+     ],
+     "vary": false
+    }
+   }
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The rope supplies a moment about the base of the trunk that must balance the same moment of the tree’s weight (and wind) in every case.",
+   "Tension × perpendicular distance from the base = constant, so the tension is greatest when the perpendicular distance is smallest.",
+   "Tying at the lower point Q with the rope horizontal gives the smallest moment arm (just the height of Q), so the tension is largest in B."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

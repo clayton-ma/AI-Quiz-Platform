@@ -1,0 +1,325 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V0": {
+    "choice": [
+     0.52,
+     0.6,
+     0.45,
+     0.8,
+     0.5
+    ]
+   },
+   "V2": {
+    "choice": [
+     8,
+     6,
+     10,
+     12,
+     7
+    ]
+   },
+   "n": {
+    "expr": "100e3*V0/(8.31*288)"
+   },
+   "p2": {
+    "expr": "n*8.31*216/V2"
+   },
+   "x": {
+    "expr": "log(100e3/p2)/0.138"
+   }
+  },
+  "original": {
+   "V0": 0.52,
+   "V2": 8
+  },
+  "constraints": [
+   "p2 < 15000"
+  ],
+  "stem": "A weather balloon of volume {{V0}} m$^3$ is filled with helium gas of temperature 15 °C and pressure 100 kPa at ground level. The graphs show the variation of air temperature T and atmospheric pressure p with height x above ground level: T falls steadily from about 288 K at ground level to 216 K at about 11 km and stays at 216 K above that, while p falls from 100 kPa towards zero. The weather balloon is released and rises to the upper atmosphere. Assume that the temperature and pressure of the helium gas in the balloon are the same as those of the air outside at any height x.",
+  "figure": {
+   "width": 400,
+   "equal": false,
+   "view": [
+    -4,
+    58,
+    -60,
+    340
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      320
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      26,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      330
+     ],
+     "text": "T / K"
+    },
+    {
+     "type": "text",
+     "at": [
+      25,
+      -35
+     ],
+     "text": "x / km"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      100
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      200
+     ],
+     "text": "200"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      300
+     ],
+     "text": "300"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -18
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -18
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      -18
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -18
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      -18
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "x < 11 ? 288 - 72*x/11 : 216",
+     "domain": [
+      0,
+      23
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      32,
+      0
+     ],
+     "to": [
+      32,
+      320
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      32,
+      0
+     ],
+     "to": [
+      58,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      35,
+      330
+     ],
+     "text": "p / kPa"
+    },
+    {
+     "type": "text",
+     "at": [
+      57,
+      -35
+     ],
+     "text": "x / km"
+    },
+    {
+     "type": "text",
+     "at": [
+      29.6,
+      100
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      29.6,
+      200
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      29.6,
+      300
+     ],
+     "text": "150"
+    },
+    {
+     "type": "text",
+     "at": [
+      37,
+      -18
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      42,
+      -18
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      47,
+      -18
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      52,
+      -18
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30.8,
+      -18
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "200*exp(-0.138*(x - 32))",
+     "domain": [
+      32,
+      55
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the amount of helium gas (in mol) in the balloon.",
+    "answer": "{{n|sf(3)}} mol",
+    "steps": [
+     "$pV = nRT$: $(100 \\times 10^3)({{V0}}) = n(8.31)(273 + 15)$.",
+     "$n = {{n|sf(3)}}$ mol."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "A student believes that as the air temperature decreases in the first 10 km, the volume of the balloon decreases. Referring to the graphs, explain qualitatively why this belief is not correct.",
+    "answer": "V ∝ T/p; the pressure decreases (by a larger fraction) faster than the temperature, so the volume increases.",
+    "steps": [
+     "From $pV = nRT$, $V \\propto T/p$: the volume depends on both T and p.",
+     "In the first 10 km the fractional decrease in p (100 kPa to about 25 kPa) is much greater than that in T (288 K to about 220 K), so T/p increases and the balloon expands."
+    ]
+   },
+   {
+    "label": "b(ii)(1)",
+    "marks": 2,
+    "text": "In fact the weather balloon keeps on expanding when it rises. The air temperature becomes steady at 216 K from a height of 12 km onwards. When the balloon rises further beyond 12 km and its volume reaches {{V2}} m$^3$, estimate the gas pressure in the balloon.",
+    "answer": "{{p2/1000|sf(3)}} kPa",
+    "steps": [
+     "$\\dfrac{p_1V_1}{T_1} = \\dfrac{p_2V_2}{T_2}$: $\\dfrac{(100)({{V0}})}{288} = \\dfrac{p_2({{V2}})}{216}$.",
+     "$p_2 = {{p2/1000|sf(3)}}$ kPa."
+    ]
+   },
+   {
+    "label": "b(ii)(2)",
+    "marks": 2,
+    "text": "Hence find the corresponding height reached by the balloon. The variation of atmospheric pressure p with height x (in km) is given by $p = p_0e^{-kx}$, where $p_0$ is the atmospheric pressure at ground level and k = 0.138 km$^{-1}$.",
+    "answer": "{{x|sf(3)}} km",
+    "steps": [
+     "${{p2/1000|sf(4)}} = 100e^{-0.138x}$",
+     "$x = \\dfrac{\\ln(100/{{p2/1000|sf(4)}})}{0.138} = {{x|sf(3)}}$ km."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

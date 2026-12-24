@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following descriptions about a hybrid car is/are correct?\n(1) The motor and the combustion engine of a hybrid car can be turned on at the same time to drive the car.\n(2) A hybrid car is said to be environmental friendly as it does not emit pollutants directly.\n(3) If the battery of a hybrid car cannot be charged via a wall socket, it can only be charged through the regenerative braking system during deceleration.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) In a hybrid car the electric motor and the engine can work together for extra power: correct.",
+   "(2) A hybrid car still burns fuel in its combustion engine, so it does emit pollutants: wrong.",
+   "(3) The battery can also be charged by the engine driving the generator: wrong."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

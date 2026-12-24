@@ -1,0 +1,246 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "choice": [
+     400,
+     350,
+     450,
+     500,
+     300
+    ]
+   },
+   "rA": {
+    "expr": "6400"
+   },
+   "rB": {
+    "expr": "6400 + h"
+   },
+   "vA": {
+    "expr": "round(100*sqrt(2*4e5*rB/(rA*(rA + rB))))/100"
+   },
+   "vB": {
+    "expr": "sqrt(vA^2 - 2*4e5*(1/rA - 1/rB))"
+   },
+   "a": {
+    "expr": "(rA + rB)/2"
+   },
+   "tAB": {
+    "expr": "pi*sqrt(a^3/4e5)"
+   },
+   "vS": {
+    "expr": "sqrt(4e5/rB)"
+   },
+   "TS": {
+    "expr": "round(2*pi*rB/vS/10)*10"
+   },
+   "th": {
+    "expr": "(TS/2 - tAB)/TS*360"
+   }
+  },
+  "original": {
+   "h": 400
+  },
+  "stem": "Figure 1.1 shows a space station S revolving in a circular orbit at a height of {{h}} km above the Earth’s surface. A spacecraft is launched with speed {{vA}} km s$^{-1}$ from A at the Earth’s surface to meet the station S through an elliptical orbit with AB as the major axis (B is on the station’s orbit, diametrically opposite A). The spacecraft’s rocket engine is shut when it coasts from A to B along the elliptical orbit. Assume that the two orbits are in the same plane. Given: GM = 4 × $10^5$ km$^3$ s$^{-2}$, where G is the universal gravitational constant and M is the mass of the Earth. Radius of the Earth = 6400 km.",
+  "figure": {
+   "caption": "Figure 1.1",
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -2.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.6,
+     "fill": "#ddd"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2.1
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      -0.25
+     ],
+     "r": 1.85,
+     "from": 90,
+     "to": 270
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.8
+     ],
+     "text": "A"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -2.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2.4
+     ],
+     "text": "B"
+    },
+    {
+     "type": "point",
+     "at": [
+      -0.36,
+      2.07
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2.3
+     ],
+     "text": "S"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.36,
+      2.07
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      1
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      2.2
+     ],
+     "text": "{{h}} km"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Using conservation of total mechanical energy, or otherwise, find the speed $v_B$ of the spacecraft when it reaches B. Neglect the effects of the atmosphere.",
+    "answer": "{{vB|sf(3)}} km s⁻¹",
+    "steps": [
+     "$\\tfrac{1}{2}mv_A^2 - \\dfrac{GMm}{r_A} = \\tfrac{1}{2}mv_B^2 - \\dfrac{GMm}{r_B}$ with $r_A = 6400$ km, $r_B = {{rB}}$ km.",
+     "$v_B^2 = {{vA}}^2 - 2(4 \\times 10^5)\\left(\\dfrac{1}{6400} - \\dfrac{1}{ {{rB}} }\\right) = {{vB^2|sf(4)}}$, $v_B = {{vB|sf(3)}}$ km s$^{-1}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Show that the spacecraft takes about {{tAB|sf(4)}} s to travel from A to B.",
+    "answer": "{{tAB|sf(4)}} s",
+    "steps": [
+     "Semi-major axis $a = \\dfrac{r_A + r_B}{2} = {{a}}$ km. Kepler’s third law: $T^2 = \\dfrac{4\\pi^2a^3}{GM}$.",
+     "$t_{AB} = \\dfrac{T}{2} = \\pi\\sqrt{\\dfrac{ {{a}}^3}{4 \\times 10^5}} = {{tAB|sf(4)}}$ s."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "Explain why an astronaut in the orbiting spacecraft would experience ‘weightlessness’.",
+    "answer": "The astronaut and the spacecraft are both in free fall with the same acceleration; gravity is used entirely to provide the centripetal (or the orbital) acceleration.",
+    "steps": [
+     "The gravitational force on the astronaut is all used to accelerate the astronaut, the same as for the spacecraft: both are in free fall, so there is no contact force from the floor and the astronaut feels weightless."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The space station S travels at a constant speed of {{vS|sf(3)}} km s$^{-1}$ in the circular orbit with a period of {{TS}} s. If the spacecraft is to meet the station S exactly when it reaches B, use the result in (a)(ii) to find the angular separation θ (shown in Figure 1.1) when the spacecraft has just been launched at A.",
+    "answer": "θ = {{th|sf(3)}}°",
+    "steps": [
+     "In {{tAB|sf(4)}} s the station moves through $dfrac{ {{tAB|sf(4)}} }{ {{TS}} } \times 360° = {{tAB/TS*360|sf(4)}}°$.",
+     "It must reach B, 180° from A, so at launch it must be ahead of A by θ = 180° − {{tAB/TS*360|sf(4)}}° = {{th|sf(3)}}°."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "In order to make the spacecraft’s speed $v_B$ found in (a)(i) exactly the same as that of the station S when they meet at B, a student suggests slightly adjusting the launching speed of the spacecraft at A. Comment on the feasibility of the suggestion.",
+    "answer": "Not feasible: changing the launch speed changes the elliptical orbit (its major axis), so it would no longer touch the station’s orbit at B.",
+    "steps": [
+     "A higher (lower) launch speed gives an ellipse with a longer (shorter) major axis.",
+     "Then the spacecraft’s orbit no longer meets the station’s orbit at B, so the suggestion does not work."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "Suggest one simple way for the spacecraft at B to travel with the same speed as station S.",
+    "answer": "Fire the rocket engine briefly at B to boost the speed from {{vB|sf(3)}} to {{vS|sf(3)}} km s⁻¹.",
+    "steps": [
+     "Fire the rocket briefly at B (forwards thrust) to increase the speed from {{vB|sf(3)}} km s⁻¹ to {{vS|sf(3)}} km s⁻¹."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST",
+  "FM8"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about radiographic imaging and computed tomography (CT) scan is correct?",
+  "choices": [
+   "Both make use of the different degree of attenuation of the radiation beam through various body tissues.",
+   "The X-rays used in radiographic imaging are ionizing radiations while CT scans employ non-ionizing radiations.",
+   "CT scans produce images of relatively higher resolution because gamma radiation is used.",
+   "CT scans cannot be used for organs with cavity."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Both techniques pass X-rays through the body and form images from the different attenuation by different tissues.",
+   "CT also uses (ionizing) X-rays, not gamma rays, and it can image organs with cavities."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

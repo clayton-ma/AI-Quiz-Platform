@@ -1,0 +1,288 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     300,
+     240,
+     400,
+     360,
+     160
+    ]
+   },
+   "h": {
+    "choice": [
+     200,
+     160,
+     150,
+     120,
+     240
+    ]
+   },
+   "v": {
+    "choice": [
+     340,
+     330
+    ]
+   },
+   "dt": {
+    "expr": "(2*sqrt((d/2)^2 + h^2) - d)/v"
+   }
+  },
+  "original": {
+   "d": 300,
+   "h": 200,
+   "v": 340
+  },
+  "stem": "Boys P and Q are {{d}} m apart and are both at a distance of {{h}} m from a vertical wall as shown. When P shouts once, two sounds are heard by Q. Which description below is correct? Given: speed of sound in air = {{v}} m s$^{-1}$",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.6,
+    2.8,
+    -0.6,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8000000000000003,
+      0
+     ],
+     "to": [
+      -2.0500000000000003,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4000000000000004,
+      0
+     ],
+     "to": [
+      -1.6500000000000004,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      -1.2500000000000002,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      -0.85,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.20000000000000007,
+      0
+     ],
+     "to": [
+      -0.45000000000000007,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.19999999999999984,
+      0
+     ],
+     "to": [
+      -0.05000000000000018,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6000000000000002,
+      0
+     ],
+     "to": [
+      0.3500000000000002,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      0.7500000000000001,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0
+     ],
+     "to": [
+      1.15,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7999999999999998,
+      0
+     ],
+     "to": [
+      1.5499999999999998,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1999999999999997,
+      0
+     ],
+     "to": [
+      1.9499999999999997,
+      -0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      1.8
+     ],
+     "to": [
+      1.5,
+      1.8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.8
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      -1.5,
+      1.8
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.5,
+      1.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.75,
+      1.8
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      1.8
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.1
+     ],
+     "text": "{{d}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      0.9
+     ],
+     "text": "{{h}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.25
+     ],
+     "text": "vertical wall"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      1.4
+     ],
+     "text": "Top view"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The first sound is louder and {{dt|sf(2)}} s later the second sound is heard.",
+   "The first sound is louder and {{dt/2|sf(2)}} s later the second sound is heard.",
+   "The second sound is louder and {{dt|sf(2)}} s earlier the first sound is heard.",
+   "The second sound is louder and {{dt/2|sf(2)}} s earlier the first sound is heard."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Direct path = {{d}} m; reflected path $= 2\\sqrt{ {{d/2}}^2 + {{h}}^2} = {{2*sqrt((d/2)^2 + h^2)|sf(4)}}$ m.",
+   "Time difference $= \\dfrac{ {{2*sqrt((d/2)^2 + h^2)|sf(4)}} - {{d}} }{ {{v}} } = {{dt|sf(3)}}$ s.",
+   "The direct sound arrives first; it travels a shorter distance and loses no energy at the wall, so it is louder."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

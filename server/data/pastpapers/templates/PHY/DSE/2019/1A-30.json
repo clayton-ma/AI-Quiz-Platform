@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The power consumption of the heating element of an electric heater connected to an a.c. mains can be increased by\n(1) increasing the electrical resistance of the heating element.\n(2) increasing the frequency of the a.c. voltage.\n(3) increasing the r.m.s. value of the a.c. voltage.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$P = \\dfrac{V_{rms}^2}{R}$ for a resistive heating element.",
+   "Increasing R decreases P: (1) wrong. The frequency does not affect the power in a resistor: (2) wrong. Increasing the r.m.s. voltage increases P: (3) correct."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

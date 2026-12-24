@@ -1,0 +1,200 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     500,
+     400,
+     680,
+     850,
+     1000,
+     425
+    ]
+   },
+   "v": {
+    "choice": [
+     340,
+     330
+    ]
+   },
+   "lam": {
+    "expr": "v/f"
+   }
+  },
+  "original": {
+   "f": 500,
+   "v": 340
+  },
+  "stem": "Two loudspeakers X and Y emit sound waves of frequency {{f}} Hz. A microphone is moved steadily along a line perpendicular to the central line as shown. It detects sound waves of maximum amplitude at the central line and the next maximum amplitude is detected at point P. Find PX – PY. Given: speed of sound in air = {{v}} m s$^{-1}$",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -3.2,
+    3.2,
+    -1.6,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.6,
+       1.2
+      ],
+      [
+       -2.1,
+       1.2
+      ],
+      [
+       -2.1,
+       1.45
+      ],
+      [
+       -2.6,
+       1.45
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.1,
+       1.2
+      ],
+      [
+       2.6,
+       1.2
+      ],
+      [
+       2.6,
+       1.45
+      ],
+      [
+       2.1,
+       1.45
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.35,
+      0.95
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.35,
+      0.95
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.6
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      1.45
+     ],
+     "text": "central line"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      -0.6
+     ],
+     "to": [
+      3,
+      -0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.35,
+      1.2
+     ],
+     "to": [
+      1,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.35,
+      1.2
+     ],
+     "to": [
+      1,
+      -0.6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      -0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.1
+     ],
+     "to": [
+      1.2,
+      -1.1
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{lam/4|sf(2)}} m",
+   "{{lam/2|sf(2)}} m",
+   "{{3*lam/4|sf(2)}} m",
+   "{{lam|sf(2)}} m"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{v}{f} = \\dfrac{ {{v}} }{ {{f}} } = {{lam|sf(3)}}$ m.",
+   "The central maximum has zero path difference; the next maximum has path difference one wavelength.",
+   "PX – PY = λ = {{lam|sf(2)}} m."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

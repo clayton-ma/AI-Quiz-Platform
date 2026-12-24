@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following arrangements can reduce the Overall Thermal Transfer Value (OTTV) of a building?\n(1) adding heat insulating materials onto the building envelope\n(2) introducing air space in walls\n(3) replacing concrete walls with glass windows",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Insulating materials and air spaces lower the U-value of the walls, reducing heat transfer: (1) and (2) reduce OTTV.",
+   "Glass has a larger U-value and lets solar radiation through, so (3) increases OTTV."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}
