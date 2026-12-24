@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import {
   Accordion, Badge, Button, Card, Chip, Container, Group, MultiSelect, Paper, SegmentedControl, Select,
-  SimpleGrid, Stack, Switch, Text, Title, Tooltip, UnstyledButton,
+  SimpleGrid, Stack, Switch, Text, Title, UnstyledButton,
 } from "@mantine/core";
 import { IconPlayerPlay } from "@tabler/icons-react";
 import { fetchQuestions } from "../api";
@@ -24,21 +24,20 @@ function QChip({ q, isAdmin, onOpen }) {
     : isAdmin
       ? `${q.templateStatus === "draft" ? "Draft" : "No template"}${q.hasImage ? "" : " · no scan"} — open review`
       : `${topicLabel(q)} — coming soon`;
+  // Native title instead of a Mantine Tooltip: a paper list can hold thousands of chips.
   return (
-    <Tooltip label={tip} withArrow openDelay={200}>
-      <UnstyledButton onClick={() => usable && onOpen(q)} style={{ cursor: usable ? "pointer" : "default" }}>
-        <Badge
-          size="lg"
-          radius="sm"
-          w={46}
-          variant={q.ready ? "filled" : q.templateStatus === "draft" && isAdmin ? "light" : "outline"}
-          color={isAdmin ? STATUS_COLOR[q.templateStatus] : q.ready ? "blue" : "gray"}
-          style={{ opacity: usable ? 1 : 0.55, textDecoration: isAdmin && !q.hasImage ? "line-through" : undefined }}
-        >
-          {label}
-        </Badge>
-      </UnstyledButton>
-    </Tooltip>
+    <UnstyledButton title={tip} onClick={() => usable && onOpen(q)} style={{ cursor: usable ? "pointer" : "default" }}>
+      <Badge
+        size="lg"
+        radius="sm"
+        w={46}
+        variant={q.ready ? "filled" : q.templateStatus === "draft" && isAdmin ? "light" : "outline"}
+        color={isAdmin ? STATUS_COLOR[q.templateStatus] : q.ready ? "blue" : "gray"}
+        style={{ opacity: usable ? 1 : 0.55, textDecoration: isAdmin && !q.hasImage ? "line-through" : undefined }}
+      >
+        {label}
+      </Badge>
+    </UnstyledButton>
   );
 }
 
@@ -89,6 +88,8 @@ export default function BrowsePage() {
   const topicFilter = useMemo(() => topicParam.split(",").filter(Boolean), [topicParam]);
 
   const [items, setItems] = useState(null);
+  // Expanded papers in the year view; only these render their question chips.
+  const [openPapers, setOpenPapers] = useState([]);
 
   const setParam = (k, v) => {
     const next = new URLSearchParams(params);
@@ -195,7 +196,7 @@ export default function BrowsePage() {
         {!items ? (
           <LoadingState />
         ) : view === "year" ? (
-          <Accordion variant="separated" multiple>
+          <Accordion variant="separated" multiple value={openPapers} onChange={setOpenPapers}>
             {byPaper.map((p) => {
               const ready = p.items.filter((q) => q.ready).length;
               return (
@@ -210,7 +211,7 @@ export default function BrowsePage() {
                     </Group>
                   </Accordion.Control>
                   <Accordion.Panel>
-                    <Stack>
+                    {openPapers.includes(`${p.exam}${p.paper}`) && <Stack>
                       <QuestionGrid items={p.items} isAdmin={isAdmin} onOpen={open} />
                       <Group>
                         <Button size="xs" leftSection={<IconPlayerPlay size={14} />} disabled={!ready}
@@ -218,7 +219,7 @@ export default function BrowsePage() {
                           Practise this paper ({ready})
                         </Button>
                       </Group>
-                    </Stack>
+                    </Stack>}
                   </Accordion.Panel>
                 </Accordion.Item>
               );
