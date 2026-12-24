@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In $\\triangle ABC$, $AB:BC:AC=3:4:5$. Find $\\tan A:\\cos C$.",
+  "choices": [
+   "$3:5$",
+   "$4:3$",
+   "$4:5$",
+   "$5:3$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$3^2+4^2=5^2$, so $\\angle B=90^\\circ$ (converse of Pyth. theorem).",
+   "$\\tan A=\\dfrac{BC}{AB}=\\dfrac43$ and $\\cos C=\\dfrac{BC}{AC}=\\dfrac45$.",
+   "$\\tan A:\\cos C=\\dfrac43:\\dfrac45=5:3$"
+  ]
+ }
+}

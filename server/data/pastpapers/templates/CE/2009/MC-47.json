@@ -1,0 +1,165 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a rectangular block. $EG$ and $FH$ intersect at $X$. $M$ is the mid-point of $BG$, $AB=12\\text{ cm}$, $BC=16\\text{ cm}$ and $CH=30\\text{ cm}$. If the angle between $MX$ and the plane $BCHG$ is $\\theta$, then $\\tan\\theta=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     12,
+     0,
+     0
+    ],
+    "C": [
+     12,
+     16,
+     0
+    ],
+    "D": [
+     0,
+     16,
+     0
+    ],
+    "F": [
+     0,
+     0,
+     30
+    ],
+    "G": [
+     12,
+     0,
+     30
+    ],
+    "H": [
+     12,
+     16,
+     30
+    ],
+    "E": [
+     0,
+     16,
+     30
+    ],
+    "X": [
+     6,
+     8,
+     30
+    ],
+    "M": [
+     12,
+     0,
+     15
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "X",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "M",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac23$.",
+   "$\\dfrac{6}{17}$.",
+   "$\\dfrac{2}{\\sqrt{29}}$.",
+   "$\\dfrac{8}{\\sqrt{261}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $Y$ be the mid-point of $GH$. Then $XY\\perp$ plane $BCHG$ and $XY=\\dfrac{12}{2}=6\\text{ cm}$, so $\\theta=\\angle XMY$.",
+   "$GY=8\\text{ cm}$ and $GM=15\\text{ cm}$, so $MY=\\sqrt{8^2+15^2}=17\\text{ cm}$.",
+   "$\\tan\\theta=\\dfrac{XY}{MY}=\\dfrac{6}{17}$"
+  ]
+ }
+}

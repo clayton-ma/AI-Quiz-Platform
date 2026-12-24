@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "Mg": {
+    "int": [
+     145,
+     160
+    ]
+   },
+   "Mb": {
+    "int": [
+     160,
+     175
+    ]
+   },
+   "M": {
+    "expr": "(3*Mb + 2*Mg)/5"
+   }
+  },
+  "original": {
+   "t": 18,
+   "Mg": 153,
+   "Mb": 168
+  },
+  "constraints": [
+   "mod(3*Mb + 2*Mg, 5) == 0",
+   "Mb - Mg >= 6"
+  ],
+  "stem": "The mean height of ${{3*t}}$ boys and ${{2*t}}$ girls is ${{M}}\\text{ cm}$. If the mean height of the girls is ${{Mg}}\\text{ cm}$, then the mean height of the boys is",
+  "choices": [
+   {
+    "text": "${{Mg - (Mb - M)}}\\text{ cm}$.",
+    "value": "Mg - (Mb - M)"
+   },
+   {
+    "text": "${{(M + Mg)/2}}\\text{ cm}$.",
+    "value": "(M + Mg)/2"
+   },
+   {
+    "text": "${{Mb}}\\text{ cm}$.",
+    "value": "Mb"
+   },
+   {
+    "text": "${{M + 1.5*(M - Mg)}}\\text{ cm}$.",
+    "value": "M + 1.5*(M - Mg)"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Total height of all ${{5*t}}$ students $={{5*t}}\\times{{M}}={{5*t*M}}\\text{ cm}$",
+   "Total height of the girls $={{2*t}}\\times{{Mg}}={{2*t*Mg}}\\text{ cm}$",
+   "Mean height of the boys $=\\dfrac{ {{5*t*M}}-{{2*t*Mg}} }{ {{3*t}} }={{Mb}}\\text{ cm}$"
+  ]
+ }
+}

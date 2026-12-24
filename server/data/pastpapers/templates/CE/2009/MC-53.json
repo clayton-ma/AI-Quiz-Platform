@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the circle touches the positive $x$-axis and the positive $y$-axis. The coordinates of the points $A$ and $B$ are $(21,0)$ and $(0,28)$ respectively. If $AB$ passes through the centre of the circle, find the equation of the circle.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -3,
+    30,
+    -3,
+    31
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     21,
+     0
+    ],
+    "B": [
+     0,
+     28
+    ],
+    "Q": [
+     12,
+     12
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "Q",
+     "r": 12
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "$x^2+y^2-12x-12y+36=0$",
+   "$x^2+y^2-21x-28y+196=0$",
+   "$x^2+y^2-24x-24y+144=0$",
+   "$x^2+y^2-42x-56y+441=0$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The circle touches both axes, so its centre is $(r,r)$ with radius $r$.",
+   "$AB$: $\\dfrac{x}{21}+\\dfrac{y}{28}=1$. The centre lies on it: $\\dfrac r{21}+\\dfrac r{28}=1\\Rightarrow\\dfrac{7r}{84}=1\\Rightarrow r=12$.",
+   "$(x-12)^2+(y-12)^2=144\\Rightarrow x^2+y^2-24x-24y+144=0$"
+  ]
+ }
+}

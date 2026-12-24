@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     1000,
+     2000,
+     5000,
+     10000
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "Ans": {
+    "expr": "a*s^2/10000"
+   }
+  },
+  "original": {
+   "s": 5000,
+   "a": 4
+  },
+  "stem": "The scale of a map is $1:{{s|sep}}$. If the area of a garden on the map is ${{a}}\\text{ cm}^2$, then the actual area of the garden is",
+  "choices": [
+   {
+    "text": "${{Ans/100|sep}}\\text{ m}^2$.",
+    "value": "Ans/100"
+   },
+   {
+    "text": "${{Ans/50|sep}}\\text{ m}^2$.",
+    "value": "Ans/50"
+   },
+   {
+    "text": "${{Ans|sep}}\\text{ m}^2$.",
+    "value": "Ans"
+   },
+   {
+    "text": "${{2*Ans|sep}}\\text{ m}^2$.",
+    "value": "2*Ans"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Area scale $=1:{{s|sep}}^2$.",
+   "Actual area $={{a}}\\times{{s|sep}}^2\\text{ cm}^2={{a*s^2|sep}}\\text{ cm}^2$",
+   "$1\\text{ m}^2=10\\,000\\text{ cm}^2$, so the area is ${{Ans|sep}}\\text{ m}^2$."
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "H": {
+    "int": [
+     4,
+     20
+    ],
+    "step": 4
+   },
+   "h": {
+    "expr": "3*H/4"
+   }
+  },
+  "original": {
+   "r1": 3,
+   "H": 12
+  },
+  "stem": "The base radius and the height of a right circular cylinder are ${{r1}}\\text{ cm}$ and ${{H}}\\text{ cm}$ respectively while the base radius of a right circular cone is ${{2*r1}}\\text{ cm}$. If the volume of the circular cylinder and the volume of the circular cone are the same, then the height of the circular cone is",
+  "choices": [
+   {
+    "text": "${{h/3}}\\text{ cm}$.",
+    "value": "h/3"
+   },
+   {
+    "text": "${{h}}\\text{ cm}$.",
+    "value": "h"
+   },
+   {
+    "text": "${{2*h}}\\text{ cm}$.",
+    "value": "2*h"
+   },
+   {
+    "text": "${{3*h}}\\text{ cm}$.",
+    "value": "3*h"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Cylinder: $\\pi({{r1}})^2({{H}})={{r1^2*H}}\\pi$",
+   "Cone: $\\dfrac13\\pi({{2*r1}})^2h={{4*r1^2/3}}\\pi h$",
+   "${{4*r1^2/3}}h={{r1^2*H}}\\Rightarrow h={{h}}$"
+  ]
+ }
+}

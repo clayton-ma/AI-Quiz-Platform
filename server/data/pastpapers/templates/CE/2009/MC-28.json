@@ -1,0 +1,159 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     110,
+     150
+    ],
+    "step": 5
+   },
+   "b": {
+    "int": [
+     110,
+     150
+    ],
+    "step": 5
+   },
+   "x": {
+    "expr": "a + b - 180"
+   },
+   "Qx": {
+    "expr": "1.2*cosd(180 - a)"
+   },
+   "Qy": {
+    "expr": "1.2*sind(180 - a)"
+   },
+   "L2": {
+    "expr": "(Qy + 0.35)/sind(180 - b)"
+   }
+  },
+  "original": {
+   "a": 130,
+   "b": 120
+  },
+  "constraints": [
+   "abs((180 - a) - (180 - b)) > 1e-9",
+   "abs((180 - a) - (a + b - 180)) > 1e-9",
+   "abs((180 - a) - (a + b - 170)) > 1e-9",
+   "abs((180 - b) - (a + b - 180)) > 1e-9",
+   "abs((180 - b) - (a + b - 170)) > 1e-9",
+   "abs((a + b - 180) - (a + b - 170)) > 1e-9"
+  ],
+  "stem": "In the figure, $x=$",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "points": {
+    "P0": [
+     -2,
+     0
+    ],
+    "M": [
+     -1,
+     0
+    ],
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     "Qx",
+     "Qy"
+    ],
+    "R": [
+     "Qx + L2*cosd(180 - b)",
+     -0.35
+    ],
+    "N": [
+     "Qx + L2*cosd(180 - b) + 1",
+     -0.35
+    ],
+    "S": [
+     "Qx + L2*cosd(180 - b) + 2",
+     -0.35
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "P0",
+     "to": "M",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "M",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "N",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "N",
+     "to": "S"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "Q",
+     "to": "P0",
+     "label": "{{a}}°"
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "N",
+     "to": "Q",
+     "label": "{{b}}°"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{180 - a}}^\\circ$.",
+    "value": "180 - a"
+   },
+   {
+    "text": "${{180 - b}}^\\circ$.",
+    "value": "180 - b"
+   },
+   {
+    "text": "${{a + b - 180}}^\\circ$.",
+    "value": "a + b - 180"
+   },
+   {
+    "text": "${{a + b - 170}}^\\circ$.",
+    "value": "a + b - 170"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The two arrowed lines are parallel. The first slanting line makes $180^\\circ-{{a}}^\\circ={{180 - a}}^\\circ$ with the parallel lines, and the second makes $180^\\circ-{{b}}^\\circ={{180 - b}}^\\circ$ (adj. ∠s on st. line, alt. ∠s).",
+   "In the triangle formed at the top: $x=180^\\circ-{{180 - a}}^\\circ-{{180 - b}}^\\circ={{x}}^\\circ$"
+  ]
+ }
+}

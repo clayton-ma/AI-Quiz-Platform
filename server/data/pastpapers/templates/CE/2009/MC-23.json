@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ADE$ is a straight line. If $\\angle ABC=x$ and $\\angle CDE=y$, then $AD=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     2
+    ],
+    "C": [
+     2.6,
+     1
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "E": [
+     2.9,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C",
+     "label": "y"
+    }
+   ]
+  },
+  "choices": [
+   "$BC\\sin x-CD\\sin y$.",
+   "$BC\\sin x-CD\\cos y$.",
+   "$BC\\cos x-CD\\sin y$.",
+   "$BC\\cos x-CD\\cos y$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The horizontal distance from $B$ (and $A$) to $C$ is $BC\\sin x$, since $x$ is measured from the vertical $BA$.",
+   "The horizontal distance from $D$ to $C$ is $CD\\cos y$, since $y$ is measured from the horizontal $DE$.",
+   "$AD=BC\\sin x-CD\\cos y$"
+  ]
+ }
+}

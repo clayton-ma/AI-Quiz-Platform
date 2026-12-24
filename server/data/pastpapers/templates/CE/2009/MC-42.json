@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     4,
+     8
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "k": 5
+  },
+  "stem": "If the sum of the first $n$ terms of a sequence is $n^2+{{p|coef}}n$, then the {{k}}th term of the sequence is",
+  "choices": [
+   {
+    "text": "${{2*k - 3 + p}}$.",
+    "value": "2*k - 3 + p"
+   },
+   {
+    "text": "${{2*k - 1 + p}}$.",
+    "value": "2*k - 1 + p"
+   },
+   {
+    "text": "${{2*k + 1 + p}}$.",
+    "value": "2*k + 1 + p"
+   },
+   {
+    "text": "${{k^2 + p*k}}$.",
+    "value": "k^2 + p*k"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$T_{ {{k}} }=S_{ {{k}} }-S_{ {{k - 1}} }$",
+   "$=({{k}}^2+{{p*k}})-({{k - 1}}^2+{{p*(k - 1)}})={{k^2 + p*k}}-{{(k - 1)^2 + p*(k - 1)}}={{2*k - 1 + p}}$"
+  ]
+ }
+}

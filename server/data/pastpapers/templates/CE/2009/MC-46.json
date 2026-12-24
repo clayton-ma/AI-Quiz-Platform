@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $-90^\\circ<\\theta<90^\\circ$. If the figure shows the graph of $y=7\\sin(x^\\circ+\\theta)$, then",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -60,
+    420,
+    -9,
+    9
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "7*sin((x + 30)*pi/180)",
+     "domain": [
+      -40,
+      400
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      345,
+      -1.4
+     ],
+     "text": "330"
+    }
+   ]
+  },
+  "choices": [
+   "$\\theta=-60^\\circ$.",
+   "$\\theta=-30^\\circ$.",
+   "$\\theta=30^\\circ$.",
+   "$\\theta=60^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At $x=330$ the graph crosses the $x$-axis going upwards, so $330^\\circ+\\theta=360^\\circ$ (one full cycle on).",
+   "$\\theta=30^\\circ$ (and $y(0)=7\\sin30^\\circ>0$ agrees with the figure)."
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "p < q",
+   "gcd(p, q) == 1",
+   "abs((round(atan(q/p)*180/pi)) - (round(atan(p/q)*180/pi))) > 1e-9",
+   "abs((round(atan(q/p)*180/pi)) - (round(asin(p/q)*180/pi))) > 1e-9",
+   "abs((round(atan(q/p)*180/pi)) - (round(acos(p/q)*180/pi))) > 1e-9",
+   "abs((round(atan(p/q)*180/pi)) - (round(asin(p/q)*180/pi))) > 1e-9",
+   "abs((round(atan(p/q)*180/pi)) - (round(acos(p/q)*180/pi))) > 1e-9",
+   "abs((round(asin(p/q)*180/pi)) - (round(acos(p/q)*180/pi))) > 1e-9"
+  ],
+  "stem": "In the figure, ${{p|coef}}AB={{q}}BC$. Find $\\theta$ correct to the nearest degree.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "B": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     "q"
+    ],
+    "C": [
+     "p",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{round(atan(p/q)*180/pi)}}^\\circ$",
+    "value": "round(atan(p/q)*180/pi)"
+   },
+   {
+    "text": "${{round(asin(p/q)*180/pi)}}^\\circ$",
+    "value": "round(asin(p/q)*180/pi)"
+   },
+   {
+    "text": "${{round(acos(p/q)*180/pi)}}^\\circ$",
+    "value": "round(acos(p/q)*180/pi)"
+   },
+   {
+    "text": "${{round(atan(q/p)*180/pi)}}^\\circ$",
+    "value": "round(atan(q/p)*180/pi)"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac{AB}{BC}=\\dfrac{ {{q}} }{ {{p}} }$",
+   "$\\tan\\theta=\\dfrac{AB}{BC}=\\dfrac{ {{q}} }{ {{p}} }\\Rightarrow\\theta\\approx{{round(atan(q/p)*180/pi)}}^\\circ$"
+  ]
+ }
+}

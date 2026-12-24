@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "k": 2
+  },
+  "stem": "$\\dfrac{1}{a-{{p}}}-\\dfrac{ {{k}} }{1-a}=$",
+  "choices": [
+   "$\\dfrac{ {{k + 1}} }{(a-1)(a-{{p}})}$.",
+   "$\\dfrac{ {{k - 1|coef}}a-{{k*p - 1}} }{(a-1)(a-{{p}})}$.",
+   "$\\dfrac{ {{k + 1}}a-1}{(a-1)(a-{{p}})}$.",
+   "$\\dfrac{ {{k + 1}}a-{{k*p + 1}} }{(a-1)(a-{{p}})}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$-\\dfrac{ {{k}} }{1-a}=\\dfrac{ {{k}} }{a-1}$",
+   "$\\dfrac{1}{a-{{p}}}+\\dfrac{ {{k}} }{a-1}=\\dfrac{(a-1)+{{k}}(a-{{p}})}{(a-1)(a-{{p}})}=\\dfrac{ {{k + 1}}a-{{k*p + 1}} }{(a-1)(a-{{p}})}$"
+  ]
+ }
+}

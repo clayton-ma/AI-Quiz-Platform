@@ -1,0 +1,323 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=f(x)$. If $f(x)=3g(x)$, which of the following may represent the graph of $y=g(x)$?",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -3,
+    26,
+    -9,
+    22
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "(x-6)*(x-21)/8.4",
+     "domain": [
+      -1.2,
+      23.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      15
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      -1.8
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      22.3,
+      -1.8
+     ],
+     "text": "21"
+    },
+    {
+     "type": "text",
+     "at": [
+      15,
+      16
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      26,
+      -9,
+      22
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x-6)*(x-21)/8.4",
+       "domain": [
+        -1.2,
+        23.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.8,
+        15
+       ],
+       "text": "45"
+      },
+      {
+       "type": "text",
+       "at": [
+        7.2,
+        -1.8
+       ],
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "at": [
+        22.3,
+        -1.8
+       ],
+       "text": "7"
+      },
+      {
+       "type": "text",
+       "at": [
+        15,
+        16
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      26,
+      -9,
+      22
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x-6)*(x-21)/8.4",
+       "domain": [
+        -1.2,
+        23.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.8,
+        15
+       ],
+       "text": "5"
+      },
+      {
+       "type": "text",
+       "at": [
+        7.2,
+        -1.8
+       ],
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "at": [
+        22.3,
+        -1.8
+       ],
+       "text": "7"
+      },
+      {
+       "type": "text",
+       "at": [
+        15,
+        16
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      26,
+      -9,
+      22
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x-6)*(x-21)/8.4",
+       "domain": [
+        -1.2,
+        23.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.8,
+        15
+       ],
+       "text": "45"
+      },
+      {
+       "type": "text",
+       "at": [
+        7.2,
+        -1.8
+       ],
+       "text": "6"
+      },
+      {
+       "type": "text",
+       "at": [
+        22.3,
+        -1.8
+       ],
+       "text": "21"
+      },
+      {
+       "type": "text",
+       "at": [
+        15,
+        16
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      26,
+      -9,
+      22
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x-6)*(x-21)/8.4",
+       "domain": [
+        -1.2,
+        23.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -1.8,
+        15
+       ],
+       "text": "5"
+      },
+      {
+       "type": "text",
+       "at": [
+        7.2,
+        -1.8
+       ],
+       "text": "6"
+      },
+      {
+       "type": "text",
+       "at": [
+        22.3,
+        -1.8
+       ],
+       "text": "21"
+      },
+      {
+       "type": "text",
+       "at": [
+        15,
+        16
+       ],
+       "text": "y = g(x)"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$g(x)=\\dfrac13f(x)$: every $y$-value is divided by $3$ and the $x$-values stay the same.",
+   "So $g(x)=0$ at $x=6$ and $x=21$, and the $y$-intercept is $\\dfrac{15}{3}=5$."
+  ]
+ }
+}

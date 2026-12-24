@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the regular hexagon is divided into six equilateral triangles and two of them are shaded. The number of folds of rotational symmetry of the hexagon is",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "V0": [
+     1,
+     0
+    ],
+    "V1": [
+     0.5,
+     0.866
+    ],
+    "V2": [
+     -0.5,
+     0.866
+    ],
+    "V3": [
+     -1,
+     0
+    ],
+    "V4": [
+     -0.5,
+     -0.866
+    ],
+    "V5": [
+     0.5,
+     -0.866
+    ]
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      "O",
+      "V1",
+      "V2"
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "shade",
+     "points": [
+      "O",
+      "V4",
+      "V5"
+     ],
+     "fill": "#222"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "V0",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "V0",
+     "to": "V3"
+    },
+    {
+     "type": "segment",
+     "from": "V1",
+     "to": "V4"
+    },
+    {
+     "type": "segment",
+     "from": "V2",
+     "to": "V5"
+    }
+   ]
+  },
+  "choices": [
+   "$2$.",
+   "$3$.",
+   "$4$.",
+   "$6$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The figure (with its shading) looks the same only after turning through $180^\\circ$ and $360^\\circ$.",
+   "So it has $2$ folds of rotational symmetry."
+  ]
+ }
+}

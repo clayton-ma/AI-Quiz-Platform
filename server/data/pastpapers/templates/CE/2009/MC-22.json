@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "In the figure, $ABCD$ is a rectangle. It is given that $E$ is the foot of the perpendicular from $D$ to $AC$. If the area of $\\triangle ADE$ is ${{k}}\\text{ cm}^2$, then the area of $\\triangle ABC$ is",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     1.7320508
+    ],
+    "B": [
+     0,
+     1.7320508
+    ],
+    "E": [
+     0.25,
+     0.4330127
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "D",
+      "C",
+      "B"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "C",
+     "label": "60°"
+    }
+   ]
+  },
+  "choices": [
+   "${{3*k}}\\text{ cm}^2$.",
+   "${{4*k}}\\text{ cm}^2$.",
+   "${{5*k}}\\text{ cm}^2$.",
+   "${{2*k|coef}}\\sqrt3\\text{ cm}^2$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $AD=a$. Then $AE=a\\cos60^\\circ=\\dfrac a2$ and $DE=a\\sin60^\\circ=\\dfrac{\\sqrt3a}{2}$, so $\\triangle ADE=\\dfrac{\\sqrt3a^2}{8}$.",
+   "$CD=a\\tan60^\\circ=\\sqrt3a$, so $\\triangle ABC=\\triangle ACD=\\dfrac{\\sqrt3a^2}{2}=4\\times\\triangle ADE$.",
+   "Area of $\\triangle ABC=4({{k}})={{4*k}}\\text{ cm}^2$"
+  ]
+ }
+}

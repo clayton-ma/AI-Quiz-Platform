@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "In the figure, $G$ is the centroid of $\\triangle ABC$. $AG$, $BG$ and $CG$ are produced to meet $BC$, $AC$ and $AB$ at $L$, $M$ and $N$ respectively. If $BL={{13*k}}\\text{ cm}$, $BN={{5*k}}\\text{ cm}$ and $CM={{12*k}}\\text{ cm}$, find the area of $\\triangle ABC$.",
+  "figure": {
+   "width": 300,
+   "vary": false,
+   "points": {
+    "A": [
+     3.8462,
+     9.2308
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     26,
+     0
+    ],
+    "L": [
+     13,
+     0
+    ],
+    "M": [
+     14.9231,
+     4.6154
+    ],
+    "N": [
+     1.9231,
+     4.6154
+    ],
+    "G": [
+     9.9487,
+     3.0769
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "L",
+    "M",
+    "N",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "L"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "M"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "N"
+    }
+   ]
+  },
+  "choices": [
+   "${{60*k^2}}\\text{ cm}^2$",
+   "${{120*k^2}}\\text{ cm}^2$",
+   "${{180*k^2}}\\text{ cm}^2$",
+   "${{240*k^2}}\\text{ cm}^2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The medians bisect the opposite sides: $BC={{26*k}}$, $AB={{10*k}}$, $AC={{24*k}}$ (in cm).",
+   "${{10*k}}^2+{{24*k}}^2={{676*k^2}}={{26*k}}^2$, so $\\angle BAC=90^\\circ$ (converse of Pyth. theorem).",
+   "Area $=\\dfrac12({{10*k}})({{24*k}})={{120*k^2}}\\text{ cm}^2$"
+  ]
+ }
+}

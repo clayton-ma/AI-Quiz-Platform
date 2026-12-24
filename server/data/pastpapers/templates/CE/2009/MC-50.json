@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     10,
+     30
+    ],
+    "step": 2
+   },
+   "c": {
+    "int": [
+     20,
+     60
+    ],
+    "step": 2
+   },
+   "R": {
+    "expr": "(a^2 + c^2)/(2*c)"
+   }
+  },
+  "original": {
+   "a": 20,
+   "c": 50
+  },
+  "constraints": [
+   "mod(a^2 + c^2, 2*c) == 0",
+   "c > a",
+   "abs((a) - (c/2)) > 1e-9",
+   "abs((a) - (R)) > 1e-9",
+   "abs((a) - (c - a)) > 1e-9",
+   "abs((c/2) - (R)) > 1e-9",
+   "abs((c/2) - (c - a)) > 1e-9",
+   "abs((R) - (c - a)) > 1e-9"
+  ],
+  "stem": "In the figure, $AB$ is the tangent to the circle at $A$. If $AB={{a}}$ and $BC={{c}}$, find the radius of the circle.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "a",
+     0
+    ],
+    "C": [
+     "a",
+     "c"
+    ],
+    "O": [
+     0,
+     "R"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-R",
+      0
+     ],
+     "to": [
+      "a + 0.4*R",
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      "-0.3*R"
+     ],
+     "to": [
+      "a",
+      "c + 0.3*R"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{a}}$",
+    "value": "a"
+   },
+   {
+    "text": "${{c/2}}$",
+    "value": "c/2"
+   },
+   {
+    "text": "${{R}}$",
+    "value": "R"
+   },
+   {
+    "text": "${{c - a}}$",
+    "value": "c - a"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $O$ be the centre and $r$ the radius. $OA\\perp AB$ (tangent ⊥ radius), so with $A$ as origin, $O=(0,r)$, $B=({{a}},0)$ and $C=({{a}},{{c}})$.",
+   "$OC=r$: ${{a}}^2+({{c}}-r)^2=r^2\\Rightarrow{{a^2}}+{{c^2}}-{{2*c}}r=0$",
+   "$r=\\dfrac{ {{a^2 + c^2}} }{ {{2*c}} }={{R}}$"
+  ]
+ }
+}

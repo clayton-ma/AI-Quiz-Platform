@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Convert the decimal number $16^{12}+14$ to a hexadecimal number.",
+  "choices": [
+   "$\\mathrm{10000000000D}_{16}$",
+   "$\\mathrm{10000000000E}_{16}$",
+   "$\\mathrm{100000000000D}_{16}$",
+   "$\\mathrm{100000000000E}_{16}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$16^{12}$ is $1$ followed by $12$ zeros in base 16, and $14=\\mathrm{E}_{16}$.",
+   "$16^{12}+14=\\mathrm{1\\,00000000000E}_{16}$ (13 digits)"
+  ]
+ }
+}

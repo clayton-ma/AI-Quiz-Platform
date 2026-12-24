@@ -1,0 +1,119 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     20,
+     30,
+     40
+    ]
+   },
+   "Ans": {
+    "expr": "90 - 3*t/2"
+   }
+  },
+  "original": {
+   "t": 40
+  },
+  "constraints": [
+   "abs((Ans - 20) - (Ans - 10)) > 1e-9",
+   "abs((Ans - 20) - (Ans)) > 1e-9",
+   "abs((Ans - 20) - (t)) > 1e-9",
+   "abs((Ans - 10) - (Ans)) > 1e-9",
+   "abs((Ans - 10) - (t)) > 1e-9",
+   "abs((Ans) - (t)) > 1e-9"
+  ],
+  "stem": "In the figure, $ABCD$ is a circle. If $AB=AC$, $AB\\parallel DC$ and $\\angle ABD={{t}}^\\circ$, then $\\angle CBD=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     "cosd(270 - t)",
+     "sind(270 - t)"
+    ],
+    "C": [
+     "cosd(270 + t)",
+     "sind(270 + t)"
+    ],
+    "D": [
+     "cosd(90 - 2*t)",
+     "sind(90 - 2*t)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "{{t}}°"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{Ans - 20}}^\\circ$.",
+    "value": "Ans - 20"
+   },
+   {
+    "text": "${{Ans - 10}}^\\circ$.",
+    "value": "Ans - 10"
+   },
+   {
+    "text": "${{Ans}}^\\circ$.",
+    "value": "Ans"
+   },
+   {
+    "text": "${{t}}^\\circ$.",
+    "value": "t"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$AB\\parallel DC\\Rightarrow\\angle BDC=\\angle ABD={{t}}^\\circ$ (alt. ∠s)",
+   "$\\angle BAC=\\angle BDC={{t}}^\\circ$ (∠s in the same segment)",
+   "$AB=AC\\Rightarrow\\angle ABC=\\dfrac{180^\\circ-{{t}}^\\circ}{2}={{90 - t/2}}^\\circ$",
+   "$\\angle CBD={{90 - t/2}}^\\circ-{{t}}^\\circ={{Ans}}^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Peter has one $\\$1$ coin, one $\\$2$ coin and one $\\$5$ coin in his pocket. If Peter takes out two coins randomly from his pocket, then the probability that he will get enough money to buy a pen of price $\\$3.5$ is",
+  "choices": [
+   "$\\dfrac12$.",
+   "$\\dfrac13$.",
+   "$\\dfrac23$.",
+   "$\\dfrac16$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The possible pairs are $\\{1,2\\}$, $\\{1,5\\}$, $\\{2,5\\}$, with totals $\\$3$, $\\$6$, $\\$7$.",
+   "Two of the three pairs give at least $\\$3.5$: probability $=\\dfrac23$."
+  ]
+ }
+}

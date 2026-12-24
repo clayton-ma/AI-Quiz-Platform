@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $P=\\dfrac{VT}{R}-2$, then $T=$",
+  "choices": [
+   "$\\dfrac{P}{V}+2R$.",
+   "$\\dfrac{RP+2}{V}$.",
+   "$R\\left(\\dfrac{P}{V}+2\\right)$.",
+   "$\\dfrac{R(P+2)}{V}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$P+2=\\dfrac{VT}{R}$",
+   "$R(P+2)=VT\\Rightarrow T=\\dfrac{R(P+2)}{V}$"
+  ]
+ }
+}

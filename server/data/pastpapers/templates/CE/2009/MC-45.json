@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le x\\le360^\\circ$, how many roots does the equation $\\cos^2x-\\sin^2x=1$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\cos^2x-\\sin^2x=1\\Rightarrow\\cos^2x-(1-\\cos^2x)=1\\Rightarrow\\cos^2x=1$",
+   "$\\cos x=\\pm1\\Rightarrow x=0^\\circ,180^\\circ,360^\\circ$: $3$ roots."
+  ]
+ }
+}

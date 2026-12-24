@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 3,
+   "m": 1
+  },
+  "constraints": [
+   "abs((m + p) - (2*p - m)) > 1e-9",
+   "abs((m + p) - (2*p)) > 1e-9",
+   "abs((m + p) - (2*(m + p))) > 1e-9",
+   "abs((2*p - m) - (2*p)) > 1e-9",
+   "abs((2*p - m) - (2*(m + p))) > 1e-9",
+   "abs((2*p) - (2*(m + p))) > 1e-9"
+  ],
+  "stem": "The coordinates of the point $A$ are $({{-p}},{{q}})$. If $A$ is reflected with respect to the straight line $x={{m}}$ to the point $B$, then the distance between $A$ and $B$ is",
+  "choices": [
+   {
+    "text": "${{m + p}}$.",
+    "value": "m + p"
+   },
+   {
+    "text": "${{2*p - m}}$.",
+    "value": "2*p - m"
+   },
+   {
+    "text": "${{2*p}}$.",
+    "value": "2*p"
+   },
+   {
+    "text": "${{2*(m + p)}}$.",
+    "value": "2*(m + p)"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$A$ is ${{m}}-({{-p}})={{m + p}}$ units from the line $x={{m}}$.",
+   "$B$ is the same distance on the other side, so $AB=2({{m + p}})={{2*(m + p)}}$."
+  ]
+ }
+}

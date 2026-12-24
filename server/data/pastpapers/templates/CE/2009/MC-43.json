@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a_n$ be the $n$th term of a geometric sequence. If $a_7=32$ and $a_9=8$, which of the following must be true?\nI. $a_1>0$\nII. $a_1-a_2>0$\nIII. $a_2+a_3+a_4+\\cdots+a_{100}>0$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$r^2=\\dfrac{a_9}{a_7}=\\dfrac14\\Rightarrow r=\\pm\\dfrac12$, and $a_1=\\dfrac{a_7}{r^6}=2048>0$. I is true.",
+   "$a_1-a_2=a_1(1-r)$ and $1-r>0$ in both cases, so II is true.",
+   "If $r=-\\dfrac12$, $a_2=-1024$ and $a_2+\\cdots+a_{100}=\\dfrac{a_2(1-r^{99})}{1-r}<0$, so III need not be true."
+  ]
+ }
+}

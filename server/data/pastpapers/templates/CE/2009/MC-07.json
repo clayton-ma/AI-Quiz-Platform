@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "h": {
+    "choice": [
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "A": {
+    "expr": "h*(3*x + 9)/2"
+   }
+  },
+  "original": {
+   "x": 5,
+   "h": 8
+  },
+  "stem": "In the figure, the area of the trapezium is ${{A}}\\text{ cm}^2$. Find $x$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     "2*x + 3",
+     0
+    ],
+    "R": [
+     "2*x + 3",
+     "h"
+    ],
+    "S": [
+     "x - 3",
+     "h"
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "S",
+     "to": "Q",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "x + 1.5",
+      -1.1
+     ],
+     "text": "(2x + 3) cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "1.5*x + 1.5",
+      "h + 1"
+     ],
+     "text": "(x + 6) cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "2*x + 5.2",
+      "h/2"
+     ],
+     "text": "{{h}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{x - 4}}$",
+    "value": "x - 4"
+   },
+   {
+    "text": "${{x}}$",
+    "value": "x"
+   },
+   {
+    "text": "${{x + 2}}$",
+    "value": "x + 2"
+   },
+   {
+    "text": "${{x + 6}}$",
+    "value": "x + 6"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Area $=\\dfrac12[(x+6)+(2x+3)]({{h}})={{h/2}}(3x+9)$",
+   "${{h/2}}(3x+9)={{A}}\\Rightarrow3x+9={{3*x + 9}}\\Rightarrow x={{x}}$"
+  ]
+ }
+}

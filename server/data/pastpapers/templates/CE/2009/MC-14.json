@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is given that $y$ is partly constant and partly varies inversely as $x$. When $x=1$, $y=-1$ and when $x=2$, $y=1$. Find the value of $x$ when $y=2$.",
+  "choices": [
+   "$-4$",
+   "$1$",
+   "$2.5$",
+   "$4$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $y=a+\\dfrac{b}{x}$. Then $a+b=-1$ and $a+\\dfrac{b}{2}=1$.",
+   "Subtracting: $\\dfrac{b}{2}=-2\\Rightarrow b=-4$, $a=3$.",
+   "$3-\\dfrac{4}{x}=2\\Rightarrow x=4$"
+  ]
+ }
+}

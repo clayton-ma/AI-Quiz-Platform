@@ -1,0 +1,136 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following may represent the graph of $y=-3^{-x}$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -2.3,
+      2.3,
+      -3.8,
+      3.8
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "1.8^x",
+       "domain": [
+        -2,
+        1.95
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -2.3,
+      2.3,
+      -3.8,
+      3.8
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "1.8^(-x)",
+       "domain": [
+        -2,
+        1.95
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -2.3,
+      2.3,
+      -3.8,
+      3.8
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(1.8^x)",
+       "domain": [
+        -2,
+        1.95
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -2.3,
+      2.3,
+      -3.8,
+      3.8
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(1.8^(-x))",
+       "domain": [
+        -2,
+        1.95
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$3^{-x}>0$ for all $x$, so $y=-3^{-x}<0$: the graph lies below the $x$-axis (C or D).",
+   "As $x$ increases, $3^{-x}$ decreases, so $-3^{-x}$ increases towards $0$: the graph rises towards the $x$-axis, which is D."
+  ]
+ }
+}

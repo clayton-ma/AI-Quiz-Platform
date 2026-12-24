@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     12
+    ]
+   }
+  },
+  "original": {
+   "b": 9,
+   "v": 8
+  },
+  "constraints": [
+   "abs((v - 1 - b) - (v - b + 1)) > 1e-9",
+   "abs((v - 1 - b) - (v + b - 1)) > 1e-9",
+   "abs((v - 1 - b) - (v + b + 1)) > 1e-9",
+   "abs((v - b + 1) - (v + b - 1)) > 1e-9",
+   "abs((v - b + 1) - (v + b + 1)) > 1e-9",
+   "abs((v + b - 1) - (v + b + 1)) > 1e-9"
+  ],
+  "stem": "Let $f(x)=x^2-{{b}}x+c$, where $c$ is a constant. If $f(-1)={{v}}$, then $c=$",
+  "choices": [
+   {
+    "text": "${{v - 1 - b}}$.",
+    "value": "v - 1 - b"
+   },
+   {
+    "text": "${{v - b + 1}}$.",
+    "value": "v - b + 1"
+   },
+   {
+    "text": "${{v + b - 1}}$.",
+    "value": "v + b - 1"
+   },
+   {
+    "text": "${{v + b + 1}}$.",
+    "value": "v + b + 1"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$f(-1)=(-1)^2-{{b}}(-1)+c=1+{{b}}+c$",
+   "${{b + 1}}+c={{v}}\\Rightarrow c={{v - 1 - b}}$"
+  ]
+ }
+}

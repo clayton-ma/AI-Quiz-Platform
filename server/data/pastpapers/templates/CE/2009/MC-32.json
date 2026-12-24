@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "c": 4
+  },
+  "stem": "In the figure, the equation of the straight line $L$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -1,
+    5.4,
+    -1,
+    5.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "X": [
+     4,
+     0
+    ],
+    "Y": [
+     0,
+     4
+    ],
+    "O": [
+     0,
+     0
+    ],
+    "Z": [
+     -0.6,
+     4.6
+    ],
+    "W": [
+     4.4,
+     -0.4
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "Z",
+     "to": "W"
+    },
+    {
+     "type": "angle",
+     "at": "X",
+     "from": "O",
+     "to": "Y",
+     "label": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.5
+     ],
+     "text": "{{c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      4.8
+     ],
+     "text": "L"
+    }
+   ]
+  },
+  "choices": [
+   "$x+y={{c}}$.",
+   "$x-y={{c}}$.",
+   "$x+y={{-c}}$.",
+   "$x-y={{-c}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$L$ makes $45^\\circ$ with the $x$-axis and falls from left to right, so its slope is $-\\tan45^\\circ=-1$.",
+   "It passes through $({{c}},0)$: $y=-(x-{{c}})$, i.e. $x+y={{c}}$."
+  ]
+ }
+}

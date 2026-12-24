@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The coordinates of two vertices of a triangle are $(-4,-8)$ and $(6,2)$. If the coordinates of the circumcentre of the triangle are $(k,-4)$, then $k=$",
+  "choices": [
+   "$-1$.",
+   "$0$.",
+   "$1$.",
+   "$2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The circumcentre is equidistant from the vertices: $(k+4)^2+(-4+8)^2=(k-6)^2+(-4-2)^2$.",
+   "$k^2+8k+32=k^2-12k+72\\Rightarrow20k=40\\Rightarrow k=2$"
+  ]
+ }
+}

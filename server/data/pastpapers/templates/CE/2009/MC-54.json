@@ -1,0 +1,449 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The broken line graphs below show the annual revenue (in million dollars) of Company $X$ and Company $Y$ in 2008 and 2009. (The vertical axes show the annual revenue in million dollars.)",
+  "figure": {
+   "width": 380,
+   "vary": false,
+   "view": [
+    -2.5,
+    26,
+    -2.6,
+    10.4
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      8.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      0
+     ],
+     "text": "20"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      2
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      2
+     ],
+     "text": "30"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      4
+     ],
+     "to": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      4
+     ],
+     "text": "40"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      6
+     ],
+     "to": [
+      0,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      6
+     ],
+     "text": "50"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      8
+     ],
+     "to": [
+      0,
+      8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      8
+     ],
+     "text": "60"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      2
+     ],
+     "to": [
+      8.5,
+      8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      2.5,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      0
+     ],
+     "to": [
+      2.5,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      8
+     ],
+     "to": [
+      8.5,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.5,
+      0
+     ],
+     "to": [
+      8.5,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.8
+     ],
+     "text": "2008"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      -0.8
+     ],
+     "text": "2009"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      -1.9
+     ],
+     "text": "Year"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      9.6
+     ],
+     "text": "Company X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      0
+     ],
+     "to": [
+      15,
+      8.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      0
+     ],
+     "to": [
+      25,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.75,
+      0
+     ],
+     "to": [
+      15,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.75,
+      2
+     ],
+     "to": [
+      15,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.75,
+      4
+     ],
+     "to": [
+      15,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.75,
+      6
+     ],
+     "to": [
+      15,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.75,
+      8
+     ],
+     "to": [
+      15,
+      8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      17.5,
+      3
+     ],
+     "to": [
+      23.5,
+      6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      3
+     ],
+     "to": [
+      17.5,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      17.5,
+      0
+     ],
+     "to": [
+      17.5,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      6
+     ],
+     "to": [
+      23.5,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      23.5,
+      0
+     ],
+     "to": [
+      23.5,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      17.5,
+      -0.8
+     ],
+     "text": "2008"
+    },
+    {
+     "type": "text",
+     "at": [
+      23.5,
+      -0.8
+     ],
+     "text": "2009"
+    },
+    {
+     "type": "text",
+     "at": [
+      20.5,
+      -1.9
+     ],
+     "text": "Year"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      9.6
+     ],
+     "text": "Company Y"
+    }
+   ]
+  },
+  "choices": [
+   "The percentage increases of the annual revenue of company $X$ and company $Y$ are the same.",
+   "The percentage increase of the annual revenue of company $X$ is twice that of company $Y$.",
+   "The percentage increase of the annual revenue of company $X$ is five times that of company $Y$.",
+   "The percentage increase of the annual revenue of company $X$ is ten times that of company $Y$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Company $X$: from $30$ to $60$ million dollars, an increase of $\\dfrac{60-30}{30}\\times100\\%=100\\%$.",
+   "Company $Y$: from $3$ to $6$ million dollars, an increase of $\\dfrac{6-3}{3}\\times100\\%=100\\%$.",
+   "The percentage increases are the same (the vertical scales start at different values, so the steeper line does not mean a bigger percentage)."
+  ]
+ }
+}

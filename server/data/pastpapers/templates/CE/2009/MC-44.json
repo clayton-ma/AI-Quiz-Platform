@@ -1,0 +1,228 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following shaded regions may represent the solution of $y\\le x-9$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.5,
+      2.5,
+      -2.5,
+      2.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -1.5,
+         -2.5
+        ],
+        [
+         2.5,
+         1.5
+        ],
+        [
+         2.5,
+         -2.5
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.5,
+        -2.5
+       ],
+       "to": [
+        2.5,
+        1.5
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.5,
+      2.5,
+      -2.5,
+      2.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -1.5,
+         -2.5
+        ],
+        [
+         2.5,
+         1.5
+        ],
+        [
+         2.5,
+         2.5
+        ],
+        [
+         -2.5,
+         2.5
+        ],
+        [
+         -2.5,
+         -2.5
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -1.5,
+        -2.5
+       ],
+       "to": [
+        2.5,
+        1.5
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.5,
+      2.5,
+      -2.5,
+      2.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -2.5,
+         1.5
+        ],
+        [
+         1.5,
+         -2.5
+        ],
+        [
+         -2.5,
+         -2.5
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -2.5,
+        1.5
+       ],
+       "to": [
+        1.5,
+        -2.5
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 150,
+     "vary": false,
+     "view": [
+      -2.5,
+      2.5,
+      -2.5,
+      2.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -2.5,
+         1.5
+        ],
+        [
+         1.5,
+         -2.5
+        ],
+        [
+         2.5,
+         -2.5
+        ],
+        [
+         2.5,
+         2.5
+        ],
+        [
+         -2.5,
+         2.5
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -2.5,
+        1.5
+       ],
+       "to": [
+        1.5,
+        -2.5
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The boundary $y=x-9$ has a positive slope and a negative $y$-intercept (A or B).",
+   "Test $(0,0)$: $0\\le-9$ is false, so the origin is not in the region: the region is below the line, which is A."
+  ]
+ }
+}

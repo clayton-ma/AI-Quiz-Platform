@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the following sequence, the 1st term, the 2nd term and the 3rd term are $1$, $2$ and $3$ respectively. For any positive integer $n$, the $(n+3)$th term is the sum of the $(n+2)$th term, the $(n+1)$th term and the $n$th term. Find the 9th term of the sequence.\n$1,\\ 2,\\ 3,\\ 6,\\ 11,\\ \\dots$",
+  "choices": [
+   "$51$",
+   "$68$",
+   "$125$",
+   "$230$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Each term is the sum of the previous three terms.",
+   "$1,2,3,6,11,20,37,68,125$",
+   "The 9th term is $125$."
+  ]
+ }
+}

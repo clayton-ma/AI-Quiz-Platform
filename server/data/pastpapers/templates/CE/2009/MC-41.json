@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "When $x^{2009}+x^{2008}+x^{2007}+\\cdots+x$ is divided by $x+1$, the remainder is",
+  "choices": [
+   "$-1$.",
+   "$0$.",
+   "$1$.",
+   "$2009$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "By the remainder theorem, the remainder is the value at $x=-1$.",
+   "$(-1)^{2009}+(-1)^{2008}+\\cdots+(-1)^1$ has $2009$ terms; the first $2008$ cancel in pairs, leaving $(-1)^1=-1$."
+  ]
+ }
+}

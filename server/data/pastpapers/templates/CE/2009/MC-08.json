@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "If the quadratic equation $x^2+bx+{{k}}b=0$ has equal roots, then $b=$",
+  "choices": [
+   "${{k}}$.",
+   "${{4*k}}$.",
+   "$0$ or ${{k}}$.",
+   "$0$ or ${{4*k}}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Equal roots: $\\Delta=b^2-4(1)({{k}}b)=0$",
+   "$b^2-{{4*k}}b=0\\Rightarrow b(b-{{4*k}})=0$",
+   "$b=0$ or $b={{4*k}}$"
+  ]
+ }
+}

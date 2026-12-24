@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $A$ and $B$ are acute angles such that $A+B=90^\\circ$, then $\\cos^2A+\\sin^2B=$",
+  "choices": [
+   "$1$.",
+   "$2\\sin^2A$.",
+   "$2\\cos^2A$.",
+   "$2\\cos^2B$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\sin B=\\sin(90^\\circ-A)=\\cos A$",
+   "$\\cos^2A+\\sin^2B=\\cos^2A+\\cos^2A=2\\cos^2A$"
+  ]
+ }
+}

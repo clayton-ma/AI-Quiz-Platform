@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the straight line $L_1:y=ax+b$ and the straight line $L_2:y=cx+d$ intersect at a point on the positive $x$-axis. Which of the following must be true?",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    -3,
+    5,
+    -3.2,
+    3.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      -2.8
+     ],
+     "to": [
+      4.2,
+      1.76
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      3.15
+     ],
+     "to": [
+      4.4,
+      -1.68
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      2.05
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      -1.95
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "$ab>0$",
+   "$cd>0$",
+   "$ac=bd$",
+   "$ad=bc$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "From the figure: $a>0$, $b<0$, $c<0$, $d>0$, so $ab<0$ and $cd<0$.",
+   "The $x$-intercepts are equal: $-\\dfrac ba=-\\dfrac dc\\Rightarrow bc=ad$."
+  ]
+ }
+}

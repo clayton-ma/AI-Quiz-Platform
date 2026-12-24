@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB$ is a diameter of the circle $ABCD$. It is given that $AC$ and $BD$ intersect at $E$. If $\\angle AED=\\theta$, then $\\dfrac{CD}{AB}=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0.866,
+     0.5
+    ],
+    "D": [
+     -0.2588,
+     0.9659
+    ],
+    "E": [
+     0.4824,
+     0.3972
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "A",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sin\\theta$.",
+   "$\\cos\\theta$.",
+   "$\\tan\\theta$.",
+   "$\\dfrac{1}{\\tan\\theta}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle ECD\\sim\\triangle EBA$ (AAA: $\\angle ECD=\\angle EBA$, ∠s in the same segment), so $\\dfrac{CD}{AB}=\\dfrac{ED}{EA}$.",
+   "$\\angle ADB=90^\\circ$ (∠ in semicircle), so in $\\triangle ADE$: $\\cos\\theta=\\dfrac{ED}{EA}$.",
+   "$\\dfrac{CD}{AB}=\\cos\\theta$"
+  ]
+ }
+}

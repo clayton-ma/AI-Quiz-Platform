@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is the best estimate of $1234^{3235}$?",
+  "choices": [
+   "$10^{4000}$",
+   "$10^{5000}$",
+   "$10^{10\\,000}$",
+   "$10^{20\\,000}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\log1234^{3235}=3235\\log1234\\approx3235\\times3.0913\\approx10\\,000$",
+   "So $1234^{3235}\\approx10^{10\\,000}$."
+  ]
+ }
+}

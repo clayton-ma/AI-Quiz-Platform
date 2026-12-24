@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OAB$ is a sector of radius $r\\text{ cm}$. If $\\angle AOB=120^\\circ$ and the area of the sector is $12\\pi\\text{ cm}^2$, then $r=$",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     "cosd(-30)",
+     "sind(-30)"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "sector",
+     "center": "O",
+     "r": 1,
+     "from": -30,
+     "to": 90
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "B",
+     "to": "A",
+     "label": "120°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.22,
+      0.6
+     ],
+     "text": "r cm"
+    }
+   ]
+  },
+  "choices": [
+   "$3$.",
+   "$4$.",
+   "$6$.",
+   "$18$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{120^\\circ}{360^\\circ}\\pi r^2=12\\pi$",
+   "$r^2=36\\Rightarrow r=6$"
+  ]
+ }
+}

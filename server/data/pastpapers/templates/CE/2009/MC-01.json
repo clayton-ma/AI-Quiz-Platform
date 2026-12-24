@@ -1,0 +1,19 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$2^n\\cdot3^n=$",
+  "choices": [
+   "$5^n$.",
+   "$6^n$.",
+   "$8^n$.",
+   "$9^n$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$a^n b^n=(ab)^n$, so $2^n\\cdot3^n=(2\\times3)^n=6^n$"
+  ]
+ }
+}

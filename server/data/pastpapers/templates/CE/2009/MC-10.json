@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If a dictionary is sold at its marked price, then the percentage profit is $30\\%$. If the dictionary is sold at a $20\\%$ discount on its marked price, then the profit is $\\$5$. Find the cost of the dictionary.",
+  "choices": [
+   "$\\$104$",
+   "$\\$105$",
+   "$\\$125$",
+   "$\\$130$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let the cost be $\\$C$. Marked price $=1.3C$; selling price $=0.8(1.3C)=1.04C$.",
+   "Profit $=1.04C-C=0.04C=5\\Rightarrow C=125$"
+  ]
+ }
+}

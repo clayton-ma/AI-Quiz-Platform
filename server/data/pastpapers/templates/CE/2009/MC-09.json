@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     -2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 1
+  },
+  "constraints": [
+   "p + q >= 2",
+   "q != 0"
+  ],
+  "stem": "If $x$ is a positive integer satisfying the inequality $x-{{p}}\\le{{q}}-x$, then the least value of $x$ is",
+  "choices": [
+   "$0$.",
+   "$1$.",
+   "$2$.",
+   "$3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$2x\\le{{p + q}}\\Rightarrow x\\le{{(p + q)/2}}$",
+   "The positive integers satisfying this are $1,2,\\dots$; the least is $1$ ($0$ is not positive)."
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     20,
+     70
+    ],
+    "step": 5
+   }
+  },
+  "original": {
+   "t": 40
+  },
+  "constraints": [
+   "t != 45"
+  ],
+  "stem": "If the angle of elevation of $P$ from $Q$ is ${{t}}^\\circ$, then the angle of depression of $Q$ from $P$ is",
+  "choices": [
+   {
+    "text": "${{t}}^\\circ$.",
+    "value": "t"
+   },
+   {
+    "text": "${{90 - t}}^\\circ$.",
+    "value": "90 - t"
+   },
+   {
+    "text": "${{90 + t}}^\\circ$.",
+    "value": "90 + t"
+   },
+   {
+    "text": "${{180 - t}}^\\circ$.",
+    "value": "180 - t"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "The horizontal lines through $P$ and $Q$ are parallel, and $PQ$ cuts both.",
+   "The angle of depression of $Q$ from $P$ equals the angle of elevation of $P$ from $Q$ (alt. ∠s): ${{t}}^\\circ$."
+  ]
+ }
+}

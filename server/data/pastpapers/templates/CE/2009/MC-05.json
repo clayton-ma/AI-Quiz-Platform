@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     -4,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": -1,
+   "b": 3
+  },
+  "constraints": [
+   "a != 0",
+   "a + b > 0",
+   "b - a > 0",
+   "abs((a) - (-a)) > 1e-9",
+   "abs((a) - (a + b)) > 1e-9",
+   "abs((a) - (b)) > 1e-9",
+   "abs((-a) - (a + b)) > 1e-9",
+   "abs((-a) - (b)) > 1e-9",
+   "abs((a + b) - (b)) > 1e-9"
+  ],
+  "stem": "If $a$ and $b$ are constants such that $a(x^2-x)+b(x^2+x)={{a + b|coef}}x^2+{{b - a|coef}}x$, then $a=$",
+  "choices": [
+   {
+    "text": "${{a}}$.",
+    "value": "a"
+   },
+   {
+    "text": "${{-a}}$.",
+    "value": "-a"
+   },
+   {
+    "text": "${{a + b}}$.",
+    "value": "a + b"
+   },
+   {
+    "text": "${{b}}$.",
+    "value": "b"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$(a+b)x^2+(b-a)x={{a + b|coef}}x^2+{{b - a|coef}}x$",
+   "Compare coefficients: $a+b={{a + b}}$ and $b-a={{b - a}}$.",
+   "Subtract: $2a={{2*a}}\\Rightarrow a={{a}}$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A sum of $\\$30\\,000$ is deposited at an interest rate of $5\\%$ per annum for $2$ years, compounded yearly. Find the interest correct to the nearest dollar.",
+  "choices": [
+   "$\\$3\\,000$",
+   "$\\$3\\,075$",
+   "$\\$3\\,114$",
+   "$\\$3\\,122$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Amount $=30\\,000(1.05)^2=\\$33\\,075$",
+   "Interest $=33\\,075-30\\,000=\\$3\\,075$"
+  ]
+ }
+}

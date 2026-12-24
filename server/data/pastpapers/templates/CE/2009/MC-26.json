@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     20,
+     28,
+     40,
+     44,
+     52
+    ]
+   },
+   "al": {
+    "expr": "90 - t/2"
+   }
+  },
+  "original": {
+   "t": 40
+  },
+  "stem": "In the figure, $ABCD$ is a rhombus and $ABE$ is a straight line. If $\\angle BCE={{t}}^\\circ$ and $BC=CE$, then $\\angle CAD=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "D": [
+     "cosd(al)",
+     "sind(al)"
+    ],
+    "C": [
+     "1 + cosd(al)",
+     "sind(al)"
+    ],
+    "E": [
+     "1 + 2*cosd(al)",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "E",
+     "label": "{{t}}°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{45 - t/4}}^\\circ$.",
+    "value": "45 - t/4"
+   },
+   {
+    "text": "${{t}}^\\circ$.",
+    "value": "t"
+   },
+   {
+    "text": "${{45}}^\\circ$.",
+    "value": "45"
+   },
+   {
+    "text": "${{90 - t}}^\\circ$.",
+    "value": "90 - t"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$BC=CE\\Rightarrow\\angle CBE=\\dfrac{180^\\circ-{{t}}^\\circ}{2}={{al}}^\\circ$",
+   "$AD\\parallel BC\\Rightarrow\\angle DAB=\\angle CBE={{al}}^\\circ$ (corr. ∠s)",
+   "The diagonal $AC$ of a rhombus bisects $\\angle DAB$: $\\angle CAD=\\dfrac{ {{al}}^\\circ}{2}={{45 - t/4}}^\\circ$"
+  ]
+ }
+}

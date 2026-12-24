@@ -1,0 +1,228 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the positions of three real numbers $a$, $b$ and $c$ on the number line. Which of the following is the best estimate of $c(a-b)$?",
+  "figure": {
+   "width": 340,
+   "vary": false,
+   "view": [
+    -6,
+    6,
+    -1,
+    0.9
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -5.5,
+      0
+     ],
+     "to": [
+      5.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.5,
+      0
+     ],
+     "to": [
+      -5.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      -0.15
+     ],
+     "to": [
+      -5,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4,
+      -0.15
+     ],
+     "to": [
+      -4,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      -0.15
+     ],
+     "to": [
+      -3,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.15
+     ],
+     "to": [
+      -2,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.15
+     ],
+     "to": [
+      -1,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.15
+     ],
+     "to": [
+      0,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.15
+     ],
+     "to": [
+      1,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.15
+     ],
+     "to": [
+      2,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -0.15
+     ],
+     "to": [
+      3,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -0.15
+     ],
+     "to": [
+      4,
+      0.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -0.15
+     ],
+     "to": [
+      5,
+      0.15
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      -0.55
+     ],
+     "text": "-4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.55
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.55
+     ],
+     "text": "4"
+    },
+    {
+     "type": "point",
+     "at": [
+      -3.9,
+      0
+     ],
+     "label": "b",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.1,
+      0
+     ],
+     "label": "a",
+     "pos": "n"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      0
+     ],
+     "label": "c",
+     "pos": "n"
+    }
+   ]
+  },
+  "choices": [
+   "$-15$",
+   "$-9$",
+   "$9$",
+   "$15$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "From the figure, $b\\approx-4$, $a\\approx1$ and $c\\approx3$.",
+   "$c(a-b)\\approx3(1+4)=15$"
+  ]
+ }
+}
