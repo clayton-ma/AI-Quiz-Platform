@@ -54,24 +54,23 @@
   "stem": "The box-and-whisker diagram below shows the distribution of the scores (in marks) of the students of a class in a test. If the passing score of the test is ${{q1}}$ marks, then the passing percentage of the class is",
   "figure": {
    "width": 440,
-   "equal": false,
    "vary": false,
    "view": [
     26,
     112,
-    -0.7,
-    2.2
+    -7,
+    23
    ],
    "items": [
     {
      "type": "segment",
      "from": [
       30,
-      -0.12
+      -1.2
      ],
      "to": [
       30,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -79,11 +78,11 @@
      "type": "segment",
      "from": [
       35,
-      -0.12
+      -1.2
      ],
      "to": [
       35,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -91,11 +90,11 @@
      "type": "segment",
      "from": [
       40,
-      -0.12
+      -1.2
      ],
      "to": [
       40,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -103,11 +102,11 @@
      "type": "segment",
      "from": [
       45,
-      -0.12
+      -1.2
      ],
      "to": [
       45,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -115,11 +114,11 @@
      "type": "segment",
      "from": [
       50,
-      -0.12
+      -1.2
      ],
      "to": [
       50,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -127,11 +126,11 @@
      "type": "segment",
      "from": [
       55,
-      -0.12
+      -1.2
      ],
      "to": [
       55,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -139,11 +138,11 @@
      "type": "segment",
      "from": [
       60,
-      -0.12
+      -1.2
      ],
      "to": [
       60,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -151,11 +150,11 @@
      "type": "segment",
      "from": [
       65,
-      -0.12
+      -1.2
      ],
      "to": [
       65,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -163,11 +162,11 @@
      "type": "segment",
      "from": [
       70,
-      -0.12
+      -1.2
      ],
      "to": [
       70,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -175,11 +174,11 @@
      "type": "segment",
      "from": [
       75,
-      -0.12
+      -1.2
      ],
      "to": [
       75,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -187,11 +186,11 @@
      "type": "segment",
      "from": [
       80,
-      -0.12
+      -1.2
      ],
      "to": [
       80,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -199,11 +198,11 @@
      "type": "segment",
      "from": [
       85,
-      -0.12
+      -1.2
      ],
      "to": [
       85,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -211,11 +210,11 @@
      "type": "segment",
      "from": [
       90,
-      -0.12
+      -1.2
      ],
      "to": [
       90,
-      2.1
+      21
      ],
      "dashed": true
     },
@@ -223,7 +222,7 @@
      "type": "text",
      "at": [
       30,
-      -0.4
+      -4.5
      ],
      "text": "30"
     },
@@ -231,7 +230,7 @@
      "type": "text",
      "at": [
       40,
-      -0.4
+      -4.5
      ],
      "text": "40"
     },
@@ -239,7 +238,7 @@
      "type": "text",
      "at": [
       50,
-      -0.4
+      -4.5
      ],
      "text": "50"
     },
@@ -247,7 +246,7 @@
      "type": "text",
      "at": [
       60,
-      -0.4
+      -4.5
      ],
      "text": "60"
     },
@@ -255,7 +254,7 @@
      "type": "text",
      "at": [
       70,
-      -0.4
+      -4.5
      ],
      "text": "70"
     },
@@ -263,7 +262,7 @@
      "type": "text",
      "at": [
       80,
-      -0.4
+      -4.5
      ],
      "text": "80"
     },
@@ -271,7 +270,7 @@
      "type": "text",
      "at": [
       90,
-      -0.4
+      -4.5
      ],
      "text": "90"
     },
@@ -300,19 +299,19 @@
      "points": [
       [
        "q1",
-       0.7
+       7
       ],
       [
        "q3",
-       0.7
+       7
       ],
       [
        "q3",
-       1.6
+       16
       ],
       [
        "q1",
-       1.6
+       16
       ]
      ]
     },
@@ -320,33 +319,33 @@
      "type": "segment",
      "from": [
       "md",
-      0.7
+      7
      ],
      "to": [
       "md",
-      1.6
+      16
      ]
     },
     {
      "type": "segment",
      "from": [
       "mn",
-      1.15
+      11.5
      ],
      "to": [
       "q1",
-      1.15
+      11.5
      ]
     },
     {
      "type": "segment",
      "from": [
       "q3",
-      1.15
+      11.5
      ],
      "to": [
       "mx",
-      1.15
+      11.5
      ]
     }
    ]
