@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\angle ABD=\\angle ADC=\\angle BCD=90^\\circ$. If $AB=\\ell$, then $CD=$",
+  "figure": {
+   "width": 260,
+   "axes": false,
+   "points": {
+    "D": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "A": [
+     5,
+     2.332
+    ],
+    "C": [
+     0.893,
+     -1.915
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$\\ell\\sin\\theta$",
+   "$\\ell\\cos\\theta$",
+   "$\\ell\\sin\\theta\\tan\\theta$",
+   "$\\dfrac{\\ell\\tan\\theta}{\\cos\\theta}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABD$: $BD=\\ell\\tan\\theta$ and $\\angle ADB=90^\\circ-\\theta$.",
+   "$\\angle BDC=90^\\circ-\\angle ADB=\\theta$. In $\\triangle BCD$: $CD=BD\\cos\\theta=\\ell\\tan\\theta\\cos\\theta=\\ell\\sin\\theta$"
+  ]
+ }
+}

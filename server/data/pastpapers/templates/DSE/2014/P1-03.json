@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d1": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "d2": {
+    "int": [
+     0,
+     9
+    ]
+   },
+   "d3": {
+    "int": [
+     0,
+     9
+    ]
+   },
+   "d4": {
+    "int": [
+     0,
+     9
+    ]
+   },
+   "d5": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "N": {
+    "expr": "100*d1 + 10*d2 + d3 + d4/10 + d5/100"
+   }
+  },
+  "original": {
+   "d1": 1,
+   "d2": 2,
+   "d3": 3,
+   "d4": 4,
+   "d5": 5
+  },
+  "stem": "Consider the number ${{d1}}{{d2}}{{d3}}.{{d4}}{{d5}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Round up ${{d1}}{{d2}}{{d3}}.{{d4}}{{d5}}$ to 1 significant figure.",
+    "answer": "${{100*(d1 + 1)}}$",
+    "steps": [
+     "Rounding up to the hundreds digit: ${{d1}}{{d2}}{{d3}}.{{d4}}{{d5}}\\to{{100*(d1 + 1)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Round off ${{d1}}{{d2}}{{d3}}.{{d4}}{{d5}}$ to the nearest integer.",
+    "answer": "${{round(N)}}$",
+    "steps": [
+     "The first decimal digit is ${{d4}}$, so the result is ${{round(N)}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Round down ${{d1}}{{d2}}{{d3}}.{{d4}}{{d5}}$ to 1 decimal place.",
+    "answer": "${{floor(10*N)/10|dp(1)}}$",
+    "steps": [
+     "Drop the digits after the first decimal place: ${{floor(10*N)/10|dp(1)}}$"
+    ]
+   }
+  ]
+ }
+}

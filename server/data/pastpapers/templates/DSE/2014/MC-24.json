@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     30
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "c": 5,
+   "k": 2,
+   "d": 7
+  },
+  "constraints": [
+   "gcd(a, b) == 1",
+   "d != k*c"
+  ],
+  "stem": "The equations of the straight lines $L_1$ and $L_2$ are ${{a|coef}}x+{{b|coef}}y={{c}}$ and ${{k*a}}x+{{k*b}}y={{d}}$ respectively. If $P$ is a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $L_1$ is equal to the perpendicular distance from $P$ to $L_2$, then the locus of $P$ is a",
+  "choices": [
+   "circle.",
+   "square.",
+   "parabola.",
+   "straight line."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$L_2$: ${{a|coef}}x+{{b|coef}}y={{d/k|frac}}$, so $L_1\\parallel L_2$.",
+   "The points equidistant from two parallel lines form the straight line midway between them (parallel to both)."
+  ]
+ }
+}

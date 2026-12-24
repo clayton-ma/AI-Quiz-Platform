@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "h": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "u": {
+    "expr": "[6,8,-6,8,6,-8,-8,12,16][ti]"
+   },
+   "v": {
+    "expr": "[8,6,8,-6,-8,6,-6,16,-12][ti]"
+   },
+   "rr": {
+    "expr": "sqrt(u^2 + v^2)"
+   },
+   "ax": {
+    "expr": "h + u"
+   },
+   "ay": {
+    "expr": "k + v"
+   },
+   "X": {
+    "expr": "-2*h"
+   },
+   "Y": {
+    "expr": "-2*k"
+   },
+   "F": {
+    "expr": "h^2 + k^2 - rr^2"
+   },
+   "c0": {
+    "expr": "-(u*(2*h + u) + v*(2*k + v))/2"
+   },
+   "sg": {
+    "expr": "u < 0 ? -1 : 1"
+   },
+   "g": {
+    "expr": "gcd(gcd(abs(u), abs(v)), abs(c0))"
+   },
+   "La": {
+    "expr": "sg*u/g"
+   },
+   "Lb": {
+    "expr": "sg*v/g"
+   },
+   "Lc": {
+    "expr": "sg*c0/g"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "h": 0,
+   "k": 3
+  },
+  "constraints": [
+   "F != 0",
+   "Lc != 0"
+  ],
+  "stem": "The circle $C$ passes through the point $A({{ax}},{{ay}})$ and the centre of $C$ is the point $G({{h}},{{k}})$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of $C$.",
+    "answer": "$x^2+y^2{{X > 0 ? \"+\" : \"\"}}{{X == 0 ? \"\" : X}}{{X == 0 ? \"\" : \"x\"}}{{Y > 0 ? \"+\" : \"\"}}{{Y == 0 ? \"\" : Y}}{{Y == 0 ? \"\" : \"y\"}}{{F|signed}}=0$",
+    "steps": [
+     "Radius $=AG=\\sqrt{ {{u}}^2+{{v}}^2}={{rr}}$",
+     "$(x-({{h}}))^2+(y-({{k}}))^2={{rr^2}}$, i.e. $x^2+y^2{{X > 0 ? \"+\" : \"\"}}{{X == 0 ? \"\" : X}}{{X == 0 ? \"\" : \"x\"}}{{Y > 0 ? \"+\" : \"\"}}{{Y == 0 ? \"\" : Y}}{{Y == 0 ? \"\" : \"y\"}}{{F|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "$P$ is a moving point in the rectangular coordinate plane such that $AP=GP$. Denote the locus of $P$ by $\\Gamma$. Find the equation of $\\Gamma$.",
+    "answer": "${{La|coef}}x{{Lb|sc}}y{{Lc|signed}}=0$",
+    "steps": [
+     "Let $P=(x,y)$. $AP^2=GP^2$: $(x-{{ax}})^2+(y-{{ay}})^2=(x-{{h}})^2+(y-{{k}})^2$",
+     "Expanding and simplifying: ${{La|coef}}x{{Lb|sc}}y{{Lc|signed}}=0$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Describe the geometric relationship between $\\Gamma$ and the line segment $AG$.",
+    "answer": "$\\Gamma$ is the perpendicular bisector of $AG$.",
+    "steps": [
+     "Every point of $\\Gamma$ is equidistant from $A$ and $G$, so $\\Gamma$ is the perpendicular bisector of $AG$."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "If $\\Gamma$ cuts $C$ at $Q$ and $R$, find the perimeter of the quadrilateral $AQGR$.",
+    "answer": "${{4*rr}}$",
+    "steps": [
+     "$GQ=GR={{rr}}$ (radii). $Q$ and $R$ lie on $\\Gamma$, so $AQ=GQ={{rr}}$ and $AR=GR={{rr}}$.",
+     "Perimeter $=4\\times{{rr}}={{4*rr}}$"
+    ]
+   }
+  ]
+ }
+}

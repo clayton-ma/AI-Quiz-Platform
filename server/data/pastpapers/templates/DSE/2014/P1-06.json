@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "C": {
+    "int": [
+     100,
+     400
+    ],
+    "step": 50
+   },
+   "p": {
+    "int": [
+     2,
+     30
+    ]
+   },
+   "d": {
+    "choice": [
+     40,
+     10,
+     20,
+     25,
+     30,
+     50
+    ]
+   },
+   "S": {
+    "expr": "C*(100 + p)/100"
+   },
+   "M": {
+    "expr": "S*100/(100 - d)"
+   }
+  },
+  "original": {
+   "C": 150,
+   "p": 2,
+   "d": 40
+  },
+  "constraints": [
+   "abs(S - round(S)) < 1e-9",
+   "abs(M - round(M)) < 1e-9"
+  ],
+  "stem": "The marked price of a toy is $\\${{M}}$. The toy is now sold at a discount of ${{d}}\\%$ on its marked price.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the selling price of the toy.",
+    "answer": "$\\${{S}}$",
+    "steps": [
+     "Selling price $={{M}}(1-{{d}}\\%)=\\${{S}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the percentage profit is ${{p}}\\%$, find the cost of the toy.",
+    "answer": "$\\${{C}}$",
+    "steps": [
+     "Let the cost be $\\$x$. Then $x(1+{{p}}\\%)={{S}}$.",
+     "$x=\\dfrac{ {{S}} }{ {{1 + p/100}} }={{C}}$, so the cost is $\\${{C}}$."
+    ]
+   }
+  ]
+ }
+}

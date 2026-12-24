@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the two straight lines intersect at a point on the positive $y$-axis. Which of the following are true?\nI. $a<0$\nII. $c>0$\nIII. $b=d$",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -4.2,
+    4.2,
+    -1.2,
+    3.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -3.6,
+      3
+     ],
+     "to": [
+      2.6,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      -1
+     ],
+     "to": [
+      3.6,
+      2.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3,
+      3.2
+     ],
+     "text": "cx + dy = 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      3
+     ],
+     "text": "ax + by = 1"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Both lines pass through the same point on the positive $y$-axis: $\\dfrac1b=\\dfrac1d>0$, so $b=d>0$. III is true.",
+   "$ax+by=1$ has positive slope $-\\dfrac ab>0$, so $a<0$. I is true.",
+   "$cx+dy=1$ has negative slope $-\\dfrac cd<0$, so $c>0$. II is true."
+  ]
+ }
+}

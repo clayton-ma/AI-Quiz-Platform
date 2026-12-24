@@ -1,0 +1,142 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "v": {
+    "int": [
+     50,
+     80
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "90 - u - v/2"
+   }
+  },
+  "original": {
+   "u": 12,
+   "v": 70
+  },
+  "constraints": [
+   "ans >= 15",
+   "abs((2*u) - (ans - 6)) > 1e-9",
+   "abs((2*u) - (ans)) > 1e-9",
+   "abs((2*u) - (ans + 19)) > 1e-9",
+   "abs((ans - 6) - (ans)) > 1e-9",
+   "abs((ans - 6) - (ans + 19)) > 1e-9",
+   "abs((ans) - (ans + 19)) > 1e-9"
+  ],
+  "stem": "In the figure, $PQS$ is a circle. $PQ$ is produced to $R$ such that $RS$ is the tangent to the circle at $S$. $I$ is the in-centre of $\\triangle QRS$. If $\\angle IRQ={{u}}^\\circ$ and $\\angle PSQ={{v}}^\\circ$, then $\\angle QPS=$",
+  "figure": {
+   "width": 270,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "S": [
+     0.342,
+     0.94
+    ],
+    "Q": [
+     0.966,
+     -0.259
+    ],
+    "P": [
+     -0.819,
+     -0.574
+    ],
+    "R": [
+     2.764,
+     0.058
+    ],
+    "I": [
+     1.19,
+     0.196
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "I"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "I",
+     "to": "R"
+    },
+    {
+     "type": "point",
+     "at": "I"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "Q",
+     "to": "S"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{2*u}}^\\circ$",
+    "value": "2*u"
+   },
+   {
+    "text": "${{ans - 6}}^\\circ$",
+    "value": "ans - 6"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans + 19}}^\\circ$",
+    "value": "ans + 19"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$RI$ bisects $\\angle QRS$, so $\\angle QRS=2\\times{{u}}^\\circ={{2*u}}^\\circ$.",
+   "Let $\\angle QPS=x$. Then $\\angle QSR=x$ ($\\angle$ in alt. segment).",
+   "In $\\triangle PRS$: $x+{{2*u}}^\\circ+({{v}}^\\circ+x)=180^\\circ\\Rightarrow x={{ans}}^\\circ$"
+  ]
+ },
+ "notes": "Distractors B and D differ from the paper."
+}

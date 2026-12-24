@@ -1,0 +1,228 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following may represent the graph of $y=f(x)$ and the graph of $y=1-f(x)$ on the same rectangular coordinate system?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -0.6,
+      4.4,
+      -2.6,
+      3.2
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "1.4 + 0.9*(x - 2)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.4 - 0.9*(x - 2)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.5,
+        2.6
+       ],
+       "text": "y = f(x)"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -1.9
+       ],
+       "text": "y = 1 − f(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -0.6,
+      4.4,
+      -2.6,
+      3.2
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.6 + 0.9*(x - 2.6)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.6 - 0.9*(x - 1.4)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        1.2,
+        2.6
+       ],
+       "text": "y = f(x)"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.3,
+        -1.5
+       ],
+       "text": "y = 1 − f(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -0.6,
+      4.4,
+      -2.6,
+      3.2
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-0.4 + 0.9*(x - 2)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-1.4 - 0.9*(x - 2)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.5,
+        2.6
+       ],
+       "text": "y = f(x)"
+      },
+      {
+       "type": "text",
+       "at": [
+        3.4,
+        -2.3
+       ],
+       "text": "y = 1 − f(x)"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 170,
+     "equal": false,
+     "view": [
+      -0.6,
+      4.4,
+      -2.6,
+      3.2
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.6 + 0.9*(x - 1.6)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "function",
+       "y": "-0.6 - 0.9*(x - 2.6)^2",
+       "domain": [
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        3.2,
+        2.6
+       ],
+       "text": "y = f(x)"
+      },
+      {
+       "type": "text",
+       "at": [
+        1,
+        -1.6
+       ],
+       "text": "y = 1 − f(x)"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y=1-f(x)$ is the reflection of $y=f(x)$ in the line $y=\\dfrac12$ (reflect in the $x$-axis, then translate upwards by $1$ unit).",
+   "So the two graphs have vertices with the same $x$-coordinate, and their $y$-coordinates add up to $1$. Only graph A fits."
+  ]
+ }
+}

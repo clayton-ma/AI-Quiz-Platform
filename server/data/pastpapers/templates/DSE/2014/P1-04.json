@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f0": {
+    "int": [
+     2,
+     16
+    ]
+   },
+   "f1": {
+    "int": [
+     2,
+     16
+    ]
+   },
+   "f2": {
+    "int": [
+     2,
+     16
+    ]
+   },
+   "f3": {
+    "int": [
+     2,
+     16
+    ]
+   },
+   "N": {
+    "expr": "f0 + f1 + f2 + f3"
+   },
+   "M": {
+    "expr": "max(f0, f1, f2, f3)"
+   },
+   "p1": {
+    "expr": "floor((N + 1)/2)"
+   },
+   "p2": {
+    "expr": "ceil((N + 1)/2)"
+   },
+   "v1": {
+    "expr": "p1 <= f0 ? 0 : (p1 <= f0 + f1 ? 1 : (p1 <= f0 + f1 + f2 ? 2 : 3))"
+   },
+   "v2": {
+    "expr": "p2 <= f0 ? 0 : (p2 <= f0 + f1 ? 1 : (p2 <= f0 + f1 + f2 ? 2 : 3))"
+   },
+   "med": {
+    "expr": "(v1 + v2)/2"
+   },
+   "mo": {
+    "expr": "f0 == M ? 0 : (f1 == M ? 1 : (f2 == M ? 2 : 3))"
+   },
+   "mu": {
+    "expr": "(f1 + 2*f2 + 3*f3)/N"
+   },
+   "sd": {
+    "expr": "sqrt((f1 + 4*f2 + 9*f3)/N - mu^2)"
+   }
+  },
+  "original": {
+   "f0": 7,
+   "f1": 14,
+   "f2": 15,
+   "f3": 4
+  },
+  "constraints": [
+   "(f0 == M) + (f1 == M) + (f2 == M) + (f3 == M) == 1",
+   "N <= 60"
+  ],
+  "stem": "The table below shows the distribution of the numbers of calculators owned by some students.\nFind the median, the mode and the standard deviation of the above distribution.",
+  "table": {
+   "header": [
+    "Number of calculators",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "rows": [
+    [
+     "Number of students",
+     "{{f0}}",
+     "{{f1}}",
+     "{{f2}}",
+     "{{f3}}"
+    ]
+   ]
+  },
+  "answer": "Median $={{med}}$, mode $={{mo}}$, standard deviation $\\approx {{sd|sf(3)}}$",
+  "steps": [
+   "There are ${{N}}$ students. The median is the {{p1 == p2 ? \"middle datum\" : \"mean of the two middle data\"}}: ${{med}}$.",
+   "The greatest frequency is ${{M}}$, so the mode is ${{mo}}$.",
+   "Mean $=\\dfrac{ {{f1}}+2({{f2}})+3({{f3}}) }{ {{N}} }={{mu|sf(4)}}$; standard deviation $=\\sqrt{\\dfrac{ {{f1 + 4*f2 + 9*f3}} }{ {{N}} }-({{mu|sf(4)}})^2}\\approx {{sd|sf(3)}}$"
+  ]
+ }
+}

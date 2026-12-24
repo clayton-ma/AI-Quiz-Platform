@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "be": {
+    "int": [
+     10,
+     35
+    ]
+   },
+   "al": {
+    "expr": "45 - be"
+   },
+   "ans": {
+    "expr": "90 - be"
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   }
+  },
+  "original": {
+   "be": 20,
+   "sh": 2
+  },
+  "constraints": [
+   "al >= 10"
+  ],
+  "stem": "In the figure, $ABCD$ is a square. $BC$ is produced to $G$ such that $\\angle CDG={{al}}^\\circ$. $E$ is a point lying on $AB$ such that $AE=CG$. If $F$ is a point lying on $BC$ such that $\\angle CDF={{be}}^\\circ$, then $\\angle DFE=$",
+  "figure": {
+   "width": 250,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     4,
+     4
+    ],
+    "G": [
+     "4 + 4*tand(al)",
+     0
+    ],
+    "E": [
+     0,
+     "4 - 4*tand(al)"
+    ],
+    "F": [
+     "4 - 4*tand(be)",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "D",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   "${{ans - 5*sh}}^\\circ$",
+   "${{ans + 5*(1 - sh)}}^\\circ$",
+   "${{ans + 5*(2 - sh)}}^\\circ$",
+   "${{ans + 5*(3 - sh)}}^\\circ$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$\\triangle DAE\\cong\\triangle DCG$ (SAS: $AD=CD$, $AE=CG$, $\\angle DAE=\\angle DCG=90^\\circ$), so $DE=DG$ and $\\angle ADE=\\angle CDG={{al}}^\\circ$.",
+   "$\\angle EDF=90^\\circ-{{al}}^\\circ-{{be}}^\\circ=45^\\circ$ and $\\angle FDG={{be}}^\\circ+{{al}}^\\circ=45^\\circ$, so $\\triangle EDF\\cong\\triangle GDF$ (SAS).",
+   "$\\angle DFE=\\angle DFC=90^\\circ-{{be}}^\\circ={{ans}}^\\circ$"
+  ]
+ },
+ "notes": "Distractor D differs from the paper."
+}

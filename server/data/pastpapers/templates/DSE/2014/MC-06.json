@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a>b$ and $k<0$, which of the following must be true?\nI. $a^2>b^2$\nII. $a+k>b+k$\nIII. $\\dfrac{a}{k^2}>\\dfrac{b}{k^2}$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I: take $a=1$, $b=-2$: $a^2<b^2$, so I need not be true.",
+   "II: adding $k$ to both sides keeps the inequality, so II is true.",
+   "III: $k^2>0$, so dividing by $k^2$ keeps the inequality. III is true."
+  ]
+ }
+}

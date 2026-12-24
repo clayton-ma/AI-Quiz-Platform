@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     90,
+     80,
+     85,
+     95
+    ]
+   },
+   "x": {
+    "expr": "4*A - 300"
+   }
+  },
+  "original": {
+   "A": 90
+  },
+  "stem": "If the angle and the radius of a sector are decreased by $x\\%$ and $50\\%$ respectively so that its area is decreased by ${{A}}\\%$, then $x=$",
+  "choices": [
+   "$20$",
+   "$40$",
+   "$60$",
+   "$80$"
+  ],
+  "correct": "(x - 20)/20",
+  "order": "fixed",
+  "steps": [
+   "Area of a sector $\\propto$ angle $\\times$ radius$^2$.",
+   "$(1-x\\%)(1-50\\%)^2=1-{{A}}\\%\\Rightarrow(1-x\\%)(0.25)={{(100 - A)/100}}$",
+   "$1-x\\%={{(100 - A)/25}}\\Rightarrow x={{x}}$"
+  ]
+ }
+}

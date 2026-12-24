@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "sx": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "sy": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "ax": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "base": {
+    "expr": "sx > 0 ? (sy > 0 ? 60 : 300) : (sy > 0 ? 120 : 240)"
+   },
+   "img": {
+    "expr": "mod(ax == 1 ? 360 - base : 180 - base, 360)"
+   },
+   "img0": {
+    "expr": "mod(img - 30, 360)"
+   },
+   "rr": {
+    "expr": "2*m"
+   }
+  },
+  "original": {
+   "m": 1,
+   "sx": -1,
+   "sy": 1,
+   "ax": 1
+  },
+  "stem": "The rectangular coordinates of the point $P$ are $({{sx*m}},{{sy < 0 ? \"-\" : \"\"}}{{m == 2 ? 2 : \"\"}}\\sqrt3)$. If $P$ is reflected with respect to the ${{ax == 1 ? \"x\" : \"y\"}}$-axis, then the polar coordinates of its image are",
+  "choices": [
+   "$({{rr}},{{img0}}^\\circ)$",
+   "$({{rr}},{{img}}^\\circ)$",
+   "$({{2*rr}},{{img0}}^\\circ)$",
+   "$({{2*rr}},{{img}}^\\circ)$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The image is $({{ax == 1 ? sx*m : -sx*m}},{{ax == 1 ? (sy > 0 ? \"-\" : \"\") : (sy < 0 ? \"-\" : \"\")}}{{m == 2 ? 2 : \"\"}}\\sqrt3)$.",
+   "$r=\\sqrt{ {{m^2}}+{{3*m^2}} }={{rr}}$, and the image lies at the angle ${{img}}^\\circ$ (reference angle $60^\\circ$).",
+   "Polar coordinates: $({{rr}},{{img}}^\\circ)$"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The stem-and-leaf diagram below shows the distribution of the ages of the passengers in a bus.\nIf the range of the above distribution is at least $33$, which of the following must be true?\nI. $0\\le h\\le3$\nII. $3\\le k\\le9$\nIII. $3\\le k-h\\le5$",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "1",
+     "h  4  6"
+    ],
+    [
+     "2",
+     "3  3  3  4  6  7  7"
+    ],
+    [
+     "3",
+     "1  2  2  2  6  8"
+    ],
+    [
+     "4",
+     "0  k"
+    ]
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The least age is $10+h$ ($0\\le h\\le4$) and the greatest is $40+k$ ($0\\le k\\le9$).",
+   "Range $=30+k-h\\ge33\\Rightarrow k-h\\ge3$.",
+   "I: $h=4$, $k=8$ is possible, so I need not be true. II: $k\\ge h+3\\ge3$, so II is true. III: $h=0$, $k=9$ gives $k-h=9$, so III need not be true."
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $z$ varies inversely as $x$ and directly as the cube of $y$, which of the following must be constant?",
+  "choices": [
+   "$xy^3z$",
+   "$x^3yz^3$",
+   "$\\dfrac{y^3}{xz}$",
+   "$\\dfrac{y}{x^3z^3}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$z=\\dfrac{ky^3}{x}$ for some non-zero constant $k$.",
+   "$\\dfrac{y^3}{xz}=\\dfrac{y^3}{x}\\cdot\\dfrac{x}{ky^3}=\\dfrac1k$, a constant."
+  ]
+ }
+}

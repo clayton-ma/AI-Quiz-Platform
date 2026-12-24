@@ -1,0 +1,180 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Ada and Billy play a game consisting of two rounds. In the first round, Ada and Billy take turns to throw a fair die. The player who first gets a number '3' wins the first round. Ada and Billy play the first round until one of them wins. Ada throws the die first.\nIn the second round of the game, balls are dropped one by one into a device containing eight tubes arranged side by side (see Figure 8). When a ball is dropped into the device, it falls randomly into one of the tubes. Each tube can hold at most three balls. The player of this round adopts one of the following two options.\nOption 1: Two balls are dropped one by one into the device. If the two balls fall into the same tube, then the player gets $10$ tokens. If the two balls fall into two adjacent tubes, then the player gets $5$ tokens. Otherwise, the player gets no tokens.\nOption 2: Three balls are dropped one by one into the device. If the three balls fall into the same tube, then the player gets $50$ tokens. If the three balls fall into three adjacent tubes, then the player gets $10$ tokens. If the three balls fall into two adjacent tubes, then the player gets $5$ tokens. Otherwise, the player gets no tokens.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "vary": false,
+   "view": [
+    -0.5,
+    8.5,
+    -1,
+    2.3
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      7,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.6
+     ],
+     "text": "Figure 8"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that Ada wins the first round of the game.",
+    "answer": "$\\dfrac{6}{11}$",
+    "steps": [
+     "$P(\\text{Ada wins})=\\dfrac16+\\left(\\dfrac56\\right)^2\\dfrac16+\\left(\\dfrac56\\right)^4\\dfrac16+\\cdots=\\dfrac{\\frac16}{1-\\frac{25}{36}}=\\dfrac{6}{11}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "If the player of the second round adopts Option 1, find the expected number of tokens got.",
+    "answer": "$\\dfrac{75}{32}$",
+    "steps": [
+     "$P(\\text{same tube})=\\dfrac18$; $P(\\text{adjacent tubes})=\\dfrac{7\\times2}{64}=\\dfrac{7}{32}$",
+     "Expected number $=10\\left(\\dfrac18\\right)+5\\left(\\dfrac7{32}\\right)=\\dfrac{75}{32}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Which option should the player of the second round adopt in order to maximise the expected number of tokens got? Explain your answer.",
+    "answer": "Option 1",
+    "steps": [
+     "Option 2: $P(\\text{same tube})=\\dfrac{8}{512}$; $P(\\text{three adjacent tubes})=\\dfrac{6\\times3!}{512}=\\dfrac{36}{512}$; $P(\\text{two adjacent tubes})=\\dfrac{7\\times(2^3-2)}{512}=\\dfrac{42}{512}$",
+     "Expected number $=\\dfrac{50(8)+10(36)+5(42)}{512}=\\dfrac{485}{256}<\\dfrac{75}{32}$, so Option 1 should be adopted."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Only the winner of the first round plays the second round. It is given that the player of the second round adopts the option which can maximise the expected number of tokens got. Billy claims that the probability of Ada getting no tokens in the game exceeds $0.9$. Is the claim correct? Explain your answer.",
+    "answer": "No (the probability is $\\dfrac{13}{16}$)",
+    "steps": [
+     "With Option 1, $P(\\text{getting tokens})=\\dfrac18+\\dfrac7{32}=\\dfrac{11}{32}$.",
+     "$P(\\text{Ada gets no tokens})=1-\\dfrac6{11}\\times\\dfrac{11}{32}=\\dfrac{13}{16}=0.8125<0.9$. The claim is incorrect."
+    ]
+   }
+  ]
+ }
+}

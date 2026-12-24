@@ -1,0 +1,304 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mn": {
+    "int": [
+     12,
+     25
+    ]
+   },
+   "q1": {
+    "int": [
+     36,
+     45
+    ]
+   },
+   "md": {
+    "int": [
+     50,
+     58
+    ]
+   },
+   "q3": {
+    "int": [
+     60,
+     68
+    ]
+   },
+   "mx": {
+    "int": [
+     85,
+     95
+    ]
+   },
+   "d1": {
+    "int": [
+     26,
+     40
+    ]
+   },
+   "d2": {
+    "int": [
+     26,
+     40
+    ]
+   },
+   "d3": {
+    "int": [
+     51,
+     66
+    ]
+   },
+   "d4": {
+    "int": [
+     51,
+     66
+    ]
+   },
+   "S": {
+    "expr": "d1 + d2 + d3 + d4"
+   },
+   "Mlo": {
+    "expr": "md - 12"
+   },
+   "M": {
+    "expr": "Mlo + mod(22*S - Mlo, 29)"
+   },
+   "nm": {
+    "expr": "(33*M - S)/29"
+   }
+  },
+  "original": {
+   "mn": 18,
+   "q1": 42,
+   "md": 55,
+   "q3": 63,
+   "mx": 91,
+   "d1": 32,
+   "d2": 34,
+   "d3": 58,
+   "d4": 59
+  },
+  "constraints": [
+   "d1 < d2",
+   "d2 < q1",
+   "d1 > mn",
+   "d3 < d4",
+   "d3 > md",
+   "d4 < q3",
+   "M <= md + 6",
+   "abs(nm - round(nm)) < 1e-9"
+  ],
+  "stem": "There are $33$ paintings in an art gallery. The box-and-whisker diagram below shows the distribution of the prices (in thousand dollars) of the paintings in the art gallery. It is given that the mean of this distribution is ${{M}}$ thousand dollars.",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "vary": false,
+   "view": [
+    "mn - 6",
+    "mx + 42",
+    -6,
+    14
+   ],
+   "axes": false,
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "mn - 4",
+      0
+     ],
+     "to": [
+      "mx + 6",
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       6
+      ],
+      [
+       "q3",
+       6
+      ],
+      [
+       "q3",
+       12
+      ],
+      [
+       "q1",
+       12
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      6
+     ],
+     "to": [
+      "md",
+      12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mn",
+      9
+     ],
+     "to": [
+      "q1",
+      9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      9
+     ],
+     "to": [
+      "mx",
+      9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mn",
+      0
+     ],
+     "to": [
+      "mn",
+      9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "mn",
+      -3
+     ],
+     "text": "{{mn}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q1",
+      0
+     ],
+     "to": [
+      "q1",
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "q1",
+      -3
+     ],
+     "text": "{{q1}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "md",
+      0
+     ],
+     "to": [
+      "md",
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "md",
+      -3
+     ],
+     "text": "{{md}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q3",
+      0
+     ],
+     "to": [
+      "q3",
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "q3",
+      -3
+     ],
+     "text": "{{q3}}"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mx",
+      0
+     ],
+     "to": [
+      "mx",
+      9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "mx",
+      -3
+     ],
+     "text": "{{mx}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "mx + 24",
+      0
+     ],
+     "text": "Price (thousand dollars)"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range and the inter-quartile range of the above distribution.",
+    "answer": "Range $={{mx - mn}}$ thousand dollars; inter-quartile range $={{q3 - q1}}$ thousand dollars",
+    "steps": [
+     "Range $={{mx}}-{{mn}}={{mx - mn}}$ thousand dollars",
+     "Inter-quartile range $={{q3}}-{{q1}}={{q3 - q1}}$ thousand dollars"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Four paintings of respective prices (in thousand dollars) ${{d1}}$, ${{d2}}$, ${{d3}}$ and ${{d4}}$ are now donated to a museum. Find the mean and the median of the prices of the remaining paintings in the art gallery.",
+    "answer": "Mean $={{nm}}$ thousand dollars; median $={{md}}$ thousand dollars",
+    "steps": [
+     "Mean $=\\dfrac{33({{M}})-({{d1}}+{{d2}}+{{d3}}+{{d4}})}{29}=\\dfrac{ {{33*M - S}} }{29}={{nm}}$ thousand dollars",
+     "The original median is the 17th price, ${{md}}$. Two of the donated paintings are cheaper than ${{md}}$ and two are dearer, so the median of the remaining $29$ paintings (the 15th) is still ${{md}}$ thousand dollars."
+    ]
+   }
+  ]
+ }
+}

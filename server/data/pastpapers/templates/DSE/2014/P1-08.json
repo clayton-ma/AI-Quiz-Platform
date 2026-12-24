@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p1": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "p2": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "q1": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "q2": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "h": {
+    "expr": "q1 - p2 + (q2 - p2)*(q2 + p1)/(q1 - p1)"
+   },
+   "m1": {
+    "expr": "(q2 - p2)/(q1 - p1)"
+   },
+   "m2": {
+    "expr": "(q2 + p1)/(q1 - h - p2)"
+   }
+  },
+  "original": {
+   "p1": -3,
+   "p2": 5,
+   "q1": 2,
+   "q2": -7
+  },
+  "constraints": [
+   "q1 != p1",
+   "q2 != p2",
+   "q2 + p1 != 0",
+   "p1 != 0 or p2 != 0",
+   "abs(h - round(h)) < 1e-9",
+   "h >= 2",
+   "h <= 30"
+  ],
+  "stem": "The coordinates of the points $P$ and $Q$ are $({{p1}},{{p2}})$ and $({{q1}},{{q2}})$ respectively. $P$ is rotated anticlockwise about the origin $O$ through $270^\\circ$ to $P'$. $Q$ is translated leftwards by ${{h}}$ units to $Q'$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the coordinates of $P'$ and $Q'$.",
+    "answer": "$P'({{p2}},{{-p1}})$, $Q'({{q1 - h}},{{q2}})$",
+    "steps": [
+     "Rotating $(x,y)$ anticlockwise through $270^\\circ$ gives $(y,-x)$: $P'=({{p2}},{{-p1}})$.",
+     "$Q'=({{q1}}-{{h}},{{q2}})=({{q1 - h}},{{q2}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Prove that $PQ$ is perpendicular to $P'Q'$.",
+    "answer": "Slope of $PQ\\times$ slope of $P'Q'=-1$.",
+    "steps": [
+     "Slope of $PQ=\\dfrac{ {{q2}}-({{p2}}) }{ {{q1}}-({{p1}}) }={{m1|frac}}$",
+     "Slope of $P'Q'=\\dfrac{ {{q2}}-({{-p1}}) }{ {{q1 - h}}-({{p2}}) }={{m2|frac}}$",
+     "$\\left({{m1|frac}}\\right)\\left({{m2|frac}}\\right)=-1$, so $PQ\\perp P'Q'$."
+    ]
+   }
+  ]
+ }
+}

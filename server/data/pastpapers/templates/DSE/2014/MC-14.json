@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a2": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "a4": {
+    "int": [
+     10,
+     99
+    ]
+   },
+   "a3": {
+    "expr": "a4 - a2"
+   },
+   "a5": {
+    "expr": "2*a4 - a2"
+   }
+  },
+  "original": {
+   "a2": 7,
+   "a4": 63
+  },
+  "constraints": [
+   "a4 > a2 + 3",
+   "abs((a3) - (a4 + a2)) > 1e-9",
+   "abs((a3) - (a4 + 4*a2)) > 1e-9",
+   "abs((a3) - (a5)) > 1e-9",
+   "abs((a4 + a2) - (a4 + 4*a2)) > 1e-9",
+   "abs((a4 + a2) - (a5)) > 1e-9",
+   "abs((a4 + 4*a2) - (a5)) > 1e-9"
+  ],
+  "stem": "Let $a_n$ be the $n$th term of a sequence. If $a_2={{a2}}$, $a_4={{a4}}$ and $a_{n+2}=a_{n+1}+a_n$ for any positive integer $n$, then $a_5=$",
+  "choices": [
+   {
+    "text": "${{a3}}$",
+    "value": "a3"
+   },
+   {
+    "text": "${{a4 + a2}}$",
+    "value": "a4 + a2"
+   },
+   {
+    "text": "${{a4 + 4*a2}}$",
+    "value": "a4 + 4*a2"
+   },
+   {
+    "text": "${{a5}}$",
+    "value": "a5"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$a_4=a_3+a_2\\Rightarrow a_3={{a4}}-{{a2}}={{a3}}$",
+   "$a_5=a_4+a_3={{a4}}+{{a3}}={{a5}}$"
+  ]
+ }
+}

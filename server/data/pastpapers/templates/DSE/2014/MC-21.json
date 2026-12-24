@@ -1,0 +1,143 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "int": [
+     30,
+     70
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "90 + P/2"
+   }
+  },
+  "original": {
+   "P": 38
+  },
+  "constraints": [
+   "abs((ans) - (ans + 8)) > 1e-9",
+   "abs((ans) - (ans + 14)) > 1e-9",
+   "abs((ans) - (180 - P)) > 1e-9",
+   "abs((ans + 8) - (ans + 14)) > 1e-9",
+   "abs((ans + 8) - (180 - P)) > 1e-9",
+   "abs((ans + 14) - (180 - P)) > 1e-9"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABCDEF$. $\\triangle PQR$ intersects the circle at $A$, $B$, $C$, $D$, $E$ and $F$. If $\\angle QPR={{P}}^\\circ$ and $AB=CD=EF$, then $\\angle QOR=$",
+  "figure": {
+   "width": 240,
+   "axes": false,
+   "points": {
+    "P": [
+     1.2,
+     4.2
+    ],
+    "Q": [
+     5,
+     0
+    ],
+    "R": [
+     0,
+     0
+    ],
+    "O": [
+     1.852,
+     1.397
+    ],
+    "A": [
+     2.181,
+     3.116
+    ],
+    "B": [
+     3.595,
+     1.553
+    ],
+    "C": [
+     2.906,
+     0
+    ],
+    "D": [
+     0.798,
+     0
+    ],
+    "E": [
+     0.219,
+     0.767
+    ],
+    "F": [
+     0.798,
+     2.794
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1.75
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "R"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "Q",
+     "to": "R"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans + 8}}^\\circ$",
+    "value": "ans + 8"
+   },
+   {
+    "text": "${{ans + 14}}^\\circ$",
+    "value": "ans + 14"
+   },
+   {
+    "text": "${{180 - P}}^\\circ$",
+    "value": "180 - P"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Equal chords are equidistant from the centre, so $O$ is equidistant from $PQ$, $QR$ and $RP$: $O$ is the in-centre of $\\triangle PQR$.",
+   "$OQ$ and $OR$ bisect $\\angle PQR$ and $\\angle PRQ$: $\\angle OQR+\\angle ORQ=\\dfrac12(180^\\circ-{{P}}^\\circ)={{90 - P/2}}^\\circ$",
+   "$\\angle QOR=180^\\circ-{{90 - P/2}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

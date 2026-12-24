@@ -1,0 +1,253 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "D": {
+    "choice": [
+     80,
+     64,
+     72,
+     88,
+     96
+    ]
+   },
+   "s": {
+    "int": [
+     26,
+     70
+    ]
+   },
+   "t": {
+    "expr": "120*s/D"
+   },
+   "a815": {
+    "expr": "3*D/8"
+   }
+  },
+  "original": {
+   "D": 80,
+   "s": 44
+  },
+  "constraints": [
+   "abs(t - round(t)) < 1e-9",
+   "s > a815 + 4",
+   "t <= 82"
+  ],
+  "stem": "Town $X$ and town $Y$ are ${{D}}\\text{ km}$ apart. Figure 2 shows the graphs for car $A$ and car $B$ travelling on the same straight road between town $X$ and town $Y$ during the period 7:30 to 9:30 in a morning. Car $A$ travels at a constant speed during the period. Car $B$ comes to rest at 8:15 in the morning.",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -28,
+    145,
+    "-0.22*D",
+    "1.12*D"
+   ],
+   "axes": {
+    "x": "Time",
+    "y": "Distance from town X (km)",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      120,
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      45,
+      "s"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      "s"
+     ],
+     "to": [
+      87,
+      "s"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      87,
+      "s"
+     ],
+     "to": [
+      120,
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "D"
+     ],
+     "to": [
+      120,
+      "D"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      120,
+      0
+     ],
+     "to": [
+      120,
+      "D"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "s"
+     ],
+     "to": [
+      45,
+      "s"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      0
+     ],
+     "to": [
+      45,
+      "s"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      "-0.08*D"
+     ],
+     "text": "7:30"
+    },
+    {
+     "type": "text",
+     "at": [
+      45,
+      "-0.08*D"
+     ],
+     "text": "8:15"
+    },
+    {
+     "type": "text",
+     "at": [
+      120,
+      "-0.08*D"
+     ],
+     "text": "9:30"
+    },
+    {
+     "type": "text",
+     "at": [
+      -8,
+      "D"
+     ],
+     "text": "{{D}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -8,
+      "s"
+     ],
+     "text": "{{s}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      "D"
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -19,
+      "0.06*D"
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      70,
+      "0.75*D"
+     ],
+     "text": "Car A"
+    },
+    {
+     "type": "text",
+     "at": [
+      100,
+      "s"
+     ],
+     "text": "Car B"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the distance of car $A$ from town $X$ at 8:15 in the morning.",
+    "answer": "${{a815}}\\text{ km}$",
+    "steps": [
+     "Speed of car $A=\\dfrac{ {{D}} }{2}={{D/2}}\\text{ km/h}$",
+     "Distance at 8:15 $={{D/2}}\\times\\dfrac{45}{60}={{a815}}\\text{ km}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "At what time after 7:30 in the morning do car $A$ and car $B$ first meet?",
+    "answer": "{{7 + floor((30 + t)/60)}}:{{mod(30 + t, 60) < 10 ? \"0\" : \"\"}}{{mod(30 + t, 60)}}",
+    "steps": [
+     "Car $B$ rests at ${{s}}\\text{ km}$ from $X$. Car $A$ reaches it after $\\dfrac{ {{s}} }{ {{D/2}} }\\text{ h}={{t}}\\text{ minutes}$.",
+     "They first meet at {{7 + floor((30 + t)/60)}}:{{mod(30 + t, 60) < 10 ? \"0\" : \"\"}}{{mod(30 + t, 60)}}."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "The driver of car $B$ claims that the average speed of car $B$ is higher than that of car $A$ during the period 8:15 to 9:30 in the morning. Do you agree? Explain your answer.",
+    "answer": "Disagree",
+    "steps": [
+     "From 8:15 to 9:30, car $A$ travels ${{D}}-{{a815}}={{D - a815}}\\text{ km}$ and car $B$ travels ${{D}}-{{s}}={{D - s}}\\text{ km}$ in the same time.",
+     "${{D - s}}<{{D - a815}}$, so the average speed of car $B$ is lower. I disagree."
+    ]
+   }
+  ]
+ }
+}

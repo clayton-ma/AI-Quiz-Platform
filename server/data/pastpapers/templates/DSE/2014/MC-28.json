@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "nt": {
+    "int": [
+     10,
+     40
+    ],
+    "step": 5
+   },
+   "ns": {
+    "int": [
+     100,
+     200
+    ],
+    "step": 10
+   },
+   "M": {
+    "int": [
+     140,
+     160
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "ms": {
+    "expr": "M - d"
+   },
+   "mt": {
+    "expr": "((nt + ns)*M - ns*ms)/nt"
+   }
+  },
+  "original": {
+   "nt": 25,
+   "ns": 140,
+   "M": 150,
+   "d": 5
+  },
+  "constraints": [
+   "abs(mt - round(mt)) < 1e-9",
+   "mt < 200",
+   "abs((M + 1) - (2*M - ms)) > 1e-9",
+   "abs((M + 1) - (mt - 2)) > 1e-9",
+   "abs((M + 1) - (mt)) > 1e-9",
+   "abs((2*M - ms) - (mt - 2)) > 1e-9",
+   "abs((2*M - ms) - (mt)) > 1e-9",
+   "abs((mt - 2) - (mt)) > 1e-9"
+  ],
+  "stem": "The mean height of ${{nt}}$ teachers and ${{ns}}$ students is ${{M}}\\text{ cm}$. If the mean height of the students is ${{ms}}\\text{ cm}$, then the mean height of the teachers is",
+  "choices": [
+   {
+    "text": "${{M + 1}}\\text{ cm}$",
+    "value": "M + 1"
+   },
+   {
+    "text": "${{2*M - ms}}\\text{ cm}$",
+    "value": "2*M - ms"
+   },
+   {
+    "text": "${{mt - 2}}\\text{ cm}$",
+    "value": "mt - 2"
+   },
+   {
+    "text": "${{mt}}\\text{ cm}$",
+    "value": "mt"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Total height $={{nt + ns}}\\times{{M}}={{(nt + ns)*M}}\\text{ cm}$; total height of the students $={{ns}}\\times{{ms}}={{ns*ms}}\\text{ cm}$",
+   "Mean height of the teachers $=\\dfrac{ {{(nt + ns)*M}}-{{ns*ms}} }{ {{nt}} }={{mt}}\\text{ cm}$"
+  ]
+ }
+}

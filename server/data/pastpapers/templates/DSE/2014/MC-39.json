@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 7
+  },
+  "stem": "For $0^\\circ\\le x\\le360^\\circ$, how many roots does the equation ${{k}}\\sin^2x=\\sin x$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\sin x({{k}}\\sin x-1)=0$",
+   "$\\sin x=0\\Rightarrow x=0^\\circ,180^\\circ,360^\\circ$ (3 roots); $\\sin x=\\dfrac1{ {{k}} }$ gives 2 roots.",
+   "Total: $5$ roots."
+  ]
+ }
+}

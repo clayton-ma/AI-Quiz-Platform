@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is the greatest?",
+  "choices": [
+   "$124^{241}$",
+   "$241^{214}$",
+   "$412^{142}$",
+   "$421^{124}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Compare the logarithms: $241\\log124\\approx504.5$, $214\\log241\\approx509.8$, $142\\log412\\approx371.4$, $124\\log421\\approx325.4$.",
+   "The greatest is $241^{214}$."
+  ]
+ }
+}

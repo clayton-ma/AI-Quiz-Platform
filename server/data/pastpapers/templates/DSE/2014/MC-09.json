@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "int": [
+     100,
+     900
+    ],
+    "step": 20
+   },
+   "P": {
+    "choice": [
+     20,
+     10,
+     25,
+     30,
+     40
+    ]
+   },
+   "M": {
+    "expr": "F*(100 - P)/100"
+   },
+   "T": {
+    "expr": "F + M"
+   },
+   "D1": {
+    "expr": "T*100/(200 + P)"
+   }
+  },
+  "original": {
+   "F": 440,
+   "P": 20
+  },
+  "constraints": [
+   "abs(M - round(M)) < 1e-9",
+   "abs(D1 - round(D1)) < 1e-9",
+   "abs((M) - (D1)) > 1e-9",
+   "abs((M) - (T - D1)) > 1e-9",
+   "abs((M) - (F)) > 1e-9",
+   "abs((D1) - (T - D1)) > 1e-9",
+   "abs((D1) - (F)) > 1e-9",
+   "abs((T - D1) - (F)) > 1e-9"
+  ],
+  "stem": "There are ${{T}}$ workers in a factory. If the number of male workers is ${{P}}\\%$ less than that of female workers, then the number of male workers is",
+  "choices": [
+   {
+    "text": "${{M}}$",
+    "value": "M"
+   },
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{T - D1}}$",
+    "value": "T - D1"
+   },
+   {
+    "text": "${{F}}$",
+    "value": "F"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the number of female workers be $x$. Then the number of male workers is $(1-{{P}}\\%)x={{(100 - P)/100}}x$.",
+   "$x+{{(100 - P)/100}}x={{T}}\\Rightarrow x={{F}}$",
+   "Number of male workers $={{T}}-{{F}}={{M}}$"
+  ]
+ }
+}

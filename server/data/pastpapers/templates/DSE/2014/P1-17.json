@@ -1,0 +1,211 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     14,
+     24
+    ],
+    "step": 2
+   },
+   "w": {
+    "int": [
+     6,
+     14
+    ],
+    "step": 2
+   },
+   "e": {
+    "int": [
+     24,
+     36
+    ]
+   },
+   "th": {
+    "int": [
+     100,
+     120
+    ],
+    "step": 5
+   },
+   "fl": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "AVB": {
+    "expr": "asind(c*sind(th)/e)"
+   },
+   "VBA": {
+    "expr": "180 - th - AVB"
+   },
+   "VA": {
+    "expr": "e*sind(VBA)/sind(th)"
+   },
+   "PM": {
+    "expr": "VA/2"
+   },
+   "ht": {
+    "expr": "sqrt(PM^2 - (w/4)^2)"
+   },
+   "area": {
+    "expr": "3*w/4*ht"
+   },
+   "T": {
+    "expr": "fl == 1 ? ceil(area/10)*10 : floor(area/10)*10"
+   }
+  },
+  "original": {
+   "c": 18,
+   "w": 10,
+   "e": 30,
+   "th": 110,
+   "fl": 1
+  },
+  "constraints": [
+   "abs(area - T) > 1.5",
+   "e > c"
+  ],
+  "stem": "Figure 6 shows a solid pyramid $VABCD$ with a rectangular base, where $AB={{c}}\\text{ cm}$, $BC={{w}}\\text{ cm}$, $VB=VC={{e}}\\text{ cm}$ and $\\angle VAB=\\angle VDC={{th}}^\\circ$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     6.8,
+     1.6
+    ],
+    "D": [
+     1.8,
+     1.6
+    ],
+    "V": [
+     -0.6,
+     6
+    ],
+    "P": [
+     2.5,
+     0
+    ],
+    "Q": [
+     4.3,
+     1.6
+    ],
+    "M": [
+     2.2,
+     3
+    ],
+    "N": [
+     3.1,
+     3.8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "V",
+    "P",
+    "Q",
+    "M",
+    "N"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "N",
+      "M"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.6
+     ],
+     "text": "Figure 6"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\angle VBA$.",
+    "answer": "${{VBA|dp(1)}}^\\circ$",
+    "steps": [
+     "In $\\triangle VAB$: $\\dfrac{\\sin\\angle AVB}{ {{c}} }=\\dfrac{\\sin{{th}}^\\circ}{ {{e}} }\\Rightarrow\\angle AVB\\approx {{AVB|dp(2)}}^\\circ$ (sine formula)",
+     "$\\angle VBA=180^\\circ-{{th}}^\\circ-{{AVB|dp(2)}}^\\circ\\approx {{VBA|dp(1)}}^\\circ$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "$P$, $Q$, $M$ and $N$ are the mid-points of $AB$, $CD$, $VB$ and $VC$ respectively. A geometric model is made by cutting off $PBCQNM$ from $VABCD$. A craftsman claims that the area of the trapezium $PQNM$ is less than ${{T}}\\text{ cm}^2$. Do you agree? Explain your answer.",
+    "answer": "{{area < T ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "$VA=\\dfrac{ {{e}}\\sin\\angle VBA}{\\sin{{th}}^\\circ}\\approx {{VA|sf(4)}}\\text{ cm}$, so $PM=QN=\\dfrac{VA}{2}\\approx {{PM|sf(4)}}\\text{ cm}$ (mid-point theorem).",
+     "$PQ=BC={{w}}\\text{ cm}$ and $MN=\\dfrac{BC}{2}={{w/2}}\\text{ cm}$. The trapezium is isosceles, so its height $=\\sqrt{PM^2-\\left(\\dfrac{ {{w}}-{{w/2}} }{2}\\right)^2}\\approx {{ht|sf(4)}}\\text{ cm}$.",
+     "Area $=\\dfrac12({{w}}+{{w/2}})({{ht|sf(4)}})\\approx {{area|sf(4)}}\\text{ cm}^2$, which is {{area < T ? \"less\" : \"not less\"}} than ${{T}}\\text{ cm}^2$. {{area < T ? \"I agree.\" : \"I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T": {
+    "int": [
+     1000,
+     9999
+    ]
+   },
+   "m": {
+    "expr": "floor(sqrt(1 + T) - 1) + 1"
+   }
+  },
+  "original": {
+   "T": 6888
+  },
+  "stem": "In Figure 5, the 1st pattern consists of $3$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $2$ dots to the $n$th pattern. Find the least value of $m$ such that the total number of dots in the first $m$ patterns exceeds ${{T|sep}}$.",
+  "figure": {
+   "width": 380,
+   "axes": false,
+   "vary": false,
+   "view": [
+    -0.5,
+    12.3,
+    -1,
+    1.2
+   ],
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      0.35,
+      0.7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.75,
+      0.7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.45,
+      0.7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.1,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.8,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.75,
+      0.7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.45,
+      0.7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9.15,
+      0.7
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      7.4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.1,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.8,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      9.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0.35
+     ],
+     "to": [
+      2.9,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.1,
+      0.35
+     ],
+     "to": [
+      6.9,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.5,
+      0.35
+     ],
+     "to": [
+      11.4,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      11.95,
+      0.35
+     ],
+     "text": "..."
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      -0.7
+     ],
+     "text": "Figure 5"
+    }
+   ]
+  },
+  "answer": "${{m}}$",
+  "steps": [
+   "The numbers of dots form an arithmetic sequence: $3,5,7,\\ldots$. Sum of the first $m$ terms $=\\dfrac m2[2(3)+(m-1)(2)]=m(m+2)$.",
+   "$m(m+2)>{{T}}\\Rightarrow m^2+2m-{{T}}>0\\Rightarrow m>-1+\\sqrt{ {{T + 1}} }\\approx {{sqrt(T + 1) - 1|dp(3)}}$",
+   "The least value of $m$ is ${{m}}$."
+  ]
+ }
+}

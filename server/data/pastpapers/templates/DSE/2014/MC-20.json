@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "int": [
+     20,
+     40
+    ],
+    "step": 2
+   },
+   "ans": {
+    "expr": "90 - th"
+   }
+  },
+  "original": {
+   "th": 28
+  },
+  "constraints": [
+   "th != 30",
+   "th != 36",
+   "th != 20"
+  ],
+  "stem": "In the figure, $AC$ is a diameter of the circle $ABCDE$. If $\\angle ADE={{th}}^\\circ$, then $\\angle CBE=$",
+  "figure": {
+   "width": 240,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(80)",
+     "sind(80)"
+    ],
+    "C": [
+     "cosd(260)",
+     "sind(260)"
+    ],
+    "B": [
+     "cosd(160)",
+     "sind(160)"
+    ],
+    "E": [
+     "cosd(80 - 2*th)",
+     "sind(80 - 2*th)"
+    ],
+    "D": [
+     "cosd(-70)",
+     "sind(-70)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{2*th}}^\\circ$",
+    "value": "2*th"
+   },
+   {
+    "text": "${{ans}}^\\circ$",
+    "value": "ans"
+   },
+   {
+    "text": "${{100 - th}}^\\circ$",
+    "value": "100 - th"
+   },
+   {
+    "text": "${{90 - th/2}}^\\circ$",
+    "value": "90 - th/2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\angle ABC=90^\\circ$ ($\\angle$ in semi-circle)",
+   "$\\angle ABE=\\angle ADE={{th}}^\\circ$ ($\\angle$s in the same segment)",
+   "$\\angle CBE=90^\\circ-{{th}}^\\circ={{ans}}^\\circ$"
+  ]
+ }
+}

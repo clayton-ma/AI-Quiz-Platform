@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "int": [
+     50,
+     80
+    ]
+   },
+   "sd": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "z1": {
+    "int": [
+     -3,
+     -1
+    ]
+   },
+   "z2": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "x1": {
+    "expr": "mu + z1*sd"
+   },
+   "x2": {
+    "expr": "mu + z2*sd"
+   }
+  },
+  "original": {
+   "mu": 79,
+   "sd": 8,
+   "z1": -3,
+   "z2": 2
+  },
+  "constraints": [
+   "x2 <= 100",
+   "x1 >= 10",
+   "abs((sd) - (sd^2)) > 1e-9",
+   "abs((sd) - ((x1 + x2)/2)) > 1e-9",
+   "abs((sd) - (mu)) > 1e-9",
+   "abs((sd^2) - ((x1 + x2)/2)) > 1e-9",
+   "abs((sd^2) - (mu)) > 1e-9",
+   "abs(((x1 + x2)/2) - (mu)) > 1e-9"
+  ],
+  "stem": "In an examination, Peter gets ${{x1}}$ marks and his standard score is ${{z1}}$ while Mary gets ${{x2}}$ marks and her standard score is ${{z2}}$. Find the mean of the examination scores.",
+  "choices": [
+   {
+    "text": "${{sd}}$ marks",
+    "value": "sd"
+   },
+   {
+    "text": "${{sd^2}}$ marks",
+    "value": "sd^2"
+   },
+   {
+    "text": "${{(x1 + x2)/2|frac}}$ marks",
+    "value": "(x1 + x2)/2"
+   },
+   {
+    "text": "${{mu}}$ marks",
+    "value": "mu"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Let the mean and the standard deviation be $\\mu$ and $\\sigma$: ${{x1}}=\\mu{{z1|signed}}\\sigma$ and ${{x2}}=\\mu+{{z2}}\\sigma$.",
+   "Subtracting: ${{x2 - x1}}={{z2 - z1}}\\sigma\\Rightarrow\\sigma={{sd}}$, so $\\mu={{x2}}-{{z2}}({{sd}})={{mu}}$ marks."
+  ]
+ }
+}

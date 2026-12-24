@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sm": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "sn": {
+    "choice": [
+     -1,
+     1
+    ]
+   },
+   "M": {
+    "expr": "0.4*sm"
+   },
+   "N": {
+    "expr": "0.8*sn"
+   },
+   "xv": {
+    "expr": "-1/(2*M)"
+   }
+  },
+  "original": {
+   "sm": 1,
+   "sn": -1
+  },
+  "stem": "The figure shows the graph of $y=mx^2+x+n$, where $m$ and $n$ are constants. Which of the following is true?",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -4.6,
+    4.6,
+    -4.2,
+    4.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "M*x^2 + x + N",
+     "domain": [
+      "xv - 3",
+      "xv + 3"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$m<0$ and $n<0$",
+   "$m<0$ and $n>0$",
+   "$m>0$ and $n<0$",
+   "$m>0$ and $n>0$"
+  ],
+  "correct": "(sm > 0 ? 2 : 0) + (sn > 0 ? 1 : 0)",
+  "order": "fixed",
+  "steps": [
+   "The graph opens {{sm > 0 ? \"upwards, so m > 0\" : \"downwards, so m < 0\"}}.",
+   "The $y$-intercept $n$ is {{sn > 0 ? \"positive, so n > 0\" : \"negative, so n < 0\"}}."
+  ]
+ }
+}

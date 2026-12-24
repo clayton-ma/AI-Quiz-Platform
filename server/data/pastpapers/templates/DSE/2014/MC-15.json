@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     6,
+     30
+    ],
+    "step": 2
+   },
+   "A": {
+    "expr": "3*s^2/4"
+   }
+  },
+  "original": {
+   "s": 16
+  },
+  "stem": "In the figure, $AB=AE$ and $\\angle BAE=\\angle BCD=\\angle CDE=90^\\circ$. If $BC=CD=DE={{s}}\\text{ cm}$, then the area of the pentagon $ABCDE$ is",
+  "figure": {
+   "width": 220,
+   "axes": false,
+   "points": {
+    "B": [
+     0,
+     "s"
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     "s",
+     0
+    ],
+    "E": [
+     "s",
+     "s"
+    ],
+    "A": [
+     "s/2",
+     "s/2"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{s^2/4}}\\text{ cm}^2$",
+    "value": "s^2/4"
+   },
+   {
+    "text": "${{s^2/2}}\\text{ cm}^2$",
+    "value": "s^2/2"
+   },
+   {
+    "text": "${{A}}\\text{ cm}^2$",
+    "value": "A"
+   },
+   {
+    "text": "${{7*s^2/8}}\\text{ cm}^2$",
+    "value": "7*s^2/8"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$BC=DE$ and $BC\\parallel ED$ (both $\\perp CD$), so $BCDE$ is a square of side ${{s}}\\text{ cm}$ and $BE={{s}}\\text{ cm}$.",
+   "$\\triangle ABE$ is a right-angled isosceles triangle with hypotenuse ${{s}}$: its area $=\\dfrac{ {{s}}^2}{4}={{s^2/4}}\\text{ cm}^2$.",
+   "Area of $ABCDE={{s^2}}-{{s^2/4}}={{A}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractor A differs from the paper."
+}

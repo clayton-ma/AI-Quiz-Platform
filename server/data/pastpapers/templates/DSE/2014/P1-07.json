@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "e": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "g": {
+    "int": [
+     -9,
+     9
+    ],
+    "not": [
+     0
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "A2": {
+    "expr": "a + e"
+   },
+   "A1": {
+    "expr": "e + g"
+   },
+   "R": {
+    "expr": "(k + 1)*(a*k^2 + e*k + g)"
+   },
+   "Pk": {
+    "expr": "a*k^3 + A2*k^2 + A1*k"
+   },
+   "Dl": {
+    "expr": "e^2 - 4*a*g"
+   },
+   "sq": {
+    "expr": "Dl >= 0 and abs(sqrt(Dl) - round(sqrt(Dl))) < 1e-9"
+   },
+   "r1": {
+    "expr": "sq ? (-e - sqrt(Dl))/(2*a) : 0"
+   },
+   "r2": {
+    "expr": "sq ? (-e + sqrt(Dl))/(2*a) : 0"
+   }
+  },
+  "original": {
+   "a": 4,
+   "e": -9,
+   "g": -9,
+   "k": 2
+  },
+  "constraints": [
+   "A2 != 0",
+   "A1 != 0",
+   "Dl > 0",
+   "R != 0"
+  ],
+  "stem": "Let $f(x)={{a}}x^3{{A2|sc}}x^2{{A1|sc}}x+c$, where $c$ is a constant. When $f(x)$ is divided by $x-{{k}}$, the remainder is ${{R}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Is $x+1$ a factor of $f(x)$? Explain your answer.",
+    "answer": "Yes ($c={{g}}$ and $f(-1)=0$).",
+    "steps": [
+     "By the remainder theorem, $f({{k}})={{R}}$: ${{Pk}}+c={{R}}\\Rightarrow c={{g}}$.",
+     "$f(-1)=-{{a}}{{A2|signed}}{{-A1|signed}}{{g|signed}}=0$, so $x+1$ is a factor of $f(x)$ (factor theorem)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Someone claims that all the roots of the equation $f(x)=0$ are rational numbers. Do you agree? Explain your answer.",
+    "answer": "{{sq ? \"Agree\" : \"Disagree\"}}",
+    "steps": [
+     "$f(x)=(x+1)({{a}}x^2{{e|sc}}x{{g|signed}})$",
+     "For ${{a}}x^2{{e|sc}}x{{g|signed}}=0$: $\\Delta=({{e}})^2-4({{a}})({{g}})={{Dl}}$.",
+     "Roots: $x=-1$ and $x=\\dfrac{ {{-e}}\\pm\\sqrt{ {{Dl}} } }{ {{2*a}} }$",
+     "{{sq ? \"Δ is a perfect square, so all the roots are rational. I agree.\" : \"Δ is not a perfect square, so two of the roots are irrational. I disagree.\"}}"
+    ]
+   }
+  ]
+ }
+}

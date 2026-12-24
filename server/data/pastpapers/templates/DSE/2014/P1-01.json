@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "n": 3,
+   "b": 4
+  },
+  "stem": "Simplify $\\dfrac{(xy^{ {{-a}} })^{ {{n}} } }{y^{ {{b}} } }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{x^{ {{n}} } }{y^{ {{a*n + b}} } }$",
+  "steps": [
+   "$(xy^{ {{-a}} })^{ {{n}} }=x^{ {{n}} }y^{ {{-a*n}} }$",
+   "$\\dfrac{x^{ {{n}} }y^{ {{-a*n}} } }{y^{ {{b}} } }=x^{ {{n}} }y^{ {{-a*n - b}} }=\\dfrac{x^{ {{n}} } }{y^{ {{a*n + b}} } }$"
+  ]
+ }
+}

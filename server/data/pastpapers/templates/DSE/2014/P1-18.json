@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In Figure 7, the equation of the straight line $L_1$ is $6x+7y=900$ and the $x$-intercept of the straight line $L_2$ is $180$. $L_1$ and $L_2$ intersect at the point $(45,90)$. The shaded region (including the boundary) represents the solution of a system of inequalities.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -18,
+    215,
+    -22,
+    150
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       120
+      ],
+      [
+       45,
+       90
+      ],
+      [
+       150,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -10,
+      137.14
+     ],
+     "to": [
+      165,
+      -12.86
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -10,
+      126.67
+     ],
+     "to": [
+      195,
+      -10
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      140
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      110,
+      52
+     ],
+     "text": "L₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      100,
+      -18
+     ],
+     "text": "Figure 7"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find the system of inequalities.",
+    "answer": "$6x+7y\\le900$, $2x+3y\\le360$, $x\\ge0$, $y\\ge0$",
+    "steps": [
+     "$L_2$ passes through $(180,0)$ and $(45,90)$: slope $=\\dfrac{90-0}{45-180}=-\\dfrac23$, so $L_2$: $y=-\\dfrac23(x-180)$, i.e. $2x+3y=360$.",
+     "The shaded region lies below both lines and in the first quadrant: $6x+7y\\le900$, $2x+3y\\le360$, $x\\ge0$, $y\\ge0$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "A factory produces two types of wardrobes, $X$ and $Y$. Each wardrobe $X$ requires $6$ man-hours for assembly and $2$ man-hours for packing while each wardrobe $Y$ requires $7$ man-hours for assembly and $3$ man-hours for packing. In a certain month, the factory has $900$ man-hours available for assembly and $360$ man-hours available for packing. The profits for producing a wardrobe $X$ and a wardrobe $Y$ are $\\$440$ and $\\$665$ respectively. A worker claims that the total profit can exceed $\\$80\\,000$ that month. Do you agree? Explain your answer.",
+    "answer": "Disagree (greatest profit $\\$79\\,800$)",
+    "steps": [
+     "Let $x$ and $y$ be the numbers of wardrobes $X$ and $Y$. The constraints are exactly those in (a). Profit $P=440x+665y$.",
+     "At the vertices: $(0,120)$: $P=79\\,800$; $(45,90)$: $P=79\\,650$; $(150,0)$: $P=66\\,000$.",
+     "The greatest profit is $\\$79\\,800<\\$80\\,000$, so I disagree."
+    ]
+   }
+  ]
+ }
+}

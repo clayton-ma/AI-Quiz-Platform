@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     11
+    ]
+   },
+   "AC": {
+    "expr": "[25,25,50,50,25,25,36,100,16,75,75][ti]"
+   },
+   "BC": {
+    "expr": "[20,15,40,30,20,15,30,80,12,60,45][ti]"
+   },
+   "BD": {
+    "expr": "[12,12,24,24,11,10,18,48,8,36,36][ti]"
+   },
+   "DC": {
+    "expr": "BC^2/AC"
+   },
+   "AD": {
+    "expr": "AC - DC"
+   },
+   "rt": {
+    "expr": "abs(BD^2 + DC^2 - BC^2) < 1e-9"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In Figure 1, $D$ is a point lying on $AC$ such that $\\angle BAC=\\angle CBD$.",
+  "figure": {
+   "width": 300,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "C": [
+     "AC",
+     0
+    ],
+    "D": [
+     "AD",
+     0
+    ],
+    "B": [
+     "AD",
+     "BD"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      "AC/2",
+      "-0.12*AC"
+     ],
+     "text": "Figure 1"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle ABC\\sim\\triangle BDC$.",
+    "answer": "AAA",
+    "steps": [
+     "In $\\triangle ABC$ and $\\triangle BDC$: $\\angle BAC=\\angle DBC$ (given), $\\angle ACB=\\angle BCD$ (common $\\angle$).",
+     "$\\angle ABC=\\angle BDC$ ($\\angle$ sum of $\\triangle$), so $\\triangle ABC\\sim\\triangle BDC$ (AAA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Suppose that $AC={{AC}}\\text{ cm}$, $BC={{BC}}\\text{ cm}$ and $BD={{BD}}\\text{ cm}$. Is $\\triangle BCD$ a right-angled triangle? Explain your answer.",
+    "answer": "{{rt ? \"Yes\" : \"No\"}}",
+    "steps": [
+     "From (a), $\\dfrac{DC}{BC}=\\dfrac{BC}{AC}$, so $DC=\\dfrac{ {{BC}}^2}{ {{AC}} }={{DC|frac}}\\text{ cm}$.",
+     "$BD^2+DC^2={{BD^2}}+{{DC^2|frac}}={{BD^2 + DC^2|frac}}$ and $BC^2={{BC^2}}$.",
+     "{{rt ? \"BD² + DC² = BC², so ΔBCD is a right-angled triangle (converse of Pyth. theorem).\" : \"BD² + DC² ≠ BC², and BC is the longest side, so ΔBCD is not a right-angled triangle.\"}}"
+    ]
+   }
+  ]
+ }
+}

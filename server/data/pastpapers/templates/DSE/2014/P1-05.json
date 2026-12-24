@@ -1,0 +1,71 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "s": {
+    "expr": "p*q - 1"
+   },
+   "X": {
+    "expr": "s*d/p"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3,
+   "c": 7,
+   "d": 2
+  },
+  "constraints": [
+   "abs(X - round(X)) < 1e-9",
+   "gcd(gcd(s, c), p) == 1"
+  ],
+  "stem": "Consider the formula ${{p}}({{q}}m+n)=m+{{c}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Make $n$ the subject of the above formula.",
+    "answer": "$n=\\dfrac{ {{c}}-{{s}}m}{ {{p}} }$",
+    "steps": [
+     "${{p*q}}m+{{p}}n=m+{{c}}$",
+     "${{p}}n={{c}}-{{s}}m$",
+     "$n=\\dfrac{ {{c}}-{{s}}m}{ {{p}} }$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the value of $m$ is increased by ${{d}}$, write down the change in the value of $n$.",
+    "answer": "$n$ is decreased by ${{X}}$.",
+    "steps": [
+     "From (a), when $m$ increases by ${{d}}$, $n$ changes by $-\\dfrac{ {{s}}\\times{{d}} }{ {{p}} }={{-X}}$.",
+     "So $n$ is decreased by ${{X}}$."
+    ]
+   }
+  ]
+ }
+}

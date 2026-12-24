@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "l": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "lo": {
+    "expr": "(w - 0.5)*(l - 0.5)"
+   },
+   "hi": {
+    "expr": "(w + 0.5)*(l + 0.5)"
+   }
+  },
+  "original": {
+   "w": 8,
+   "l": 10
+  },
+  "constraints": [
+   "l > w"
+  ],
+  "stem": "The width and the length of a thin rectangular metal sheet are measured as ${{w}}\\text{ cm}$ and ${{l}}\\text{ cm}$ correct to the nearest $\\text{cm}$ respectively. Let $x\\text{ cm}^2$ be the actual area of the metal sheet. Find the range of values of $x$.",
+  "choices": [
+   "${{lo|dp(2)}}\\le x<{{hi|dp(2)}}$",
+   "${{lo|dp(2)}}<x\\le{{hi|dp(2)}}$",
+   "${{w*l - 0.5|dp(1)}}\\le x<{{w*l + 0.5|dp(1)}}$",
+   "${{w*l - 0.5|dp(1)}}<x\\le{{w*l + 0.5|dp(1)}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{w - 0.5}}\\le\\text{width}<{{w + 0.5}}$ and ${{l - 0.5}}\\le\\text{length}<{{l + 0.5}}$",
+   "$({{w - 0.5}})({{l - 0.5}})\\le x<({{w + 0.5}})({{l + 0.5}})$, i.e. ${{lo|dp(2)}}\\le x<{{hi|dp(2)}}$"
+  ]
+ }
+}

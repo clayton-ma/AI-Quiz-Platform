@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 1
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "$a^2{{q - p|sc}}a-{{p*q}}$",
+    "answer": "$(a-{{p}})(a+{{q}})$",
+    "steps": [
+     "$a^2{{q - p|sc}}a-{{p*q}}=(a-{{p}})(a+{{q}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "$ab^2+{{q|coef}}b^2+a^2{{q - p|sc}}a-{{p*q}}$",
+    "answer": "$(a+{{q}})(b^2+a-{{p}})$",
+    "steps": [
+     "$ab^2+{{q|coef}}b^2+a^2{{q - p|sc}}a-{{p*q}}=b^2(a+{{q}})+(a-{{p}})(a+{{q}})$",
+     "$=(a+{{q}})(b^2+a-{{p}})$"
+    ]
+   }
+  ]
+ }
+}

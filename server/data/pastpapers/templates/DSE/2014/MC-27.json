@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "n": {
+    "expr": "m*(m - 1)"
+   }
+  },
+  "original": {
+   "m": 5
+  },
+  "stem": "A box contains $m$ yellow balls and ${{n}}$ black balls. If a ball is randomly drawn from the box, then the probability of drawing a yellow ball is $\\dfrac1m$. Find the value of $m$.",
+  "choices": [
+   {
+    "text": "${{m - 1}}$",
+    "value": "m - 1"
+   },
+   {
+    "text": "${{m}}$",
+    "value": "m"
+   },
+   {
+    "text": "${{n - m}}$",
+    "value": "n - m"
+   },
+   {
+    "text": "${{n + m}}$",
+    "value": "n + m"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac{m}{m+{{n}}}=\\dfrac1m\\Rightarrow m^2=m+{{n}}\\Rightarrow m^2-m-{{n}}=0$",
+   "$(m-{{m}})(m+{{m - 1}})=0$, and $m>0$, so $m={{m}}$."
+  ]
+ }
+}

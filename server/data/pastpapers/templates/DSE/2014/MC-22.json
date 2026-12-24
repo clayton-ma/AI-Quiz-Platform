@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "cs": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "n": {
+    "expr": "[9,5,6,8,10,12,15,18,20][ti]"
+   },
+   "D": {
+    "expr": "[100,36,60,90,108,120,132,140,144][ti]"
+   },
+   "ext": {
+    "expr": "360/n"
+   },
+   "tI": {
+    "expr": "cs != 2"
+   },
+   "tII": {
+    "expr": "cs != 1"
+   },
+   "tIII": {
+    "expr": "cs != 0"
+   },
+   "vI": {
+    "expr": "tI ? n : n + 1"
+   },
+   "vII": {
+    "expr": "tII ? ext : 180 - ext"
+   },
+   "vIII": {
+    "expr": "tIII ? n : 2*n"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "cs": 2
+  },
+  "stem": "If an interior angle of a regular $n$-sided polygon is greater than an exterior angle by ${{D}}^\\circ$, which of the following are true?\nI. The value of $n$ is ${{vI}}$.\nII. Each exterior angle of the polygon is ${{vII}}^\\circ$.\nIII. The number of axes of reflectional symmetry of the polygon is ${{vIII}}$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": "cs",
+  "order": "fixed",
+  "steps": [
+   "Let each exterior angle be $x$. Then $(180^\\circ-x)-x={{D}}^\\circ\\Rightarrow x={{ext}}^\\circ$, so $n=\\dfrac{360^\\circ}{ {{ext}}^\\circ}={{n}}$.",
+   "I is {{tI ? \"true\" : \"false\"}}; II is {{tII ? \"true\" : \"false\"}}; a regular ${{n}}$-sided polygon has ${{n}}$ axes of reflectional symmetry, so III is {{tIII ? \"true\" : \"false\"}}."
+  ]
+ }
+}

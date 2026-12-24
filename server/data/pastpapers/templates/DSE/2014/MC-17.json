@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "S1": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "S2": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "ABD": {
+    "expr": "S1*p/q"
+   },
+   "t": {
+    "expr": "(S2*q/S1 + p + q)/q"
+   },
+   "ACE": {
+    "expr": "(p + q)*t*S1/q"
+   },
+   "ans": {
+    "expr": "ACE - S1 - S2"
+   },
+   "D1": {
+    "expr": "ans - S1 - S2"
+   },
+   "D2": {
+    "expr": "ans - ABD"
+   },
+   "D3": {
+    "expr": "S1 + S2 + ABD"
+   },
+   "Ey": {
+    "expr": "0.8*(p + q)"
+   },
+   "Dy": {
+    "expr": "Ey/t"
+   },
+   "dx": {
+    "expr": "p + 0.45*(p + q)/t"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "S1": 4,
+   "S2": 8
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(ABD - round(ABD)) < 1e-9",
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9",
+   "D1 > 0"
+  ],
+  "stem": "In the figure, $B$ is a point lying on $AC$ such that $AB:BC={{p}}:{{q}}$. It is given that $AE\\parallel BD$. If the area of $\\triangle BCD$ and the area of $\\triangle CDE$ are ${{S1}}\\text{ cm}^2$ and ${{S2}}\\text{ cm}^2$ respectively, then the area of the trapezium $ABDE$ is",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "p",
+     0
+    ],
+    "C": [
+     "p + q",
+     0
+    ],
+    "D": [
+     "dx",
+     "Dy"
+    ],
+    "E": [
+     "t*(dx - p)",
+     "Ey"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D3}}\\text{ cm}^2$",
+    "value": "D3"
+   },
+   {
+    "text": "${{D1}}\\text{ cm}^2$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}^2$",
+    "value": "D2"
+   },
+   {
+    "text": "${{ans}}\\text{ cm}^2$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\triangle ABD$ and $\\triangle CBD$ have the same height from $D$: area of $\\triangle ABD={{S1}}\\times\\dfrac{ {{p}} }{ {{q}} }={{ABD}}\\text{ cm}^2$.",
+   "Let the heights of $D$ and $E$ above $AC$ be $h_D$ and $h_E$. Then $\\dfrac12({{q}})h_D={{S1}}$, and $AE\\parallel BD$ with area of $\\triangle CDE={{S2}}$ gives $\\dfrac{h_E}{h_D}={{t|frac}}$.",
+   "Area of $\\triangle ACE=\\dfrac12({{p + q}})h_E={{ACE}}\\text{ cm}^2$",
+   "Area of $ABDE={{ACE}}-{{S1}}-{{S2}}={{ans}}\\text{ cm}^2$"
+  ]
+ }
+}

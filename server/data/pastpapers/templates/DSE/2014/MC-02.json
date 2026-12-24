@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 5
+  },
+  "stem": "$u^2-v^2-{{k}}u+{{k}}v=$",
+  "choices": [
+   "$(u-v)(u+v-{{k}})$",
+   "$(u-v)(u+v+{{k}})$",
+   "$(u+v)(u-v-{{k}})$",
+   "$(u+v)(u-v+{{k}})$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$u^2-v^2-{{k}}u+{{k}}v=(u-v)(u+v)-{{k}}(u-v)$",
+   "$=(u-v)(u+v-{{k}})$"
+  ]
+ }
+}

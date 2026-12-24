@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     8,
+     16
+    ]
+   },
+   "g": {
+    "int": [
+     8,
+     18
+    ]
+   },
+   "ans": {
+    "expr": "combinations(b, 2)*combinations(g, 3)"
+   },
+   "D1": {
+    "expr": "combinations(b, 3)*combinations(g, 2)"
+   },
+   "D2": {
+    "expr": "combinations(b + g, 5)"
+   },
+   "D3": {
+    "expr": "b*(b - 1)*g*(g - 1)*(g - 2)"
+   }
+  },
+  "original": {
+   "b": 13,
+   "g": 17
+  },
+  "constraints": [
+   "b != g",
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "There are ${{b}}$ boys and ${{g}}$ girls in a class. If a team of $2$ boys and $3$ girls is selected from the class to participate in a voluntary service, how many different teams can be formed?",
+  "choices": [
+   {
+    "text": "${{D1|sep}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D2|sep}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3|sep}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of teams $=C^{ {{b}} }_2\\times C^{ {{g}} }_3={{combinations(b, 2)}}\\times{{combinations(g, 3)}}={{ans|sep}}$"
+  ]
+ }
+}

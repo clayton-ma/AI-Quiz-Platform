@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "p": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "b": {
+    "expr": "q*s"
+   },
+   "c": {
+    "expr": "p*s"
+   },
+   "T": {
+    "expr": "(m*q + n*p)*s"
+   },
+   "D1": {
+    "expr": "T*q/(m*p + n*q)"
+   },
+   "D2": {
+    "expr": "T*p/(m*p + n*q)"
+   }
+  },
+  "original": {
+   "m": 2,
+   "n": 3,
+   "p": 5,
+   "q": 4,
+   "s": 22
+  },
+  "constraints": [
+   "p != q",
+   "gcd(p, q) == 1",
+   "abs(D1 - round(D1)) < 1e-9",
+   "abs(D2 - round(D2)) < 1e-9",
+   "abs((b) - (c)) > 1e-9",
+   "abs((b) - (D1)) > 1e-9",
+   "abs((b) - (D2)) > 1e-9",
+   "abs((c) - (D1)) > 1e-9",
+   "abs((c) - (D2)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9"
+  ],
+  "stem": "The price of ${{m}}$ bowls and ${{n}}$ cups is $\\${{T}}$. If the price of ${{p}}$ bowls and the price of ${{q}}$ cups are the same, then the price of a bowl is",
+  "choices": [
+   {
+    "text": "$\\${{b}}$",
+    "value": "b"
+   },
+   {
+    "text": "$\\${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "$\\${{c}}$",
+    "value": "c"
+   },
+   {
+    "text": "$\\${{D2}}$",
+    "value": "D2"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the prices of a bowl and a cup be $\\$x$ and $\\$y$. Then ${{p}}x={{q}}y$, so $y=\\dfrac{ {{p}} }{ {{q}} }x$.",
+   "${{m}}x+{{n}}\\left(\\dfrac{ {{p}} }{ {{q}} }x\\right)={{T}}\\Rightarrow\\dfrac{ {{m*q + n*p}} }{ {{q}} }x={{T}}\\Rightarrow x={{b}}$"
+  ]
+ }
+}

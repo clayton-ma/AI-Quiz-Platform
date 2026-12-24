@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -6,
+     6
+    ],
+    "not": [
+     0
+    ]
+   },
+   "u": {
+    "int": [
+     -8,
+     8
+    ]
+   },
+   "v": {
+    "int": [
+     -8,
+     8
+    ]
+   },
+   "s": {
+    "int": [
+     -5,
+     5
+    ],
+    "not": [
+     0
+    ]
+   },
+   "F": {
+    "int": [
+     -250,
+     -40
+    ]
+   },
+   "j": {
+    "expr": "v + s*(h - u)"
+   },
+   "k": {
+    "expr": "-2*j"
+   }
+  },
+  "original": {
+   "h": 4,
+   "u": 6,
+   "v": -5,
+   "s": -4,
+   "F": -214
+  },
+  "constraints": [
+   "u != h",
+   "k != 0",
+   "abs((k) - (s)) > 1e-9",
+   "abs((k) - (-k)) > 1e-9",
+   "abs((k) - (-2*k)) > 1e-9",
+   "abs((s) - (-k)) > 1e-9",
+   "abs((s) - (-2*k)) > 1e-9",
+   "abs((-k) - (-2*k)) > 1e-9"
+  ],
+  "stem": "If a diameter of the circle $x^2+y^2{{-2*h|sc}}x+ky{{F|signed}}=0$ passes through the point $({{u}},{{v}})$ and the slope of the diameter is ${{s}}$, then $k=$",
+  "choices": [
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{s}}$",
+    "value": "s"
+   },
+   {
+    "text": "${{-k}}$",
+    "value": "-k"
+   },
+   {
+    "text": "${{-2*k}}$",
+    "value": "-2*k"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "The centre is $\\left({{h}},-\\dfrac k2\\right)$, which lies on the diameter.",
+   "$\\dfrac{-\\frac k2-({{v}})}{ {{h}}-({{u}}) }={{s}}\\Rightarrow-\\dfrac k2={{j}}\\Rightarrow k={{k}}$"
+  ]
+ },
+ "notes": "Distractors C and D differ from the paper."
+}

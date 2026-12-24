@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "m": 1
+  },
+  "stem": "Let $a$ be a constant. If the quadratic equation $x^2+ax+{{m|coef}}a={{m^2}}$ has equal roots, then $a=$",
+  "choices": [
+   "${{-m}}$",
+   "${{2*m}}$",
+   "$0$ or ${{-4*m}}$",
+   "$0$ or ${{4*m}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x^2+ax+{{m|coef}}a-{{m^2}}=0$ has equal roots, so $\\Delta=a^2-4({{m|coef}}a-{{m^2}})=0$.",
+   "$a^2-{{4*m}}a+{{4*m^2}}=0\\Rightarrow(a-{{2*m}})^2=0\\Rightarrow a={{2*m}}$"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "v": {
+    "expr": "s^2"
+   }
+  },
+  "original": {
+   "s": 3,
+   "c": 14
+  },
+  "constraints": [
+   "c > v",
+   "abs((c - v) - (v)) > 1e-9",
+   "abs((c - v) - (c + v)) > 1e-9",
+   "abs((c - v) - ((c - s)^2)) > 1e-9",
+   "abs((v) - (c + v)) > 1e-9",
+   "abs((v) - ((c - s)^2)) > 1e-9",
+   "abs((c + v) - ((c - s)^2)) > 1e-9"
+  ],
+  "stem": "If the variance of the four numbers $a$, $b$, $c$ and $d$ is ${{v}}$, then the variance of the four numbers ${{c}}-a$, ${{c}}-b$, ${{c}}-c$ and ${{c}}-d$ is",
+  "choices": [
+   {
+    "text": "${{c - v}}$",
+    "value": "c - v"
+   },
+   {
+    "text": "${{v}}$",
+    "value": "v"
+   },
+   {
+    "text": "${{c + v}}$",
+    "value": "c + v"
+   },
+   {
+    "text": "${{(c - s)^2}}$",
+    "value": "(c - s)^2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Multiplying each number by $-1$ multiplies the variance by $(-1)^2=1$, and adding ${{c}}$ to each number does not change the variance.",
+   "New variance $={{v}}$"
+  ]
+ }
+}

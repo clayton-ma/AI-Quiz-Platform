@@ -1,0 +1,202 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     120,
+     180
+    ],
+    "step": 10
+   },
+   "o": {
+    "int": [
+     30,
+     70
+    ],
+    "step": 10
+   },
+   "w": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "t": {
+    "expr": "270 - c - o"
+   },
+   "C": {
+    "expr": "c*w/10"
+   },
+   "ans": {
+    "expr": "C*t/c"
+   },
+   "Do": {
+    "expr": "C*t/360"
+   },
+   "Dm": {
+    "expr": "C*90/c"
+   },
+   "Dr": {
+    "expr": "C/4"
+   },
+   "a1": {
+    "expr": "180 - t"
+   },
+   "a2": {
+    "expr": "o - 90"
+   }
+  },
+  "original": {
+   "c": 160,
+   "o": 50,
+   "w": 15
+  },
+  "constraints": [
+   "t >= 30",
+   "t != o",
+   "t != 90",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(Do - round(Do)) < 1e-9",
+   "abs(Dm - round(Dm)) < 1e-9",
+   "abs(Dr - round(Dr)) < 1e-9",
+   "abs((ans) - (Do)) > 1e-9",
+   "abs((ans) - (Dm)) > 1e-9",
+   "abs((ans) - (Dr)) > 1e-9",
+   "abs((Do) - (Dm)) > 1e-9",
+   "abs((Do) - (Dr)) > 1e-9",
+   "abs((Dm) - (Dr)) > 1e-9"
+  ],
+  "stem": "The pie chart below shows the expenditure of John in a certain week. John spends $\\${{C}}$ on clothing that week. Find his expenditure on transportation that week.",
+  "figure": {
+   "width": 250,
+   "axes": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P1": [
+     "cosd(a1)",
+     "sind(a1)"
+    ],
+    "P2": [
+     "cosd(a2)",
+     "sind(a2)"
+    ],
+    "P3": [
+     0,
+     -1
+    ],
+    "P4": [
+     -1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P1"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P2"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P3"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P4"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "P2",
+     "to": "P1",
+     "label": "{{c}}°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "P3",
+     "to": "P2",
+     "label": "{{o}}°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "P4",
+     "to": "P3",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.6*cosd(a1 - c/2)",
+      "0.6*sind(a1 - c/2)"
+     ],
+     "text": "Clothing"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.6*cosd(180 - t/2)",
+      "0.6*sind(180 - t/2)"
+     ],
+     "text": "Transportation"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      -0.45
+     ],
+     "text": "Meals"
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.7*cosd(a2 - o/2)",
+      "0.7*sind(a2 - o/2)"
+     ],
+     "text": "Others"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "$\\${{Do}}$",
+    "value": "Do"
+   },
+   {
+    "text": "$\\${{Dr}}$",
+    "value": "Dr"
+   },
+   {
+    "text": "$\\${{ans}}$",
+    "value": "ans"
+   },
+   {
+    "text": "$\\${{Dm}}$",
+    "value": "Dm"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Angle of transportation $=360^\\circ-{{c}}^\\circ-90^\\circ-{{o}}^\\circ={{t}}^\\circ$",
+   "Expenditure on transportation $=\\${{C}}\\times\\dfrac{ {{t}}^\\circ}{ {{c}}^\\circ}=\\${{ans}}$"
+  ]
+ }
+}

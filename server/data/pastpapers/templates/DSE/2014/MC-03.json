@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "sh": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "q": {
+    "expr": "p + 1"
+   },
+   "c": {
+    "expr": "b + p*(b - a)"
+   }
+  },
+  "original": {
+   "p": 2,
+   "a": 1,
+   "b": 2,
+   "sh": 1
+  },
+  "constraints": [
+   "b != a",
+   "c > 0",
+   "p - sh >= 1"
+  ],
+  "stem": "If $p$ and $q$ are constants such that $px(x-{{a}})+x^2\\equiv qx(x-{{b}})+{{c|coef}}x$, then $p=$",
+  "choices": [
+   "${{p - sh}}$",
+   "${{p + 1 - sh}}$",
+   "${{p + 2 - sh}}$",
+   "${{p + 3 - sh}}$"
+  ],
+  "correct": "sh",
+  "order": "fixed",
+  "steps": [
+   "$px(x-{{a}})+x^2=(p+1)x^2-{{a|coef}}px$ and $qx(x-{{b}})+{{c|coef}}x=qx^2+({{c}}-{{b}}q)x$",
+   "Compare coefficients: $p+1=q$ and $-{{a|coef}}p={{c}}-{{b}}q$.",
+   "$-{{a|coef}}p={{c}}-{{b}}(p+1)\\Rightarrow {{b - a}}p={{c - b}}\\Rightarrow p={{p}}$"
+  ]
+ }
+}

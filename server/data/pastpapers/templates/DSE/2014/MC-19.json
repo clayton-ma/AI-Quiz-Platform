@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$(\\cos(90^\\circ+\\theta)+1)(\\sin(360^\\circ-\\theta)-1)=$",
+  "choices": [
+   "$-\\cos^2\\theta$",
+   "$-\\sin^2\\theta$",
+   "$\\cos^2\\theta$",
+   "$\\sin^2\\theta$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos(90^\\circ+\\theta)=-\\sin\\theta$ and $\\sin(360^\\circ-\\theta)=-\\sin\\theta$",
+   "Expression $=(1-\\sin\\theta)(-\\sin\\theta-1)=-(1-\\sin^2\\theta)=-\\cos^2\\theta$"
+  ]
+ }
+}

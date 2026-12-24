@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "c": 2
+  },
+  "stem": "If $\\beta$ is a real number, then $\\dfrac{\\beta^2+{{c^2}}}{\\beta+{{c}}i}=$",
+  "choices": [
+   "$\\beta-{{c}}i$",
+   "$\\beta+{{c}}i$",
+   "${{c}}-\\beta i$",
+   "${{c}}+\\beta i$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\beta^2+{{c^2}}=(\\beta+{{c}}i)(\\beta-{{c}}i)$",
+   "So $\\dfrac{\\beta^2+{{c^2}}}{\\beta+{{c}}i}=\\beta-{{c}}i$"
+  ]
+ }
+}

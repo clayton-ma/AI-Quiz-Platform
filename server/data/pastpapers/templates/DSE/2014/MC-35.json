@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "V": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "k": {
+    "expr": "V + a*h^2"
+   }
+  },
+  "original": {
+   "a": 3,
+   "h": 1,
+   "V": 7
+  },
+  "constraints": [
+   "abs((h) - (a)) > 1e-9",
+   "abs((h) - (V - a*h^2)) > 1e-9",
+   "abs((h) - (k)) > 1e-9",
+   "abs((a) - (V - a*h^2)) > 1e-9",
+   "abs((a) - (k)) > 1e-9",
+   "abs((V - a*h^2) - (k)) > 1e-9"
+  ],
+  "stem": "Let $f(x)={{a}}x^2-{{2*a*h}}x+k$, where $k$ is a constant. If the $y$-coordinate of the vertex of the graph of $y=f(x)$ is ${{V}}$, then $k=$",
+  "choices": [
+   {
+    "text": "${{h}}$",
+    "value": "h"
+   },
+   {
+    "text": "${{a}}$",
+    "value": "a"
+   },
+   {
+    "text": "${{V - a*h^2}}$",
+    "value": "V - a*h^2"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$f(x)={{a}}(x^2-{{2*h}}x)+k={{a}}(x-{{h}})^2+k-{{a*h^2}}$",
+   "The vertex is $({{h}},k-{{a*h^2}})$, so $k-{{a*h^2}}={{V}}\\Rightarrow k={{k}}$"
+  ]
+ }
+}

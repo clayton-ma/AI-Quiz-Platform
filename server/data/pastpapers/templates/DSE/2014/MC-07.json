@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     4,
+     24
+    ]
+   },
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "L": {
+    "expr": "c/p"
+   },
+   "U": {
+    "expr": "c/q"
+   }
+  },
+  "original": {
+   "c": 6,
+   "p": 3,
+   "q": 2
+  },
+  "constraints": [
+   "mod(c, p) == 0",
+   "mod(c, q) == 0",
+   "p != q"
+  ],
+  "stem": "The solution of $-{{p}}x<{{c}}<{{q}}x$ is",
+  "choices": [
+   "$x>{{-L}}$",
+   "$x>0$",
+   "$x>{{U}}$",
+   "${{-L}}<x<{{U}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$-{{p}}x<{{c}}\\Rightarrow x>{{-L}}$",
+   "${{c}}<{{q}}x\\Rightarrow x>{{U}}$",
+   "Both must hold (\"and\"): $x>{{U}}$"
+  ]
+ }
+}

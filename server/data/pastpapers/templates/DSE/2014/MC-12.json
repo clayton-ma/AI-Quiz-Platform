@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p1": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q1": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "p2": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q2": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "p3": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "q3": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "ra": {
+    "expr": "p1/q1"
+   },
+   "rb": {
+    "expr": "p2/q2"
+   },
+   "rc": {
+    "expr": "p3/q3"
+   },
+   "ix": {
+    "expr": "(ra < rb and rb < rc) ? 0 : ((ra < rc and rc < rb) ? 1 : ((rb < ra and ra < rc) ? 2 : ((rb < rc and rc < ra) ? 3 : -1)))"
+   }
+  },
+  "original": {
+   "p1": 4,
+   "q1": 5,
+   "p2": 5,
+   "q2": 7,
+   "p3": 7,
+   "q3": 9
+  },
+  "constraints": [
+   "p1 < q1",
+   "p2 < q2",
+   "p3 < q3",
+   "ix >= 0",
+   "gcd(p1, q1) == 1",
+   "gcd(p2, q2) == 1",
+   "gcd(p3, q3) == 1"
+  ],
+  "stem": "It is given that $\\dfrac{ {{p1}} }{ {{q1}}a}=\\dfrac{ {{p2}} }{ {{q2}}b}=\\dfrac{ {{p3}} }{ {{q3}}c}$, where $a$, $b$ and $c$ are positive numbers. Which of the following is true?",
+  "choices": [
+   "$a<b<c$",
+   "$a<c<b$",
+   "$b<a<c$",
+   "$b<c<a$"
+  ],
+  "correct": "ix",
+  "order": "fixed",
+  "steps": [
+   "Let each ratio be $\\dfrac1k$ ($k>0$). Then $a=\\dfrac{ {{p1}} }{ {{q1}} }k$, $b=\\dfrac{ {{p2}} }{ {{q2}} }k$, $c=\\dfrac{ {{p3}} }{ {{q3}} }k$.",
+   "$\\dfrac{ {{p1}} }{ {{q1}} }\\approx {{ra|dp(3)}}$, $\\dfrac{ {{p2}} }{ {{q2}} }\\approx {{rb|dp(3)}}$, $\\dfrac{ {{p3}} }{ {{q3}} }\\approx {{rc|dp(3)}}$, so the order follows."
+  ]
+ }
+}

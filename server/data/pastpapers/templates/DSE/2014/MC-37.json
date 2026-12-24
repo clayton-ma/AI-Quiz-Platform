@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $m>1$, which of the following are geometric sequences?\nI. $2^m,\\ 2^{2m},\\ 2^{3m},\\ 2^{4m}$\nII. $m,\\ 2m^2,\\ 3m^4,\\ 4m^8$\nIII. $\\log m,\\ \\log m^2,\\ \\log m^4,\\ \\log m^8$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: each term is $2^m$ times the previous one, so it is geometric.",
+   "II: $\\dfrac{2m^2}{m}=2m$ but $\\dfrac{3m^4}{2m^2}=\\dfrac32m^2$, which are not equal for $m>1$, so it is not geometric.",
+   "III: the terms are $\\log m,2\\log m,4\\log m,8\\log m$ ($\\log m\\ne0$), common ratio $2$, so it is geometric."
+  ]
+ }
+}

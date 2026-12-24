@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "h": {
+    "int": [
+     4,
+     20
+    ]
+   },
+   "a": {
+    "expr": "[8,15,6,8,5,12,9,7,20,12][ti]"
+   },
+   "b": {
+    "expr": "[15,8,8,6,12,5,12,24,21,16][ti]"
+   },
+   "c": {
+    "expr": "sqrt(a^2 + b^2)"
+   },
+   "ans": {
+    "expr": "h*c/(a*b)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "h": 8
+  },
+  "constraints": [
+   "abs((h/b) - (b/h)) > 1e-9",
+   "abs((h/b) - (1/ans)) > 1e-9",
+   "abs((h/b) - (ans)) > 1e-9",
+   "abs((b/h) - (1/ans)) > 1e-9",
+   "abs((b/h) - (ans)) > 1e-9",
+   "abs((1/ans) - (ans)) > 1e-9"
+  ],
+  "stem": "In the figure, $AB$ is a vertical pole standing on the horizontal ground $BCD$, where $\\angle CBD=90^\\circ$. If the angle between the plane $ACD$ and the horizontal ground is $\\theta$, then $\\tan\\theta=$",
+  "figure": {
+   "width": 240,
+   "axes": false,
+   "points": {
+    "A": [
+     0,
+     3.2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     -2.6,
+     -1.1
+    ],
+    "D": [
+     3.2,
+     -1.3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      1.6
+     ],
+     "text": "{{h}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      -0.2
+     ],
+     "text": "{{a}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -0.3
+     ],
+     "text": "{{b}} m"
+    }
+   ]
+  },
+  "choices": [
+   "${{h/b|frac}}$",
+   "${{b/h|frac}}$",
+   "${{1/ans|frac}}$",
+   "${{ans|frac}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$CD=\\sqrt{ {{a}}^2+{{b}}^2}={{c}}\\text{ m}$. Let $E$ be the foot of the perpendicular from $B$ to $CD$; then $AE\\perp CD$ and $\\theta=\\angle AEB$.",
+   "$BE=\\dfrac{ {{a}}\\times{{b}} }{ {{c}} }={{a*b/c|frac}}\\text{ m}$ (area of $\\triangle BCD$)",
+   "$\\tan\\theta=\\dfrac{AB}{BE}=\\dfrac{ {{h}} }{ {{a*b/c|frac}} }={{ans|frac}}$"
+  ]
+ }
+}
