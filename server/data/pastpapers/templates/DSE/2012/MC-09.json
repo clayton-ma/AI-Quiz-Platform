@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "P0": {
+    "expr": "k*c - b"
+   },
+   "Q0": {
+    "expr": "a + k*d"
+   },
+   "g": {
+    "expr": "gcd(P0, Q0)"
+   },
+   "p": {
+    "expr": "P0/g"
+   },
+   "q": {
+    "expr": "Q0/g"
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 5,
+   "c": 3,
+   "d": 2,
+   "k": 7
+  },
+  "constraints": [
+   "P0 > 0",
+   "p != q",
+   "p <= 15",
+   "q <= 15"
+  ],
+  "stem": "If $x$ and $y$ are non-zero numbers such that $\\dfrac{ {{a}}x+{{b}}y}{ {{c}}y-{{d|coef}}x}={{k}}$, then $x:y=$",
+  "choices": [
+   "${{p}}:{{q}}$.",
+   "${{p}}:{{q + 2*p}}$.",
+   "${{q}}:{{p}}$.",
+   "${{q + 2*p}}:{{p}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{a}}x+{{b}}y={{k*c}}y-{{k*d}}x$",
+   "${{Q0}}x={{P0}}y$",
+   "$x:y={{P0}}:{{Q0}}={{p}}:{{q}}$"
+  ]
+ }
+}

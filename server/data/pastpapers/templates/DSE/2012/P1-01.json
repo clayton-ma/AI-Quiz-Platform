@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "b": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "a": 12,
+   "b": 8,
+   "c": 3
+  },
+  "constraints": [
+   "b > c"
+  ],
+  "stem": "Simplify $\\dfrac{m^{ {{-a}} }n^{ {{b}} } }{n^{ {{c}} } }$ and express your answer with positive indices.",
+  "answer": "$\\dfrac{n^{ {{b - c}} } }{m^{ {{a}} } }$",
+  "steps": [
+   "$\\dfrac{m^{ {{-a}} }n^{ {{b}} } }{n^{ {{c}} } }=m^{ {{-a}} }n^{ {{b - c}} }=\\dfrac{n^{ {{b - c}} } }{m^{ {{a}} } }$"
+  ]
+ }
+}

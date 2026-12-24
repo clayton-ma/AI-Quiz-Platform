@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the radius of the circle and the coordinates of the centre are $r$ and $(h,k)$ respectively. Which of the following are true?\nI. $h+k>0$\nII. $r-h>0$\nIII. $r-k>0$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "view": [
+    -3.5,
+    1.5,
+    -0.6,
+    4.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      -1.2,
+      2.6
+     ],
+     "r": 1.8
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The centre is in quadrant II, so $h<0$ and $k>0$.",
+   "The circle cuts the $y$-axis, so $|h|<r$. It does not touch the $x$-axis, so $k>r$.",
+   "I: $k>r>|h|$, so $h+k>0$. True.",
+   "II: $h<0<r$, so $r-h>0$. True.",
+   "III: $k>r$, so $r-k<0$. False."
+  ]
+ }
+}

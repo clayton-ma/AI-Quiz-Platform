@@ -1,0 +1,165 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "S": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "u": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "s": {
+    "expr": "u == 1 ? 1 : 2"
+   },
+   "t": {
+    "expr": "u == 1 ? 1 : 1"
+   },
+   "ans": {
+    "expr": "(p + q)*2*S*s/(p*t)"
+   },
+   "GAE": {
+    "expr": "S*((s + t)/t)^2"
+   },
+   "D2": {
+    "expr": "2*(GAE - S)"
+   },
+   "D3": {
+    "expr": "(p + q)*S"
+   },
+   "h": {
+    "expr": "0.55*(p + q)"
+   },
+   "dx": {
+    "expr": "0.35*(p + q)"
+   },
+   "G": {
+    "expr": "1 + t/s"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 4,
+   "S": 3,
+   "u": 1
+  },
+  "constraints": [
+   "gcd(p, q) == 1",
+   "7*p*(s + t)/t <= 6*(p + q)",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs((ans) - (GAE)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((GAE) - (D2)) > 1e-9",
+   "abs((GAE) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$ and $F$ are points lying on $AB$ and $CD$ respectively. $AD$ produced and $EF$ produced meet at $G$. It is given that $DF:FC={{p}}:{{q}}$ and $AD:DG={{s}}:{{t}}$. If the area of $\\triangle DFG$ is ${{S}}\\text{ cm}^2$, then the area of the parallelogram $ABCD$ is",
+  "figure": {
+   "width": 230,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "p + q",
+     0
+    ],
+    "D": [
+     "dx",
+     "h"
+    ],
+    "C": [
+     "dx + p + q",
+     "h"
+    ],
+    "F": [
+     "dx + p",
+     "h"
+    ],
+    "G": [
+     "G*dx",
+     "G*h"
+    ],
+    "E": [
+     "p*(s + t)/t",
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{GAE}}\\text{ cm}^2$.",
+    "value": "GAE"
+   },
+   {
+    "text": "${{ans}}\\text{ cm}^2$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}^2$.",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}^2$.",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $DF={{p}}k$; then $CD=AB={{p + q}}k$. Let $h$ be the height of $ABCD$ (from $DC$ to $AB$).",
+   "The height of $\\triangle DFG$ from $G$ is $\\dfrac{DG}{AD}h=\\dfrac{ {{t}} }{ {{s}} }h$, so $\\dfrac12({{p}}k)\\left(\\dfrac{ {{t}} }{ {{s}} }h\\right)={{S}}$ and $kh={{2*S*s/(p*t)|frac}}$.",
+   "Area of $ABCD=({{p + q}}k)h={{p + q}}\\times {{2*S*s/(p*t)|frac}}={{ans}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

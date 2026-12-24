@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     5,
+     2,
+     4,
+     10,
+     3
+    ]
+   },
+   "F": {
+    "expr": "n == 5 ? 20 : (n == 2 ? 50 : (n == 4 ? 25 : (n == 10 ? 10 : 34)))"
+   }
+  },
+  "original": {
+   "n": 5
+  },
+  "stem": "$9\\bigstar\\blacklozenge$ is a 3-digit number, where $\\bigstar$ and $\\blacklozenge$ are integers from $0$ to $9$ inclusive. Find the probability that the 3-digit number is divisible by ${{n}}$.",
+  "choices": [
+   {
+    "text": "${{F/100|frac}}$",
+    "value": "F/100"
+   },
+   {
+    "text": "${{(F + 1)/99|frac}}$",
+    "value": "(F + 1)/99"
+   },
+   {
+    "text": "${{F/99|frac}}$",
+    "value": "F/99"
+   },
+   {
+    "text": "${{(F - 1)/100|frac}}$",
+    "value": "(F - 1)/100"
+   }
+  ],
+  "correct": 0,
+  "order": "shuffle",
+  "steps": [
+   "There are $10\\times10=100$ possible numbers from $900$ to $999$.",
+   "Exactly ${{F}}$ of them are divisible by ${{n}}$.",
+   "Required probability $=\\dfrac{ {{F}} }{100}={{F/100|frac}}$"
+  ]
+ },
+ "notes": "Distractors are built from the count of favourable outcomes."
+}

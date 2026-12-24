@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 8,
+   "c": 1
+  },
+  "constraints": [
+   "gcd(gcd(p, q - 1), q*c) == 1"
+  ],
+  "stem": "Make $a$ the subject of the formula $\\dfrac{ {{p}}a+b}{ {{q}} }=b-{{c}}$.",
+  "answer": "$a=\\dfrac{ {{q - 1}}b-{{q*c}} }{ {{p}} }$",
+  "steps": [
+   "${{p}}a+b={{q}}b-{{q*c}}$",
+   "${{p}}a={{q - 1}}b-{{q*c}}$",
+   "$a=\\dfrac{ {{q - 1}}b-{{q*c}} }{ {{p}} }$"
+  ]
+ }
+}

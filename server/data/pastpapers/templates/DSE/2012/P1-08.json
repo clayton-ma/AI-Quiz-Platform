@@ -1,0 +1,135 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "CE": {
+    "int": [
+     6,
+     30
+    ]
+   },
+   "AE": {
+    "expr": "[6, 8, 5, 12, 9, 8, 15][t]"
+   },
+   "BE": {
+    "expr": "[8, 6, 12, 5, 12, 15, 8][t]"
+   },
+   "AB": {
+    "expr": "[10, 10, 13, 13, 15, 17, 17][t]"
+   },
+   "DE": {
+    "expr": "AE*CE/BE"
+   },
+   "ox": {
+    "expr": "(CE - AE)/2"
+   },
+   "oy": {
+    "expr": "(BE - DE)/2"
+   },
+   "R": {
+    "expr": "sqrt((CE + AE)^2/4 + oy^2)"
+   }
+  },
+  "original": {
+   "t": 1,
+   "CE": 20
+  },
+  "constraints": [
+   "abs(DE - round(DE)) < 1e-9",
+   "DE != BE",
+   "CE != AE",
+   "DE >= 4"
+  ],
+  "stem": "In Figure 1, $AB$, $BC$, $CD$ and $AD$ are chords of the circle. $AC$ and $BD$ intersect at $E$. It is given that $BE={{BE}}\\text{ cm}$, $CE={{CE}}\\text{ cm}$ and $DE={{DE}}\\text{ cm}$.",
+  "figure": {
+   "width": 260,
+   "caption": "Figure 1",
+   "points": {
+    "A": [
+     "-AE",
+     0
+    ],
+    "C": [
+     "CE",
+     0
+    ],
+    "B": [
+     0,
+     "BE"
+    ],
+    "D": [
+     0,
+     "-DE"
+    ],
+    "E": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      "ox",
+      "oy"
+     ],
+     "r": "R"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Write down a pair of similar triangles in Figure 1. Also find $AE$.",
+    "answer": "$\\triangle ABE\\sim\\triangle DCE$; $AE={{AE}}\\text{ cm}$",
+    "steps": [
+     "$\\angle BAE=\\angle CDE$ and $\\angle ABE=\\angle DCE$ ($\\angle$s in the same segment), so $\\triangle ABE\\sim\\triangle DCE$.",
+     "$\\dfrac{AE}{DE}=\\dfrac{BE}{CE}\\Rightarrow \\dfrac{AE}{ {{DE}} }=\\dfrac{ {{BE}} }{ {{CE}} }\\Rightarrow AE={{AE}}\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Suppose that $AB={{AB}}\\text{ cm}$. Are $AC$ and $BD$ perpendicular to each other? Explain your answer.",
+    "answer": "Yes. $AE^2+BE^2=AB^2$, so $\\angle AEB=90^\\circ$.",
+    "steps": [
+     "$AE^2+BE^2={{AE^2}}+{{BE^2}}={{AB^2}}=AB^2$",
+     "By the converse of Pythagoras' theorem, $\\angle AEB=90^\\circ$, so $AC\\perp BD$."
+    ]
+   }
+  ]
+ }
+}

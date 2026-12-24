@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sd": {
+    "int": [
+     4,
+     15
+    ]
+   },
+   "p": {
+    "choice": [
+     20,
+     10,
+     25,
+     30,
+     50
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "s2": {
+    "expr": "sd*(1 + p/100)"
+   }
+  },
+  "original": {
+   "sd": 10,
+   "p": 20,
+   "c": 5
+  },
+  "stem": "The standard deviation of the test scores obtained by a class of students in a Mathematics test is ${{sd}}$ marks. All the students fail in the test, so the test score of each student is adjusted such that each score is increased by ${{p}}\\%$ and then extra ${{c}}$ marks are added.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the standard deviation of the test scores after the score adjustment.",
+    "answer": "${{s2}}$ marks",
+    "steps": [
+     "Each new score is ${{1 + p/100}}x+{{c}}$, so the new standard deviation $={{1 + p/100}}\\times {{sd}}={{s2}}$ marks."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Is there any change in the standard score of each student due to the score adjustment? Explain your answer.",
+    "answer": "No.",
+    "steps": [
+     "Let $\\mu$ be the original mean. The new mean is ${{1 + p/100}}\\mu+{{c}}$.",
+     "New standard score $=\\dfrac{({{1 + p/100}}x+{{c}})-({{1 + p/100}}\\mu+{{c}})}{ {{1 + p/100}}({{sd}})}=\\dfrac{x-\\mu}{ {{sd}} }$, the same as before. There is no change."
+    ]
+   }
+  ]
+ }
+}

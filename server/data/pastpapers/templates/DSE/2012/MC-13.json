@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$0.032\\,251\\,5=$",
+  "choices": [
+   "$0.032$ (correct to 3 significant figures).",
+   "$0.0322$ (correct to 4 decimal places).",
+   "$0.03225$ (correct to 5 significant figures).",
+   "$0.032252$ (correct to 6 decimal places)."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "To 3 significant figures: $0.0323$; to 4 decimal places: $0.0323$; to 5 significant figures: $0.032252$.",
+   "To 6 decimal places: $0.032252$ (the next digit is $5$). So D is correct."
+  ]
+ }
+}

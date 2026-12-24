@@ -1,0 +1,282 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q1": {
+    "int": [
+     100,
+     140
+    ]
+   },
+   "w1": {
+    "int": [
+     7,
+     15
+    ]
+   },
+   "w2": {
+    "int": [
+     7,
+     25
+    ]
+   },
+   "w3": {
+    "int": [
+     20,
+     45
+    ]
+   },
+   "w4": {
+    "int": [
+     8,
+     40
+    ]
+   },
+   "dd": {
+    "int": [
+     5,
+     40
+    ]
+   },
+   "a": {
+    "expr": "q1 - w1"
+   },
+   "med": {
+    "expr": "q1 + w2"
+   },
+   "b": {
+    "expr": "q1 + w3"
+   },
+   "mx": {
+    "expr": "b + w4"
+   },
+   "nm": {
+    "expr": "mx - dd"
+   }
+  },
+  "original": {
+   "q1": 121,
+   "w1": 8,
+   "w2": 11,
+   "w3": 32,
+   "w4": 28,
+   "dd": 29
+  },
+  "constraints": [
+   "w3 > w2 + 7",
+   "w4 >= 8",
+   "nm < b",
+   "nm > med"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the times taken by a large group of students of an athletic club to finish a $100\\text{ m}$ race:",
+  "figure": {
+   "width": 380,
+   "equal": false,
+   "vary": false,
+   "view": [
+    "a - 12",
+    "mx + 32",
+    -1.4,
+    3
+   ],
+   "axes": false,
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      "a - 8",
+      0
+     ],
+     "to": [
+      "mx + 12",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "mx + 24",
+      0
+     ],
+     "text": "Time (s)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "q1",
+       0.9
+      ],
+      [
+       "b",
+       0.9
+      ],
+      [
+       "b",
+       2.3
+      ],
+      [
+       "q1",
+       2.3
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "med",
+      0.9
+     ],
+     "to": [
+      "med",
+      2.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      1.6
+     ],
+     "to": [
+      "q1",
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "b",
+      1.6
+     ],
+     "to": [
+      "mx",
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "a",
+      0
+     ],
+     "to": [
+      "a",
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "q1",
+      0
+     ],
+     "to": [
+      "q1",
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "med",
+      0
+     ],
+     "to": [
+      "med",
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "b",
+      0
+     ],
+     "to": [
+      "b",
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "mx",
+      0
+     ],
+     "to": [
+      "mx",
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "a",
+      -0.7
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      "q1",
+      -0.7
+     ],
+     "text": "{{q1/10|dp(1)}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "med",
+      -0.7
+     ],
+     "text": "{{med/10|dp(1)}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "b",
+      -0.7
+     ],
+     "text": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      "mx",
+      -0.7
+     ],
+     "text": "{{mx/10|dp(1)}}"
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "The inter-quartile range and the range of the distribution are ${{w3/10|dp(1)}}\\text{ s}$ and ${{(mx - a)/10|dp(1)}}\\text{ s}$ respectively. Find $a$ and $b$.",
+    "answer": "$a={{a/10|dp(1)}}$, $b={{b/10|dp(1)}}$",
+    "steps": [
+     "${{mx/10|dp(1)}}-a={{(mx - a)/10|dp(1)}}\\Rightarrow a={{a/10|dp(1)}}$",
+     "$b-{{q1/10|dp(1)}}={{w3/10|dp(1)}}\\Rightarrow b={{b/10|dp(1)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The students join a training program. It is found that the longest time taken by the students to finish a $100\\text{ m}$ race after the training is ${{dd/10|dp(1)}}\\text{ s}$ less than that before the training. The trainer claims that at least $25\\%$ of the students show improvement in the time taken to finish a $100\\text{ m}$ race after the training. Do you agree? Explain your answer.",
+    "answer": "Yes. The longest time after training, ${{nm/10|dp(1)}}\\text{ s}$, is less than the upper quartile ${{b/10|dp(1)}}\\text{ s}$ before training.",
+    "steps": [
+     "Longest time after training $={{mx/10|dp(1)}}-{{dd/10|dp(1)}}={{nm/10|dp(1)}}\\text{ s}$, which is less than the upper quartile ${{b/10|dp(1)}}\\text{ s}$ before training.",
+     "At least $25\\%$ of the students took at least ${{b/10|dp(1)}}\\text{ s}$ before training, and all of them now take at most ${{nm/10|dp(1)}}\\text{ s}$. So they all improved: the claim is agreed."
+    ]
+   }
+  ]
+ }
+}

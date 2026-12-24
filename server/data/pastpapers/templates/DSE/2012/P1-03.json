@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 3,
+   "c": 7
+  },
+  "stem": "Factorize",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "$x^2-{{2*k}}xy+{{k*k}}y^2$",
+    "answer": "$(x-{{k}}y)^2$",
+    "steps": [
+     "$x^2-{{2*k}}xy+{{k*k}}y^2=(x-{{k}}y)^2$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "$x^2-{{2*k}}xy+{{k*k}}y^2+{{c}}x-{{c*k}}y$",
+    "answer": "$(x-{{k}}y)(x-{{k}}y+{{c}})$",
+    "steps": [
+     "$x^2-{{2*k}}xy+{{k*k}}y^2+{{c}}x-{{c*k}}y=(x-{{k}}y)^2+{{c}}(x-{{k}}y)$",
+     "$=(x-{{k}}y)(x-{{k}}y+{{c}})$"
+    ]
+   }
+  ]
+ }
+}

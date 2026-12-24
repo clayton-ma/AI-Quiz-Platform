@@ -1,0 +1,134 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ang": {
+    "choice": [
+     72,
+     60,
+     90,
+     120,
+     45,
+     36
+    ]
+   },
+   "OA": {
+    "int": [
+     10,
+     40
+    ]
+   },
+   "AC": {
+    "int": [
+     4,
+     20
+    ]
+   },
+   "AB": {
+    "expr": "OA*ang/180"
+   },
+   "CD": {
+    "expr": "(OA + AC)*ang/180"
+   }
+  },
+  "original": {
+   "ang": 72,
+   "OA": 30,
+   "AC": 10
+  },
+  "constraints": [
+   "abs(AB - round(AB)) < 1e-9",
+   "abs(CD - round(CD)) < 1e-9"
+  ],
+  "stem": "In the figure, $OAB$ and $OCD$ are sectors with centre $O$. If $\\overset{\\frown}{AB}={{AB}}\\pi\\text{ cm}$, $\\overset{\\frown}{CD}={{CD}}\\pi\\text{ cm}$ and $OA={{OA}}\\text{ cm}$, then $AC=$",
+  "figure": {
+   "width": 220,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "OA*cosd(270 - ang/2)",
+     "OA*sind(270 - ang/2)"
+    ],
+    "B": [
+     "OA*cosd(270 + ang/2)",
+     "OA*sind(270 + ang/2)"
+    ],
+    "C": [
+     "(OA + AC)*cosd(270 - ang/2)",
+     "(OA + AC)*sind(270 - ang/2)"
+    ],
+    "D": [
+     "(OA + AC)*cosd(270 + ang/2)",
+     "(OA + AC)*sind(270 + ang/2)"
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": "OA",
+     "from": "270 - ang/2",
+     "to": "270 + ang/2"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": "OA + AC",
+     "from": "270 - ang/2",
+     "to": "270 + ang/2"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{AC/2}}\\text{ cm}$.",
+    "value": "AC/2"
+   },
+   {
+    "text": "${{AC}}\\text{ cm}$.",
+    "value": "AC"
+   },
+   {
+    "text": "${{2*AC}}\\text{ cm}$.",
+    "value": "2*AC"
+   },
+   {
+    "text": "${{4*AC}}\\text{ cm}$.",
+    "value": "4*AC"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $\\angle AOB=\\theta$ (in radians). ${{OA}}\\theta={{AB}}\\pi$, so $\\theta=\\dfrac{ {{AB}}\\pi}{ {{OA}} }$.",
+   "$OC\\cdot\\theta={{CD}}\\pi\\Rightarrow OC=\\dfrac{ {{CD}} }{ {{AB}} }\\times {{OA}}={{OA + AC}}\\text{ cm}$",
+   "$AC={{OA + AC}}-{{OA}}={{AC}}\\text{ cm}$"
+  ]
+ }
+}

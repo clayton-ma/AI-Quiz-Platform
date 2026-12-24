@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $m_1$, $r_1$ and $v_1$ be the mean, the range and the variance of a group of numbers $\\{x_1,x_2,x_3,\\ldots,x_{100}\\}$ respectively. If $m_2$, $r_2$ and $v_2$ are the mean, the range and the variance of the group of numbers $\\{x_1,x_2,x_3,\\ldots,x_{100},m_1\\}$ respectively, which of the following must be true?\nI. $m_1=m_2$\nII. $r_1=r_2$\nIII. $v_1=v_2$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $m_2=\\dfrac{100m_1+m_1}{101}=m_1$. True.",
+   "II: $m_1$ lies between the least and the greatest numbers, so the range is unchanged. True.",
+   "III: the sum of squared deviations is unchanged but is divided by $101$ instead of $100$, so $v_2=\\dfrac{100}{101}v_1$, which is not equal to $v_1$ unless $v_1=0$. Not necessarily true."
+  ]
+ }
+}

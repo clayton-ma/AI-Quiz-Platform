@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=a(x+b)^2$, where $a$ and $b$ are constants. Which of the following is true?",
+  "figure": {
+   "width": 220,
+   "equal": false,
+   "view": [
+    -1,
+    4.6,
+    -5,
+    1
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": true,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-(x - 1.8)^2",
+     "domain": [
+      -0.5,
+      4.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      -2.4
+     ],
+     "text": "y = a(x + b)²"
+    }
+   ]
+  },
+  "choices": [
+   "$a>0$ and $b>0$",
+   "$a>0$ and $b<0$",
+   "$a<0$ and $b>0$",
+   "$a<0$ and $b<0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The graph opens downwards, so $a<0$.",
+   "The vertex $(-b,0)$ is on the positive $x$-axis, so $-b>0$, i.e. $b<0$."
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "c": {
+    "expr": "b - a"
+   },
+   "e": {
+    "expr": "a^2 + b^2 - 2*s^2"
+   }
+  },
+  "original": {
+   "a": -1,
+   "b": 2,
+   "s": 3
+  },
+  "constraints": [
+   "a != 0",
+   "b != 0",
+   "c != 0",
+   "e != 0",
+   "abs(c) != 2*s"
+  ],
+  "stem": "Find the range of values of $k$ such that the circle $x^2+y^2{{-2*a|signed}}x{{-2*b|signed}}y{{e|signed}}=0$ and the straight line $x-y+k=0$ intersect at two distinct points.",
+  "choices": [
+   "${{-c - 2*s}}<k<{{-c + 2*s}}$",
+   "${{c - 2*s}}<k<{{c + 2*s}}$",
+   "$k<{{-c - 2*s}}$ or $k>{{-c + 2*s}}$",
+   "$k<{{c - 2*s}}$ or $k>{{c + 2*s}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Centre $=({{a}},{{b}})$, radius $=\\sqrt{ {{a^2}}+{{b^2}}-({{e}}) }=\\sqrt{ {{2*s^2}} }={{s}}\\sqrt2$",
+   "The line cuts the circle at two points when the distance from the centre is less than the radius: $\\dfrac{|{{a}}-({{b}})+k|}{\\sqrt2}<{{s}}\\sqrt2$",
+   "$|k{{-c|signed}}|<{{2*s}}$, so ${{c - 2*s}}<k<{{c + 2*s}}$."
+  ]
+ }
+}

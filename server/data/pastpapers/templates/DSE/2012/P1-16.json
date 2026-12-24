@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "D": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     3
+    ]
+   },
+   "T": {
+    "expr": "2*D"
+   },
+   "P": {
+    "expr": "combinations(D, n)*2^n/combinations(2*D, n)"
+   }
+  },
+  "original": {
+   "D": 8,
+   "n": 4
+  },
+  "constraints": [
+   "D >= n + 1"
+  ],
+  "stem": "There are ${{D}}$ departments in a company. To form a task group of ${{T}}$ members, $2$ representatives are nominated by each department. From the task group, ${{n}}$ members are randomly selected.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the ${{n}}$ selected members are nominated by ${{n}}$ different departments.",
+    "answer": "${{P|frac}}$",
+    "steps": [
+     "Choose ${{n}}$ departments and one of the two representatives of each: $C^{ {{D}} }_{ {{n}} }\\times 2^{ {{n}} }={{combinations(D, n)*2^n}}$ ways.",
+     "Required probability $=\\dfrac{ {{combinations(D, n)*2^n}} }{C^{ {{T}} }_{ {{n}} } }=\\dfrac{ {{combinations(D, n)*2^n}} }{ {{combinations(2*D, n)}} }={{P|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the ${{n}}$ selected members are nominated by at most ${{n - 1}}$ different departments.",
+    "answer": "${{1 - P|frac}}$",
+    "steps": [
+     "This is the complement of (a): $1-{{P|frac}}={{1 - P|frac}}$"
+    ]
+   }
+  ]
+ }
+}

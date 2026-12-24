@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "rho": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "c2": {
+    "expr": "c1 + 2*t"
+   },
+   "m": {
+    "expr": "c1 + t"
+   },
+   "g": {
+    "expr": "gcd(c1, s)"
+   },
+   "qx": {
+    "expr": "s*m/c1"
+   },
+   "dist": {
+    "expr": "s*t/sqrt(c1^2 + s^2)"
+   }
+  },
+  "original": {
+   "c1": 1,
+   "t": 1,
+   "s": 3,
+   "rho": 2
+  },
+  "constraints": [
+   "abs(qx - round(qx)) < 1e-9",
+   "dist < rho",
+   "qx <= 15",
+   "c1 != s"
+  ],
+  "stem": "The $y$-intercepts of two parallel lines $L$ and $\\ell$ are ${{-c1}}$ and ${{-c2}}$ respectively and the $x$-intercept of $L$ is ${{s}}$. $P$ is a moving point in the rectangular coordinate plane such that the perpendicular distance from $P$ to $L$ is equal to the perpendicular distance from $P$ to $\\ell$. Denote the locus of $P$ by $\\Gamma$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Describe the geometric relationship between $\\Gamma$ and $L$.",
+    "answer": "$\\Gamma$ is parallel to $L$.",
+    "steps": [
+     "$\\Gamma$ is the line midway between the parallel lines $L$ and $\\ell$, so $\\Gamma\\parallel L$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the equation of $\\Gamma$.",
+    "answer": "${{c1/g|coef}}x-{{s/g|coef}}y-{{s*m/g}}=0$",
+    "steps": [
+     "Slope of $L=\\dfrac{0-({{-c1}})}{ {{s}}-0}=\\dfrac{ {{c1}} }{ {{s}} }$. The $y$-intercept of $\\Gamma$ is $\\dfrac{ {{-c1}}+({{-c2}})}{2}={{-m}}$.",
+     "$\\Gamma$: $y=\\dfrac{ {{c1}} }{ {{s}} }x-{{m}}$, i.e. ${{c1/g|coef}}x-{{s/g|coef}}y-{{s*m/g}}=0$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The equation of the circle $C$ is $(x-{{qx}})^2+y^2={{rho^2}}$. Denote the centre of $C$ by $Q$. Does $\\Gamma$ pass through $Q$? Explain your answer.",
+    "answer": "Yes. $Q({{qx}},0)$ satisfies the equation of $\\Gamma$.",
+    "steps": [
+     "${{c1/g|coef}}({{qx}})-{{s/g|coef}}(0)-{{s*m/g}}=0$, so $\\Gamma$ passes through $Q({{qx}},0)$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "If $L$ cuts $C$ at $A$ and $B$ while $\\Gamma$ cuts $C$ at $H$ and $K$, find the ratio of the area of $\\triangle AQH$ to the area of $\\triangle BQK$.",
+    "answer": "$1:1$",
+    "steps": [
+     "$HK$ is a diameter of $C$ ($\\Gamma$ passes through the centre) and $AB\\parallel HK$.",
+     "The perpendicular from $Q$ to $AB$ bisects $AB$ and is perpendicular to $HK$, so by symmetry $\\angle AQH=\\angle BQK$; also $QA=QB=QH=QK={{rho}}$.",
+     "So $\\triangle AQH\\cong\\triangle BQK$ (SAS) and the ratio of areas is $1:1$."
+    ]
+   }
+  ]
+ }
+}

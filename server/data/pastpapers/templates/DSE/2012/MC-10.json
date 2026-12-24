@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     -8,
+     8
+    ]
+   },
+   "y1": {
+    "expr": "a + b"
+   },
+   "y2": {
+    "expr": "4*a + b/2"
+   },
+   "y3": {
+    "expr": "4*a - b/2"
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": -6
+  },
+  "constraints": [
+   "a != 0",
+   "b != 0",
+   "abs(b/2 - round(b/2)) < 1e-9",
+   "abs((y3) - (-y3)) > 1e-9",
+   "abs((y3) - (y2)) > 1e-9",
+   "abs((y3) - (-y2)) > 1e-9",
+   "abs((-y3) - (y2)) > 1e-9",
+   "abs((-y3) - (-y2)) > 1e-9",
+   "abs((y2) - (-y2)) > 1e-9"
+  ],
+  "stem": "It is given that $y$ partly varies directly as $x^2$ and partly varies inversely as $x$. When $x=1$, $y={{y1}}$ and when $x=2$, $y={{y2}}$. When $x=-2$, $y=$",
+  "choices": [
+   {
+    "text": "${{-abs(y3)}}$.",
+    "value": "-abs(y3)"
+   },
+   {
+    "text": "${{-abs(y2)}}$.",
+    "value": "-abs(y2)"
+   },
+   {
+    "text": "${{abs(y2)}}$.",
+    "value": "abs(y2)"
+   },
+   {
+    "text": "${{abs(y3)}}$.",
+    "value": "abs(y3)"
+   }
+  ],
+  "correct": "y3 > 0 ? 3 : 0",
+  "order": "sort",
+  "steps": [
+   "Let $y=hx^2+\\dfrac{k}{x}$. Then $h+k={{y1}}$ and $4h+\\dfrac{k}{2}={{y2}}$, so $h={{a}}$ and $k={{b}}$.",
+   "When $x=-2$: $y={{a}}(4)+\\dfrac{ {{b}} }{-2}={{y3}}$"
+  ]
+ }
+}

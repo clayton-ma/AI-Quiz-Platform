@@ -1,0 +1,233 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "ans": {
+    "expr": "1 + N*(N - 1)/2"
+   },
+   "D1": {
+    "expr": "1 + (N - 1)*(N - 2)/2"
+   },
+   "D2": {
+    "expr": "N*(N + 1)/2"
+   },
+   "D3": {
+    "expr": "1 + N*(N + 1)/2"
+   }
+  },
+  "original": {
+   "N": 8
+  },
+  "stem": "In the figure, the 1st pattern consists of $1$ dot. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $n$ dots to the $n$th pattern. Find the number of dots in the ${{N}}$th pattern.",
+  "figure": {
+   "width": 380,
+   "vary": false,
+   "view": [
+    -0.6,
+    18,
+    -0.6,
+    2.4
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.6,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.6,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.4,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.4,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      8.4,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      8.4,
+      0.8
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      11.2,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      12.2,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      13.2,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      14.2,
+      0
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      14.2,
+      0.8
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      13.2,
+      0.8
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "circle",
+     "center": [
+      14.2,
+      1.6
+     ],
+     "r": 0.16
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0.3
+     ],
+     "to": [
+      2,
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0.3
+     ],
+     "to": [
+      5.8,
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      0.3
+     ],
+     "to": [
+      10.6,
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.8,
+      0.3
+     ],
+     "to": [
+      16.4,
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      17.3,
+      0.3
+     ],
+     "text": "..."
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D2}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of dots in the $n$th pattern $=1+(1+2+\\cdots+(n-1))=1+\\dfrac{n(n-1)}{2}$",
+   "For the ${{N}}$th pattern: $1+\\dfrac{ {{N}}({{N - 1}})}{2}={{ans}}$"
+  ]
+ }
+}

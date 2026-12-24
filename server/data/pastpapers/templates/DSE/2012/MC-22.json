@@ -1,0 +1,34 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     12,
+     10,
+     8,
+     20,
+     18,
+     24
+    ]
+   }
+  },
+  "original": {
+   "n": 12
+  },
+  "stem": "Which of the following statements about a regular ${{n}}$-sided polygon are true?\nI. Each exterior angle is ${{360/n}}^\\circ$.\nII. Each interior angle is ${{180 - 360/n}}^\\circ$.\nIII. The number of axes of reflectional symmetry is ${{n/2}}$.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Each exterior angle $=\\dfrac{360^\\circ}{ {{n}} }={{360/n}}^\\circ$. I is true.",
+   "Each interior angle $=180^\\circ-{{360/n}}^\\circ={{180 - 360/n}}^\\circ$. II is true.",
+   "A regular ${{n}}$-sided polygon has ${{n}}$ axes of reflectional symmetry. III is false."
+  ]
+ }
+}

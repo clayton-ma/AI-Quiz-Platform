@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     10,
+     60
+    ]
+   },
+   "p": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "ans": {
+    "expr": "floor((L + 0.5)*100/(p - 0.5))"
+   },
+   "D1": {
+    "expr": "floor((L - 0.5)*100/(p + 0.5))"
+   },
+   "D3": {
+    "expr": "floor((L + 1)*100/(p - 1))"
+   }
+  },
+  "original": {
+   "L": 25,
+   "p": 5
+  },
+  "constraints": [
+   "abs((L + 0.5)*100/(p - 0.5) - ans) > 1e-9",
+   "D3 > ans + 1",
+   "D1 < ans"
+  ],
+  "stem": "The length of a piece of thin string is measured as ${{L}}\\text{ m}$ correct to the nearest $\\text{m}$. If the string is cut into $n$ pieces such that the length of each piece is measured as ${{p}}\\text{ cm}$ correct to the nearest $\\text{cm}$, find the greatest possible value of $n$.",
+  "choices": [
+   {
+    "text": "${{D1}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{ans + 1}}$",
+    "value": "ans + 1"
+   },
+   {
+    "text": "${{D3}}$",
+    "value": "D3"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The string is less than ${{L + 0.5}}\\text{ m}={{(L + 0.5)*100}}\\text{ cm}$ long, and each piece is at least ${{p - 0.5}}\\text{ cm}$.",
+   "${{p - 0.5}}n<{{(L + 0.5)*100}}\\Rightarrow n<{{(L + 0.5)*100/(p - 0.5)|dp(2)}}$",
+   "The greatest possible value of $n$ is ${{ans}}$."
+  ]
+ }
+}

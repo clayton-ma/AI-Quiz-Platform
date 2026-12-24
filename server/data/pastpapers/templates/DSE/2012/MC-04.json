@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "rr": {
+    "choice": [
+     3,
+     2,
+     1
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "k": {
+    "expr": "(b*rr^2 - rr^3 - c)/rr"
+   },
+   "k2": {
+    "expr": "-(rr^3 + b*rr^2 - c)/rr"
+   },
+   "kA": {
+    "expr": "-(rr^3 + b*rr^2 + c)/rr"
+   }
+  },
+  "original": {
+   "b": 4,
+   "rr": 3,
+   "c": 12
+  },
+  "constraints": [
+   "abs(k - round(k)) < 1e-9",
+   "abs(k2 - round(k2)) < 1e-9",
+   "abs(kA - round(kA)) < 1e-9",
+   "abs((k) - (-k)) > 1e-9",
+   "abs((k) - (-k2)) > 1e-9",
+   "abs((k) - (kA)) > 1e-9",
+   "abs((-k) - (-k2)) > 1e-9",
+   "abs((-k) - (kA)) > 1e-9",
+   "abs((-k2) - (kA)) > 1e-9"
+  ],
+  "stem": "If $k$ is a constant such that $x^3+{{b}}x^2+kx-{{c}}$ is divisible by $x+{{rr}}$, then $k=$",
+  "choices": [
+   {
+    "text": "${{kA}}$.",
+    "value": "kA"
+   },
+   {
+    "text": "${{k}}$.",
+    "value": "k"
+   },
+   {
+    "text": "${{-k}}$.",
+    "value": "-k"
+   },
+   {
+    "text": "${{-k2}}$.",
+    "value": "-k2"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "By the factor theorem, $(-{{rr}})^3+{{b}}(-{{rr}})^2+k(-{{rr}})-{{c}}=0$",
+   "${{b*rr^2 - rr^3 - c}}-{{rr}}k=0\\Rightarrow k={{k}}$"
+  ]
+ },
+ "notes": "Distractor A differs from the paper."
+}

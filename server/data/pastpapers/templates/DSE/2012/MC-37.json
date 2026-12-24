@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "d": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "A": {
+    "expr": "w + 4*d"
+   },
+   "B": {
+    "expr": "w + 9*d"
+   }
+  },
+  "original": {
+   "w": -2,
+   "d": 7
+  },
+  "stem": "Let $a_n$ be the $n$th term of an arithmetic sequence. If $a_{18}={{A}}$ and $a_{23}={{B}}$, which of the following are true?\nI. $a_{14}<0$\nII. $a_1-a_2<0$\nIII. $a_1+a_2+a_3+\\cdots+a_{27}>0$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Common difference $d=\\dfrac{ {{B}}-{{A}} }{23-18}={{d}}$",
+   "I: $a_{14}=a_{18}-4d={{A}}-{{4*d}}={{w}}<0$. True.",
+   "II: $a_1-a_2=-d=-{{d}}<0$. True.",
+   "III: $a_1+\\cdots+a_{27}=27a_{14}=27({{w}})={{27*w}}<0$. False."
+  ]
+ }
+}

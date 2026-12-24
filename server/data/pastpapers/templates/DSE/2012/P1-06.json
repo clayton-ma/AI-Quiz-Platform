@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "c": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "f": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "g": {
+    "int": [
+     6,
+     20
+    ]
+   },
+   "k": {
+    "expr": "c*d - a"
+   },
+   "L": {
+    "expr": "(b + c*d*e)/k"
+   },
+   "U": {
+    "expr": "g/f"
+   },
+   "N": {
+    "expr": "ceil(L) - 1"
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 6,
+   "c": 7,
+   "d": 2,
+   "e": 3,
+   "f": 2,
+   "g": 10
+  },
+  "constraints": [
+   "k > 0",
+   "L < U",
+   "L >= 2",
+   "L <= 12",
+   "abs(L - round(L)) > 1e-9",
+   "gcd(c, a) == 1"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the range of values of $x$ which satisfy both $\\dfrac{ {{a}}x+{{b}} }{ {{c}} }>{{d}}(x-{{e}})$ and ${{f}}x-{{g}}\\le 0$.",
+    "answer": "$x<{{L|frac}}$",
+    "steps": [
+     "${{a}}x+{{b}}>{{c*d}}x-{{c*d*e}}\\Rightarrow {{k|coef}}x<{{b + c*d*e}}\\Rightarrow x<{{L|frac}}$",
+     "${{f}}x-{{g}}\\le 0\\Rightarrow x\\le {{U|frac}}$",
+     "Both are satisfied when $x<{{L|frac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "How many positive integers satisfy both the inequalities in (a)?",
+    "answer": "${{N}}$",
+    "steps": [
+     "The positive integers less than ${{L|frac}}$ are $1, 2, \\dots, {{N}}$: there are ${{N}}$ of them."
+    ]
+   }
+  ]
+ }
+}

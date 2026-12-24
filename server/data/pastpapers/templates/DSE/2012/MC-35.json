@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "c": 3
+  },
+  "stem": "$i^3(\\beta i-{{c}})=$",
+  "choices": [
+   "$\\beta+{{c}}i$.",
+   "$\\beta-{{c}}i$.",
+   "$-\\beta+{{c}}i$.",
+   "$-\\beta-{{c}}i$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$i^3=-i$",
+   "$i^3(\\beta i-{{c}})=-i(\\beta i-{{c}})=-\\beta i^2+{{c}}i=\\beta+{{c}}i$"
+  ]
+ }
+}

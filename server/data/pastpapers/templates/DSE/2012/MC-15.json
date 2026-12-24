@@ -1,0 +1,161 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "CD": {
+    "expr": "[6, 8, 9, 12, 12][t]"
+   },
+   "DA": {
+    "expr": "[8, 6, 12, 9, 16][t]"
+   },
+   "AC": {
+    "expr": "[10, 10, 15, 15, 20][t]"
+   },
+   "AB": {
+    "expr": "[24, 24, 20, 20, 15][t]"
+   },
+   "BC": {
+    "expr": "[26, 26, 25, 25, 25][t]"
+   },
+   "ans": {
+    "expr": "AB*AC/2 + CD*DA/2"
+   },
+   "D1": {
+    "expr": "BC*AC/2 + CD*DA/2"
+   },
+   "D2": {
+    "expr": "AB*AC/2 + CD*DA"
+   },
+   "D3": {
+    "expr": "2*ans"
+   },
+   "th": {
+    "expr": "acos(DA/AC)"
+   }
+  },
+  "original": {
+   "t": 1
+  },
+  "constraints": [
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "In the figure, the area of quadrilateral $ABCD$ is",
+  "figure": {
+   "width": 240,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     "-AB",
+     0
+    ],
+    "C": [
+     0,
+     "AC"
+    ],
+    "D": [
+     "DA*sin(th)",
+     "DA*cos(th)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "-AB/2 - 1.5",
+      "AC/2 + 1.5"
+     ],
+     "text": "{{BC}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "DA*sin(th)/2 + 2.4",
+      "AC - CD/2 + 0.6"
+     ],
+     "text": "{{CD}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "DA*sin(th)/2 + 2.4",
+      "DA*cos(th)/2 - 0.8"
+     ],
+     "text": "{{DA}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{ans}}\\text{ cm}^2$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{D1}}\\text{ cm}^2$.",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\text{ cm}^2$.",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}\\text{ cm}^2$.",
+    "value": "D3"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$AC=\\sqrt{ {{CD}}^2+{{DA}}^2}={{AC}}\\text{ cm}$ (Pyth. theorem) and $AB=\\sqrt{ {{BC}}^2-{{AC}}^2}={{AB}}\\text{ cm}$.",
+   "Area $=\\dfrac12({{AB}})({{AC}})+\\dfrac12({{CD}})({{DA}})={{ans}}\\text{ cm}^2$"
+  ]
+ },
+ "notes": "Distractors B and C differ from the paper."
+}

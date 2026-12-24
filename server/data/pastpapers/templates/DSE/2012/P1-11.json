@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     20,
+     90
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     9
+    ]
+   },
+   "A1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "A2": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "A3": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "C1": {
+    "expr": "a + b*A1"
+   },
+   "C2": {
+    "expr": "a + b*A2"
+   },
+   "C3": {
+    "expr": "a + b*A3"
+   },
+   "C4": {
+    "expr": "a + b*k^2*A3"
+   }
+  },
+  "original": {
+   "a": 56,
+   "b": 3,
+   "A1": 2,
+   "A2": 6,
+   "A3": 13,
+   "k": 2
+  },
+  "stem": "Let $\\$C$ be the cost of painting a can of surface area $A\\text{ m}^2$. It is given that $C$ is the sum of two parts, one part is a constant and the other part varies as $A$. When $A={{A1}}$, $C={{C1}}$; when $A={{A2}}$, $C={{C2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find the cost of painting a can of surface area ${{A3}}\\text{ m}^2$.",
+    "answer": "$\\${{C3}}$",
+    "steps": [
+     "Let $C=a+bA$, where $a$ and $b$ are non-zero constants.",
+     "$a+{{A1}}b={{C1}}$ and $a+{{A2}}b={{C2}}$, so $b={{b}}$ and $a={{a}}$.",
+     "Required cost $={{a}}+{{b}}({{A3}})=\\${{C3}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "There is a larger can which is similar to the can described in (a). If the volume of the larger can is ${{k^3}}$ times that of the can described in (a), find the cost of painting the larger can.",
+    "answer": "$\\${{C4}}$",
+    "steps": [
+     "Ratio of lengths $=\\sqrt[3]{ {{k^3}} }={{k}}$, so the surface area of the larger can $={{k}}^2\\times {{A3}}={{k^2*A3}}\\text{ m}^2$.",
+     "Required cost $={{a}}+{{b}}({{k^2*A3}})=\\${{C4}}$"
+    ]
+   }
+  ]
+ }
+}

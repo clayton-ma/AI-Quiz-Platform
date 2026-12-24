@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -9,
+     9
+    ]
+   },
+   "v": {
+    "int": [
+     2,
+     12
+    ]
+   },
+   "d": {
+    "expr": "v - h"
+   }
+  },
+  "original": {
+   "h": 6,
+   "v": 10
+  },
+  "constraints": [
+   "d != 0",
+   "h != 0"
+  ],
+  "stem": "The coordinates of the centre of the circle $C$ are $({{h}},{{v}})$. It is given that the $x$-axis is a tangent to $C$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of $C$.",
+    "answer": "$(x{{-h|signed}})^2+(y-{{v}})^2={{v^2}}$",
+    "steps": [
+     "The radius is the distance from the centre to the $x$-axis: ${{v}}$.",
+     "$C$: $(x{{-h|signed}})^2+(y-{{v}})^2={{v^2}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "The slope and the $y$-intercept of the straight line $L$ are $-1$ and $k$ respectively. If $L$ cuts $C$ at $A$ and $B$, express the coordinates of the mid-point of $AB$ in terms of $k$.",
+    "answer": "$\\left(\\dfrac{k{{-d|signed}}}{2},\\dfrac{k{{d|signed}}}{2}\\right)$",
+    "steps": [
+     "The mid-point $M$ of $AB$ is the foot of the perpendicular from the centre to $L$ (line from centre ⊥ chord bisects chord).",
+     "The line through the centre perpendicular to $L$ has slope $1$: $y-{{v}}=x{{-h|signed}}$, i.e. $y=x{{d|signed}}$.",
+     "Solving with $y=-x+k$: $x{{d|signed}}=-x+k\\Rightarrow x=\\dfrac{k{{-d|signed}}}{2}$, $y=\\dfrac{k{{d|signed}}}{2}$."
+    ]
+   }
+  ]
+ }
+}

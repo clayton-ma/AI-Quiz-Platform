@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "N": {
+    "expr": "m + k"
+   },
+   "ns": {
+    "expr": "m == 2 ? \"7, 8\" : (m == 3 ? \"7, 8, 8\" : \"7, 7, 8, 8\")"
+   },
+   "ks": {
+    "expr": "k == 2 ? \"9 and 9\" : (k == 3 ? \"9, 9 and 9\" : \"9, 9, 9 and 9\")"
+   },
+   "ans": {
+    "expr": "m/N*(m - 1)/(N - 1)*k/(N - 2)"
+   },
+   "D1": {
+    "expr": "k/N"
+   },
+   "D2": {
+    "expr": "m/N*(m - 1)/(N - 1)"
+   },
+   "D3": {
+    "expr": "(m/N)^2*k/N"
+   }
+  },
+  "original": {
+   "m": 3,
+   "k": 3
+  },
+  "constraints": [
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "A box contains ${{N}}$ balls numbered {{ns}}, {{ks}} respectively. John repeats drawing one ball at a time randomly from the box without replacement until the number drawn is $9$. Find the probability that he needs exactly three draws.",
+  "choices": [
+   {
+    "text": "${{D1|frac}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2|frac}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3|frac}}$",
+    "value": "D3"
+   },
+   {
+    "text": "${{ans|frac}}$",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "shuffle",
+  "steps": [
+   "He needs exactly three draws when the first two balls are not $9$ and the third ball is $9$.",
+   "Required probability $=\\dfrac{ {{m}} }{ {{N}} }\\times\\dfrac{ {{m - 1}} }{ {{N - 1}} }\\times\\dfrac{ {{k}} }{ {{N - 2}} }={{ans|frac}}$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. If $BC=\\ell$, then $AB=$",
+  "figure": {
+   "width": 250,
+   "points": {
+    "C": [
+     0,
+     0
+    ],
+    "A": [
+     10,
+     0
+    ],
+    "D": [
+     6,
+     0
+    ],
+    "B": [
+     6,
+     3.4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "α"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "β"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\ell\\sin\\alpha}{\\cos\\beta}$.",
+   "$\\dfrac{\\ell\\sin\\beta}{\\cos\\alpha}$.",
+   "$\\dfrac{\\ell\\cos\\alpha}{\\sin\\beta}$.",
+   "$\\dfrac{\\ell\\cos\\beta}{\\sin\\alpha}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle BCD$: $BD=\\ell\\sin\\alpha$.",
+   "In $\\triangle ABD$: $\\cos\\beta=\\dfrac{BD}{AB}$, so $AB=\\dfrac{\\ell\\sin\\alpha}{\\cos\\beta}$."
+  ]
+ }
+}

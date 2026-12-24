@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the value of $k$ such that $x-2$ is a factor of $kx^3-21x^2+24x-4$.",
+    "answer": "$k=5$",
+    "steps": [
+     "$k(2)^3-21(2)^2+24(2)-4=0$",
+     "$8k-40=0\\Rightarrow k=5$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Figure 4 shows the graph of $y=15x^2-63x+72$. $Q$ is a variable point on the graph in the first quadrant. $P$ and $R$ are the feet of the perpendiculars from $Q$ to the $x$-axis and the $y$-axis respectively.\nLet $(m,0)$ be the coordinates of $P$. Express the area of the rectangle $OPQR$ in terms of $m$.",
+    "figure": {
+     "width": 260,
+     "caption": "Figure 4",
+     "equal": false,
+     "view": [
+      -1,
+      4.5,
+      -8,
+      80
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": true,
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "15*x^2 - 63*x + 72",
+       "domain": [
+        -0.5,
+        4.1
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        10.8
+       ],
+       "to": [
+        1.6,
+        10.8
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        1.6,
+        0
+       ],
+       "to": [
+        1.6,
+        10.8
+       ],
+       "dashed": true
+      },
+      {
+       "type": "text",
+       "at": [
+        1.75,
+        15
+       ],
+       "text": "Q"
+      },
+      {
+       "type": "text",
+       "at": [
+        1.6,
+        -5
+       ],
+       "text": "P"
+      },
+      {
+       "type": "text",
+       "at": [
+        -0.3,
+        10.8
+       ],
+       "text": "R"
+      },
+      {
+       "type": "text",
+       "at": [
+        3,
+        75
+       ],
+       "text": "y = 15x² − 63x + 72"
+      }
+     ]
+    },
+    "answer": "$15m^3-63m^2+72m$",
+    "steps": [
+     "$Q=(m,15m^2-63m+72)$, so the area $=m(15m^2-63m+72)=15m^3-63m^2+72m$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Are there three different positions of $Q$ such that the area of the rectangle $OPQR$ is $12$? Explain your answer.",
+    "answer": "No. There are only two such positions ($m=2$ or $m=\\dfrac15$).",
+    "steps": [
+     "$15m^3-63m^2+72m=12\\Rightarrow 5m^3-21m^2+24m-4=0$",
+     "By (a), $x-2$ is a factor: $(m-2)(5m^2-11m+2)=0\\Rightarrow (m-2)^2(5m-1)=0$",
+     "$m=2$ or $m=\\dfrac15$; both give points in the first quadrant. There are only two positions, so the answer is no."
+    ]
+   }
+  ]
+ }
+}

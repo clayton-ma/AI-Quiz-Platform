@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "u": {
+    "int": [
+     -6,
+     2
+    ]
+   },
+   "c": {
+    "int": [
+     -5,
+     6
+    ]
+   },
+   "e": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "f": {
+    "int": [
+     -3,
+     6
+    ]
+   },
+   "a": {
+    "expr": "c - b*u"
+   },
+   "d": {
+    "expr": "e*w + f"
+   }
+  },
+  "original": {
+   "b": 4,
+   "u": -3,
+   "c": 3,
+   "e": 2,
+   "w": 4,
+   "f": 1
+  },
+  "constraints": [
+   "w > u",
+   "a > 0",
+   "d > 0",
+   "u != 0",
+   "w != -u"
+  ],
+  "stem": "The solution of ${{a}}+{{b}}x<{{c}}$ or ${{d}}-{{e}}x>{{f}}$ is",
+  "choices": [
+   "$x<{{u}}$.",
+   "$x>{{u}}$.",
+   "$x<{{w}}$.",
+   "$x>{{w}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{a}}+{{b}}x<{{c}}\\Rightarrow x<{{u}}$",
+   "${{d}}-{{e}}x>{{f}}\\Rightarrow x<{{w}}$",
+   "\"or\" gives the union: $x<{{w}}$"
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a<0$\nII. $a<c$\nIII. $b>d$\nIV. $ad>bc$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view": [
+    -3,
+    4,
+    -1.6,
+    4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "0.5*x + 1",
+     "domain": [
+      -3,
+      3.8
+     ]
+    },
+    {
+     "type": "function",
+     "y": "2*x - 1",
+     "domain": [
+      -0.3,
+      2.45
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.6,
+      -0.8
+     ],
+     "text": "L₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -1.35
+     ],
+     "text": "L₂"
+    }
+   ]
+  },
+  "choices": [
+   "I, II and III only",
+   "I, II and IV only",
+   "I, III and IV only",
+   "II, III and IV only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$L_1: y=-ax+b$ and $L_2: y=-cx+d$.",
+   "Both slopes are positive and $L_2$ is steeper: $0<-a<-c$, so $a<0$ and $c<a$. I is true and II is false.",
+   "The $y$-intercept of $L_1$ is positive and that of $L_2$ is negative: $b>0>d$. III is true.",
+   "$a<0$ and $d<0$ give $ad>0$; $b>0$ and $c<0$ give $bc<0$. So $ad>bc$. IV is true."
+  ]
+ }
+}

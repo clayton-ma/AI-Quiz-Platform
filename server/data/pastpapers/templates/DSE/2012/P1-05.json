@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "z": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "m": {
+    "int": [
+     3,
+     20
+    ]
+   },
+   "T": {
+    "expr": "z*(2*m + d)"
+   }
+  },
+  "original": {
+   "z": 6,
+   "d": 4,
+   "m": 9
+  },
+  "stem": "There are ${{T}}$ guards in an exhibition centre consisting of ${{z}}$ zones. Each zone has the same number of guards. In each zone, there are ${{d}}$ more female guards than male guards. Find the number of male guards in the exhibition centre.",
+  "answer": "${{z*m}}$",
+  "steps": [
+   "Each zone has $\\dfrac{ {{T}} }{ {{z}} }={{2*m + d}}$ guards. Let $x$ be the number of male guards in a zone.",
+   "$x+(x+{{d}})={{2*m + d}}\\Rightarrow x={{m}}$",
+   "Number of male guards $={{z}}\\times {{m}}={{z*m}}$"
+  ]
+ }
+}

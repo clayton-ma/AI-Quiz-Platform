@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In a city, the air cargo terminal $X$ of an airport handles goods of weight $\\mathrm{A}(n)$ tonnes in the $n$th year since the start of its operation, where $n$ is a positive integer. It is given that $\\mathrm{A}(n)=ab^{2n}$, where $a$ and $b$ are positive constants. It is found that the weights of the goods handled by $X$ in the 1st year and the 2nd year since the start of its operation are $254\\,100$ tonnes and $307\\,461$ tonnes respectively.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "Find $a$ and $b$. Hence find the weight of the goods handled by $X$ in the 4th year since the start of its operation.",
+    "answer": "$a=210\\,000$, $b=1.1$; about $450\\,154$ tonnes",
+    "steps": [
+     "$ab^2=254\\,100$ and $ab^4=307\\,461$, so $b^2=1.21$, $b=1.1$ and $a=210\\,000$.",
+     "$\\mathrm{A}(4)=210\\,000(1.1)^8\\approx 450\\,154$ tonnes"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Express, in terms of $n$, the total weight of the goods handled by $X$ in the first $n$ years since the start of its operation.",
+    "answer": "$1\\,210\\,000(1.21^n-1)$ tonnes",
+    "steps": [
+     "$\\mathrm{A}(1)+\\cdots+\\mathrm{A}(n)=\\dfrac{254\\,100(1.21^n-1)}{1.21-1}=1\\,210\\,000(1.21^n-1)$ tonnes"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "The air cargo terminal $Y$ starts to operate since $X$ has been operated for $4$ years. Let $\\mathrm{B}(m)$ tonnes be the weight of the goods handled by $Y$ in the $m$th year since the start of its operation, where $m$ is a positive integer. It is given that $\\mathrm{B}(m)=2ab^m$.\nThe manager of the airport claims that after $Y$ has been operated, the weight of the goods handled by $Y$ is less than that handled by $X$ in each year. Do you agree? Explain your answer.",
+    "answer": "Yes. $\\dfrac{\\mathrm{A}(m+4)}{\\mathrm{B}(m)}=\\dfrac{(1.1)^{m+8}}{2}>1$ for all $m\\ge 1$.",
+    "steps": [
+     "In the $m$th year of $Y$, $X$ is in its $(m+4)$th year.",
+     "$\\dfrac{\\mathrm{A}(m+4)}{\\mathrm{B}(m)}=\\dfrac{210\\,000(1.1)^{2m+8}}{420\\,000(1.1)^m}=\\dfrac{(1.1)^{m+8}}{2}\\ge\\dfrac{(1.1)^9}{2}\\approx 1.18>1$",
+     "So $Y$ handles less than $X$ every year: the claim is agreed."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "The supervisor of the airport thinks that when the total weight of the goods handled by $X$ and $Y$ since the start of the operation of $X$ exceeds $20\\,000\\,000$ tonnes, new facilities should be installed to maintain the efficiency of the air cargo terminals. According to the supervisor, in which year since the start of the operation of $X$ should the new facilities be installed?",
+    "answer": "The $14$th year",
+    "steps": [
+     "After $n$ years ($n\\ge 5$), $Y$ has operated $n-4$ years: its total $=\\dfrac{462\\,000((1.1)^{n-4}-1)}{0.1}=4\\,620\\,000((1.1)^{n-4}-1)$.",
+     "Total $=1\\,210\\,000(1.21^n-1)+4\\,620\\,000((1.1)^{n-4}-1)$.",
+     "$n=13$: total $\\approx 19\\,484\\,712<20\\,000\\,000$; $n=14$: total $\\approx 23\\,602\\,492>20\\,000\\,000$.",
+     "The new facilities should be installed in the $14$th year."
+    ]
+   }
+  ]
+ }
+}

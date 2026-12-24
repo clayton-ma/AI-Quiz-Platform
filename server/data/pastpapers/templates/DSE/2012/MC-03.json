@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "rr": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     3,
+     20
+    ]
+   },
+   "p": {
+    "expr": "s - rr^2"
+   }
+  },
+  "original": {
+   "rr": 2,
+   "s": 10
+  },
+  "constraints": [
+   "abs((-2*rr) - (-rr)) > 1e-9",
+   "abs((-2*rr) - (p)) > 1e-9",
+   "abs((-2*rr) - (s)) > 1e-9",
+   "abs((-rr) - (p)) > 1e-9",
+   "abs((-rr) - (s)) > 1e-9",
+   "abs((p) - (s)) > 1e-9"
+  ],
+  "stem": "If $p$ and $q$ are constants such that $x^2+p\\equiv(x+{{rr}})(x+q)+{{s}}$, then $p=$",
+  "choices": [
+   {
+    "text": "${{-2*rr}}$.",
+    "value": "-2*rr"
+   },
+   {
+    "text": "${{-rr}}$.",
+    "value": "-rr"
+   },
+   {
+    "text": "${{p}}$.",
+    "value": "p"
+   },
+   {
+    "text": "${{s}}$.",
+    "value": "s"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$(x+{{rr}})(x+q)+{{s}}=x^2+({{rr}}+q)x+{{rr}}q+{{s}}$",
+   "Comparing coefficients of $x$: ${{rr}}+q=0$, so $q={{-rr}}$.",
+   "$p={{rr}}({{-rr}})+{{s}}={{p}}$"
+  ]
+ }
+}

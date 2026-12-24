@@ -1,0 +1,172 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     20,
+     40
+    ]
+   },
+   "c": {
+    "int": [
+     100,
+     125
+    ]
+   },
+   "d": {
+    "int": [
+     30,
+     50
+    ]
+   },
+   "x": {
+    "expr": "180 - c - a"
+   },
+   "ans": {
+    "expr": "c + a - d"
+   },
+   "tA": {
+    "expr": "218"
+   },
+   "tD": {
+    "expr": "218 + 180 - 2*x"
+   },
+   "tC": {
+    "expr": "218 + 180 - 2*x + 180 - 2*d"
+   },
+   "tB": {
+    "expr": "218 - 180 + 2*a"
+   }
+  },
+  "original": {
+   "a": 28,
+   "c": 114,
+   "d": 42
+  },
+  "constraints": [
+   "x >= 15",
+   "(180 - 2*x) + (180 - 2*d) + (180 - 2*a) < 330",
+   "abs((90) - (180 - 2*d)) > 1e-9",
+   "abs((90) - (ans)) > 1e-9",
+   "abs((90) - (180 - d)) > 1e-9",
+   "abs((180 - 2*d) - (ans)) > 1e-9",
+   "abs((180 - 2*d) - (180 - d)) > 1e-9",
+   "abs((ans) - (180 - d)) > 1e-9"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $ABCD$. If $\\angle BAO={{a}}^\\circ$, $\\angle BCD={{c}}^\\circ$ and $\\angle CDO={{d}}^\\circ$, then $\\angle ABC=$",
+  "figure": {
+   "width": 230,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     "cosd(tA)",
+     "sind(tA)"
+    ],
+    "B": [
+     "cosd(tB)",
+     "sind(tB)"
+    ],
+    "C": [
+     "cosd(tC)",
+     "sind(tC)"
+    ],
+    "D": [
+     "cosd(tD)",
+     "sind(tD)"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "O",
+     "to": "B",
+     "label": "{{a}}°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "{{c}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "O",
+     "to": "C",
+     "label": "{{d}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "$90^\\circ$.",
+    "value": "90"
+   },
+   {
+    "text": "${{180 - 2*d}}^\\circ$.",
+    "value": "180 - 2*d"
+   },
+   {
+    "text": "${{ans}}^\\circ$.",
+    "value": "ans"
+   },
+   {
+    "text": "${{180 - d}}^\\circ$.",
+    "value": "180 - d"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle BAD=180^\\circ-{{c}}^\\circ={{180 - c}}^\\circ$ (opp. $\\angle$s, cyclic quad.), so $\\angle OAD={{180 - c}}^\\circ-{{a}}^\\circ={{x}}^\\circ$.",
+   "$OA=OD$, so $\\angle ODA={{x}}^\\circ$ (base $\\angle$s, isos. $\\triangle$) and $\\angle ADC={{x}}^\\circ+{{d}}^\\circ={{x + d}}^\\circ$.",
+   "$\\angle ABC=180^\\circ-{{x + d}}^\\circ={{ans}}^\\circ$ (opp. $\\angle$s, cyclic quad.)"
+  ]
+ }
+}

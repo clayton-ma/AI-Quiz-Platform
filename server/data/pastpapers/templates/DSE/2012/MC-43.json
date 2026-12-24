@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "B": {
+    "int": [
+     8,
+     14
+    ]
+   },
+   "G": {
+    "int": [
+     5,
+     10
+    ]
+   },
+   "T": {
+    "expr": "combinations(B + G, 5)"
+   },
+   "ans": {
+    "expr": "T - combinations(B, 5)"
+   },
+   "D1": {
+    "expr": "G*combinations(B, 4)"
+   },
+   "D2": {
+    "expr": "T - combinations(G, 5)"
+   }
+  },
+  "original": {
+   "B": 12,
+   "G": 8
+  },
+  "constraints": [
+   "B != G",
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (T)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (T)) > 1e-9",
+   "abs((D2) - (T)) > 1e-9"
+  ],
+  "stem": "A drama club is formed by ${{B}}$ boys and ${{G}}$ girls. If a team of $5$ students is selected from the club to participate in a competition and the team consists of at least one girl, how many different teams can be formed?",
+  "choices": [
+   {
+    "text": "${{D1|sep}}$",
+    "value": "D1"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{D2|sep}}$",
+    "value": "D2"
+   },
+   {
+    "text": "${{T|sep}}$",
+    "value": "T"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of teams with no restriction $=C^{ {{B + G}} }_5={{T|sep}}$",
+   "Number of teams with no girls $=C^{ {{B}} }_5={{combinations(B, 5)|sep}}$",
+   "Required number $={{T|sep}}-{{combinations(B, 5)|sep}}={{ans|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The H.C.F. and the L.C.M. of three expressions are $ab^2$ and $4a^4b^5c^6$ respectively. If the first expression and the second expression are $2a^2b^4c$ and $4a^4b^2c^6$ respectively, then the third expression is",
+  "choices": [
+   "$ab^2$.",
+   "$ab^5$.",
+   "$2ab^2c$.",
+   "$2ab^5c$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$a$: the H.C.F. has $a^1$ but the first two have $a^2, a^4$, so the third has $a^1$.",
+   "$b$: the L.C.M. has $b^5$ but the first two have $b^4, b^2$, so the third has $b^5$.",
+   "$c$: the H.C.F. has no $c$ but the first two contain $c$, so the third has no $c$. Also the H.C.F. has coefficient $1$ while the first two have $2, 4$, so the third has an odd coefficient.",
+   "The third expression is $ab^5$."
+  ]
+ }
+}

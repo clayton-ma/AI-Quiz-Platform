@@ -1,0 +1,258 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g0": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "g1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "g2": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "g3": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "g4": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "f0": {
+    "expr": "2*g0"
+   },
+   "f1": {
+    "expr": "2*g1"
+   },
+   "f2": {
+    "expr": "2*g2"
+   },
+   "f3": {
+    "expr": "2*g3"
+   },
+   "f4": {
+    "expr": "2*g4"
+   },
+   "N": {
+    "expr": "f0 + f1 + f2 + f3 + f4"
+   },
+   "S1": {
+    "expr": "f1 + 2*f2 + 3*f3 + 4*f4"
+   },
+   "S2": {
+    "expr": "f1 + 4*f2 + 9*f3 + 16*f4"
+   },
+   "m": {
+    "expr": "S1/N"
+   },
+   "ans": {
+    "expr": "sqrt(S2/N - m^2)"
+   },
+   "smp": {
+    "expr": "sqrt((S2 - N*m^2)/(N - 1))"
+   },
+   "mad": {
+    "expr": "(f0*abs(m) + f1*abs(1 - m) + f2*abs(2 - m) + f3*abs(3 - m) + f4*abs(4 - m))/N"
+   },
+   "fsd": {
+    "expr": "sqrt(((f0 - N/5)^2 + (f1 - N/5)^2 + (f2 - N/5)^2 + (f3 - N/5)^2 + (f4 - N/5)^2)/5)"
+   }
+  },
+  "original": {
+   "g0": 1,
+   "g1": 4,
+   "g2": 2,
+   "g3": 3,
+   "g4": 1
+  },
+  "constraints": [
+   "abs(round(mad, 2) - round(ans, 2)) > 0.005",
+   "abs(round(mad, 2) - round(smp, 2)) > 0.005",
+   "abs(round(mad, 2) - round(fsd, 2)) > 0.005",
+   "abs(round(ans, 2) - round(smp, 2)) > 0.005",
+   "abs(round(ans, 2) - round(fsd, 2)) > 0.005",
+   "abs(round(smp, 2) - round(fsd, 2)) > 0.005"
+  ],
+  "stem": "The bar chart below shows the distribution of the numbers of rings owned by the girls in a group. Find the standard deviation of the distribution correct to 2 decimal places.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -1.2,
+    6.6,
+    -1.7,
+    9.2
+   ],
+   "axes": {
+    "x": "",
+    "y": "Number of girls",
+    "origin": false,
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      5.8,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      5.8,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      6
+     ],
+     "to": [
+      5.8,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      8
+     ],
+     "to": [
+      5.8,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -1.25
+     ],
+     "text": "Number of rings"
+    },
+    {
+     "type": "bars",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "heights": [
+      "f0",
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ],
+     "width": 0.45,
+     "labels": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{mad|dp(2)}}$",
+    "value": "mad"
+   },
+   {
+    "text": "${{ans|dp(2)}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{smp|dp(2)}}$",
+    "value": "smp"
+   },
+   {
+    "text": "${{fsd|dp(2)}}$",
+    "value": "fsd"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Number of girls $={{f0}}+{{f1}}+{{f2}}+{{f3}}+{{f4}}={{N}}$",
+   "Mean $=\\dfrac{0({{f0}})+1({{f1}})+2({{f2}})+3({{f3}})+4({{f4}})}{ {{N}} }=\\dfrac{ {{S1}} }{ {{N}} }$",
+   "Standard deviation $=\\sqrt{\\dfrac{ {{S2}} }{ {{N}} }-\\left(\\dfrac{ {{S1}} }{ {{N}} }\\right)^2}\\approx{{ans|dp(2)}}$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

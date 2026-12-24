@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a regular tetrahedron $ABCD$. Find the angle between the plane $ABC$ and the plane $BCD$ correct to the nearest degree.",
+  "figure": {
+   "width": 230,
+   "points": {
+    "A": [
+     0,
+     10
+    ],
+    "B": [
+     -6.5,
+     2.2
+    ],
+    "D": [
+     4.4,
+     2.4
+    ],
+    "C": [
+     0,
+     -3.3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$48^\\circ$",
+   "$53^\\circ$",
+   "$60^\\circ$",
+   "$71^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let each edge be $2$ and $M$ be the mid-point of $BC$. Then $AM\\perp BC$ and $DM\\perp BC$, so the required angle is $\\angle AMD$.",
+   "$AM=DM=\\sqrt{2^2-1^2}=\\sqrt3$ and $AD=2$.",
+   "$\\cos\\angle AMD=\\dfrac{3+3-4}{2(\\sqrt3)(\\sqrt3)}=\\dfrac13$, so $\\angle AMD\\approx70.5^\\circ\\approx71^\\circ$."
+  ]
+ }
+}

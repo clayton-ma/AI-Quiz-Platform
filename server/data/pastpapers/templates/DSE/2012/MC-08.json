@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     37.5,
+     25,
+     40,
+     30,
+     45,
+     35
+    ]
+   },
+   "m": {
+    "choice": [
+     60,
+     50,
+     70,
+     40,
+     65
+    ]
+   },
+   "w": {
+    "choice": [
+     80,
+     70,
+     75,
+     90,
+     60
+    ]
+   },
+   "ans": {
+    "expr": "(100 - f)*m/100 + f*w/100"
+   },
+   "D1": {
+    "expr": "(100 - f)*(100 - m)/100 + f*(100 - w)/100"
+   },
+   "D2": {
+    "expr": "(100 - f)*m/100"
+   },
+   "D3": {
+    "expr": "m*w/100"
+   }
+  },
+  "original": {
+   "f": 37.5,
+   "m": 60,
+   "w": 80
+  },
+  "constraints": [
+   "abs((ans) - (D1)) > 1e-9",
+   "abs((ans) - (D2)) > 1e-9",
+   "abs((ans) - (D3)) > 1e-9",
+   "abs((D1) - (D2)) > 1e-9",
+   "abs((D1) - (D3)) > 1e-9",
+   "abs((D2) - (D3)) > 1e-9"
+  ],
+  "stem": "In a company, ${{f}}\\%$ of the employees are female. If ${{m}}\\%$ of the male employees and ${{w}}\\%$ of the female employees are married, then the percentage of married employees in the company is",
+  "choices": [
+   {
+    "text": "${{D1}}\\%$.",
+    "value": "D1"
+   },
+   {
+    "text": "${{D2}}\\%$.",
+    "value": "D2"
+   },
+   {
+    "text": "${{D3}}\\%$.",
+    "value": "D3"
+   },
+   {
+    "text": "${{ans}}\\%$.",
+    "value": "ans"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Male employees: $100\\%-{{f}}\\%={{100 - f}}\\%$.",
+   "Married: ${{100 - f}}\\%\\times {{m}}\\%+{{f}}\\%\\times {{w}}\\%={{D2}}\\%+{{f*w/100}}\\%={{ans}}\\%$"
+  ]
+ },
+ "notes": "Distractors differ from the paper."
+}

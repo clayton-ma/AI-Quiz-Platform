@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     -20,
+     20
+    ]
+   },
+   "k": {
+    "int": [
+     -20,
+     20
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "h": 20,
+   "k": 12,
+   "d": 5
+  },
+  "stem": "If $P$ is a moving point in the rectangular coordinate plane such that the distance between $P$ and the point $({{h}},{{k}})$ is equal to ${{d}}$, then the locus of $P$ is a",
+  "choices": [
+   "circle.",
+   "square.",
+   "parabola.",
+   "triangle."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "All points at a fixed distance ${{d}}$ from the fixed point $({{h}},{{k}})$ form a circle with centre $({{h}},{{k}})$ and radius ${{d}}$."
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     8
+    ]
+   }
+  },
+  "original": {
+   "h": 3,
+   "k": 4
+  },
+  "stem": "Let $f(x)$ be a quadratic function. If the coordinates of the vertex of the graph of $y=f(x)$ are $({{h}},-{{k}})$, which of the following must be true?",
+  "choices": [
+   "The roots of the equation $f(x)=0$ are integers.",
+   "The roots of the equation $f(x)-3=0$ are rational numbers.",
+   "The roots of the equation $f(x)+{{k}}=0$ are real numbers.",
+   "The roots of the equation $f(x)+{{k + 1}}=0$ are nonreal numbers."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Since the vertex is $({{h}},-{{k}})$, $f({{h}})=-{{k}}$, so $x={{h}}$ is a root of $f(x)+{{k}}=0$.",
+   "A quadratic equation with one real root has both roots real (here a double root), so C must be true.",
+   "The other statements depend on the leading coefficient, e.g. $f(x)=a(x-{{h}})^2-{{k}}$ with different $a$."
+  ]
+ }
+}

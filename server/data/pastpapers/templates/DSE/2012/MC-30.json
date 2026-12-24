@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the following data:\n$19\\quad 10\\quad 12\\quad 12\\quad 13\\quad 13\\quad 14\\quad 15\\quad 16\\quad m\\quad n$\nIf both the mean and the median of the above data are $14$, which of the following are true?\nI. $m\\ge 14$\nII. $n\\le 16$\nIII. $m+n=30$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Mean $=14$: $124+m+n=14\\times11=154$, so $m+n=30$. III is true.",
+   "The median is the $6$th datum. Five known data ($10,12,12,13,13$) are below $14$. If $m<14$ or $n<14$, the $6$th datum would be less than $14$. So $m\\ge14$ and $n\\ge14$. I is true.",
+   "$n=30-m\\le30-14=16$. II is true."
+  ]
+ }
+}

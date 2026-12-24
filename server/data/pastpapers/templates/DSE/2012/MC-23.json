@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "choice": [
+     6,
+     4,
+     8,
+     10
+    ]
+   },
+   "th": {
+    "choice": [
+     240,
+     60,
+     120,
+     300
+    ]
+   },
+   "sx": {
+    "expr": "cosd(th) > 0 ? 1 : -1"
+   },
+   "sy": {
+    "expr": "sind(th) > 0 ? 1 : -1"
+   },
+   "t2": {
+    "expr": "mod(th + 90, 360)"
+   },
+   "t3": {
+    "expr": "mod(th + 270, 360)"
+   }
+  },
+  "original": {
+   "R": 6,
+   "th": 240
+  },
+  "stem": "The rectangular coordinates of the point $P$ are $({{sx*R/2}},{{sy*R/2}}\\sqrt{3})$. If $P$ is rotated anticlockwise about the origin through $90^\\circ$, then the polar coordinates of its image are",
+  "choices": [
+   "$({{R/2}},{{t3}}^\\circ)$.",
+   "$({{R/2}},{{t2}}^\\circ)$.",
+   "$({{R}},{{t3}}^\\circ)$.",
+   "$({{R}},{{t2}}^\\circ)$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$OP=\\sqrt{({{sx*R/2}})^2+({{sy*R/2}}\\sqrt3)^2}={{R}}$ and the polar angle of $P$ is ${{th}}^\\circ$.",
+   "After rotating anticlockwise through $90^\\circ$, the polar angle is ${{th}}^\\circ+90^\\circ={{t2}}^\\circ$.",
+   "The image is $({{R}},{{t2}}^\\circ)$."
+  ]
+ }
+}

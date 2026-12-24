@@ -1,0 +1,153 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "M": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "hi": {
+    "expr": "M + A"
+   },
+   "lo": {
+    "expr": "M - A"
+   }
+  },
+  "original": {
+   "A": 3,
+   "M": 4
+  },
+  "constraints": [
+   "lo >= 1"
+  ],
+  "stem": "The figure shows",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "vary": false,
+   "view": [
+    -25,
+    205,
+    -1.2,
+    "hi + 1.6"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "M + A*cos(2*x*pi/180)",
+     "domain": [
+      0,
+      180
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "hi"
+     ],
+     "to": [
+      180,
+      "hi"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      180,
+      0
+     ],
+     "to": [
+      180,
+      "hi"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "lo"
+     ],
+     "to": [
+      90,
+      "lo"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      90,
+      0
+     ],
+     "to": [
+      90,
+      "lo"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -10,
+      "hi"
+     ],
+     "text": "{{hi}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -10,
+      "lo"
+     ],
+     "text": "{{lo}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      90,
+      -0.7
+     ],
+     "text": "90"
+    },
+    {
+     "type": "text",
+     "at": [
+      180,
+      -0.7
+     ],
+     "text": "180"
+    }
+   ]
+  },
+  "choices": [
+   "the graph of $y={{lo}}+{{A}}\\cos\\dfrac{x^\\circ}{2}$.",
+   "the graph of $y={{lo}}+{{A}}\\cos 2x^\\circ$.",
+   "the graph of $y={{M}}+{{A}}\\cos\\dfrac{x^\\circ}{2}$.",
+   "the graph of $y={{M}}+{{A}}\\cos 2x^\\circ$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The maximum is ${{hi}}$ and the minimum is ${{lo}}$, so the graph is $y=\\dfrac{ {{hi}}+{{lo}} }{2}+\\dfrac{ {{hi}}-{{lo}} }{2}\\cos(\\cdots)={{M}}+{{A}}\\cos(\\cdots)$.",
+   "The period is $180^\\circ$, so the angle is $2x^\\circ$.",
+   "The graph is $y={{M}}+{{A}}\\cos 2x^\\circ$."
+  ]
+ }
+}

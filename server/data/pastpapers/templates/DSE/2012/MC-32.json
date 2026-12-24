@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "s": {
+    "expr": "q/p"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 4
+  },
+  "constraints": [
+   "abs(s - round(s)) < 1e-9",
+   "s != q"
+  ],
+  "stem": "The graph in the figure shows the linear relation between $x$ and $\\log_3 y$. If $y=mn^x$, then $n=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "equal": false,
+   "view": [
+    "-p - 1",
+    1.2,
+    "-0.25*q",
+    "1.25*q"
+   ],
+   "axes": {
+    "x": "x",
+    "y": "log₃ y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "s*(x + p)",
+     "domain": [
+      "-p - 0.3",
+      "0.35*p"
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "-p",
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      "q"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "-p + 0.2",
+      "-0.15*q"
+     ],
+     "text": "−{{p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "-0.25",
+      "q + 0.05*q"
+     ],
+     "text": "{{q}}"
+    }
+   ]
+  },
+  "choices": [
+   "${{3^(-q)|frac}}$.",
+   "${{3^(-s)|frac}}$.",
+   "${{3^s}}$.",
+   "${{3^q}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\log_3 y=\\log_3 m+x\\log_3 n$, so the slope of the graph is $\\log_3 n$.",
+   "Slope $=\\dfrac{ {{q}}-0}{0-(-{{p}})}={{s}}$",
+   "$\\log_3 n={{s}}$, so $n=3^{ {{s}} }={{3^s}}$."
+  ]
+ }
+}

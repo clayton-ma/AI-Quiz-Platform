@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t1": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "t2": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "s1": {
+    "int": [
+     50,
+     80
+    ]
+   },
+   "s2": {
+    "int": [
+     40,
+     70
+    ]
+   },
+   "ans": {
+    "expr": "(t1*s1 + t2*s2)/(t1 + t2)"
+   },
+   "sw": {
+    "expr": "(t2*s1 + t1*s2)/(t1 + t2)"
+   }
+  },
+  "original": {
+   "t1": 3,
+   "t2": 4,
+   "s1": 63,
+   "s2": 56
+  },
+  "constraints": [
+   "t2 > t1",
+   "s1 > s2",
+   "s1 < 2*s2",
+   "abs(ans - round(ans)) < 1e-9",
+   "abs(sw - round(sw)) < 1e-9"
+  ],
+  "stem": "Mary performs a typing task for ${{t1 + t2}}$ hours. Her average typing speeds for the first ${{t1}}$ hours and the last ${{t2}}$ hours are ${{s1}}$ words per minute and ${{s2}}$ words per minute respectively. Find her average typing speed for the ${{t1 + t2}}$ hours.",
+  "choices": [
+   {
+    "text": "${{s1 - s2}}$ words per minute",
+    "value": "s1 - s2"
+   },
+   {
+    "text": "${{s2}}$ words per minute",
+    "value": "s2"
+   },
+   {
+    "text": "${{ans}}$ words per minute",
+    "value": "ans"
+   },
+   {
+    "text": "${{sw}}$ words per minute",
+    "value": "sw"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Total number of words $=60[{{t1}}({{s1}})+{{t2}}({{s2}})]=60({{t1*s1 + t2*s2}})$",
+   "Average speed $=\\dfrac{60({{t1*s1 + t2*s2}})}{60({{t1 + t2}})}={{ans}}$ words per minute"
+  ]
+ },
+ "notes": "Distractors A and B differ from the paper."
+}

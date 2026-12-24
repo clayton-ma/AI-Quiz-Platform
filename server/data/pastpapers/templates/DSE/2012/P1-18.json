@@ -1,0 +1,229 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Figure 5(a) shows a right pyramid $VABCD$ with a square base, where $\\angle VAB=72^\\circ$. The length of a side of the base is $20\\text{ cm}$. Let $P$ and $Q$ be the points lying on $VA$ and $VD$ respectively such that $PQ$ is parallel to $BC$ and $\\angle PBA=60^\\circ$. A geometric model is made by cutting off the pyramid $VPBCQ$ from $VABCD$ as shown in Figure 5(b).",
+  "figure": {
+   "width": 220,
+   "caption": "Figure 5(a)",
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.4
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     20,
+     0,
+     0
+    ],
+    "C": [
+     20,
+     20,
+     0
+    ],
+    "D": [
+     0,
+     20,
+     0
+    ],
+    "V": [
+     10,
+     10,
+     29.107
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "V"
+   ],
+   "items": [
+    {
+     "type": "solid",
+     "faces": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "V",
+       "A",
+       "B"
+      ],
+      [
+       "V",
+       "B",
+       "C"
+      ],
+      [
+       "V",
+       "C",
+       "D"
+      ],
+      [
+       "V",
+       "D",
+       "A"
+      ]
+     ]
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the length of $AP$.",
+    "answer": "$\\approx {{23.307042560058363|sf(3)}}\\text{ cm}$",
+    "steps": [
+     "In $\\triangle ABP$: $\\angle APB=180^\\circ-72^\\circ-60^\\circ=48^\\circ$.",
+     "By the sine formula, $\\dfrac{AP}{\\sin 60^\\circ}=\\dfrac{20}{\\sin 48^\\circ}$, so $AP\\approx 23.3070\\approx 23.3\\text{ cm}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "Let $\\alpha$ be the angle between the plane $PBCQ$ and the base $ABCD$. Find $\\alpha$.",
+    "figure": {
+     "width": 220,
+     "caption": "Figure 5(b)",
+     "view3d": {
+      "turn": -25,
+      "tilt": 0.4
+     },
+     "points": {
+      "A": [
+       0,
+       0,
+       0
+      ],
+      "B": [
+       20,
+       0,
+       0
+      ],
+      "C": [
+       20,
+       20,
+       0
+      ],
+      "D": [
+       0,
+       20,
+       0
+      ],
+      "V": [
+       10,
+       10,
+       29.107
+      ],
+      "P": [
+       7.202,
+       7.202,
+       20.964
+      ],
+      "Q": [
+       7.202,
+       12.798,
+       20.964
+      ]
+     },
+     "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "P",
+      "Q",
+      "V"
+     ],
+     "items": [
+      {
+       "type": "solid",
+       "faces": [
+        [
+         "A",
+         "B",
+         "C",
+         "D"
+        ],
+        [
+         "A",
+         "B",
+         "P"
+        ],
+        [
+         "D",
+         "C",
+         "Q"
+        ],
+        [
+         "A",
+         "P",
+         "Q",
+         "D"
+        ],
+        [
+         "P",
+         "B",
+         "C",
+         "Q"
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "V",
+       "to": "P",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "V",
+       "to": "Q",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "V",
+       "to": "B",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "V",
+       "to": "C",
+       "dashed": true
+      }
+     ]
+    },
+    "answer": "$\\alpha\\approx 58.6^\\circ$",
+    "steps": [
+     "$VA=\\dfrac{10}{\\cos 72^\\circ}\\approx 32.361\\text{ cm}$ and the height of the pyramid $=\\sqrt{VA^2-(10\\sqrt2)^2}\\approx 29.107\\text{ cm}$.",
+     "Height of $P$ above the base $=\\dfrac{AP}{VA}\\times 29.107\\approx 20.964\\text{ cm}$; the foot of the perpendicular from $P$ is $12.798\\text{ cm}$ from $BC$.",
+     "$\\tan\\alpha=\\dfrac{20.964}{12.798}$, so $\\alpha\\approx 58.6^\\circ$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Let $\\beta$ be the angle between $PB$ and the base $ABCD$. Which one of $\\alpha$ and $\\beta$ is greater? Explain your answer.",
+    "answer": "$\\alpha$ is greater ($\\beta\\approx 55.0^\\circ$).",
+    "steps": [
+     "Let $N$ be the foot of the perpendicular from $P$ to the base. The distance from $N$ to $B$ ($\\approx 14.685\\text{ cm}$) is greater than the distance from $N$ to $BC$ ($\\approx 12.798\\text{ cm}$).",
+     "$\\tan\\beta=\\dfrac{PN}{NB}<\\dfrac{PN}{\\text{dist}(N,BC)}=\\tan\\alpha$, so $\\beta\\approx 55.0^\\circ<\\alpha$."
+    ]
+   }
+  ]
+ }
+}

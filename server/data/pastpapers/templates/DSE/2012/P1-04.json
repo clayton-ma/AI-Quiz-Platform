@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     20,
+     10,
+     25,
+     15,
+     30
+    ]
+   },
+   "q": {
+    "choice": [
+     20,
+     25,
+     10,
+     15,
+     40
+    ]
+   },
+   "B": {
+    "int": [
+     30,
+     90
+    ]
+   },
+   "W": {
+    "expr": "10*B"
+   },
+   "A": {
+    "expr": "W*(1 + p/100)"
+   },
+   "C": {
+    "expr": "W/(1 - q/100)"
+   }
+  },
+  "original": {
+   "p": 20,
+   "q": 20,
+   "B": 48
+  },
+  "constraints": [
+   "abs(A - round(A)) < 1e-9",
+   "abs(C - round(C)) < 1e-9",
+   "abs(A - C) > 1e-9"
+  ],
+  "stem": "The daily wage of Ada is ${{p}}\\%$ higher than that of Billy while the daily wage of Billy is ${{q}}\\%$ lower than that of Christine. It is given that the daily wage of Billy is $\\${{W}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the daily wage of Ada.",
+    "answer": "$\\${{A}}$",
+    "steps": [
+     "Daily wage of Ada $={{W}}(1+{{p}}\\%)=\\${{A}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Who has the highest daily wage? Explain your answer.",
+    "answer": "{{C > A ? \"Christine\" : \"Ada\"}}",
+    "steps": [
+     "Daily wage of Christine $=\\dfrac{ {{W}} }{1-{{q}}\\%}=\\${{C}}$",
+     "$\\${{W}}$ (Billy), $\\${{A}}$ (Ada) and $\\${{C}}$ (Christine): {{C > A ? \"Christine\" : \"Ada\"}} has the highest daily wage."
+    ]
+   }
+  ]
+ }
+}

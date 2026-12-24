@@ -1,0 +1,180 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "BC": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "Hh": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "AB": {
+    "expr": "[12, 8, 4, 12, 15][t]"
+   },
+   "kk": {
+    "expr": "[5, 6, 3, 9, 8][t]"
+   },
+   "CD": {
+    "expr": "[13, 10, 5, 15, 17][t]"
+   },
+   "AD": {
+    "expr": "BC + kk"
+   },
+   "Ar": {
+    "expr": "(BC + AD)*AB/2"
+   },
+   "V": {
+    "expr": "Ar*Hh"
+   },
+   "P": {
+    "expr": "AB + BC + AD + CD"
+   },
+   "S": {
+    "expr": "2*Ar + P*Hh"
+   }
+  },
+  "original": {
+   "t": 1,
+   "BC": 6,
+   "Hh": 10
+  },
+  "stem": "In Figure 2, the volume of the solid right prism $ABCDEFGH$ is ${{V|sep}}\\text{ cm}^3$. The base $ABCD$ of the prism is a trapezium, where $AD$ is parallel to $BC$. It is given that $\\angle BAD=90^\\circ$, $AB={{AB}}\\text{ cm}$, $BC={{BC}}\\text{ cm}$ and $DE={{Hh}}\\text{ cm}$.",
+  "figure": {
+   "width": 260,
+   "caption": "Figure 2",
+   "view3d": {
+    "turn": 30,
+    "tilt": 0.45
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "D": [
+     "AD",
+     0,
+     0
+    ],
+    "B": [
+     0,
+     "-AB",
+     0
+    ],
+    "C": [
+     "BC",
+     "-AB",
+     0
+    ],
+    "F": [
+     0,
+     0,
+     "Hh"
+    ],
+    "E": [
+     "AD",
+     0,
+     "Hh"
+    ],
+    "G": [
+     0,
+     "-AB",
+     "Hh"
+    ],
+    "H": [
+     "BC",
+     "-AB",
+     "Hh"
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "solid",
+     "faces": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "F",
+       "G",
+       "H",
+       "E"
+      ],
+      [
+       "A",
+       "B",
+       "G",
+       "F"
+      ],
+      [
+       "B",
+       "C",
+       "H",
+       "G"
+      ],
+      [
+       "C",
+       "D",
+       "E",
+       "H"
+      ],
+      [
+       "D",
+       "A",
+       "F",
+       "E"
+      ]
+     ]
+    }
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the length of $AD$.",
+    "answer": "${{AD}}\\text{ cm}$",
+    "steps": [
+     "Area of $ABCD=\\dfrac{ {{V}} }{ {{Hh}} }={{Ar}}\\text{ cm}^2$",
+     "$\\dfrac{({{BC}}+AD)({{AB}})}{2}={{Ar}}\\Rightarrow AD={{AD}}\\text{ cm}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the total surface area of the prism $ABCDEFGH$.",
+    "answer": "${{S|sep}}\\text{ cm}^2$",
+    "steps": [
+     "$CD=\\sqrt{ {{AB}}^2+({{AD}}-{{BC}})^2}={{CD}}\\text{ cm}$",
+     "Total surface area $=2({{Ar}})+({{AB}}+{{BC}}+{{AD}}+{{CD}})({{Hh}})={{S|sep}}\\text{ cm}^2$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos 60^\\circ}{1-\\cos(90^\\circ-\\theta)}+\\dfrac{\\cos 240^\\circ}{1-\\cos(270^\\circ-\\theta)}=$",
+  "choices": [
+   "$\\dfrac{1}{\\cos^2\\theta}$.",
+   "$\\dfrac{\\cos\\theta}{\\tan\\theta}$.",
+   "$\\dfrac{\\tan\\theta}{\\cos\\theta}$.",
+   "$\\dfrac{1}{\\cos\\theta\\tan\\theta}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\cos 60^\\circ=\\dfrac12$, $\\cos 240^\\circ=-\\dfrac12$, $\\cos(90^\\circ-\\theta)=\\sin\\theta$, $\\cos(270^\\circ-\\theta)=-\\sin\\theta$.",
+   "Expression $=\\dfrac{1}{2(1-\\sin\\theta)}-\\dfrac{1}{2(1+\\sin\\theta)}=\\dfrac{2\\sin\\theta}{2(1-\\sin^2\\theta)}=\\dfrac{\\sin\\theta}{\\cos^2\\theta}=\\dfrac{\\tan\\theta}{\\cos\\theta}$"
+  ]
+ }
+}

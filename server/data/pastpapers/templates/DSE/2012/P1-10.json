@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Tom conducts a survey on the numbers of hours spent on doing homework in a week by secondary students. Questionnaires are sent out and twenty of them are returned. The stem-and-leaf diagram below shows the numbers of hours recorded in the twenty questionnaires:",
+  "table": {
+   "header": [
+    "Stem (tens)",
+    "Leaf (units)"
+   ],
+   "rows": [
+    [
+     "1",
+     "0  0  1  1  2  3  4  5  5  6  6  7  7"
+    ],
+    [
+     "2",
+     "0  0  0  5  8"
+    ],
+    [
+     "3",
+     "4  6"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the mean and the median of the numbers of hours recorded in the twenty questionnaires.",
+    "answer": "Mean $=18$ hours, median $=16$ hours",
+    "steps": [
+     "Mean $=\\dfrac{360}{20}=18$ hours",
+     "The $10$th and $11$th data are both $16$, so the median is $16$ hours."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Tom receives four more questionnaires. He finds that the mean of the numbers of hours recorded in these four questionnaires is $18$. It is found that the numbers of hours recorded in two of these four questionnaires are $19$ and $20$.\nWrite down the mean of the numbers of hours recorded in the twenty-four questionnaires.",
+    "answer": "$18$ hours",
+    "steps": [
+     "Both groups have mean $18$, so the mean of all $24$ is $18$ hours."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Is it possible that the median of the numbers of hours recorded in the twenty-four questionnaires is the same as the median found in (a)? Explain your answer.",
+    "answer": "No. The median would be at least $16.5$ hours.",
+    "steps": [
+     "Let the other two numbers be $x\\le y$. Then $x+y=4(18)-19-20=33$, so $y\\ge 17$.",
+     "Then at most $12$ of the $24$ numbers are $16$ or less, and the $13$th number is at least $17$.",
+     "So the median $=\\dfrac{12\\text{th}+13\\text{th}}{2}\\ge\\dfrac{16+17}{2}=16.5$, which is not $16$. It is impossible."
+    ]
+   }
+  ]
+ }
+}
