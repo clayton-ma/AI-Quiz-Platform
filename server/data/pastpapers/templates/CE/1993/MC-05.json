@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $3x^2+ax-5\\equiv(bx-1)(2-x)-3$, then",
+  "choices": [
+   "$a=-5$, $b=-3$",
+   "$a=-5$, $b=3$",
+   "$a=-3$, $b=-5$",
+   "$a=5$, $b=-3$",
+   "$a=3$, $b=5$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$(bx-1)(2-x)-3=-bx^2+(2b+1)x-5$",
+   "Compare: $-b=3\\Rightarrow b=-3$; $a=2b+1=-5$"
+  ]
+ }
+}

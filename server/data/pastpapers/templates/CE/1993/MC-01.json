@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=10^{2x}$, then $f(4y)=$",
+  "choices": [
+   "$10^{4y}$",
+   "$10^{2+4y}$",
+   "$10^{8y}$",
+   "$40^y$",
+   "$40^{2y}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$f(4y)=10^{2(4y)}=10^{8y}$"
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the frequency polygons of two symmetric distributions $A$ and $B$ with the same mean. Which of the following is/are true?\nI. Interquartile range of $A$ < interquartile range of $B$\nII. Standard deviation of $A$ > standard deviation of $B$\nIII. Mode of $A$ > mode of $B$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.3,
+    8.3,
+    -0.3,
+    3.7
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      0
+     ],
+     "to": [
+      8.2,
+      0
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0.3
+      ],
+      [
+       3,
+       1.4
+      ],
+      [
+       4,
+       3.2
+      ],
+      [
+       5,
+       1.4
+      ],
+      [
+       6,
+       0.3
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.3
+      ],
+      [
+       2,
+       0.8
+      ],
+      [
+       3,
+       1.4
+      ],
+      [
+       4,
+       1.8
+      ],
+      [
+       5,
+       1.4
+      ],
+      [
+       6,
+       0.8
+      ],
+      [
+       7,
+       0.3
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.45,
+      3.2
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      1.4
+     ],
+     "text": "B"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$A$ is more concentrated about the mean, so its interquartile range and standard deviation are smaller: I true, II false.",
+   "Both are symmetric with the same mean, so their modes are equal: III false. Answer: I only."
+  ]
+ }
+}

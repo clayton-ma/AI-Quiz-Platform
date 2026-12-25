@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     20,
+     25,
+     30,
+     40
+    ]
+   },
+   "d": {
+    "choice": [
+     10,
+     15,
+     20
+    ]
+   }
+  },
+  "original": {
+   "u": 25,
+   "d": 10
+  },
+  "constraints": [
+   "(1+u/100)*(1-d/100) > 1",
+   "abs((u*(1-d/100)) - (u+d)) > 1e-9",
+   "abs((u*(1-d/100)) - (1.5*u)) > 1e-9",
+   "abs((u+d) - (1.5*u)) > 1e-9"
+  ],
+  "stem": "A merchant marks his goods ${{u}}\\%$ above the cost. He allows ${{d}}\\%$ discount on the marked price for a cash sale. Find the percentage profit the merchant makes for a cash sale.",
+  "choices": [
+   {
+    "text": "${{((1+u/100)*(1-d/100)-1)*100 | sf(4)}}\\%$",
+    "value": "((1+u/100)*(1-d/100)-1)*100"
+   },
+   {
+    "text": "${{u - d | sf(4)}}\\%$",
+    "value": "u - d"
+   },
+   {
+    "text": "${{u*(1-d/100) | sf(4)}}\\%$",
+    "value": "u*(1-d/100)"
+   },
+   {
+    "text": "${{u + d | sf(4)}}\\%$",
+    "value": "u + d"
+   },
+   {
+    "text": "${{1.5*u | sf(4)}}\\%$",
+    "value": "1.5*u"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Let the cost be $\\$100$: marked price $\\${{100+u}}$, cash price ${{100+u}}\\times{{1-d/100}}=\\${{(100+u)*(1-d/100)}}$.",
+   "Profit $={{((1+u/100)*(1-d/100)-1)*100 | sf(4)}}\\%$"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     5,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 6
+  },
+  "constraints": [
+   "(a + 2 + b) % 3 == 0",
+   "a != 2",
+   "b != 2",
+   "(a+2+b)/3 != 1",
+   "(a+2+b)/3 != 2",
+   "(a+2+b)/3 != b"
+  ],
+  "stem": "A group of $n$ numbers has mean $m$. If the numbers ${{a}}$, $2$ and ${{b}}$ are removed from the group, the mean of the remaining $n-3$ numbers remains unchanged. Find $m$.",
+  "choices": [
+   "$1$",
+   "$2$",
+   "${{(a+2+b)/3}}$",
+   "${{b}}$",
+   "$n-3$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{nm-({{a}}+2+{{b}})}{n-3}=m\\Rightarrow nm-{{a+2+b}}=nm-3m$",
+   "$m=\\dfrac{ {{a+2+b}} }3={{(a+2+b)/3}}$"
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "y": {
+    "int": [
+     3,
+     7
+    ]
+   }
+  },
+  "original": {
+   "x": 3,
+   "y": 5
+  },
+  "constraints": [
+   "y > x",
+   "x*x + y*y != 25"
+  ],
+  "stem": "In the figure, the rectangle has perimeter ${{2*(x+y)}}\\text{ cm}$ and area ${{x*y}}\\text{ cm}^2$. Find the length of its diagonal $AC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.6,
+     0
+    ],
+    "C": [
+     3.6,
+     2
+    ],
+    "D": [
+     0,
+     2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -0.3
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      1
+     ],
+     "text": "y"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt{ {{x*x+y*y-2}} }\\text{ cm}$",
+   "$\\sqrt{ {{x*x+y*y}} }\\text{ cm}$",
+   "${{x+y-1}}\\text{ cm}$",
+   "$\\sqrt{ {{4*(x+y)*(x+y)-2*x*y}} }\\text{ cm}$",
+   "$\\sqrt{ {{4*(x+y)*(x+y)-x*y}} }\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x+y={{x+y}}$ and $xy={{x*y}}$.",
+   "$AC^2=x^2+y^2=(x+y)^2-2xy={{(x+y)*(x+y)}}-{{2*x*y}}={{x*x+y*y}}$",
+   "$AC=\\sqrt{ {{x*x+y*y}} }\\text{ cm}$"
+  ]
+ }
+}

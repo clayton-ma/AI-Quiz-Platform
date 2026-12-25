@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "h": 5,
+   "k": 3,
+   "c": 2
+  },
+  "stem": "What is the area of the circle $x^2+y^2-{{2*h}}x+{{2*k}}y-{{c}}=0$?",
+  "choices": [
+   "${{h*h+k*k+c-4}}\\pi$",
+   "${{h*h+k*k}}\\pi$",
+   "${{h*h+k*k+c}}\\pi$",
+   "${{4*h*h+4*k*k+c}}\\pi$",
+   "${{4*h*h+4*k*k+4*c}}\\pi$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "constraints": [
+   "abs((h*h+k*k+c-4) - (h*h+k*k)) > 1e-9"
+  ],
+  "steps": [
+   "Centre $({{h}},{{-k}})$, $r^2={{h}}^2+{{k}}^2+{{c}}={{h*h+k*k+c}}$",
+   "Area $=\\pi r^2={{h*h+k*k+c}}\\pi$"
+  ]
+ }
+}

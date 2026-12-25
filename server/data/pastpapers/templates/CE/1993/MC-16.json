@@ -1,0 +1,549 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the base of the conical vessel is inscribed in the bottom of the cubical box. If the box and the conical vessel have the same capacity, find $h:r$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       2
+      ],
+      [
+       0.9,
+       2.55
+      ],
+      [
+       2.9,
+       2.55
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2.9,
+      0.55
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.9,
+      0.55
+     ],
+     "to": [
+      2.9,
+      2.55
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.9,
+      0.55
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9,
+      0.55
+     ],
+     "to": [
+      2.9,
+      0.55
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9,
+      0.55
+     ],
+     "to": [
+      0.9,
+      2.55
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.45,
+      0.275
+     ],
+     "to": [
+      2.4281,
+      0.3374
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4281,
+      0.3374
+     ],
+     "to": [
+      2.3635,
+      0.397
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.3635,
+      0.397
+     ],
+     "to": [
+      2.259,
+      0.4513
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.259,
+      0.4513
+     ],
+     "to": [
+      2.1191,
+      0.4979
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1191,
+      0.4979
+     ],
+     "to": [
+      1.95,
+      0.5348
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.95,
+      0.5348
+     ],
+     "to": [
+      1.759,
+      0.5603
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.759,
+      0.5603
+     ],
+     "to": [
+      1.5545,
+      0.5734
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5545,
+      0.5734
+     ],
+     "to": [
+      1.3455,
+      0.5734
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.3455,
+      0.5734
+     ],
+     "to": [
+      1.141,
+      0.5603
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.141,
+      0.5603
+     ],
+     "to": [
+      0.95,
+      0.5348
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.95,
+      0.5348
+     ],
+     "to": [
+      0.7809,
+      0.4979
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7809,
+      0.4979
+     ],
+     "to": [
+      0.641,
+      0.4513
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.641,
+      0.4513
+     ],
+     "to": [
+      0.5365,
+      0.397
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5365,
+      0.397
+     ],
+     "to": [
+      0.4719,
+      0.3374
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4719,
+      0.3374
+     ],
+     "to": [
+      0.45,
+      0.275
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.45,
+      0.275
+     ],
+     "to": [
+      0.4719,
+      0.2126
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4719,
+      0.2126
+     ],
+     "to": [
+      0.5365,
+      0.153
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5365,
+      0.153
+     ],
+     "to": [
+      0.641,
+      0.0987
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.641,
+      0.0987
+     ],
+     "to": [
+      0.7809,
+      0.0521
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7809,
+      0.0521
+     ],
+     "to": [
+      0.95,
+      0.0152
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.95,
+      0.0152
+     ],
+     "to": [
+      1.141,
+      -0.0103
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.141,
+      -0.0103
+     ],
+     "to": [
+      1.3455,
+      -0.0234
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.3455,
+      -0.0234
+     ],
+     "to": [
+      1.5545,
+      -0.0234
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5545,
+      -0.0234
+     ],
+     "to": [
+      1.759,
+      -0.0103
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.759,
+      -0.0103
+     ],
+     "to": [
+      1.95,
+      0.0152
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.95,
+      0.0152
+     ],
+     "to": [
+      2.1191,
+      0.0521
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1191,
+      0.0521
+     ],
+     "to": [
+      2.259,
+      0.0987
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.259,
+      0.0987
+     ],
+     "to": [
+      2.3635,
+      0.153
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.3635,
+      0.153
+     ],
+     "to": [
+      2.4281,
+      0.2126
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4281,
+      0.2126
+     ],
+     "to": [
+      2.45,
+      0.275
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.44999999999999996,
+      0.275
+     ],
+     "to": [
+      1.45,
+      4.4750000000000005
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.45,
+      0.275
+     ],
+     "to": [
+      1.45,
+      4.4750000000000005
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.45,
+      0.275
+     ],
+     "to": [
+      1.45,
+      4.4750000000000005
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.45,
+      0.275
+     ],
+     "to": [
+      2.45,
+      0.275
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.95,
+      0.47500000000000003
+     ],
+     "text": "r"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.65,
+      2.875
+     ],
+     "text": "h"
+    }
+   ]
+  },
+  "choices": [
+   "$24:\\pi$",
+   "$3:1$",
+   "$6:\\pi$",
+   "$3:\\pi$",
+   "$8:3\\pi$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The side of the cube is $2r$, so its capacity is $8r^3$.",
+   "$\\dfrac13\\pi r^2h=8r^3\\Rightarrow\\dfrac hr=\\dfrac{24}\\pi$, i.e. $h:r=24:\\pi$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Given that the positive numbers $p,q,r,s$ are in G.S., which of the following must be true?\nI. $kp,kq,kr,ks$ are in G.S., where $k$ is a non-zero constant.\nII. $a^p,a^q,a^r,a^s$ are in G.S., where $a$ is a positive constant.\nIII. $\\log p,\\log q,\\log r,\\log s$ are in A.S.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I: the common ratio is unchanged. True.",
+   "II: $a^q/a^p=a^{q-p}$ is not constant unless $p,q,r,s$ are in A.S. (e.g. $1,2,4,8$). Not necessarily true.",
+   "III: $\\log q-\\log p=\\log\\dfrac qp$ is constant. True."
+  ]
+ }
+}

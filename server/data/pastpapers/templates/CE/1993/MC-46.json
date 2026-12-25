@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the function",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -20,
+    390,
+    -1.4,
+    1.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "sind(x + 10)",
+     "domain": [
+      0,
+      360
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      80,
+      0
+     ],
+     "to": [
+      80,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      260,
+      0
+     ],
+     "to": [
+      260,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      80,
+      -0.15
+     ],
+     "text": "80°"
+    },
+    {
+     "type": "text",
+     "at": [
+      170,
+      0.15
+     ],
+     "text": "170°"
+    },
+    {
+     "type": "text",
+     "at": [
+      260,
+      0.15
+     ],
+     "text": "260°"
+    },
+    {
+     "type": "text",
+     "at": [
+      350,
+      -0.15
+     ],
+     "text": "350°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -12,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -12,
+      -1
+     ],
+     "text": "−1"
+    }
+   ]
+  },
+  "choices": [
+   "$y=\\sin(350^\\circ-x)$",
+   "$y=\\sin(x+10^\\circ)$",
+   "$y=\\cos(x+10^\\circ)$",
+   "$y=\\sin(x-10^\\circ)$",
+   "$y=\\cos(x-10^\\circ)$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The graph is a sine curve with maximum at $x=80^\\circ$ and zeros at $170^\\circ$ and $350^\\circ$.",
+   "$\\sin(x+10^\\circ)$ has maximum where $x+10^\\circ=90^\\circ$, i.e. $x=80^\\circ$, and zero where $x+10^\\circ=180^\\circ$: matches."
+  ]
+ }
+}

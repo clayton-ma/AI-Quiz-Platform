@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $(x^2-\\sqrt3x+1)(x^2+\\sqrt3x+1)$.",
+  "choices": [
+   "$x^4+1$",
+   "$x^4-x^2+1$",
+   "$x^4+x^2+1$",
+   "$x^4-3x^2-2\\sqrt3x-1$",
+   "$x^4+\\sqrt3x^3-2\\sqrt3x^2+\\sqrt3x+1$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$=\\left[(x^2+1)-\\sqrt3x\\right]\\left[(x^2+1)+\\sqrt3x\\right]=(x^2+1)^2-3x^2$",
+   "$=x^4+2x^2+1-3x^2=x^4-x^2+1$"
+  ]
+ }
+}

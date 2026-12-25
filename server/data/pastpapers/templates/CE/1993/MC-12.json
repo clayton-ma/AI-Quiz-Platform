@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 1
+  },
+  "constraints": [
+   "abs((-p/q) - (-1/q)) > 1e-9",
+   "abs((-p/q) - (-1/(p*q))) > 1e-9",
+   "abs((-p/q) - (2/p)) > 1e-9",
+   "abs((-p/q) - (p)) > 1e-9",
+   "abs((-1/q) - (-1/(p*q))) > 1e-9",
+   "abs((-1/q) - (2/p)) > 1e-9",
+   "abs((-1/q) - (p)) > 1e-9",
+   "abs((-1/(p*q)) - (2/p)) > 1e-9",
+   "abs((-1/(p*q)) - (p)) > 1e-9",
+   "abs((2/p) - (p)) > 1e-9"
+  ],
+  "stem": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2-{{p}}x-{{q}}=0$, find the value of $\\dfrac1\\alpha+\\dfrac1\\beta$.",
+  "choices": [
+   "${{-p/q | frac}}$",
+   "${{-1/q | frac}}$",
+   "${{-1/(p*q) | frac}}$",
+   "${{2/p | frac}}$",
+   "${{p | frac}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha+\\beta={{p}}$, $\\alpha\\beta=-{{q}}$",
+   "$\\dfrac1\\alpha+\\dfrac1\\beta=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}={{-p/q | frac}}$"
+  ]
+ }
+}

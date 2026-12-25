@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the H.C.F. and L.C.M. of $ab^2c$ and $abc^3$.",
+  "choices": [
+   "H.C.F. $a$, L.C.M. $a^2b^3c^4$",
+   "H.C.F. $abc$, L.C.M. $ab^2c^3$",
+   "H.C.F. $abc$, L.C.M. $a^2b^3c^4$",
+   "H.C.F. $ab^2c^3$, L.C.M. $abc$",
+   "H.C.F. $a^2b^3c^4$, L.C.M. $abc$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "H.C.F.: lowest powers $abc$; L.C.M.: highest powers $ab^2c^3$."
+  ]
+ }
+}

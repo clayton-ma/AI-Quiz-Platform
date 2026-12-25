@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac{\\sqrt b}{\\sqrt a-\\sqrt b}+\\dfrac{\\sqrt a}{\\sqrt a+\\sqrt b}$.",
+  "choices": [
+   "$\\dfrac1{\\sqrt a-\\sqrt b}$",
+   "$\\dfrac{a+2\\sqrt{ab}-b}{a-b}$",
+   "$\\dfrac{\\sqrt b+\\sqrt a}{2\\sqrt a}$",
+   "$\\dfrac{b+2\\sqrt{ab}-a}{a-b}$",
+   "$\\dfrac{a+b}{a-b}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{\\sqrt b(\\sqrt a+\\sqrt b)+\\sqrt a(\\sqrt a-\\sqrt b)}{a-b}=\\dfrac{\\sqrt{ab}+b+a-\\sqrt{ab}}{a-b}$",
+   "$=\\dfrac{a+b}{a-b}$"
+  ]
+ }
+}

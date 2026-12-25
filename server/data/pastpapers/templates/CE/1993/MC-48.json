@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     3,
+     5,
+     6,
+     8
+    ]
+   },
+   "b": {
+    "choice": [
+     4,
+     12,
+     8,
+     15
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 12,
+   "c": 3
+  },
+  "constraints": [
+   "(a*a + b*b) == round(sqrt(a*a + b*b))^2"
+  ],
+  "stem": "In the figure, $ABCDEFGH$ is a cuboid. The diagonal $AH$ makes an angle $\\theta$ with the base $ABCD$. Find $\\tan\\theta$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.6,
+     0
+    ],
+    "C": [
+     4.2,
+     1.2
+    ],
+    "D": [
+     1.6,
+     1.2
+    ],
+    "E": [
+     1.6,
+     3
+    ],
+    "F": [
+     0,
+     1.8
+    ],
+    "G": [
+     2.6,
+     1.8
+    ],
+    "H": [
+     4.2,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "F",
+      "G",
+      "H",
+      "E"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "F",
+      "A",
+      "B",
+      "G"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "B",
+      "C",
+      "H"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      -0.3
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      0.35
+     ],
+     "text": "{{b}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.45,
+      2.1
+     ],
+     "text": "{{c}}"
+    }
+   ]
+  },
+  "choices": [
+   "${{c/a | frac}}$",
+   "${{c/b | frac}}$",
+   "${{c/round(sqrt(a*a+b*b)) | frac}}$",
+   "$\\dfrac{ {{c}} }{\\sqrt{ {{a*a+b*b+c*c}} }}$",
+   "$\\dfrac{\\sqrt{ {{a*a+b*b+c*c}} }}{ {{a}} }$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$AC=\\sqrt{ {{a}}^2+{{b}}^2}={{round(sqrt(a*a+b*b))}}$ and $CH={{c}}$ is perpendicular to the base.",
+   "$\\tan\\theta=\\dfrac{CH}{AC}={{c/round(sqrt(a*a+b*b)) | frac}}$"
+  ]
+ }
+}

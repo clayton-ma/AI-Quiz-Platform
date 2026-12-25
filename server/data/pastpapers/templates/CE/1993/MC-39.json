@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In factorizing the expression $a^4+a^2b^2+b^4$, we find that",
+  "choices": [
+   "$(a^2-b^2)$ is a factor.",
+   "$(a^2+b^2)$ is a factor.",
+   "$(a^2-ab-b^2)$ is a factor.",
+   "$(a^2-ab+b^2)$ is a factor.",
+   "it cannot be factorized."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$a^4+a^2b^2+b^4=(a^2+b^2)^2-a^2b^2=(a^2+ab+b^2)(a^2-ab+b^2)$"
+  ]
+ }
+}

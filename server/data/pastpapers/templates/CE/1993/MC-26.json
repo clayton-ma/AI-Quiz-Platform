@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     15,
+     35
+    ]
+   }
+  },
+  "original": {
+   "t": 20
+  },
+  "stem": "In the figure, $AB$ is a diameter and $\\angle CAB={{t}}^\\circ$. Find $\\angle ADC$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     1.5321,
+     1.2856
+    ],
+    "D": [
+     -0.3473,
+     1.9696
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "{{t}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "${{80+t}}^\\circ$",
+   "${{90+t}}^\\circ$",
+   "${{100+t}}^\\circ$",
+   "${{115+t}}^\\circ$",
+   "${{120+t}}^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACB=90^\\circ$ (angle in semicircle), so $\\angle ABC=90^\\circ-{{t}}^\\circ={{90-t}}^\\circ$.",
+   "$ABCD$ is cyclic: $\\angle ADC=180^\\circ-{{90-t}}^\\circ={{90+t}}^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a:b=2:3$ and $b:c=5:3$, then $\\dfrac{a+b+c}{a-b+c}=$",
+  "choices": [
+   "$-2$",
+   "$\\dfrac52$",
+   "$4$",
+   "$\\dfrac{17}2$",
+   "$31$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$a:b:c=10:15:9$",
+   "$\\dfrac{10+15+9}{10-15+9}=\\dfrac{34}4=\\dfrac{17}2$"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "From the table, a root of the equation $f(x)=0$ is",
+  "table": {
+   "header": [
+    "$x$",
+    "Sign of $f(x)$"
+   ],
+   "rows": [
+    [
+     "3.56",
+     "+"
+    ],
+    [
+     "3.58",
+     "−"
+    ],
+    [
+     "3.57",
+     "+"
+    ],
+    [
+     "3.575",
+     "+"
+    ]
+   ]
+  },
+  "choices": [
+   "3.57 (correct to 3 sig. fig.)",
+   "3.575 (correct to 4 sig. fig.)",
+   "3.5775 (correct to 5 sig. fig.)",
+   "3.5725 (correct to 4 sig. fig.)",
+   "3.58 (correct to 3 sig. fig.)"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$f(3.575)>0$ and $f(3.58)<0$, so a root lies between $3.575$ and $3.58$.",
+   "Any such number rounds to $3.58$ (3 sig. fig.)."
+  ]
+ }
+}

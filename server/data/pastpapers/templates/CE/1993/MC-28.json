@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$A(0,0)$, $B(5,0)$ and $C(2,6)$ are the vertices of a triangle. $P(9,5)$, $Q(6,6)$ and $R(2,-9)$ are three points. Which of the following triangles has/have area(s) greater than the area of $\\triangle ABC$?\nI. $\\triangle ABP$\nII. $\\triangle ABQ$\nIII. $\\triangle ABR$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "All triangles share base $AB=5$ on the $x$-axis, so compare heights $|y|$: $C\\to6$, $P\\to5$, $Q\\to6$, $R\\to9$.",
+   "Only $\\triangle ABR$ is larger: III only."
+  ]
+ }
+}

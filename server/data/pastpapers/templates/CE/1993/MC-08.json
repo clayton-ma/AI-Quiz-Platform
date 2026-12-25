@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\log(p+q)=\\log p+\\log q$, then",
+  "choices": [
+   "$p=q=1$",
+   "$p=\\dfrac q{q-1}$",
+   "$p=\\dfrac q{q+1}$",
+   "$p=\\dfrac{q+1}q$",
+   "$p=\\dfrac{q-1}q$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\log(p+q)=\\log(pq)\\Rightarrow p+q=pq$",
+   "$p(q-1)=q\\Rightarrow p=\\dfrac q{q-1}$"
+  ]
+ }
+}

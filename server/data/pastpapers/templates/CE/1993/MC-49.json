@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, if $\\overset\\frown{BC}:\\overset\\frown{CA}:\\overset\\frown{AB}=1:2:3$, which of the following is/are true?\nI. $\\angle A:\\angle B:\\angle C=1:2:3$\nII. $a:b:c=1:2:3$\nIII. $\\sin A:\\sin B:\\sin C=1:2:3$",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     1,
+     1.7321
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      1.15
+     ],
+     "text": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      1.05
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.3
+     ],
+     "text": "c"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Angles at the circumference are proportional to the arcs they stand on: $A:B:C=1:2:3$, i.e. $30^\\circ,60^\\circ,90^\\circ$. I is true.",
+   "By the sine formula $a:b:c=\\sin30^\\circ:\\sin60^\\circ:\\sin90^\\circ=1:\\sqrt3:2$, so II and III are false."
+  ]
+ }
+}

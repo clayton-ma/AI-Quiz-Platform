@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following gives the compound interest on $\\$10000$ at $6\\%$ p.a. for one year, compounded monthly?",
+  "choices": [
+   "$\\$10000\\times\\dfrac{0.06}{12}\\times12$",
+   "$\\$10000(1.06^{12}-1)$",
+   "$\\$10000\\left(1+\\dfrac{0.06}{12}\\right)^{12}$",
+   "$\\$10000\\left[\\left(1+\\dfrac{0.06}{12}\\right)^{12}-1\\right]$",
+   "$\\$10000\\left[\\left(1+\\dfrac{0.6}{12}\\right)^{12}-1\\right]$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The monthly rate is $\\dfrac{0.06}{12}$ for $12$ periods, so the amount is $\\$10000\\left(1+\\dfrac{0.06}{12}\\right)^{12}$.",
+   "Interest = amount − principal $=\\$10000\\left[\\left(1+\\dfrac{0.06}{12}\\right)^{12}-1\\right]$"
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     32,
+     44
+    ]
+   },
+   "e": {
+    "int": [
+     66,
+     78
+    ]
+   }
+  },
+  "original": {
+   "b": 38,
+   "e": 72
+  },
+  "constraints": [
+   "abs((e - b) - (180 - b - e - 16)) > 1e-9",
+   "abs((e - b) - (180 - b - e)) > 1e-9",
+   "abs((e - b) - (e)) > 1e-9",
+   "abs((e - b) - (2*b)) > 1e-9",
+   "abs((180 - b - e - 16) - (180 - b - e)) > 1e-9",
+   "abs((180 - b - e - 16) - (e)) > 1e-9",
+   "abs((180 - b - e - 16) - (2*b)) > 1e-9",
+   "abs((180 - b - e) - (e)) > 1e-9",
+   "abs((180 - b - e) - (2*b)) > 1e-9",
+   "abs((e) - (2*b)) > 1e-9"
+  ],
+  "stem": "In the figure, $BA\\parallel DE$ and $AC=AD$. Find $\\theta$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     3.2701,
+     2.5549
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2.3402,
+     0
+    ],
+    "D": [
+     4.2,
+     0
+    ],
+    "E": [
+     6.8792,
+     2.0932
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "{{b}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "A",
+     "label": "{{e}}°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "A",
+     "label": "θ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.9179,
+      1.2364
+     ],
+     "to": [
+      2.6923,
+      1.3184
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8479,
+      1.3184
+     ],
+     "to": [
+      3.6223,
+      1.2364
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "${{e - b}}^\\circ$",
+   "${{180 - b - e - 16}}^\\circ$",
+   "${{180 - b - e}}^\\circ$",
+   "${{e}}^\\circ$",
+   "${{2*b}}^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle BAD=\\angle ADE={{e}}^\\circ$ (alt. $\\angle$s, $BA\\parallel DE$)",
+   "$\\angle ADB=180^\\circ-{{b}}^\\circ-{{e}}^\\circ={{180-b-e}}^\\circ$",
+   "$AC=AD\\Rightarrow\\theta=\\angle ADC={{180-b-e}}^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, points $A$, $B$, $C$ and $D$ are concyclic. Find $x$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.5321,
+     -1.2856
+    ],
+    "B": [
+     1.8385,
+     -1.5427
+    ],
+    "C": [
+     3.0642,
+     2.5712
+    ],
+    "D": [
+     -2.4513,
+     2.0569
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "A",
+     "label": "2x − 15°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "2x − 10°"
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": "A",
+     "to": "B",
+     "label": "4x + 5°"
+    }
+   ]
+  },
+  "choices": [
+   "$20^\\circ$",
+   "$22.5^\\circ$",
+   "$25^\\circ$",
+   "$27.5^\\circ$",
+   "$30^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $AC$ and $BD$ meet at $X$. $\\angle ABD=\\angle ACD=2x-15^\\circ$ (angles in the same segment).",
+   "In $\\triangle ABX$: $(2x-10)+(2x-15)+(4x+5)=180\\Rightarrow8x=200$",
+   "$x=25^\\circ$"
+  ]
+ }
+}

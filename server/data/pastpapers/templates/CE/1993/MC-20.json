@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\cos^4\\theta-\\sin^4\\theta+2\\sin^2\\theta=$",
+  "choices": [
+   "$0$",
+   "$1$",
+   "$(1+\\sin^2\\theta)^2$",
+   "$(1-\\cos^2\\theta)^2$",
+   "$(\\cos^2\\theta+\\sin^2\\theta)^2+1$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\cos^4\\theta-\\sin^4\\theta=(\\cos^2\\theta+\\sin^2\\theta)(\\cos^2\\theta-\\sin^2\\theta)=\\cos^2\\theta-\\sin^2\\theta$",
+   "So the expression $=\\cos^2\\theta+\\sin^2\\theta=1$"
+  ]
+ }
+}

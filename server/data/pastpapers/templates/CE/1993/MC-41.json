@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a square and $ABE$ is an equilateral triangle. $\\dfrac{\\text{Area of }\\triangle ABE}{\\text{Area of }ABCD}=$",
+  "figure": {
+   "width": 160,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     2,
+     2
+    ],
+    "D": [
+     0,
+     2
+    ],
+    "E": [
+     1,
+     1.7321
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "E"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac14$",
+   "$\\dfrac13$",
+   "$\\dfrac{\\sqrt3}8$",
+   "$\\dfrac{\\sqrt3}4$",
+   "$\\dfrac{\\sqrt3}2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the side be $1$. Area of $\\triangle ABE=\\dfrac{\\sqrt3}4$, area of square $=1$.",
+   "Ratio $=\\dfrac{\\sqrt3}4$"
+  ]
+ }
+}

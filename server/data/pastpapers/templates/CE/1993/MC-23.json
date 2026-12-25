@@ -1,0 +1,151 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=BC$, $BP=CP$ and $BP\\perp CP$. Find $\\tan\\theta$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     4
+    ],
+    "B": [
+     0,
+     2
+    ],
+    "C": [
+     -2,
+     0
+    ],
+    "P": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "P"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "B",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "A",
+     "to": "B",
+     "label": "θ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0.12
+     ],
+     "to": [
+      -1,
+      -0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.12,
+      1
+     ],
+     "to": [
+      0.12,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.1507,
+      0.9907
+     ],
+     "to": [
+      -1.0093,
+      0.8493
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9907,
+      1.1507
+     ],
+     "to": [
+      -0.8493,
+      1.0093
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8493,
+      2.9907
+     ],
+     "to": [
+      0.9907,
+      2.8493
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.0093,
+      3.1507
+     ],
+     "to": [
+      1.1507,
+      3.0093
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac14$",
+   "$\\dfrac13$",
+   "$\\dfrac12$",
+   "$\\dfrac1{\\sqrt3}$",
+   "$\\dfrac{\\sqrt3}2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $P=(0,0)$, $C=(-1,0)$, $B=(0,1)$. Since $B$ is the midpoint of $CA$, $A=(1,2)$.",
+   "$\\theta$ is the angle between $PB$ (vertical) and $PA$, so $\\tan\\theta=\\dfrac12$."
+  ]
+ }
+}

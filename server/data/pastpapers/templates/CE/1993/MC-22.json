@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The largest value of $3\\sin^2\\theta+2\\cos^2\\theta-1$ is",
+  "choices": [
+   "$1$",
+   "$\\dfrac32$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$3\\sin^2\\theta+2\\cos^2\\theta-1=\\sin^2\\theta+2(\\sin^2\\theta+\\cos^2\\theta)-1=\\sin^2\\theta+1$",
+   "Since $\\sin^2\\theta\\le1$, the largest value is $2$."
+  ]
+ }
+}

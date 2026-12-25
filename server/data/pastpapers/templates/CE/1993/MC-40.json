@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     3,
+     6
+    ]
+   }
+  },
+  "original": {
+   "c": 2,
+   "m": 3
+  },
+  "constraints": [
+   "m > c"
+  ],
+  "stem": "If the solution of the inequality $x^2-ax+{{c*m}}\\le0$ is $c\\le x\\le{{m}}$, then",
+  "choices": [
+   "$a={{c+m}}$, $c={{c}}$",
+   "$a={{-(c+m)}}$, $c={{c}}$",
+   "$a={{c+m}}$, $c={{-c}}$",
+   "$a={{m-c}}$, $c={{-c}}$",
+   "$a={{c-m}}$, $c={{c}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$c$ and ${{m}}$ are the roots of $x^2-ax+{{c*m}}=0$.",
+   "Product: ${{m}}c={{c*m}}\\Rightarrow c={{c}}$. Sum: $a=c+{{m}}={{c+m}}$"
+  ]
+ }
+}

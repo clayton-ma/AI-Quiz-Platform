@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $9^{x+2}=36$, then $3^x=$",
+  "choices": [
+   "$\\dfrac23$",
+   "$\\dfrac43$",
+   "$2$",
+   "$\\sqrt6$",
+   "$9$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$(3^{x+2})^2=36\\Rightarrow3^{x+2}=6$",
+   "$3^x=\\dfrac69=\\dfrac23$"
+  ]
+ }
+}

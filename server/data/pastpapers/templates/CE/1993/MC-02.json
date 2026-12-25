@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $s=\\dfrac n2[2a+(n-1)d]$, then $d=$",
+  "choices": [
+   "$\\dfrac{2(s-an)}{n(n-1)}$",
+   "$\\dfrac{2(s-an)}{n-1}$",
+   "$\\dfrac s{n(n-1)}$",
+   "$\\dfrac{as-n}{a(n-1)}$",
+   "$\\dfrac{4(s-an)}{n(n-1)}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{2s}n=2a+(n-1)d\\Rightarrow(n-1)d=\\dfrac{2s-2an}n$",
+   "$d=\\dfrac{2(s-an)}{n(n-1)}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the simultaneous equations $\\begin{cases}y=x^2-k\\\\y=x\\end{cases}$ have only one solution, find $k$.",
+  "choices": [
+   "$-1$",
+   "$-\\dfrac14$",
+   "$-4$",
+   "$\\dfrac14$",
+   "$1$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x^2-x-k=0$ has equal roots: $\\Delta=1+4k=0$.",
+   "$k=-\\dfrac14$"
+  ]
+ }
+}

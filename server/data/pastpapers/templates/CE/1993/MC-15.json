@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the perimeter of the sector in the figure.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.5,
+     0
+    ],
+    "B": [
+     -0.6244,
+     1.3639
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.5,
+     "from": 0,
+     "to": 114.6
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "B",
+     "label": "2 rad"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      -0.25
+     ],
+     "text": "1.5 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$2.25\\text{ cm}$",
+   "$3\\text{ cm}$",
+   "$\\left(\\dfrac\\pi{60}+3\\right)\\text{ cm}$",
+   "$4.5\\text{ cm}$",
+   "$6\\text{ cm}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Arc length $=r\\theta=1.5\\times2=3\\text{ cm}$.",
+   "Perimeter $=1.5+1.5+3=6\\text{ cm}$"
+  ]
+ }
+}

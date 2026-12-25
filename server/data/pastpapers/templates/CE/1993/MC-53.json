@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "a": {
+    "expr": "[12,8,6,9][p]"
+   },
+   "b": {
+    "expr": "[16,10,8,12][p]"
+   }
+  },
+  "original": {
+   "p": 1
+  },
+  "stem": "In the figure, a rectangular piece of paper $ABCD$ is folded along $EF$ so that $C$ and $A$ coincide. If $AB={{a}}\\text{ cm}$ and $BC={{b}}\\text{ cm}$, find $BE$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     4,
+     3
+    ],
+    "E": [
+     0.875,
+     0
+    ],
+    "F": [
+     3.125,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{(b^2-a^2)/(2*b) | sf(4)}}\\text{ cm}$",
+    "value": "(b^2-a^2)/(2*b)"
+   },
+   {
+    "text": "${{(b^2-a^2)/(2*b) + 1 | sf(4)}}\\text{ cm}$",
+    "value": "(b^2-a^2)/(2*b) + 1"
+   },
+   {
+    "text": "${{a/2 - 1 | sf(4)}}\\text{ cm}$",
+    "value": "a/2 - 1"
+   },
+   {
+    "text": "${{b/2 | sf(4)}}\\text{ cm}$",
+    "value": "b/2"
+   },
+   {
+    "text": "${{(b^2+a^2)/(2*b) | sf(4)}}\\text{ cm}$",
+    "value": "(b^2+a^2)/(2*b)"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "After folding, $AE=EC$. Let $BE=x$, so $EC={{b}}-x$.",
+   "$x^2+{{a}}^2=({{b}}-x)^2\\Rightarrow{{2*b}}x={{b*b-a*a}}\\Rightarrow x={{(b^2-a^2)/(2*b) | sf(4)}}\\text{ cm}$"
+  ]
+ }
+}

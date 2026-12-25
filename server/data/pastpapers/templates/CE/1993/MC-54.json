@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "s": 4
+  },
+  "stem": "In the figure, the three circles touch one another. $XY$ is their common tangent. The two larger circles are equal. If the radius of the smaller circle is ${{s}}\\text{ cm}$, find the radii of the larger circles.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      -4,
+      4
+     ],
+     "r": 4
+    },
+    {
+     "type": "circle",
+     "center": [
+      4,
+      4
+     ],
+     "r": 4
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      -8.5,
+      0
+     ],
+     "to": [
+      8.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -8.8,
+      -0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.8,
+      -0.4
+     ],
+     "text": "Y"
+    }
+   ]
+  },
+  "choices": [
+   "${{2*s}}\\text{ cm}$",
+   "${{2.5*s}}\\text{ cm}$",
+   "${{3*s}}\\text{ cm}$",
+   "${{3.5*s}}\\text{ cm}$",
+   "${{4*s}}\\text{ cm}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Let the larger radius be $R$. The centres are $R$ apart horizontally and $R-{{s}}$ apart vertically, at distance $R+{{s}}$.",
+   "$R^2+(R-{{s}})^2=(R+{{s}})^2\\Rightarrow R^2={{4*s}}R$",
+   "$R={{4*s}}\\text{ cm}$"
+  ]
+ }
+}

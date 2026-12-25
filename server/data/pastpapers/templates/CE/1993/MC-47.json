@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is an equilateral triangle and the radii of the three circles are each equal to $1$. Find the perimeter of the triangle.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5.464101615137754,
+     0
+    ],
+    "C": [
+     2.732050807568877,
+     4.7321
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.7321,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.7321,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.7321,
+      2.7321
+     ],
+     "r": 1
+    }
+   ]
+  },
+  "choices": [
+   "$12$",
+   "$3(1+\\tan30^\\circ)$",
+   "$6(1+\\tan30^\\circ)$",
+   "$3\\left(1+\\dfrac1{\\tan30^\\circ}\\right)$",
+   "$6\\left(1+\\dfrac1{\\tan30^\\circ}\\right)$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The two bottom circles are 2 apart (centre to centre). From each corner to the touching point is $\\dfrac1{\\tan30^\\circ}$, since the centre lies on the bisector of the $60^\\circ$ angle.",
+   "Side $=2+\\dfrac2{\\tan30^\\circ}$, perimeter $=6\\left(1+\\dfrac1{\\tan30^\\circ}\\right)$"
+  ]
+ }
+}

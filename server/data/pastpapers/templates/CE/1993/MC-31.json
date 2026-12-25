@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two fair dice are thrown. What is the probability of getting a total of 5 or 10?",
+  "choices": [
+   "$\\dfrac19$",
+   "$\\dfrac5{36}$",
+   "$\\dfrac16$",
+   "$\\dfrac7{36}$",
+   "$\\dfrac29$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Total 5: (1,4),(2,3),(3,2),(4,1) — 4 outcomes. Total 10: (4,6),(5,5),(6,4) — 3 outcomes.",
+   "Probability $=\\dfrac{4+3}{36}=\\dfrac7{36}$"
+  ]
+ }
+}

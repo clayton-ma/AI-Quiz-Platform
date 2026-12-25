@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\cos A=-\\dfrac45$. Find $a$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6.4,
+     4.8
+    ],
+    "C": [
+     -5,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      -0.45
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      2
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1,
+      2.95
+     ],
+     "text": "a"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt{153}$",
+   "$\\sqrt{137}$",
+   "$\\sqrt{89}$",
+   "$\\sqrt{41}$",
+   "$\\sqrt{25}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "By the cosine formula, $a^2=5^2+8^2-2(5)(8)\\cos A=89+64=153$.",
+   "$a=\\sqrt{153}$"
+  ]
+ }
+}
