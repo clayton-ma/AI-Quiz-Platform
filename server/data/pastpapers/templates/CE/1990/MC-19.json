@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right pyramid with a square base. $VAB$, $VBC$, $VCD$ and $VDA$ are equilateral triangles. Find $\\sin\\angle VAH$, where $H$ is the centre of the base.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.6,
+     0
+    ],
+    "C": [
+     3.8,
+     1
+    ],
+    "D": [
+     1.2,
+     1
+    ],
+    "H": [
+     1.9,
+     0.5
+    ],
+    "V": [
+     1.9,
+     2.6
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "H",
+    "V"
+   ],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "V",
+      "A"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "H",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac14$",
+   "$\\dfrac1{\\sqrt2}$",
+   "$\\dfrac1{\\sqrt3}$",
+   "$\\dfrac{\\sqrt3}2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let each edge be $2$. $AH=\\dfrac12AC=\\sqrt2$ and $VA=2$, so $VH=\\sqrt{4-2}=\\sqrt2$.",
+   "$\\sin\\angle VAH=\\dfrac{VH}{VA}=\\dfrac{\\sqrt2}2=\\dfrac1{\\sqrt2}$"
+  ]
+ }
+}

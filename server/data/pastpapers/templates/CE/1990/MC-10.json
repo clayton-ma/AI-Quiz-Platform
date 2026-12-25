@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If 1 U.S. dollar is equivalent to 7.8 H.K. dollars and 1000 Japanese yen are equivalent to 53.3 H.K. dollars, how many Japanese yen are equivalent to 50 U.S. dollars?",
+  "choices": [
+   "$1463$",
+   "$3417$",
+   "$7317$",
+   "$8315$",
+   "$20\\,787$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$50\\text{ US\\$}=50\\times7.8=390\\text{ HK\\$}$",
+   "$390\\times\\dfrac{1000}{53.3}\\approx7317$ yen"
+  ]
+ }
+}

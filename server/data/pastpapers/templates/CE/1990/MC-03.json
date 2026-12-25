@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x=\\dfrac{ab+1}{a-b}$, then $b=$",
+  "choices": [
+   "$\\dfrac{ax-1}{a+x}$",
+   "$\\dfrac{ax-1}{a-x}$",
+   "$\\dfrac{1-ax}{a+x}$",
+   "$\\dfrac{1-ax}{a-x}$",
+   "$\\dfrac{ax+1}{a-x}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$ax-bx=ab+1\\Rightarrow ax-1=b(a+x)$",
+   "$b=\\dfrac{ax-1}{a+x}$"
+  ]
+ }
+}

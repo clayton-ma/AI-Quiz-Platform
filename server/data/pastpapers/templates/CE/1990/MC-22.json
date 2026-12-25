@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "choice": [
+     10,
+     20,
+     30
+    ]
+   }
+  },
+  "original": {
+   "e": 10
+  },
+  "stem": "In the figure, $AC\\parallel DE$, $FG\\parallel BC$ and $AD:DF:FB=1:2:3$. If $BE={{e}}$, find $FG$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     2.2,
+     3.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     1.8333,
+     3
+    ],
+    "E": [
+     2.5,
+     0
+    ],
+    "F": [
+     1.1,
+     1.8
+    ],
+    "G": [
+     2.6,
+     1.8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    }
+   ]
+  },
+  "choices": [
+   "${{e/2}}$",
+   "${{3*e/5}}$",
+   "${{4*e/5}}$",
+   "${{9*e/10}}$",
+   "${{e}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$DE\\parallel AC$: $\\dfrac{BE}{BC}=\\dfrac{BD}{BA}=\\dfrac56\\Rightarrow BC={{6*e/5}}$.",
+   "$FG\\parallel BC$: $\\dfrac{FG}{BC}=\\dfrac{AF}{AB}=\\dfrac36\\Rightarrow FG={{3*e/5}}$"
+  ]
+ }
+}

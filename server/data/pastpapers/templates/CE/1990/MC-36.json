@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a<b<0$, which of the following must be true?",
+  "choices": [
+   "$-a<-b$",
+   "$\\dfrac ab<1$",
+   "$a^2<b^2$",
+   "$10^a<10^b$",
+   "$a^{-1}<b^{-1}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$10^x$ is increasing, so $a<b\\Rightarrow10^a<10^b$.",
+   "The others fail, e.g. $a=-2,b=-1$: $2>1$, $\\dfrac ab=2$, $4>1$, $-\\dfrac12>-1$."
+  ]
+ }
+}

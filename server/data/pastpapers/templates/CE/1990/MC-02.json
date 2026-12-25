@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{1-\\dfrac{x-y}{x+y}}{1-\\dfrac{x+y}{x-y}}=$",
+  "choices": [
+   "$\\dfrac{y-x}{x+y}$",
+   "$\\dfrac{x-y}{x+y}$",
+   "$\\dfrac xy$",
+   "$x+y$",
+   "$x-y$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Numerator $=\\dfrac{2y}{x+y}$; denominator $=\\dfrac{-2y}{x-y}$.",
+   "Quotient $=-\\dfrac{x-y}{x+y}=\\dfrac{y-x}{x+y}$"
+  ]
+ }
+}

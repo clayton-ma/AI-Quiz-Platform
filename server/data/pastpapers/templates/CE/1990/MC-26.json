@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "There are 7 bags, 3 of which are empty and the remaining 4 each contain a ball. An additional ball is now put into one of the bags at random. After that a bag is randomly selected. Find the probability of selecting an empty bag.",
+  "choices": [
+   "$\\dfrac27$",
+   "$\\dfrac37$",
+   "$\\dfrac6{49}$",
+   "$\\dfrac{12}{49}$",
+   "$\\dfrac{18}{49}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "If the extra ball goes into an empty bag (prob. $\\dfrac37$), 2 bags stay empty; otherwise (prob. $\\dfrac47$) 3 stay empty.",
+   "$P=\\dfrac37\\times\\dfrac27+\\dfrac47\\times\\dfrac37=\\dfrac{6+12}{49}=\\dfrac{18}{49}$"
+  ]
+ }
+}

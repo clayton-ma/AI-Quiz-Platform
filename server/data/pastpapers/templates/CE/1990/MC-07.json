@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$a^3+8a^{-3}=$",
+  "choices": [
+   "$\\left(a-\\dfrac2a\\right)\\left(a^2+2+\\dfrac4{a^2}\\right)$",
+   "$\\left(a-\\dfrac1{2a}\\right)\\left(a^2+1+\\dfrac1{4a^2}\\right)$",
+   "$\\left(a+\\dfrac1{2a}\\right)\\left(a^2-\\dfrac12+\\dfrac1{4a^2}\\right)$",
+   "$\\left(a+\\dfrac2a\\right)\\left(a^2-4+\\dfrac4{a^2}\\right)$",
+   "$\\left(a+\\dfrac2a\\right)\\left(a^2-2+\\dfrac4{a^2}\\right)$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$a^3+\\left(\\dfrac2a\\right)^3=\\left(a+\\dfrac2a\\right)\\left(a^2-a\\cdot\\dfrac2a+\\dfrac4{a^2}\\right)=\\left(a+\\dfrac2a\\right)\\left(a^2-2+\\dfrac4{a^2}\\right)$"
+  ]
+ }
+}

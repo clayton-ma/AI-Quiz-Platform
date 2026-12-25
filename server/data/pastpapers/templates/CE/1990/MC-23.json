@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDE$ is a regular pentagon. $AC$ and $BD$ meet at $F$. Find $\\angle AFD$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "E": [
+     1.9021,
+     0.618
+    ],
+    "D": [
+     1.1756,
+     -1.618
+    ],
+    "C": [
+     -1.1756,
+     -1.618
+    ],
+    "B": [
+     -1.9021,
+     0.618
+    ],
+    "F": [
+     -0.7266,
+     -0.236
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "D",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   "$120^\\circ$",
+   "$112^\\circ$",
+   "$110^\\circ$",
+   "$108^\\circ$",
+   "$100^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Each interior angle is $108^\\circ$. In isosceles $\\triangle ABC$, $\\angle BCA=36^\\circ$, so $\\angle FCD=72^\\circ$; similarly $\\angle FDC=\\angle BDC=36^\\circ$.",
+   "$\\angle CFD=180^\\circ-72^\\circ-36^\\circ=72^\\circ$, so $\\angle AFD=180^\\circ-72^\\circ=108^\\circ$"
+  ]
+ }
+}

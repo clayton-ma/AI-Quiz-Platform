@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $2=10^p$, $3=10^q$, express $\\log\\dfrac16$ in terms of $p$ and $q$.",
+  "choices": [
+   "$-p-q$",
+   "$\\dfrac1{pq}$",
+   "$\\dfrac1{p+q}$",
+   "$pq$",
+   "$p+q$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\log2=p$, $\\log3=q$.",
+   "$\\log\\dfrac16=-\\log6=-(\\log2+\\log3)=-p-q$"
+  ]
+ }
+}

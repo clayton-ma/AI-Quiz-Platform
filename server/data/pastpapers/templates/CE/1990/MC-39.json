@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AM=MB=MC=5$ and $BC=6$. The area of triangle $ABC=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     -5,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     1.4,
+     4.8
+    ],
+    "M": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "M",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      -0.5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      2.6
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      2.6
+     ],
+     "text": "6"
+    }
+   ]
+  },
+  "choices": [
+   "$12$",
+   "$16$",
+   "$24$",
+   "$30$",
+   "$48$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$M$ is equidistant from $A,B,C$, so $AB=10$ is a diameter of the circle through $A,B,C$ and $\\angle ACB=90^\\circ$.",
+   "$AC=\\sqrt{10^2-6^2}=8$; area $=\\dfrac12\\times8\\times6=24$"
+  ]
+ }
+}

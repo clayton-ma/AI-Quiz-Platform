@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the line $y=mx+b$ and $\\dfrac xa+\\dfrac yb=1$ are perpendicular, find $m$.",
+  "choices": [
+   "$\\dfrac ab$",
+   "$\\dfrac ba$",
+   "$ab$",
+   "$-\\dfrac ab$",
+   "$-\\dfrac ba$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The slope of $\\dfrac xa+\\dfrac yb=1$ is $-\\dfrac ba$.",
+   "$m\\left(-\\dfrac ba\\right)=-1\\Rightarrow m=\\dfrac ab$"
+  ]
+ }
+}

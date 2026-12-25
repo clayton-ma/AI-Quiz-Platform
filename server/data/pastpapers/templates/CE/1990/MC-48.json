@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB$ is a diameter and $\\angle BAC=30^\\circ$. If the area of $\\triangle ABC$ is $\\sqrt3$, then the radius of the circle is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     1,
+     1.7321
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "30°"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$\\dfrac12$",
+   "$1$",
+   "$\\sqrt2$",
+   "$\\sqrt3$",
+   "$2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACB=90^\\circ$ (angle in semicircle). With radius $r$, $AB=2r$, $AC=2r\\cos30^\\circ=\\sqrt3\\,r$, $BC=2r\\sin30^\\circ=r$.",
+   "Area $=\\dfrac12(\\sqrt3\\,r)(r)=\\dfrac{\\sqrt3}2r^2=\\sqrt3\\Rightarrow r^2=2$, so $r=\\sqrt2$"
+  ]
+ }
+}

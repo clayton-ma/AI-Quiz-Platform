@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     40,
+     56
+    ]
+   }
+  },
+  "original": {
+   "t": 48
+  },
+  "constraints": [
+   "t % 2 == 0",
+   "abs((t-6) - (t)) > 1e-9",
+   "abs((t-6) - (90-t/2)) > 1e-9",
+   "abs((t-6) - (90-t/2+5)) > 1e-9",
+   "abs((t-6) - (2*t-12)) > 1e-9",
+   "abs((t) - (90-t/2)) > 1e-9",
+   "abs((t) - (90-t/2+5)) > 1e-9",
+   "abs((t) - (2*t-12)) > 1e-9",
+   "abs((90-t/2) - (90-t/2+5)) > 1e-9",
+   "abs((90-t/2) - (2*t-12)) > 1e-9",
+   "abs((90-t/2+5) - (2*t-12)) > 1e-9"
+  ],
+  "stem": "In the figure, $TQ$ is the tangent to the circle at $A$. If $\\overset\\frown{AC}=\\overset\\frown{BC}$ and $\\angle PAQ={{t}}^\\circ$, where $P$ is on $BA$ produced, then $\\angle QAC=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     -1.989,
+     -0.2091
+    ],
+    "C": [
+     1.4863,
+     -1.3383
+    ],
+    "T": [
+     -2.4,
+     2
+    ],
+    "Q": [
+     2.4,
+     2
+    ],
+    "P": [
+     1.0706,
+     3.1891
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "T",
+    "Q",
+    "P"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "Q",
+     "to": "P",
+     "label": "{{t}}°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "Q"
+    }
+   ]
+  },
+  "choices": [
+   "${{t-6}}^\\circ$",
+   "${{t}}^\\circ$",
+   "${{90-t/2}}^\\circ$",
+   "${{90-t/2+5}}^\\circ$",
+   "${{2*t-12}}^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle TAB=\\angle PAQ={{t}}^\\circ$ (vert. opp.) $=\\angle ACB$ (alt. segment).",
+   "$\\overset\\frown{AC}=\\overset\\frown{BC}\\Rightarrow CA=CB$, so $\\angle CAB=\\dfrac{180^\\circ-{{t}}^\\circ}2={{90-t/2}}^\\circ$.",
+   "$\\angle QAC=180^\\circ-{{t}}^\\circ-{{90-t/2}}^\\circ={{90-t/2}}^\\circ$"
+  ]
+ }
+}

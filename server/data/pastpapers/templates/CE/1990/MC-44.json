@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\sin\\theta$ and $\\cos\\theta$ are the roots of the equation $x^2+k=0$, then $k=$",
+  "choices": [
+   "$-1$",
+   "$-\\dfrac12$",
+   "$-\\dfrac14$",
+   "$\\dfrac14$",
+   "$\\dfrac12$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Sum of roots: $\\sin\\theta+\\cos\\theta=0$; product: $\\sin\\theta\\cos\\theta=k$.",
+   "$(\\sin\\theta+\\cos\\theta)^2=1+2k=0\\Rightarrow k=-\\dfrac12$"
+  ]
+ }
+}

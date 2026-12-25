@@ -1,0 +1,178 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following graphs shows that $y$ is partly constant and partly varies inversely as $x$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.5,
+      4.5,
+      -0.5,
+      4.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.8*x",
+       "domain": [
+        0,
+        4.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.5,
+      4.5,
+      -0.5,
+      4.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.7*x + 1",
+       "domain": [
+        0,
+        4.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.5,
+      4.5,
+      -0.5,
+      4.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.9*(x-1)",
+       "domain": [
+        1,
+        4.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.5,
+      4.5,
+      -0.5,
+      4.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "1/x",
+       "domain": [
+        0.25,
+        4.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 110,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -0.5,
+      4.5,
+      -0.5,
+      4.5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "0.6 + 1/x",
+       "domain": [
+        0.3,
+        4.2
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        0.6
+       ],
+       "to": [
+        4.3,
+        0.6
+       ],
+       "dashed": true
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$y=a+\\dfrac bx$: as $x\\to\\infty$, $y\\to a$ (a horizontal asymptote above the $x$-axis) and $y\\to\\infty$ as $x\\to0^+$.",
+   "That is graph E."
+  ]
+ }
+}

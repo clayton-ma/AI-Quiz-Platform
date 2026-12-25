@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     10,
+     20,
+     30,
+     40
+    ]
+   }
+  },
+  "original": {
+   "p": 30
+  },
+  "stem": "If $A$ is ${{p}}\\%$ greater than $B$ and $B$ is ${{p}}\\%$ less than $C$, then",
+  "choices": [
+   "$A$ is ${{p*p/100}}\\%$ less than $C$",
+   "$C$ is ${{p*p/100}}\\%$ less than $A$",
+   "$A=C$",
+   "$A$ is ${{p*p/100}}\\%$ greater than $C$",
+   "$C$ is ${{p*p/100}}\\%$ greater than $A$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$A={{1+p/100}}B$ and $B={{1-p/100}}C$, so $A={{(1+p/100)*(1-p/100)}}C$.",
+   "$A$ is ${{p*p/100}}\\%$ less than $C$."
+  ]
+ }
+}

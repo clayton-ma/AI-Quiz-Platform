@@ -1,0 +1,110 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $TA$ and $TB$ are tangents to the circle $ABC$. If $TA\\perp TB$ and $BD\\perp AC$, find $\\angle CBD$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     0.7071,
+     -0.7071
+    ],
+    "B": [
+     0.7071,
+     0.7071
+    ],
+    "C": [
+     -0.866,
+     0.5
+    ],
+    "D": [
+     0.0241,
+     -0.183
+    ],
+    "T": [
+     1.4142,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2828,
+      -1.1314
+     ],
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2828,
+      1.1314
+     ],
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "B",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "C",
+     "right": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "T"
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$40^\\circ$",
+   "$45^\\circ$",
+   "$50^\\circ$",
+   "$60^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "With centre $O$, $OATB$ has three right angles (two radii ⟂ tangents and $\\angle T=90^\\circ$), so $\\angle AOB=90^\\circ$.",
+   "$\\angle ACB=\\dfrac12\\angle AOB=45^\\circ$ (angle at centre twice angle at circumference).",
+   "In right-angled $\\triangle BDC$, $\\angle CBD=90^\\circ-45^\\circ=45^\\circ$"
+  ]
+ }
+}

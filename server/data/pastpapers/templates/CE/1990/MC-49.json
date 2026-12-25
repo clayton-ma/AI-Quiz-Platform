@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AC=CD$, $\\angle ABC=30^\\circ$ and $\\angle CED=120^\\circ$. $\\dfrac{AB}{DE}=$",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.9,
+     2.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     1.2,
+     3.6
+    ],
+    "D": [
+     3.3,
+     4.6
+    ],
+    "E": [
+     1.6314,
+     4.8942
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.0984,
+      3.2083
+     ],
+     "to": [
+      0.2016,
+      2.9917
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1984,
+      4.2083
+     ],
+     "to": [
+      2.3016,
+      3.9917
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "C",
+     "label": "120°"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "$\\dfrac1{\\sqrt2}$",
+   "$\\dfrac1{\\sqrt3}$",
+   "$\\sqrt2$",
+   "$\\sqrt3$",
+   "$2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACB=\\angle DCE$ (vertically opposite angles); call it $\\theta$.",
+   "Sine rule in $\\triangle ABC$: $AB=\\dfrac{AC\\sin\\theta}{\\sin30^\\circ}$. In $\\triangle CDE$: $DE=\\dfrac{CD\\sin\\theta}{\\sin120^\\circ}$.",
+   "Since $AC=CD$, $\\dfrac{AB}{DE}=\\dfrac{\\sin120^\\circ}{\\sin30^\\circ}=\\dfrac{\\sqrt3/2}{1/2}=\\sqrt3$"
+  ]
+ }
+}

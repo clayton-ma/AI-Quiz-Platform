@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the mean of the numbers $3,3,3,3,4,4,5,5,6,x$ is also $x$, which of the following is/are true?\nI. Mean = Median\nII. Mode = Range\nIII. Median = Mode",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "None of them",
+   "All of them"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{36+x}{10}=x\\Rightarrow x=4$. The data are $3,3,3,3,4,4,4,5,5,6$.",
+   "Mean $=4$, median $=4$, mode $=3$, range $=6-3=3$. I and II are true; III is false."
+  ]
+ }
+}

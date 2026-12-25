@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     42,
+     48
+    ]
+   }
+  },
+  "original": {
+   "p": 48
+  },
+  "stem": "In the figure, $PA$ and $PC$ are tangents to the circle $ABC$. If $\\angle P={{p}}^\\circ$, then $\\angle ABC=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "P": [
+     -2.4586,
+     0
+    ],
+    "A": [
+     -0.4067,
+     0.9135
+    ],
+    "B": [
+     -0.9659,
+     -0.2588
+    ],
+    "C": [
+     -0.4067,
+     -0.9135
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4586,
+      0
+     ],
+     "to": [
+      0.1063,
+      1.1419
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4586,
+      0
+     ],
+     "to": [
+      0.1063,
+      -1.1419
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "C",
+     "to": "A",
+     "label": "{{p}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A"
+    }
+   ],
+   "labels": [
+    "P",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{180-2*p}}^\\circ$",
+    "value": "180-2*p"
+   },
+   {
+    "text": "${{2*p}}^\\circ$",
+    "value": "2*p"
+   },
+   {
+    "text": "${{90+p/3}}^\\circ$",
+    "value": "90+p/3"
+   },
+   {
+    "text": "${{90+p/2}}^\\circ$",
+    "value": "90+p/2"
+   },
+   {
+    "text": "${{180-p}}^\\circ$",
+    "value": "180-p"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "With centre $O$, $\\angle OAP=\\angle OCP=90^\\circ$, so in quadrilateral $OAPC$, $\\angle AOC=180^\\circ-{{p}}^\\circ={{180-p}}^\\circ$.",
+   "An angle at a point on the major arc is $\\dfrac12({{180-p}}^\\circ)={{90-p/2}}^\\circ$. $B$ is on the minor arc, so $\\angle ABC$ is its supplement (opposite angles of a cyclic quadrilateral).",
+   "$\\angle ABC=180^\\circ-{{90-p/2}}^\\circ={{90+p/2}}^\\circ$"
+  ]
+ }
+}

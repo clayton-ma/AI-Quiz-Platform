@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     4,
+     8,
+     15,
+     24
+    ]
+   }
+  },
+  "original": {
+   "n": 4
+  },
+  "stem": "$\\dfrac1{1+\\sqrt2}+\\dfrac1{\\sqrt2+\\sqrt3}+\\dfrac1{\\sqrt3+\\sqrt4}+\\cdots+\\dfrac1{\\sqrt{ {{n}} }+\\sqrt{ {{n+1}} }}=$",
+  "choices": [
+   "$\\dfrac1{1-\\sqrt{ {{n+1}} }}$",
+   "$\\dfrac1{\\sqrt{ {{n+1}} }-1}$",
+   "$1+\\sqrt{ {{n+1}} }$",
+   "$1-\\sqrt{ {{n+1}} }$",
+   "$-1+\\sqrt{ {{n+1}} }$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac1{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k$ (rationalise).",
+   "The sum telescopes to $\\sqrt{ {{n+1}} }-1$."
+  ]
+ }
+}

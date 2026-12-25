@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the amount (correct to the nearest dollar) of $\\$10\\,000$ at $12\\%$ p.a., compounded monthly, for 2 years.",
+  "choices": [
+   "$\\$10\\,201$",
+   "$\\$12\\,400$",
+   "$\\$12\\,544$",
+   "$\\$12\\,697$",
+   "$\\$151\\,786$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Monthly rate $1\\%$ for $24$ months: $10\\,000\\times1.01^{24}\\approx\\$12\\,697$"
+  ]
+ }
+}

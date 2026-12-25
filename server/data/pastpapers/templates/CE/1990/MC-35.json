@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x0": {
+    "int": [
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "x0": 3
+  },
+  "stem": "Let $m$ be a constant. Find the value of $x$ such that $\\begin{cases}x^2+x+1=m\\\\x-1=\\dfrac{ {{x0^3-1}} }m\\end{cases}$",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": "x0 - 1",
+  "order": "fixed",
+  "steps": [
+   "Multiply: $(x-1)(x^2+x+1)={{x0^3-1}}$, i.e. $x^3-1={{x0^3-1}}$.",
+   "$x^3={{x0^3}}\\Rightarrow x={{x0}}$"
+  ]
+ }
+}

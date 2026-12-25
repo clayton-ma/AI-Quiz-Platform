@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "From the table, a root of the equation $f(x)=0$ must be",
+  "table": {
+   "header": [
+    "$x$",
+    "Sign of $f(x)$"
+   ],
+   "rows": [
+    [
+     "1.22",
+     "+"
+    ],
+    [
+     "1.23",
+     "+"
+    ],
+    [
+     "1.24",
+     "+"
+    ],
+    [
+     "1.25",
+     "−"
+    ],
+    [
+     "1.245",
+     "+"
+    ]
+   ]
+  },
+  "choices": [
+   "1.20, correct to 2 decimal places",
+   "1.24, correct to 2 decimal places",
+   "1.25, correct to 2 decimal places",
+   "1.245, correct to 3 decimal places",
+   "1.2475, correct to 4 decimal places"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$f(1.245)>0$ and $f(1.25)<0$, so a root lies between $1.245$ and $1.25$.",
+   "Any such number is $1.25$ correct to 2 decimal places."
+  ]
+ }
+}

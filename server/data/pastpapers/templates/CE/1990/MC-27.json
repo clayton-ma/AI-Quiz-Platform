@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ax": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "ay": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "ax": 4,
+   "ay": 5,
+   "k": 1
+  },
+  "stem": "$ABCD$ is a line segment. $AB:BC:CD=3:2:1$. If $A=({{ax}},{{ay}})$ and $D=({{ax+6*k}},{{ay+6*k}})$, find $C$.",
+  "choices": [
+   "$({{ax+k}},{{ay+k}})$",
+   "$({{ax+2*k}},{{ay+2*k}})$",
+   "$({{ax+3*k}},{{ay+3*k}})$",
+   "$({{ax+4*k}},{{ay+4*k}})$",
+   "$({{ax+5*k}},{{ay+5*k}})$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$AC:CD=5:1$, so $C=A+\\dfrac56(D-A)=({{ax}},{{ay}})+\\dfrac56({{6*k}},{{6*k}})$.",
+   "$C=({{ax+5*k}},{{ay+5*k}})$"
+  ]
+ }
+}

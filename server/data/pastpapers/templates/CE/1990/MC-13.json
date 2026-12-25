@@ -1,0 +1,205 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, there are nine circles, each of radius $1$, each touching the sides of its square. Find the shaded area (the cross-shaped region outside the circles).",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.5,
+      2.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.5,
+      2.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.5,
+      2.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.5,
+      2.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.5,
+      2.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.5,
+      0.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.5,
+      1.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.5,
+      3.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.5,
+      4.5
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$9-9\\pi$",
+   "$36-9\\pi$",
+   "$40-9\\pi$",
+   "$10-10\\pi$",
+   "$40-10\\pi$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Each circle sits in a $2\\times2$ square, so the cross has area $9\\times4=36$.",
+   "Shaded area $=36-9\\pi$"
+  ]
+ }
+}

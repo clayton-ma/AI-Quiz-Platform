@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\triangle PTQ$, $\\triangle SQR$ and $\\triangle RUT$ are equilateral triangles. Which of the following is/are true?\nI. $\\triangle UPT\\cong\\triangle RQT$\nII. $PU=QS$\nIII. $PQSU$ is a parallelogram",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "P": [
+     1.3108,
+     -0.5258
+    ],
+    "Q": [
+     1.7,
+     1.2
+    ],
+    "R": [
+     1.8,
+     2.2
+    ],
+    "S": [
+     0.884,
+     1.7866
+    ],
+    "T": [
+     3,
+     0
+    ],
+    "U": [
+     0.4947,
+     0.0608
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "T",
+      "Q"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "S",
+      "Q",
+      "R"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "R",
+      "U",
+      "T"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "U"
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U"
+   ]
+  },
+  "choices": [
+   "All of them",
+   "None of them",
+   "I and II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $TU=TR$, $TP=TQ$ and $\\angle UTP=60^\\circ-\\angle PTR=\\angle RTQ$, so $\\triangle UPT\\cong\\triangle RQT$ (SAS). True.",
+   "II: from I, $PU=QR=QS$. True.",
+   "III: similarly $\\triangle SRU\\cong\\triangle QRT$ (SAS, with $RS=RQ$, $RU=RT$), so $SU=QT=QP$. Both pairs of opposite sides of $PQSU$ are equal, so it is a parallelogram. True.",
+   "All of them."
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The H.C.F. and L.C.M. of three expressions are $xyz^2$ and $x^3y^5z^4$ respectively. If two of the expressions are $x^2y^3z^3$ and $x^3yz^2$, find the third expression.",
+  "choices": [
+   "$x^2y^3z^3$",
+   "$x^2y^5z^3$",
+   "$xy^3z^3$",
+   "$xy^5z^4$",
+   "$xy^3z^4$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Powers of $x$: the H.C.F. needs $x^1$ but the given two have $x^2,x^3$, so the third has $x^1$.",
+   "Powers of $y$: the L.C.M. needs $y^5$, so the third has $y^5$. Powers of $z$: the L.C.M. needs $z^4$, so the third has $z^4$. Third expression: $xy^5z^4$."
+  ]
+ }
+}

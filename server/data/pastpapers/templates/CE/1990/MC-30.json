@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "w": {
+    "choice": [
+     6,
+     8,
+     4
+    ]
+   }
+  },
+  "original": {
+   "h": 4,
+   "k": 5,
+   "w": 6
+  },
+  "constraints": [
+   "k > w/2"
+  ],
+  "stem": "In the figure, a circle cuts the $x$-axis at two points ${{w}}$ units apart. If the circle has centre $({{h}},{{k}})$, then its equation is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "view": [
+    -2.4,
+    10.4,
+    -1.4,
+    11.4
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      4,
+      5
+     ],
+     "r": 5.831
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      5.6
+     ],
+     "text": "({{h}}, {{k}})"
+    }
+   ]
+  },
+  "choices": [
+   "$(x-{{h}})^2+(y-{{k}})^2={{k*k}}$",
+   "$(x-{{h}})^2+(y-{{k}})^2={{k*k+w*w/4}}$",
+   "$(x-{{h}})^2+(y-{{k}})^2={{k*k+w*w/4+18}}$",
+   "$(x+{{h}})^2+(y+{{k}})^2={{k*k+w*w/4}}$",
+   "$(x+{{h}})^2+(y+{{k}})^2={{k*k}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The perpendicular from the centre bisects the chord: half-chord ${{w/2}}$, distance from centre to $x$-axis ${{k}}$.",
+   "$r^2={{k}}^2+{{w/2}}^2={{k*k+w*w/4}}$, so $(x-{{h}})^2+(y-{{k}})^2={{k*k+w*w/4}}$"
+  ]
+ }
+}

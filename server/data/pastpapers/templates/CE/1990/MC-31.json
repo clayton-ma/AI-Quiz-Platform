@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The graph of $y=ax^2+bx+c$ is given as shown. Which of the following is/are true?\nI. $a<0$\nII. $b<0$\nIII. $c<0$",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1,
+    5,
+    -3.2,
+    3
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-(x-2)^2 + 2.5",
+     "domain": [
+      -0.1,
+      4.3
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The parabola opens downwards: $a<0$. The $y$-intercept is negative: $c<0$.",
+   "The axis of symmetry $x=-\\dfrac b{2a}>0$ with $a<0$ gives $b>0$. Answer: I and III only."
+  ]
+ }
+}

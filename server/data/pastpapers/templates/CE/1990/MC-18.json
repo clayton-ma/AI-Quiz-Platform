@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\tan\\theta=-\\dfrac43$ and $\\theta$ lies in the second quadrant, then $\\sin\\theta-2\\cos\\theta=$",
+  "choices": [
+   "$2$",
+   "$-2$",
+   "$\\dfrac{11}5$",
+   "$\\dfrac25$",
+   "$-\\dfrac25$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In quadrant II: $\\sin\\theta=\\dfrac45$, $\\cos\\theta=-\\dfrac35$.",
+   "$\\dfrac45-2\\left(-\\dfrac35\\right)=\\dfrac{10}5=2$"
+  ]
+ }
+}

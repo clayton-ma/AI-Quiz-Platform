@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "p != q",
+   "abs(((q+1)/(p+1)) - ((p+1)/(q+1))) > 1e-9",
+   "abs(((q+1)/(p+1)) - (1)) > 1e-9",
+   "abs(((q+1)/(p+1)) - (p/q)) > 1e-9",
+   "abs(((q+1)/(p+1)) - (q/p)) > 1e-9",
+   "abs(((p+1)/(q+1)) - (1)) > 1e-9",
+   "abs(((p+1)/(q+1)) - (p/q)) > 1e-9",
+   "abs(((p+1)/(q+1)) - (q/p)) > 1e-9",
+   "abs((1) - (p/q)) > 1e-9",
+   "abs((1) - (q/p)) > 1e-9",
+   "abs((p/q) - (q/p)) > 1e-9"
+  ],
+  "stem": "Let $a,x_1,\\dots,x_{ {{p}} },b$ and $a,y_1,\\dots,y_{ {{q}} },b$ be two arithmetic progressions. $\\dfrac{x_2-x_1}{y_3-y_2}=$",
+  "choices": [
+   "${{(p+1)/(q+1) | frac}}$",
+   "${{(q+1)/(p+1) | frac}}$",
+   "${{1 | frac}}$",
+   "${{p/q | frac}}$",
+   "${{q/p | frac}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The first progression has ${{p+1}}$ equal steps from $a$ to $b$: common difference $\\dfrac{b-a}{ {{p+1}} }$; the second has $\\dfrac{b-a}{ {{q+1}} }$.",
+   "Ratio $=\\dfrac{ {{q+1}} }{ {{p+1}} }={{(q+1)/(p+1) | frac}}$"
+  ]
+ }
+}

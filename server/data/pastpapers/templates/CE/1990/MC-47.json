@@ -1,0 +1,112 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $A$, $B$ and $C$ are three points on the same horizontal plane. $A$ is due north of $B$, $C$ is due east of $B$ and $H$ is a point vertically above $A$. Which of the following angles is/are $90^\\circ$?\nI. $\\angle HAC$\nII. $\\angle ABC$\nIII. $\\angle HBC$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0.8,
+     1.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3.2,
+     0
+    ],
+    "H": [
+     0.8,
+     3
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "A",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      -0.4
+     ],
+     "to": [
+      1.2,
+      2.4
+     ],
+     "dashed": true,
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.55,
+      2.5
+     ],
+     "text": "N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      0
+     ],
+     "to": [
+      3.7,
+      0
+     ],
+     "dashed": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "H"
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "I: $HA$ is vertical, so it is perpendicular to every line in the horizontal plane through $A$: $\\angle HAC=90^\\circ$.",
+   "II: north is perpendicular to east, so $\\angle ABC=90^\\circ$.",
+   "III: $BC\\perp BA$ and $BC\\perp AH$, so $BC$ is perpendicular to the plane $HAB$; hence $BC\\perp BH$ and $\\angle HBC=90^\\circ$.",
+   "All three are right angles."
+  ]
+ }
+}

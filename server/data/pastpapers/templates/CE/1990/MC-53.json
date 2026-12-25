@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  "original": {
+   "k": 6
+  },
+  "stem": "In the figure $AB$, $AC$ and $BC$ are three tangents touching the circle at $D$, $E$ and $F$ respectively. If $AC={{4*k}}$, $BC={{3*k}}$ and $\\angle ACB=90^\\circ$, find the radius of the circle.",
+  "figure": {
+   "width": 160,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     -3,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     -1.8,
+     1.6
+    ],
+    "E": [
+     0,
+     1
+    ],
+    "F": [
+     -1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -1,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "right": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   "${{k-3}}$",
+   "${{k-2}}$",
+   "${{k-1}}$",
+   "${{k}}$",
+   "${{k+1}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AB=\\sqrt{ {{4*k}}^2+{{3*k}}^2 }={{5*k}}$.",
+   "With radius $r$, $CE=CF=r$ (a square at the right angle), so $AD=AE={{4*k}}-r$ and $BD=BF={{3*k}}-r$.",
+   "$AB=AD+BD$: ${{5*k}}={{7*k}}-2r\\Rightarrow r={{k}}$"
+  ]
+ }
+}

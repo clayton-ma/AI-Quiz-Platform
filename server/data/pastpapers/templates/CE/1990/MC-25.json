@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     9,
+     15
+    ]
+   },
+   "m0": {
+    "int": [
+     25,
+     35
+    ]
+   },
+   "a": {
+    "int": [
+     35,
+     50
+    ]
+   }
+  },
+  "original": {
+   "n": 11,
+   "m0": 30,
+   "a": 40
+  },
+  "constraints": [
+   "(n*(m0+10) - a) % (n-1) == 0",
+   "abs(((n*(m0+10)-a)/(n-1)) - ((n*(m0+10)-a)/(n-1)-1)) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)) - ((n*(m0+10)-a)/(n-1)-3)) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)) - ((n*m0-a+10)/(n-1))) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)) - ((n*m0-a)/(n-1))) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)-1) - ((n*(m0+10)-a)/(n-1)-3)) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)-1) - ((n*m0-a+10)/(n-1))) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)-1) - ((n*m0-a)/(n-1))) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)-3) - ((n*m0-a+10)/(n-1))) > 1e-9",
+   "abs(((n*(m0+10)-a)/(n-1)-3) - ((n*m0-a)/(n-1))) > 1e-9",
+   "abs(((n*m0-a+10)/(n-1)) - ((n*m0-a)/(n-1))) > 1e-9"
+  ],
+  "stem": "Ten years ago, the mean age of a band of ${{n}}$ musicians was ${{m0}}$. One of them is now leaving the band at the age of ${{a}}$. What is the present mean age of the remaining ${{n-1}}$ musicians?",
+  "choices": [
+   "${{(n*(m0+10)-a)/(n-1)}}$",
+   "${{(n*(m0+10)-a)/(n-1)-1}}$",
+   "${{(n*(m0+10)-a)/(n-1)-3}}$",
+   "${{(n*m0-a+10)/(n-1) | sf(3)}}$",
+   "${{(n*m0-a)/(n-1) | sf(3)}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Present total age $={{n}}\\times{{m0+10}}={{n*(m0+10)}}$.",
+   "Mean of the rest $=\\dfrac{ {{n*(m0+10)}}-{{a}} }{ {{n-1}} }={{(n*(m0+10)-a)/(n-1)}}$"
+  ]
+ }
+}

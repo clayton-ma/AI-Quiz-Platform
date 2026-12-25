@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, if $CD=CF$, $CE=BE$ and $DA=DB$, then $\\angle C=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     2.2034,
+     2.4727
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     1.4,
+     0
+    ],
+    "E": [
+     2.618,
+     1.9021
+    ],
+    "F": [
+     1.8326,
+     1.3315
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "E"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$36^\\circ$",
+   "$40^\\circ$",
+   "$45^\\circ$",
+   "$60^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle ECB=x$. $CE=BE\\Rightarrow\\angle B=x$; $DA=DB\\Rightarrow\\angle DAB=x$, so the exterior angle $\\angle ADC=2x$.",
+   "$CD=CF\\Rightarrow\\angle CDF=\\angle CFD=\\dfrac{180^\\circ-x}2$, and $\\angle CDF=\\angle ADC=2x$.",
+   "$2x=\\dfrac{180^\\circ-x}2\\Rightarrow5x=180^\\circ\\Rightarrow x=36^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0^\\circ\\le x<360^\\circ$, which of the following equations has only one root?",
+  "choices": [
+   "$\\sin x=0$",
+   "$\\sin x=\\dfrac12$",
+   "$\\sin x=2$",
+   "$\\cos x=0$",
+   "$\\cos x=-1$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\sin x=0$: $0^\\circ,180^\\circ$; $\\sin x=\\dfrac12$: $30^\\circ,150^\\circ$; $\\sin x=2$: none; $\\cos x=0$: $90^\\circ,270^\\circ$.",
+   "$\\cos x=-1$: only $x=180^\\circ$."
+  ]
+ }
+}

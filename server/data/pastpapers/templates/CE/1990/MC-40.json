@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, an equilateral triangle is inscribed in a circle of radius $1$. The circumference of the circle is greater than the perimeter of the triangle by",
+  "figure": {
+   "width": 140,
+   "vary": false,
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       1
+      ],
+      [
+       -0.866,
+       -0.5
+      ],
+      [
+       0.866,
+       -0.5
+      ]
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$4\\pi-3\\sqrt3$",
+   "$4\\pi-\\dfrac{3\\sqrt3}2$",
+   "$2\\pi-\\sqrt3$",
+   "$2\\pi-\\dfrac{3\\sqrt3}2$",
+   "$2\\pi-3\\sqrt3$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Side of the triangle $=2\\sin60^\\circ=\\sqrt3$, so the perimeter is $3\\sqrt3$.",
+   "Difference $=2\\pi-3\\sqrt3$"
+  ]
+ }
+}

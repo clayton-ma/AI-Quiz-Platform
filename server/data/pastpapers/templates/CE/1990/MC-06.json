@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a>b>0$. If $a$ and $b$ are respectively the 1st and 2nd terms of a geometric progression, the sum to infinity of the progression is",
+  "choices": [
+   "$\\dfrac1{a-b}$",
+   "$\\dfrac a{1-b}$",
+   "$\\dfrac{ab}{b-a}$",
+   "$\\dfrac{a^2}{a+b}$",
+   "$\\dfrac{a^2}{a-b}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Common ratio $r=\\dfrac ba$ with $0<r<1$.",
+   "$S_\\infty=\\dfrac a{1-\\frac ba}=\\dfrac{a^2}{a-b}$"
+  ]
+ }
+}

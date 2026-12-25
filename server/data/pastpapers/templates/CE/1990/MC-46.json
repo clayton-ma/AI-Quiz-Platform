@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 4
+  },
+  "constraints": [
+   "a != b",
+   "abs(((a+b-2)^2) - ((a+b)^2)) > 1e-9",
+   "abs(((a+b-2)^2) - (a*a+b*b-a*b)) > 1e-9",
+   "abs(((a+b-2)^2) - (a*a+b*b+2)) > 1e-9",
+   "abs(((a+b-2)^2) - (a*a+b*b+a*b)) > 1e-9",
+   "abs(((a+b)^2) - (a*a+b*b-a*b)) > 1e-9",
+   "abs(((a+b)^2) - (a*a+b*b+2)) > 1e-9",
+   "abs(((a+b)^2) - (a*a+b*b+a*b)) > 1e-9",
+   "abs((a*a+b*b-a*b) - (a*a+b*b+2)) > 1e-9",
+   "abs((a*a+b*b-a*b) - (a*a+b*b+a*b)) > 1e-9",
+   "abs((a*a+b*b+2) - (a*a+b*b+a*b)) > 1e-9"
+  ],
+  "stem": "In the figure, $ABCD$ is a parallelogram with $AB={{a}}$, $BC={{b}}$ and $\\angle ABC=60^\\circ$. $BD=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     1.5,
+     2.5981
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     5.5,
+     2.5981
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.55,
+      1.5
+     ],
+     "text": "{{a}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.3
+     ],
+     "text": "{{b}}"
+    }
+   ]
+  },
+  "choices": [
+   "${{a+b-2}}$",
+   "${{a+b}}$",
+   "$\\sqrt{ {{a*a+b*b-a*b}} }$",
+   "$\\sqrt{ {{a*a+b*b+2}} }$",
+   "$\\sqrt{ {{a*a+b*b+a*b}} }$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\angle BAD=180^\\circ-60^\\circ=120^\\circ$ and $AD=BC={{b}}$.",
+   "$BD^2={{a}}^2+{{b}}^2-2({{a}})({{b}})\\cos120^\\circ={{a*a+b*b+a*b}}$, so $BD=\\sqrt{ {{a*a+b*b+a*b}} }$"
+  ]
+ }
+}

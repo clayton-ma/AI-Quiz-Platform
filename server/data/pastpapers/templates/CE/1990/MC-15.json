@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "g": {
+    "choice": [
+     20,
+     25
+    ]
+   },
+   "p": {
+    "choice": [
+     600000,
+     800000,
+     400000
+    ]
+   },
+   "l": {
+    "choice": [
+     10,
+     20
+    ]
+   }
+  },
+  "original": {
+   "g": 20,
+   "p": 600000,
+   "l": 10
+  },
+  "stem": "If a flat is sold for $\\${{p*(1+g/100) | sep}}$, the gain is ${{g}}\\%$. Find the percentage loss if the flat is sold for $\\${{p*(1-l/100) | sep}}$.",
+  "choices": [
+   "${{l/2}}\\%$",
+   "${{l*5/8 | sf(4)}}\\%$",
+   "${{l}}\\%$",
+   "${{l*10/9 | sf(4)}}\\%$",
+   "${{l*10/3 | sf(4)}}\\%$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Cost $=\\dfrac{ {{p*(1+g/100) | sep}} }{ {{1+g/100}} }=\\${{p | sep}}$.",
+   "Loss $=\\dfrac{ {{p*l/100 | sep}} }{ {{p | sep}} }\\times100\\%={{l}}\\%$"
+  ]
+ }
+}

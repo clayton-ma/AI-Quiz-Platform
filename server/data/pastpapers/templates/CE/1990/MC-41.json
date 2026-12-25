@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Three equal circles of radii $1$ touch each other as shown in the figure. Find the area of the shaded region enclosed by them.",
+  "figure": {
+   "width": 140,
+   "vary": false,
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       1,
+       0
+      ],
+      [
+       0.9914,
+       0.1305
+      ],
+      [
+       0.9659,
+       0.2588
+      ],
+      [
+       0.9239,
+       0.3827
+      ],
+      [
+       0.866,
+       0.5
+      ],
+      [
+       0.7934,
+       0.6088
+      ],
+      [
+       0.7071,
+       0.7071
+      ],
+      [
+       0.6088,
+       0.7934
+      ],
+      [
+       0.5,
+       0.866
+      ],
+      [
+       0.5,
+       0.8661
+      ],
+      [
+       0.6173,
+       0.8082
+      ],
+      [
+       0.7412,
+       0.7662
+      ],
+      [
+       0.8695,
+       0.7407
+      ],
+      [
+       1,
+       0.7321
+      ],
+      [
+       1.1305,
+       0.7407
+      ],
+      [
+       1.2588,
+       0.7662
+      ],
+      [
+       1.3827,
+       0.8082
+      ],
+      [
+       1.5,
+       0.8661
+      ],
+      [
+       1.5,
+       0.866
+      ],
+      [
+       1.3912,
+       0.7934
+      ],
+      [
+       1.2929,
+       0.7071
+      ],
+      [
+       1.2066,
+       0.6088
+      ],
+      [
+       1.134,
+       0.5
+      ],
+      [
+       1.0761,
+       0.3827
+      ],
+      [
+       1.0341,
+       0.2588
+      ],
+      [
+       1.0086,
+       0.1305
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      1.7321
+     ],
+     "r": 1
+    }
+   ]
+  },
+  "choices": [
+   "$1-\\dfrac\\pi2$",
+   "$\\sqrt3-\\dfrac\\pi2$",
+   "$2\\sqrt3-\\dfrac\\pi2$",
+   "$\\sqrt3-\\dfrac\\pi6$",
+   "$2\\sqrt3-\\dfrac\\pi6$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The centres form an equilateral triangle of side $2$, area $\\sqrt3$.",
+   "Subtract three $60^\\circ$ sectors, total $3\\times\\dfrac16\\pi=\\dfrac\\pi2$: shaded $=\\sqrt3-\\dfrac\\pi2$"
+  ]
+ }
+}

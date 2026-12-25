@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "b": 4
+  },
+  "stem": "Let $f(x)={{a}}x^3-{{b}}x+k$. If $f(x)$ is divisible by $x-k$, find the remainder when $f(x)$ is divided by $x+k$.",
+  "choices": [
+   "$2k$",
+   "$k$",
+   "$0$",
+   "$-k$",
+   "$-k-1$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$f(k)=0$ gives ${{a}}k^3-{{b}}k+k=0$, i.e. ${{a}}k^3={{b-1}}k$.",
+   "$f(-k)=-{{a}}k^3+{{b}}k+k=-{{b-1}}k+{{b+1}}k=2k$"
+  ]
+ }
+}

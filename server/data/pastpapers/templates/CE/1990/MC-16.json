@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\sin(180^\\circ+\\theta)+\\sin(\\theta-90^\\circ)=$",
+  "choices": [
+   "$\\sin\\theta+\\cos\\theta$",
+   "$\\sin\\theta-\\cos\\theta$",
+   "$\\cos\\theta-\\sin\\theta$",
+   "$-\\cos\\theta-\\sin\\theta$",
+   "$2\\sin\\theta$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\sin(180^\\circ+\\theta)=-\\sin\\theta$ and $\\sin(\\theta-90^\\circ)=-\\cos\\theta$.",
+   "Sum $=-\\cos\\theta-\\sin\\theta$"
+  ]
+ }
+}
