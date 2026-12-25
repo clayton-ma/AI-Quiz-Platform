@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     11
+    ]
+   },
+   "a": {
+    "expr": "[2, 3, 4, 4, 5, 6, 6, 6, 6, 8, 8][i]"
+   },
+   "r": {
+    "expr": "[1, 1, 1, 2, 1, 1, 2, 3, 4, 2, 4][i]"
+   },
+   "s": {
+    "expr": "[4, 9, 16, 8, 25, 36, 18, 12, 9, 32, 16][i]"
+   },
+   "c": {
+    "expr": "[1, 4, 9, 2, 16, 25, 8, 3, 1, 18, 4][i]"
+   },
+   "B1": {
+    "expr": "2*a + c"
+   },
+   "A2": {
+    "expr": "a^2"
+   },
+   "er": {
+    "expr": "texfrac(c, r - a)"
+   },
+   "es": {
+    "expr": "texfrac(c, s - a)"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Define $f(x)=xe^{\\frac{ {{c}} }{x-{{a}}}}$, where $x\\neq {{a}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $f'(x)$.",
+    "answer": "$\\dfrac{e^{\\frac{ {{c}} }{x-{{a}}}}({{poly('x', 1, -B1, A2)}})}{(x-{{a}})^2}$",
+    "steps": [
+     "$f'(x)=e^{\\frac{ {{c}} }{x-{{a}}}}+xe^{\\frac{ {{c}} }{x-{{a}}}}({{-c}})(x-{{a}})^{-2}=\\dfrac{e^{\\frac{ {{c}} }{x-{{a}}}}({{poly('x', 1, -B1, A2)}})}{(x-{{a}})^2}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Is there only one horizontal tangent to the graph of $y=f(x)$? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$f'(x)=0$: ${{poly('x', 1, -B1, A2)}}=0$, so $(x-{{r}})(x-{{s}})=0$ and $x={{r}}$ or $x={{s}}$",
+     "When $x={{r}}$, $y={{r|coef}}e^{ {{er}} }$. When $x={{s}}$, $y={{s}}e^{ {{es}} }$.",
+     "${{r|coef}}e^{ {{er}} }\\neq {{s}}e^{ {{es}} }$, so there is not only one horizontal tangent to the graph of $y=f(x)$."
+    ]
+   }
+  ]
+ }
+}

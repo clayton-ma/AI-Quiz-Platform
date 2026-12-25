@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "j": {
+    "expr": "[3, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3][i]"
+   },
+   "lam": {
+    "expr": "[2, 1, 2, 3, 4, 1, 2, 3, 4, 1, 3, 4][i]"
+   },
+   "Rn": {
+    "expr": "[15, 24, 3, 8, 3, 60, 15, 20, 15, 120, 40, 15][i]"
+   },
+   "Rd": {
+    "expr": "[1, 1, 1, 9, 8, 1, 2, 9, 16, 1, 9, 8][i]"
+   },
+   "mb": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   },
+   "j3": {
+    "expr": "j + 3"
+   },
+   "FR": {
+    "expr": "factorial(j + 3)/factorial(j)"
+   },
+   "QA": {
+    "expr": "1 + lam + lam^2/2"
+   },
+   "pb": {
+    "expr": "1 - QA*exp(-lam)"
+   },
+   "s": {
+    "expr": "lam + mb"
+   },
+   "QS": {
+    "expr": "1 + s + s^2/2"
+   },
+   "QB": {
+    "expr": "1 + mb + mb^2/2"
+   },
+   "c1": {
+    "expr": "s*exp(-s)"
+   },
+   "c2": {
+    "expr": "1 - QS*exp(-s)"
+   },
+   "c3": {
+    "expr": "1 - (1 - QB*exp(-mb))/c2"
+   }
+  },
+  "original": {
+   "i": 1,
+   "mb": 4
+  },
+  "stem": "In a stock market, the number of trades in a minute for the shares of each company follows a Poisson distribution. The shares of company A are traded in this stock market and the average number of trades is $\\lambda$ per minute. For the shares of company A, the ratio of the probability of having ${{j}}$ trades to the probability of having ${{j3}}$ trades in a minute is ${{Rn}}:{{Rd}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\lambda$.",
+    "answer": "$\\lambda={{lam}}$",
+    "steps": [
+     "$\\dfrac{\\frac{e^{-\\lambda}\\lambda^{ {{j}} }}{ {{j}}!}}{\\frac{e^{-\\lambda}\\lambda^{ {{j3}} }}{ {{j3}}!}}={{texfrac(Rn, Rd)}}$, so $\\dfrac{ {{FR}} }{\\lambda^3}={{texfrac(Rn, Rd)}}$",
+     "$\\lambda^3={{lam^3}}$, so $\\lambda={{lam}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that there are more than $2$ trades for the shares of company A in a certain minute.",
+    "answer": "$1-{{texfrac(2*QA, 2)}}e^{-{{lam}}}$",
+    "steps": [
+     "The required probability $=1-\\dfrac{e^{-{{lam}}}{{lam}}^0}{0!}-\\dfrac{e^{-{{lam}}}{{lam}}^1}{1!}-\\dfrac{e^{-{{lam}}}{{lam}}^2}{2!}=1-{{texfrac(2*QA, 2)}}e^{-{{lam}}}\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The shares of company B are traded in this stock market and the average number of trades is ${{mb}}$ per minute. The number of trades in a minute for the shares of companies A and B are independent. Find the probability of having exactly $1$ trade in total for the shares of companies A and B in a certain minute.",
+    "answer": "${{s}}e^{-{{s}}}$",
+    "steps": [
+     "Let $X$ and $Y$ be the numbers of trades for the shares of companies A and B in the same minute respectively.",
+     "$P(X+Y=1)=P(X=1)P(Y=0)+P(X=0)P(Y=1)=\\left(\\dfrac{e^{-{{lam}}}{{lam}}^1}{1!}\\right)\\left(\\dfrac{e^{-{{mb}}}{{mb}}^0}{0!}\\right)+\\left(\\dfrac{e^{-{{lam}}}{{lam}}^0}{0!}\\right)\\left(\\dfrac{e^{-{{mb}}}{{mb}}^1}{1!}\\right)={{s}}e^{-{{s}}}\\approx {{c1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Find the probability of having at least $3$ trades in total for the shares of companies A and B in a certain minute.",
+    "answer": "$1-{{texfrac(2*QS, 2)}}e^{-{{s}}}$",
+    "steps": [
+     "$P(X+Y=0)=e^{-{{s}}}$, $P(X+Y=2)=P(X=2)P(Y=0)+P(X=1)P(Y=1)+P(X=0)P(Y=2)={{texfrac(s^2, 2)}}e^{-{{s}}}$",
+     "The required probability $=1-P(X+Y=0)-P(X+Y=1)-P(X+Y=2)=1-{{texfrac(2*QS, 2)}}e^{-{{s}}}\\approx {{c2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "Given that there are at least $3$ trades in total for the shares of companies A and B in a certain minute, find the probability that there are at most $2$ trades for the shares of company B in that minute.",
+    "answer": "${{c3|dp(4)}}$",
+    "steps": [
+     "$P(Y\\ge 3)=1-\\dfrac{e^{-{{mb}}}{{mb}}^0}{0!}-\\dfrac{e^{-{{mb}}}{{mb}}^1}{1!}-\\dfrac{e^{-{{mb}}}{{mb}}^2}{2!}=1-{{texfrac(2*QB, 2)}}e^{-{{mb}}}$",
+     "The required probability $=1-P(Y>2\\mid X+Y\\ge 3)=1-\\dfrac{P(Y\\ge 3)}{P(X+Y\\ge 3)}=1-\\dfrac{1-{{texfrac(2*QB, 2)}}e^{-{{mb}}}}{1-{{texfrac(2*QS, 2)}}e^{-{{s}}}}\\approx {{c3|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

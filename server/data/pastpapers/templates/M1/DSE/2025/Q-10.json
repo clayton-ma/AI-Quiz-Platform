@@ -1,0 +1,185 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "z1": {
+    "choice": [
+     -1.5,
+     -1.25,
+     -1
+    ]
+   },
+   "z2": {
+    "choice": [
+     -0.75,
+     -0.5,
+     -0.25
+    ]
+   },
+   "x1": {
+    "choice": [
+     1,
+     2,
+     3,
+     5
+    ]
+   },
+   "g": {
+    "choice": [
+     0.2,
+     0.25,
+     0.3,
+     0.5
+    ]
+   },
+   "z3": {
+    "choice": [
+     1,
+     1.2,
+     1.5
+    ]
+   },
+   "x2": {
+    "expr": "x1 + g"
+   },
+   "sig": {
+    "expr": "g/(z2 - z1)"
+   },
+   "mu": {
+    "expr": "x1 - z1*sig"
+   },
+   "sgN": {
+    "expr": "round(g*100)"
+   },
+   "sgD": {
+    "expr": "round((z2 - z1)*100)"
+   },
+   "x3": {
+    "expr": "round(mu + z3*sig, 6)"
+   },
+   "P1": {
+    "expr": "round(0.5 + ztable(z1), 4)"
+   },
+   "P2": {
+    "expr": "round(0.5 - ztable(z2), 4)"
+   },
+   "po": {
+    "expr": "round(P1 - (0.5 - ztable(z3)), 4)"
+   },
+   "v": {
+    "choice": [
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "kv": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "c1": {
+    "expr": "po^7*combinations(7, kv)*v^kv*(1 - v)^(7 - kv)"
+   },
+   "p1": {
+    "choice": [
+     0.8,
+     0.85,
+     0.9,
+     0.95
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.6,
+     0.65,
+     0.7,
+     0.75
+    ]
+   },
+   "r1": {
+    "expr": "(1 - v)*po/(1 - v*po/p1)"
+   },
+   "r2": {
+    "expr": "(1 - v)*po/(1 - v*po/p2)"
+   },
+   "ok2": {
+    "expr": "r2 >= 0 and r2 <= 1"
+   }
+  },
+  "original": {
+   "z1": -1.5,
+   "z2": -0.75,
+   "x1": 2,
+   "g": 0.2,
+   "z3": 1.2,
+   "v": 0.6,
+   "kv": 3,
+   "p1": 0.8,
+   "p2": 0.7
+  },
+  "constraints": [
+   "z2 > z1",
+   "isInteger(round(x3*100, 6))",
+   "isInteger(round(mu*100, 6))",
+   "r1 > 0",
+   "r1 < 1",
+   "x3 > x2",
+   "abs(r2 - 1) > 0.01"
+  ],
+  "stem": "The weight of coffee beans used each day in a coffee shop follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. The probability that more than ${{x1}}$ kg of coffee beans is used in the shop on a day is ${{P1}}$ while the probability that less than ${{x2}}$ kg of coffee beans is used in the shop on a day is ${{P2}}$. A day is regarded as ordinary if the weight of coffee beans used in the shop on that day is between ${{x1}}$ kg and ${{x3}}$ kg.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the exact values of $\\mu$ and $\\sigma$.",
+    "answer": "$\\mu={{mu}}$, $\\sigma={{texfrac(sgN, sgD)}}$",
+    "steps": [
+     "$P\\left(Z>\\dfrac{ {{x1}}-\\mu}{\\sigma}\\right)={{P1}}$, so $\\dfrac{ {{x1}}-\\mu}{\\sigma}={{z1}}$, i.e. $\\mu{{z1|signed}}\\sigma={{x1}}$",
+     "$P\\left(Z<\\dfrac{ {{x2}}-\\mu}{\\sigma}\\right)={{P2}}$, so $\\dfrac{ {{x2}}-\\mu}{\\sigma}={{z2}}$, i.e. $\\mu{{z2|signed}}\\sigma={{x2}}$",
+     "Solving, $\\mu={{mu}}$ and $\\sigma={{texfrac(sgN, sgD)}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that a day is ordinary.",
+    "answer": "${{po}}$",
+    "steps": [
+     "The required probability $={{P1}}-P\\left(Z>\\dfrac{ {{x3}}-\\mu}{\\sigma}\\right)={{P1}}-P(Z>{{z3}})={{po}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Peter is a customer of the shop. Given that a day is ordinary, the probability that Peter visits the shop on that day is ${{v}}$. Find the probability that all the $7$ days in a certain week are ordinary and Peter visits the shop on exactly ${{kv}}$ days in that week.",
+    "answer": "${{c1|dp(4)}}$",
+    "steps": [
+     "The required probability $=({{po}})^7C^7_{ {{kv}} }({{v}})^{ {{kv}} }(1-{{v}})^{ {{7 - kv}} }\\approx {{c1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)(1)",
+    "marks": 2,
+    "text": "Let $p$ be the probability that the day is ordinary given that Peter visits the shop on a day. Suppose that $p={{p1}}$. Given that Peter does not visit the shop on a day, find the probability that the day is ordinary.",
+    "answer": "${{r1|dp(4)}}$",
+    "steps": [
+     "Let $O$ be the event that a day is ordinary and $V$ be the event that Peter visits the shop on a day.",
+     "$P(O\\mid V')=\\dfrac{P(V'\\mid O)P(O)}{1-P(V)}=\\dfrac{(1-P(V\\mid O))P(O)}{1-\\frac{P(V\\mid O)P(O)}{P(O\\mid V)}}=\\dfrac{(1-{{v}})({{po}})}{1-\\frac{({{v}})({{po}})}{ {{p1}} }}\\approx {{r1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)(2)",
+    "marks": 2,
+    "text": "Someone claims that a possible value of $p$ is ${{p2}}$. Do you agree? Explain your answer.",
+    "answer": "{{ok2 ? 'Yes' : 'No'}}",
+    "steps": [
+     "Assume that $p={{p2}}$. $P(O\\mid V')=\\dfrac{(1-{{v}})({{po}})}{1-\\frac{({{v}})({{po}})}{ {{p2}} }}\\approx {{r2|dp(9)}}$",
+     "{{ok2 ? 'Since $0\\\\le P(O\\\\mid V^{\\\\prime})\\\\le 1$, the claim is agreed.' : (r2 > 1 ? 'Since $P(O\\\\mid V^{\\\\prime})>1$, the claim is disagreed.' : 'Since $P(O\\\\mid V^{\\\\prime})<0$, the claim is disagreed.')}}"
+    ]
+   }
+  ]
+ }
+}

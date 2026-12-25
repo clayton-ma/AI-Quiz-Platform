@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cb": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "d": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "C3": {
+    "expr": "cb^3"
+   },
+   "K": {
+    "expr": "cb*(6*d^2 + 4*d^3*k/3 + d^4*k^2/18)"
+   },
+   "k1": {
+    "expr": "24/d"
+   },
+   "k0": {
+    "expr": "108/d^2 - 18*K/(cb*d^4)"
+   },
+   "k2": {
+    "expr": "-24/d - k"
+   },
+   "IC": {
+    "expr": "k == 3 ? '' : texfrac(3, k)"
+   }
+  },
+  "original": {
+   "cb": 5,
+   "d": 2,
+   "k": 3
+  },
+  "constraints": [
+   "isInteger(round(K, 6))"
+  ],
+  "stem": "Let $k$ be a positive constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Expand $e^{\\frac{-kx}{3}}$ in ascending powers of $x$ as far as the term in $x^2$.",
+    "answer": "$1-\\dfrac{k}{3}x+\\dfrac{k^2}{18}x^2+\\cdots$",
+    "steps": [
+     "$e^{\\frac{-kx}{3}}=1+\\left(\\dfrac{-kx}{3}\\right)+\\dfrac{1}{2!}\\left(\\dfrac{-kx}{3}\\right)^2+\\cdots=1-\\dfrac{k}{3}x+\\dfrac{k^2}{18}x^2+\\cdots$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Let $y=\\dfrac{e^{kx}}{ {{C3}} }$. It is given that the coefficient of $x^2$ in the expansion of $\\dfrac{({{d}}-x)^4}{\\sqrt[3]{y}}$ is ${{K}}$. Find $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "$\\dfrac{({{d}}-x)^4}{\\sqrt[3]{y}}={{cb}}e^{\\frac{-kx}{3}}({{d}}-x)^4={{cb}}\\left(1-\\dfrac{k}{3}x+\\dfrac{k^2}{18}x^2+\\cdots\\right)\\left({{d^4}}-{{4*d^3}}x+{{6*d^2}}x^2+\\cdots\\right)$",
+     "${{cb}}\\left((1)({{6*d^2}})+\\left(\\dfrac{-k}{3}\\right)(-{{4*d^3}})+\\left(\\dfrac{k^2}{18}\\right)({{d^4}})\\right)={{K}}$",
+     "${{poly('k', 1, k1, k0)}}=0$, so $k={{k}}$ or $k={{k2}}$ (rejected). Thus, $k={{k}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Express $\\ln y$ as a linear function of $x$. Find the intercept on the horizontal axis of the graph of this linear function.",
+    "answer": "$\\ln y={{k|coef}}x-\\ln {{C3}}$; intercept ${{IC}}\\ln {{cb}}$",
+    "steps": [
+     "$\\ln y={{k|coef}}x-\\ln {{C3}}$",
+     "Intercept on the horizontal axis $=\\dfrac{\\ln {{C3}}}{ {{k}} }={{IC}}\\ln {{cb}}$"
+    ]
+   }
+  ]
+ }
+}

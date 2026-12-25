@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "q": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6
+    ]
+   },
+   "a": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "P0": {
+    "expr": "round(q^n, 6)"
+   },
+   "p": {
+    "expr": "round(1 - q, 2)"
+   },
+   "VY": {
+    "expr": "round(n*p*q, 4)"
+   },
+   "ans": {
+    "expr": "round(a^2*VY, 4)"
+   }
+  },
+  "original": {
+   "n": 3,
+   "q": 0.3,
+   "a": 3,
+   "c": 1
+  },
+  "stem": "Let $Y$ be a discrete random variable with its probability function $P(Y=y)$, where $y=0,\\ 1,\\ \\ldots,\\ {{n}}$. It is given that $Y$ follows a binomial distribution with a probability of success $p$ in each trial and $P(Y=0)={{P0}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $p$.",
+    "answer": "$p={{p}}$",
+    "steps": [
+     "$(1-p)^{ {{n}} }={{P0}}$, so $1-p={{q}}$ and $p={{p}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find $\\mathrm{Var}({{a}}Y-{{c}})$.",
+    "answer": "${{ans}}$",
+    "steps": [
+     "$\\mathrm{Var}({{a}}Y-{{c}})={{a^2}}\\mathrm{Var}(Y)={{a^2}}(({{n}})({{p}})(1-{{p}}))={{ans}}$"
+    ]
+   }
+  ]
+ }
+}

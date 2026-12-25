@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     15,
+     20
+    ]
+   }
+  },
+  "original": {
+   "A": 3
+  },
+  "stem": "Let $m$ be a positive constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "By considering $\\dfrac{d}{dx}(x^{m+1}\\ln x)$, express $\\displaystyle\\int x^m\\ln x\\,dx$ in terms of $m$.",
+    "answer": "$\\dfrac{x^{m+1}\\ln x}{m+1}-\\dfrac{x^{m+1}}{(m+1)^2}+\\text{constant}$",
+    "steps": [
+     "$\\dfrac{d}{dx}(x^{m+1}\\ln x)=(m+1)x^m\\ln x+x^{m+1}\\left(\\dfrac{1}{x}\\right)=(m+1)x^m\\ln x+x^m$",
+     "$\\displaystyle\\int x^m\\ln x\\,dx=\\frac{1}{m+1}\\left(x^{m+1}\\ln x-\\int x^m\\,dx\\right)=\\frac{x^{m+1}\\ln x}{m+1}-\\frac{x^{m+1}}{(m+1)^2}+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Consider the curve $C:\\ y=x^m\\ln x$, where $x>0$. It is given that the area of the region bounded by $C$, the $x$-axis and the straight line $x=e$ is $\\dfrac{ {{A}}m+1}{(m+1)^2}$. Find the exact value of $m$.",
+    "answer": "$m=\\ln {{A}}-1$",
+    "steps": [
+     "Note that the $x$-intercept of $y=x^m\\ln x$ is $1$. $\\displaystyle\\int_1^e x^m\\ln x\\,dx=\\frac{ {{A}}m+1}{(m+1)^2}$",
+     "$\\left[\\dfrac{x^{m+1}\\ln x}{m+1}-\\dfrac{x^{m+1}}{(m+1)^2}\\right]_1^e=\\dfrac{me^{m+1}+1}{(m+1)^2}=\\dfrac{ {{A}}m+1}{(m+1)^2}$",
+     "$m(e^{m+1}-{{A}})=0$, so $e^{m+1}={{A}}$ or $m=0$ (rejected). Thus, $m=\\ln {{A}}-1$."
+    ]
+   }
+  ]
+ }
+}

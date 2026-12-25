@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3,
+     5,
+     10
+    ]
+   },
+   "t1": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "t2": {
+    "expr": "t1 + 4"
+   },
+   "Y1": {
+    "expr": "2025 + t1"
+   },
+   "Y2": {
+    "expr": "2024 + t2"
+   },
+   "f0": {
+    "expr": "log(b^(t1 + 0) + 1)"
+   },
+   "f1": {
+    "expr": "log(b^(t1 + 1) + 1)"
+   },
+   "f2": {
+    "expr": "log(b^(t1 + 2) + 1)"
+   },
+   "f3": {
+    "expr": "log(b^(t1 + 3) + 1)"
+   },
+   "f4": {
+    "expr": "log(b^(t1 + 4) + 1)"
+   },
+   "x1": {
+    "expr": "t1 + 1"
+   },
+   "x2": {
+    "expr": "t1 + 2"
+   },
+   "x3": {
+    "expr": "t1 + 3"
+   },
+   "I1": {
+    "expr": "0.5*(f0 + f4 + 2*(f1 + f2 + f3))"
+   },
+   "chg": {
+    "expr": "(t2^2 - t1^2)/2 + log(2)/log(b)*(t2 - t1) - I1/log(b)"
+   },
+   "Kc": {
+    "expr": "floor(chg*10)/10"
+   }
+  },
+  "original": {
+   "b": 5,
+   "t1": 2
+  },
+  "constraints": [
+   "chg - Kc > 0.002"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the trapezoidal rule with $4$ sub-intervals, estimate $\\displaystyle\\int_{ {{t1}} }^{ {{t2}} }\\ln({{b}}^t+1)\\,dt$.",
+    "answer": "${{I1|dp(4)}}$",
+    "steps": [
+     "Let $f(t)=\\ln({{b}}^t+1)$. The required integral $\\approx\\dfrac{1}{2}\\left(\\dfrac{ {{t2}}-{{t1}} }{4}\\right)\\left(f({{t1}})+f({{t2}})+2(f({{x1}})+f({{x2}})+f({{x3}}))\\right)\\approx {{I1|dp(8)}}\\approx {{I1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 5,
+    "text": "Let $P(t)$ (in million) be the population of a city, where $t\\ (t\\ge 0)$ is the number of years elapsed since the start of the year 2025. It is given that $P''(t)=\\dfrac{1}{ {{b}}^t+1}$ and $P'(0)=0$. Using integration by substitution and $\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac{1}{u}$, find $P'(t)$.",
+    "answer": "$P'(t)=t-\\dfrac{\\ln({{b}}^t+1)}{\\ln {{b}}}+\\dfrac{\\ln 2}{\\ln {{b}}}$",
+    "steps": [
+     "Let $u={{b}}^t+1$. So $\\dfrac{du}{dt}={{b}}^t\\ln {{b}}=(u-1)\\ln {{b}}$.",
+     "$P'(t)=\\displaystyle\\int\\frac{1}{ {{b}}^t+1}\\,dt=\\frac{1}{\\ln {{b}}}\\int\\frac{1}{u(u-1)}\\,du=\\frac{1}{\\ln {{b}}}\\int\\left(\\frac{1}{u-1}-\\frac{1}{u}\\right)du=\\frac{1}{\\ln {{b}}}(\\ln|u-1|-\\ln|u|)+C$",
+     "$=t-\\dfrac{\\ln({{b}}^t+1)}{\\ln {{b}}}+C$, where $C$ is a constant",
+     "$P'(0)=0$: $0-\\dfrac{\\ln 2}{\\ln {{b}}}+C=0$, so $C=\\dfrac{\\ln 2}{\\ln {{b}}}$. $\\therefore P'(t)=t-\\dfrac{\\ln({{b}}^t+1)}{\\ln {{b}}}+\\dfrac{\\ln 2}{\\ln {{b}}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Using the result of (a), estimate the change in the population of the city from the start of the year {{Y1}} to the end of the year {{Y2}}.",
+    "answer": "${{chg|dp(4)}}$ million",
+    "steps": [
+     "The required change $=P({{t2}})-P({{t1}})=\\displaystyle\\int_{ {{t1}} }^{ {{t2}} }\\left(t-\\frac{\\ln({{b}}^t+1)}{\\ln {{b}}}+\\frac{\\ln 2}{\\ln {{b}}}\\right)dt=\\left[\\frac{t^2}{2}+\\frac{\\ln 2}{\\ln {{b}}}t\\right]_{ {{t1}} }^{ {{t2}} }-\\frac{1}{\\ln {{b}}}\\int_{ {{t1}} }^{ {{t2}} }\\ln({{b}}^t+1)\\,dt$",
+     "$\\approx {{(t2^2 - t1^2)/2}}+\\dfrac{ {{t2 - t1}}\\ln 2}{\\ln {{b}}}-\\dfrac{1}{\\ln {{b}}}({{I1|dp(8)}})\\approx {{chg|dp(4)}}$ million"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Does the change in the population of the city from the start of the year {{Y1}} to the end of the year {{Y2}} exceed ${{Kc}}$ million? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "$f'(t)=\\dfrac{ {{b}}^t\\ln {{b}}}{ {{b}}^t+1}=\\dfrac{\\ln {{b}}}{1+{{b}}^{-t}}$ and $f''(t)=\\dfrac{(\\ln {{b}})^2}{ {{b}}^t(1+{{b}}^{-t})^2}>0$ for ${{t1}}\\le t\\le {{t2}}$",
+     "Hence, the estimate in (a) is an over-estimate, so the estimate in (b)(ii) is an under-estimate.",
+     "The change in population $>{{chg|dp(4)}}>{{Kc}}$. Yes, the change exceeds ${{Kc}}$ million."
+    ]
+   }
+  ]
+ }
+}

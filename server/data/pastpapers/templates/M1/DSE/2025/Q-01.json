@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "N": {
+    "choice": [
+     50,
+     100,
+     200
+    ]
+   },
+   "m": {
+    "expr": "[3, 2, 3, 2, 2, 3, 2, 2, 3, 2][i]"
+   },
+   "b": {
+    "expr": "[3, 2, 2, 3, 2, 3, 3, 2, 2, 2][i]"
+   },
+   "x1": {
+    "expr": "[1, 1, 1, 1, 1, 1, 1, 2, 1, 1][i]"
+   },
+   "x2": {
+    "expr": "[3, 2, 2, 3, 2, 2, 2, 3, 2, 3][i]"
+   },
+   "x3": {
+    "expr": "[9, 4, 4, 9, 3, 3, 3, 4, 3, 4][i]"
+   },
+   "Kn": {
+    "expr": "[27, 2, 2, 243, 8, 9, 9, 8, 8, 8][i]"
+   },
+   "Kd": {
+    "expr": "[37, 5, 13, 163, 21, 20, 10, 25, 47, 21][i]"
+   },
+   "En": {
+    "expr": "[99, 13, 41, 333, 47, 23, 2, 3, 117, 3][i]"
+   },
+   "Ed": {
+    "expr": "[37, 5, 13, 163, 21, 10, 1, 1, 47, 1][i]"
+   },
+   "Vn": {
+    "expr": "[2520, 36, 204, 34344, 248, 51, 3, 16, 928, 8][i]"
+   },
+   "Vd": {
+    "expr": "[1369, 25, 169, 26569, 441, 100, 5, 25, 2209, 7][i]"
+   }
+  },
+  "original": {
+   "i": 1,
+   "N": 100
+  },
+  "stem": "Let $k$ be a constant. The probability function of a discrete random variable $X$ is $P(X=x)=\\dfrac{kx^{ {{m}} }}{ {{b}}^x}$, where $x={{x1}},\\ {{x2}},\\ {{x3}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $k$.",
+    "answer": "$k={{texfrac(Kn, Kd)}}$",
+    "steps": [
+     "$\\dfrac{k({{x1}})^{ {{m}} }}{ {{b}}^{ {{x1}} }}+\\dfrac{k({{x2}})^{ {{m}} }}{ {{b}}^{ {{x2}} }}+\\dfrac{k({{x3}})^{ {{m}} }}{ {{b}}^{ {{x3}} }}=1$",
+     "$k={{texfrac(Kn, Kd)}}\\approx {{Kn/Kd|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Let $\\overline{X}$ be the mean of ${{N}}$ independent random observations of $X$. Find $E(\\overline{X})$ and $\\mathrm{Var}(\\overline{X})$.",
+    "answer": "$E(\\overline{X})={{texfrac(En, Ed)}}$, $\\mathrm{Var}(\\overline{X})={{texfrac(Vn, Vd*N)}}$",
+    "steps": [
+     "$E(\\overline{X})=E(X)=\\displaystyle\\sum xP(X=x)={{texfrac(En, Ed)}}$",
+     "$\\mathrm{Var}(\\overline{X})=\\dfrac{\\mathrm{Var}(X)}{ {{N}} }=\\dfrac{E(X^2)-(E(X))^2}{ {{N}} }=\\dfrac{ {{texfrac(Vn, Vd)}} }{ {{N}} }={{texfrac(Vn, Vd*N)}}\\approx {{Vn/(Vd*N)|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "w": {
+    "expr": "[2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5][i]"
+   },
+   "A": {
+    "expr": "[1, 4, 9, 1, 4, 9, 1, 4, 9, 1, 4, 9][i]"
+   },
+   "c": {
+    "expr": "[8, 8, 8, 15, 15, 15, 24, 24, 24, 35, 35, 35][i]"
+   },
+   "VM": {
+    "expr": "['2', '2', '2', '\\\\sqrt{6}', '\\\\sqrt{6}', '\\\\sqrt{6}', '2 \\\\sqrt{2}', '2 \\\\sqrt{2}', '2 \\\\sqrt{2}', '\\\\sqrt{10}', '\\\\sqrt{10}', '\\\\sqrt{10}'][i]"
+   },
+   "DS": {
+    "expr": "['\\\\dfrac{14 \\\\sqrt{2}}{9}', '\\\\dfrac{8 \\\\sqrt{2}}{9}', '- \\\\dfrac{2 \\\\sqrt{2}}{9}', '\\\\dfrac{6444 \\\\sqrt{1302}}{47089}', '\\\\dfrac{5688 \\\\sqrt{1302}}{47089}', '\\\\dfrac{4428 \\\\sqrt{1302}}{47089}', '\\\\dfrac{272496 \\\\sqrt{2678}}{1792921}', '\\\\dfrac{259392 \\\\sqrt{2678}}{1792921}', '\\\\dfrac{237552 \\\\sqrt{2678}}{1792921}', '\\\\dfrac{474650 \\\\sqrt{6090}}{3337929}', '\\\\dfrac{463100 \\\\sqrt{6090}}{3337929}', '\\\\dfrac{147950 \\\\sqrt{6090}}{1112643}'][i]"
+   },
+   "DSv": {
+    "expr": "[2.199887763691481, 1.2570787221094177, -0.31426968052735443, 4.93789164999882, 4.358585925697282, 3.3930763851947194, 7.865100273974865, 7.486877202846604, 6.856505417632835, 11.096985966603693, 10.82695502187753, 10.376903447333929][i]"
+   },
+   "AG": {
+    "expr": "[1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 1][i]"
+   },
+   "V3": {
+    "expr": "['2 \\\\sqrt{2}', '2 \\\\sqrt{2}', '2 \\\\sqrt{2}', '\\\\dfrac{\\\\sqrt{1302}}{7}', '\\\\dfrac{\\\\sqrt{1302}}{7}', '\\\\dfrac{\\\\sqrt{1302}}{7}', '\\\\dfrac{2 \\\\sqrt{2678}}{13}', '\\\\dfrac{2 \\\\sqrt{2678}}{13}', '\\\\dfrac{2 \\\\sqrt{2678}}{13}', '\\\\dfrac{\\\\sqrt{6090}}{7}', '\\\\dfrac{\\\\sqrt{6090}}{7}', '\\\\dfrac{\\\\sqrt{6090}}{7}'][i]"
+   },
+   "rA": {
+    "expr": "sqrt(A)"
+   },
+   "w3": {
+    "expr": "w^3"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Let $v$ m and $s$ m be the length and the perimeter of a rectangle respectively. It is given that the area of the rectangle is ${{A}}\\ \\mathrm{m^2}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "By considering $\\dfrac{ds}{dv}$, describe and explain how $s$ varies when $v$ increases from ${{rA}}$.",
+    "answer": "$s$ increases",
+    "steps": [
+     "Breadth of the rectangle $=\\dfrac{ {{A}} }{v}$, so $s=2\\left(v+\\dfrac{ {{A}} }{v}\\right)$",
+     "$\\dfrac{ds}{dv}=2\\left(1-\\dfrac{ {{A}} }{v^2}\\right)=\\left(\\dfrac{2}{v^2}\\right)(v-{{rA}})(v+{{rA}})$",
+     "Now $\\dfrac{ds}{dv}>0$ for $v>{{rA}}$. Thus, $s$ increases when $v$ increases from ${{rA}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "Suppose that $v=\\sqrt{\\dfrac{e^{2t}+{{c}}}{e^t+1}}$, where $t\\ (t\\ge 0)$ is the time measured in seconds. It is given that $v$ attains its minimum value when $t=T$. Find the exact value of $T$ and the minimum value of $v$.",
+    "answer": "$T=\\ln {{w}}$, minimum value of $v$ is ${{VM}}$",
+    "steps": [
+     "$\\dfrac{dv}{dt}=\\dfrac{1}{2}\\left(\\dfrac{e^{2t}+{{c}}}{e^t+1}\\right)^{-\\frac{1}{2}}\\left(\\dfrac{(e^t+1)(2e^{2t})-(e^{2t}+{{c}})(e^t)}{(e^t+1)^2}\\right)=\\dfrac{e^{3t}+2e^{2t}-{{c}}e^t}{2(e^{2t}+{{c}})^{\\frac{1}{2}}(e^t+1)^{\\frac{3}{2}}}$",
+     "$\\dfrac{dv}{dt}=0$: $(e^t-{{w}})(e^t+{{w + 2}})e^t=0$, so $e^t={{w}}$ (other roots rejected) and $t=\\ln {{w}}$",
+     "$\\dfrac{dv}{dt}<0$ for $0<t<\\ln {{w}}$ and $\\dfrac{dv}{dt}>0$ for $t>\\ln {{w}}$, so $v$ attains its minimum value when $t=\\ln {{w}}$. Thus, $T=\\ln {{w}}$.",
+     "The minimum value of $v=\\sqrt{\\dfrac{ {{w}}^2+{{c}}}{ {{w}}+1}}={{VM}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Someone claims that $s$ also attains its minimum value when $t=T$. Do you agree? Explain your answer.",
+    "answer": "{{AG == 1 ? 'Yes' : 'No'}}",
+    "steps": [
+     "$\\dfrac{ds}{dt}=\\left(\\dfrac{ds}{dv}\\right)\\left(\\dfrac{dv}{dt}\\right)$. By (b)(i), the least value of $v$ is ${{VM}}$, so $v\\ge {{VM}}$.",
+     "{{AG == 1 ? concat('Since $', VM, '\\\\ge ', string(rA), '$, by (a), $\\\\dfrac{ds}{dv}\\\\ge 0$. So $\\\\dfrac{ds}{dt}<0$ for $0<t<T$ and $\\\\dfrac{ds}{dt}>0$ for $t>T$.') : concat('Since $', VM, '<', string(rA), '$, $\\\\dfrac{ds}{dv}<0$ when $v$ is close to its minimum. So $\\\\dfrac{ds}{dt}>0$ just before $t=T$ and $\\\\dfrac{ds}{dt}<0$ just after, i.e. $s$ attains a maximum there.')}}",
+     "Thus, the claim is {{AG == 1 ? 'agreed' : 'disagreed'}}."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Find the rate of change of $s$ when $t=3T$.",
+    "answer": "${{DS}}\\ \\mathrm{m\\,s^{-1}}$",
+    "steps": [
+     "When $t=3T=3\\ln {{w}}$, $e^t={{w3}}$ and $v=\\sqrt{\\dfrac{ {{w3}}^2+{{c}}}{ {{w3}}+1}}={{V3}}$",
+     "$\\dfrac{ds}{dt}\\Big|_{t=3T}=\\left(\\dfrac{ds}{dv}\\Big|_{v={{V3}}}\\right)\\left(\\dfrac{dv}{dt}\\Big|_{t=3\\ln {{w}}}\\right)={{DS}}\\approx {{DSv|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
