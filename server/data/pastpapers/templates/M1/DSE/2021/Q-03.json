@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     8,
+     10,
+     12
+    ]
+   },
+   "k": {
+    "choice": [
+     0.7,
+     0.75,
+     0.8,
+     0.85,
+     0.9
+    ]
+   },
+   "c": {
+    "choice": [
+     0.05,
+     0.1,
+     0.15,
+     0.2
+    ]
+   },
+   "p": {
+    "expr": "round(k*(1 - c), 4)"
+   },
+   "m": {
+    "expr": "n - 2"
+   },
+   "pa": {
+    "expr": "p^n + n*p^(n - 1)*(1 - p) + combinations(n, 2)*p^(n - 2)*(1 - p)^2"
+   },
+   "pb": {
+    "expr": "k^n*((1 - c)^n + n*(1 - c)^(n - 1)*c + combinations(n, 2)*(1 - c)^(n - 2)*c^2)"
+   }
+  },
+  "original": {
+   "n": 10,
+   "k": 0.8,
+   "c": 0.1
+  },
+  "constraints": [
+   "pb/pa >= 0.01"
+  ],
+  "stem": "In an examination, there are ${{n}}$ questions. For each question, the probability that Peter knows how to do the question is ${{k}}$. For each question that Peter knows how to do, the probability that he carelessly answers the question wrongly is ${{c}}$; otherwise, Peter will answer the question correctly for the question that he knows how to do. For questions that Peter does not know how to do, he will answer them wrongly. Peter gets grade A if he answers ${{m}}$ or more questions correctly.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that Peter gets grade A.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "P(Peter answers 1 question correctly) $=({{k}})(1-{{c}})={{p}}$",
+     "Probability $=({{p}})^{ {{n}} }+C^{ {{n}} }_1({{p}})^{ {{n - 1}} }(1-{{p}})+C^{ {{n}} }_2({{p}})^{ {{n - 2}} }(1-{{p}})^2\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that Peter knows how to do all the questions and gets grade A.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Probability $=({{k}})^{ {{n}} }\\left((1-{{c}})^{ {{n}} }+C^{ {{n}} }_1(1-{{c}})^{ {{n - 1}} }({{c}})+C^{ {{n}} }_2(1-{{c}})^{ {{n - 2}} }({{c}})^2\\right)\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Given that Peter gets grade A, find the probability that he knows how to do all the questions.",
+    "answer": "${{pb/pa|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{ {{pb|sf(9)}} }{ {{pa|sf(9)}} }\\approx {{pb/pa|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8
+    ]
+   },
+   "T": {
+    "choice": [
+     0.4,
+     0.42,
+     0.43,
+     0.44
+    ]
+   },
+   "q": {
+    "expr": "a/4"
+   },
+   "hh": {
+    "expr": "a/20"
+   },
+   "f0": {
+    "expr": "sqrt((0*hh)/(a - 0*hh))"
+   },
+   "f1": {
+    "expr": "sqrt((1*hh)/(a - 1*hh))"
+   },
+   "f2": {
+    "expr": "sqrt((2*hh)/(a - 2*hh))"
+   },
+   "f3": {
+    "expr": "sqrt((3*hh)/(a - 3*hh))"
+   },
+   "f4": {
+    "expr": "sqrt((4*hh)/(a - 4*hh))"
+   },
+   "f5": {
+    "expr": "sqrt((5*hh)/(a - 5*hh))"
+   },
+   "J1": {
+    "expr": "hh/2*(f0 + f5 + 2*(f1 + f2 + f3 + f4))"
+   },
+   "Tot": {
+    "expr": "a*(pi - 2)/4"
+   },
+   "K1": {
+    "expr": "Tot - J1"
+   },
+   "rt": {
+    "expr": "J1/K1"
+   },
+   "TT": {
+    "expr": "a == 4 ? '\\\\pi-2' : concat(a == 2 ? '' : texfrac(a, 4), '(\\\\pi-2)')"
+   },
+   "TTd": {
+    "expr": "a == 2 ? '\\\\dfrac{\\\\pi-2}{2}' : (a == 4 ? '\\\\pi-2' : concat(texfrac(a, 4), '(\\\\pi-2)'))"
+   },
+   "x1": {
+    "expr": "round(1*hh, 4)"
+   },
+   "x2": {
+    "expr": "round(2*hh, 4)"
+   },
+   "x3": {
+    "expr": "round(3*hh, 4)"
+   },
+   "x4": {
+    "expr": "round(4*hh, 4)"
+   }
+  },
+  "original": {
+   "a": 2,
+   "T": 0.44
+  },
+  "stem": "Let $f(x)=\\left(\\dfrac{x}{ {{a}}-x}\\right)^{\\frac{1}{2}}$, where $0\\le x\\le {{a/2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $f'(x)$ and $f''(x)$.",
+    "answer": "$f'(x)={{a/2|coef}}x^{-\\frac{1}{2}}({{a}}-x)^{-\\frac{3}{2}}$, $f''(x)=x^{-\\frac{3}{2}}({{a}}-x)^{-\\frac{5}{2}}({{poly('x', a, -a^2/4)}})$",
+    "steps": [
+     "$f'(x)=\\dfrac{1}{2}\\left(\\dfrac{x}{ {{a}}-x}\\right)^{-\\frac{1}{2}}\\dfrac{({{a}}-x)+x}{({{a}}-x)^2}={{a/2|coef}}x^{-\\frac{1}{2}}({{a}}-x)^{-\\frac{3}{2}}$",
+     "$f''(x)={{a/2|coef}}\\left[-\\dfrac{1}{2}x^{-\\frac{3}{2}}({{a}}-x)^{-\\frac{3}{2}}+\\dfrac{3}{2}x^{-\\frac{1}{2}}({{a}}-x)^{-\\frac{5}{2}}\\right]=x^{-\\frac{3}{2}}({{a}}-x)^{-\\frac{5}{2}}({{poly('x', a, -a^2/4)}})$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Define $J=\\displaystyle\\int_0^{ {{q}} }f(x)\\,dx$ and $K=\\displaystyle\\int_{ {{q}} }^{ {{a/2}} }f(x)\\,dx$. Using the trapezoidal rule with 5 sub-intervals, estimate $J$.",
+    "answer": "${{J1|dp(4)}}$",
+    "steps": [
+     "$J\\approx\\dfrac{1}{2}\\left(\\dfrac{ {{q}} }{5}\\right)\\left[f(0)+f({{q}})+2\\left(f({{x1}})+f({{x2}})+f({{x3}})+f({{x4}})\\right)\\right]\\approx {{J1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Using the fact that $\\displaystyle\\int_0^{ {{a/2}} }f(x)\\,dx={{TTd}}$ and the result of (b)(i), estimate $K$.",
+    "answer": "${{K1|dp(4)}}$",
+    "steps": [
+     "$J+K=\\displaystyle\\int_0^{ {{a/2}} }f(x)\\,dx={{TTd}}$",
+     "$K={{TTd}}-J\\approx {{TTd}}-{{J1|sf(9)}}\\approx {{K1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 4,
+    "text": "Someone claims that $\\dfrac{J}{K}<{{T}}$. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "By (a), $f''(x)<0$ for $0<x<{{q}}$, so the estimate in (b)(i) is an under-estimate: $J>{{J1|sf(9)}}$.",
+     "Since $K={{TTd}}-J$, we have $K<{{K1|sf(9)}}$. Note that $K>0$.",
+     "$\\dfrac{J}{K}>\\dfrac{ {{J1|sf(9)}} }{ {{K1|sf(9)}} }\\approx {{rt|dp(4)}}>{{T}}$",
+     "Thus, the claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

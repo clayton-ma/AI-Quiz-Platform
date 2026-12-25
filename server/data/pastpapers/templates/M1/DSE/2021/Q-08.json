@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "y0": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "K2": {
+    "expr": "2^k"
+   },
+   "c0": {
+    "expr": "(K2 + 1)*y0 - K2"
+   }
+  },
+  "original": {
+   "k": 3,
+   "y0": 2
+  },
+  "constraints": [
+   "c0 != 0"
+  ],
+  "stem": "Let $f(x)$ be a function such that $f'(x)=\\dfrac{2^{kx}}{1+2^{kx}}$, where $k$ is a constant. The straight line ${{K2}}x-{{K2 + 1}}y{{c0|signed}}=0$ touches the curve $y=f(x)$ at the point $A$. It is given that the $x$-coordinate of $A$ is 1. Find",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "$k$,",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "$f'(1)=\\dfrac{ {{K2}} }{ {{K2 + 1}} }$, so $\\dfrac{2^k}{1+2^k}=\\dfrac{ {{K2}} }{ {{K2 + 1}} }$",
+     "$2^k={{K2}}$, so $k={{k}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "$f(x)$.",
+    "answer": "$f(x)=\\dfrac{\\ln(1+2^{ {{k|coef}}x})}{ {{k|coef}}\\ln 2}+{{y0}}-\\dfrac{\\ln {{K2 + 1}}}{ {{k|coef}}\\ln 2}$",
+    "steps": [
+     "Let $u=1+2^{ {{k|coef}}x}$, so $\\dfrac{du}{dx}={{k|coef}}(2^{ {{k|coef}}x})\\ln 2$.",
+     "$f(x)=\\displaystyle\\int\\frac{2^{ {{k|coef}}x}}{1+2^{ {{k|coef}}x}}\\,dx=\\frac{1}{ {{k|coef}}\\ln 2}\\int\\frac{1}{u}\\,du=\\frac{\\ln(1+2^{ {{k|coef}}x})}{ {{k|coef}}\\ln 2}+C$",
+     "When $x=1$, $y=\\dfrac{ {{K2}}+{{c0}} }{ {{K2 + 1}} }={{y0}}$. So $\\dfrac{\\ln {{K2 + 1}}}{ {{k|coef}}\\ln 2}+C={{y0}}$ and $C={{y0}}-\\dfrac{\\ln {{K2 + 1}}}{ {{k|coef}}\\ln 2}$.",
+     "Thus, $f(x)=\\dfrac{\\ln(1+2^{ {{k|coef}}x})}{ {{k|coef}}\\ln 2}+{{y0}}-\\dfrac{\\ln {{K2 + 1}}}{ {{k|coef}}\\ln 2}$."
+    ]
+   }
+  ]
+ }
+}

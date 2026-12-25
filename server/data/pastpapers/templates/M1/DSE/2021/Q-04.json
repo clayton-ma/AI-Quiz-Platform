@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     40,
+     50,
+     60,
+     80,
+     100
+    ]
+   },
+   "x": {
+    "int": [
+     "round(0.2*n)",
+     "round(0.8*n)"
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "c2": {
+    "choice": [
+     95,
+     99
+    ]
+   },
+   "z2": {
+    "expr": "c2 == 95 ? 1.96 : 2.575"
+   },
+   "W": {
+    "choice": [
+     0.05,
+     0.06,
+     0.08,
+     0.1
+    ]
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1 - ph)/n)"
+   },
+   "nr": {
+    "expr": "ph*(1 - ph)*(2*z2/W)^2"
+   },
+   "nm": {
+    "expr": "ceil(nr)"
+   }
+  },
+  "original": {
+   "n": 40,
+   "x": 28,
+   "conf": 90,
+   "c2": 99,
+   "W": 0.1
+  },
+  "constraints": [
+   "isInteger(round(ph*100, 6))",
+   "not isInteger(round(nr, 6))"
+  ],
+  "stem": "Mary conducts a survey to estimate the proportion $p$ of children in a city who learn recorder. In a random sample of ${{n}}$ children from the city, ${{x}}$ of them learn recorder.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find the sample proportion of children who learn recorder.",
+    "answer": "${{ph}}$",
+    "steps": [
+     "The sample proportion $=\\dfrac{ {{x}} }{ {{n}} }={{ph}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find an approximate ${{conf}}\\%$ confidence interval for $p$.",
+    "answer": "$({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$",
+    "steps": [
+     "An approximate ${{conf}}\\%$ confidence interval for $p$ is $\\left({{ph}}-{{z}}\\sqrt{\\dfrac{ {{ph}}(1-{{ph}})}{ {{n}} }},\\ {{ph}}+{{z}}\\sqrt{\\dfrac{ {{ph}}(1-{{ph}})}{ {{n}} }}\\right)\\approx({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Mary now wants to construct an approximate ${{c2}}\\%$ confidence interval for $p$ such that the width of the confidence interval does not exceed ${{W}}$. Using the result of (a)(i), estimate the least number of children that Mary should survey.",
+    "answer": "${{nm}}$",
+    "steps": [
+     "Let $n$ be the number of children. $(2)({{z2}})\\sqrt{\\dfrac{ {{ph}}(1-{{ph}})}{n}}\\le {{W}}$",
+     "$n\\ge {{ph}}(1-{{ph}})\\left(\\dfrac{(2)({{z2}})}{ {{W}} }\\right)^2\\approx {{nr|dp(4)}}$",
+     "Thus, the least number of children that Mary should survey is ${{nm}}$."
+    ]
+   }
+  ]
+ }
+}

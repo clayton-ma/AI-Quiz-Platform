@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     0.05,
+     0.08,
+     0.1,
+     0.12,
+     0.15,
+     0.2
+    ]
+   },
+   "s": {
+    "choice": [
+     0.9,
+     0.92,
+     0.95,
+     0.97,
+     0.99
+    ]
+   },
+   "q": {
+    "choice": [
+     0.85,
+     0.89,
+     0.9,
+     0.95
+    ]
+   },
+   "T": {
+    "choice": [
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "pc": {
+    "expr": "round(d*s + (1 - d)*q, 4)"
+   },
+   "pp": {
+    "expr": "round(d*s + (1 - d)*(1 - q), 4)"
+   },
+   "pv": {
+    "expr": "d*s/pp"
+   }
+  },
+  "original": {
+   "d": 0.12,
+   "s": 0.97,
+   "q": 0.89,
+   "T": 0.6
+  },
+  "constraints": [
+   "abs(pv - T) > 0.01"
+  ],
+  "stem": "The probability that a person has disease $D$ is ${{d}}$. Test $T$ is used to show whether a person has disease $D$ or not. For a person who has disease $D$, the probability that test $T$ shows that the person has disease $D$ is ${{s}}$. For a person who does not have disease $D$, the probability that test $T$ shows that the person does not have disease $D$ is ${{q}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that test $T$ shows a correct result.",
+    "answer": "${{pc}}$",
+    "steps": [
+     "Probability $=({{d}})({{s}})+(1-{{d}})({{q}})={{pc}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that test $T$ shows that a person has disease $D$.",
+    "answer": "${{pp}}$",
+    "steps": [
+     "Probability $=({{d}})({{s}})+(1-{{d}})(1-{{q}})={{pp}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Given that a person is shown to have disease $D$ by test $T$, is the probability that the person actually has disease $D$ less than ${{T}}$? Explain your answer.",
+    "answer": "{{pv < T ? 'Yes' : 'No'}}",
+    "steps": [
+     "Probability $=\\dfrac{({{d}})({{s}})}{ {{pp}} }\\approx {{pv|dp(4)}}{{pv < T ? '<' : '>'}}{{T}}$",
+     "Thus, the required probability is {{pv < T ? 'less' : 'not less'}} than ${{T}}$."
+    ]
+   }
+  ]
+ }
+}

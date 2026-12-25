@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "l1": {
+    "real": [
+     0.8,
+     2
+    ],
+    "step": 0.1
+   },
+   "l2": {
+    "real": [
+     0.5,
+     1.5
+    ],
+    "step": 0.1
+   },
+   "h": {
+    "choice": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "cc": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "s": {
+    "expr": "round(l1 + l2, 1)"
+   },
+   "a2": {
+    "expr": "round(1 + l2 + l2^2/2, 4)"
+   },
+   "s2": {
+    "expr": "round(s^2/2, 4)"
+   },
+   "pa": {
+    "expr": "exp(-l2)*a2"
+   },
+   "hl": {
+    "expr": "round(h*l1, 1)"
+   },
+   "pb": {
+    "expr": "poissonpdf(hl, cc)"
+   },
+   "pc": {
+    "expr": "s2*exp(-s)"
+   },
+   "t3": {
+    "expr": "round(1 + s + s^2/2, 4)"
+   }
+  },
+  "original": {
+   "l1": 1.3,
+   "l2": 0.9,
+   "h": 6,
+   "cc": 5
+  },
+  "constraints": [
+   "abs(l1 - l2) > 0.05"
+  ],
+  "stem": "The number of commercial emails that John receives each hour follows a Poisson distribution with a mean of ${{l1}}$ per hour, while the number of non-commercial emails that he receives each hour follows a Poisson distribution with a mean of ${{l2}}$ per hour.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that the number of non-commercial emails that John receives in a certain hour is fewer than 3.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{ {{l2}}^0e^{-{{l2}}}}{0!}+\\dfrac{ {{l2}}^1e^{-{{l2}}}}{1!}+\\dfrac{ {{l2}}^2e^{-{{l2}}}}{2!}={{a2}}e^{-{{l2}}}\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the number of commercial emails that John receives in ${{h}}$ hours is ${{cc}}$.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{ {{hl}}^{ {{cc}} }e^{-{{hl}}}}{ {{cc}}!}\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find the probability that the number of emails that John receives in a certain hour is 2.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "Probability $=\\left(\\dfrac{ {{l1}}^2e^{-{{l1}}}}{2!}\\right)\\left(\\dfrac{ {{l2}}^0e^{-{{l2}}}}{0!}\\right)+\\left(\\dfrac{ {{l1}}^1e^{-{{l1}}}}{1!}\\right)\\left(\\dfrac{ {{l2}}^1e^{-{{l2}}}}{1!}\\right)+\\left(\\dfrac{ {{l1}}^0e^{-{{l1}}}}{0!}\\right)\\left(\\dfrac{ {{l2}}^2e^{-{{l2}}}}{2!}\\right)$",
+     "$={{s2}}e^{-{{s}}}\\approx {{pc|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "Given that the number of emails that John receives in a certain hour is 2, find the probability that both emails are non-commercial emails.",
+    "answer": "${{texfrac(round(l2^2*100), round(s^2*100))}}$",
+    "steps": [
+     "Probability $=\\dfrac{\\left(\\frac{ {{l1}}^0e^{-{{l1}}}}{0!}\\right)\\left(\\frac{ {{l2}}^2e^{-{{l2}}}}{2!}\\right)}{ {{s2}}e^{-{{s}}}}={{texfrac(round(l2^2*100), round(s^2*100))}}\\approx {{l2^2/s^2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "e",
+    "marks": 3,
+    "text": "Given that the number of emails that John receives in a certain hour is fewer than 3, find the probability that John does not receive commercial email in that hour.",
+    "answer": "${{texfrac(round(a2*1000), round(t3*1000))}}$",
+    "steps": [
+     "P(fewer than 3 emails) $=e^{-{{s}}}\\left(1+{{s}}+\\dfrac{ {{s}}^2}{2}\\right)={{t3}}e^{-{{s}}}$",
+     "Probability $=\\dfrac{\\left(\\frac{ {{l1}}^0e^{-{{l1}}}}{0!}\\right)({{a2}}e^{-{{l2}}})}{ {{t3}}e^{-{{s}}}}={{texfrac(round(a2*1000), round(t3*1000))}}\\approx {{a2/t3|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
