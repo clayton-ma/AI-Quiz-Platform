@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sr": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6
+    ]
+   },
+   "sa": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "P0": {
+    "choice": [
+     0.9,
+     0.95,
+     0.99
+    ]
+   },
+   "r": {
+    "expr": "round(sr^2, 4)"
+   },
+   "A": {
+    "expr": "sa^2"
+   },
+   "lam": {
+    "expr": "round(r*A, 4)"
+   },
+   "sd": {
+    "expr": "round(sr*sa, 4)"
+   },
+   "Q": {
+    "expr": "round(1 + lam + lam^2/2, 6)"
+   },
+   "pa": {
+    "expr": "exp(-lam)*Q"
+   },
+   "bound": {
+    "expr": "log(1 - P0)/log(pa)"
+   },
+   "nmin": {
+    "expr": "floor(bound) + 1"
+   }
+  },
+  "original": {
+   "sr": 0.4,
+   "sa": 3,
+   "P0": 0.95
+  },
+  "constraints": [
+   "not isInteger(round(bound, 6))",
+   "lam <= 4",
+   "nmin >= 2"
+  ],
+  "stem": "In a production line, the number of flaws per $\\mathrm{m^2}$ on a cloth produced follows a Poisson distribution with a mean of ${{r}}$. On a piece of cloth of area ${{A}}\\ \\mathrm{m^2}$ produced from the production line, if there are at most $2$ flaws, the cloth is regarded as acceptable. Otherwise, the cloth is regarded as not acceptable.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the standard deviation of the number of flaws on a piece of cloth of area ${{A}}\\ \\mathrm{m^2}$ produced from the production line.",
+    "answer": "${{sd}}$",
+    "steps": [
+     "The number of flaws on a piece of cloth of area ${{A}}\\ \\mathrm{m^2}$ follows a Poisson distribution with mean $({{r}})({{A}})={{lam}}$.",
+     "The standard deviation $=\\sqrt{ {{lam}} }={{sd}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "There are $n$ pieces of cloth, each of an area of ${{A}}\\ \\mathrm{m^2}$, produced from the production line. Find the least value of $n$ so that the probability of having at least $1$ piece of cloth being not acceptable is greater than ${{P0}}$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "$P(\\text{acceptable})=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2}\\right)={{Q}}e^{-{{lam}}}$",
+     "$1-({{Q}}e^{-{{lam}}})^n>{{P0}}$, so $n\\ln({{Q}}e^{-{{lam}}})<\\ln {{round(1 - P0, 2)}}$ and $n>{{bound|dp(4)}}$",
+     "The least value of $n$ is ${{nmin}}$."
+    ]
+   }
+  ]
+ }
+}

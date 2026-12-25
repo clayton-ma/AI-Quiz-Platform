@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "h": {
+    "choice": [
+     0,
+     1,
+     2
+    ]
+   },
+   "w": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "c": {
+    "expr": "2*h"
+   },
+   "U": {
+    "expr": "h + w"
+   },
+   "Lx": {
+    "expr": "h - w"
+   },
+   "Dn": {
+    "expr": "b^max(0, w - h)"
+   },
+   "Nn": {
+    "expr": "round(b^(h + w)*Dn - b^(h - w)*Dn)"
+   },
+   "g": {
+    "expr": "gcd(Nn, Dn)"
+   },
+   "An": {
+    "expr": "Nn/g"
+   },
+   "Ad": {
+    "expr": "Dn/g"
+   },
+   "Av": {
+    "expr": "Nn/(Dn*log(b))"
+   },
+   "EXP": {
+    "expr": "c == 0 ? '-x' : concat(string(c), '-x')"
+   }
+  },
+  "original": {
+   "b": 2,
+   "h": 1,
+   "w": 2
+  },
+  "stem": "Let $f(x)={{b}}^x+{{b}}^{ {{EXP}} }$. Denote the graph of $y=f(x)$ by $\\Gamma$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\displaystyle\\int f(x)\\,dx$.",
+    "answer": "$\\dfrac{ {{b}}^x-{{b}}^{ {{EXP}} }}{\\ln {{b}}}+C$",
+    "steps": [
+     "$\\displaystyle\\int({{b}}^x+{{b}}^{ {{EXP}} })\\,dx=\\frac{ {{b}}^x}{\\ln {{b}}}-\\frac{ {{b}}^{ {{EXP}} }}{\\ln {{b}}}+C$, where $C$ is a constant"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Let $A$ be the area of the region bounded by $\\Gamma$, the $x$-axis and the straight lines $L_1:\\ x={{h}}$ and $L_2:\\ x={{U}}$. Find the exact value of $A$.",
+    "answer": "$A=\\dfrac{ {{An}} }{ {{Ad == 1 ? '' : string(Ad)}}\\ln {{b}}}$",
+    "steps": [
+     "$A=\\displaystyle\\int_{ {{h}} }^{ {{U}} }f(x)\\,dx=\\left[\\frac{ {{b}}^x-{{b}}^{ {{EXP}} }}{\\ln {{b}}}\\right]_{ {{h}} }^{ {{U}} }=\\dfrac{ {{An}} }{ {{Ad == 1 ? '' : string(Ad)}}\\ln {{b}}}\\approx {{Av|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Other than $L_2$, there exists another vertical line $L$ such that the area of the region bounded by $\\Gamma$, the $x$-axis, $L_1$ and $L$ is also $A$. Find the equation of $L$.",
+    "answer": "$x={{Lx}}$",
+    "steps": [
+     "Note that $f({{c}}-x)={{b}}^{ {{EXP}} }+{{b}}^x=f(x)$, so $\\Gamma$ is symmetric about $x={{h}}$.",
+     "Since $f(x)>0$, the area between $L_1$ and $x=k$ increases as $k$ moves away from $L_1$. By symmetry, $\\displaystyle\\int_{ {{Lx}} }^{ {{h}} }f(x)\\,dx=\\int_{ {{h}} }^{ {{U}} }f(x)\\,dx=A$.",
+     "Thus, the equation of $L$ is $x={{Lx}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     40
+    ]
+   },
+   "a": {
+    "expr": "[40, 60, 55, 35, 55, 50, 20, 50, 30, 55, 50, 60, 50, 35, 25, 25, 20, 40, 40, 50, 30, 50, 45, 25, 20, 60, 60, 20, 25, 30, 25, 60, 20, 20, 20, 25, 30, 25, 25, 35][i]"
+   },
+   "b": {
+    "expr": "[45, 55, 50, 35, 40, 45, 35, 40, 30, 60, 30, 50, 70, 55, 50, 65, 50, 60, 50, 65, 65, 65, 60, 35, 50, 65, 70, 30, 40, 50, 50, 65, 60, 65, 55, 40, 65, 65, 60, 60][i]"
+   },
+   "c": {
+    "expr": "[15, 15, 20, 30, 15, 30, 20, 25, 25, 20, 25, 15, 30, 25, 30, 30, 20, 20, 15, 15, 10, 20, 15, 10, 30, 15, 10, 10, 15, 20, 20, 10, 30, 10, 10, 10, 15, 10, 10, 15][i]"
+   },
+   "kind": {
+    "expr": "[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2][i]"
+   },
+   "x1": {
+    "expr": "[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 15, 10, 20, 20, 15, 5, 25, 15, 10, 20, 20, 10, 10, 15, 20, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1][i]"
+   },
+   "x2": {
+    "expr": "[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 50, 40, 40, 30, 50, 60, 40, 45, 25, 30, 45, 60, 20, 25, 30, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1][i]"
+   },
+   "N": {
+    "expr": "a + b + c"
+   },
+   "AC": {
+    "expr": "a*c"
+   },
+   "D": {
+    "expr": "b^2 - 4*a*c"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "In a school, some students learn violin. The table below shows the information, where $x$ is a non-negative integer. Let $G$ be the event that a randomly selected student is a girl and $V$ be the event that a randomly selected student learns violin.",
+  "table": {
+   "header": [
+    "",
+    "Learn violin",
+    "Do not learn violin"
+   ],
+   "rows": [
+    [
+     "Number of boys",
+     "${{a}}$",
+     "${{b}}-x$"
+    ],
+    [
+     "Number of girls",
+     "$x$",
+     "${{c}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "",
+    "marks": 3,
+    "text": "Is it possible that $G$ and $V$ are independent? Explain your answer.",
+    "answer": "{{kind == 1 ? 'Yes' : 'No'}}",
+    "steps": [
+     "The total number of students $={{a}}+({{b}}-x)+x+{{c}}={{N}}$",
+     "$P(G)=\\dfrac{x+{{c}}}{ {{N}} }$, $P(V)=\\dfrac{ {{a}}+x}{ {{N}} }$, $P(G\\cap V)=\\dfrac{x}{ {{N}} }$",
+     "If $G$ and $V$ are independent, $\\dfrac{x}{ {{N}} }=\\dfrac{(x+{{c}})({{a}}+x)}{ {{N}}^2}$, i.e. $x^2-{{b}}x+{{AC}}=0$",
+     "{{kind == 0 ? concat('$\\\\Delta=', string(b), '^2-4(', string(AC), ')=', string(D), '<0$, so there is no real solution. It is not possible that $G$ and $V$ are independent.') : (kind == 2 ? concat('$x=\\\\dfrac{', string(b), '\\\\pm\\\\sqrt{', string(D), '}', '}{2}$, which are not integers. It is not possible that $G$ and $V$ are independent.') : concat('$x=', string(x1), '$ or $x=', string(x2), '$. Taking $x=', string(x1), '$, $G$ and $V$ are independent, so it is possible.'))}}"
+    ]
+   }
+  ]
+ }
+}

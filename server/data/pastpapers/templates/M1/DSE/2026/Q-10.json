@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n1": {
+    "choice": [
+     64,
+     100,
+     144
+    ]
+   },
+   "m1": {
+    "real": [
+     250,
+     256
+    ],
+    "step": 0.1
+   },
+   "n2": {
+    "choice": [
+     21,
+     25,
+     44
+    ]
+   },
+   "mm2": {
+    "real": [
+     250,
+     256
+    ],
+    "step": 0.01
+   },
+   "S2": {
+    "expr": "round(n2*mm2)"
+   },
+   "N": {
+    "expr": "n1 + n2"
+   },
+   "M": {
+    "expr": "(n1*m1 + S2)/N"
+   },
+   "c1": {
+    "choice": [
+     95,
+     99
+    ]
+   },
+   "z1": {
+    "expr": "c1 == 95 ? 1.96 : 2.575"
+   },
+   "W": {
+    "choice": [
+     0.6,
+     0.7,
+     0.8
+    ]
+   },
+   "bd": {
+    "expr": "(2*2.43*2/W)^2"
+   },
+   "nmin": {
+    "expr": "floor(bd) + 1 - N"
+   },
+   "mu": {
+    "int": [
+     250,
+     258
+    ]
+   },
+   "zL": {
+    "choice": [
+     1.5,
+     2
+    ]
+   },
+   "zU": {
+    "choice": [
+     2,
+     2.5
+    ]
+   },
+   "L": {
+    "expr": "mu - 2*zL"
+   },
+   "U": {
+    "expr": "mu + 2*zU"
+   },
+   "pL": {
+    "expr": "round(0.5 - ztable(zL), 4)"
+   },
+   "pU": {
+    "expr": "round(0.5 + ztable(zU), 4)"
+   },
+   "b1": {
+    "expr": "pU^12"
+   },
+   "q": {
+    "expr": "pL/pU"
+   },
+   "b2": {
+    "expr": "7*q*(1 - q)^6*q*((1 - q)^4 + 4*q*(1 - q)^3 + 6*q^2*(1 - q)^2)"
+   }
+  },
+  "original": {
+   "n1": 100,
+   "m1": 253.8,
+   "n2": 21,
+   "mm2": 254.43,
+   "c1": 99,
+   "W": 0.7,
+   "mu": 254,
+   "zL": 2,
+   "zU": 2.5
+  },
+  "constraints": [
+   "nmin >= 1",
+   "not isInteger(round(bd, 6))"
+  ],
+  "stem": "In a factory, the volume of vinegar in a bottle follows a normal distribution with a mean of $\\mu$ mL and a standard deviation of $2$ mL.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "In a random sample of ${{n1}}$ bottles, the sample mean of volume of vinegar is ${{m1}}$ mL. Another random sample of ${{n2}}$ bottles is selected. The sum of the volumes of vinegar in these ${{n2}}$ bottles is ${{S2}}$ mL. Using the combined sample of these ${{N}}$ bottles, construct a ${{c1}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{M - z1*2/sqrt(N)|dp(4)}},\\ {{M + z1*2/sqrt(N)|dp(4)}})$",
+    "steps": [
+     "The mean of the combined sample $=\\dfrac{({{n1}})({{m1}})+{{S2}}}{ {{N}} }\\approx {{M|dp(6)}}$ mL",
+     "A ${{c1}}\\%$ confidence interval for $\\mu$ $=\\left(\\overline{x}-{{z1}}\\left(\\dfrac{2}{\\sqrt{ {{N}} }}\\right),\\ \\overline{x}+{{z1}}\\left(\\dfrac{2}{\\sqrt{ {{N}} }}\\right)\\right)\\approx({{M - z1*2/sqrt(N)|dp(4)}},\\ {{M + z1*2/sqrt(N)|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Another random sample of $n$ bottles is further selected. Find the least value of $n$ such that the width of a constructed $98.5\\%$ confidence interval for $\\mu$ using the combined sample of the ${{N}}$ bottles together with these $n$ bottles is less than ${{W}}$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "$2(2.43)\\left(\\dfrac{2}{\\sqrt{ {{N}}+n}}\\right)<{{W}}$",
+     "${{N}}+n>{{bd|dp(4)}}$, so $n>{{bd - N|dp(4)}}$. The least value of $n$ is ${{nmin}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose that $\\mu={{mu}}$. If the volume of vinegar in a bottle is less than ${{L}}$ mL, the bottle of vinegar is regarded as substandard. $12$ bottles are randomly selected and are examined one by one. Find the probability that the volume of vinegar in each of all the $12$ bottles is less than ${{U}}$ mL.",
+    "answer": "${{b1|dp(4)}}$",
+    "steps": [
+     "$P(X<{{U}})=P\\left(Z<\\dfrac{ {{U}}-{{mu}} }{2}\\right)=P(Z<{{zU}})={{pU}}$",
+     "The required probability $=({{pU}})^{12}\\approx {{b1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "Given that the volume of vinegar in each of all the $12$ bottles is less than ${{U}}$ mL, find the probability that at most $4$ bottles of vinegar are substandard and the 8th bottle examined is the 2nd substandard bottle of vinegar.",
+    "answer": "${{b2|dp(4)}}$",
+    "steps": [
+     "$P(X<{{L}})=P(Z<-{{zL}})={{pL}}$. Let $q=P(X<{{L}}\\mid X<{{U}})=\\dfrac{ {{pL}} }{ {{pU}} }$.",
+     "Exactly 1 of the first 7 bottles is substandard, the 8th bottle is substandard and at most 2 of the last 4 bottles are substandard.",
+     "The required probability $=C^7_1q(1-q)^6\\cdot q\\cdot\\left((1-q)^4+C^4_1q(1-q)^3+C^4_2q^2(1-q)^2\\right)\\approx {{b2|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

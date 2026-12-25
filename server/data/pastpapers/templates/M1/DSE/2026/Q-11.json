@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.5,
+     3.5
+    ],
+    "step": 0.1
+   },
+   "pC": {
+    "expr": "poissoncdf(lam, 2)"
+   },
+   "pB": {
+    "expr": "poissoncdf(lam, 5) - poissoncdf(lam, 2)"
+   },
+   "pA": {
+    "expr": "1 - poissoncdf(lam, 5)"
+   },
+   "b": {
+    "expr": "10*pC^3*((1 - pC)^2 - pA^2) + 5*pC^4*((1 - pC) - pA)"
+   },
+   "c1": {
+    "expr": "(5*pC^4*pB)^3"
+   },
+   "c2": {
+    "expr": "1 - binomcdf(15, pC, 10)"
+   },
+   "g4": {
+    "expr": "5*pC^4*((1 - pC) - pA)"
+   },
+   "g3": {
+    "expr": "10*pC^3*((1 - pC)^2 - pA^2)"
+   },
+   "c3": {
+    "expr": "(3*g4^2*g3 + g4^3)/c2"
+   }
+  },
+  "original": {
+   "lam": 2.5
+  },
+  "stem": "A shop sells orchids. The number of flowers on a stem of orchid follows a Poisson distribution with a mean of ${{lam}}$. A stem is of Grade C if it has less than 3 flowers, of Grade B if it has 3, 4 or 5 flowers, and of Grade A if it has more than 5 flowers.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that a stem of orchid randomly chosen from the shop is of Grade B.",
+    "answer": "${{pB|dp(4)}}$",
+    "steps": [
+     "The required probability $=\\dfrac{e^{-{{lam}}}{{lam}}^3}{3!}+\\dfrac{e^{-{{lam}}}{{lam}}^4}{4!}+\\dfrac{e^{-{{lam}}}{{lam}}^5}{5!}\\approx {{pB|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Now $5$ stems of orchid are randomly chosen from the shop. Find the probability that there are at least $3$ stems of Grade C orchid and at least $1$ stem of Grade B orchid.",
+    "answer": "${{b|dp(4)}}$",
+    "steps": [
+     "Let $p_C$, $p_B$ and $p_A$ be the probabilities of Grade C, B and A respectively. $p_C=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2}\\right)\\approx {{pC|dp(9)}}$ and $p_A\\approx {{pA|dp(9)}}$",
+     "The required probability $=C^5_3p_C^3\\left((1-p_C)^2-p_A^2\\right)+C^5_4p_C^4\\left((1-p_C)-p_A\\right)\\approx {{b|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Now stems of orchid are put into pots. In each pot, there are $5$ stems of orchid randomly chosen from the shop. $3$ pots are randomly chosen. Find the probability that there are exactly $4$ stems of Grade C orchid and $1$ stem of Grade B orchid in each of the $3$ pots.",
+    "answer": "${{c1|dp(4)}}$",
+    "steps": [
+     "The required probability $=\\left(C^5_4p_C^4p_B\\right)^3\\approx {{c1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Find the probability that there are altogether at least $11$ stems of Grade C orchid in the $3$ pots.",
+    "answer": "${{c2|dp(4)}}$",
+    "steps": [
+     "The required probability $=\\displaystyle\\sum_{r=11}^{15}C^{15}_rp_C^r(1-p_C)^{15-r}\\approx {{c2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "Given that there are altogether at least $11$ stems of Grade C orchid in the $3$ pots, find the probability that there is at least $1$ stem of Grade B orchid in each of the $3$ pots.",
+    "answer": "${{c3|dp(4)}}$",
+    "steps": [
+     "Each pot must have at most 4 stems of Grade C, so the numbers of Grade C stems in the pots are $(4,4,3)$ in some order or $(4,4,4)$.",
+     "Let $g_4=C^5_4p_C^4\\left((1-p_C)-p_A\\right)$ and $g_3=C^5_3p_C^3\\left((1-p_C)^2-p_A^2\\right)$.",
+     "The required probability $=\\dfrac{3g_4^2g_3+g_4^3}{ {{c2|dp(9)}} }\\approx {{c3|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

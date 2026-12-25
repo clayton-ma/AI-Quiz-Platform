@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     2,
+     4,
+     6
+    ]
+   },
+   "k": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "p1": {
+    "expr": "p - 1"
+   }
+  },
+  "original": {
+   "p": 2,
+   "k": 1
+  },
+  "stem": "Let $y=Ax^p$, where $A$ and $p$ are positive constants.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express $\\ln y$ as a linear function of $\\ln x$.",
+    "answer": "$\\ln y=p\\ln x+\\ln A$",
+    "steps": [
+     "$\\ln y=\\ln A+\\ln x^p=p\\ln x+\\ln A$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "It is given that the slope of the graph of the linear function obtained in (a) is ${{p}}$, and the graph passes through the origin. Find $A$ and $p$.",
+    "answer": "$A=1$, $p={{p}}$",
+    "steps": [
+     "$p={{p}}$ and $\\ln A=0$, so $A=1$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find $\\displaystyle\\int\\frac{ {{k|coef}}x{{p1 == 1 ? '' : concat('^{', string(p1), '}')}}}{(x^{ {{p}} }+e)\\ln(Ax^p+e)}\\,dx$.",
+    "answer": "${{texfrac(k, p)}}\\ln|\\ln(x^{ {{p}} }+e)|+C$",
+    "steps": [
+     "Let $u=\\ln(x^{ {{p}} }+e)$. Then $\\dfrac{du}{dx}=\\dfrac{ {{p}}x{{p1 == 1 ? '' : concat('^{', string(p1), '}')}}}{x^{ {{p}} }+e}$.",
+     "$\\displaystyle\\int\\frac{ {{k|coef}}x{{p1 == 1 ? '' : concat('^{', string(p1), '}')}}}{(x^{ {{p}} }+e)\\ln(x^{ {{p}} }+e)}\\,dx={{texfrac(k, p)}}\\int\\frac{1}{u}\\,du={{texfrac(k, p)}}\\ln|u|+C={{texfrac(k, p)}}\\ln|\\ln(x^{ {{p}} }+e)|+C$, where $C$ is a constant"
+    ]
+   }
+  ]
+ }
+}

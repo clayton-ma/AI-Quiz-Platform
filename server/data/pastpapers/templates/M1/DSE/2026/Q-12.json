@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "U": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "v1": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "h": {
+    "expr": "U/5"
+   },
+   "g0": {
+    "expr": "log(exp(-c*0*h) + 1)"
+   },
+   "g1": {
+    "expr": "log(exp(-c*1*h) + 1)"
+   },
+   "g2": {
+    "expr": "log(exp(-c*2*h) + 1)"
+   },
+   "g3": {
+    "expr": "log(exp(-c*3*h) + 1)"
+   },
+   "g4": {
+    "expr": "log(exp(-c*4*h) + 1)"
+   },
+   "g5": {
+    "expr": "log(exp(-c*5*h) + 1)"
+   },
+   "Ie": {
+    "expr": "h/2*(g0 + g5 + 2*(g1 + g2 + g3 + g4))"
+   },
+   "Je": {
+    "expr": "(Ie - U*log(exp(-c*U) + 1))/c"
+   },
+   "v0": {
+    "expr": "v1 - Je"
+   },
+   "K": {
+    "expr": "floor(v0*20)/20"
+   },
+   "t1": {
+    "expr": "round(h, 2)"
+   },
+   "t2": {
+    "expr": "round(2*h, 2)"
+   },
+   "t3": {
+    "expr": "round(3*h, 2)"
+   },
+   "t4": {
+    "expr": "round(4*h, 2)"
+   }
+  },
+  "original": {
+   "c": 3,
+   "U": 2,
+   "v1": 1
+  },
+  "constraints": [
+   "v0 - K > 0.003"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the trapezoidal rule with $5$ sub-intervals, estimate $\\displaystyle\\int_0^{ {{U}} }\\ln(e^{-{{c|coef}}t}+1)\\,dt$.",
+    "answer": "${{Ie|dp(4)}}$",
+    "steps": [
+     "Let $g(t)=\\ln(e^{-{{c|coef}}t}+1)$. $\\displaystyle\\int_0^{ {{U}} }g(t)\\,dt\\approx\\frac{1}{2}\\left(\\frac{ {{U}} }{5}\\right)\\left(g(0)+g({{U}})+2\\left(g({{t1}})+g({{t2}})+g({{t3}})+g({{t4}})\\right)\\right)\\approx {{Ie|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "By considering $\\dfrac{d}{dt}\\left(t\\ln(e^{-{{c|coef}}t}+1)\\right)$ and using the result of (a), estimate $\\displaystyle\\int_0^{ {{U}} }\\frac{t}{e^{ {{c|coef}}t}+1}\\,dt$.",
+    "answer": "${{Je|dp(4)}}$",
+    "steps": [
+     "$\\dfrac{d}{dt}\\left(t\\ln(e^{-{{c|coef}}t}+1)\\right)=\\ln(e^{-{{c|coef}}t}+1)+t\\cdot\\dfrac{-{{c|coef}}e^{-{{c|coef}}t}}{e^{-{{c|coef}}t}+1}=\\ln(e^{-{{c|coef}}t}+1)-\\dfrac{ {{c|coef}}t}{e^{ {{c|coef}}t}+1}$",
+     "$\\displaystyle\\int_0^{ {{U}} }\\frac{t}{e^{ {{c|coef}}t}+1}\\,dt=\\frac{1}{ {{c}} }\\left(\\int_0^{ {{U}} }\\ln(e^{-{{c|coef}}t}+1)\\,dt-\\Big[t\\ln(e^{-{{c|coef}}t}+1)\\Big]_0^{ {{U}} }\\right)\\approx\\frac{1}{ {{c}} }\\left({{Ie|dp(6)}}-{{U}}\\ln(e^{-{{c*U}}}+1)\\right)\\approx {{Je|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Let $v(t)$ be the speed (in $\\mathrm{m\\,s^{-1}}$) of a toy car, where $t\\ (t\\ge 0)$ is the time measured in seconds. It is given that $\\dfrac{d}{dt}v(t)=\\dfrac{t}{e^{ {{c|coef}}t}+1}$ and $v({{U}})={{v1}}$. Using the result of (b), estimate $v(0)$.",
+    "answer": "${{v0|dp(4)}}\\ \\mathrm{m\\,s^{-1}}$",
+    "steps": [
+     "$v(0)=v({{U}})-\\displaystyle\\int_0^{ {{U}} }\\frac{t}{e^{ {{c|coef}}t}+1}\\,dt\\approx {{v1}}-{{Je|dp(6)}}\\approx {{v0|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Someone claims that $v(0)$ is greater than ${{K}}$. Do you agree? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "$g'(t)=\\dfrac{-{{c|coef}}}{e^{ {{c|coef}}t}+1}$ and $g''(t)=\\dfrac{ {{c^2}}e^{ {{c|coef}}t}}{(e^{ {{c|coef}}t}+1)^2}>0$, so the estimate in (a) is an over-estimate.",
+     "Hence the estimate in (b) is an over-estimate and the estimate of $v(0)$ is an under-estimate.",
+     "$v(0)>{{v0|dp(4)}}>{{K}}$. Thus, the claim is agreed."
+    ]
+   }
+  ]
+ }
+}

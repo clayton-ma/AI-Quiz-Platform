@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "h": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "sgn": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "Y": {
+    "expr": "-3*k*h^4"
+   },
+   "S": {
+    "expr": "4*k*h^3"
+   }
+  },
+  "original": {
+   "k": 1,
+   "h": 1,
+   "sgn": 1
+  },
+  "stem": "Consider the curve $C:\\ y={{k|coef}}x^2(x^2-a)$, where $a$ is a constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Suppose that $a{{sgn > 0 ? '>' : '<'}}0$. How many maximum points does $C$ have? Explain your answer.",
+    "answer": "{{sgn > 0 ? '1' : '0'}}",
+    "steps": [
+     "$\\dfrac{dy}{dx}={{4*k}}x^3-{{2*k}}ax={{2*k}}x(2x^2-a)$ and $\\dfrac{d^2y}{dx^2}={{12*k}}x^2-{{2*k}}a$",
+     "{{sgn > 0 ? '$\\\\dfrac{dy}{dx}=0$ gives $x=0$ or $x=\\\\pm\\\\sqrt{\\\\dfrac{a}{2} }$.' : 'Since $a<0$, $2x^2-a>0$, so $\\\\dfrac{dy}{dx}=0$ gives $x=0$ only.'}}",
+     "{{sgn > 0 ? concat('At $x=0$, $\\\\dfrac{d^2y}{dx^2}=-', string(2*k), 'a<0$ (maximum); at $x=\\\\pm\\\\sqrt{\\\\dfrac{a}{2} }$, $\\\\dfrac{d^2y}{dx^2}=', string(4*k), 'a>0$ (minimum). Thus, $C$ has 1 maximum point.') : concat('At $x=0$, $\\\\dfrac{d^2y}{dx^2}=-', string(2*k), 'a>0$ (minimum). Thus, $C$ has no maximum points.')}}"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Suppose that $a=0$. If the $y$-intercept of a tangent $L$ to $C$ is ${{Y}}$, find the equation(s) of $L$.",
+    "answer": "$y={{S}}x{{Y}}$ or $y=-{{S}}x{{Y}}$",
+    "steps": [
+     "$y={{k|coef}}x^4$, so $\\dfrac{dy}{dx}={{4*k}}x^3$. Let $(t,\\ {{k|coef}}t^4)$ be the point of contact.",
+     "$L:\\ y-{{k|coef}}t^4={{4*k}}t^3(x-t)$. The $y$-intercept is $-{{3*k}}t^4={{Y}}$, so $t^4={{h^4}}$ and $t=\\pm {{h}}$",
+     "Thus, $L:\\ y={{S}}x{{Y}}$ or $y=-{{S}}x{{Y}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.6,
+     0.7,
+     0.75,
+     0.8,
+     0.9
+    ]
+   },
+   "n": {
+    "choice": [
+     10,
+     16,
+     20,
+     25
+    ]
+   },
+   "N": {
+    "choice": [
+     25,
+     36,
+     49,
+     64,
+     100
+    ]
+   },
+   "zt": {
+    "choice": [
+     -1.5,
+     -1,
+     -0.5,
+     0.5,
+     1
+    ]
+   },
+   "mu": {
+    "expr": "round(n*p, 4)"
+   },
+   "V": {
+    "expr": "round(n*p*(1 - p), 4)"
+   },
+   "VB": {
+    "expr": "round(V/N, 6)"
+   },
+   "sd": {
+    "expr": "sqrt(VB)"
+   },
+   "T": {
+    "expr": "round(mu + zt*sd, 2)"
+   },
+   "z": {
+    "expr": "round((T - mu)/sd, 2)"
+   },
+   "pr": {
+    "expr": "z < 0 ? round(0.5 + ztable(z), 4) : round(0.5 - ztable(z), 4)"
+   }
+  },
+  "original": {
+   "p": 0.8,
+   "n": 16,
+   "N": 64,
+   "zt": -1.5
+  },
+  "constraints": [
+   "abs(z) >= 0.3",
+   "abs(z) <= 2.5"
+  ],
+  "stem": "To prepare for an examination, John answers questions drawn from a large question bank. For each question drawn, the probability that John answers correctly is ${{p}}$. In each practice, John answers ${{n}}$ questions randomly drawn from the question bank. Denote the number of questions that John answers correctly in each practice by $X$. Let $\\overline{X}$ be the sample mean of $X$ in ${{N}}$ practices. Using the central limit theorem,",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "find the variance of $\\overline{X}$;",
+    "answer": "${{VB}}$",
+    "steps": [
+     "$X\\sim B({{n}},\\ {{p}})$, so $\\mathrm{Var}(X)=({{n}})({{p}})(1-{{p}})={{V}}$",
+     "$\\mathrm{Var}(\\overline{X})=\\dfrac{ {{V}} }{ {{N}} }={{VB}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "write down the probability distribution of $\\overline{X}$, with its mean and variance;",
+    "answer": "$\\overline{X}\\sim N({{mu}},\\ {{VB}})$ approximately",
+    "steps": [
+     "$E(X)=({{n}})({{p}})={{mu}}$. By the central limit theorem, $\\overline{X}\\sim N({{mu}},\\ {{VB}})$ approximately."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "find the probability that $\\overline{X}$ is greater than ${{T}}$.",
+    "answer": "${{pr}}$",
+    "steps": [
+     "$P(\\overline{X}>{{T}})=P\\left(Z>\\dfrac{ {{T}}-{{mu}} }{\\sqrt{ {{VB}} }}\\right)=P(Z>{{z}})={{pr}}$"
+    ]
+   }
+  ]
+ }
+}

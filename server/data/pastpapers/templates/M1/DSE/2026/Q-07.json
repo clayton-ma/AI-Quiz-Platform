@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "n": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "al": {
+    "real": [
+     0.5,
+     3
+    ],
+    "step": 0.5
+   },
+   "B": {
+    "expr": "b^n"
+   },
+   "P1": {
+    "expr": "n*b^(n - 1)"
+   },
+   "Q2": {
+    "expr": "combinations(n, 2)*b^(n - 2)"
+   },
+   "T1": {
+    "expr": "round(P1*k - B*al, 6)"
+   },
+   "T2": {
+    "expr": "round(Q2*k^2 - P1*k*al + B*al^2/2, 6)"
+   }
+  },
+  "original": {
+   "b": 2,
+   "n": 4,
+   "k": 3,
+   "al": 0.5
+  },
+  "constraints": [
+   "isInteger(T1)",
+   "isInteger(T2)",
+   "T1 != 0",
+   "T2 != 0"
+  ],
+  "stem": "Let $\\alpha$ be a positive constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Expand $e^{-\\alpha x}$ in ascending powers of $x$ as far as the term in $x^2$.",
+    "answer": "$1-\\alpha x+\\dfrac{\\alpha^2}{2}x^2+\\cdots$",
+    "steps": [
+     "$e^{-\\alpha x}=1+(-\\alpha x)+\\dfrac{(-\\alpha x)^2}{2!}+\\cdots=1-\\alpha x+\\dfrac{\\alpha^2}{2}x^2+\\cdots$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Consider the expansion of $\\dfrac{({{b}}+kx)^n}{e^{\\alpha x}}$ in ascending powers of $x$, where $k$ and $n$ are positive integers. It is given that the first 3 terms in the expansion are ${{B}}$, ${{T1}}x$ and ${{T2}}x^2$ respectively. Find $n$.",
+    "answer": "$n={{n}}$",
+    "steps": [
+     "$\\dfrac{({{b}}+kx)^n}{e^{\\alpha x}}=({{b}}^n+C^n_1{{b}}^{n-1}kx+C^n_2{{b}}^{n-2}k^2x^2+\\cdots)\\left(1-\\alpha x+\\dfrac{\\alpha^2}{2}x^2+\\cdots\\right)$",
+     "The constant term: ${{b}}^n={{B}}$, so $n={{n}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find $\\alpha$ and $k$.",
+    "answer": "$\\alpha={{al}}$, $k={{k}}$",
+    "steps": [
+     "$({{b}}+kx)^{ {{n}} }={{B}}+{{P1}}kx+{{Q2}}k^2x^2+\\cdots$",
+     "Coefficient of $x$: ${{P1}}k-{{B}}\\alpha={{T1}}$; coefficient of $x^2$: ${{Q2}}k^2-{{P1}}k\\alpha+{{texfrac(B, 2)}}\\alpha^2={{T2}}$",
+     "Substituting $\\alpha=\\dfrac{ {{P1}}k-({{T1}})}{ {{B}} }$ and simplifying gives $k^2={{k^2}}$, so $k={{k}}$ (since $k>0$) and $\\alpha={{al}}$."
+    ]
+   }
+  ]
+ }
+}
