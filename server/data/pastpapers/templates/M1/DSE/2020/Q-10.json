@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "Ex": {
+    "choice": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "dl": {
+    "choice": [
+     0.01,
+     0.02,
+     0.05
+    ]
+   },
+   "pe": {
+    "expr": "poissonpdf(lam, Ex)"
+   },
+   "pg": {
+    "expr": "poissoncdf(lam, Ex - 1) - poissonpdf(lam, 0)"
+   },
+   "cup": {
+    "expr": "3*pe*pg^2"
+   },
+   "bp": {
+    "expr": "3*pe^2*pg"
+   },
+   "ov": {
+    "expr": "pe^3"
+   },
+   "pj": {
+    "expr": "5/144"
+   },
+   "piii": {
+    "expr": "(1 - pj)*dl/((1 - pj)*dl + pj*cup)"
+   }
+  },
+  "original": {
+   "lam": 5,
+   "Ex": 5,
+   "dl": 0.01
+  },
+  "constraints": [
+   "abs(lam - Ex) <= 1"
+  ],
+  "stem": "A shopping mall launches a campaign to celebrate its fifth anniversary of the opening. A customer can throw a fair die 4 times to receive cash coupons. For each throw, a cash coupon is awarded according to the result: 1, 2 or 3 gives $\\$10$; 4 or 6 gives $\\$25$; 5 gives $\\$50$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the probability that a customer receives cash coupons of a total value $\\$200$.",
+    "answer": "$\\dfrac{1}{1296}$",
+    "steps": [
+     "Probability $=\\left(\\dfrac{1}{6}\\right)^4=\\dfrac{1}{1296}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that a customer receives cash coupons of a total value not less than $\\$150$.",
+    "answer": "$\\dfrac{5}{144}$",
+    "steps": [
+     "Probability $=\\dfrac{1}{1296}+C^4_1\\left(\\dfrac{1}{6}\\right)^3\\left(\\dfrac{2}{6}\\right)+C^4_1\\left(\\dfrac{1}{6}\\right)^3\\left(\\dfrac{3}{6}\\right)+C^4_2\\left(\\dfrac{1}{6}\\right)^2\\left(\\dfrac{2}{6}\\right)^2=\\dfrac{5}{144}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "A customer who receives cash coupons of a total value not less than $\\$150$ can join a game. In the game, the customer presses a button 3 times. A number of cakes will show up on a screen for each press of the button, and the number of cakes shown follows a Poisson distribution with a mean of ${{lam}}$. The result of each press is classified as: 1 to ${{Ex - 1}}$ cakes: Good; ${{Ex}}$ cakes: Excellent; otherwise: Fair. The customer receives a cup for 1 Excellent and 2 Good, a backpack for 2 Excellent and 1 Good, and an oven for 3 Excellent. Find the probability that a customer joining the game receives a backpack.",
+    "answer": "${{bp|dp(4)}}$",
+    "steps": [
+     "The probability of getting an Excellent $=\\dfrac{e^{-{{lam}}}{{lam}}^{ {{Ex}} }}{ {{Ex}}!}\\approx {{pe|sf(9)}}$",
+     "The probability of getting a Good $=e^{-{{lam}}}\\left(\\dfrac{ {{lam}}^1}{1!}+\\cdots+\\dfrac{ {{lam}}^{ {{Ex - 1}} }}{ {{Ex - 1}}!}\\right)\\approx {{pg|sf(9)}}$",
+     "Probability $=3({{pe|sf(9)}})^2({{pg|sf(9)}})\\approx {{bp|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Given that a customer joining the game receives a prize, find the probability that the customer receives an oven.",
+    "answer": "${{ov/(cup + bp + ov)|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{({{pe|sf(9)}})^3}{3({{pe|sf(9)}})({{pg|sf(9)}})^2+3({{pe|sf(9)}})^2({{pg|sf(9)}})+({{pe|sf(9)}})^3}\\approx {{ov/(cup + bp + ov)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "A customer who cannot join the game can still receive a cup by joining a lucky draw. In the lucky draw, the probability of receiving a cup is ${{dl}}$. Given that a customer receives a cup, find the probability that the customer cannot join the game.",
+    "answer": "${{piii|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{\\left(1-\\frac{5}{144}\\right)({{dl}})}{\\left(1-\\frac{5}{144}\\right)({{dl}})+\\left(\\frac{5}{144}\\right)3({{pe|sf(9)}})({{pg|sf(9)}})^2}\\approx {{piii|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

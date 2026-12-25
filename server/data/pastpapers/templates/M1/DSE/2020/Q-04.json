@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     400,
+     625,
+     841,
+     900,
+     1600
+    ]
+   },
+   "x": {
+    "int": [
+     "round(0.3*n)",
+     "round(0.7*n)"
+    ]
+   },
+   "W": {
+    "choice": [
+     0.05,
+     0.06,
+     0.07,
+     0.08,
+     0.088,
+     0.09,
+     0.1
+    ]
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1 - ph)/n)"
+   },
+   "z": {
+    "expr": "W/(2*se)"
+   },
+   "zr": {
+    "expr": "round(z, 2)"
+   },
+   "lv": {
+    "expr": "200*ztable(zr)"
+   },
+   "beta": {
+    "expr": "round(lv)"
+   }
+  },
+  "original": {
+   "n": 841,
+   "x": 441,
+   "W": 0.088
+  },
+  "constraints": [
+   "zr >= 1",
+   "zr <= 2.9",
+   "abs(lv - floor(lv) - 0.5) > 0.05"
+  ],
+  "stem": "A magazine publisher wants to estimate the proportion $p$ of its current subscribers who will continue to subscribe next year. It is given that the publisher randomly selects ${{n}}$ current subscribers, and ${{x}}$ of them will continue to subscribe.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find an approximate $95\\%$ confidence interval for $p$.",
+    "answer": "$({{ph - 1.96*se|dp(4)}},\\ {{ph + 1.96*se|dp(4)}})$",
+    "steps": [
+     "An approximate $95\\%$ confidence interval for $p$ $=\\left(\\dfrac{ {{x}} }{ {{n}} }-1.96\\sqrt{\\dfrac{\\frac{ {{x}} }{ {{n}} }\\left(1-\\frac{ {{x}} }{ {{n}} }\\right)}{ {{n}} }},\\ \\dfrac{ {{x}} }{ {{n}} }+1.96\\sqrt{\\dfrac{\\frac{ {{x}} }{ {{n}} }\\left(1-\\frac{ {{x}} }{ {{n}} }\\right)}{ {{n}} }}\\right)$",
+     "$\\approx({{ph - 1.96*se|dp(4)}},\\ {{ph + 1.96*se|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "An approximate $\\beta\\%$ confidence interval for $p$ is now constructed. The width of the confidence interval is ${{W}}$. Find $\\beta$ correct to the nearest integer.",
+    "answer": "$\\beta={{beta}}$",
+    "steps": [
+     "$2z\\sqrt{\\dfrac{\\frac{ {{x}} }{ {{n}} }\\left(1-\\frac{ {{x}} }{ {{n}} }\\right)}{ {{n}} }}={{W}}$, so $z\\approx {{z|dp(4)}}$",
+     "The confidence level $=100(2)({{ztable(zr)}})\\%={{round(lv, 2)}}\\%$",
+     "Thus, $\\beta={{beta}}$ (correct to the nearest integer)."
+    ]
+   }
+  ]
+ }
+}

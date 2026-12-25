@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     -5,
+     -1
+    ]
+   },
+   "K": {
+    "choice": [
+     2,
+     4,
+     8,
+     16
+    ]
+   },
+   "Lm": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "M": {
+    "expr": "K*Lm"
+   },
+   "lk": {
+    "expr": "round(log(K, 2))"
+   },
+   "cb": {
+    "expr": "c + b"
+   },
+   "ts": {
+    "expr": "(c - lk)/(-b)"
+   },
+   "BT": {
+    "expr": "b == -1 ? '-t' : concat(string(b), 't')"
+   },
+   "d1": {
+    "expr": "-M*b"
+   },
+   "d2": {
+    "expr": "M*b^2"
+   },
+   "Ph": {
+    "expr": "Lm/2"
+   }
+  },
+  "original": {
+   "c": 5,
+   "b": -4,
+   "K": 8,
+   "Lm": 4
+  },
+  "constraints": [
+   "cb >= 1",
+   "lk < c"
+  ],
+  "stem": "John studies the number of ducks $P$ (in thousand) in a farm by $P=\\dfrac{ {{M}} }{a^{ {{c}}+bt}+{{K}}}$, where $a$ and $b$ are constants and $t\\ (t\\ge 0)$ is the number of months elapsed since the start of the study.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Express $\\ln\\left(\\dfrac{ {{M}} }{P}-{{K}}\\right)$ as a linear function of $t$.",
+    "answer": "$\\ln\\left(\\dfrac{ {{M}} }{P}-{{K}}\\right)=(b\\ln a)t+{{c}}\\ln a$",
+    "steps": [
+     "$\\dfrac{ {{M}} }{P}-{{K}}=a^{ {{c}}+bt}$, so $\\ln\\left(\\dfrac{ {{M}} }{P}-{{K}}\\right)=(b\\ln a)t+{{c}}\\ln a$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "John finds that the graph of the linear function obtained in (a) passes through the point $(1,\\ \\ln {{2^cb}})$ and the intercept on the vertical axis of the graph is $\\ln {{2^c}}$. Find $a$ and $b$.",
+    "answer": "$a=2$, $b={{b}}$",
+    "steps": [
+     "${{c}}\\ln a=\\ln {{2^c}}$, so $a=2$.",
+     "$\\ln {{2^cb}}=(b\\ln 2)+{{c}}\\ln 2$, so $b={{b}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "Find $\\dfrac{dP}{dt}$ and $\\dfrac{d^2P}{dt^2}$.",
+    "answer": "$\\dfrac{dP}{dt}=\\dfrac{ {{d1}}(\\ln 2)(2^{ {{c}}{{BT}}})}{(2^{ {{c}}{{BT}}}+{{K}})^2}$, $\\dfrac{d^2P}{dt^2}=\\dfrac{ {{d2}}(\\ln 2)^2 2^{ {{c}}{{BT}}}(2^{ {{c}}{{BT}}}-{{K}})}{(2^{ {{c}}{{BT}}}+{{K}})^3}$",
+    "steps": [
+     "$\\dfrac{dP}{dt}=\\dfrac{-{{M}}(\\ln 2)(2^{ {{c}}{{BT}}})({{b}})}{(2^{ {{c}}{{BT}}}+{{K}})^2}=\\dfrac{ {{d1}}(\\ln 2)(2^{ {{c}}{{BT}}})}{(2^{ {{c}}{{BT}}}+{{K}})^2}$",
+     "By the quotient rule, $\\dfrac{d^2P}{dt^2}=\\dfrac{ {{d2}}(\\ln 2)^2 2^{ {{c}}{{BT}}}(2^{ {{c}}{{BT}}}-{{K}})}{(2^{ {{c}}{{BT}}}+{{K}})^3}$"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Estimate the number of ducks in the farm after a very long time. Hence, or otherwise, prove that the number of ducks in the farm does not exceed ${{Lm}}$ thousand since the start of the study.",
+    "answer": "${{Lm}}$ thousand",
+    "steps": [
+     "$\\displaystyle\\lim_{t\\to\\infty}P=\\lim_{t\\to\\infty}\\frac{ {{M}} }{2^{ {{c}}{{BT}}}+{{K}}}={{Lm}}$ thousand",
+     "As $\\dfrac{dP}{dt}>0$ for all $t\\ge 0$, $P$ is increasing. Thus, the number of ducks does not exceed ${{Lm}}$ thousand."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 3,
+    "text": "Find the number of ducks in the farm when $\\dfrac{dP}{dt}$ attains its greatest value.",
+    "answer": "${{Ph}}$ thousand",
+    "steps": [
+     "By (b)(ii), $\\dfrac{d}{dt}\\left(\\dfrac{dP}{dt}\\right)=0$ when $2^{ {{c}}{{BT}}}={{K}}$, i.e. $t={{texfrac(c - lk, -b)}}$.",
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dP}{dt}\\right)>0$ for $0\\le t<{{texfrac(c - lk, -b)}}$ and $<0$ for $t>{{texfrac(c - lk, -b)}}$, so $\\dfrac{dP}{dt}$ attains its greatest value when $t={{texfrac(c - lk, -b)}}$.",
+     "The required number of ducks $=\\dfrac{ {{M}} }{ {{K}}+{{K}} }={{Ph}}$ thousand"
+    ]
+   }
+  ]
+ }
+}

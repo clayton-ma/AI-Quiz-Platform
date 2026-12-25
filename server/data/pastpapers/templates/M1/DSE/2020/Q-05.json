@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "k": {
+    "int": [
+     -4,
+     5
+    ]
+   },
+   "K": {
+    "expr": "(c + k)^3"
+   },
+   "A2": {
+    "expr": "(3*c^2*k + 12*c*k^2 + 9*k^3)/2"
+   }
+  },
+  "original": {
+   "c": 1,
+   "k": 2
+  },
+  "constraints": [
+   "k != 0",
+   "c + k != 0"
+  ],
+  "stem": "Let $f(x)=({{c}}+ke^x)^3$, where $k$ is a real constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Express, in terms of $k$, the constant term and the coefficient of $x^2$ in the expansion of $f(x)$.",
+    "answer": "Constant term: ${{poly('k', 1, 3*c, 3*c^2, c^3)}}$; coefficient of $x^2$: $\\dfrac{ {{poly('k', 9, 12*c, 3*c^2, 0)}} }{2}$",
+    "steps": [
+     "$({{c}}+ke^x)^3={{c^3}}+{{3*c^2}}ke^x+{{3*c}}k^2e^{2x}+k^3e^{3x}$",
+     "$={{c^3}}+{{3*c^2}}k\\left(1+x+\\dfrac{x^2}{2}+\\cdots\\right)+{{3*c}}k^2\\left(1+2x+\\dfrac{4x^2}{2}+\\cdots\\right)+k^3\\left(1+3x+\\dfrac{9x^2}{2}+\\cdots\\right)$",
+     "Thus, the constant term is ${{poly('k', 1, 3*c, 3*c^2, c^3)}}$ and the coefficient of $x^2$ is $\\dfrac{ {{poly('k', 9, 12*c, 3*c^2, 0)}} }{2}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the constant term in the expansion of $f(x)$ is ${{K}}$, find the coefficient of $x^2$ in this expansion.",
+    "answer": "${{A2}}$",
+    "steps": [
+     "${{poly('k', 1, 3*c, 3*c^2, c^3)}}={{K}}$, so $({{c}}+k)^3={{K}}$ and $k={{k}}$.",
+     "The coefficient of $x^2$ $=\\dfrac{ {{3*c^2}}({{k}})+{{12*c}}({{k}})^2+9({{k}})^3}{2}={{A2}}$"
+    ]
+   }
+  ]
+ }
+}

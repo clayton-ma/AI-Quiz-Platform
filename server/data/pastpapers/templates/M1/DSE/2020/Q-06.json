@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     18
+    ]
+   },
+   "r1": {
+    "expr": "[1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4][i]"
+   },
+   "r2": {
+    "expr": "[-11, -9, -7, -5, -3, -12, -10, -8, -6, -4, -11, -9, -7, -5, -12, -10, -8, -6][i]"
+   },
+   "a": {
+    "expr": "[11, 9, 7, 5, 3, 24, 20, 16, 12, 8, 33, 27, 21, 15, 48, 40, 32, 24][i]"
+   },
+   "b": {
+    "expr": "[10, 8, 6, 4, 2, 10, 8, 6, 4, 2, 8, 6, 4, 2, 8, 6, 4, 2][i]"
+   },
+   "MX": {
+    "expr": "['10\\\\ln 11-12', '8\\\\ln 9-10', '6\\\\ln 7-8', '4\\\\ln 5-6', '2\\\\ln 3-4', '10\\\\ln 12-14', '8\\\\ln 10-12', '6\\\\ln 8-10', '4\\\\ln 6-8', '2\\\\ln 4-6', '8\\\\ln 11-14', '6\\\\ln 9-12', '4\\\\ln 7-10', '2\\\\ln 5-8', '8\\\\ln 12-16', '6\\\\ln 10-14', '4\\\\ln 8-12', '2\\\\ln 6-10'][i]"
+   },
+   "MN": {
+    "expr": "['12', '10', '8', '6', '4', '10\\\\ln 2+14', '8\\\\ln 2+12', '6\\\\ln 2+10', '4\\\\ln 2+8', '2\\\\ln 2+6', '8\\\\ln 3+14', '6\\\\ln 3+12', '4\\\\ln 3+10', '2\\\\ln 3+8', '8\\\\ln 4+16', '6\\\\ln 4+14', '4\\\\ln 4+12', '2\\\\ln 4+10'][i]"
+   },
+   "AN": {
+    "expr": "['Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes', 'Yes'][i]"
+   },
+   "CMP": {
+    "expr": "['<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<', '<'][i]"
+   },
+   "VD": {
+    "expr": "['agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed', 'agreed'][i]"
+   }
+  },
+  "original": {
+   "i": 4
+  },
+  "stem": "Define $g(x)=x+\\dfrac{ {{a}} }{x}+\\ln x^{ {{b}} }$ for all non-zero real numbers $x$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $g'(x)$.",
+    "answer": "$1+\\dfrac{ {{b}} }{x}-\\dfrac{ {{a}} }{x^2}$",
+    "steps": [
+     "$g'(x)=1-\\dfrac{ {{a}} }{x^2}+\\dfrac{1}{x^{ {{b}} }}({{b}}x^{ {{b - 1}} })=1+\\dfrac{ {{b}} }{x}-\\dfrac{ {{a}} }{x^2}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Someone claims that the maximum value of $g(x)$ is less than the minimum value of $g(x)$. Do you agree? Explain your answer.",
+    "answer": "{{AN}}",
+    "steps": [
+     "$g'(x)=0$: ${{poly('x', 1, b, -a)}}=0$, so $x={{r2}}$ or $x={{r1}}$.",
+     "$g'(x)>0$ for $x<{{r2}}$, $g'(x)<0$ for ${{r2}}<x<0$ and $0<x<{{r1}}$, and $g'(x)>0$ for $x>{{r1}}$.",
+     "So the maximum value is $g({{r2}})={{MX}}$ and the minimum value is $g({{r1}})={{MN}}$.",
+     "Since ${{MX}}{{CMP}}{{MN}}$, the claim is {{VD}}."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Write down the equations of the two horizontal tangents to the graph of $y=g(x)$.",
+    "answer": "$y={{MX}}$ and $y={{MN}}$",
+    "steps": [
+     "$y={{MX}}$ and $y={{MN}}$"
+    ]
+   }
+  ]
+ }
+}

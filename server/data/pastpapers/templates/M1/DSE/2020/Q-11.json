@@ -1,0 +1,153 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "p": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "T": {
+    "expr": "p - s"
+   },
+   "q": {
+    "expr": "p^2 + s^2"
+   },
+   "h": {
+    "expr": "T/5"
+   },
+   "b": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "k": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "P": {
+    "choice": [
+     20,
+     30,
+     40,
+     50
+    ]
+   },
+   "A0": {
+    "expr": "c*log((0*h)^2 - 2*p*(0*h) + q)"
+   },
+   "A1": {
+    "expr": "c*log((1*h)^2 - 2*p*(1*h) + q)"
+   },
+   "A2": {
+    "expr": "c*log((2*h)^2 - 2*p*(2*h) + q)"
+   },
+   "A3": {
+    "expr": "c*log((3*h)^2 - 2*p*(3*h) + q)"
+   },
+   "A4": {
+    "expr": "c*log((4*h)^2 - 2*p*(4*h) + q)"
+   },
+   "A5": {
+    "expr": "c*log((5*h)^2 - 2*p*(5*h) + q)"
+   },
+   "a1": {
+    "expr": "h/2*(A0 + A5 + 2*(A1 + A2 + A3 + A4))"
+   },
+   "Bn": {
+    "expr": "b^k/(2*log(b))*log((1 + b^(2*T))/2)"
+   },
+   "chk": {
+    "expr": "(1 - P/100)*a1 - Bn"
+   },
+   "t1": {
+    "expr": "round(h, 2)"
+   },
+   "t2": {
+    "expr": "round(2*h, 2)"
+   },
+   "t3": {
+    "expr": "round(3*h, 2)"
+   },
+   "t4": {
+    "expr": "round(4*h, 2)"
+   }
+  },
+  "original": {
+   "c": 5,
+   "p": 4,
+   "s": 2,
+   "b": 3,
+   "k": 2,
+   "P": 40
+  },
+  "constraints": [
+   "T >= 1",
+   "T <= 3",
+   "chk > 0.01"
+  ],
+  "stem": "The manager of a park models the rate of change of the number of adults (in thousand per month) visiting the park by $A(t)={{c}}\\ln({{poly('t', 1, -2*p, q)}})$, where $t$ is the number of months elapsed since the park opens. Denote the total number of adults visiting the park in the first ${{T}}$ months since the park opens by $\\alpha$ thousand. Let $\\alpha_1$ be the estimate of $\\alpha$ by using the trapezoidal rule with 5 sub-intervals.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find $\\alpha_1$.",
+    "answer": "${{a1|dp(4)}}$",
+    "steps": [
+     "$\\alpha_1=\\dfrac{1}{2}\\left(\\dfrac{ {{T}}-0}{5}\\right)\\left[A(0)+A({{T}})+2\\left(A({{t1}})+A({{t2}})+A({{t3}})+A({{t4}})\\right)\\right]\\approx {{a1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Is $\\alpha_1$ an over-estimate or an under-estimate? Explain your answer.",
+    "answer": "Under-estimate",
+    "steps": [
+     "$A'(t)={{c}}\\left(\\dfrac{1}{ {{poly('t', 1, -2*p, q)}} }\\right)({{poly('t', 2, -2*p)}})=\\dfrac{ {{poly('t', 2*c, -2*c*p)}} }{ {{poly('t', 1, -2*p, q)}} }$",
+     "$A''(t)=\\dfrac{({{poly('t', 1, -2*p, q)}})({{2*c}})-({{poly('t', 2*c, -2*c*p)}})({{poly('t', 2, -2*p)}})}{({{poly('t', 1, -2*p, q)}})^2}=\\dfrac{-{{2*c}}(t-{{T}})(t-{{p + s}})}{({{poly('t', 1, -2*p, q)}})^2}$",
+     "So $A''(t)<0$ for $0\\le t<{{T}}$. Thus, $\\alpha_1$ is an under-estimate."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "The manager models the rate of change of the number of children (in thousand per month) visiting the park by $B(t)=\\dfrac{ {{b}}^{2t+{{k}}}}{1+{{b}}^{2t}}$. Find the total number of children visiting the park in the first ${{T}}$ months since the park opens.",
+    "answer": "$\\dfrac{ {{b^k}}\\ln {{texfrac(1 + b^(2*T), 2)}}}{2\\ln {{b}}}$ thousand $\\approx {{Bn|dp(4)}}$ thousand",
+    "steps": [
+     "Let $u=1+{{b}}^{2t}$. Then $\\dfrac{du}{dt}=2(\\ln {{b}})({{b}}^{2t})$.",
+     "$\\displaystyle\\int_0^{ {{T}} }B(t)\\,dt=\\frac{ {{b^k}} }{2\\ln {{b}}}\\int_2^{ {{1 + b^(2*T)}} }\\frac{1}{u}\\,du=\\frac{ {{b^k}} }{2\\ln {{b}}}\\Big[\\ln u\\Big]_2^{ {{1 + b^(2*T)}} }$",
+     "$=\\dfrac{ {{b^k}}\\ln {{texfrac(1 + b^(2*T), 2)}}}{2\\ln {{b}}}\\approx {{Bn|dp(4)}}$ thousand"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "The manager claims that in the first ${{T}}$ months since the park opens, the difference of the total number of adults visiting the park and the total number of children visiting the park exceeds ${{P}}\\%$ of the total number of adults visiting the park. Do you agree? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "By (a)(ii), $\\alpha_1$ is an under-estimate of $\\alpha$, so $\\alpha>\\alpha_1$.",
+     "$\\left(\\alpha-\\displaystyle\\int_0^{ {{T}} }B(t)\\,dt\\right)-{{P/100}}\\alpha={{1 - P/100}}\\alpha-\\displaystyle\\int_0^{ {{T}} }B(t)\\,dt>{{1 - P/100}}\\alpha_1-\\int_0^{ {{T}} }B(t)\\,dt\\approx {{chk|dp(4)}}>0$",
+     "Thus, the claim is agreed."
+    ]
+   }
+  ]
+ }
+}

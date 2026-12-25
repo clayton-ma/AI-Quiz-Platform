@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "n": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "r": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "D": {
+    "expr": "d^n"
+   },
+   "Z": {
+    "expr": "(d - 1)^n"
+   },
+   "acc": {
+    "expr": "(d - 1)^n + n*(d - 1)^(n - 1) + (r == 3 ? combinations(n, 2)*(d - 1)^(n - 2) : 0)"
+   },
+   "U": {
+    "expr": "D - acc"
+   }
+  },
+  "original": {
+   "d": 5,
+   "n": 6,
+   "r": 3
+  },
+  "constraints": [
+   "U/D >= 0.02"
+  ],
+  "stem": "Using photocopier $X$, the probability that there is dirt on a page of photocopy is $\\dfrac{1}{ {{d}} }$. A document of ${{n}}$ pages is photocopied repeatedly by using $X$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that there is dirt on a photocopy of the document.",
+    "answer": "${{texfrac(D - Z, D)}}$",
+    "steps": [
+     "Probability $=1-\\left(1-\\dfrac{1}{ {{d}} }\\right)^{ {{n}} }={{texfrac(D - Z, D)}}\\approx {{(D - Z)/D|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "A photocopy of the document is called acceptable if there is dirt on fewer than ${{r}}$ pages, otherwise the photocopy is called unacceptable. Find the probability that a photocopy of the document is unacceptable.",
+    "answer": "${{texfrac(U, D)}}$",
+    "steps": [
+     "Probability $=1-\\left(1-\\dfrac{1}{ {{d}} }\\right)^{ {{n}} }-C^{ {{n}} }_1\\left(1-\\dfrac{1}{ {{d}} }\\right)^{ {{n - 1}} }\\left(\\dfrac{1}{ {{d}} }\\right){{r == 3 ? concat('-C^{', string(n), '}_2\\\\left(1-\\\\dfrac{1}{', string(d), '}\\\\right)^{', string(n - 2), '}\\\\left(\\\\dfrac{1}{', string(d), '}\\\\right)^2') : ''}}$",
+     "$={{texfrac(U, D)}}\\approx {{U/D|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "If an unacceptable photocopy of the document is just produced, find the expected number of acceptable photocopies produced between this unacceptable photocopy and the next unacceptable photocopy.",
+    "answer": "${{texfrac(acc, U)}}$",
+    "steps": [
+     "The expected number of photocopies $=\\dfrac{1}{ {{texfrac(U, D)}} }-1={{texfrac(acc, U)}}\\approx {{acc/U|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

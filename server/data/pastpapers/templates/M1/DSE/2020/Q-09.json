@@ -1,0 +1,163 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "int": [
+     12,
+     17
+    ]
+   },
+   "sig": {
+    "choice": [
+     2,
+     2.5,
+     4,
+     5
+    ]
+   },
+   "z0": {
+    "expr": "round(-mu/sig, 2)"
+   },
+   "z1": {
+    "expr": "round((13 - mu)/sig, 2)"
+   },
+   "z2": {
+    "expr": "round((20 - mu)/sig, 2)"
+   },
+   "F0": {
+    "expr": "(z0 >= 0 ? 0.5 + ztable(z0) : 0.5 - ztable(z0))"
+   },
+   "F1": {
+    "expr": "(z1 >= 0 ? 0.5 + ztable(z1) : 0.5 - ztable(z1))"
+   },
+   "F2": {
+    "expr": "(z2 >= 0 ? 0.5 + ztable(z2) : 0.5 - ztable(z2))"
+   },
+   "p1": {
+    "expr": "round(F1 - F0, 4)"
+   },
+   "p2": {
+    "expr": "round(F2 - F1, 4)"
+   },
+   "zm": {
+    "choice": [
+     0.25,
+     0.3,
+     0.4,
+     0.52,
+     0.6
+    ]
+   },
+   "m1": {
+    "expr": "round(0.5 - ztable(zm), 4)"
+   },
+   "m2": {
+    "choice": [
+     0.55,
+     0.6,
+     0.6328,
+     0.65
+    ]
+   },
+   "g": {
+    "expr": "p1*m1 + p2*m2"
+   },
+   "pi": {
+    "expr": "3*g^2*(1 - g)^2"
+   },
+   "h": {
+    "expr": "p2*m2"
+   },
+   "pii": {
+    "expr": "h^2/g^2"
+   },
+   "piii": {
+    "expr": "1 - h^4/g^4"
+   },
+   "xt": {
+    "expr": "round(mu - zm*sig, 4)"
+   },
+   "LT": {
+    "expr": "floor(23 - xt)"
+   },
+   "LTs": {
+    "expr": "LT < 10 ? concat('0', string(LT)) : string(LT)"
+   }
+  },
+  "original": {
+   "mu": 15,
+   "sig": 2,
+   "zm": 0.52,
+   "m2": 0.6328
+  },
+  "constraints": [
+   "m1 + m2 <= 1",
+   "z0 <= -3",
+   "not isInteger(xt)",
+   "LT < 10",
+   "LT >= 0",
+   "z2 > 0.3"
+  ],
+  "stem": "Every morning Tom leaves home at 7:10 and walks to a certain bus stop to catch bus. He catches the earliest departing bus when he arrives at the bus stop. The time taken for Tom's walk follows a normal distribution with a mean of ${{mu}}$ minutes and a standard deviation of ${{sig}}$ minutes. There are two buses each morning, departing at 7:23 and 7:30 respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that Tom catches the bus departing at 7:23 on a certain morning.",
+    "answer": "${{p1}}$",
+    "steps": [
+     "Probability $=P\\left(\\dfrac{0-{{mu}}}{ {{sig}} }<Z<\\dfrac{13-{{mu}}}{ {{sig}} }\\right)=P({{z0}}<Z<{{z1}})={{p1}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Find the probability that Tom catches the bus departing at 7:30 on a certain morning.",
+    "answer": "${{p2}}$",
+    "steps": [
+     "Probability $=P\\left(\\dfrac{13-{{mu}}}{ {{sig}} }<Z<\\dfrac{20-{{mu}}}{ {{sig}} }\\right)=P({{z1}}<Z<{{z2}})={{p2}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "Every morning Mary, Tom's student, walks to the same bus stop to catch bus. She catches the earliest departing bus when she arrives at the bus stop. It is given that the probability that Mary catches the bus departing at 7:23 on a certain morning is ${{m1}}$, while the probability that she catches the bus departing at 7:30 on a certain morning is ${{m2}}$. If Mary and Tom catch the same bus, Mary will greet Tom. Find the probability that the 4th day in a week is the 2nd time Mary greets Tom.",
+    "answer": "${{pi|dp(4)}}$",
+    "steps": [
+     "The probability that Mary greets Tom on a certain morning $=({{p1}})({{m1}})+({{p2}})({{m2}})\\approx {{g|sf(9)}}$",
+     "Probability $=C^3_1({{g|sf(9)}})(1-{{g|sf(9)}})^2({{g|sf(9)}})\\approx {{pi|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Given that Mary greets Tom on 2 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:30 on these 2 mornings.",
+    "answer": "${{pii|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{(({{p2}})({{m2}}))^2}{({{g|sf(9)}})^2}\\approx {{pii|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "Given that Mary greets Tom on 4 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:23 on at least 1 of these 4 mornings.",
+    "answer": "${{piii|dp(4)}}$",
+    "steps": [
+     "Probability $=1-\\dfrac{(({{p2}})({{m2}}))^4}{({{g|sf(9)}})^4}\\approx {{piii|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iv)",
+    "marks": 2,
+    "text": "If Tom wants to have a higher chance of catching the bus departing at 7:23 than that of Mary, what is the latest time for him to leave home? Give your answer correct to the nearest minute.",
+    "answer": "7:{{LTs}}",
+    "steps": [
+     "Assume that Tom leaves home $x$ minutes before 7:23. $P\\left(\\dfrac{0-{{mu}}}{ {{sig}} }<Z<\\dfrac{x-{{mu}}}{ {{sig}} }\\right)>{{m1}}$",
+     "$\\dfrac{x-{{mu}}}{ {{sig}} }>-{{zm}}$, so $x>{{xt}}$",
+     "Thus, Tom should leave home at 7:{{LTs}} the latest."
+    ]
+   }
+  ]
+ }
+}

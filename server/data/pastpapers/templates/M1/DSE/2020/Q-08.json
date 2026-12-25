@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "L": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "cL": {
+    "expr": "c*L"
+   }
+  },
+  "original": {
+   "c": 1,
+   "L": 1
+  },
+  "stem": "Let $m$ be a non-zero constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "By considering $\\dfrac{d}{dx}(xe^{mx})$, find $\\displaystyle\\int xe^{mx}\\,dx$.",
+    "answer": "$\\dfrac{xe^{mx}}{m}-\\dfrac{e^{mx}}{m^2}+\\text{constant}$",
+    "steps": [
+     "$\\dfrac{d}{dx}(xe^{mx})=mxe^{mx}+e^{mx}$, so $xe^{mx}=\\dfrac{1}{m}\\left(\\dfrac{d}{dx}(xe^{mx})-e^{mx}\\right)$",
+     "$\\displaystyle\\int xe^{mx}\\,dx=\\frac{1}{m}\\left(xe^{mx}-\\int e^{mx}\\,dx\\right)=\\frac{xe^{mx}}{m}-\\frac{e^{mx}}{m^2}+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "If the area of the region bounded by the curve $y={{c|coef}}xe^{mx}$, the $x$-axis and the straight line $x={{L}}$ is $\\dfrac{ {{cL}} }{m}$, find $m$.",
+    "answer": "$m={{texfrac(1, L)}}$",
+    "steps": [
+     "The $x$-intercept of the curve is 0, and $y\\ge 0$ for $0\\le x\\le {{L}}$.",
+     "${{c|coef}}\\displaystyle\\int_0^{ {{L}} }xe^{mx}\\,dx=\\frac{ {{cL}} }{m}$, so ${{c|coef}}\\left[\\dfrac{xe^{mx}}{m}-\\dfrac{e^{mx}}{m^2}\\right]_0^{ {{L}} }=\\dfrac{ {{cL}} }{m}$",
+     "$\\dfrac{ {{L|coef}}e^{ {{L|coef}}m}}{m}-\\dfrac{e^{ {{L|coef}}m}}{m^2}+\\dfrac{1}{m^2}=\\dfrac{ {{L}} }{m}$, so $({{L|coef}}m-1)e^{ {{L|coef}}m}-({{L|coef}}m-1)=0$",
+     "$({{L|coef}}m-1)(e^{ {{L|coef}}m}-1)=0$, so $m={{texfrac(1, L)}}$ or $m=0$ (rejected). Thus, $m={{texfrac(1, L)}}$."
+    ]
+   }
+  ]
+ }
+}
