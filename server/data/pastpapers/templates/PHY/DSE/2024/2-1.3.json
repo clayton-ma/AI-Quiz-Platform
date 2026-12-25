@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "The escape velocity from Earth’s surface is v. If an object is launched from the Earth’s surface with initial speed {{k}}v (assume the object’s flight is unpowered except during launching), what will be its speed when the object is far away from the Earth? Neglect the effects of the Earth’s atmosphere and of other celestial bodies.",
+  "choices": [
+   "$\\dfrac{v}{\\sqrt{ {{k}} }}$",
+   "${{k == 2 ? '' : k - 1}}v$",
+   "$\\sqrt{ {{k}} }\\,v$",
+   "$\\sqrt{ {{k^2 - 1}} }\\,v$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Escape speed: $\\tfrac{1}{2}mv^2 = \\dfrac{GMm}{R}$.",
+   "Energy: $\\tfrac{1}{2}m({{k}}v)^2 - \\dfrac{GMm}{R} = \\tfrac{1}{2}mu^2 \\Rightarrow u^2 = {{k^2}}v^2 - v^2$",
+   "$u = \\sqrt{ {{k^2 - 1}} }\\,v = {{sqrt(k^2 - 1)|sf(3)}}v$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

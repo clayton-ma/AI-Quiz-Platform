@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "EP": {
+    "expr": "[2425, 1800, 700, 2000, 2200, 1500, 600, 2700][ti]"
+   },
+   "CP": {
+    "expr": "[6.75, 2.6, 2.4, 6, 7, 2, 2.5, 7.2][ti]"
+   },
+   "EQ": {
+    "expr": "[343, 2900, 3000, 1300, 400, 2100, 2600, 500][ti]"
+   },
+   "CQ": {
+    "expr": "[2.18, 7, 7, 2.2, 2, 6.5, 6, 2.5][ti]"
+   },
+   "k": {
+    "expr": "[2, 0, 1, 3, 2, 0, 1, 2][ti]"
+   },
+   "eP": {
+    "expr": "CP*1200/EP"
+   },
+   "eQ": {
+    "expr": "CQ*1200/EQ"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The energy labels of air-conditioners P and Q (both Grade 1) give the following. The annual energy consumption (kW h) of each of them is based on 1200 hours of operation.\nAir-conditioner P: annual energy consumption {{EP}} kW h; cooling capacity ${{CP|sfz(3)}}$ kW.\nAir-conditioner Q: annual energy consumption {{EQ}} kW h; cooling capacity ${{CQ|sfz(3)}}$ kW.\nWhich one is (a) more energy efficient, (b) more suitable for a small room?",
+  "table": {
+   "header": [
+    "",
+    "more energy efficient",
+    "more suitable for a small room"
+   ],
+   "rows": [
+    [
+     "A.",
+     "Q",
+     "P"
+    ],
+    [
+     "B.",
+     "P",
+     "P"
+    ],
+    [
+     "C.",
+     "Q",
+     "Q"
+    ],
+    [
+     "D.",
+     "P",
+     "Q"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Coefficient of performance = cooling energy / electrical energy. P: $\\dfrac{ {{CP}} \\times 1200}{ {{EP}} } = {{eP|sf(3)}}$; Q: $\\dfrac{ {{CQ}} \\times 1200}{ {{EQ}} } = {{eQ|sf(3)}}$",
+   "The larger COP is more energy efficient; the smaller cooling capacity suits a small room."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

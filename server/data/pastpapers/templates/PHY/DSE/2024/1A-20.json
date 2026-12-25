@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "ho": {
+    "expr": "[10, 10, 12, 10, 8, 10, 6, 15, 10, 20][ti]"
+   },
+   "u": {
+    "expr": "[20, 30, 24, 15, 20, 40, 30, 30, 25, 30][ti]"
+   },
+   "hi": {
+    "expr": "[8, 6, 8, 5, 6, 8, 4, 10, 6, 12][ti]"
+   },
+   "v": {
+    "expr": "u*hi/ho"
+   },
+   "f": {
+    "expr": "u*v/(u - v)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "An object of height {{ho}} cm placed at {{u}} cm in front of a concave lens forms an image of height {{hi}} cm. Find the focal length of the concave lens.",
+  "choices": [
+   "{{ho*hi/(ho + hi)|sf(2)}} cm",
+   "{{u*v/(u + v)|sf(2)}} cm",
+   "{{f/2|sf(2)}} cm",
+   "{{f|sf(2)}} cm"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Magnification $m = \\dfrac{ {{hi}} }{ {{ho}} } = \\dfrac{v}{u}$, so the (virtual) image is $v = {{v|sf(3)}}$ cm from the lens.",
+   "Lens formula (real is positive): $\\dfrac{1}{f} = \\dfrac{1}{ {{u}} } + \\dfrac{1}{-{{v|sf(3)}}}$, giving $f = -{{f|sf(3)}}$ cm",
+   "The focal length is {{f|sf(2)}} cm."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Zinc oxide is a common ingredient in sunscreen products. Nanotechnology is often used in these products because",
+  "choices": [
+   "zinc oxide in bulk is not able to block ultra-violet rays.",
+   "zinc oxide in bulk is harmful to the skin.",
+   "sunscreen products using nanosized zinc oxide particles are water repelling.",
+   "sunscreen products using nanosized zinc oxide particles look transparent when applied on the skin."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Nanoparticles are much smaller than the wavelength of visible light, so they scatter little visible light and look transparent, while still blocking UV. D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "V": {
+    "expr": "[37.5, 30, 45, 25, 40, 35, 50, 28][ti]"
+   },
+   "T1": {
+    "expr": "[33, 32, 34, 31, 35, 33, 32, 30][ti]"
+   },
+   "T2": {
+    "expr": "[25, 24, 26, 24, 26, 25, 25, 24][ti]"
+   },
+   "Pc": {
+    "expr": "[8.8, 7.5, 10, 6, 9.5, 8, 11, 6.5][ti]"
+   },
+   "A": {
+    "expr": "[57.5, 50, 65, 42, 60, 55, 70, 45][ti]"
+   },
+   "U": {
+    "expr": "[110, 100, 110, 95, 120, 105, 115, 100][ti]"
+   },
+   "Q": {
+    "expr": "1.20*V*1000*(T1 - T2)"
+   },
+   "G": {
+    "expr": "U*A"
+   },
+   "t": {
+    "expr": "Q/(Pc*1000 - U*A)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A container office of internal volume {{V}} m³ is to be cooled from {{T1}} °C to {{T2}} °C by air-conditioners of total cooling capacity ${{Pc|sfz(3)}}$ kW. Estimate the time required if the container office has an exposed surface area of {{A}} m² and its Overall Thermal Transfer Value (OTTV) is {{U}} W m⁻².\nGiven: density of air = 1.20 kg m⁻³; specific heat capacity of air = 1000 J kg⁻¹ °C⁻¹",
+  "choices": [
+   "{{Q/(Pc*1000 + G)|sf(2)}} s",
+   "{{Q/(Pc*1000)|sf(2)}} s",
+   "{{0.811*t|sf(3)}} s",
+   "{{t|sf(3)}} s"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Heat to remove from the air: $Q = \\rho Vc\\Delta T = 1.20 \\times {{V}} \\times 1000 \\times {{T1 - T2}} = {{Q|sf(3)}}$ J",
+   "Heat gain through the surface: ${{U}} \\times {{A}} = {{G|sf(4)}}$ W, so the net cooling rate is ${{Pc*1000}} - {{G|sf(4)}} = {{Pc*1000 - G|sf(4)}}$ W",
+   "$t = \\dfrac{ {{Q|sf(3)}} }{ {{Pc*1000 - G|sf(4)}} } = {{t|sf(3)}}$ s"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

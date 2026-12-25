@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about radionuclide imaging (RNI) is/are correct?\n(1) Spatial resolution of RNI is better compared to ultrasound scan.\n(2) RNI uses radioisotopes that emit X-rays.\n(3) Most radioisotopes for RNI are artificially produced as they do not exist naturally.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) RNI has poor spatial resolution. Wrong. (2) The tracers emit γ rays. Wrong.",
+   "(3) Short-lived tracers such as Tc-99m are made artificially. Correct. B."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

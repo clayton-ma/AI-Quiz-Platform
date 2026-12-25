@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "R": {
+    "expr": "[8, 6, 10, 0.5, 0.3, 0.8, 0.7, 1.1, 0.95][ti]"
+   },
+   "Lm": {
+    "expr": "[250000, 100000, 500000, 0.04, 0.005, 0.3, 0.2, 1.2, 0.85][ti]"
+   },
+   "k": {
+    "expr": "[3, 3, 3, 0, 0, 1, 1, 2, 2][ti]"
+   },
+   "Ts": {
+    "expr": "5800*(Lm/R^2)^0.25"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Star X is a main sequence star. It has a radius {{R}} times that of the Sun (a class G star, surface temperature about 5800 K). Its luminosity is {{Lm}} times that of the Sun. Which spectral class does star X belong to? (On the H-R diagram the main sequence runs from class O (about 30000 K and above) through B, A, F, G (about 5200–6000 K), K (about 3700–5200 K) to M (below about 3700 K).)",
+  "choices": [
+   "class M",
+   "class K",
+   "class G",
+   "class O"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "$L = 4\\pi R^2\\sigma T^4 \\Rightarrow \\dfrac{L}{L_\\odot} = \\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4$",
+   "$\\left(\\dfrac{T}{T_\\odot}\\right)^4 = \\dfrac{ {{Lm}} }{ {{R^2}} }$, so $T \\approx 5800 \\times {{(Lm/R^2)^0.25|sf(3)}} = {{Ts|sf(2)}}$ K",
+   "That is {{['class M', 'class K', 'class G', 'class O'][k + 1]}}."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Compared to common glass windows, which of the following about a double-glazed window is/are correct?\n(1) Radiation penetrating the double-glazed window is significantly reduced.\n(2) The gas trapped in the double-glazed window has a much lower thermal transmittance than glass.\n(3) Double-glazed windows are not suitable for use in cold areas as more thermal energy would be lost through them.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Two clear panes still let most radiation through. Wrong.",
+   "(2) The trapped air/gas is a poor conductor: much lower U-value. Correct.",
+   "(3) They reduce heat loss, so they suit cold areas. Wrong. (2) only."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

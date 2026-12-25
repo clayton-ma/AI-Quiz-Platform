@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A person thought that when he pulls his hair with a large enough force, eventually he will be able to pull himself off the ground. This is a misconception because",
+  "choices": [
+   "the pulling force is acting internally within that person but it is not an external force acting on the person.",
+   "it is impossible to generate a pulling force larger than a person’s weight.",
+   "the pulling force is balanced by the person’s weight.",
+   "it is impossible for the pulling force to overcome the force due to atmospheric pressure."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The hand pulls the hair and the hair pulls the hand: an internal pair, which cancels for the person as a whole. Only external forces can change the motion of the person. A."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

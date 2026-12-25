@@ -1,0 +1,234 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the circuit below, the two resistors are identical and in series with the cell and an ammeter. The voltmeter is connected across the left resistor and switch S is connected across the right resistor. When S is closed, how would the readings of the ammeter and voltmeter change?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.5,
+    6.5,
+    -1.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      2.6,
+      2
+     ],
+     "to": [
+      3.4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      2.6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      2
+     ],
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      2.2,
+      0
+     ],
+     "to": [
+      3.4,
+      0
+     ],
+     "label": "A"
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3.4,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "meter",
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      2.2,
+      -1
+     ],
+     "label": "V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      -1
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      3.6,
+      -1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "switch",
+     "from": [
+      3.6,
+      -1
+     ],
+     "to": [
+      5.8,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.8,
+      -1
+     ],
+     "to": [
+      5.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      -0.6
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "ammeter reading",
+    "voltmeter reading"
+   ],
+   "rows": [
+    [
+     "A.",
+     "increase",
+     "increase"
+    ],
+    [
+     "B.",
+     "increase",
+     "decrease"
+    ],
+    [
+     "C.",
+     "decrease",
+     "increase"
+    ],
+    [
+     "D.",
+     "decrease",
+     "decrease"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Closing S short-circuits the right resistor: the total resistance halves, so the current (ammeter) increases.",
+   "All of the e.m.f. is now across the left resistor (V = IR with larger I), so the voltmeter reading increases. A."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

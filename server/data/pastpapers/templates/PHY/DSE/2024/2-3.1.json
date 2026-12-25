@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "After using an electric hotplate and an induction cooker to cook the same dish, it is found that the surface temperature of the electric hotplate is much higher. The most probable reason is that",
+  "choices": [
+   "the power of the electric hotplate is much higher.",
+   "the electric hotplate heats up its plate and transfers thermal energy to the cooking utensil mainly by conduction.",
+   "the process of electromagnetic induction does not produce thermal energy.",
+   "the surface of the induction cooker is made of glass which is a poor conductor of heat."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A hotplate heats its own plate, which then conducts heat to the utensil, so the plate must be very hot.",
+   "An induction cooker heats the metal utensil directly by eddy currents; its surface is warmed only by the pot. B."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

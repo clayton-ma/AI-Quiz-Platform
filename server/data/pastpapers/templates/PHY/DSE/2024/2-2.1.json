@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Initially an α particle with kinetic energy E is far away from a stationary nucleus of atomic number Z. The α particle describes a curved trajectory making an angle of deviation θ with its original direction of motion as shown. Which of the following change in E and Z would give the greatest θ?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -4.4,
+    4.2,
+    -1.2,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "point",
+     "at": [
+      -2.8,
+      0.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.8,
+      0.55
+     ],
+     "text": "α particle, KE E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.8,
+      0.2
+     ],
+     "to": [
+      2.4,
+      0.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       -2.8,
+       0.2
+      ],
+      [
+       -0.5,
+       0.35
+      ],
+      [
+       0.5,
+       0.6
+      ],
+      [
+       2,
+       1.1
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -0.5
+     ],
+     "r": 0.12,
+     "fill": "#777"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      -0.85
+     ],
+     "text": "nucleus, atomic number Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.45
+     ],
+     "text": "θ"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "E",
+    "Z"
+   ],
+   "rows": [
+    [
+     "A.",
+     "increase",
+     "increase"
+    ],
+    [
+     "B.",
+     "increase",
+     "decrease"
+    ],
+    [
+     "C.",
+     "decrease",
+     "increase"
+    ],
+    [
+     "D.",
+     "decrease",
+     "decrease"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "A larger nuclear charge Z gives a stronger repulsion; a slower (lower E) α particle spends longer near the nucleus and is easier to deflect.",
+   "So decreasing E and increasing Z gives the greatest θ. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

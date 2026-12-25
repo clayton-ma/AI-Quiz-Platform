@@ -1,0 +1,418 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Figure (a) and (b) are the CRO displays of musical note X and Y using the same time axis and intensity axis. Note X is a pure sine wave; note Y has a complex waveform of the same period and a larger amplitude. Which comparison of these two notes must be correct?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -3,
+    12,
+    -4.6,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      7,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      0
+     ],
+     "to": [
+      9,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      10,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      10,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      10,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "2 + 1.0*sin(2*pi*x/4.4)",
+     "domain": [
+      0,
+      10
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      2
+     ],
+     "text": "Figure (a)"
+    },
+    {
+     "type": "text",
+     "at": [
+      11,
+      2
+     ],
+     "text": "note X"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -4.4
+      ],
+      [
+       10,
+       -4.4
+      ],
+      [
+       10,
+       -0.40000000000000036
+      ],
+      [
+       0,
+       -0.40000000000000036
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -4.4
+     ],
+     "to": [
+      1,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -4.4
+     ],
+     "to": [
+      2,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -4.4
+     ],
+     "to": [
+      3,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -4.4
+     ],
+     "to": [
+      4,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -4.4
+     ],
+     "to": [
+      5,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -4.4
+     ],
+     "to": [
+      6,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      -4.4
+     ],
+     "to": [
+      7,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -4.4
+     ],
+     "to": [
+      8,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      -4.4
+     ],
+     "to": [
+      9,
+      -0.40000000000000036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -3.4000000000000004
+     ],
+     "to": [
+      10,
+      -3.4000000000000004
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2.4000000000000004
+     ],
+     "to": [
+      10,
+      -2.4000000000000004
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.4000000000000004
+     ],
+     "to": [
+      10,
+      -1.4000000000000004
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-2.4 + 0.9*sin(2*pi*x/4.4) + 0.6*sin(6*pi*x/4.4) + 0.4*sin(10*pi*x/4.4)",
+     "domain": [
+      0,
+      10
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      -2.4
+     ],
+     "text": "Figure (b)"
+    },
+    {
+     "type": "text",
+     "at": [
+      11,
+      -2.4
+     ],
+     "text": "note Y"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "pitch",
+    "loudness"
+   ],
+   "rows": [
+    [
+     "A.",
+     "the same",
+     "the same"
+    ],
+    [
+     "B.",
+     "the same",
+     "not the same"
+    ],
+    [
+     "C.",
+     "higher for Y",
+     "the same"
+    ],
+    [
+     "D.",
+     "higher for Y",
+     "not the same"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Both waveforms repeat with the same period, so the frequencies (pitch) are the same.",
+   "The amplitudes are different, so the loudness is not the same. B."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

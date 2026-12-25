@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A string is tied to a vibrator at one end while the other end is fixed to a wall. The figure shows the stationary wave formed at a certain frequency of the vibrator: four loops, with particle X in the third loop and Y in the fourth loop. Which statement is correct when the frequency is doubled?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.8,
+    4.6,
+    -1.6,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "sin(pi*x)",
+     "domain": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0
+     ],
+     "to": [
+      4.1,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -0.9
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       -1.4
+      ],
+      [
+       0.3,
+       -1.4
+      ],
+      [
+       0.3,
+       -0.9
+      ],
+      [
+       -0.3,
+       -0.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -1.15
+     ],
+     "text": "vibrator"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.05,
+      -1.3
+     ],
+     "to": [
+      4.05,
+      1.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      1.1
+     ],
+     "text": "wall"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.6,
+      "sin(pi*2.6)"
+     ],
+     "r": 0.06,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      1.05
+     ],
+     "text": "X"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.55,
+      "sin(pi*3.55)"
+     ],
+     "r": 0.06,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      -0.75
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The amplitude of the wave will double.",
+   "The wavelength will double.",
+   "The speed of the wave will double.",
+   "Particle X and Y will become in phase."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The wave speed depends on the string only, so doubling f halves λ (B, C wrong); the amplitude does not have to double (A wrong).",
+   "Each loop splits into two: X is then in the 6th loop and Y in the 8th loop. Loops of the same parity vibrate in phase, so X and Y become in phase. D."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

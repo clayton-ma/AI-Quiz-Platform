@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following descriptions about the Copernican model and Ptolemaic model of the solar system is/are correct?\n(1) The Copernican model is more accurate in predicting planetary motion.\n(2) The Copernican model’s explanation of retrograde motion of planets is simpler.\n(3) The phases of Venus can be explained by both models.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) With circular orbits, Copernicus’ model was no more accurate than Ptolemy’s (with epicycles). Wrong.",
+   "(2) Retrograde motion follows simply from the Earth overtaking an outer planet. Correct.",
+   "(3) The full set of phases of Venus seen by Galileo cannot be explained by the Ptolemaic model. Wrong. (2) only."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

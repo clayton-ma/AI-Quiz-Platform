@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     8,
+     10,
+     6,
+     12,
+     9
+    ]
+   },
+   "h": {
+    "choice": [
+     12,
+     8,
+     6,
+     16,
+     18
+    ]
+   },
+   "f": {
+    "expr": "h/24"
+   }
+  },
+  "original": {
+   "v": 8,
+   "h": 12
+  },
+  "stem": "On a particular day, steady wind of speed ${{v|sfz(2)}}$ m s⁻¹ blows normally to a wind turbine for {{h}} hours while for the rest of the day the wind speed is too low for operation. The maximum energy generated that day is equivalent to a day with a steady wind of speed of ______ throughout the day.",
+  "choices": [
+   "${{v*f^(1/3)|sfz(2)}}$ m s⁻¹",
+   "${{v*f^(2/3)|sfz(2)}}$ m s⁻¹",
+   "${{v*f|sfz(2)}}$ m s⁻¹",
+   "${{v*f^(4/3)|sfz(2)}}$ m s⁻¹"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Maximum wind power $P = \\tfrac{1}{2}\\rho Av^3 \\propto v^3$.",
+   "$v'^3 \\times 24 = {{v}}^3 \\times {{h}} \\Rightarrow v' = {{v}} \\times \\left(\\dfrac{ {{h}} }{24}\\right)^{1/3} = {{v*f^(1/3)|sf(2)}}$ m s⁻¹"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R0": {
+    "choice": [
+     500,
+     480,
+     520,
+     510,
+     490,
+     530
+    ]
+   },
+   "Rr": {
+    "choice": [
+     470,
+     460,
+     450
+    ]
+   },
+   "p": {
+    "choice": [
+     0.2,
+     0.4,
+     0.1
+    ]
+   },
+   "R1n": {
+    "expr": "R0*(1 + p/100)"
+   },
+   "b0": {
+    "expr": "R0/(Rr + R0) - 0.5"
+   },
+   "b1": {
+    "expr": "R1n/(Rr + R1n) - 0.5"
+   },
+   "pc": {
+    "expr": "(b1 - b0)/b0*100"
+   }
+  },
+  "original": {
+   "R0": 500,
+   "Rr": 470,
+   "p": 0.2
+  },
+  "stem": "Deformation sensors: a simple sensing device consists of a thin, flat rectangular metal foil (length l, width w) attached to a plastic backing plate, with terminals X and Y at its ends. When the foil is stretched along its length, it deforms (becomes longer and narrower) and its resistance changes. Connected to a suitable circuit, it can serve as a sensor to monitor deformation which results in a change in parameters of the circuit (such as voltage).\nFigure 11.2 shows a circuit with four resistors: R₃ (A to D) and R₄ (D to C) in the upper branch, R₁ (A to B) and R₂ (B to C) in the lower branch, connected to an input voltage V_in across AC. V_out is the voltage across DB.",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -0.6,
+    6.6,
+    -1.6,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0.6,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0.6,
+      2
+     ],
+     "to": [
+      2.6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      2
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3,
+      2
+     ],
+     "to": [
+      5.2,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      2
+     ],
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2
+     ],
+     "to": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      0,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      0.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.6,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      5.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1
+     ],
+     "to": [
+      2.7,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.3,
+      -1
+     ],
+     "to": [
+      6,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      -1.3
+     ],
+     "text": "+"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      -1.3
+     ],
+     "text": "−"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -1.5
+     ],
+     "text": "V_in"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      2.35
+     ],
+     "text": "R₃"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      2.35
+     ],
+     "text": "R₄"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.35
+     ],
+     "text": "R₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      0.35
+     ],
+     "text": "R₂"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      2.3
+     ],
+     "text": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -0.3
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.8,
+      2
+     ],
+     "to": [
+      2.8,
+      1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.8,
+      0
+     ],
+     "to": [
+      2.8,
+      0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.25,
+      1
+     ],
+     "text": "V_out"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      0.5
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      0.5
+     ],
+     "text": "C"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "State and explain how the metal foil’s resistance across XY changes when the foil is stretched. Assume that the thickness and resistivity of the foil remain unchanged.",
+    "answer": "It increases: l increases while the cross-sectional area A (width w) decreases, and R = ρl/A.",
+    "steps": [
+     "$R = \\dfrac{\\rho l}{A}$.",
+     "Stretching makes l larger and w (hence A) smaller, so R increases."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Current I₁ flows through branch ABC. Write an equation relating V_in, I₁, R₁ and R₂.",
+    "answer": "V_in = I₁(R₁ + R₂)",
+    "steps": [
+     "The branch ABC is connected directly across V_in, with R₁ and R₂ in series: V_in = I₁(R₁ + R₂)."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "R₄ in the circuit is the sensing device, with unstretched resistance {{R0}} Ω. Find the corresponding percentage change in V_out/V_in when R₄ increases {{p}}% (i.e. becomes {{R1n|sf(4)}} Ω). Given: $\\dfrac{V_{out}}{V_{in}} = \\dfrac{R_4}{R_3 + R_4} - \\dfrac{R_2}{R_1 + R_2}$; R₁ = R₂ = R₃ = {{Rr}} Ω.",
+    "answer": "an increase of {{pc|sf(3)}}%",
+    "steps": [
+     "Before: $\\dfrac{ {{R0}} }{ {{Rr}} + {{R0}} } - \\dfrac{ {{Rr}} }{ {{2*Rr}} } = {{b0|sf(4)}}$",
+     "After: $\\dfrac{ {{R1n|sf(4)}} }{ {{Rr}} + {{R1n|sf(4)}} } - \\dfrac{1}{2} = {{b1|sf(4)}}$",
+     "Change $= \\dfrac{ {{b1|sf(4)}} - {{b0|sf(4)}} }{ {{b0|sf(4)}} } \\times 100\\% = {{pc|sf(3)}}\\%$ (increase)"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Sensing devices S₁, S₂, S₃ and S₄ are attached to ceiling ABCD (A top-left, B top-right, C bottom-right, D bottom-left) to monitor the growth of three cracks: crack ① runs from S₁ up to S₂, crack ② from S₁ down-right to S₃, crack ③ from S₁ down-left to S₄. S₁ and S₂ are aligned to measure stretching along AB. After a few weeks, the extent of deformation detected is in the order S₁ > S₂ > S₃ > S₄. (I) Deduce which crack has grown the most. (II) Deduce the most probable stretching direction (AB, BC or AC) along the ceiling.",
+    "answer": "(I) crack ①; (II) along AB",
+    "steps": [
+     "(I) The two largest deformations are at S₁ and S₂, the two ends of crack ①: crack ① has grown the most.",
+     "(II) The sensors detecting the most strain (S₁, S₂) are oriented along AB, so the ceiling is most probably being stretched along AB."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

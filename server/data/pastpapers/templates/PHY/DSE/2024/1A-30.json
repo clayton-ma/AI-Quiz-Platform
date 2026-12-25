@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "Pw": {
+    "expr": "[217, 300, 150, 500, 120, 400, 250, 180, 350, 100][ti]"
+   },
+   "Vk": {
+    "expr": "[132, 132, 66, 275, 33, 400, 132, 66, 275, 33][ti]"
+   },
+   "rho": {
+    "expr": "[0.02, 0.03, 0.02, 0.025, 0.01, 0.02, 0.015, 0.01, 0.03, 0.02][ti]"
+   },
+   "Lk": {
+    "expr": "[40, 50, 30, 60, 20, 100, 80, 45, 120, 15][ti]"
+   },
+   "I": {
+    "expr": "Pw*1e6/(Vk*1e3)"
+   },
+   "R": {
+    "expr": "rho*Lk"
+   },
+   "Pl": {
+    "expr": "I^2*R/1e6"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A power station generates {{Pw}} MW of power for transmission to downtown under a voltage of {{Vk}} kV via a transmission cable which has an effective resistance of {{rho}} Ω km⁻¹. The power loss for a total cable length of {{Lk}} km is about",
+  "choices": [
+   "${{Pl|sfz(3)}}$ MW.",
+   "${{3*Pl|sfz(3)}}$ MW.",
+   "${{6*Pl|sfz(3)}}$ MW.",
+   "${{10*Pl|sfz(3)}}$ MW."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Current in the cable: $I = \\dfrac{P}{V} = \\dfrac{ {{Pw}} \\times 10^{6} }{ {{Vk}} \\times 10^{3} } = {{I|sf(4)}}$ A",
+   "Cable resistance: $R = {{rho}} \\times {{Lk}} = {{R|sf(3)}}$ Ω",
+   "Power loss $= I^2R = {{I|sf(4)}}^2 \\times {{R|sf(3)}} = {{Pl|sfz(3)}}$ MW"
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

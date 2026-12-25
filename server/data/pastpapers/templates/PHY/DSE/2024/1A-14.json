@@ -1,0 +1,138 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A light beam consisting of monochromatic light beam X and Y is incident on a rectangular glass block. It splits into two beams as shown: inside the glass X is bent more towards the normal than Y. Which of the following comparisons of beam X and Y is/are correct?\n(1) X has a higher frequency.\n(2) X has a larger speed in glass.\n(3) In the glass block, the critical angle for X is greater.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.6,
+    -2.5,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2,
+       -1.2
+      ],
+      [
+       2,
+       -1.2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       -2,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      0.6
+     ],
+     "text": "glass block"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      2
+     ],
+     "to": [
+      -0.05,
+      1.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      0.35,
+      -1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      0.65,
+      -1.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      -0.2
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      -0.2
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.35,
+      -1.2
+     ],
+     "to": [
+      0.85,
+      -2.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.65,
+      -1.2
+     ],
+     "to": [
+      1.15,
+      -2.1
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "X is refracted more, so glass has a larger refractive index for X: X has the higher frequency (1 correct).",
+   "Larger n means a smaller speed in glass (2 wrong) and a smaller critical angle, sin c = 1/n (3 wrong). A."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

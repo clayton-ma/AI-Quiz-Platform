@@ -1,0 +1,271 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     1.5,
+     2,
+     1,
+     2.5,
+     3
+    ]
+   },
+   "h": {
+    "choice": [
+     0.1,
+     0.12,
+     0.08,
+     0.15
+    ]
+   },
+   "rr": {
+    "expr": "asind(1.33*sind(a))"
+   },
+   "hi": {
+    "expr": "h*tand(a)/tand(rr)"
+   }
+  },
+  "original": {
+   "a": 1.5,
+   "h": 0.1
+  },
+  "stem": "Figure 8.1 shows a pencil in a glass of water with an observer viewing vertically downwards. Given that the refractive index of water is 1.33. Light rays P and Q come from the tip O of the pencil, with Q along the vertical.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.4,
+    3.6,
+    -0.5,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      0
+     ],
+     "to": [
+      1.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      0
+     ],
+     "to": [
+      -1.5,
+      2.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      0
+     ],
+     "to": [
+      1.8,
+      2.8
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.5,
+       0
+      ],
+      [
+       1.8,
+       0
+      ],
+      [
+       1.8,
+       2.1
+      ],
+      [
+       -1.5,
+       2.1
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.3
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.25,
+      2.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      2.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      2.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.05,
+       0.05
+      ],
+      [
+       0.2,
+       0.05
+      ],
+      [
+       1.65,
+       3.4
+      ],
+      [
+       1.5,
+       3.45
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      2.4
+     ],
+     "text": "pencil"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      1.2
+     ],
+     "text": "water"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.8
+     ],
+     "text": "observer"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9,
+      1.05
+     ],
+     "to": [
+      -0.9,
+      2.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9,
+      1.05
+     ],
+     "to": [
+      -0.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.95,
+      1.05
+     ],
+     "text": "{{h|sfz(2)}} m"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Complete the paths of these light rays and indicate the image of O seen by the observer (label this as I).",
+    "answer": "Q passes straight up undeviated; P bends away from the normal at the surface. Tracing the emerging rays back, they meet on the vertical through O above O: that point is the image I.",
+    "steps": [
+     "Q is along the normal, so it is not deviated.",
+     "P travels from water into air, so it bends away from the normal.",
+     "Extending the two emergent rays backwards, they meet on the vertical line above O: the image I (nearer the surface)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The angle between ray P and ray Q is {{a}}°. Find the angle of refraction of ray P.",
+    "answer": "${{rr|sfz(3)}}$°",
+    "steps": [
+     "$n = \\dfrac{\\sin r}{\\sin i}$: $1.33 = \\dfrac{\\sin r}{\\sin {{a}}°} \\Rightarrow r = {{rr|sf(4)}}° \\approx {{rr|sfz(3)}}°$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Hence, or otherwise, find the distance between image I and the water surface if the depth of water is ${{h|sfz(2)}}$ m.",
+    "answer": "{{hi|sf(2)}} m",
+    "steps": [
+     "P leaves the surface at a horizontal distance $PQ = h\\tan i = h_I \\tan r$",
+     "$h_I = \\dfrac{ {{h}} \\tan {{a}}° }{\\tan {{rr|sf(4)}}°} = {{hi|sf(3)}}$ m $\\approx {{hi|sf(2)}}$ m"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

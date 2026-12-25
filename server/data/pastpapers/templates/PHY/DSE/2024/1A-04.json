@@ -1,0 +1,180 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "What physical quantity does the shaded area represent in the velocity-time (v-t) graph? (The graph is a single hump: v rises from zero to a peak and falls back to zero.)",
+  "figure": {
+   "width": 220,
+   "equal": false,
+   "view": [
+    -0.5,
+    5.5,
+    -0.4,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      3.2
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.25,
+      0
+     ],
+     "text": "t"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.5,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       1.7,
+       0.001
+      ],
+      [
+       1.8,
+       0.003
+      ],
+      [
+       1.9,
+       0.013
+      ],
+      [
+       2,
+       0.044
+      ],
+      [
+       2.1,
+       0.129
+      ],
+      [
+       2.2,
+       0.324
+      ],
+      [
+       2.3,
+       0.685
+      ],
+      [
+       2.4,
+       1.228
+      ],
+      [
+       2.5,
+       1.863
+      ],
+      [
+       2.6,
+       2.392
+      ],
+      [
+       2.7,
+       2.6
+      ],
+      [
+       2.8,
+       2.392
+      ],
+      [
+       2.9,
+       1.863
+      ],
+      [
+       3,
+       1.228
+      ],
+      [
+       3.1,
+       0.685
+      ],
+      [
+       3.2,
+       0.324
+      ],
+      [
+       3.3,
+       0.129
+      ],
+      [
+       3.4,
+       0.044
+      ],
+      [
+       3.5,
+       0.013
+      ],
+      [
+       3.6,
+       0.003
+      ],
+      [
+       3.7,
+       0.001
+      ],
+      [
+       3.8,
+       0
+      ],
+      [
+       3.9,
+       0
+      ]
+     ],
+     "fill": "#777"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "acceleration",
+   "change of velocity",
+   "momentum",
+   "displacement"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The area under a velocity-time graph is velocity × time, the displacement."
+  ]
+ },
+ "topics": [
+  "FM1"
+ ]
+}

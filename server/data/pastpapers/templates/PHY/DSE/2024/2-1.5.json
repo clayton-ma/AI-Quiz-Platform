@@ -1,0 +1,238 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Figure (1) shows a binary system consisting of two stars orbiting in uniform circular motion about their centre of mass C: star X on the smaller (inner) circle and star Y on the larger (outer) circle. O is a distant observer on the same orbital plane of the stars. Figure (2) shows the time variation of the Doppler shift Δλ of a particular spectral line from the two stars measured by O: curve P has the larger amplitude and curve Q the smaller amplitude, in anti-phase. At time T (the instant of Figure (1)) curve P is at a positive maximum. In what direction is star Y moving at time T? Which curve, P or Q, is for the more massive star?",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -3.6,
+    7.2,
+    -1.9,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -3.2,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.3,
+      -0.3
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      0.3
+     ],
+     "text": "line of sight"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.7
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.4
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      0.95
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      -1.6
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      0.15
+     ],
+     "text": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      -1.5
+     ],
+     "to": [
+      2.4,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      7,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      1.65
+     ],
+     "text": "Δλ"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -0.3
+     ],
+     "text": "time"
+    },
+    {
+     "type": "function",
+     "y": "1.3*sin(2*pi*(x - 2.4)/2)",
+     "domain": [
+      2.4,
+      6.6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-0.6*sin(2*pi*(x - 2.4)/2)",
+     "domain": [
+      2.4,
+      6.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1,
+      1.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.85
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.9,
+      -0.1
+     ],
+     "to": [
+      4.9,
+      0.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.9,
+      -0.3
+     ],
+     "text": "T"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "direction of motion of star Y at time T",
+    "curve for the more massive star"
+   ],
+   "rows": [
+    [
+     "A.",
+     "towards O",
+     "Q"
+    ],
+    [
+     "B.",
+     "towards O",
+     "P"
+    ],
+    [
+     "C.",
+     "away from O",
+     "Q"
+    ],
+    [
+     "D.",
+     "away from O",
+     "P"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Both stars have the same period; the more massive star is nearer C, so it moves more slowly: smaller Doppler amplitude. Curve Q is for the more massive star (X), curve P for Y.",
+   "At T, curve P (star Y) has a positive Δλ: red shift, so Y is moving away from O. C."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

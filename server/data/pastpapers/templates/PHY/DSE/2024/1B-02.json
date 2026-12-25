@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     500,
+     450,
+     480,
+     520,
+     400,
+     550,
+     420,
+     460,
+     380,
+     510
+    ]
+   },
+   "Ek": {
+    "expr": "0.5*6.63e-26*c^2"
+   },
+   "T0": {
+    "expr": "2*Ek*6.02e23/(3*8.31)"
+   }
+  },
+  "original": {
+   "c": 500
+  },
+  "stem": "Figure 2.1 shows a closed vessel of a fixed volume containing argon, a monatomic gas, maintained at temperature T₀. The root-mean-square speed (c_r.m.s.) of the argon atoms inside is {{c}} m s⁻¹.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -3.6,
+    3.8,
+    -0.3,
+    1.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.6,
+       0
+      ],
+      [
+       0.6,
+       0
+      ],
+      [
+       0.6,
+       1.2
+      ],
+      [
+       -0.6,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.6
+     ],
+     "text": "argon"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0.6
+     ],
+     "to": [
+      -0.6,
+      0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.95,
+      0.6
+     ],
+     "text": "closed vessel"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      1.2
+     ],
+     "to": [
+      0.9,
+      1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      1.4
+     ],
+     "text": "at temperature T₀"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Calculate the average kinetic energy of the argon atoms, E_K. Given that the mass of an argon atom is $6.63 \\times 10^{-26}$ kg.",
+    "answer": "${{Ek|sci(3)}}$ J",
+    "steps": [
+     "$E_K = \\tfrac{1}{2}m\\overline{c^2} = \\tfrac{1}{2}(6.63 \\times 10^{-26})({{c}})^2 = {{Ek|sci(3)}}$ J"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Hence, or otherwise, find T₀ (in K).",
+    "answer": "{{T0|sf(3)}} K",
+    "steps": [
+     "$E_K = \\dfrac{3RT_0}{2N_A}$",
+     "$T_0 = \\dfrac{2}{3}\\left(\\dfrac{ {{Ek|sci(3)}} }{8.31}\\right)(6.02 \\times 10^{23}) = {{T0|sf(3)}}$ K"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If some of the argon has been leaked from the vessel while the temperature remains at T₀, state and explain the change, if any, in the root-mean-square speed of the argon atoms inside the vessel.",
+    "answer": "Unchanged: E_K (and so c_r.m.s.) depends only on the temperature, which stays at T₀.",
+    "steps": [
+     "The temperature remains at T₀, so the average KE of the atoms is unchanged.",
+     "c_r.m.s. depends only on the temperature (for a given gas), so it remains unchanged."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

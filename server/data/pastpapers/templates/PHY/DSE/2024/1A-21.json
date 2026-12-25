@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which description below is INCORRECT?",
+  "choices": [
+   "Microwaves are a kind of electromagnetic waves.",
+   "Microwaves can be observed with the naked eye.",
+   "Microwaves propagate with the speed of light in a vacuum.",
+   "Microwaves are used in radar to detect the position of an aeroplane."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Microwaves are electromagnetic waves travelling at c in a vacuum and are used in radar, but they are outside the visible range: they cannot be seen. B."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

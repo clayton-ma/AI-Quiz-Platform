@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In order to locate the cracks in an underground water pipe, a small amount of a radioisotope is added to the water in the pipe. The radioactive substance will leak through the crack to the soil nearby, thus radiation will be detected above ground. Which radioisotope (P, Q, R or S) below is the most suitable for this purpose?",
+  "table": {
+   "header": [
+    "",
+    "isotope",
+    "half-life",
+    "radiation emitted"
+   ],
+   "rows": [
+    [
+     "A.",
+     "P",
+     "66 hours",
+     "β"
+    ],
+    [
+     "B.",
+     "Q",
+     "36 hours",
+     "γ"
+    ],
+    [
+     "C.",
+     "R",
+     "7.2 hours",
+     "α"
+    ],
+    [
+     "D.",
+     "S",
+     "45 minutes",
+     "α, β"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The radiation must pass through the soil to be detected above ground: only γ can.",
+   "A half-life of a day or so lasts long enough for the search but does not stay in the water supply for long. Q. B."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

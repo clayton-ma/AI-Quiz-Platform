@@ -1,0 +1,1288 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "choice": [
+     10,
+     5,
+     4,
+     2,
+     20,
+     25,
+     8,
+     12.5
+    ]
+   }
+  },
+  "original": {
+   "f": 10
+  },
+  "stem": "A series of particles is uniformly distributed along a slinky spring initially. Figure (a) and (b) show their positions at two instants when a travelling wave of frequency {{f}} Hz propagates along the spring from left to right. The scale bar is 5 cm (4 grid squares). Which statement below is correct?",
+  "figure": {
+   "width": 620,
+   "equal": true,
+   "view": [
+    -1,
+    40,
+    -3.5,
+    10
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       5
+      ],
+      [
+       32,
+       5
+      ],
+      [
+       32,
+       7.4
+      ],
+      [
+       0,
+       7.4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      5
+     ],
+     "to": [
+      1,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      5
+     ],
+     "to": [
+      2,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      5
+     ],
+     "to": [
+      3,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      5
+     ],
+     "to": [
+      4,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      5
+     ],
+     "to": [
+      5,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      5
+     ],
+     "to": [
+      6,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      5
+     ],
+     "to": [
+      7,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      5
+     ],
+     "to": [
+      8,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      5
+     ],
+     "to": [
+      9,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      5
+     ],
+     "to": [
+      10,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      11,
+      5
+     ],
+     "to": [
+      11,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      5
+     ],
+     "to": [
+      12,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      13,
+      5
+     ],
+     "to": [
+      13,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14,
+      5
+     ],
+     "to": [
+      14,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      5
+     ],
+     "to": [
+      15,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      16,
+      5
+     ],
+     "to": [
+      16,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      17,
+      5
+     ],
+     "to": [
+      17,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      18,
+      5
+     ],
+     "to": [
+      18,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      19,
+      5
+     ],
+     "to": [
+      19,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      5
+     ],
+     "to": [
+      20,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      21,
+      5
+     ],
+     "to": [
+      21,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      22,
+      5
+     ],
+     "to": [
+      22,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      23,
+      5
+     ],
+     "to": [
+      23,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      24,
+      5
+     ],
+     "to": [
+      24,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      5
+     ],
+     "to": [
+      25,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      26,
+      5
+     ],
+     "to": [
+      26,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      27,
+      5
+     ],
+     "to": [
+      27,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      5
+     ],
+     "to": [
+      28,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      29,
+      5
+     ],
+     "to": [
+      29,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      5
+     ],
+     "to": [
+      30,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      31,
+      5
+     ],
+     "to": [
+      31,
+      7.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      6.2
+     ],
+     "to": [
+      32,
+      6.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      8
+     ],
+     "text": "a"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.23,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.23,
+      8
+     ],
+     "text": "b"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.5,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      8
+     ],
+     "text": "c"
+    },
+    {
+     "type": "circle",
+     "center": [
+      7.23,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.23,
+      8
+     ],
+     "text": "d"
+    },
+    {
+     "type": "circle",
+     "center": [
+      12,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      8
+     ],
+     "text": "e"
+    },
+    {
+     "type": "circle",
+     "center": [
+      16.77,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      16.77,
+      8
+     ],
+     "text": "f"
+    },
+    {
+     "type": "circle",
+     "center": [
+      20.5,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      20.5,
+      8
+     ],
+     "text": "g"
+    },
+    {
+     "type": "circle",
+     "center": [
+      22.77,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      22.77,
+      8
+     ],
+     "text": "h"
+    },
+    {
+     "type": "circle",
+     "center": [
+      24,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      8
+     ],
+     "text": "i"
+    },
+    {
+     "type": "circle",
+     "center": [
+      25.23,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      25.23,
+      8
+     ],
+     "text": "j"
+    },
+    {
+     "type": "circle",
+     "center": [
+      27.5,
+      6.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      27.5,
+      8
+     ],
+     "text": "k"
+    },
+    {
+     "type": "text",
+     "at": [
+      35.5,
+      6.2
+     ],
+     "text": "Figure (a)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       32,
+       0
+      ],
+      [
+       32,
+       2.4
+      ],
+      [
+       0,
+       2.4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      7,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      0
+     ],
+     "to": [
+      9,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      11,
+      0
+     ],
+     "to": [
+      11,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      12,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      13,
+      0
+     ],
+     "to": [
+      13,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14,
+      0
+     ],
+     "to": [
+      14,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      0
+     ],
+     "to": [
+      15,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      16,
+      0
+     ],
+     "to": [
+      16,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      17,
+      0
+     ],
+     "to": [
+      17,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      18,
+      0
+     ],
+     "to": [
+      18,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      19,
+      0
+     ],
+     "to": [
+      19,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      21,
+      0
+     ],
+     "to": [
+      21,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      22,
+      0
+     ],
+     "to": [
+      22,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      23,
+      0
+     ],
+     "to": [
+      23,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      24,
+      0
+     ],
+     "to": [
+      24,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      0
+     ],
+     "to": [
+      25,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      26,
+      0
+     ],
+     "to": [
+      26,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      27,
+      0
+     ],
+     "to": [
+      27,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      0
+     ],
+     "to": [
+      28,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      29,
+      0
+     ],
+     "to": [
+      29,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      0
+     ],
+     "to": [
+      30,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      31,
+      0
+     ],
+     "to": [
+      31,
+      2.4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.2
+     ],
+     "to": [
+      32,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3
+     ],
+     "text": "a"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.77,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.77,
+      3
+     ],
+     "text": "b"
+    },
+    {
+     "type": "circle",
+     "center": [
+      8.5,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      3
+     ],
+     "text": "c"
+    },
+    {
+     "type": "circle",
+     "center": [
+      10.77,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.77,
+      3
+     ],
+     "text": "d"
+    },
+    {
+     "type": "circle",
+     "center": [
+      12,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      3
+     ],
+     "text": "e"
+    },
+    {
+     "type": "circle",
+     "center": [
+      13.23,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      13.23,
+      3
+     ],
+     "text": "f"
+    },
+    {
+     "type": "circle",
+     "center": [
+      15.5,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      15.5,
+      3
+     ],
+     "text": "g"
+    },
+    {
+     "type": "circle",
+     "center": [
+      19.23,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      19.23,
+      3
+     ],
+     "text": "h"
+    },
+    {
+     "type": "circle",
+     "center": [
+      24,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      3
+     ],
+     "text": "i"
+    },
+    {
+     "type": "circle",
+     "center": [
+      28.77,
+      1.6
+     ],
+     "r": 0.25,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      28.77,
+      3
+     ],
+     "text": "j"
+    },
+    {
+     "type": "text",
+     "at": [
+      35.5,
+      1.2
+     ],
+     "text": "Figure (b)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -1
+     ],
+     "to": [
+      0,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -1
+     ],
+     "to": [
+      4,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -2
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      -1.5
+     ],
+     "to": [
+      24,
+      -1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      -0.8
+     ],
+     "text": "direction of wave propagation"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Particle a is always stationary.",
+   "Particle b and c vibrate with different amplitudes.",
+   "The wavelength of the wave is 16 cm.",
+   "The smallest time interval for obtaining these two figures is {{1/(2*f)}} s."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Every particle is displaced the opposite way in Figure (b) compared with Figure (a): the compressions (around a and i in (a)) have become rarefactions and the rarefaction around e has become a compression.",
+   "So the two instants are half a period apart (at least): $\\tfrac{1}{2}T = \\dfrac{1}{2 \\times {{f}}} = {{1/(2*f)}}$ s. D.",
+   "a is momentarily at its equilibrium position at both instants but it does vibrate (A wrong); all particles have the same amplitude (B wrong); compressions are 8 particle spacings = 24 squares = 30 cm apart (C wrong)."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

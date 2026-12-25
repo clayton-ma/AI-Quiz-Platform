@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the factors below determine the thermal transmittance (U-value) of a wall?\n(1) the thickness of the wall\n(2) the total area of the wall\n(3) the thermal conductivity of the wall’s building material",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$U = \\dfrac{\\kappa}{d}$ is the rate of heat transfer per unit area per unit temperature difference: it depends on the thickness and the thermal conductivity, not on the area. B."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about hearing is INCORRECT?",
+  "choices": [
+   "The auditory canal of the outer ear only allows sound of audible frequencies to get through.",
+   "The middle ear is responsible for sound amplification.",
+   "The inner ear is responsible for converting sound into electrical signals to the brain.",
+   "Hearing involves hair cells being stimulated mechanically in the inner ear."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The auditory canal is just a tube that channels sound (and resonates near 3 kHz); it does not filter out inaudible frequencies. A is incorrect."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

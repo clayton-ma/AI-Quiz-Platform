@@ -1,0 +1,227 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "X is a light ray from an object O placed on the principal axis of a convex lens as shown (O is between F and the lens). F and F′ are the foci of the lens. Which light ray best represents the emergent ray?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -5,
+    7.6,
+    -1.8,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -4.8,
+      0
+     ],
+     "to": [
+      5.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.1,
+      -0.3
+     ],
+     "text": "principal axis"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       1.8
+      ],
+      [
+       0.15,
+       0
+      ],
+      [
+       0,
+       -1.8
+      ],
+      [
+       -0.15,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.4,
+      -0.1
+     ],
+     "to": [
+      -3.4,
+      0.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.4,
+      -0.35
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      -0.1
+     ],
+     "to": [
+      3.4,
+      0.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      -0.35
+     ],
+     "text": "F′"
+    },
+    {
+     "type": "point",
+     "at": [
+      -1.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      -0.35
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      0,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      1.15
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4.5,
+      2.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      3.05
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4.5,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      1.15
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4.5,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      0.5
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4.5,
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      -1.05
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "O is inside the focal length, so the image is virtual: the emergent ray still diverges from the axis, as if it came from the virtual image further left. P."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

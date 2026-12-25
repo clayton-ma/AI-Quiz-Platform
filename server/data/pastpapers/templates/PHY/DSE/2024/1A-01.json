@@ -1,0 +1,174 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Substance P and Q are of the same mass and both are solids at temperature T₁. The graph below shows the variation of temperature of the substances with energy transferred (P: solid line, Q: dashed line).",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -1.4,
+    8.4,
+    -0.9,
+    5.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      5.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      5.45
+     ],
+     "text": "temperature"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.5
+     ],
+     "text": "energy transferred"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      1
+     ],
+     "to": [
+      0.15,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      1
+     ],
+     "text": "T₁"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      2.4
+     ],
+     "to": [
+      0.15,
+      2.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2.4
+     ],
+     "text": "T₂"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       1
+      ],
+      [
+       1.4,
+       2
+      ],
+      [
+       3.6,
+       2
+      ],
+      [
+       4.4,
+       4.4
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.6
+     ],
+     "text": "P"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       0,
+       1
+      ],
+      [
+       1.2,
+       3
+      ],
+      [
+       2.6,
+       3
+      ],
+      [
+       4.6,
+       4
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      3.2
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "P has a higher melting point than Q.",
+   "The specific latent heat of fusion of P is smaller than that of Q.",
+   "The specific heat capacity of solid P is greater than that of solid Q.",
+   "At temperature T₂, P is gas while Q is solid."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The flat parts are melting. P melts at a lower temperature (A wrong), and its flat part is longer, so it needs more energy to melt: larger latent heat (B wrong).",
+   "For the solids, the same energy gives P a smaller temperature rise (smaller slope), so P has the greater specific heat capacity (C correct).",
+   "At T₂ P is liquid (after melting, before boiling) and Q is still solid (D wrong)."
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

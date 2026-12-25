@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     68,
+     50,
+     60,
+     80,
+     100,
+     45,
+     75
+    ]
+   },
+   "d": {
+    "choice": [
+     1.5,
+     2,
+     1
+    ]
+   },
+   "u": {
+    "expr": "(25 - d)/100"
+   },
+   "v": {
+    "expr": "(N - d)/100"
+   },
+   "u2": {
+    "expr": "(25 + d)/100"
+   },
+   "v2": {
+    "expr": "(N + d)/100"
+   },
+   "Pw": {
+    "expr": "1/u - 1/v"
+   }
+  },
+  "original": {
+   "N": 68,
+   "d": 1.5
+  },
+  "stem": "The near point of Mary is at {{N}} cm. With her spectacle lenses held at {{d}} cm away from the eyes by the spectacle frame, she is able to read clearly texts 25 cm from her eyes. What is the power of her spectacle lenses?",
+  "choices": [
+   "+{{round(4*(1/u2 - 1/v2))/4|dp(2)}} D",
+   "+{{round(4*(Pw))/4|dp(2)}} D",
+   "+{{round(4*(1/u2 + 1/v2))/4|dp(2)}} D",
+   "+{{round(4*(1/u + 1/v))/4|dp(2)}} D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Distances from the lens: object $u = 25 - {{d}} = {{25 - d}}$ cm; the virtual image must be at her near point, $v = -({{N}} - {{d}}) = -{{N - d}}$ cm.",
+   "$P = \\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{ {{u}} } - \\dfrac{1}{ {{v}} } = {{Pw|sf(3)}}$ D $\\approx +{{round(4*Pw)/4|dp(2)}}$ D"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

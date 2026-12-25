@@ -1,0 +1,376 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "choice": [
+     0.5,
+     0.4,
+     0.3,
+     0.6
+    ]
+   },
+   "w": {
+    "choice": [
+     6,
+     5,
+     4,
+     8
+    ]
+   },
+   "m": {
+    "choice": [
+     0.02,
+     0.015,
+     0.03,
+     0.025
+    ]
+   },
+   "F": {
+    "expr": "m*w^2*R"
+   }
+  },
+  "original": {
+   "R": 0.5,
+   "w": 6,
+   "m": 0.02
+  },
+  "stem": "A sphere of radius ${{R|sfz(2)}}$ m rotates about a vertical axis ACB with a constant angular speed of {{w}} rad s⁻¹, with C being the sphere’s centre. A small plasticine P of mass ${{m|sfz(2)}}$ kg is stuck on the surface of the sphere such that it rotates on a horizontal plane containing C as shown in Figure 4.1(a). Figure 4.1(b) is the top view from A: the sphere turns anticlockwise and P is at the upper-left of the circle.",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -2,
+    6.6,
+    -1.9,
+    2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.3
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.7
+     ],
+     "to": [
+      0,
+      1.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.75
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1.75
+     ],
+     "text": "B"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.3,
+       0
+      ],
+      [
+       1.256,
+       0.091
+      ],
+      [
+       1.126,
+       0.175
+      ],
+      [
+       0.919,
+       0.247
+      ],
+      [
+       0.65,
+       0.303
+      ],
+      [
+       0.336,
+       0.338
+      ],
+      [
+       0,
+       0.35
+      ],
+      [
+       -0.336,
+       0.338
+      ],
+      [
+       -0.65,
+       0.303
+      ],
+      [
+       -0.919,
+       0.247
+      ],
+      [
+       -1.126,
+       0.175
+      ],
+      [
+       -1.256,
+       0.091
+      ],
+      [
+       -1.3,
+       0
+      ],
+      [
+       -1.256,
+       -0.091
+      ],
+      [
+       -1.126,
+       -0.175
+      ],
+      [
+       -0.919,
+       -0.247
+      ],
+      [
+       -0.65,
+       -0.303
+      ],
+      [
+       -0.336,
+       -0.338
+      ],
+      [
+       0,
+       -0.35
+      ],
+      [
+       0.336,
+       -0.338
+      ],
+      [
+       0.65,
+       -0.303
+      ],
+      [
+       0.919,
+       -0.247
+      ],
+      [
+       1.126,
+       -0.175
+      ],
+      [
+       1.256,
+       -0.091
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      0.15
+     ],
+     "text": "C"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.6,
+       -0.4
+      ],
+      [
+       0.85,
+       -0.4
+      ],
+      [
+       0.85,
+       -0.15
+      ],
+      [
+       0.6,
+       -0.15
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.95,
+      -0.55
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2
+     ],
+     "text": "Figure 4.1(a)"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.2,
+      0
+     ],
+     "r": 1.2,
+     "fill": "#777"
+    },
+    {
+     "type": "point",
+     "at": [
+      4.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.45,
+      0.1
+     ],
+     "text": "C"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.25,
+       0.65
+      ],
+      [
+       3.45,
+       0.65
+      ],
+      [
+       3.45,
+       0.85
+      ],
+      [
+       3.25,
+       0.85
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.15,
+      1.1
+     ],
+     "text": "P"
+    },
+    {
+     "type": "arc",
+     "center": [
+      4.2,
+      0
+     ],
+     "r": 1.6,
+     "from": 20,
+     "to": 80
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5,
+      1.57
+     ],
+     "to": [
+      4.3,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      1.85
+     ],
+     "text": "Top view from A"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      -2
+     ],
+     "text": "Figure 4.1(b)"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the magnitude of the centripetal force acting on P.",
+    "answer": "{{F|sf(3)}} N",
+    "steps": [
+     "$F = m\\omega^2 r = {{m}} \\times {{w}}^2 \\times {{R}} = {{F|sf(3)}}$ N"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "The sphere’s angular speed is increasing. If P finally leaves the sphere at the position shown in Figure 4.1(b), state the direction of motion of P when it just leaves the sphere.",
+    "answer": "Along the tangent to the circle at P, in the direction of rotation (towards the lower left in the top view).",
+    "steps": [
+     "When the force is no longer enough, P moves off with its instantaneous velocity: along the tangent at P, in the sense of rotation (anticlockwise), i.e. towards the lower left."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Another plasticine Q is stuck on the sphere’s surface on a horizontal circle above P (closer to A). State whether P and Q have the same angular speed.",
+    "answer": "Yes, the same angular speed.",
+    "steps": [
+     "Both are fixed on the same rigid sphere, so they turn through the same angle in the same time: the same angular speed."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Explain whether P and Q have the same magnitude of centripetal acceleration.",
+    "answer": "No: a = ω²r and Q moves on a circle of smaller radius, so a_Q < a_P.",
+    "steps": [
+     "$a = \\omega^2 r$ with the same $\\omega$.",
+     "Q is above the equator, so its circle (about the axis) has a smaller radius: a_Q < a_P."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

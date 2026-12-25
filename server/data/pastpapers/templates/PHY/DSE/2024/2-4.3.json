@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about a fibre optic endoscope is INCORRECT?",
+  "choices": [
+   "Each optical fibre inside the endoscope is wrapped with material having a refractive index slightly lower than that of the fibre.",
+   "The very small diameters of optical fibres ensure their flexibility for bending.",
+   "The same bundle of optical fibres is used for illumination as well as image formation.",
+   "The resolution of image is limited by how thin the optical fibres are."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "An endoscope uses a separate non-coherent bundle for illumination and a coherent bundle for the image. C is incorrect."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A student has determined the apparent magnitude of star X to be m. After measuring the distance D to star X, the absolute magnitude of X is deduced to be M. However, after re-examining the data, D was in fact underestimated (i.e. D should be larger). What can be said about the actual apparent and absolute magnitudes of X?",
+  "table": {
+   "header": [
+    "",
+    "apparent magnitude",
+    "absolute magnitude"
+   ],
+   "rows": [
+    [
+     "A.",
+     "larger than m",
+     "larger than M"
+    ],
+    [
+     "B.",
+     "same as m",
+     "less than M"
+    ],
+    [
+     "C.",
+     "less than m",
+     "less than M"
+    ],
+    [
+     "D.",
+     "same as m",
+     "larger than M"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The apparent magnitude is measured directly: unchanged.",
+   "$m - M = 5\\log\\dfrac{D}{10\\ \\text{pc}}$: a larger D means a larger $m - M$, so M is smaller (the star is actually more luminous). B."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "m": {
+    "expr": "[150, 120, 180, 100, 160, 140, 200, 130, 170, 110][ti]"
+   },
+   "hF": {
+    "expr": "[1, 0.9, 1.1, 0.8, 1, 0.95, 1.2, 0.9, 1.05, 0.85][ti]"
+   },
+   "xW": {
+    "expr": "[0.25, 0.2, 0.3, 0.2, 0.3, 0.25, 0.3, 0.22, 0.28, 0.2][ti]"
+   },
+   "x2": {
+    "expr": "[0.5, 0.45, 0.55, 0.4, 0.6, 0.45, 0.6, 0.5, 0.55, 0.4][ti]"
+   },
+   "h2": {
+    "expr": "[0.8, 0.7, 0.85, 0.6, 0.75, 0.75, 0.9, 0.7, 0.8, 0.65][ti]"
+   },
+   "Wt": {
+    "expr": "m*9.81"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A child tries to push a {{m}} kg (sumo) wrestler in order to topple him backwards in a game. The simplified diagram indicates the weight W of the wrestler and the horizontal pushing force F acting on the wrestler by the child. P is the wrestler’s contact point on the ground. F acts at a height of ${{hF|sfz(3)}}$ m and W acts ${{xW|sfz(2)}}$ m horizontally from P (other dimensions: ${{x2|sfz(2)}}$ m across the feet, ${{h2|sfz(2)}}$ m up to the hips). Find the minimum value of F required.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -1.2,
+    1.7,
+    -0.5,
+    1.35
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.9,
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      0.07
+     ],
+     "text": "P"
+    },
+    {
+     "type": "circle",
+     "center": [
+      "xW",
+      "hF + 0.1"
+     ],
+     "r": 0.09
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.55,
+      "hF"
+     ],
+     "to": [
+      "xW",
+      "hF"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      "hF + 0.06"
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "xW",
+      "h2/2 + 0.25"
+     ],
+     "to": [
+      "xW",
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "xW + 0.08",
+      "h2/2 + 0.2"
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "xW",
+      "h2"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "xW",
+      "h2"
+     ],
+     "to": [
+      "xW",
+      "hF"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      "hF/2"
+     ],
+     "to": [
+      1,
+      "hF"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      "hF/2"
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      "hF/2"
+     ],
+     "text": "{{hF|sfz(3)}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      "h2/2"
+     ],
+     "to": [
+      -0.5,
+      "h2"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      "h2/2"
+     ],
+     "to": [
+      -0.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.85,
+      "h2/2"
+     ],
+     "text": "{{h2|sfz(2)}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "xW/2",
+      -0.1
+     ],
+     "to": [
+      0,
+      -0.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "xW/2",
+      -0.1
+     ],
+     "to": [
+      "xW",
+      -0.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "xW + 0.22",
+      -0.1
+     ],
+     "text": "{{xW|sfz(2)}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "x2/2",
+      -0.32
+     ],
+     "to": [
+      0,
+      -0.32
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "x2/2",
+      -0.32
+     ],
+     "to": [
+      "x2",
+      -0.32
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "x2/2",
+      -0.43
+     ],
+     "text": "{{x2|sfz(2)}} m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{round(Wt*xW/hF)}} N",
+   "{{round(Wt*x2/hF)}} N",
+   "{{round(Wt*h2/hF)}} N",
+   "{{round(Wt*h2/x2)}} N"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "About to topple, the wrestler pivots about P. Take moments about P: $F \\times {{hF}} = W \\times {{xW}}$",
+   "$W = {{m}} \\times 9.81 = {{Wt|sf(4)}}$ N, so $F = \\dfrac{ {{Wt|sf(4)}} \\times {{xW}} }{ {{hF}} } = {{round(Wt*xW/hF)}}$ N"
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

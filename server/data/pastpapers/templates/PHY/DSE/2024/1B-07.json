@@ -1,0 +1,449 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tc": {
+    "choice": [
+     10,
+     20,
+     30,
+     15,
+     25,
+     5,
+     35
+    ]
+   },
+   "t": {
+    "choice": [
+     3,
+     2.5,
+     4,
+     5,
+     2
+    ]
+   },
+   "v": {
+    "expr": "331 + 0.6*Tc"
+   }
+  },
+  "original": {
+   "Tc": 10,
+   "t": 3
+  },
+  "stem": "The graph below (Figure 7.1) shows the speed of sound at different air temperatures: a straight line from 331 m s⁻¹ at 0 °C rising to about 356 m s⁻¹ at 42 °C.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -8,
+    62,
+    316,
+    363
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      5,
+      320
+     ],
+     "to": [
+      5,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      320
+     ],
+     "to": [
+      10,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      320
+     ],
+     "to": [
+      15,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      320
+     ],
+     "to": [
+      20,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      320
+     ],
+     "to": [
+      25,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      320
+     ],
+     "to": [
+      30,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      35,
+      320
+     ],
+     "to": [
+      35,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      320
+     ],
+     "to": [
+      40,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      45,
+      320
+     ],
+     "to": [
+      45,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      320
+     ],
+     "to": [
+      50,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      325
+     ],
+     "to": [
+      50,
+      325
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      330
+     ],
+     "to": [
+      50,
+      330
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      335
+     ],
+     "to": [
+      50,
+      335
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      340
+     ],
+     "to": [
+      50,
+      340
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      345
+     ],
+     "to": [
+      50,
+      345
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      350
+     ],
+     "to": [
+      50,
+      350
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      355
+     ],
+     "to": [
+      50,
+      355
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      360
+     ],
+     "to": [
+      50,
+      360
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      320
+     ],
+     "to": [
+      0,
+      361
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      320
+     ],
+     "to": [
+      53,
+      320
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      317.5
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      317.5
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      317.5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      317.5
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      317.5
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      317.5
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      320
+     ],
+     "text": "320"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      330
+     ],
+     "text": "330"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      340
+     ],
+     "text": "340"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      350
+     ],
+     "text": "350"
+    },
+    {
+     "type": "text",
+     "at": [
+      -4,
+      360
+     ],
+     "text": "360"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      362
+     ],
+     "text": "speed of sound / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      56,
+      323
+     ],
+     "text": "T / °C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      331
+     ],
+     "to": [
+      42,
+      356.2
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "With reference to the graph, state the relationship between the speed of sound and the air temperature.",
+    "answer": "The speed of sound increases (linearly) with the air temperature.",
+    "steps": [
+     "The graph is a straight line with positive slope: the higher the temperature, the greater the speed of sound (linear increase)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Sound travels from a distant tower clock to an observer at night when the ground cools; the sound path bends down towards the ground. How does the temperature difference between air layers above the ground explain the situation?",
+    "answer": "Air near the ground is cooler than the air above; sound travels slower in the cooler lower layers, so it refracts (bends) downward towards the ground.",
+    "steps": [
+     "At night the air near the ground is cooler while the layers higher up are warmer.",
+     "Sound is slower in cooler air, so as it passes from warmer (upper) to cooler (lower) layers it bends towards the normal, i.e. downward: refraction."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "It is known that the air temperature is {{Tc}} °C. Referring to the graph, estimate the ratio of the speed of light to the speed of sound.",
+    "answer": "${{3e8/v|sci(3)}}$",
+    "steps": [
+     "From the graph, at {{Tc}} °C the speed of sound is about {{v|sf(3)}} m s⁻¹.",
+     "Ratio $= \\dfrac{3.00 \\times 10^{8}}{ {{v|sf(3)}} } = {{3e8/v|sci(3)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Estimate the distance of a thunderstorm from an observer O if thunder is heard ${{t|sfz(2)}}$ s after lightning is seen by O.",
+    "answer": "{{v*t|sf(4)}} m",
+    "steps": [
+     "Light arrives practically instantly (it is about a million times faster).",
+     "Distance $= {{v|sf(3)}} \\times {{t}} = {{v*t|sf(4)}}$ m"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM4",
+  "WM2"
+ ]
+}

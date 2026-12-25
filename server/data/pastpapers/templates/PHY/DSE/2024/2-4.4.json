@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When new windows were put into a house, the sound intensity measured inside changed from I₁ to I₂. Given that I₀ is the threshold sound intensity. The change in sound intensity level is given by",
+  "choices": [
+   "$10\\log_{10}\\left(\\dfrac{I_1 - I_2}{I_0}\\right)$",
+   "$10\\log_{10}\\left(\\dfrac{I_2 - I_1}{I_0}\\right)$",
+   "$10\\log_{10}\\left(\\dfrac{I_2}{I_0}\\right) - 10\\log_{10}\\left(\\dfrac{I_1}{I_0}\\right)$",
+   "$10\\log_{10}\\left(\\dfrac{I_1}{I_0}\\right) - 10\\log_{10}\\left(\\dfrac{I_2}{I_0}\\right)$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$L = 10\\log_{10}\\dfrac{I}{I_0}$, and change = final − initial $= L_2 - L_1$. C."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     0.5,
+     0.4,
+     0.6,
+     0.3,
+     0.8
+    ]
+   },
+   "m": {
+    "choice": [
+     0.02,
+     0.025,
+     0.03,
+     0.05
+    ]
+   },
+   "KE1": {
+    "expr": "0.5*(2*m)*v^2"
+   },
+   "KE2": {
+    "expr": "0.5*m*(2*v)^2"
+   }
+  },
+  "original": {
+   "v": 0.5,
+   "m": 0.02
+  },
+  "stem": "(a) One end of an inextensible string is attached to a small metal ball while its upper end O is fixed to a stand. A protractor is fixed onto the stand behind the string.\n(b) A Newton’s cradle consists of five identical metal spheres A, B, C, D and E suspended in a row by inextensible light strings of equal length from a fixed horizontal support. Sphere A and B together are displaced slightly to the left and then released from rest. Just after collision, both A and B come to rest while sphere D and E swing together to the right slightly. Neglect air resistance.",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -2,
+    7.4,
+    -2.5,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      -2
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      2
+     ],
+     "r": 1.2,
+     "from": 200,
+     "to": 340
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.13,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      2.1
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      0.9
+     ],
+     "text": "protractor"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      -2
+     ],
+     "to": [
+      0.5,
+      -2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      1.8
+     ],
+     "to": [
+      6.6,
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      1.8
+     ],
+     "to": [
+      3.8,
+      -0.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.8,
+      -0.8
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      -1.25
+     ],
+     "text": "A"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      1.8
+     ],
+     "to": [
+      4.2,
+      -0.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.2,
+      -0.8
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      -1.25
+     ],
+     "text": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      1.8
+     ],
+     "to": [
+      4.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.6,
+      -0.8
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      -1.25
+     ],
+     "text": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      1.8
+     ],
+     "to": [
+      5,
+      -0.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      5,
+      -0.8
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -1.25
+     ],
+     "text": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      1.8
+     ],
+     "to": [
+      5.4,
+      -0.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.4,
+      -0.8
+     ],
+     "r": 0.2
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      -1.25
+     ],
+     "text": "E"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Write down the steps that you would take to demonstrate the conservation of energy using the set-up given.",
+    "answer": "Release the ball from rest with the string taut at a marked angle on the protractor; note the angle it reaches on the other side; equal angles (same height) show mechanical energy is conserved.",
+    "steps": [
+     "1. Use the protractor to mark a specific angle at which the ball is released, and record it.",
+     "2. Hold the ball at that angle with the string taut and release it from rest so it swings like a pendulum.",
+     "3. Measure the angle at which the ball reaches its highest point on the other side (or observe that it swings back to the release position).",
+     "4. Compare the two angles: equal angles mean equal heights, so the total mechanical energy (PE + KE) is conserved."
+    ]
+   },
+   {
+    "label": "b(i)(I)",
+    "marks": 1,
+    "text": "Even though the tensions in the strings acting on the spheres are external forces, explain why the law of conservation of momentum can still be applied for this collision.",
+    "answer": "The tensions are vertical, perpendicular to the (horizontal) direction of collision: there is no external force along the horizontal direction.",
+    "steps": [
+     "At the collision the strings are vertical, so the tensions (balanced by the weights) have no horizontal component.",
+     "No external horizontal force acts, so horizontal momentum is conserved."
+    ]
+   },
+   {
+    "label": "b(i)(II)",
+    "marks": 3,
+    "text": "Suppose that only one sphere (E) swings to the right with speed v_E just after collision. By finding v_E, explain why it is not possible for only one sphere to swing to the right. Given that the speed of sphere A and B just before collision is ${{v|sfz(2)}}$ m s⁻¹. The mass of each sphere is ${{m|sfz(2)}}$ kg.",
+    "answer": "v_E = ${{2*v|sfz(2)}}$ m s⁻¹; its KE ({{KE2|sf(3)}} J) would exceed the KE before collision ({{KE1|sf(3)}} J), which is impossible.",
+    "steps": [
+     "Momentum: $(2m)({{v}}) = m v_E \\Rightarrow v_E = {{2*v|sfz(2)}}$ m s⁻¹",
+     "KE after $= \\tfrac{1}{2}({{m}})({{2*v|sfz(2)}})^2 = {{KE2|sf(3)}}$ J; KE before $= \\tfrac{1}{2}(2 \\times {{m}})({{v}})^2 = {{KE1|sf(3)}}$ J",
+     "Total KE would increase in the collision, which is impossible without an energy source. So only one sphere cannot swing out."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "The collision repeats alternately from either side for a period of time before the system eventually returns to a rest. Discuss whether the collisions are perfectly elastic.",
+    "answer": "Not perfectly elastic: some kinetic energy is lost as sound/internal energy each collision, so total KE is not conserved.",
+    "steps": [
+     "The swinging gradually dies away, so KE is lost each collision (as sound and internal energy).",
+     "So the collisions are not perfectly elastic."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4",
+  "FM5"
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     48,
+     40,
+     60,
+     100,
+     75,
+     30,
+     55,
+     80,
+     120,
+     35
+    ]
+   },
+   "k": {
+    "expr": "log(2)/(3.82*24*3600)"
+   },
+   "N": {
+    "expr": "A/k"
+   }
+  },
+  "original": {
+   "A": 48
+  },
+  "stem": "Radon (Rn-222) is a radioactive gas with no colour, no smell and no taste. It is released from bedrock material underground or from concrete composed of granite. Rn-222 decays with a half-life of 3.82 days by giving out α particles.",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    83.5,
+    97,
+    219.5,
+    244
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      86,
+      222
+     ],
+     "to": [
+      86,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      87,
+      222
+     ],
+     "to": [
+      87,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      88,
+      222
+     ],
+     "to": [
+      88,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      89,
+      222
+     ],
+     "to": [
+      89,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      90,
+      222
+     ],
+     "to": [
+      90,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      91,
+      222
+     ],
+     "to": [
+      91,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      92,
+      222
+     ],
+     "to": [
+      92,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      93,
+      222
+     ],
+     "to": [
+      93,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      94,
+      222
+     ],
+     "to": [
+      94,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      222
+     ],
+     "to": [
+      94,
+      222
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      224
+     ],
+     "to": [
+      94,
+      224
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      226
+     ],
+     "to": [
+      94,
+      226
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      228
+     ],
+     "to": [
+      94,
+      228
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      230
+     ],
+     "to": [
+      94,
+      230
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      232
+     ],
+     "to": [
+      94,
+      232
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      234
+     ],
+     "to": [
+      94,
+      234
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      236
+     ],
+     "to": [
+      94,
+      236
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      238
+     ],
+     "to": [
+      94,
+      238
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      240
+     ],
+     "to": [
+      94,
+      240
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      242
+     ],
+     "to": [
+      94,
+      242
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      222
+     ],
+     "to": [
+      86,
+      243.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      86,
+      222
+     ],
+     "to": [
+      95,
+      222
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      86,
+      220.6
+     ],
+     "text": "86"
+    },
+    {
+     "type": "text",
+     "at": [
+      88,
+      220.6
+     ],
+     "text": "88"
+    },
+    {
+     "type": "text",
+     "at": [
+      90,
+      220.6
+     ],
+     "text": "90"
+    },
+    {
+     "type": "text",
+     "at": [
+      92,
+      220.6
+     ],
+     "text": "92"
+    },
+    {
+     "type": "text",
+     "at": [
+      94,
+      220.6
+     ],
+     "text": "94"
+    },
+    {
+     "type": "text",
+     "at": [
+      85,
+      222
+     ],
+     "text": "222"
+    },
+    {
+     "type": "text",
+     "at": [
+      85,
+      226
+     ],
+     "text": "226"
+    },
+    {
+     "type": "text",
+     "at": [
+      85,
+      230
+     ],
+     "text": "230"
+    },
+    {
+     "type": "text",
+     "at": [
+      85,
+      234
+     ],
+     "text": "234"
+    },
+    {
+     "type": "text",
+     "at": [
+      85,
+      238
+     ],
+     "text": "238"
+    },
+    {
+     "type": "text",
+     "at": [
+      85,
+      242
+     ],
+     "text": "242"
+    },
+    {
+     "type": "text",
+     "at": [
+      88,
+      243.6
+     ],
+     "text": "mass number"
+    },
+    {
+     "type": "text",
+     "at": [
+      95.6,
+      221
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "point",
+     "at": [
+      92,
+      238
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      93.2,
+      238.6
+     ],
+     "text": "U-238"
+    },
+    {
+     "type": "point",
+     "at": [
+      90,
+      230
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      91.1,
+      229.4
+     ],
+     "text": "Th-230"
+    },
+    {
+     "type": "point",
+     "at": [
+      88,
+      226
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      89.1,
+      225.4
+     ],
+     "text": "Ra-226"
+    },
+    {
+     "type": "point",
+     "at": [
+      86,
+      222
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      87.1,
+      222.8
+     ],
+     "text": "Rn-222"
+    },
+    {
+     "type": "segment",
+     "from": [
+      90,
+      230
+     ],
+     "to": [
+      88,
+      226
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      88,
+      226
+     ],
+     "to": [
+      86,
+      222
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the decay constant (unit: s⁻¹) of Rn-222.",
+    "answer": "${{k|sci(3)}}$ s⁻¹",
+    "steps": [
+     "$k = \\dfrac{\\ln 2}{t_{1/2}} = \\dfrac{\\ln 2}{3.82 \\times 24 \\times 3600} = {{k|sci(3)}}$ s⁻¹"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Inside buildings, the average activity due to radon in 1 m³ of air is about {{A}} Bq. Estimate the average number of radon atoms in 1 m³ of air inside buildings.",
+    "answer": "${{N|sci(3)}}$",
+    "steps": [
+     "$A = kN \\Rightarrow N = \\dfrac{ {{A}} }{ {{k|sci(3)}} } = {{N|sci(3)}}$"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Why is indoor radon considered harmful to humans although α particles have limited penetrating power?",
+    "answer": "Radon is a gas that is inhaled into the lungs; the strongly ionizing α particles emitted inside the body damage the cells/organs nearby.",
+    "steps": [
+     "Radon is a gas, so it is breathed into the lungs: the source is inside the body.",
+     "α particles are strongly ionizing, so they damage the nearby cells and organs."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Rn-222 belongs to a decay series starting from uranium-238 (U-238). It is known that U-238 undergoes decay in the sequence α-β-β-α to become thorium-230 (Th-230). Complete the decay series from U-238 to Th-230 on the mass number against atomic number graph using arrows.",
+    "answer": "(92, 238) → α → (90, 234) → β → (91, 234) → β → (92, 234) → α → (90, 230)",
+    "steps": [
+     "α decay: mass number −4, atomic number −2. β decay: mass number unchanged, atomic number +1.",
+     "U-238 (92, 238) → α → Th-234 (90, 234) → β → Pa-234 (91, 234) → β → U-234 (92, 234) → α → Th-230 (90, 230)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2"
+ ]
+}

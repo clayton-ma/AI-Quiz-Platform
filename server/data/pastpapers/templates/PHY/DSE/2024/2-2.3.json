@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "E3": {
+    "expr": "[-1, -1.5, -0.9, -1.2, -2, -0.5][ti]"
+   },
+   "E2": {
+    "expr": "[-3, -3.8, -3.4, -4, -4, -2.9][ti]"
+   },
+   "E1": {
+    "expr": "[-10, -12, -13.6, -9.5, -11, -8][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The figure shows the energy levels of an atom: {{E3}} eV, {{E2}} eV and {{E1}} eV. Photons are emitted due to electron transitions between energy levels. Which of the following statements is/are correct? Given: the energy of photons in the visible spectrum lies between 1.78 eV and 3.10 eV\n(1) Some of these photons are in the visible spectrum.\n(2) At most, photons of two different frequencies can be emitted.\n(3) The photons with the longest wavelength come from transitions between {{E3}} eV and {{E1}} eV.",
+  "figure": {
+   "width": 200,
+   "equal": false,
+   "view": [
+    -0.5,
+    4.6,
+    "E1 - 1",
+    0.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "E3"
+     ],
+     "to": [
+      2.6,
+      "E3"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      "E3"
+     ],
+     "text": "{{E3}} eV"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "E2"
+     ],
+     "to": [
+      2.6,
+      "E2"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      "E2"
+     ],
+     "text": "{{E2}} eV"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "E1"
+     ],
+     "to": [
+      2.6,
+      "E1"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      "E1"
+     ],
+     "text": "{{E1}} eV"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Possible photon energies: ${{E3 - E2|sf(3)}}$ eV, ${{E2 - E1|sf(3)}}$ eV and ${{E3 - E1|sf(3)}}$ eV: three frequencies, so (2) is wrong.",
+   "{{E3 - E2|sf(3)}} eV lies in the visible range: (1) correct.",
+   "The longest wavelength is the smallest energy, from {{E3}} eV to {{E2}} eV, not to {{E1}} eV: (3) wrong. (1) only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

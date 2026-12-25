@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The table lists the density of some tissues and the speed of sound in those tissues. Which statements about these tissues are correct?\n(1) Fat has the lowest acoustic impedance.\n(2) Among the interfaces formed by the tissues listed, fat-muscle interface has the smallest intensity reflection coefficient.\n(3) Bone-muscle interface and muscle-bone interface have the same intensity reflection coefficient.",
+  "table": {
+   "header": [
+    "Tissue",
+    "Density / kg m⁻³",
+    "Speed of sound / m s⁻¹"
+   ],
+   "rows": [
+    [
+     "bone",
+     "1700",
+     "3780"
+    ],
+    [
+     "fat",
+     "950",
+     "1450"
+    ],
+    [
+     "muscle",
+     "1070",
+     "1590"
+    ]
+   ]
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$Z = \\rho v$: bone $6.43 \\times 10^{6}$, fat $1.38 \\times 10^{6}$, muscle $1.70 \\times 10^{6}$ kg m⁻² s⁻¹. (1) correct.",
+   "$\\alpha = \\left(\\dfrac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2$: fat-muscle 0.011, bone-muscle 0.34, bone-fat 0.42. (2) correct.",
+   "α depends on (Z₂ − Z₁)², so it is the same either way. (3) correct. D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

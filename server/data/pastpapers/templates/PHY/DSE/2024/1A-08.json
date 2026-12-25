@@ -1,0 +1,251 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "mX": {
+    "expr": "[3, 4, 2, 5, 3, 2.5, 4, 6, 3.5, 5][ti]"
+   },
+   "mY": {
+    "expr": "[1, 1, 1, 2, 2, 1.5, 3, 2, 1.5, 3][ti]"
+   },
+   "h": {
+    "expr": "[1.5, 2, 1.2, 1.8, 1, 1.6, 0.8, 2.5, 1.4, 2][ti]"
+   },
+   "a": {
+    "expr": "(mX - mY)*9.81/(mX + mY)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Block X and Y of mass ${{mX|sfz(2)}}$ kg and ${{mY|sfz(2)}}$ kg respectively are connected by a light inextensible string passing over a smooth light pulley fixed to the ceiling as shown. Block X is {{h}} m above the ground and Y rests on the ground. The blocks are released from rest. Find the time taken for block X to reach the ground. Neglect air resistance.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.5,
+    3.2,
+    -0.4,
+    5.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      5.2
+     ],
+     "to": [
+      1.2,
+      5.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.7,
+      5
+     ],
+     "text": "ceiling"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      5.2
+     ],
+     "to": [
+      0,
+      4.6
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      4.4
+     ],
+     "r": 0.5
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      4.9
+     ],
+     "text": "pulley"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      4.4
+     ],
+     "to": [
+      -0.5,
+      2.3
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.95,
+       1.7
+      ],
+      [
+       -0.05,
+       1.7
+      ],
+      [
+       -0.05,
+       2.3
+      ],
+      [
+       -0.95,
+       2.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2
+     ],
+     "text": "{{mX|sfz(2)}} kg"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.75,
+      2.55
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      4.4
+     ],
+     "to": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.05,
+       0
+      ],
+      [
+       0.95,
+       0
+      ],
+      [
+       0.95,
+       0.5
+      ],
+      [
+       0.05,
+       0.5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.25
+     ],
+     "text": "{{mY|sfz(2)}} kg"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      0.75
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.2,
+      0
+     ],
+     "to": [
+      2.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      0.25
+     ],
+     "text": "ground"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0.85
+     ],
+     "to": [
+      -1.4,
+      1.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0.85
+     ],
+     "to": [
+      -1.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.95,
+      0.85
+     ],
+     "text": "{{h}} m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{sqrt(2*h/9.81)|sf(2)}} s",
+   "{{sqrt(2*h*(mX + mY)/(mX*9.81))|sf(2)}} s",
+   "{{sqrt(2*h*mX/((mX - mY)*9.81))|sf(2)}} s",
+   "{{sqrt(2*h/a)|sf(2)}} s"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Treat X and Y as one system: $a = \\dfrac{(m_X - m_Y)g}{m_X + m_Y} = \\dfrac{({{mX}} - {{mY}}) \\times 9.81}{ {{mX + mY}} } = {{a|sf(3)}}$ m s⁻²",
+   "$s = \\tfrac{1}{2}at^2 \\Rightarrow t = \\sqrt{\\dfrac{2 \\times {{h}}}{ {{a|sf(3)}} }} = {{sqrt(2*h/a)|sf(2)}}$ s"
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

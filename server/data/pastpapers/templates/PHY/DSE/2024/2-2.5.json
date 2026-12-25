@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Metal X and Y are illuminated in turns by monochromatic lights of wavelengths λ₁ and λ₂. Both metals show photoemission for λ₁ while only metal Y shows photoemission for λ₂. Which deduction below is correct?",
+  "choices": [
+   "λ₁ > λ₂ and the threshold frequency of X is higher.",
+   "λ₁ > λ₂ and the threshold frequency of Y is higher.",
+   "λ₁ < λ₂ and the threshold frequency of X is higher.",
+   "λ₁ < λ₂ and the threshold frequency of Y is higher."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "λ₂ cannot eject electrons from X but λ₁ can, so λ₁ has the higher frequency: λ₁ < λ₂.",
+   "λ₂ works for Y but not X, so X needs a higher frequency: X has the higher threshold frequency. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

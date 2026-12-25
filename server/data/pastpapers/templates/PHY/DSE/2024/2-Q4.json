@@ -1,0 +1,541 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A0": {
+    "choice": [
+     550,
+     500,
+     600,
+     450,
+     650
+    ]
+   },
+   "D": {
+    "choice": [
+     600,
+     500,
+     700,
+     400
+    ]
+   },
+   "dt": {
+    "choice": [
+     2,
+     3,
+     1
+    ]
+   },
+   "Te": {
+    "choice": [
+     4.8,
+     4,
+     5,
+     3
+    ]
+   },
+   "tt": {
+    "choice": [
+     24,
+     12,
+     18
+    ]
+   },
+   "A1": {
+    "expr": "A0*0.5^(dt/6)"
+   },
+   "Vm": {
+    "expr": "D/A1"
+   },
+   "fr": {
+    "expr": "100*0.5^(tt/Te)"
+   },
+   "ph": {
+    "expr": "100*0.5^(tt/6)"
+   }
+  },
+  "original": {
+   "A0": 550,
+   "D": 600,
+   "dt": 2,
+   "Te": 4.8,
+   "tt": 24
+  },
+  "stem": "Radionuclide imaging (RNI) with ⁹⁹ᵐTc. The decay curve of ⁹⁹ᵐTc (relative activity against time, background corrected) is shown.",
+  "figure": {
+   "width": 320,
+   "equal": false,
+   "view": [
+    -2.5,
+    27,
+    -10,
+    108
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      0
+     ],
+     "to": [
+      6,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      12,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14,
+      0
+     ],
+     "to": [
+      14,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      16,
+      0
+     ],
+     "to": [
+      16,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      18,
+      0
+     ],
+     "to": [
+      18,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      22,
+      0
+     ],
+     "to": [
+      22,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      24,
+      0
+     ],
+     "to": [
+      24,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      10
+     ],
+     "to": [
+      24,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      20
+     ],
+     "to": [
+      24,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      30
+     ],
+     "to": [
+      24,
+      30
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      40
+     ],
+     "to": [
+      24,
+      40
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      50
+     ],
+     "to": [
+      24,
+      50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      60
+     ],
+     "to": [
+      24,
+      60
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      70
+     ],
+     "to": [
+      24,
+      70
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      80
+     ],
+     "to": [
+      24,
+      80
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      90
+     ],
+     "to": [
+      24,
+      90
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      100
+     ],
+     "to": [
+      24,
+      100
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      106
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      25.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -5
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -5
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -5
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      -5
+     ],
+     "text": "12"
+    },
+    {
+     "type": "text",
+     "at": [
+      16,
+      -5
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      -5
+     ],
+     "text": "24"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      40
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      60
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      80
+     ],
+     "text": "80"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      100
+     ],
+     "text": "100"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      106
+     ],
+     "text": "relative activity / %"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      -9
+     ],
+     "text": "time / hours"
+    },
+    {
+     "type": "function",
+     "y": "100*0.5^(x/6)",
+     "domain": [
+      0,
+      24
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "α, β and γ rays pose radiation hazard to the human body. Referring to the penetrating power and ionizing power of radiation, explain why γ rays are chosen for radionuclide imaging (RNI).",
+    "answer": "γ rays are the most penetrating, so they escape the body and can be detected by a gamma camera outside; they are the least ionizing, so they cause the least damage to cells.",
+    "steps": [
+     "Penetrating power: γ rays penetrate furthest, so they pass out of the body and can be detected by a gamma camera.",
+     "Ionizing power: γ rays are the least ionizing, so they cause the least harm to cells as they pass through."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Find the ‘physical half-life’ of ⁹⁹ᵐTc (in hours).",
+    "answer": "6 hours",
+    "steps": [
+     "The relative activity falls from 100% to 50% in 6 hours: physical half-life = 6 h."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "In an RNI study, a solution containing a ⁹⁹ᵐTc compound is prepared for injection to the patient concerned. The solution was calibrated and found that each mL of solution has {{A0}} MBq radioactivity. If the injection to the patient is scheduled {{dt}} hour{{dt == 1 ? '' : 's'}} later with a prescribed dosage of {{D}} MBq, find the volume of solution required, in mL.",
+    "answer": "{{Vm|sf(3)}} mL",
+    "steps": [
+     "Activity per mL after {{dt}} h: $A = {{A0}} \\times \\left(\\tfrac{1}{2}\\right)^{ {{dt}}/6} = {{A1|sf(4)}}$ MBq mL⁻¹",
+     "Volume $= \\dfrac{ {{D}} }{ {{A1|sf(4)}} } = {{Vm|sf(3)}}$ mL"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Given that the ‘effective half-life’ of ⁹⁹ᵐTc in a human body is {{Te}} hours. Find the percentage of dosage left in the body {{tt}} hours after the injection.",
+    "answer": "{{fr|sf(3)}}%",
+    "steps": [
+     "$\\left(\\tfrac{1}{2}\\right)^{ {{tt}}/{{Te}} } \\times 100\\% = {{fr|sf(3)}}\\%$"
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 2,
+    "text": "According to the decay curve of ⁹⁹ᵐTc, the relative activity of ⁹⁹ᵐTc would decrease to about {{round(ph)}}% in {{tt}} hours. Account for the difference between the result found in (iii) and this value.",
+    "answer": "Biological elimination (excretion/metabolism) also removes the substance, so the effective decay in the body is faster than physical decay alone.",
+    "steps": [
+     "In the body the tracer is also removed by biological processes (excretion, metabolism).",
+     "The effective decay combines biological and physical decay, so less remains than the physical decay curve alone predicts."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

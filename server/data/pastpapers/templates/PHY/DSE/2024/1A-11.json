@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "m": {
+    "expr": "[0.16, 0.17, 0.16, 0.17, 0.16, 0.15, 0.17, 0.16, 0.18, 0.16][ti]"
+   },
+   "v": {
+    "expr": "[1.2, 1.5, 2.5, 0.8, 1.8, 1.2, 2.4, 3, 1, 0.9][ti]"
+   },
+   "t": {
+    "expr": "[0.0003, 0.0004, 0.0005, 0.0002, 0.0004, 0.0003, 0.0006, 0.0008, 0.0003, 0.0002][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "On a billiard table, a billiard ball of mass {{m}} kg and moving with a uniform speed of ${{v|sfz(3)}}$ m s⁻¹ collides elastically with the cushion. It rebounds with the same speed normal to the cushion. If the impact time is {{t}} s, find the average force acting on the ball by the cushion during collision.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.5,
+    6.5,
+    -0.3,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       5.4,
+       0
+      ],
+      [
+       5.4,
+       2.2
+      ],
+      [
+       0,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      2.4
+     ],
+     "text": "Top view"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.6,
+      1.1
+     ],
+     "r": 0.08,
+     "fill": "#000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.3,
+      1.1
+     ],
+     "to": [
+      3.8,
+      1.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      1
+     ],
+     "to": [
+      5.3,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.55,
+      1.35
+     ],
+     "text": "{{v|sfz(3)}} m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.95,
+      1.1
+     ],
+     "text": "cushion"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "0 N",
+   "{{round(m*v/t)}} N",
+   "{{round(2*m*v/t)}} N",
+   "{{round(4*m*v/t)}} N"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Change in momentum: $\\Delta p = mv - (-mv) = 2mv = 2 \\times {{m}} \\times {{v}} = {{2*m*v|sf(3)}}$ kg m s⁻¹",
+   "$F = \\dfrac{\\Delta p}{t} = \\dfrac{ {{2*m*v|sf(3)}} }{ {{t}} } = {{round(2*m*v/t)}}$ N"
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

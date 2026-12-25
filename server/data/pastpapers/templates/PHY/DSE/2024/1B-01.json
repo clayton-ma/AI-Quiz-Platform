@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T1": {
+    "choice": [
+     4,
+     5,
+     6
+    ]
+   },
+   "Tr": {
+    "choice": [
+     30,
+     28,
+     32
+    ]
+   },
+   "mg": {
+    "choice": [
+     0.4,
+     0.3,
+     0.5,
+     0.25,
+     0.6,
+     0.35,
+     0.45,
+     0.8,
+     0.2,
+     0.55
+    ]
+   },
+   "E": {
+    "expr": "mg/1000*2.26e6"
+   }
+  },
+  "original": {
+   "T1": 4,
+   "Tr": 30,
+   "mg": 0.4
+  },
+  "stem": "A bottle of water of temperature {{T1}} °C is taken out from a refrigerator and placed on a table. The room temperature is {{Tr}} °C.",
+  "figure": {
+   "width": 120,
+   "equal": true,
+   "view": [
+    -1.6,
+    2.4,
+    -0.2,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.5,
+       0
+      ],
+      [
+       0.5,
+       0
+      ],
+      [
+       0.5,
+       2.2
+      ],
+      [
+       0.15,
+       2.8
+      ],
+      [
+       -0.15,
+       2.8
+      ],
+      [
+       -0.5,
+       2.2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.18,
+       2.8
+      ],
+      [
+       0.18,
+       2.8
+      ],
+      [
+       0.18,
+       3.1
+      ],
+      [
+       -0.18,
+       3.1
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      2.95
+     ],
+     "to": [
+      -0.25,
+      2.95
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      3.2
+     ],
+     "text": "cap"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "State one way of heat transfer from the surroundings to the bottle of water.",
+    "answer": "Conduction (or radiation).",
+    "steps": [
+     "Heat flows from the warmer surroundings by conduction (through the table and air in contact) or by radiation."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Explain whether wrapping the bottle with an aluminium foil will speed up the rate of temperature increase.",
+    "answer": "It will not: the silvery surface of aluminium foil is a poor absorber (good reflector) of radiation.",
+    "steps": [
+     "The shiny silvery foil is a poor absorber and a good reflector of radiation.",
+     "Less radiation from the surroundings is absorbed, so it will not speed up the temperature increase."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "After a period of time, water droplets form on the surface of the bottle. State the source of the water droplets.",
+    "answer": "Water vapour (moisture) in the surrounding air, which condenses on the cold surface.",
+    "steps": [
+     "Water vapour in the air condenses on the cold surface of the bottle."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Suppose ${{mg|sfz(2)}}$ g of water droplets are collected on the surface of the bottle. Estimate the latent heat released from these droplets. Given: specific latent heat of vaporization of water = $2.26 \\times 10^{6}$ J kg⁻¹",
+    "answer": "{{E|sf(3)}} J",
+    "steps": [
+     "$E = ml = ({{mg}} \\times 10^{-3})(2.26 \\times 10^{6}) = {{E|sf(3)}}$ J"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG1",
+  "HG3"
+ ]
+}

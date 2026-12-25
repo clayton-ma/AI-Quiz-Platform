@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "If the Earth’s mass were doubled and continued to move in its present orbit around the Sun, its orbital period",
+  "choices": [
+   "would increase.",
+   "would remain unchanged.",
+   "would decrease.",
+   "cannot be determined with the information given."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{GMm}{r^2} = m\\dfrac{4\\pi^2 r}{T^2} \\Rightarrow T^2 = \\dfrac{4\\pi^2 r^3}{GM}$: m cancels (M is the Sun’s mass).",
+   "The period does not depend on the Earth’s mass: unchanged."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

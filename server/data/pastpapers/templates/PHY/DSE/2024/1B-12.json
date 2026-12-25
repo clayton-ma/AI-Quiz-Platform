@@ -1,0 +1,561 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Figure 12.1 shows a flat horizontal coil of several turns carrying a current I. As shown in Figure 12.2(a), this coil is then connected to an a.c. source to serve as a transmitter coil (T). A receiver coil (R) connected to a CRO is placed directly above T. The CRO shows a sinusoidal trace of the voltage of coil R (two cycles across the screen).",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -4.2,
+    6.4,
+    -2.2,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.4,
+       1.2
+      ],
+      [
+       1.352,
+       1.278
+      ],
+      [
+       1.212,
+       1.35
+      ],
+      [
+       0.99,
+       1.412
+      ],
+      [
+       0.7,
+       1.46
+      ],
+      [
+       0.362,
+       1.49
+      ],
+      [
+       0,
+       1.5
+      ],
+      [
+       -0.362,
+       1.49
+      ],
+      [
+       -0.7,
+       1.46
+      ],
+      [
+       -0.99,
+       1.412
+      ],
+      [
+       -1.212,
+       1.35
+      ],
+      [
+       -1.352,
+       1.278
+      ],
+      [
+       -1.4,
+       1.2
+      ],
+      [
+       -1.352,
+       1.122
+      ],
+      [
+       -1.212,
+       1.05
+      ],
+      [
+       -0.99,
+       0.988
+      ],
+      [
+       -0.7,
+       0.94
+      ],
+      [
+       -0.362,
+       0.91
+      ],
+      [
+       0,
+       0.9
+      ],
+      [
+       0.362,
+       0.91
+      ],
+      [
+       0.7,
+       0.94
+      ],
+      [
+       0.99,
+       0.988
+      ],
+      [
+       1.212,
+       1.05
+      ],
+      [
+       1.352,
+       1.122
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.4,
+       1.3
+      ],
+      [
+       1.352,
+       1.378
+      ],
+      [
+       1.212,
+       1.45
+      ],
+      [
+       0.99,
+       1.512
+      ],
+      [
+       0.7,
+       1.56
+      ],
+      [
+       0.362,
+       1.59
+      ],
+      [
+       0,
+       1.6
+      ],
+      [
+       -0.362,
+       1.59
+      ],
+      [
+       -0.7,
+       1.56
+      ],
+      [
+       -0.99,
+       1.512
+      ],
+      [
+       -1.212,
+       1.45
+      ],
+      [
+       -1.352,
+       1.378
+      ],
+      [
+       -1.4,
+       1.3
+      ],
+      [
+       -1.352,
+       1.222
+      ],
+      [
+       -1.212,
+       1.15
+      ],
+      [
+       -0.99,
+       1.088
+      ],
+      [
+       -0.7,
+       1.04
+      ],
+      [
+       -0.362,
+       1.01
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0.362,
+       1.01
+      ],
+      [
+       0.7,
+       1.04
+      ],
+      [
+       0.99,
+       1.088
+      ],
+      [
+       1.212,
+       1.15
+      ],
+      [
+       1.352,
+       1.222
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      1.25
+     ],
+     "text": "receiver coil R"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.4,
+       -0.8
+      ],
+      [
+       1.352,
+       -0.722
+      ],
+      [
+       1.212,
+       -0.65
+      ],
+      [
+       0.99,
+       -0.588
+      ],
+      [
+       0.7,
+       -0.54
+      ],
+      [
+       0.362,
+       -0.51
+      ],
+      [
+       0,
+       -0.5
+      ],
+      [
+       -0.362,
+       -0.51
+      ],
+      [
+       -0.7,
+       -0.54
+      ],
+      [
+       -0.99,
+       -0.588
+      ],
+      [
+       -1.212,
+       -0.65
+      ],
+      [
+       -1.352,
+       -0.722
+      ],
+      [
+       -1.4,
+       -0.8
+      ],
+      [
+       -1.352,
+       -0.878
+      ],
+      [
+       -1.212,
+       -0.95
+      ],
+      [
+       -0.99,
+       -1.012
+      ],
+      [
+       -0.7,
+       -1.06
+      ],
+      [
+       -0.362,
+       -1.09
+      ],
+      [
+       0,
+       -1.1
+      ],
+      [
+       0.362,
+       -1.09
+      ],
+      [
+       0.7,
+       -1.06
+      ],
+      [
+       0.99,
+       -1.012
+      ],
+      [
+       1.212,
+       -0.95
+      ],
+      [
+       1.352,
+       -0.878
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.4,
+       -0.7
+      ],
+      [
+       1.352,
+       -0.622
+      ],
+      [
+       1.212,
+       -0.55
+      ],
+      [
+       0.99,
+       -0.488
+      ],
+      [
+       0.7,
+       -0.44
+      ],
+      [
+       0.362,
+       -0.41
+      ],
+      [
+       0,
+       -0.4
+      ],
+      [
+       -0.362,
+       -0.41
+      ],
+      [
+       -0.7,
+       -0.44
+      ],
+      [
+       -0.99,
+       -0.488
+      ],
+      [
+       -1.212,
+       -0.55
+      ],
+      [
+       -1.352,
+       -0.622
+      ],
+      [
+       -1.4,
+       -0.7
+      ],
+      [
+       -1.352,
+       -0.778
+      ],
+      [
+       -1.212,
+       -0.85
+      ],
+      [
+       -0.99,
+       -0.912
+      ],
+      [
+       -0.7,
+       -0.96
+      ],
+      [
+       -0.362,
+       -0.99
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0.362,
+       -0.99
+      ],
+      [
+       0.7,
+       -0.96
+      ],
+      [
+       0.99,
+       -0.912
+      ],
+      [
+       1.212,
+       -0.85
+      ],
+      [
+       1.352,
+       -0.778
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      -0.75
+     ],
+     "text": "transmitter coil T"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.6
+     ],
+     "text": "a.c. source"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2
+     ],
+     "text": "To CRO"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.8,
+       -1.4
+      ],
+      [
+       6,
+       -1.4
+      ],
+      [
+       6,
+       1.8
+      ],
+      [
+       2.8,
+       1.8
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.8,
+      0.2
+     ],
+     "to": [
+      6,
+      0.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      -1.4
+     ],
+     "to": [
+      4.4,
+      1.8
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.2 + 1.2*sin(2*pi*(x - 2.8)/1.6)",
+     "domain": [
+      2.8,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      2.1
+     ],
+     "text": "CRO display"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Describe the magnetic field pattern produced by the coil when it carries a current I.",
+    "answer": "Like a short bar magnet: field lines pass through the centre of the coil (vertically, direction by the right-hand grip rule) and loop round outside the coil; the field is strongest and nearly uniform near the centre.",
+    "steps": [
+     "Field lines pass straight through the middle of the coil, perpendicular to its plane, with direction given by the right-hand grip rule.",
+     "Outside, they spread out and loop round back to the other face, like the field of a bar magnet."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Explain how the voltage of the receiver coil R is produced.",
+    "answer": "The a.c. in T produces a changing magnetic field; the changing flux linking R induces an e.m.f. in R (electromagnetic induction).",
+    "steps": [
+     "The alternating current in T produces a continually changing magnetic field.",
+     "The changing magnetic flux through R induces an e.m.f. in R, by electromagnetic induction."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Describe the CRO display when the frequency of the a.c. source is doubled.",
+    "answer": "Four cycles across the screen (period halved) with about twice the amplitude.",
+    "steps": [
+     "Doubling f halves the period: twice as many cycles (four) are shown.",
+     "The flux changes twice as fast, so the induced e.m.f. (rate of change of flux) has about twice the amplitude."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "A mobile phone with a receiver coil inside can be charged wirelessly by placing it on a charging pad equipped with a built-in transmitter coil. Explain why wireless charging of phones needs phone cases with non-metallic back covers.",
+    "answer": "A metallic cover would have eddy currents induced in it, wasting energy as heat and shielding/blocking the changing magnetic flux, so charging would be inefficient or impossible.",
+    "steps": [
+     "A metal back cover is a conductor: the changing magnetic field induces eddy currents in it.",
+     "These waste energy as heat and oppose (block) the changing flux reaching the phone’s coil. A non-metallic (insulating) cover has no eddy currents."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3",
+  "EM4"
+ ]
+}

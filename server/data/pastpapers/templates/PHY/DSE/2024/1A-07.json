@@ -1,0 +1,361 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In an experiment, a horizontal force F acts on a block placed on a rough horizontal surface. The block’s kinetic energy Eₖ increases linearly with the distance s it travelled (solid line). Neglect air resistance and assume frictional force unchanged. If the experiment is repeated with force F doubled, which of the following graphs represents the expected result (in dotted line)?",
+  "figure": {
+   "width": 330,
+   "equal": true,
+   "view": [
+    -0.8,
+    7,
+    -0.5,
+    6.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.4
+     ],
+     "to": [
+      0,
+      5.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.4
+     ],
+     "to": [
+      2.6,
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      6
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      3.4
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      3.1999999999999997
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      6
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.4
+     ],
+     "to": [
+      2.2,
+      4.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4.2
+     ],
+     "to": [
+      2.2,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      3.4
+     ],
+     "to": [
+      3.8,
+      5.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      3.4
+     ],
+     "to": [
+      6.4,
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6999999999999997,
+      6
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.55,
+      3.4
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5999999999999996,
+      3.1999999999999997
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      6
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      3.4
+     ],
+     "to": [
+      6,
+      4.2
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       3.8,
+       3.4
+      ],
+      [
+       4.5,
+       3.6999999999999997
+      ],
+      [
+       5.199999999999999,
+       4.2
+      ],
+      [
+       6,
+       5.5
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      2.6
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      0
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2.6
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      2.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0
+     ],
+     "to": [
+      3.8,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6999999999999997,
+      2.6
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.55,
+      0
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5999999999999996,
+      -0.2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      2.6
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0
+     ],
+     "to": [
+      6,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0
+     ],
+     "to": [
+      6,
+      1.1
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "By the work-energy theorem, $E_k = (F - f)s$: a straight line through the origin with slope $F - f$.",
+   "With $2F$ the slope is $2F - f > 2(F - f)$: still a straight line through the origin, more than twice as steep. C."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

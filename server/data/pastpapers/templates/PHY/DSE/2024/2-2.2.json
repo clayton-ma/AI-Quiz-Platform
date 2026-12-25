@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When an electron collides with a gas atom and\n(1) if the collision is elastic, the electron transfers negligible kinetic energy to the atom.\n(2) if the atom is excited, all kinetic energy of the electron must be transferred to the atom.\n(3) if the atom is ionized, the atom must have absorbed the electron that collided with it.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) The atom is far more massive than the electron, so in an elastic collision almost no KE is transferred. Correct.",
+   "(2) Only the excitation energy is transferred; the electron keeps the rest. Wrong.",
+   "(3) Ionization knocks an electron out of the atom; the incident electron is not absorbed. Wrong. (1) only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

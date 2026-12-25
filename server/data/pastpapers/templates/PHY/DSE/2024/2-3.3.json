@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which component(s), evaporator, compressor, condenser and expansion valve, is/are located in the indoor unit of a split-type air-conditioner?",
+  "choices": [
+   "expansion valve, evaporator and condenser",
+   "expansion valve and compressor",
+   "evaporator",
+   "compressor"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Only the evaporator (where the refrigerant absorbs heat from the room) is indoors; the compressor, condenser and expansion valve are in the outdoor unit. C."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

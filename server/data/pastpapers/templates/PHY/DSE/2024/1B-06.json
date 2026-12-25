@@ -1,0 +1,242 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lm": {
+    "choice": [
+     0.1,
+     0.12,
+     0.15,
+     0.08
+    ]
+   },
+   "lam": {
+    "choice": [
+     650,
+     633,
+     680
+    ]
+   },
+   "x": {
+    "expr": "round(2*Lm*tand(asind(lam*1e-9/1.556e-6))*1000)/1000"
+   },
+   "th": {
+    "expr": "atand(x/2/Lm)"
+   },
+   "d": {
+    "expr": "lam*1e-9/sind(th)"
+   }
+  },
+  "original": {
+   "Lm": 0.1,
+   "lam": 650
+  },
+  "stem": "After removing the protective coating and the reflective layer of a compact disc (CD), the CD becomes a diffraction grating with evenly spaced parallel slits. A laser beam passes normally through the CD grating to a screen to measure the slit separation d. The separation between the CD diffraction grating and the screen, L, is ${{Lm|sfz(2)}}$ m, the separation between the first-order maxima, x, is {{x}} m and the wavelength λ of the red laser light beam used is {{lam}} nm.",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -1.2,
+    7.6,
+    -1.4,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1,
+       -0.15
+      ],
+      [
+       0,
+       -0.15
+      ],
+      [
+       0,
+       0.15
+      ],
+      [
+       -1,
+       0.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -0.45
+     ],
+     "text": "laser pointer"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.9,
+       -0.4
+      ],
+      [
+       2.1,
+       -0.4
+      ],
+      [
+       2.1,
+       0.4
+      ],
+      [
+       1.9,
+       0.4
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.75
+     ],
+     "text": "CD grating"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      -1.2
+     ],
+     "to": [
+      5.6,
+      1.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.6,
+      0.85
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.6,
+      -0.85
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      5.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0.9
+     ],
+     "to": [
+      2,
+      0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0.9
+     ],
+     "to": [
+      5.6,
+      0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      1.15
+     ],
+     "text": "L = {{Lm|sfz(2)}} m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.1,
+      0
+     ],
+     "to": [
+      6.1,
+      0.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.1,
+      0
+     ],
+     "to": [
+      6.1,
+      -0.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -1.1
+     ],
+     "text": "x = {{x}} m"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Estimate d.",
+    "answer": "${{d*1e6|sf(3)}}$ μm",
+    "steps": [
+     "First-order maxima on each side: $\\tan\\theta = \\dfrac{x/2}{L} = \\dfrac{ {{x/2}} }{ {{Lm}} } \\Rightarrow \\theta = {{th|sf(4)}}°$",
+     "$d\\sin\\theta = \\lambda$ (m = 1): $d = \\dfrac{ {{lam}} \\times 10^{-9} }{\\sin {{th|sf(4)}}°} = {{d|sci(3)}}$ m $\\approx {{d*1e6|sf(3)}}$ μm"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "State and explain the change in x if green laser light is used.",
+    "answer": "x decreases: green light has a shorter wavelength, so sin θ = λ/d and θ decrease.",
+    "steps": [
+     "Green light has a shorter wavelength than red.",
+     "With d fixed, sin θ = λ/d is smaller, so θ and hence x decrease."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

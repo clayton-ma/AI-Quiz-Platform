@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The size of a typical galaxy is\n(1) larger than that of a typical star cluster.\n(2) smaller than that of a typical cluster of galaxies.\n(3) smaller than that of a typical nebula.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A galaxy (~10⁴–10⁵ ly across) contains many star clusters and nebulae, which are much smaller (a few to hundreds of ly), and a cluster of galaxies contains many galaxies. (1) and (2) only."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

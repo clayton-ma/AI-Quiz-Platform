@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a transmission electron microscope (TEM), emitted electrons accelerate in an electron gun and then pass through components (1) - (3) in order before being projected through a projection lens and forming an image on a screen. Which of the following combinations is correct?",
+  "table": {
+   "header": [
+    "",
+    "(1)",
+    "(2)",
+    "(3)"
+   ],
+   "rows": [
+    [
+     "A.",
+     "condensing lens",
+     "objective lens",
+     "specimen"
+    ],
+    [
+     "B.",
+     "condensing lens",
+     "specimen",
+     "objective lens"
+    ],
+    [
+     "C.",
+     "objective lens",
+     "specimen",
+     "condensing lens"
+    ],
+    [
+     "D.",
+     "specimen",
+     "condensing lens",
+     "objective lens"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The condensing lens focuses the beam onto the specimen; the electrons pass through the specimen and the objective lens forms the first magnified image, then the projection lens. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "n": 2
+  },
+  "stem": "Charges +Q and −{{n}}Q are fixed at X and Y as shown. Which description(s) about the electric field along the dotted line is/are correct?\n(1) Between X and Y, the respective electric fields due to the two charges are in the same direction.\n(2) To the right of Y, the resultant electric field is always directed to the left.\n(3) On the dotted line, there exist two points where the resultant electric field is zero.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.5,
+    5.5,
+    -0.8,
+    0.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2.3,
+      0
+     ],
+     "to": [
+      5.3,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.4
+     ],
+     "text": "+Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.4
+     ],
+     "text": "−{{n}}Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.45
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Between them the field of +Q points away from X and that of −{{n}}Q points towards Y: both to the right. Correct.",
+   "(2) To the right of Y, the larger charge −{{n}}Q is always closer, so its leftward field dominates. Correct.",
+   "(3) The fields can cancel only outside the charges, on the side of the smaller charge (left of X): one point only. Wrong."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

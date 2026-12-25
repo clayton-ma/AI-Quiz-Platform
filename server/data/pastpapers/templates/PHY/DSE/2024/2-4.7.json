@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about a computed tomography (CT) image (a cross-section of the abdomen, with the spine appearing white) is/are correct?\n(1) The image shows the absorption levels of X-rays by tissues.\n(2) The white region of the image indicates the highest level of reflection of X-rays.\n(3) The absorption levels of X-rays represent different functions of tissues.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "CT maps the attenuation (absorption) of X-rays: (1) correct.",
+   "White means highest absorption, not reflection: (2) wrong. Absorption shows structure (density), not function: (3) wrong. A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

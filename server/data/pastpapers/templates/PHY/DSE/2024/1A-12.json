@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a particle performing uniform circular motion (anticlockwise). Which of the following correctly indicates the directions of its velocity and acceleration at the instant shown (the particle is at the right-most point of the circle)?",
+  "figure": {
+   "width": 180,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.8,
+    -1.4,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3,
+      0
+     ],
+     "to": [
+      1.5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.3
+     ],
+     "to": [
+      0,
+      1.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      0
+     ],
+     "r": 0.06,
+     "fill": "#000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.866,
+      0.5
+     ],
+     "to": [
+      0.81,
+      0.587
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "velocity",
+    "acceleration"
+   ],
+   "rows": [
+    [
+     "A.",
+     "↑",
+     "←"
+    ],
+    [
+     "B.",
+     "↖",
+     "←"
+    ],
+    [
+     "C.",
+     "↖",
+     "→"
+    ],
+    [
+     "D.",
+     "↑",
+     "→"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The velocity is tangent to the circle: at the right-most point, moving anticlockwise, it points upward.",
+   "The (centripetal) acceleration points towards the centre: to the left. A."
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

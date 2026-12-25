@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The de Broglie wavelength of an electron of mass m is equal to the wavelength of a photon that has energy E. Which of the following expressions is/are equal to the momentum of the electron? (c = speed of light in vacuum)\n(1) $\\sqrt{2mE}$\n(2) $mc$\n(3) $\\dfrac{E}{c}$",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Equal wavelengths mean equal momenta ($p = h/\\lambda$). A photon has $p = E/c$: (3) correct.",
+   "$\\sqrt{2mE}$ would need the electron’s KE to be E, which it is not; the electron cannot move at c, so $mc$ is wrong. (3) only."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

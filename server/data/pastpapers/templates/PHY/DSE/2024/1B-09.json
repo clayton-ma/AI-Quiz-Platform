@@ -1,0 +1,191 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Figure 9.1 shows two identical conducting light spheres P and Q on insulating stands, placed close to each other without touching. Both spheres are uncharged initially. A negatively charged plastic rod is brought close to Q (on the far side from P) but without touching the sphere.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -1.6,
+    5.8,
+    -1.6,
+    1.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0.4
+     ],
+     "r": 0.9
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.85,
+      0.4
+     ],
+     "r": 0.9
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.85,
+      1.5
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.12,
+       -1.2
+      ],
+      [
+       0.12,
+       -1.2
+      ],
+      [
+       0.12,
+       -0.5
+      ],
+      [
+       -0.12,
+       -0.5
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.73,
+       -1.2
+      ],
+      [
+       1.97,
+       -1.2
+      ],
+      [
+       1.97,
+       -0.5
+      ],
+      [
+       1.73,
+       -0.5
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      -1.2
+     ],
+     "to": [
+      0.4,
+      -1.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.45,
+      -1.2
+     ],
+     "to": [
+      2.25,
+      -1.2
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.9,
+       0.4
+      ],
+      [
+       4.3,
+       1.1
+      ],
+      [
+       4.4,
+       0.85
+      ],
+      [
+       3,
+       0.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      0.45
+     ],
+     "text": "− −"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      1.4
+     ],
+     "text": "negatively charged rod"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Sketch the distribution of charges on P and on Q.",
+    "answer": "Electrons are repelled away from the rod: the side of Q nearest the rod is positive; the far side of P is negative (P–Q together act as one conductor: + near the rod, − far away).",
+    "steps": [
+     "The negative rod repels free electrons in P and Q (which act as one conductor while close together).",
+     "Positive charges appear on the side of Q nearest the rod, and negative charges collect on the far side of P."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "A student touches sphere P momentarily with his finger while the plastic rod is in the position shown. The plastic rod is removed afterwards. Explain whether the amount of charges on the plastic rod would decrease.",
+    "answer": "No, it remains unchanged: the spheres are charged by induction, with no contact or transfer of charge with the rod.",
+    "steps": [
+     "The rod never touches the spheres: the charging is by induction.",
+     "No charge is transferred to or from the rod, so the charge on it remains unchanged."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "The two light spheres are now suspended by nylon threads from fixed supports far apart from each other. Explain how you would use one of the spheres to test for the unknown polarity of another charged rod.",
+    "answer": "After (b) P (and Q) carries positive charge. Bring the rod near P without touching: if P is repelled, the rod is positive; if attracted, the rod is negative.",
+    "steps": [
+     "After the earthing in (b) and removing the rod, the spheres carry positive charge.",
+     "Hold the unknown rod near P without touching it.",
+     "Repulsion means the rod is positive (like charges); attraction means it is negative. (Repulsion is the reliable test, since an uncharged object would also be attracted.)"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

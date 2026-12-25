@@ -1,0 +1,303 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a photoelectric emission experiment, the variation of the stopping potential Vₛ of a metal with the intensity I of the monochromatic light used is studied. Which graph represents the experimental result?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.8,
+    5.6,
+    -0.4,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.2
+     ],
+     "to": [
+      0,
+      3.8000000000000003
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.2
+     ],
+     "to": [
+      2,
+      2.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      3.9000000000000004
+     ],
+     "text": "Vₛ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      2.2
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      3.9000000000000004
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      2.5
+     ],
+     "to": [
+      1.6,
+      3.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      2.2
+     ],
+     "to": [
+      3.2,
+      3.8000000000000003
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      2.2
+     ],
+     "to": [
+      5.2,
+      2.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      3.9000000000000004
+     ],
+     "text": "Vₛ"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.35,
+      2.2
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.0500000000000003,
+      2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      3.9000000000000004
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.7,
+      2.2
+     ],
+     "to": [
+      5,
+      3.4000000000000004
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      1.7
+     ],
+     "text": "Vₛ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      0
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      -0.2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      1.7
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      1.3
+     ],
+     "to": [
+      1.5,
+      0.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      3.2,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      5.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      1.7
+     ],
+     "text": "Vₛ"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.35,
+      0
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.0500000000000003,
+      -0.2
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1.7
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      1
+     ],
+     "to": [
+      5,
+      1
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$eV_s = hf - \\phi$: the stopping potential depends on the frequency only.",
+   "Changing the intensity changes the number of photoelectrons, not their maximum KE: a horizontal line. D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

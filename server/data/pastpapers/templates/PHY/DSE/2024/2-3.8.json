@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "bU": {
+    "choice": [
+     7.59,
+     7.6,
+     7.58
+    ]
+   },
+   "bK": {
+    "choice": [
+     8.59,
+     8.6,
+     8.57
+    ]
+   },
+   "bB": {
+    "choice": [
+     8.26,
+     8.27,
+     8.25
+    ]
+   },
+   "mk": {
+    "choice": [
+     1,
+     2,
+     0.5,
+     1.5
+    ]
+   },
+   "Q": {
+    "expr": "90*bK + 144*bB - 235*bU"
+   },
+   "N": {
+    "expr": "mk*1000/235*6.02e23"
+   },
+   "E": {
+    "expr": "Q*N"
+   }
+  },
+  "original": {
+   "bU": 7.59,
+   "bK": 8.59,
+   "bB": 8.26,
+   "mk": 1
+  },
+  "stem": "The equation below represents a typical fission reaction that occurs in a nuclear power plant.\n$^{235}_{92}\\mathrm{U} + ^{1}_{0}\\mathrm{n} \\rightarrow ^{90}_{36}\\mathrm{Kr} + ^{144}_{56}\\mathrm{Ba} + 2^{1}_{0}\\mathrm{n}$\nEstimate the energy released when ${{mk|sfz(3)}}$ kg of U-235 undergoes this fission reaction. Given that binding energies per nucleon of U-235, Kr-90 and Ba-144 are {{bU}} MeV, {{bK}} MeV and {{bB}} MeV respectively. The mass of one mole of U-235 is 235 g.",
+  "choices": [
+   "$ {{1.004*(bK + bB - bU)*N|sci(3)}} $ MeV",
+   "$ {{0.2357*E|sci(3)}} $ MeV",
+   "$ {{0.995*E|sci(3)}} $ MeV",
+   "$ {{E|sci(3)}} $ MeV"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Energy per fission = BE(products) − BE(reactants) $= 90({{bK}}) + 144({{bB}}) - 235({{bU}}) = {{Q|sf(5)}}$ MeV",
+   "Number of nuclei: $N = \\dfrac{ {{mk*1000}} }{235} \\times 6.02 \\times 10^{23} = {{N|sci(4)}}$",
+   "Total $= {{Q|sf(5)}} \\times {{N|sci(4)}} = {{E|sci(3)}}$ MeV"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

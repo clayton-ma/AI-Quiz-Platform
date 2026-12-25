@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "T0": {
+    "choice": [
+     24,
+     12,
+     6,
+     3
+    ]
+   },
+   "T2": {
+    "expr": "T0*n^1.5"
+   }
+  },
+  "original": {
+   "n": 2,
+   "T0": 24
+  },
+  "stem": "A satellite orbits the Earth in a circular orbit of radius r with a period of {{T0}} hours. The period of another satellite which orbits the Earth in a circular orbit of radius {{n}}r is",
+  "choices": [
+   "less than {{T0}} hours.",
+   "{{T0}} hours.",
+   "between {{T0}} hours and {{n*T0}} hours.",
+   "more than {{n*T0}} hours."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "For a circular orbit $T^2 \\propto r^3$, so $T' = {{T0}} \\times {{n}}^{1.5} = {{T2|sf(3)}}$ hours",
+   "This is more than {{n*T0}} hours. D."
+  ]
+ },
+ "topics": [
+  "FM8"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about domestic electricity are correct?\n(1) All fuses should be installed in the live wire.\n(2) An electrical appliance can work even without an earth wire.\n(3) An electrical appliance having a fuse in it can protect people from getting an electric shock.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: a blown fuse in the live wire disconnects the appliance from the high potential.",
+   "(2) Correct: the earth wire carries no current in normal use (double-insulated appliances have none).",
+   "(3) Wrong: a fuse protects against excessive current, not shock; it is the earth wire that protects people. A."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "a": {
+    "expr": "[2, 3, 1, 4, 2, 3, 1, 2, 4, 2][ti]"
+   },
+   "b": {
+    "expr": "[2, 1, 3, 2, 4, 3, 2, 1, 1, 3][ti]"
+   },
+   "c": {
+    "expr": "[1, 2, 2, 1, 4, 1, 4, 3, 1, 1][ti]"
+   },
+   "d": {
+    "expr": "[1, 1, 2, 2, 1, 1, 2, 3, 3, 4][ti]"
+   },
+   "k": {
+    "expr": "[2, 2, 0, 2, 2, 2, 0, 0, 3, 0][ti]"
+   },
+   "s": {
+    "expr": "a + b + c + d"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Four resistors are connected to terminals PQRS of a circuit board as shown: {{a}} Ω between P and Q, {{b}} Ω between Q and R, {{c}} Ω between R and S and {{d}} Ω between S and P. Across which pair of terminals below is the equivalent resistance smallest?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -1.2,
+    4.4,
+    -1.2,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.8,
+       -0.8
+      ],
+      [
+       4,
+       -0.8
+      ],
+      [
+       4,
+       3.8
+      ],
+      [
+       -0.8,
+       3.8
+      ]
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      3.2,
+      3
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3.2,
+      3
+     ],
+     "to": [
+      3.2,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      3.4
+     ],
+     "text": "{{a}} Ω"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.65,
+      1.5
+     ],
+     "text": "{{b}} Ω"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      -0.4
+     ],
+     "text": "{{c}} Ω"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      1.5
+     ],
+     "text": "{{d}} Ω"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      3.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      3.25
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -0.25
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.25
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "PQ",
+   "PR",
+   "PS",
+   "QS"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Across any pair the two paths round the square are in parallel; total ${{s}}$ Ω.",
+   "$R_{PQ} = \\dfrac{ {{a}} \\times {{b + c + d}} }{ {{s}} } = {{a*(b + c + d)/s|sf(3)}}$ Ω; $R_{PR} = \\dfrac{ {{a + b}} \\times {{c + d}} }{ {{s}} } = {{(a + b)*(c + d)/s|sf(3)}}$ Ω",
+   "$R_{PS} = \\dfrac{ {{d}} \\times {{a + b + c}} }{ {{s}} } = {{d*(a + b + c)/s|sf(3)}}$ Ω; $R_{QS} = \\dfrac{ {{b + c}} \\times {{d + a}} }{ {{s}} } = {{(b + c)*(d + a)/s|sf(3)}}$ Ω",
+   "The smallest is across {{['PQ', 'PR', 'PS', 'QS'][k + 1]}}."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

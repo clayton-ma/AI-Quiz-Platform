@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A block of mass m slides down along a fixed rough incline with constant velocity as shown. The incline makes an angle θ with the horizontal. What is the magnitude of the force exerted on the incline by the block?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -0.5,
+    7.5,
+    -0.5,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      0
+     ],
+     "to": [
+      7.3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      6.6,
+      2.75
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.25
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      0.35
+     ],
+     "text": "horizontal"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.2,
+       1.65
+      ],
+      [
+       4.1,
+       2.06
+      ],
+      [
+       3.86,
+       2.6
+      ],
+      [
+       2.96,
+       2.19
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.53,
+      2.12
+     ],
+     "text": "m"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      2.4
+     ],
+     "to": [
+      1.6,
+      1.94
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2.65
+     ],
+     "text": "constant velocity"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      2.75
+     ],
+     "text": "rough incline"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "zero",
+   "mg",
+   "mg sin θ",
+   "mg cos θ"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The block has constant velocity, so the total force from the incline (normal reaction + friction) balances its weight: it is mg upward.",
+   "By Newton’s third law the block exerts a force of the same magnitude, mg, on the incline."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     6,
+     5,
+     4,
+     7,
+     3
+    ]
+   },
+   "dE": {
+    "expr": "13.6*(1 - 1/n^2)"
+   },
+   "p": {
+    "expr": "dE*1.6e-19/3e8"
+   }
+  },
+  "original": {
+   "n": 6
+  },
+  "stem": "Both Rutherford’s atomic model and Bohr’s atomic model picture the motion of an electron around the atomic nucleus.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Explain why Rutherford’s atomic model is not stable.",
+    "answer": "An orbiting (accelerating) electron would emit electromagnetic waves and lose energy, spiralling into the nucleus.",
+    "steps": [
+     "The electron orbiting the nucleus is accelerating, so by classical theory it radiates electromagnetic waves.",
+     "It loses energy continuously and would spiral into the nucleus: the atom would not be stable."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Name the kind of spectrum produced by a beam of white light passing through iodine vapour.",
+    "answer": "An absorption (line) spectrum.",
+    "steps": [
+     "Dark lines on a continuous spectrum: an absorption (line) spectrum."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Referring to Bohr’s atomic model, explain the formation of such kind of spectrum in (i).",
+    "answer": "Electrons can only occupy allowed orbits with discrete energy levels, so only photons with energies equal to the level differences are absorbed, giving dark lines.",
+    "steps": [
+     "In Bohr’s model the electron can only be in certain allowed orbits, with discrete energy levels.",
+     "Only photons whose energies equal the differences between levels are absorbed, so those wavelengths are missing: dark lines."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "Referring to the energy level equation for hydrogen atom, find the momentum of the emitted photon resulting from the transition of an electron from the {{n}}th energy level (quantum number n = {{n}}) of a hydrogen atom to the lowest energy level.",
+    "answer": "${{p|sci(3)}}$ kg m s⁻¹",
+    "steps": [
+     "$\\Delta E = -\\dfrac{13.6}{ {{n}}^2} - \\left(-\\dfrac{13.6}{1^2}\\right) = {{dE|sf(5)}}$ eV $= {{dE*1.6e-19|sci(4)}}$ J",
+     "$\\Delta E = pc \\Rightarrow p = \\dfrac{ {{dE*1.6e-19|sci(4)}} }{3.00 \\times 10^{8}} = {{p|sci(3)}}$ kg m s⁻¹"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "The energy E_n of the nth energy level of a hydrogen atom can also be expressed as $E_n = -\\dfrac{K}{r_n}$, where r_n is the radius of the orbit at the nth energy level, K is a positive constant and E_∞ is taken to be zero. Express the electron’s orbital radius r_{{n}} at the {{n}}th energy level in terms of the orbital radius r₁ at the lowest energy level.",
+    "answer": "r_{{n}} = {{n^2}}r₁",
+    "steps": [
+     "$E_1 = -\\dfrac{13.6}{1^2} = -\\dfrac{K}{r_1}$ and $E_{ {{n}} } = -\\dfrac{13.6}{ {{n}}^2} = -\\dfrac{K}{r_{ {{n}} }}$",
+     "So $r_{ {{n}} } = {{n}}^2 r_1 = {{n^2}}r_1$"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

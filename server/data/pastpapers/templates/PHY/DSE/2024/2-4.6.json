@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Linear attenuation coefficients (unit: cm⁻¹) of X-rays for different tissues are tabulated below. Determine which statement is INCORRECT according to the information given.",
+  "table": {
+   "header": [
+    "Tissue",
+    "20 keV X-rays",
+    "50 keV X-rays",
+    "100 keV X-rays"
+   ],
+   "rows": [
+    [
+     "bone",
+     "5.41",
+     "0.573",
+     "0.251"
+    ],
+    [
+     "fat",
+     "0.517",
+     "0.193",
+     "0.154"
+    ],
+    [
+     "muscle",
+     "0.872",
+     "0.240",
+     "0.178"
+    ],
+    [
+     "lung",
+     "0.874",
+     "0.238",
+     "0.178"
+    ]
+   ]
+  },
+  "choices": [
+   "Linear attenuation coefficient decreases with increasing energy of X-rays.",
+   "Bone has the greatest decrease in X-rays absorption from low energy to high energy X-rays.",
+   "100 keV X-rays are the most suitable for X-ray radiography involving bone fractures.",
+   "The intensity of 20 keV X-rays is approximately reduced to 13% of its initial value after passing through 10 cm thick muscle."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$I = I_0e^{-\\mu x} = I_0e^{-0.872 \\times 10} = 1.6 \\times 10^{-4}I_0$: about 0.02%, not 13%. D is incorrect."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

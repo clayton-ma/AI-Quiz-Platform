@@ -1,0 +1,341 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "nq": {
+    "expr": "[2, 1, 2, 3, 1, 2, 1, 2, 3][ti]"
+   },
+   "B": {
+    "expr": "[0.97, 0.5, 0.4, 0.6, 1.2, 0.75, 0.85, 1.5, 0.45][ti]"
+   },
+   "v": {
+    "expr": "[19000000, 24000000, 30000000, 15000000, 20000000, 25000000, 32000000, 12000000, 22000000][ti]"
+   },
+   "F": {
+    "expr": "[5.9e-12, 1.9e-12, 3.8e-12, 4.3e-12, 3.8e-12, 6e-12, 4.4e-12, 5.8e-12, 4.8e-12][ti]"
+   },
+   "dir": {
+    "choice": [
+     1,
+     -1
+    ]
+   },
+   "q": {
+    "expr": "F/(B*v)"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "dir": 1
+  },
+  "stem": "A charged particle enters and leaves a magnetic field of uniform flux density ${{B|sfz(2)}}$ T {{dir == 1 ? 'out of' : 'into'}} the paper along the path shown: it enters moving up-right at 30° to the boundary and curves round (concave downward) to leave down-right. It experiences a magnetic force of $ {{F|sci(2)}} $ N within the magnetic field. Given that the speed of the particle is $ {{v|sci(2)}} $ m s⁻¹, find its charge.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.5,
+    8.6,
+    -1.2,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      0.4
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      1
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      1.6
+     ],
+     "text": "{{dir == 1 ? '•' : '×'}}"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       -0.2,
+       -0.9
+      ],
+      [
+       0.75,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      3,
+      -1.6
+     ],
+     "r": 2.6,
+     "from": 30,
+     "to": 150
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.25,
+      -0.3
+     ],
+     "to": [
+      6.2,
+      -0.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.25
+     ],
+     "text": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      -0.6
+     ],
+     "text": "charged particle"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.35
+     ],
+     "text": "uniform magnetic field"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$ {{-q|sci(2)}} $ C",
+   "$ +{{q|sci(2)}} $ C",
+   "$ {{-2*q|sci(2)}} $ C",
+   "$ +{{2*q|sci(2)}} $ C"
+  ],
+  "correct": "dir == 1 ? 1 : 0",
+  "order": "fixed",
+  "steps": [
+   "Inside the field the velocity is perpendicular to B, so $F = qvB$ (the 30° is the entry angle to the boundary, not the angle between v and B).",
+   "$q = \\dfrac{F}{Bv} = \\dfrac{ {{F|sci(2)}} }{ {{B}} \\times {{v|sci(2)}} } = {{q|sci(2)}}$ C",
+   "The path bends towards the bottom of the page. At the top of the arc the velocity is to the right and the force is downward; with the field {{dir == 1 ? 'out of' : 'into'}} the paper, Fleming’s left-hand rule shows the charge is {{dir == 1 ? 'positive' : 'negative'}}."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}
