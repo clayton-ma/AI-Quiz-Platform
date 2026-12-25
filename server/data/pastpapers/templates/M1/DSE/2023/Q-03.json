@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     40
+    ]
+   },
+   "An": {
+    "expr": "[9, 9, 3, 7, 7, 3, 3, 9, 9, 3, 3, 3, 2, 9, 7, 11, 3, 2, 7, 7, 3, 9, 2, 2, 11, 11, 9, 9, 2, 2, 7, 2, 3, 7, 7, 3, 3, 3, 7, 9][i]"
+   },
+   "Ad": {
+    "expr": "[20, 20, 5, 10, 10, 5, 10, 20, 20, 10, 10, 10, 5, 20, 10, 20, 10, 5, 10, 20, 5, 20, 5, 5, 20, 20, 20, 20, 5, 5, 10, 5, 10, 10, 10, 5, 5, 5, 20, 20][i]"
+   },
+   "Ccn": {
+    "expr": "[4, 4, 5, 2, 5, 1, 4, 2, 4, 5, 4, 1, 4, 2, 4, 3, 7, 7, 1, 8, 7, 5, 6, 2, 8, 2, 2, 4, 6, 8, 3, 4, 3, 6, 3, 3, 4, 4, 5, 2][i]"
+   },
+   "Ccd": {
+    "expr": "[7, 9, 9, 5, 7, 9, 5, 7, 7, 7, 7, 9, 9, 9, 7, 5, 9, 9, 5, 9, 9, 9, 7, 7, 9, 5, 5, 5, 7, 9, 7, 5, 5, 7, 7, 5, 5, 9, 9, 5][i]"
+   },
+   "Yn": {
+    "expr": "[14, 44, 21, 10, 15, 6, 35, 14, 55, 49, 7, 21, 54, 6, 6, 35, 7, 3, 15, 81, 8, 3, 63, 21, 63, 40, 10, 55, 63, 3, 3, 45, 10, 30, 1, 10, 40, 36, 27, 20][i]"
+   },
+   "Yd": {
+    "expr": "[41, 89, 47, 59, 37, 19, 62, 59, 82, 71, 16, 34, 89, 13, 19, 57, 13, 7, 67, 88, 11, 7, 76, 43, 74, 73, 19, 94, 74, 5, 16, 59, 13, 41, 7, 43, 67, 91, 55, 47][i]"
+   },
+   "Ran": {
+    "expr": "[27, 1, 4, 21, 1, 8, 3, 9, 27, 3, 9, 4, 2, 7, 3, 11, 1, 4, 14, 7, 2, 1, 2, 2, 11, 33, 27, 9, 2, 2, 2, 2, 3, 1, 2, 6, 3, 1, 7, 27][i]"
+   },
+   "Rad": {
+    "expr": "[140, 4, 15, 50, 5, 15, 50, 28, 140, 35, 70, 15, 9, 20, 10, 50, 15, 45, 25, 180, 15, 5, 35, 7, 180, 100, 100, 100, 35, 45, 5, 25, 25, 10, 5, 25, 25, 3, 45, 100][i]"
+   },
+   "Rbn": {
+    "expr": "[2, 4, 7, 2, 5, 8, 1, 2, 5, 3, 1, 8, 4, 6, 6, 7, 1, 1, 7, 9, 8, 3, 6, 5, 7, 8, 6, 3, 6, 1, 4, 3, 4, 10, 2, 2, 4, 6, 3, 4][i]"
+   },
+   "Rbd": {
+    "expr": "[11, 9, 13, 7, 11, 13, 9, 11, 7, 11, 7, 13, 7, 11, 13, 9, 9, 9, 13, 13, 9, 11, 13, 11, 9, 9, 11, 13, 11, 9, 13, 7, 7, 11, 9, 11, 9, 11, 13, 11][i]"
+   },
+   "Rcn": {
+    "expr": "[7, 55, 36, 75, 18, 30, 70, 7, 11, 392, 7, 105, 81, 5, 21, 10, 8, 12, 90, 9, 2, 8, 49, 63, 9, 5, 25, 275, 35, 3, 9, 15, 5, 1, 7, 10, 25, 15, 18, 35][i]"
+   },
+   "Rcd": {
+    "expr": "[11, 91, 101, 173, 73, 43, 97, 9, 29, 557, 9, 118, 137, 7, 73, 43, 11, 19, 181, 23, 23, 13, 101, 85, 53, 27, 43, 509, 79, 5, 22, 29, 8, 23, 16, 21, 79, 37, 25, 53][i]"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "A driver can choose either tunnel $X$ or tunnel $Y$ to go from a city to another city. A driver can choose either cash or electronic means to pay the tunnel fee. The probability that a driver chooses tunnel $X$ is ${{texfrac(An, Ad)}}$. Given that a driver chooses tunnel $X$, the probability that the driver pays by cash is ${{texfrac(Ccn, Ccd)}}$. Given that a driver pays by electronic means, the probability that the driver chooses tunnel $Y$ is ${{texfrac(Yn, Yd)}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the probability that a driver chooses tunnel $X$ and pays by electronic means.",
+    "answer": "${{texfrac(Ran, Rad)}}$",
+    "steps": [
+     "The required probability $=\\left({{texfrac(An, Ad)}}\\right)\\left(1-{{texfrac(Ccn, Ccd)}}\\right)={{texfrac(Ran, Rad)}}\\approx {{Ran/Rad|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Given that a driver chooses tunnel $Y$, find the probability that the driver pays by electronic means.",
+    "answer": "${{texfrac(Rbn, Rbd)}}$",
+    "steps": [
+     "$P(\\text{electronic}\\mid Y)P(Y)=P(Y\\mid\\text{electronic})P(\\text{electronic})$",
+     "$P(\\text{electronic}\\mid Y)\\left(1-{{texfrac(An, Ad)}}\\right)=\\left({{texfrac(Yn, Yd)}}\\right)\\left({{texfrac(Ran, Rad)}}+\\left(1-{{texfrac(An, Ad)}}\\right)P(\\text{electronic}\\mid Y)\\right)$",
+     "$P(\\text{electronic}\\mid Y)={{texfrac(Rbn, Rbd)}}\\approx {{Rbn/Rbd|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Given that a driver pays by cash, find the probability that the driver chooses tunnel $Y$.",
+    "answer": "${{texfrac(Rcn, Rcd)}}$",
+    "steps": [
+     "The required probability $=\\dfrac{P(Y\\text{ and cash})}{P(\\text{cash})}=\\dfrac{\\left(1-{{texfrac(An, Ad)}}\\right)\\left(1-{{texfrac(Rbn, Rbd)}}\\right)}{\\left({{texfrac(An, Ad)}}\\right)\\left({{texfrac(Ccn, Ccd)}}\\right)+\\left(1-{{texfrac(An, Ad)}}\\right)\\left(1-{{texfrac(Rbn, Rbd)}}\\right)}$",
+     "$={{texfrac(Rcn, Rcd)}}\\approx {{Rcn/Rcd|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

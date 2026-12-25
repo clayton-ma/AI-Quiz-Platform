@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "d": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "z": {
+    "choice": [
+     0.84,
+     1.11,
+     1.28,
+     1.5,
+     1.65
+    ]
+   },
+   "lam": {
+    "expr": "60*m"
+   },
+   "half": {
+    "expr": "ztable(z)"
+   },
+   "pr": {
+    "expr": "round(2*half, 4)"
+   },
+   "bound": {
+    "expr": "lam*z^2/d^2"
+   },
+   "nmin": {
+    "expr": "floor(bound) + 1"
+   }
+  },
+  "original": {
+   "m": 3,
+   "d": 2,
+   "z": 1.11
+  },
+  "constraints": [
+   "not isInteger(round(bound, 6))"
+  ],
+  "stem": "The number of customers in a coffee shop follows a Poisson distribution with a mean of ${{m}}$ per minute. Let $X$ be the number of customers in the coffee shop in an hour.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the values of $E(X)$ and $\\mathrm{Var}(X)$.",
+    "answer": "$E(X)={{lam}}$, $\\mathrm{Var}(X)={{lam}}$",
+    "steps": [
+     "$E(X)=({{m}})(60)={{lam}}$",
+     "$\\mathrm{Var}(X)=E(X)={{lam}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Let $\\overline{X}$ be the mean of $n$ independent random observations of $X$. Find the least value of $n$ such that the estimated value of $P({{lam - d}}\\le\\overline{X}\\le {{lam + d}})$ using central limit theorem is greater than ${{pr}}$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "By central limit theorem, $\\overline{X}\\sim N\\left({{lam}},\\ \\dfrac{ {{lam}} }{n}\\right)$.",
+     "$P\\left(\\dfrac{ {{lam - d}}-{{lam}} }{\\sqrt{\\frac{ {{lam}} }{n}}}\\le Z\\le\\dfrac{ {{lam + d}}-{{lam}} }{\\sqrt{\\frac{ {{lam}} }{n}}}\\right)>{{pr}}$, so $P\\left(0\\le Z\\le {{d|coef}}\\sqrt{\\dfrac{n}{ {{lam}} }}\\right)>{{half}}$",
+     "${{d|coef}}\\sqrt{\\dfrac{n}{ {{lam}} }}>{{z}}$, so $n>{{bound|dp(4)}}$",
+     "The least value of $n$ is ${{nmin}}$."
+    ]
+   }
+  ]
+ }
+}

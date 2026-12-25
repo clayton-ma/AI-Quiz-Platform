@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     15
+    ]
+   },
+   "p": {
+    "expr": "[1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 0, 0, 0, 0][i]"
+   },
+   "q": {
+    "expr": "[2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2][i]"
+   },
+   "X": {
+    "expr": "[9, 8, 10, 12, 16, 21, 25, 27, 21, 25, 27, 3, 5, 8, 9][i]"
+   },
+   "EP": {
+    "expr": "p == 0 ? '1' : (p == 1 ? 'e' : concat('e^{', string(p), '}'))"
+   },
+   "EQ": {
+    "expr": "q == 1 ? 'e' : concat('e^{', string(q), '}')"
+   },
+   "s": {
+    "expr": "p + q"
+   },
+   "pr": {
+    "expr": "p*q"
+   },
+   "CS": {
+    "expr": "s == 2 ? '' : texfrac(s, 2)"
+   },
+   "PRL": {
+    "expr": "pr == 0 ? '' : concat('+', string(pr), '\\\\ln ', string(X))"
+   },
+   "FAC": {
+    "expr": "p == 0 ? concat('\\\\ln x(\\\\ln x-', string(q), ')') : concat('(\\\\ln x-', string(p), ')(\\\\ln x-', string(q), ')')"
+   },
+   "L": {
+    "expr": "log(X)"
+   },
+   "Fp": {
+    "expr": "p^3/3 - s*p^2/2 + pr*p"
+   },
+   "Fq": {
+    "expr": "q^3/3 - s*q^2/2 + pr*q"
+   },
+   "FL": {
+    "expr": "L^3/3 - s*L^2/2 + pr*L"
+   },
+   "area": {
+    "expr": "2*Fp - 2*Fq + FL"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "constraints": [
+   "L > q"
+  ],
+  "stem": "Consider the curve $\\Gamma:\\ y=\\dfrac{(\\ln x)^2{{-s|signed}}\\ln x{{pr == 0 ? '' : concat('+', string(pr))}}}{x}$, where $x>0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express the $x$-intercept(s) of $\\Gamma$ in terms of $e$.",
+    "answer": "${{EP}}$ and ${{EQ}}$",
+    "steps": [
+     "$(\\ln x)^2{{-s|signed}}\\ln x{{pr == 0 ? '' : concat('+', string(pr))}}=0$, so ${{FAC}}=0$",
+     "$\\ln x={{p}}$ or ${{q}}$, so $x={{EP}}$ or ${{EQ}}$. The $x$-intercepts of $\\Gamma$ are ${{EP}}$ and ${{EQ}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Find the area of the region bounded by $\\Gamma$, the $x$-axis and the straight lines $x=1$ and $x={{X}}$.",
+    "answer": "$\\dfrac{(\\ln {{X}})^3}{3}-{{CS}}(\\ln {{X}})^2{{PRL}}+{{texfrac((q - p)^3, 3)}}$",
+    "steps": [
+     "Let $u=\\ln x$. So, $\\dfrac{du}{dx}=\\dfrac{1}{x}$.",
+     "The required area $=\\displaystyle{{p == 0 ? '' : concat('\\\\int_1^{', EP, '}y\\\\,dx')}}-\\int_{ {{EP}} }^{ {{EQ}} }y\\,dx+\\int_{ {{EQ}} }^{ {{X}} }y\\,dx={{p == 0 ? '' : concat('\\\\int_0^{', string(p), '}f(u)\\\\,du')}}-\\int_{ {{p}} }^{ {{q}} }f(u)\\,du+\\int_{ {{q}} }^{\\ln {{X}}}f(u)\\,du$, where $f(u)={{poly('u', 1, -s, pr)}}$",
+     "$=\\displaystyle{{p == 0 ? '' : concat('\\\\left[F(u)\\\\right]_0^{', string(p), '}')}}-\\left[F(u)\\right]_{ {{p}} }^{ {{q}} }+\\left[F(u)\\right]_{ {{q}} }^{\\ln {{X}}}$, where $F(u)=\\dfrac{u^3}{3}-{{CS}}u^2{{pr == 0 ? '' : concat('+', string(pr), 'u')}}$",
+     "$=\\dfrac{(\\ln {{X}})^3}{3}-{{CS}}(\\ln {{X}})^2{{PRL}}+{{texfrac((q - p)^3, 3)}}\\approx {{area|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

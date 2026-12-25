@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "T": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "w0": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "A1": {
+    "expr": "T^2 + 1"
+   },
+   "BT": {
+    "expr": "b^T"
+   },
+   "chg": {
+    "expr": "sqrt(2)/4*log((T^2 + 1 - T*sqrt(2))/(T^2 + 1 + T*sqrt(2))) + (1 - b^(-T))/log(b)"
+   },
+   "lim": {
+    "expr": "w0 + 1/log(b)"
+   }
+  },
+  "original": {
+   "b": 3,
+   "T": 2,
+   "w0": 5
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Let $u=\\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}$. Find a polynomial $p(t)$ such that $\\dfrac{du}{dt}=\\dfrac{p(t)}{(t^2+\\sqrt{2}t+1)^2}$.",
+    "answer": "$p(t)=2\\sqrt{2}(t^2-1)$",
+    "steps": [
+     "$\\dfrac{du}{dt}=\\dfrac{(t^2+\\sqrt{2}t+1)(2t-\\sqrt{2})-(t^2-\\sqrt{2}t+1)(2t+\\sqrt{2})}{(t^2+\\sqrt{2}t+1)^2}=\\dfrac{2\\sqrt{2}(t^2-1)}{(t^2+\\sqrt{2}t+1)^2}$",
+     "$\\therefore p(t)=2\\sqrt{2}(t^2-1)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Using integration by substitution and the identity $t^4+1=(t^2+\\sqrt{2}t+1)(t^2-\\sqrt{2}t+1)$, find $\\displaystyle\\int\\frac{t^2-1}{t^4+1}\\,dt$.",
+    "answer": "$\\dfrac{\\sqrt{2}}{4}\\ln\\left|\\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}\\right|+C$",
+    "steps": [
+     "$\\displaystyle\\int\\frac{t^2-1}{t^4+1}\\,dt=\\frac{1}{2\\sqrt{2}}\\int\\left(\\frac{t^2+\\sqrt{2}t+1}{t^2-\\sqrt{2}t+1}\\right)\\frac{2\\sqrt{2}(t^2-1)}{(t^2+\\sqrt{2}t+1)^2}\\,dt=\\frac{\\sqrt{2}}{4}\\int\\frac{1}{u}\\,du$",
+     "$=\\dfrac{\\sqrt{2}}{4}\\ln|u|+C=\\dfrac{\\sqrt{2}}{4}\\ln\\left|\\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}\\right|+C$, where $C$ is a constant"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "A researcher studies the weight of a substance in an experiment. Let $W(t)$ (in g) be the weight of the substance at time $t$, where $t\\ (t\\ge 0)$ is the number of hours elapsed since the study begins. The researcher models the rate of change of the weight of the substance by $W'(t)=\\dfrac{t^2-1}{t^4+1}+\\left(\\dfrac{1}{ {{b}} }\\right)^t$. Find the change in the weight of the substance from $t=0$ to $t={{T}}$.",
+    "answer": "$\\left(\\dfrac{\\sqrt{2}}{4}\\ln\\left(\\dfrac{ {{A1}}-{{T|coef}}\\sqrt{2}}{ {{A1}}+{{T|coef}}\\sqrt{2}}\\right)+\\dfrac{ {{BT - 1}} }{ {{BT}}\\ln {{b}} }\\right)$ g",
+    "steps": [
+     "The required change $=\\displaystyle\\int_0^{ {{T}} }\\left(\\frac{t^2-1}{t^4+1}+\\left(\\frac{1}{ {{b}} }\\right)^t\\right)dt=\\left[\\frac{\\sqrt{2}}{4}\\ln\\left(\\frac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}\\right)-\\frac{1}{\\ln {{b}} }\\left(\\frac{1}{ {{b}} }\\right)^t\\right]_0^{ {{T}} }$",
+     "$=\\dfrac{\\sqrt{2}}{4}\\ln\\left(\\dfrac{ {{A1}}-{{T|coef}}\\sqrt{2}}{ {{A1}}+{{T|coef}}\\sqrt{2}}\\right)+\\dfrac{ {{BT - 1}} }{ {{BT}}\\ln {{b}} }\\approx {{chg|dp(4)}}$ g"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "It is given that $W(0)={{w0}}$. Estimate the weight of the substance after a very long time.",
+    "answer": "$\\left({{w0}}+\\dfrac{1}{\\ln {{b}} }\\right)$ g",
+    "steps": [
+     "$W(t)=\\dfrac{\\sqrt{2}}{4}\\ln\\left(\\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}\\right)-\\dfrac{1}{\\ln {{b}} }\\left(\\dfrac{1}{ {{b}} }\\right)^t+C$",
+     "$W(0)={{w0}}$: $0-\\dfrac{1}{\\ln {{b}} }+C={{w0}}$, so $C={{w0}}+\\dfrac{1}{\\ln {{b}} }$",
+     "$\\displaystyle\\lim_{t\\to\\infty}W(t)=\\frac{\\sqrt{2}}{4}\\ln\\left(\\frac{1-0+0}{1+0+0}\\right)-\\frac{1}{\\ln {{b}} }(0)+{{w0}}+\\frac{1}{\\ln {{b}} }={{w0}}+\\frac{1}{\\ln {{b}} }\\approx {{lim|dp(4)}}$ g"
+    ]
+   }
+  ]
+ }
+}

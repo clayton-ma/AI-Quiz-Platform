@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     0.02,
+     0.04,
+     0.05,
+     0.1
+    ]
+   },
+   "q": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   },
+   "m": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "r": {
+    "expr": "round(100*s, 4)"
+   },
+   "inv": {
+    "expr": "round(1/s, 4)"
+   },
+   "Pv": {
+    "expr": "10^q"
+   },
+   "rate": {
+    "expr": "round(10^q*s*m, 4)"
+   },
+   "R1": {
+    "expr": "round(10^q*s, 4)"
+   }
+  },
+  "original": {
+   "s": 0.05,
+   "q": 4,
+   "m": 2
+  },
+  "stem": "The principal $\\$P$ is deposited into a bank at an interest rate of $r\\%$ per annum, where $r$ is a constant. The amount $\\$A$ is modelled by $A=Pe^{\\frac{rt}{100}}$, where $t\\ (t\\ge 0)$ is the number of years elapsed since the principal is deposited into the bank.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express $\\ln A$ as a linear function of $t$.",
+    "answer": "$\\ln A=\\dfrac{r}{100}t+\\ln P$",
+    "steps": [
+     "$\\ln A=\\ln P+\\ln e^{\\frac{rt}{100}}=\\dfrac{r}{100}t+\\ln P$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "It is given that the slope and the intercept on the vertical axis of the graph of the linear function obtained in (a) are ${{s}}$ and ${{q}}\\ln 10$ respectively. When $t=k$, the amount is $\\${{m}}P$. Find the exact value of $k$.",
+    "answer": "$k={{inv}}\\ln {{m}}$",
+    "steps": [
+     "$\\dfrac{r}{100}={{s}}$, so $r={{r}}$ and $A=Pe^{ {{s}}t}$",
+     "${{m}}P=Pe^{ {{s}}k}$, so $\\ln {{m}}={{s}}k$ and $k={{inv}}\\ln {{m}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find the rate of change of the amount when $t=k$.",
+    "answer": "$\\${{rate}}$ per year",
+    "steps": [
+     "$\\ln P={{q}}\\ln 10$, so $P={{Pv}}$",
+     "$\\dfrac{dA}{dt}={{Pv}}({{s}})e^{ {{s}}t}={{R1}}e^{ {{s}}t}$",
+     "When $t={{inv}}\\ln {{m}}$, $\\dfrac{dA}{dt}={{R1}}({{m}})={{rate}}$. The required rate of change of the amount is $\\${{rate}}$ per year."
+    ]
+   }
+  ]
+ }
+}

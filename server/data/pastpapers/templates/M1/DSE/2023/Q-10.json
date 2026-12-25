@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     2.5,
+     4
+    ],
+    "step": 0.1
+   },
+   "N": {
+    "choice": [
+     15,
+     20,
+     25
+    ]
+   },
+   "p": {
+    "expr": "1 - poissoncdf(lam, 4)"
+   },
+   "b": {
+    "expr": "binomcdf(N, p, 3)"
+   },
+   "q5": {
+    "expr": "poissonpdf(lam, 5)"
+   },
+   "c": {
+    "expr": "combinations(N, 3)*q5^3*(1 - p)^(N - 3)"
+   },
+   "p1": {
+    "expr": "poissonpdf(lam, 15)"
+   },
+   "p2": {
+    "expr": "2*(poissonpdf(lam, 5)*poissonpdf(lam, 10) + poissonpdf(lam, 6)*poissonpdf(lam, 9) + poissonpdf(lam, 7)*poissonpdf(lam, 8))"
+   },
+   "d": {
+    "expr": "(N*p1*(1 - p)^(N - 1) + combinations(N, 2)*p2*(1 - p)^(N - 2) + c)/b"
+   }
+  },
+  "original": {
+   "lam": 3.2,
+   "N": 20
+  },
+  "stem": "There are ${{N}}$ telephonists on duty for a donation hotline in a charity show. For each telephonist, the number of calls received follows a Poisson distribution with a mean of ${{lam}}$ per minute. If the number of calls received by a telephonist exceeds $4$ in a minute, the telephonist is regarded as busy in that minute.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that a certain telephonist is busy in a minute.",
+    "answer": "${{p|dp(4)}}$",
+    "steps": [
+     "The required probability $=1-\\left(\\dfrac{ {{lam}}^0e^{-{{lam}}}}{0!}+\\dfrac{ {{lam}}^1e^{-{{lam}}}}{1!}+\\dfrac{ {{lam}}^2e^{-{{lam}}}}{2!}+\\dfrac{ {{lam}}^3e^{-{{lam}}}}{3!}+\\dfrac{ {{lam}}^4e^{-{{lam}}}}{4!}\\right)\\approx {{p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that no more than $3$ telephonists are busy in a minute.",
+    "answer": "${{b|dp(4)}}$",
+    "steps": [
+     "Let $p$ be the probability in (a).",
+     "The required probability $=C^{ {{N}} }_0p^0(1-p)^{ {{N}} }+C^{ {{N}} }_1p^1(1-p)^{ {{N - 1}} }+C^{ {{N}} }_2p^2(1-p)^{ {{N - 2}} }+C^{ {{N}} }_3p^3(1-p)^{ {{N - 3}} }\\approx {{b|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the probability that exactly $3$ telephonists are busy in a minute and the total number of calls received by these busy telephonists in that minute is $15$.",
+    "answer": "${{c|dp(4)}}$",
+    "steps": [
+     "Each of the 3 busy telephonists must receive exactly 5 calls.",
+     "The required probability $=C^{ {{N}} }_3\\left(\\dfrac{ {{lam}}^5e^{-{{lam}}}}{5!}\\right)^3(1-p)^{ {{N - 3}} }\\approx {{c|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 4,
+    "text": "Given that no more than $3$ telephonists are busy in a minute, find the probability that the total number of calls received by these busy telephonists in that minute is $15$.",
+    "answer": "${{d|dp(4)}}$",
+    "steps": [
+     "Let $p_1=\\dfrac{ {{lam}}^{15}e^{-{{lam}}}}{15!}$ and $p_2=2\\left(\\dfrac{ {{lam}}^5e^{-{{lam}}}}{5!}\\right)\\left(\\dfrac{ {{lam}}^{10}e^{-{{lam}}}}{10!}\\right)+2\\left(\\dfrac{ {{lam}}^6e^{-{{lam}}}}{6!}\\right)\\left(\\dfrac{ {{lam}}^9e^{-{{lam}}}}{9!}\\right)+2\\left(\\dfrac{ {{lam}}^7e^{-{{lam}}}}{7!}\\right)\\left(\\dfrac{ {{lam}}^8e^{-{{lam}}}}{8!}\\right)$.",
+     "The required probability $\\approx\\dfrac{C^{ {{N}} }_1p_1(1-p)^{ {{N - 1}} }+C^{ {{N}} }_2p_2(1-p)^{ {{N - 2}} }+{{c|dp(9)}}}{ {{b|dp(9)}} }\\approx {{d|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "k": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "S6": {
+    "expr": "s^6"
+   },
+   "S12": {
+    "expr": "s^12"
+   },
+   "x16": {
+    "expr": "(9 - sqrt(73))/4"
+   },
+   "x1": {
+    "expr": "x16^(1/6)"
+   },
+   "slope": {
+    "expr": "k/s^4*3*x1^2*(1 - x16)/(1 + x16)^2"
+   }
+  },
+  "original": {
+   "s": 1,
+   "k": 1
+  },
+  "stem": "Define $g(x)=\\dfrac{ {{k|coef}}x^3}{ {{S6}}+x^6}$ for all real numbers $x$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Solve the equation $g'(x)=0$.",
+    "answer": "$x=-{{s}}$, $x=0$ or $x={{s}}$",
+    "steps": [
+     "$g'(x)=\\dfrac{({{S6}}+x^6)({{3*k}}x^2)-{{k|coef}}x^3(6x^5)}{({{S6}}+x^6)^2}=\\dfrac{ {{3*k}}x^2({{S6}}-x^6)}{({{S6}}+x^6)^2}=0$",
+     "$x^2({{S6}}-x^6)=0$, so $x=-{{s}}$, $x=0$ or $x={{s}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Does $g(x)$ attain its extreme value at $x=0$? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$g'(x)>0$ for $-{{s}}<x<0$ and $g'(x)>0$ for $0<x<{{s}}$.",
+     "Thus, $g(x)$ does not attain its extreme value at $x=0$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 5,
+    "text": "Find the greatest value and the least value of $g(x)$.",
+    "answer": "Greatest value ${{texfrac(k, 2*s^3)}}$, least value $-{{texfrac(k, 2*s^3)}}$",
+    "steps": [
+     "$g'(x)<0$ for $x<-{{s}}$ and $g'(x)>0$ for $-{{s}}<x<0$, so $g(x)$ attains its minimum value $g(-{{s}})=-{{texfrac(k, 2*s^3)}}$.",
+     "$g'(x)>0$ for $0<x<{{s}}$ and $g'(x)<0$ for $x>{{s}}$, so $g(x)$ attains its maximum value $g({{s}})={{texfrac(k, 2*s^3)}}$.",
+     "$\\displaystyle\\lim_{x\\to+\\infty}g(x)=\\lim_{x\\to+\\infty}\\frac{\\frac{ {{k}} }{x^3}}{\\frac{ {{S6}} }{x^6}+1}=0$ and $\\displaystyle\\lim_{x\\to-\\infty}g(x)=0$",
+     "Since $-{{texfrac(k, 2*s^3)}}<0<{{texfrac(k, 2*s^3)}}$, the greatest value of $g(x)$ is ${{texfrac(k, 2*s^3)}}$ and the least value of $g(x)$ is $-{{texfrac(k, 2*s^3)}}$."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 4,
+    "text": "Find the greatest slope of the tangent to the curve $y=g(x)$, where $0<x<{{s}}$.",
+    "answer": "${{texfrac(k, 24*s^4)}}\\left(\\dfrac{12881+2117\\sqrt{73}}{2}\\right)^{\\frac{1}{3}}$",
+    "steps": [
+     "$\\dfrac{d}{dx}g'(x)=\\dfrac{ {{6*k*S6}}x(2x^{12}-{{9*S6}}x^6+{{S12}})}{({{S6}}+x^6)^3}$",
+     "$\\dfrac{d}{dx}g'(x)=0$ gives $x=0$ or $x^6={{S6 == 1 ? '' : string(S6)}}\\left(\\dfrac{9\\pm\\sqrt{73}}{4}\\right)$. Since $0<x<{{s}}$, $x={{s|coef}}\\left(\\dfrac{9-\\sqrt{73}}{4}\\right)^{\\frac{1}{6}}$.",
+     "$\\dfrac{d}{dx}g'(x)>0$ for $0<x<{{s|coef}}\\left(\\frac{9-\\sqrt{73}}{4}\\right)^{\\frac{1}{6}}$ and $<0$ for ${{s|coef}}\\left(\\frac{9-\\sqrt{73}}{4}\\right)^{\\frac{1}{6}}<x<{{s}}$, so $g'(x)$ attains its greatest value there.",
+     "The greatest slope $=g'\\left({{s|coef}}\\left(\\dfrac{9-\\sqrt{73}}{4}\\right)^{\\frac{1}{6}}\\right)={{texfrac(k, 24*s^4)}}\\left(\\dfrac{12881+2117\\sqrt{73}}{2}\\right)^{\\frac{1}{3}}\\approx {{slope|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

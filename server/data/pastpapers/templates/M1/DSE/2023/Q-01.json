@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a1": {
+    "choice": [
+     -1,
+     -2
+    ]
+   },
+   "v3": {
+    "choice": [
+     3,
+     4
+    ]
+   },
+   "v4": {
+    "choice": [
+     6,
+     7
+    ]
+   },
+   "n": {
+    "int": [
+     0,
+     "v3 - 1"
+    ]
+   },
+   "p1": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.3,
+     0.4
+    ]
+   },
+   "p4": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "k": {
+    "expr": "round(1 - p1 - p2 - p4, 2)"
+   },
+   "D": {
+    "expr": "round(p1*a1 + k*v3 + p4*v4, 4)"
+   },
+   "Cq": {
+    "expr": "round(p1*a1^2 + k*v3^2 + p4*v4^2, 4)"
+   },
+   "A2": {
+    "expr": "round(p2 - p2^2, 4)"
+   },
+   "A1": {
+    "expr": "round(-2*p2*D, 4)"
+   },
+   "A0": {
+    "expr": "round(Cq - D^2, 4)"
+   },
+   "V": {
+    "expr": "round(A2*n^2 + A1*n + A0, 4)"
+   },
+   "r2n": {
+    "expr": "round((2*p2*D - n*A2)*10000)"
+   },
+   "r2d": {
+    "expr": "round(A2*10000)"
+   },
+   "EX2": {
+    "expr": "round(p1*a1^2 + p2*n^2 + k*v3^2 + p4*v4^2, 4)"
+   },
+   "EX4": {
+    "expr": "round(p1*a1^4 + p2*n^4 + k*v3^4 + p4*v4^4, 4)"
+   },
+   "VX2": {
+    "expr": "round(EX4 - EX2^2, 4)"
+   },
+   "ans": {
+    "expr": "round(100*VX2, 2)"
+   }
+  },
+  "original": {
+   "a1": -1,
+   "v3": 3,
+   "v4": 6,
+   "n": 2,
+   "p1": 0.1,
+   "p2": 0.3,
+   "p4": 0.2
+  },
+  "constraints": [
+   "k >= 0.2",
+   "not isInteger(round(r2n/r2d, 6))",
+   "r2n != 0"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant and $n$ is an integer.",
+  "table": {
+   "header": [
+    "$x$",
+    "${{a1}}$",
+    "$n$",
+    "${{v3}}$",
+    "${{v4}}$"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p1}}$",
+     "${{p2}}$",
+     "$k$",
+     "${{p4}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $k$. Hence express $\\mathrm{Var}(X)$ in terms of $n$.",
+    "answer": "$k={{k}}$, $\\mathrm{Var}(X)={{poly('n', A2, A1, A0)}}$",
+    "steps": [
+     "${{p1}}+{{p2}}+k+{{p4}}=1$, so $k={{k}}$",
+     "$E(X)=({{p1}})({{a1}})+{{p2}}n+({{k}})({{v3}})+({{p4}})({{v4}})={{poly('n', p2, D)}}$",
+     "$E(X^2)=({{p1}})({{a1}})^2+{{p2}}n^2+({{k}})({{v3}}^2)+({{p4}})({{v4}}^2)={{poly('n', p2, 0, Cq)}}$",
+     "$\\mathrm{Var}(X)=E(X^2)-(E(X))^2={{poly('n', p2, 0, Cq)}}-({{poly('n', p2, D)}})^2={{poly('n', A2, A1, A0)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "It is given that $\\mathrm{Var}(X)={{V}}$. Find $\\mathrm{Var}(10X^2-9)$.",
+    "answer": "${{ans}}$",
+    "steps": [
+     "${{poly('n', A2, A1, A0)}}={{V}}$, so $n={{n}}$ or $n={{texfrac(r2n, r2d)}}$ (rejected, since $n$ is an integer).",
+     "$\\mathrm{Var}(X^2)=E(X^4)-(E(X^2))^2=({{p1}})({{a1}})^4+({{p2}})({{n}}^4)+({{k}})({{v3}}^4)+({{p4}})({{v4}}^4)-{{EX2}}^2={{VX2}}$",
+     "$\\mathrm{Var}(10X^2-9)=100\\,\\mathrm{Var}(X^2)={{ans}}$"
+    ]
+   }
+  ]
+ }
+}

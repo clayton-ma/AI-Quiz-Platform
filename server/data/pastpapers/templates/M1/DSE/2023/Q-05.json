@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "m": {
+    "choice": [
+     3,
+     6,
+     9
+    ]
+   },
+   "bs": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "K": {
+    "expr": "-4*a^3 + 4*m/3"
+   },
+   "W": {
+    "expr": "-4*a*(1 - a)^3"
+   },
+   "val": {
+    "expr": "(W + 2*m*exp(2))*log(bs)"
+   }
+  },
+  "original": {
+   "a": 7,
+   "m": 3,
+   "bs": 2
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Expand $e^{2x}$ in ascending powers of $x$ as far as the term in $x^3$.",
+    "answer": "$1+2x+2x^2+\\dfrac{4}{3}x^3+\\cdots$",
+    "steps": [
+     "$e^{2x}=1+(2x)+\\dfrac{(2x)^2}{2!}+\\dfrac{(2x)^3}{3!}+\\cdots=1+2x+2x^2+\\dfrac{4}{3}x^3+\\cdots$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Let $y=(1-ax)^4+{{m}}e^{2x}$, where $a$ is a constant. It is given that the coefficient of $x^3$ in the expansion of $y$ is ${{K}}$. Find $a$.",
+    "answer": "$a={{a}}$",
+    "steps": [
+     "$(1-ax)^4=1-4ax+6a^2x^2-4a^3x^3+a^4x^4$",
+     "$-4a^3+{{m}}\\left(\\dfrac{4}{3}\\right)={{K}}$, so $a={{a}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "If $x={{bs}}^u$, find the value of $\\dfrac{dy}{du}$ when $u=0$.",
+    "answer": "$({{W}}+{{2*m}}e^2)\\ln {{bs}}$",
+    "steps": [
+     "$\\dfrac{dy}{dx}=4(1-{{a}}x)^3(-{{a}})+{{m}}e^{2x}(2)=-{{4*a}}(1-{{a}}x)^3+{{2*m}}e^{2x}$",
+     "$\\dfrac{dx}{du}={{bs}}^u\\ln {{bs}}$. When $u=0$, $x=1$.",
+     "$\\dfrac{dy}{du}=\\left(\\dfrac{dy}{dx}\\Big|_{x=1}\\right)\\left(\\dfrac{dx}{du}\\Big|_{u=0}\\right)=\\left(-{{4*a}}(1-{{a}})^3+{{2*m}}e^2\\right)({{bs}}^0\\ln {{bs}})$",
+     "$=({{W}}+{{2*m}}e^2)\\ln {{bs}}\\approx {{val|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

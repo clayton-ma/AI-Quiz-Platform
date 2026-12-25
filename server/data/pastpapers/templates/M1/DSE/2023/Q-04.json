@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     40
+    ]
+   },
+   "PAn": {
+    "expr": "[5, 1, 2, 1, 7, 1, 2, 2, 5, 5, 1, 1, 1, 1, 2, 2, 7, 3, 1, 1, 3, 3, 5, 5, 1, 1, 7, 1, 4, 6, 3, 3, 3, 7, 5, 1, 1, 4, 1, 1][i]"
+   },
+   "PAd": {
+    "expr": "[6, 7, 7, 3, 8, 6, 3, 5, 7, 6, 4, 7, 5, 5, 7, 5, 8, 4, 3, 7, 5, 7, 6, 8, 5, 8, 8, 8, 5, 7, 8, 5, 5, 8, 8, 3, 8, 7, 4, 5][i]"
+   },
+   "Bn": {
+    "expr": "[2, 5, 5, 7, 4, 1, 3, 1, 5, 4, 7, 1, 6, 2, 3, 1, 1, 4, 3, 4, 2, 4, 3, 2, 3, 2, 7, 2, 3, 1, 1, 7, 1, 3, 1, 1, 2, 2, 1, 2][i]"
+   },
+   "Bd": {
+    "expr": "[7, 7, 7, 8, 9, 8, 7, 4, 8, 5, 8, 7, 7, 9, 7, 8, 8, 7, 7, 5, 5, 5, 7, 5, 5, 3, 8, 9, 5, 5, 6, 9, 5, 7, 4, 5, 5, 5, 7, 3][i]"
+   },
+   "Un": {
+    "expr": "[37, 37, 39, 11, 67, 13, 17, 11, 25, 29, 29, 13, 31, 17, 29, 19, 57, 25, 13, 29, 19, 31, 19, 31, 17, 17, 63, 23, 23, 31, 23, 41, 17, 13, 23, 7, 19, 26, 5, 11][i]"
+   },
+   "Ud": {
+    "expr": "[42, 49, 49, 12, 72, 48, 21, 20, 28, 30, 32, 49, 35, 45, 49, 40, 64, 28, 21, 35, 25, 35, 21, 40, 25, 24, 64, 72, 25, 35, 48, 45, 25, 14, 32, 15, 40, 35, 14, 15][i]"
+   },
+   "ABn": {
+    "expr": "[5, 5, 10, 7, 7, 1, 2, 1, 25, 2, 7, 1, 6, 2, 6, 1, 7, 3, 1, 4, 6, 12, 5, 1, 3, 1, 49, 1, 12, 6, 1, 7, 3, 3, 5, 1, 1, 8, 1, 2][i]"
+   },
+   "ABd": {
+    "expr": "[21, 49, 49, 24, 18, 48, 7, 10, 56, 3, 32, 49, 35, 45, 49, 20, 64, 7, 7, 35, 25, 35, 14, 4, 25, 12, 64, 36, 25, 35, 16, 15, 25, 8, 32, 15, 20, 35, 28, 15][i]"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Let $A$ and $B$ be two events. Denote the complementary event of $A$ by $A'$. It is given that $P(B\\mid A')={{texfrac(Bn, Bd)}}$ and $P(A\\cup B)={{texfrac(Un, Ud)}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $P(A)$.",
+    "answer": "${{texfrac(PAn, PAd)}}$",
+    "steps": [
+     "$P(A\\cup B)=P(A)+P(A'\\cap B)=P(A)+P(B\\mid A')P(A')$",
+     "${{texfrac(Un, Ud)}}=P(A)+{{texfrac(Bn, Bd)}}(1-P(A))$",
+     "$P(A)={{texfrac(PAn, PAd)}}\\approx {{PAn/PAd|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "It is given that $A$ and $B$ are independent. Find $P(B)$.",
+    "answer": "${{texfrac(Bn, Bd)}}$",
+    "steps": [
+     "Since $A$ and $B$ are independent, $P(B)=P(B\\mid A')={{texfrac(Bn, Bd)}}\\approx {{Bn/Bd|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Determine whether $A$ and $B$ are mutually exclusive. Explain your answer.",
+    "answer": "Not mutually exclusive",
+    "steps": [
+     "$P(A\\cap B)=P(A)P(B)=\\left({{texfrac(PAn, PAd)}}\\right)\\left({{texfrac(Bn, Bd)}}\\right)={{texfrac(ABn, ABd)}}\\neq 0$",
+     "$\\therefore A$ and $B$ are not mutually exclusive."
+    ]
+   }
+  ]
+ }
+}

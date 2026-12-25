@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "L": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "w": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "U": {
+    "expr": "L + w"
+   },
+   "h": {
+    "expr": "w/4"
+   },
+   "x1": {
+    "expr": "L + h"
+   },
+   "x2": {
+    "expr": "L + 2*h"
+   },
+   "x3": {
+    "expr": "L + 3*h"
+   },
+   "est": {
+    "expr": "h/2*(cbrt(L^2*(L + c)) + cbrt(U^2*(U + c)) + 2*(cbrt(x1^2*(x1 + c)) + cbrt(x2^2*(x2 + c)) + cbrt(x3^2*(x3 + c))))"
+   }
+  },
+  "original": {
+   "c": 2,
+   "L": 1,
+   "w": 1
+  },
+  "stem": "Define $f(x)=x^{\\frac{2}{3}}(x+{{c}})^{\\frac{1}{3}}$ for all $x>0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the constants $A$ and $B$ such that $f'(x)=\\dfrac{Ax+B}{3x^{\\frac{1}{3}}(x+{{c}})^{\\frac{2}{3}}}$.",
+    "answer": "$A=3$, $B={{2*c}}$",
+    "steps": [
+     "$f'(x)=x^{\\frac{2}{3}}\\left(\\dfrac{1}{3}(x+{{c}})^{\\frac{-2}{3}}\\right)+(x+{{c}})^{\\frac{1}{3}}\\left(\\dfrac{2}{3}x^{\\frac{-1}{3}}\\right)=\\dfrac{x+2(x+{{c}})}{3x^{\\frac{1}{3}}(x+{{c}})^{\\frac{2}{3}}}=\\dfrac{3x+{{2*c}}}{3x^{\\frac{1}{3}}(x+{{c}})^{\\frac{2}{3}}}$",
+     "$\\therefore A=3$ and $B={{2*c}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find $f''(x)$.",
+    "answer": "$\\dfrac{-{{2*c^2}}}{9x^{\\frac{4}{3}}(x+{{c}})^{\\frac{5}{3}}}$",
+    "steps": [
+     "$f''(x)=\\dfrac{3x^{\\frac{1}{3}}(x+{{c}})^{\\frac{2}{3}}(3)-(3x+{{2*c}})\\left(x^{\\frac{1}{3}}\\left(\\frac{2}{3}\\right)(x+{{c}})^{\\frac{-1}{3}}+(x+{{c}})^{\\frac{2}{3}}\\left(\\frac{1}{3}\\right)x^{\\frac{-2}{3}}\\right)(3)}{9x^{\\frac{2}{3}}(x+{{c}})^{\\frac{4}{3}}}$",
+     "$=\\dfrac{9x(x+{{c}})-(3x+{{2*c}})(3x+{{c}})}{9x^{\\frac{4}{3}}(x+{{c}})^{\\frac{5}{3}}}=\\dfrac{-{{2*c^2}}}{9x^{\\frac{4}{3}}(x+{{c}})^{\\frac{5}{3}}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Using the trapezoidal rule with 4 sub-intervals, estimate $\\displaystyle\\int_{ {{L}} }^{ {{U}} }f(x)\\,dx$. Determine whether this estimate is an over-estimate or an under-estimate. Explain your answer.",
+    "answer": "${{est|dp(4)}}$; under-estimate",
+    "steps": [
+     "$\\displaystyle\\int_{ {{L}} }^{ {{U}} }f(x)\\,dx\\approx\\frac{1}{2}\\left(\\frac{ {{U}}-{{L}} }{4}\\right)\\left(f({{L}})+f({{U}})+2\\left(f({{x1}})+f({{x2}})+f({{x3}})\\right)\\right)\\approx {{est|dp(4)}}$",
+     "Since $f''(x)<0$ for ${{L}}\\le x\\le {{U}}$, the estimate is an under-estimate."
+    ]
+   }
+  ]
+ }
+}
