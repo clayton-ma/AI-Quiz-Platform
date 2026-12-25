@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Virtual images of an object formed by a single lens are always\n(1) erect.\n(2) on the opposite side of the lens to the object.\n(3) smaller than the object.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Virtual images are always erect and on the same side as the object. A convex lens (magnifying glass) gives a magnified virtual image, so they are not always smaller. (1) only."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "choice": [
+     1.6,
+     1.5,
+     2,
+     1.8
+    ]
+   },
+   "hX": {
+    "choice": [
+     1.2,
+     1,
+     1.5
+    ]
+   },
+   "hY": {
+    "choice": [
+     2.1,
+     2,
+     2.4
+    ]
+   },
+   "dX": {
+    "expr": "sqrt(w^2 + hX^2)"
+   },
+   "dY": {
+    "expr": "sqrt(w^2 + hY^2)"
+   },
+   "R": {
+    "expr": "(dY/dX)^3"
+   }
+  },
+  "original": {
+   "w": 1.6,
+   "hX": 1.2,
+   "hY": 2.1
+  },
+  "stem": "In the room shown below, a lamp fixed at the centre of the ceiling is the only light source. It is {{w}} m from each wall. Point X on the wall is at {{hX}} m below the ceiling while point Y on the opposite wall is at {{hY}} m below the ceiling. Find the ratio (illuminance on the wall around point X) / (illuminance on the wall around point Y). Neglect any light reflecting off the ceiling, the floor and the walls.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.8,
+    2.8,
+    -3,
+    0.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2,
+       -2.7
+      ],
+      [
+       2,
+       -2.7
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       -2,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.3
+     ],
+     "text": "lamp"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "-2",
+      "-hX"
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "2",
+      "-hY"
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.3,
+      "-hX"
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      "-hY"
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      0.3
+     ],
+     "text": "{{w}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.3
+     ],
+     "text": "{{w}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2.95
+     ],
+     "text": "floor"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      -1.9
+     ],
+     "text": "wall"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{1/R|sf(2)}}",
+   "{{dX/dY|sf(2)}}",
+   "{{dY/dX|sf(3)}}",
+   "${{R|sfz(3)}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Illuminance on a wall $E = \\dfrac{I\\cos\\theta}{d^2}$, with θ the angle from the wall’s normal (horizontal): $\\cos\\theta = \\dfrac{ {{w}} }{d}$, so $E = \\dfrac{ {{w}}I}{d^3}$.",
+   "$d_X = \\sqrt{ {{w}}^2 + {{hX}}^2} = {{dX|sf(3)}}$ m; $d_Y = \\sqrt{ {{w}}^2 + {{hY}}^2} = {{dY|sf(3)}}$ m",
+   "$\\dfrac{E_X}{E_Y} = \\left(\\dfrac{d_Y}{d_X}\\right)^3 = {{R|sf(3)}}$"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

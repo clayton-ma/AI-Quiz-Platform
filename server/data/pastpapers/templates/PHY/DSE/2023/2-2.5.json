@@ -1,0 +1,297 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a photoelectric experiment, monochromatic lights of different wavelength λ are incident upon the cathode of the same photocell and the corresponding stopping potential V_s for the photoelectrons emitted is measured. What will be the graph of V_s against λ?",
+  "figure": {
+   "width": 420,
+   "equal": true,
+   "view": [
+    -1,
+    15,
+    -0.7,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      2.4
+     ],
+     "text": "V_s"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      -0.3
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2.6
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      1.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      6.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.75,
+      2.4
+     ],
+     "text": "V_s"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      -0.3
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      2.6
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.6
+     ],
+     "to": [
+      6.2,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      10.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7.75,
+      2.4
+     ],
+     "text": "V_s"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.6,
+      -0.3
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.8,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.4,
+      2.6
+     ],
+     "text": "C."
+    },
+    {
+     "type": "function",
+     "y": "1.9*sqrt(1 - ((x - 8)/1.8)^2)",
+     "domain": [
+      8,
+      9.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      12,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      14.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      11.75,
+      2.4
+     ],
+     "text": "V_s"
+    },
+    {
+     "type": "text",
+     "at": [
+      14.6,
+      -0.3
+     ],
+     "text": "λ"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.8,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.4,
+      2.6
+     ],
+     "text": "D."
+    },
+    {
+     "type": "function",
+     "y": "0.3*(1.8/(x - 11.75) - 1)",
+     "domain": [
+      12.05,
+      13.55
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$eV_s = \\dfrac{hc}{\\lambda} - \\phi$: $V_s$ varies as $1/\\lambda$ (a curve, concave up), decreasing as λ increases.",
+   "It reaches zero at the threshold wavelength (beyond which there is no emission). D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

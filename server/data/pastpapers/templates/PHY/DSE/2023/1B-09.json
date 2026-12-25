@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     10,
+     100,
+     50,
+     20,
+     1000
+    ]
+   },
+   "k": {
+    "expr": "log(2)/1.41e10"
+   }
+  },
+  "original": {
+   "t": 10
+  },
+  "stem": "Part of the decay series of thorium-232 (Th-232) is shown below. Th-232 decays to radium-228 (Ra-228) with a half-life of $1.41 \\times 10^{10}$ years. The end product lead-208 (Pb-208) is stable.\n$^{232}_{90}\\mathrm{Th} \\rightarrow\\ ^{228}_{88}\\mathrm{Ra} \\xrightarrow{\\beta} \\mathrm{Ac} \\rightarrow \\ldots \\rightarrow\\ ^{208}_{82}\\mathrm{Pb}$",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "State the kind of radiation emitted by Th-232.",
+    "answer": "α particles",
+    "steps": [
+     "Mass number falls by 4 and atomic number by 2: α decay."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "How many α- and β-decay(s) have occurred before a Th-232 nucleus becomes a Pb-208 nucleus?",
+    "answer": "6 α decays and 4 β decays",
+    "steps": [
+     "Only α decay changes the mass number: $\\dfrac{232 - 208}{4} = 6$ α decays, lowering Z by 12 to 78.",
+     "Z must rise from 78 to 82: 4 β decays."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Estimate the proportion of Th-232 decaying in {{t}} years. Give your answer correct to 2 significant figures.",
+    "answer": "${{1 - 0.5^(t/1.41e10)|sci(2)}}$",
+    "steps": [
+     "Proportion decayed $= 1 - \\left(\\tfrac{1}{2}\\right)^{t/T} = 1 - e^{-kt}$ with $k = \\dfrac{\\ln 2}{1.41 \\times 10^{10}} = {{k|sci(3)}}$ year⁻¹",
+     "Since $kt$ is tiny, $1 - e^{-kt} \\approx kt = {{k|sci(3)}} \\times {{t}} = {{k*t|sci(2)}}$"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2"
+ ]
+}

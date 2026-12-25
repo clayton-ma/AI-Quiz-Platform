@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements involving heat transfer via radiation is/are correct?\n(1) Objects hotter than the surroundings do not absorb heat by radiation.\n(2) The silvery surfaces of survival blankets help the body absorb heat from the surroundings by radiation.\n(3) The cooling fins of a car engine should preferably be black in colour.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) All objects absorb (and emit) radiation, whatever their temperature. Wrong.",
+   "(2) Silvery surfaces are poor emitters: they reduce heat loss by radiation from the body; they do not help it absorb heat. Wrong.",
+   "(3) Black surfaces are good emitters, so black fins lose heat faster. Correct. (3) only."
+  ]
+ },
+ "topics": [
+  "HG1"
+ ]
+}

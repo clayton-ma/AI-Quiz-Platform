@@ -1,0 +1,214 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "choice": [
+     20,
+     15,
+     25,
+     30,
+     10
+    ]
+   }
+  },
+  "original": {
+   "th": 20
+  },
+  "stem": "A bob is suspended from the ceiling of a train moving along a horizontal east-west rail. The bob slants towards east and makes an angle of {{th}}° with the vertical. What is the direction and magnitude of the acceleration of the train? (g = 9.81 m s⁻²)",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -3.6,
+    5.2,
+    -0.6,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -3,
+       0.3
+      ],
+      [
+       3,
+       0.3
+      ],
+      [
+       3,
+       2.1
+      ],
+      [
+       -3,
+       2.1
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      -2,
+      0.3
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0.3
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.4,
+      0
+     ],
+     "to": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.1
+     ],
+     "to": [
+      0,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.1
+     ],
+     "to": [
+      "0.9*sind(th)",
+      "2.1 - 0.9*cosd(th)"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      "0.98*sind(th)",
+      "2.1 - 0.98*cosd(th)"
+     ],
+     "r": 0.08
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      1.1
+     ],
+     "text": "bob"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      1.75
+     ],
+     "text": "{{th}}°"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.1,
+      1.8
+     ],
+     "to": [
+      3.4,
+      1.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.1,
+      1.8
+     ],
+     "to": [
+      4.8,
+      1.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      2.15
+     ],
+     "text": "west"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.75,
+      2.15
+     ],
+     "text": "east"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "direction",
+    "magnitude"
+   ],
+   "rows": [
+    [
+     "A.",
+     "due west",
+     "${{9.81*sind(th)|sfz(3)}}$ m s⁻²"
+    ],
+    [
+     "B.",
+     "due west",
+     "${{9.81*tand(th)|sfz(3)}}$ m s⁻²"
+    ],
+    [
+     "C.",
+     "due east",
+     "${{9.81*sind(th)|sfz(3)}}$ m s⁻²"
+    ],
+    [
+     "D.",
+     "due east",
+     "${{9.81*tand(th)|sfz(3)}}$ m s⁻²"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The string tension T provides both the support and the horizontal accelerating force: $T\\cos\\theta = mg$, $T\\sin\\theta = ma$",
+   "$a = g\\tan {{th}}° = {{9.81*tand(th)|sfz(3)}}$ m s⁻²",
+   "The horizontal component of the tension points west (the bob hangs back towards the east), so the acceleration is due west. B."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

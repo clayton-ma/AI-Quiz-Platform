@@ -1,0 +1,241 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Va": {
+    "choice": [
+     1.5,
+     1.2,
+     1.6,
+     1
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     3,
+     5
+    ]
+   },
+   "A": {
+    "choice": [
+     0.014,
+     0.012,
+     0.01
+    ]
+   },
+   "m0": {
+    "expr": "1.20*Va*1e-3"
+   },
+   "p": {
+    "expr": "n*1.0e5"
+   },
+   "dF": {
+    "expr": "(n - 1)*1.0e5*A"
+   }
+  },
+  "original": {
+   "Va": 1.5,
+   "n": 4,
+   "A": 0.014
+  },
+  "stem": "A ‘water rocket’ is built from a 2-litre plastic bottle with fins attached. The bottle is filled with water such that {{Va}} litres of air is trapped inside. Initially the trapped air of temperature 27 °C is at atmospheric pressure.\nGiven: atmospheric pressure = $1.0 \\times 10^{5}$ Pa; density of air = 1.20 kg m⁻³",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.6,
+    -0.3,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.45,
+       0.3
+      ],
+      [
+       0.45,
+       0.3
+      ],
+      [
+       0.45,
+       2.6
+      ],
+      [
+       0,
+       3.1
+      ],
+      [
+       -0.45,
+       2.6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.45,
+       0.3
+      ],
+      [
+       0.45,
+       0.3
+      ],
+      [
+       0.45,
+       0.9
+      ],
+      [
+       -0.45,
+       0.9
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.45,
+       0.3
+      ],
+      [
+       -0.9,
+       0
+      ],
+      [
+       -0.45,
+       0.8
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.45,
+       0.3
+      ],
+      [
+       0.9,
+       0
+      ],
+      [
+       0.45,
+       0.8
+      ]
+     ],
+     "fill": "#000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      2.2
+     ],
+     "text": "{{Va}} L of air"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.4,
+      0.6
+     ],
+     "text": "water"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.2
+     ],
+     "text": "nozzle"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the mass of the trapped air m₀.",
+    "answer": "${{m0|sci(3)}}$ kg",
+    "steps": [
+     "$m_0 = \\rho V = 1.20 \\times {{Va}} \\times 10^{-3} = {{m0|sci(3)}}$ kg"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Air is then pumped slowly into the rocket until the total mass of trapped air inside the bottle becomes {{n}}m₀. Assume that the trapped air is kept at a temperature of 27 °C (i.e. 300 K) and its volume remains constant. Find the pressure of the trapped air.",
+    "answer": "${{p|sci(2)}}$ Pa",
+    "steps": [
+     "At constant V and T, $p \\propto n$ (amount of gas, i.e. mass).",
+     "$p = {{n}} \\times 1.0 \\times 10^{5} = {{p|sci(2)}}$ Pa"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Use kinetic theory to explain why the pressure of the trapped air increases.",
+    "answer": "More molecules in the same volume (same temperature, same mean speed) hit the walls more frequently, so the rate of change of momentum on the walls, hence the force and pressure, increases.",
+    "steps": [
+     "The temperature is unchanged, so the molecules have the same mean KE (speed).",
+     "There are more molecules in the same volume, so they collide with the walls more frequently: a larger force per unit area, i.e. a higher pressure."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Given that the area of the water surface is {{A}} m². Estimate the increase in the force acting on the water due to the trapped air.",
+    "answer": "{{dF|sf(3)}} N",
+    "steps": [
+     "Pressure increase $\\Delta p = ({{n}} - 1) \\times 1.0 \\times 10^{5} = {{(n - 1)*1e5|sci(2)}}$ Pa",
+     "$\\Delta F = \\Delta p\\,A = {{(n - 1)*1e5|sci(2)}} \\times {{A}} = {{dF|sf(3)}}$ N"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Given that the mass of the plastic bottle is negligible. After the rocket-launching control is pulled and a jet of water ejects from the nozzle, explain why the rocket can go upwards using Newton’s laws of motion.",
+    "answer": "The rocket (compressed air) pushes the water downward out of the nozzle; by Newton’s third law the water pushes the rocket upward with an equal force, which exceeds its weight, so (second law) it accelerates upward.",
+    "steps": [
+     "The pressurized air pushes the water downward out of the nozzle (action).",
+     "By Newton’s third law, the water exerts an equal and opposite upward force on the rocket (reaction).",
+     "This upward force is larger than the rocket’s weight, so by Newton’s second law the rocket accelerates upward."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 1,
+    "text": "Just after pulling the control, what is most of the energy stored in the pressurized air converted to?",
+    "answer": "The kinetic energy of the ejected water (jet).",
+    "steps": [
+     "Most of it becomes the kinetic energy of the water jet (the bottle’s mass is negligible)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4",
+  "FM3"
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mi": {
+    "choice": [
+     200,
+     150,
+     250,
+     300
+    ]
+   },
+   "mw": {
+    "choice": [
+     600,
+     500,
+     800,
+     700
+    ]
+   },
+   "T0": {
+    "choice": [
+     25,
+     20,
+     22
+    ]
+   },
+   "dT": {
+    "choice": [
+     8,
+     6,
+     10,
+     7
+    ]
+   },
+   "Tc": {
+    "expr": "T0 + dT + (mw/1000)*4200*dT/((mi/1000)*450)"
+   }
+  },
+  "original": {
+   "mi": 200,
+   "mw": 600,
+   "T0": 25,
+   "dT": 8
+  },
+  "constraints": [
+   "Tc >= 150 and Tc <= 450"
+  ],
+  "stem": "An iron cube of mass {{mi}} g is heated to a few hundred degree Celsius (say at T °C). It is then quickly transferred into a polystyrene cup containing {{mw}} g of water. The cube is totally immersed in the water, and a mercury-in-glass thermometer measures the water temperature. The temperature of the heated iron cube can be estimated in this experiment. Assume that no heat is lost to the surroundings and neglect the heat capacity of the polystyrene cup.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -3.4,
+    2.8,
+    -0.3,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1,
+       1.6
+      ],
+      [
+       1,
+       1.6
+      ],
+      [
+       0.7,
+       0
+      ],
+      [
+       -0.7,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.94,
+       1.3
+      ],
+      [
+       0.94,
+       1.3
+      ],
+      [
+       0.7,
+       0
+      ],
+      [
+       -0.7,
+       0
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.35,
+       0.5
+      ],
+      [
+       0.05,
+       0.5
+      ],
+      [
+       0.05,
+       0.9
+      ],
+      [
+       -0.35,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      0.9
+     ],
+     "to": [
+      -0.15,
+      2.4
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.35,
+       0.15
+      ],
+      [
+       0.5,
+       0.15
+      ],
+      [
+       0.5,
+       2.8
+      ],
+      [
+       0.35,
+       2.8
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      1.9
+     ],
+     "text": "iron cube held"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      1.6
+     ],
+     "text": "with a light wire"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.75,
+      2.6
+     ],
+     "text": "thermometer"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.7
+     ],
+     "text": "water"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "The temperature of water recorded by the thermometer rises from {{T0}} °C to {{T0 + dT}} °C. Estimate T. Given: the specific heat capacities of iron and water are 450 J kg⁻¹ °C⁻¹ and 4200 J kg⁻¹ °C⁻¹ respectively.",
+    "answer": "{{Tc|sf(3)}} °C",
+    "steps": [
+     "Heat given out by the iron = heat gained by the water: $({{mi/1000}})(450)(T - {{T0 + dT}}) = ({{mw/1000}})(4200)({{dT}})$",
+     "$T - {{T0 + dT}} = \\dfrac{ {{(mw/1000)*4200*dT}} }{ {{(mi/1000)*450}} } = {{Tc - T0 - dT|sf(3)}}$",
+     "$T = {{Tc|sf(3)}}$ °C"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "What would happen to the water when this iron cube of high temperature just touches the water surface?",
+    "answer": "Some of the water boils (vaporizes) at once, producing steam (with a hissing sound).",
+    "steps": [
+     "The cube is far above 100 °C, so the water in contact boils immediately and some turns into steam."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Explain why the actual temperature of the iron cube should be higher than that estimated in (a).",
+    "answer": "Some heat from the cube is not passed to the water: it is used to vaporize water (latent heat) and lost to the air while the cube is transferred, so the water gains less heat than the cube gives out.",
+    "steps": [
+     "Part of the heat given out by the cube boils off some water (latent heat carried away by the steam) and some is lost to the surroundings during the transfer.",
+     "So the heat used in (a) (gained by the water) is less than the heat the cube actually lost, and the real T is higher."
+    ]
+   },
+   {
+    "label": "d(i)",
+    "marks": 1,
+    "text": "A mercury-in-glass thermometer is not suitable for measuring the temperature of the heated iron cube directly. Why?",
+    "answer": "Its range is too small: the cube’s temperature (a few hundred °C) is above the maximum reading of the thermometer (and near the boiling point of mercury).",
+    "steps": [
+     "The cube’s temperature is beyond the range of the thermometer (typically up to about 110 °C); it could break."
+    ]
+   },
+   {
+    "label": "d(ii)",
+    "marks": 1,
+    "text": "Suggest a kind of thermometer that can directly measure the temperature of this heated cube.",
+    "answer": "A thermocouple thermometer (or an infra-red thermometer).",
+    "steps": [
+     "A thermocouple (or infra-red / radiation) thermometer has a wide range up to several hundred °C."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

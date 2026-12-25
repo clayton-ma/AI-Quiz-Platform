@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following astronomical phenomena CANNOT be explained by Ptolemy’s geocentric model?\n(1) Mercury can only be seen shortly before sunrise or shortly after sunset.\n(2) A solar eclipse can be seen on Earth when sunlight is blocked by the Moon.\n(3) Annual stellar parallax of distant stars can be seen on Earth.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Ptolemy tied the epicycle centre of Mercury to the Earth–Sun line, so Mercury always stays near the Sun. Explained.",
+   "(2) The Moon orbits the Earth inside the Sun’s orbit, so it can block sunlight. Explained.",
+   "(3) In a geocentric model the Earth does not move, so there is no annual parallax. Cannot be explained. B."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

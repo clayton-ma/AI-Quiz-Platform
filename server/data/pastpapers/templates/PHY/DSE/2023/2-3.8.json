@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about nuclear energy is/are correct?\n(1) It is a kind of renewable energy.\n(2) If the magnitude of the total binding energy increases after a nuclear reaction, energy will be released.\n(3) Unstable nuclei tend to release energy through nuclear reactions to become more stable.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Wrong: nuclear fuel (uranium) is finite, non-renewable.",
+   "(2) Correct: a greater total binding energy means less mass; the mass defect is released as energy.",
+   "(3) Correct: unstable nuclei decay or split, releasing energy and becoming more tightly bound. D."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

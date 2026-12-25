@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about domestic circuits is/are correct?\n(1) The live (L) wire is sometimes positive and sometimes negative with respect to the neutral (N) wire.\n(2) The kilowatt-hour meter measures the total power consumed by the domestic electrical appliances.\n(3) With more electrical appliances connected, the total resistance of the domestic circuit becomes smaller.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) Mains is a.c.: the live wire alternates in polarity. Correct.",
+   "(2) The meter measures energy (kW h), not power. Wrong.",
+   "(3) Appliances are in parallel: more branches, smaller total resistance. Correct. (1) and (3) only."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

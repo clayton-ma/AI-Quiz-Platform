@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Aw": {
+    "choice": [
+     102,
+     120,
+     90,
+     110
+    ]
+   },
+   "Ar": {
+    "choice": [
+     70,
+     80,
+     60
+    ]
+   },
+   "O": {
+    "choice": [
+     22.4,
+     20,
+     25,
+     24
+    ]
+   },
+   "num": {
+    "expr": "O*(Aw + Ar) - (Aw*10 + Ar*25)"
+   },
+   "x": {
+    "expr": "num/(116 - O)"
+   }
+  },
+  "original": {
+   "Aw": 102,
+   "Ar": 70,
+   "O": 22.4
+  },
+  "constraints": [
+   "x >= 3 and x <= 30"
+  ],
+  "stem": "The information of heat transfer of a house is tabulated below. The Overall Thermal Transfer Value (OTTV) of the house is ${{O|sfz(3)}}$ W m⁻². Find the total area of windows, x.",
+  "table": {
+   "header": [
+    "interface with the environment",
+    "walls",
+    "roof",
+    "windows"
+   ],
+   "rows": [
+    [
+     "total area / m²",
+     "{{Aw}}",
+     "{{Ar}}",
+     "x"
+    ],
+    [
+     "annual average rate of heat gain per unit area / W m⁻²",
+     "10.0",
+     "25.0",
+     "116"
+    ]
+   ]
+  },
+  "choices": [
+   "{{num/(116 + O)|sf(2)}} m²",
+   "{{num/116|sf(2)}} m²",
+   "{{x|sf(3)}} m²",
+   "{{(Aw*10 + Ar*25)/116|sf(3)}} m²"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\text{OTTV} = \\dfrac{\\sum A_iU_i}{\\sum A_i}$: ${{O}}({{Aw + Ar}} + x) = {{Aw}}(10.0) + {{Ar}}(25.0) + 116x$",
+   "${{O*(Aw + Ar)|sf(5)}} + {{O}}x = {{Aw*10 + Ar*25}} + 116x$",
+   "$x = \\dfrac{ {{num|sf(5)}} }{116 - {{O}}} = {{x|sf(3)}}$ m²"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

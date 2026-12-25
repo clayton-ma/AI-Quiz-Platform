@@ -1,0 +1,171 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     2.5,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Two blocks, each of weight W, are hung by three identical light strings as shown: two strings side by side hold the upper block from the ceiling and one string joins the lower block to the upper block. Each string has a limiting tension of {{k}}W, i.e. it will break for a tension larger than this value. Force F acts vertically downwards on the lower block. What is the largest value of F without breaking any of the strings?",
+  "figure": {
+   "width": 150,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.6,
+    -3.6,
+    0.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      0
+     ],
+     "to": [
+      1.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      0
+     ],
+     "to": [
+      -0.15,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.15,
+      0
+     ],
+     "to": [
+      0.15,
+      -0.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       -1.2
+      ],
+      [
+       0.4,
+       -1.2
+      ],
+      [
+       0.4,
+       -0.6
+      ],
+      [
+       -0.4,
+       -0.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.9
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.2
+     ],
+     "to": [
+      0,
+      -1.8
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       -2.4
+      ],
+      [
+       0.4,
+       -2.4
+      ],
+      [
+       0.4,
+       -1.8
+      ],
+      [
+       -0.4,
+       -1.8
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -2.1
+     ],
+     "text": "W"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2.4
+     ],
+     "to": [
+      0,
+      -3.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -3.3
+     ],
+     "text": "F"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{0.5*(k - 1)}}W",
+   "{{k - 1 == 1 ? '' : k - 1}}W",
+   "{{1.5*(k - 1)}}W",
+   "{{3*(k - 1)}}W"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Lower string: tension $W + F \\le {{k}}W \\Rightarrow F \\le {{k - 1}}W$",
+   "Each upper string carries half of $2W + F$: $\\dfrac{2W + F}{2} \\le {{k}}W \\Rightarrow F \\le {{2*k - 2}}W$",
+   "The lower string breaks first, so the largest F is ${{k - 1}}W$."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

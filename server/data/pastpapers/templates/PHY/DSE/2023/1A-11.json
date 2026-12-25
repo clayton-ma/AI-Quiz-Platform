@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A trolley moves with a constant velocity along a smooth horizontal surface. When the trolley reaches point X, a plasticine falls vertically onto it. After the collision, they stick together and continue to move forward. Which description about the total linear momentum of the trolley and the plasticine just before and just after collision is correct?",
+  "table": {
+   "header": [
+    "",
+    "along the horizontal direction",
+    "along the vertical direction"
+   ],
+   "rows": [
+    [
+     "A.",
+     "conserved",
+     "conserved"
+    ],
+    [
+     "B.",
+     "conserved",
+     "not conserved"
+    ],
+    [
+     "C.",
+     "not conserved",
+     "conserved"
+    ],
+    [
+     "D.",
+     "not conserved",
+     "not conserved"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "No external horizontal force acts (smooth surface): horizontal momentum is conserved.",
+   "The plasticine’s downward momentum is destroyed by the extra normal force from the ground (an external force): vertical momentum is not conserved. B."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

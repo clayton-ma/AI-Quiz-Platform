@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     1500,
+     1200,
+     1800,
+     1600
+    ]
+   },
+   "v1": {
+    "choice": [
+     70,
+     80,
+     60,
+     72
+    ]
+   },
+   "v2": {
+    "choice": [
+     35,
+     40,
+     30,
+     36
+    ]
+   },
+   "E": {
+    "choice": [
+     57.6,
+     50,
+     60,
+     45
+    ]
+   },
+   "KE": {
+    "expr": "0.5*m*((v1/3.6)^2 - (v2/3.6)^2)/1000"
+   },
+   "ef": {
+    "expr": "100*E/KE"
+   }
+  },
+  "original": {
+   "m": 1500,
+   "v1": 70,
+   "v2": 35,
+   "E": 57.6
+  },
+  "constraints": [
+   "v2 < v1",
+   "ef >= 15 and ef <= 50"
+  ],
+  "stem": "An electric vehicle of mass {{m}} kg is equipped with a regenerative braking system. When the brakes are applied, the speed of the vehicle is reduced from {{v1}} km h⁻¹ to {{v2}} km h⁻¹. In this process {{E}} kJ of chemical energy is stored in its battery. Estimate the overall efficiency of the regenerative braking system.",
+  "choices": [
+   "{{round(ef) - 5}}%",
+   "{{round(ef) - 2}}%",
+   "{{round(ef)}}%",
+   "{{round(ef) + 3}}%"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{v1}}$ km h⁻¹ $= {{v1/3.6|sf(4)}}$ m s⁻¹; ${{v2}}$ km h⁻¹ $= {{v2/3.6|sf(4)}}$ m s⁻¹",
+   "Loss in KE $= \\tfrac{1}{2}({{m}})({{v1/3.6|sf(4)}}^2 - {{v2/3.6|sf(4)}}^2) = {{KE|sf(4)}}$ kJ",
+   "Efficiency $= \\dfrac{ {{E}} }{ {{KE|sf(4)}} } \\times 100\\% = {{ef|sf(3)}}\\%$"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

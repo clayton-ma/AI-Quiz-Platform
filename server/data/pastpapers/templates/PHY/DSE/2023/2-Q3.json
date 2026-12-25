@@ -1,0 +1,298 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Q": {
+    "choice": [
+     2040000,
+     1800000,
+     2400000,
+     1500000
+    ]
+   },
+   "t": {
+    "choice": [
+     4,
+     5,
+     3,
+     6
+    ]
+   },
+   "l": {
+    "choice": [
+     13.4,
+     10,
+     12,
+     15
+    ]
+   },
+   "COP": {
+    "choice": [
+     6.2,
+     5,
+     4.5,
+     5.5
+    ]
+   },
+   "Cp": {
+    "expr": "Q/(t*60)"
+   },
+   "dT": {
+    "expr": "Q/(1.2*l*5*3*1000)"
+   },
+   "QH": {
+    "expr": "Q*(1 + 1/COP)"
+   }
+  },
+  "original": {
+   "Q": 2040000,
+   "t": 4,
+   "l": 13.4,
+   "COP": 6.2
+  },
+  "constraints": [
+   "dT >= 3 and dT <= 14"
+  ],
+  "stem": "Figure 3.1 shows the major components of an air-conditioner, which include the compressor, the condenser (outdoor), the expansion valve and the evaporator (indoor). Refrigerant is driven to circulate in the loop: compressor (2) → condenser (1, outdoor) → expansion valve (3) → evaporator (indoor) → compressor.",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -3.2,
+    3.6,
+    -1.6,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.6,
+       -0.9
+      ],
+      [
+       -1,
+       -0.9
+      ],
+      [
+       -1,
+       0.9
+      ],
+      [
+       -2.6,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      0
+     ],
+     "text": "condenser"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      -1.2
+     ],
+     "text": "OUTDOOR (1)"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1,
+       -0.9
+      ],
+      [
+       2.6,
+       -0.9
+      ],
+      [
+       2.6,
+       0.9
+      ],
+      [
+       1,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      0
+     ],
+     "text": "evaporator"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -1.2
+     ],
+     "text": "INDOOR"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.3,
+       0.9
+      ],
+      [
+       0.3,
+       0.9
+      ],
+      [
+       0.3,
+       1.4
+      ],
+      [
+       -0.3,
+       1.4
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.6
+     ],
+     "text": "expansion valve (3)"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      -1.1
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.55
+     ],
+     "text": "compressor (2)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0.9
+     ],
+     "to": [
+      -0.3,
+      1.15
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      1.15
+     ],
+     "to": [
+      1,
+      0.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.9
+     ],
+     "to": [
+      0.3,
+      -1.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      -1.1
+     ],
+     "to": [
+      -1,
+      -0.9
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "With reference to the change of state of the refrigerant in these components, explain how an air-conditioner can remove heat from indoor to outdoor.",
+    "answer": "In the evaporator (indoor) the low-pressure liquid refrigerant evaporates, absorbing latent heat from the indoor air. In the condenser (outdoor) the compressed hot vapour condenses, releasing latent heat to the outdoor air.",
+    "steps": [
+     "Evaporator (indoor): the refrigerant evaporates and absorbs latent heat from the room.",
+     "The compressor compresses the vapour (raising its temperature and pressure).",
+     "Condenser (outdoor): the vapour condenses and releases latent heat to the surroundings."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Which of the temperatures below is the highest? (1) outdoor air temperature (2) temperature of the refrigerant leaving the compressor (3) temperature of the refrigerant leaving the expansion valve",
+    "answer": "(2)",
+    "steps": [
+     "The compressed vapour leaving the compressor must be hotter than the outdoor air so that heat can flow out in the condenser: (2)."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "State a reason why the total amount of heat released to outdoor Q_H must be larger than that removed from indoor Q_C.",
+    "answer": "The compressor does work W on the refrigerant, which is also released outdoors: Q_H = Q_C + W.",
+    "steps": [
+     "Energy conservation: Q_H = Q_C + W, where W is the work done by the compressor."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "An air-conditioner installed in a classroom has been switched on for ${{t|sfz(2)}}$ minutes during which $ {{Q|sci(3)}} $ J of heat is removed from the classroom. Find the cooling capacity C_p of this air-conditioner.",
+    "answer": "{{Cp|sf(3)}} W",
+    "steps": [
+     "$C_p = \\dfrac{Q_C}{t} = \\dfrac{ {{Q|sci(3)}} }{ {{t*60}} } = {{Cp|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Estimate the drop in air temperature of the classroom, measuring {{l}} m × 5.0 m × 3.0 m, at the end of ${{t|sfz(2)}}$ minutes. Given: the specific heat capacity of air is 1000 J kg⁻¹ °C⁻¹ and the density of air is 1.20 kg m⁻³.",
+    "answer": "{{dT|sf(3)}} °C",
+    "steps": [
+     "Mass of air $= 1.20 \\times ({{l}} \\times 5.0 \\times 3.0) = {{1.2*l*15|sf(4)}}$ kg",
+     "$\\Delta T = \\dfrac{Q}{mc} = \\dfrac{ {{Q|sci(3)}} }{ {{1.2*l*15|sf(4)}} \\times 1000} = {{dT|sf(3)}}$ °C"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "If the COP (coefficient of performance) of the air-conditioner is {{COP}}, estimate the total amount of heat released to outdoor Q_H during this period.",
+    "answer": "${{QH|sci(3)}}$ J",
+    "steps": [
+     "$W = \\dfrac{Q_C}{\\text{COP}} = \\dfrac{ {{Q|sci(3)}} }{ {{COP}} } = {{Q/COP|sci(3)}}$ J",
+     "$Q_H = Q_C + W = {{QH|sci(3)}}$ J"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

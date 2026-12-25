@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Arrange the celestial bodies below in descending order of diameter:\n(1) the Milky Way\n(2) our Local Group of galaxies\n(3) a globular cluster of stars",
+  "choices": [
+   "(1) (3) (2)",
+   "(2) (1) (3)",
+   "(2) (3) (1)",
+   "(1) (2) (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The Local Group (~10 million ly) contains the Milky Way (~100 000 ly), which contains globular clusters (~100 ly).",
+   "Descending order: (2) (1) (3). B."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

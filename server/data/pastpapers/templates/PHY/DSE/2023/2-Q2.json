@@ -1,0 +1,264 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Bohr’s model of an atom can be used to explain the discrete line spectrum of hydrogen. One of Bohr’s postulates is that the quantum condition for the stationary orbits of a hydrogen atom is $m_e v r = n\\dfrac{h}{2\\pi}$ for n = 1, 2, 3, … where h is the Planck constant and m_e, v and r are the mass, speed and orbital radius of the electron respectively. The radius of the nth orbit is $r_n = n^2 a_0$, where $a_0 = 5.29 \\times 10^{-11}$ m.\nEnergy levels (in $10^{-19}$ J): n = 1: −21.8; n = 2: −5.45; n = 3: −2.42; n = 4: −1.36; n = 5: −0.87; n = 6: −0.60.\nHydrogen in ground state is illuminated by a monochromatic radiation source. Emission lines are then observed and only three of them (X, Y and Z, in order of increasing wavelength) are visible. The wavelength of spectral line Y is 486 nm. Given: the energy of photons in the visible spectrum lies between $2.84 \\times 10^{-19}$ J and $4.97 \\times 10^{-19}$ J.",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -2.6,
+    6.2,
+    -23.5,
+    1.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -22.5
+     ],
+     "to": [
+      0,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      -0.3
+     ],
+     "text": "Energy / 10⁻¹⁹ J"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -0.6
+     ],
+     "to": [
+      4.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      -0.6
+     ],
+     "text": "n = 6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -0.87
+     ],
+     "to": [
+      4.6,
+      -0.87
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      -0.87
+     ],
+     "text": "n = 5"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -1.36
+     ],
+     "to": [
+      4.6,
+      -1.36
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      -1.36
+     ],
+     "text": "n = 4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -2.42
+     ],
+     "to": [
+      4.6,
+      -2.42
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      -2.42
+     ],
+     "text": "n = 3"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -5.45
+     ],
+     "to": [
+      4.6,
+      -5.45
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      -5.45
+     ],
+     "text": "n = 2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -21.8
+     ],
+     "to": [
+      4.6,
+      -21.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      -21.8
+     ],
+     "text": "n = 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -2.6
+     ],
+     "text": "−2.42"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -5.45
+     ],
+     "text": "−5.45"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      -21.8
+     ],
+     "text": "−21.8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      -2.42
+     ],
+     "to": [
+      3.2,
+      -5.45
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -3.9
+     ],
+     "text": "Z"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Show that the de Broglie wavelength of an electron is quantized (i.e. λ = n × constant) when it is bounded in a hydrogen atom.",
+    "answer": "λ = h/(m_e v) = 2πr_n/n = 2πn a₀, i.e. λ = n × 2πa₀",
+    "steps": [
+     "$\\lambda = \\dfrac{h}{m_ev}$ and $m_evr_n = \\dfrac{nh}{2\\pi} \\Rightarrow \\dfrac{h}{m_ev} = \\dfrac{2\\pi r_n}{n}$",
+     "$\\lambda = \\dfrac{2\\pi n^2a_0}{n} = n(2\\pi a_0)$: n × constant."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Hence, find λ of an innermost orbital electron of a hydrogen atom.",
+    "answer": "$3.32 \\times 10^{-10}$ m",
+    "steps": [
+     "n = 1: $\\lambda = 2\\pi a_0 = 2\\pi(5.29 \\times 10^{-11}) = 3.32 \\times 10^{-10}$ m"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Spectral line Z originates from the electron transition between n = 3 and n = 2. State the electron transition that gives spectral line X.",
+    "answer": "n = 5 to n = 2",
+    "steps": [
+     "Y (486 nm): photon energy hc/λ = 4.09 × 10⁻¹⁹ J = −1.36 − (−5.45): n = 4 → 2.",
+     "X has a shorter wavelength (higher energy) in the same series: n = 5 → 2."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the wavelength of X.",
+    "answer": "434 nm",
+    "steps": [
+     "$E = -0.87 - (-5.45) = 4.58 \\times 10^{-19}$ J",
+     "$\\lambda = \\dfrac{hc}{E} = \\dfrac{(6.63 \\times 10^{-34})(3 \\times 10^{8})}{4.58 \\times 10^{-19}} = 4.34 \\times 10^{-7}$ m = 434 nm"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 3,
+    "text": "Determine whether a single transition of an electron from n = 6 can give a visible spectral line. Hence, state and explain the energy level that the hydrogen atom being excited to by this monochromatic radiation source.",
+    "answer": "Yes: 6 → 2 gives 4.85 × 10⁻¹⁹ J, within the visible range. Since only three visible lines are seen, the atoms are excited only to n = 5.",
+    "steps": [
+     "n = 6 → 2: $E = -0.60 - (-5.45) = 4.85 \\times 10^{-19}$ J, which lies between 2.84 and $4.97 \\times 10^{-19}$ J: visible.",
+     "If atoms reached n = 6 there would be four visible lines (6→2, 5→2, 4→2, 3→2).",
+     "Only three are seen, so the atoms are excited to n = 5."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the energy of this monochromatic radiation in eV and state the region of the electromagnetic spectrum (infra-red, visible or ultra-violet) that it belongs to.",
+    "answer": "13.1 eV, ultra-violet",
+    "steps": [
+     "$E = -0.87 - (-21.8) = 20.93 \\times 10^{-19}$ J",
+     "$= \\dfrac{20.93 \\times 10^{-19}}{1.6 \\times 10^{-19}} = 13.1$ eV",
+     "This is above the visible range (> 4.97 × 10⁻¹⁹ J): ultra-violet."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

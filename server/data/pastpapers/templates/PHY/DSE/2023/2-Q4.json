@@ -1,0 +1,371 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "age": {
+    "expr": "[50, 50, 50, 50, 60, 60, 60, 60, 40, 40][ti]"
+   },
+   "np": {
+    "expr": "[40, 40, 40, 40, 80, 80, 80, 80, 25, 25][ti]"
+   },
+   "dn": {
+    "expr": "[25, 20, 30, 35, 25, 30, 40, 50, 20, 15][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The table below shows the change of near point of a person with age. Given that, for all ages, the person can view distant objects clearly while the separation between the eye lens and the retina is kept at 2.5 cm.",
+  "table": {
+   "header": [
+    "age / year",
+    "near point / cm"
+   ],
+   "rows": [
+    [
+     "20",
+     "10"
+    ],
+    [
+     "30",
+     "14"
+    ],
+    [
+     "40",
+     "25"
+    ],
+    [
+     "50",
+     "40"
+    ],
+    [
+     "60",
+     "80"
+    ],
+    [
+     "70",
+     "100"
+    ]
+   ]
+  },
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -4.4,
+    3.6,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      1.4,
+      0
+     ],
+     "r": 1.4
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.27,
+       0
+      ],
+      [
+       0.266,
+       0.155
+      ],
+      [
+       0.254,
+       0.3
+      ],
+      [
+       0.235,
+       0.424
+      ],
+      [
+       0.21,
+       0.52
+      ],
+      [
+       0.181,
+       0.58
+      ],
+      [
+       0.15,
+       0.6
+      ],
+      [
+       0.119,
+       0.58
+      ],
+      [
+       0.09,
+       0.52
+      ],
+      [
+       0.065,
+       0.424
+      ],
+      [
+       0.046,
+       0.3
+      ],
+      [
+       0.034,
+       0.155
+      ],
+      [
+       0.03,
+       0
+      ],
+      [
+       0.034,
+       -0.155
+      ],
+      [
+       0.046,
+       -0.3
+      ],
+      [
+       0.065,
+       -0.424
+      ],
+      [
+       0.09,
+       -0.52
+      ],
+      [
+       0.119,
+       -0.58
+      ],
+      [
+       0.15,
+       -0.6
+      ],
+      [
+       0.181,
+       -0.58
+      ],
+      [
+       0.21,
+       -0.52
+      ],
+      [
+       0.235,
+       -0.424
+      ],
+      [
+       0.254,
+       -0.3
+      ],
+      [
+       0.266,
+       -0.155
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      -3.6,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.6,
+      0.3
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.6,
+      0
+     ],
+     "to": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.6,
+      0
+     ],
+     "to": [
+      0.15,
+      0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3.6,
+      0
+     ],
+     "to": [
+      0.15,
+      -0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      0.3
+     ],
+     "text": "A"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.8,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.95,
+      0.3
+     ],
+     "text": "B"
+    },
+    {
+     "type": "point",
+     "at": [
+      3.3,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      0.3
+     ],
+     "text": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      -0.9
+     ],
+     "to": [
+      -3.6,
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      -0.9
+     ],
+     "to": [
+      0.15,
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      -1.2
+     ],
+     "text": "{{dn}} cm"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Describe the differences between rods and cones in their functions in vision.",
+    "answer": "Rods are very sensitive to dim light but cannot distinguish colour (night and peripheral vision); cones work in bright light, give colour vision and fine detail (mainly at the fovea).",
+    "steps": [
+     "Rods: sensitive in dim light, no colour vision (black-and-white, night/peripheral vision).",
+     "Cones: need bright light, responsible for colour vision and sharp detail."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "What is the meaning of near point?",
+    "answer": "The nearest point to the eye at which an object can be seen clearly (with maximum accommodation).",
+    "steps": [
+     "The closest position at which an object can be focused clearly on the retina."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "The above table reveals that the power of the eyes decreases with age. State a reason why the power decreases.",
+    "answer": "The eye lens becomes less elastic (stiffer) and the ciliary muscles weaken, so the lens cannot be made as thick (curved).",
+    "steps": [
+     "With age the lens loses elasticity and the ciliary muscles weaken: the maximum power falls."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "What is meant by accommodation of the eyes?",
+    "answer": "The ability of the eye to change the focal length (power) of its lens, by the ciliary muscles changing the lens shape, to focus objects at different distances on the retina.",
+    "steps": [
+     "Changing the lens shape (power) to focus near and far objects on the retina."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 3,
+    "text": "(I) Find the range of the power of the eyes, in dioptre D, between far point and near point of the person at 20 years of age. (II) By how much does this range decrease when the person reaches 70 years old?",
+    "answer": "(I) 10 D (from 40 D to 50 D); (II) by 9 D",
+    "steps": [
+     "Far point (infinity): $P = \\dfrac{1}{0.025} = 40$ D.",
+     "Near point 10 cm: $P = \\dfrac{1}{0.10} + \\dfrac{1}{0.025} = 50$ D. Range = 10 D.",
+     "At 70 (near point 100 cm): range $= \\dfrac{1}{1.00} = 1$ D. Decrease = 10 − 1 = 9 D."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Suppose the person is now at {{age}} years of age. Figure 4.1 shows this person looking at point O of a newspaper at {{dn}} cm distance from the eyes. Should the rays from O converge at point A, point B (on the retina) or point C (behind the retina) to form an image? In order to see point O clearly, state the direction that the newspaper needs to move and the least distance of movement needed.",
+    "answer": "At C (behind the retina); move the newspaper away from the eye by at least {{np - dn}} cm.",
+    "steps": [
+     "At {{age}}, the near point is {{np}} cm. The newspaper at {{dn}} cm is closer than the near point, so even with maximum power the rays converge behind the retina: point C.",
+     "Move the newspaper away from the eye to at least the near point: by at least {{np}} − {{dn}} = {{np - dn}} cm."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

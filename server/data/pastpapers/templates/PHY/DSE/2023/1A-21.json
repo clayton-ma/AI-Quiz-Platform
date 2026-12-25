@@ -1,0 +1,406 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "f": {
+    "expr": "[20, 15, 25, 10, 15][ti]"
+   },
+   "h": {
+    "expr": "[30, 30, 40, 20, 20][ti]"
+   },
+   "X": {
+    "expr": "h*f/(h - 2*f/3)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The ray diagram shows the refraction of two parallel light rays through a lens L (grid: each large square is 10 cm). One ray passes through the centre of L undeviated; the other strikes L {{h}} cm below the principal axis and is refracted upwards across the axis. What is the type and the focal length of L?",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -62,
+    66,
+    -52,
+    30
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      -50
+     ],
+     "to": [
+      -60,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -50,
+      -50
+     ],
+     "to": [
+      -50,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -40,
+      -50
+     ],
+     "to": [
+      -40,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      -50
+     ],
+     "to": [
+      -30,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -20,
+      -50
+     ],
+     "to": [
+      -20,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -10,
+      -50
+     ],
+     "to": [
+      -10,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -50
+     ],
+     "to": [
+      10,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -50
+     ],
+     "to": [
+      20,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -50
+     ],
+     "to": [
+      30,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      40,
+      -50
+     ],
+     "to": [
+      40,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      50,
+      -50
+     ],
+     "to": [
+      50,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      60,
+      -50
+     ],
+     "to": [
+      60,
+      28
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      -50
+     ],
+     "to": [
+      60,
+      -50
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      -40
+     ],
+     "to": [
+      60,
+      -40
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      -30
+     ],
+     "to": [
+      60,
+      -30
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      -20
+     ],
+     "to": [
+      60,
+      -20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      -10
+     ],
+     "to": [
+      60,
+      -10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      10
+     ],
+     "to": [
+      60,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      20
+     ],
+     "to": [
+      60,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -60,
+      0
+     ],
+     "to": [
+      60,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -50
+     ],
+     "to": [
+      0,
+      28
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      30
+     ],
+     "text": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      63,
+      3
+     ],
+     "text": "axis"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -45,
+      30
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      55,
+      "-55*2/3"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -45,
+      "30 - h"
+     ],
+     "to": [
+      0,
+      "-h"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "-h"
+     ],
+     "to": [
+      "min(55, f*(25 + h)/(h - 2*f/3))",
+      "-h + min(55, f*(25 + h)/(h - 2*f/3))*(h - 2*f/3)/f"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      "f",
+      "-2*f/3"
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "type",
+    "focal length"
+   ],
+   "rows": [
+    [
+     "A.",
+     "convex lens",
+     "{{f}} cm"
+    ],
+    [
+     "B.",
+     "convex lens",
+     "{{round(X)}} cm"
+    ],
+    [
+     "C.",
+     "concave lens",
+     "{{f}} cm"
+    ],
+    [
+     "D.",
+     "concave lens",
+     "{{round(X)}} cm"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The rays converge after the lens: a convex lens.",
+   "Parallel rays meet on the focal plane. The undeviated ray through the centre and the refracted ray cross {{f}} cm from the lens: f = {{f}} cm.",
+   "(The refracted ray crosses the principal axis about {{round(X)}} cm from L, but that is not the focus because the incident rays are not parallel to the axis.)"
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

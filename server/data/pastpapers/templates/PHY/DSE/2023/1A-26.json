@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     12,
+     6,
+     9,
+     24,
+     3
+    ]
+   },
+   "q": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "original": {
+   "V": 12,
+   "q": 2
+  },
+  "constraints": [
+   "V/q != q"
+  ],
+  "stem": "An electrical appliance is connected to a potential difference of {{V}} V. When a charge of +{{q}} C passes from P to Q (through the appliance) in the circuit, how much electrical energy is supplied to the appliance?",
+  "choices": [
+   "{{q}} J",
+   "{{V/q|sf(2)}} J",
+   "{{V}} J",
+   "{{V*q}} J"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "p.d. is energy per unit charge: $E = QV = {{q}} \\times {{V}} = {{V*q}}$ J"
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

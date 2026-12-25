@@ -1,0 +1,168 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two satellites, X and Y, of the same mass are orbiting the Earth in circular orbits of radii R_X and R_Y respectively as shown (R_X < R_Y). Which of the following comparisons about the energies of the satellites is correct?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -2.3,
+    2.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.55
+     ],
+     "text": "Earth"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.1,
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2,
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.35
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.73,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -1
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.78,
+      0.78
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      0.65
+     ],
+     "text": "R_X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.6,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1
+     ],
+     "text": "R_Y"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "total energy",
+    "kinetic energy"
+   ],
+   "rows": [
+    [
+     "A.",
+     "X > Y",
+     "X < Y"
+    ],
+    [
+     "B.",
+     "X > Y",
+     "X > Y"
+    ],
+    [
+     "C.",
+     "X < Y",
+     "X < Y"
+    ],
+    [
+     "D.",
+     "X < Y",
+     "X > Y"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\text{KE} = \\dfrac{GMm}{2R}$, so the inner satellite X has the larger KE.",
+   "$E = -\\dfrac{GMm}{2R}$: X (smaller R) has the more negative, i.e. smaller, total energy. X < Y, X > Y: D."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

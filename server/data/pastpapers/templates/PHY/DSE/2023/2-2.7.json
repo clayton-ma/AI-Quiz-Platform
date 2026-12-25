@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     4,
+     9,
+     16,
+     4,
+     9
+    ]
+   },
+   "V1": {
+    "choice": [
+     5,
+     2,
+     10
+    ]
+   },
+   "a": {
+    "choice": [
+     4,
+     6,
+     8,
+     3
+    ]
+   },
+   "V2": {
+    "expr": "k*V1"
+   }
+  },
+  "original": {
+   "k": 4,
+   "V1": 5,
+   "a": 4
+  },
+  "stem": "The angular resolution limit of a transmission electron microscope (TEM) when operated with anode voltage {{V1}} kV is about $ {{a}} \\times 10^{-10} $ rad. What is the angular resolution limit of this TEM if it is operated with anode voltage {{V2}} kV? Assume that its resolution is limited by diffraction only.",
+  "choices": [
+   "$ {{a/k|sf(3)}} \\times 10^{-10} $ rad",
+   "$ {{a/sqrt(k)|sf(3)}} \\times 10^{-10} $ rad",
+   "$ {{a*sqrt(k)|sf(3)}} \\times 10^{-10} $ rad",
+   "$ {{a*k|sf(3)}} \\times 10^{-10} $ rad"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$eV = \\dfrac{p^2}{2m} \\Rightarrow \\lambda = \\dfrac{h}{\\sqrt{2meV}} \\propto \\dfrac{1}{\\sqrt{V}}$",
+   "Resolution limit $\\theta \\approx 1.22\\dfrac{\\lambda}{d} \\propto \\lambda$: voltage ×{{k}}, so θ ÷{{sqrt(k)}}.",
+   "$\\theta = \\dfrac{ {{a}} \\times 10^{-10} }{ {{sqrt(k)}} } = {{a/sqrt(k)|sf(3)}} \\times 10^{-10}$ rad. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

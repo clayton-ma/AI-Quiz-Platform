@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When a proton (¹₁H) bombards a lithium nucleus (⁷₃Li), two α particles (⁴₂He) are produced: ¹₁H + ⁷₃Li → 2 ⁴₂He. The energy released in this nuclear reaction is 17.32 MeV. Find the mass of a lithium nucleus.\nGiven: mass of ¹₁H = 1.0078 u; mass of ⁴₂He = 4.0026 u",
+  "choices": [
+   "6.9788 u",
+   "6.9974 u",
+   "7.0017 u",
+   "7.0160 u"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Mass defect $\\Delta m = \\dfrac{17.32}{931} = 0.0186$ u",
+   "$m_H + m_{Li} = 2m_{He} + \\Delta m \\Rightarrow m_{Li} = 2(4.0026) + 0.0186 - 1.0078 = 7.0160$ u"
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

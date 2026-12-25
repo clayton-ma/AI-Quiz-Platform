@@ -1,0 +1,197 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "T1": {
+    "choice": [
+     300,
+     200,
+     150,
+     250
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "T1": 300,
+   "k": 2
+  },
+  "constraints": [
+   "T1*k <= 900"
+  ],
+  "stem": "A fixed mass of an ideal gas contained in a closed vessel X of volume V is heated. Line X in the figure shows the variation of pressure p with temperature T of the gas. The experiment is repeated with another closed vessel Y containing the same amount of this ideal gas and line Y represents the result. The two lines reach the same pressure at {{T1}} K (line X) and {{T1*k}} K (line Y).",
+  "figure": {
+   "width": 230,
+   "equal": false,
+   "view": [
+    -80,
+    1050,
+    -0.8,
+    5.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1000,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -40,
+      5.1
+     ],
+     "text": "p"
+    },
+    {
+     "type": "text",
+     "at": [
+      990,
+      -0.4
+     ],
+     "text": "T / K"
+    },
+    {
+     "type": "text",
+     "at": [
+      -40,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "4.6*T1/3",
+      4.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      900,
+      "900*3/(T1*k)"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "4.6*T1/3 + 40",
+      4.8
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      930,
+      "min(900*3/(T1*k) + 0.2, 5.1)"
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      "T1*k",
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "T1",
+      0
+     ],
+     "to": [
+      "T1",
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "T1*k",
+      0
+     ],
+     "to": [
+      "T1*k",
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "T1",
+      -0.4
+     ],
+     "text": "{{T1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "T1*k",
+      -0.4
+     ],
+     "text": "{{T1*k}}"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{1/k^2|sf(2)}}V",
+   "{{1/k|sf(2)}}V",
+   "{{k}}V",
+   "{{k^2}}V"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "For the same amount of gas, $pV = nRT$. At the same pressure, $V \\propto T$.",
+   "Same p at ${{T1}}$ K in X and at ${{T1*k}}$ K in Y: $V_Y = V \\times \\dfrac{ {{T1*k}} }{ {{T1}} } = {{k}}V$"
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

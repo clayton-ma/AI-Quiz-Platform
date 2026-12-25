@@ -70,11 +70,13 @@ PAPERS = {
              ("1B", "2022 HKDSE Physics/2022 HKDSE Paper 1B.pdf", None, None),
              ("2", "2022 HKDSE Physics/2022 HKDSE Paper 2.pdf", None, None)],
     # scanned: one PDF holding all three papers (pages split below), read by OCR
+    "2023": [("1", "2023 HKDSE Physics/Physics 2023 DSE(Scan).pdf", None, None)],
     "2024": [("1", "2024 HKDSE Physics/2024.pdf", None, None)],
 }
 
 # Papers whose parts share one file: paper -> {part: (first page, last page)}; filled per paper after inspection.
-PAGE_SPLITS = {"2024": {"1A": (1, 14), "1B": (17, 35), "2": (37, 53)}}
+PAGE_SPLITS = {"2023": {"1A": (1, 14), "1B": (17, 34), "2": (36, 53)},
+               "2024": {"1A": (1, 14), "1B": (17, 35), "2": (37, 53)}}
 
 FOOTER = re.compile(
     r"DSE[-\s]*PHY|^\s*\d{1,2}\s*$|Go on to the next page|Answers written in the margins|"

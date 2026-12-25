@@ -1,0 +1,172 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "d": {
+    "expr": "[1, 1.2, 0.8, 1.5, 1, 1.2, 0.9, 1.5][ti]"
+   },
+   "x": {
+    "expr": "[0.53, 0.6, 0.4, 0.8, 0.4, 0.45, 0.5, 0.7][ti]"
+   },
+   "lam": {
+    "expr": "sqrt(x^2 + d^2) - x"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [
+   "lam > d/2"
+  ],
+  "stem": "Two loudspeakers separated by ${{d|sfz(3)}}$ m along the y-axis (one at the origin, one at y = ${{d|sfz(3)}}$ m) emit coherent sound waves which are in phase. When a microphone is moved along the x-axis, only one maximum is detected at a distance of {{x}} m from the origin. Find the wavelength of the sound waves.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.5,
+    2.4,
+    -0.4,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      0
+     ],
+     "text": "x"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.12,
+      1.65
+     ],
+     "text": "y"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.08,
+       -0.05
+      ],
+      [
+       0,
+       -0.05
+      ],
+      [
+       0,
+       0.05
+      ],
+      [
+       -0.08,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.08,
+       "d - 0.05"
+      ],
+      [
+       0,
+       "d - 0.05"
+      ],
+      [
+       0,
+       "d + 0.05"
+      ],
+      [
+       -0.08,
+       "d + 0.05"
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "x",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "x",
+      -0.2
+     ],
+     "text": "microphone"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      "d/2"
+     ],
+     "text": "{{d|sfz(3)}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      "x/2",
+      0.12
+     ],
+     "text": "{{x}} m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "${{lam|sfz(2)}}$ m",
+   "${{1.25*lam|sfz(2)}}$ m",
+   "${{d|sfz(3)}}$ m",
+   "${{2*lam|sfz(3)}}$ m"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Path difference at the microphone: $\\sqrt{ {{x}}^2 + {{d}}^2 } - {{x}} = {{lam|sf(3)}}$ m",
+   "Along the x-axis the path difference falls from {{d}} m (at the origin) towards 0 far away. Only one maximum (n = 1) means $\\lambda = {{lam|sf(2)}}$ m (and 2λ > {{d}} m, so no second maximum)."
+  ]
+ },
+ "topics": [
+  "WM3",
+  "WM4"
+ ]
+}

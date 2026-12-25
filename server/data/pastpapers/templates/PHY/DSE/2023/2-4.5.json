@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following imaging methods is/are NOT SUITABLE for allowing a needle to be guided accurately as it is inserted into the body?\n(1) ultrasound scan\n(2) endoscopy\n(3) radionuclide imaging",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Ultrasound gives real-time images of soft tissue and the needle: suitable.",
+   "An endoscope views only surfaces inside body cavities, not the path of a needle through tissue: not suitable.",
+   "Radionuclide imaging is slow with poor resolution and shows function, not the needle: not suitable. D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

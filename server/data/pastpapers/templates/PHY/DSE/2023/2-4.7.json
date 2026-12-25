@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "With the aid of a contrast medium, an X-ray radiographic image of the large intestine (bright white bowel outlines) is obtained. Which statement below is INCORRECT?",
+  "choices": [
+   "The contrast medium absorbs X-rays and looks white on the image.",
+   "The contrast medium enhances the tissue and structure absorption differentials.",
+   "Elements of low atomic number are used for the contrast medium.",
+   "Low energy X-rays are used to produce the image."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Contrast media (barium, iodine) have high atomic numbers, so they absorb X-rays strongly (photoelectric absorption ∝ Z³). C is incorrect."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

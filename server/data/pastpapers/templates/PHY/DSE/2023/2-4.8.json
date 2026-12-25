@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Te": {
+    "choice": [
+     16,
+     12,
+     15,
+     10,
+     18,
+     14
+    ]
+   },
+   "Tb": {
+    "expr": "1/(1/Te - 1/60)"
+   }
+  },
+  "original": {
+   "Te": 16
+  },
+  "stem": "A tracer labelled with ¹²⁵I is used in radionuclide imaging. ¹²⁵I has a physical half-life of 60 days. If the effective half-life of this radioactive tracer is {{Te}} days, estimate the biological half-life of this tracer when it is introduced into the body.",
+  "choices": [
+   "{{floor(1/(1/Te + 1/60))}} days",
+   "{{round(Tb)}} days",
+   "{{round((60 + Te)/2)}} days",
+   "{{60 - Te}} days"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{T_E} = \\dfrac{1}{T_P} + \\dfrac{1}{T_B}$",
+   "$\\dfrac{1}{T_B} = \\dfrac{1}{ {{Te}} } - \\dfrac{1}{60} \\Rightarrow T_B = {{Tb|sf(3)}}$ days ≈ {{round(Tb)}} days"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

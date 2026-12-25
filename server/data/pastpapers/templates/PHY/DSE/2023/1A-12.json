@@ -1,0 +1,195 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "m1": {
+    "expr": "[1, 1, 1.2, 1.5, 1.5, 1.2, 1.5, 1][ti]"
+   },
+   "m2": {
+    "expr": "[0.4, 0.4, 0.5, 0.6, 0.5, 0.4, 0.4, 0.4][ti]"
+   },
+   "s": {
+    "expr": "[0.1, 0.05, 0.1, 0.1, 0.05, 0.1, 0.05, 0.08][ti]"
+   },
+   "d": {
+    "expr": "m1*s/m2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A uniform metre rule of a certain weight is hung by a string at X such that it is kept in equilibrium with weights hanging at both ends: ${{m1|sfz(2)}}$ kg at the left end, 0.3 m from X, and {{m2}} kg at the right end, 0.7 m from X. If the ${{m1|sfz(2)}}$-kg weight is shifted {{s}} m towards X, what distance should the {{m2}}-kg weight be shifted towards X in order to restore equilibrium?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.2,
+    1.2,
+    -0.45,
+    0.35
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0.05
+      ],
+      [
+       0,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0.05
+     ],
+     "to": [
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.33,
+      0.25
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      -0.15
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.04,
+       -0.23
+      ],
+      [
+       0.04,
+       -0.23
+      ],
+      [
+       0.04,
+       -0.15
+      ],
+      [
+       -0.04,
+       -0.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.3
+     ],
+     "text": "{{m1|sfz(2)}} kg"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      -0.15
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.96,
+       -0.23
+      ],
+      [
+       1.04,
+       -0.23
+      ],
+      [
+       1.04,
+       -0.15
+      ],
+      [
+       0.96,
+       -0.15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "{{m2}} kg"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -0.06
+     ],
+     "text": "0.3 m"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.65,
+      -0.06
+     ],
+     "text": "0.7 m"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{s}} m",
+   "{{2*s}} m",
+   "{{d|sf(2)}} m",
+   "{{0.7 - d|sf(2)}} m"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The rule’s own weight and its pivot do not change, so only the change in the moments of the two weights matters.",
+   "Moment lost on the left: ${{m1}}g \\times {{s}}$. The right weight must lose the same moment: ${{m2}}g \\times d = {{m1}}g \\times {{s}}$",
+   "$d = \\dfrac{ {{m1}} \\times {{s}} }{ {{m2}} } = {{d|sf(2)}}$ m"
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

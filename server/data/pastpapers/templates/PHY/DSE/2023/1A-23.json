@@ -1,0 +1,153 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "FX": {
+    "expr": "[4, 6, 3, 5, 6, 5, 7, 8][ti]"
+   },
+   "FY": {
+    "expr": "[1, 1, 1, 2, 2, 1, 2, 3][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Positive point charges X, Y and Z are placed along a straight line with Y at the mid-point between X and Z (X on the left). Assume that the only interaction among them is the electrostatic force. At the instant shown, the net forces acting on X and Y respectively are {{FX}} N and {{FY}} N both towards the left. At that instant, which statements about Z are correct?\n(1) The net force acting on Z is towards the right.\n(2) The net force acting on Z is {{FX + FY}} N in magnitude.\n(3) The charge of Z must be larger than that of X.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -1.6,
+    5.4,
+    -0.7,
+    0.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.45
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4,
+      0
+     ],
+     "r": 0.15
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.45
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      0
+     ],
+     "to": [
+      -1.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      0.4
+     ],
+     "text": "{{FX}} N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.85,
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      0.4
+     ],
+     "text": "{{FY}} N"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The forces among the three charges are internal pairs, so the three net forces add to zero.",
+   "Net force on Z = {{FX}} + {{FY}} = {{FX + FY}} N towards the right: (1) and (2) correct.",
+   "(3) Y feels a push to the right from X and a push to the left from Z, both at the same distance d. The net force on Y is to the left, so k q_Y q_Z/d² > k q_Y q_X/d²: q_Z > q_X. Correct. (1), (2) and (3)."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the field lines of an electric field (lines run from left to right; they are moderately spaced at P, closest together at Q and spread far apart at R). Arrange the respective electric field strength E_P, E_Q and E_R of regions P, Q and R in ascending order.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.4,
+    4.6,
+    -1.9,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "-0.8*(1 - 0.5*exp(-((x - 1.8)^2)/0.3)) + -0.8*0.6*max(0, x - 2.4)^2",
+     "domain": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      -0.8
+     ],
+     "to": [
+      0.9,
+      -0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "-0.4*(1 - 0.5*exp(-((x - 1.8)^2)/0.3)) + -0.4*0.6*max(0, x - 2.4)^2",
+     "domain": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      -0.4
+     ],
+     "to": [
+      0.9,
+      -0.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "0*(1 - 0.5*exp(-((x - 1.8)^2)/0.3)) + 0*0.6*max(0, x - 2.4)^2",
+     "domain": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0
+     ],
+     "to": [
+      0.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "0.4*(1 - 0.5*exp(-((x - 1.8)^2)/0.3)) + 0.4*0.6*max(0, x - 2.4)^2",
+     "domain": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0.4
+     ],
+     "to": [
+      0.9,
+      0.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "function",
+     "y": "0.8*(1 - 0.5*exp(-((x - 1.8)^2)/0.3)) + 0.8*0.6*max(0, x - 2.4)^2",
+     "domain": [
+      0,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      0.8
+     ],
+     "to": [
+      0.9,
+      0.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      -1.6
+     ],
+     "to": [
+      0.6,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      -1.6
+     ],
+     "to": [
+      1.8,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.3,
+      -1.6
+     ],
+     "to": [
+      3.3,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -1.8
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -1.8
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      -1.8
+     ],
+     "text": "R"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "E_P < E_Q < E_R",
+   "E_Q < E_R < E_P",
+   "E_R < E_P < E_Q",
+   "E_Q < E_P < E_R"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The field strength is proportional to the density of field lines.",
+   "Lines are most widely spread at R and closest at Q: E_R < E_P < E_Q. C."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

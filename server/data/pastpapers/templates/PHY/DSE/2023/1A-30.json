@@ -1,0 +1,388 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows two charged particles X (mass m_X) and Y (mass m_Y) which enter a region of uniform magnetic field pointing out of the paper, moving up the page. X and Y, having the same speed and charge, move along semicircular paths in the plane of the paper, both curving to the right and leaving downwards; X follows the smaller semicircle. X and Y are",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -0.8,
+    4.6,
+    -1.4,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3.4,
+       0
+      ],
+      [
+       3.4,
+       2.3
+      ],
+      [
+       0,
+       2.3
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.3,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.3,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.3,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.3,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.8,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.8,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.8,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.8,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.3,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.3,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.3,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.3,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.8,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.8,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.8,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.8,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.3,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.3,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.3,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.3,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.8,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.8,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.8,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.8,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.2,
+      0.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.2,
+      0.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.2,
+      1.3
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.2,
+      1.8
+     ],
+     "r": 0.04,
+     "fill": "#000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      -0.8
+     ],
+     "to": [
+      0.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      1.1,
+      0
+     ],
+     "r": 0.7,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "arc",
+     "center": [
+      1.4,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      0
+     ],
+     "to": [
+      1.8,
+      -0.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      2.4,
+      -0.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -0.95
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      -0.95
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      -1.1
+     ],
+     "text": "charged particles"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "positively charged and m_X > m_Y.",
+   "positively charged and m_X < m_Y.",
+   "negatively charged and m_X > m_Y.",
+   "negatively charged and m_X < m_Y."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Entering upward, the particles curve to the right, so the force at entry is to the right. With B out of the paper, Fleming’s left-hand rule gives a positive charge.",
+   "$r = \\dfrac{mv}{qB}$ with the same v, q and B: the smaller radius of X means $m_X < m_Y$. B."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

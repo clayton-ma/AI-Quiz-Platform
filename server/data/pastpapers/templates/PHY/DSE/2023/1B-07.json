@@ -1,0 +1,433 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lw": {
+    "choice": [
+     0.2,
+     0.25,
+     0.15
+    ]
+   },
+   "A": {
+    "choice": [
+     8e-7,
+     5e-7,
+     0.000001
+    ]
+   },
+   "Rw": {
+    "choice": [
+     0.5,
+     0.4,
+     0.6,
+     0.25
+    ]
+   },
+   "R1": {
+    "choice": [
+     2,
+     1.5,
+     3
+    ]
+   },
+   "E": {
+    "choice": [
+     1.5,
+     3
+    ]
+   },
+   "rho": {
+    "expr": "Rw*A/Lw"
+   },
+   "Rc": {
+    "expr": "0.75*Rw"
+   },
+   "Rmn": {
+    "expr": "Rc*R1/(Rc + R1)"
+   }
+  },
+  "original": {
+   "Lw": 0.2,
+   "A": 8e-7,
+   "Rw": 0.5,
+   "R1": 2,
+   "E": 1.5
+  },
+  "stem": "(a) A straight metallic wire of length ${{Lw|sfz(2)}}$ m and cross-sectional area $ {{A|sci(2)}} $ m² has a resistance of ${{Rw|sfz(2)}}$ Ω.\n(b) Four such metallic wires are joined together to form a square coil CDEF. The coil is connected to a circuit consisting of a {{E}} V cell of negligible internal resistance (across M and O) and two identical resistors R₁ (between M and N) and R₂ (between N and O), each of ${{R1|sfz(2)}}$ Ω. Corner C of the coil is joined to M; corner F is joined to a switch S which can be connected to terminal 1 (joined to M), 2 (joined to N) or 3 (joined to O).",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -0.8,
+    4.6,
+    -2.9,
+    2.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.8
+     ],
+     "to": [
+      1.7,
+      1.8
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      1.7,
+      1.8
+     ],
+     "to": [
+      2.1,
+      1.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      1.8
+     ],
+     "to": [
+      3.8,
+      1.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      2.15
+     ],
+     "text": "{{E}} V"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.8
+     ],
+     "to": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      1.8
+     ],
+     "to": [
+      3.8,
+      1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      1.9,
+      1
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      1.9,
+      1
+     ],
+     "to": [
+      3.8,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.95,
+      1.3
+     ],
+     "text": "R₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.85,
+      1.3
+     ],
+     "text": "R₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1
+     ],
+     "text": "M"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      1.3
+     ],
+     "text": "N"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      1
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      0,
+      -0.6
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -2.6
+      ],
+      [
+       1.6,
+       -2.6
+      ],
+      [
+       1.6,
+       -0.6
+      ],
+      [
+       0,
+       -0.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.6
+     ],
+     "text": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -2.6
+     ],
+     "text": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      -2.6
+     ],
+     "text": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      -0.75
+     ],
+     "text": "F"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.2
+     ],
+     "to": [
+      0.8,
+      0.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.8,
+      0.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      0.45
+     ],
+     "text": "1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.9,
+      1
+     ],
+     "to": [
+      1.9,
+      0.2
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.9,
+      0.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      0.35
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.2
+     ],
+     "to": [
+      3.8,
+      0.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0.2
+     ],
+     "to": [
+      3.8,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      0.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.45
+     ],
+     "text": "3"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      -0.6
+     ],
+     "to": [
+      1.8,
+      0.05
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.35,
+      -0.25
+     ],
+     "text": "S"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the resistivity, in Ω m, of the material that the wire is made of.",
+    "answer": "${{rho|sci(3)}}$ Ω m",
+    "steps": [
+     "$R = \\dfrac{\\rho L}{A} \\Rightarrow \\rho = \\dfrac{RA}{L} = \\dfrac{ {{Rw}} \\times {{A|sci(2)}} }{ {{Lw}} } = {{rho|sci(3)}}$ Ω m"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "To which terminal (1, 2 or 3) should switch S be connected in order to have a maximum current flowing through side CF of the coil?",
+    "answer": "Terminal 3",
+    "steps": [
+     "With S at 3 the coil is connected across M and O, i.e. directly across the cell, so it gets the full {{E}} V.",
+     "At 2 it only gets the p.d. across R₁ (in parallel with it); at 1 both ends are at M and no current flows. So terminal 3."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "With S connected to terminal 2, find the equivalent resistance across MN.",
+    "answer": "{{Rmn|sf(3)}} Ω",
+    "steps": [
+     "Between C and F, side CF ({{Rw}} Ω) is in parallel with C–D–E–F ($3 \\times {{Rw}} = {{3*Rw}}$ Ω): $R_{coil} = \\dfrac{ {{Rw}} \\times {{3*Rw}} }{ {{4*Rw}} } = {{Rc|sf(3)}}$ Ω",
+     "This is in parallel with $R_1$: $R_{MN} = \\dfrac{ {{Rc|sf(3)}} \\times {{R1}} }{ {{Rc|sf(3)}} + {{R1}} } = {{Rmn|sf(3)}}$ Ω"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 1,
+    "text": "With S connected to terminal 2, is the potential difference across R₂ greater than, smaller than or equal to that across R₁?",
+    "answer": "Greater: MN has a resistance of only {{Rmn|sf(3)}} Ω, less than R₂ = ${{R1|sfz(2)}}$ Ω, and the same current flows through both parts in series.",
+    "steps": [
+     "MN ({{Rmn|sf(3)}} Ω) and R₂ (${{R1|sfz(2)}}$ Ω) are in series; the larger resistance takes the larger p.d. So the p.d. across R₂ is greater."
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 2,
+    "text": "With S connected to terminal 1, what is the power dissipated by the coil? Give your reason.",
+    "answer": "Zero: C and F are both connected to M, so there is no p.d. across the coil and no current flows through it.",
+    "steps": [
+     "Both ends of the coil (C and F) are joined to the same point M: no potential difference across it.",
+     "So no current flows in the coil and its power is zero."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

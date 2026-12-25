@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about atomic spectra are correct?\n(1) Atomic spectra are due to discrete energy levels for electrons in atoms.\n(2) Absorption lines in atomic spectra arise when orbital electrons gain energy.\n(3) Emission lines in atomic spectra only correspond to the visible part of the electromagnetic spectrum.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: transitions between discrete levels give definite photon energies.",
+   "(2) Correct: absorbed photons raise electrons to higher levels.",
+   "(3) Wrong: emission lines also lie in the UV and IR (e.g. Lyman, Paschen series). A."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

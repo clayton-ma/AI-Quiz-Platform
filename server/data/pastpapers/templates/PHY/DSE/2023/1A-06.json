@@ -1,0 +1,154 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "Wt": {
+    "expr": "[120, 100, 80, 150, 120, 100, 90, 160][ti]"
+   },
+   "Tn": {
+    "expr": "[50, 40, 30, 60, 40, 30, 45, 50][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "On a smooth incline, a block of weight {{Wt}} N is kept stationary by a string with tension {{Tn}} N parallel to the incline. The string is then cut and the block accelerates down the incline. What is the net force acting on the block before and after the string is cut?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -0.6,
+    6.4,
+    -0.4,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.3,
+       1.23
+      ],
+      [
+       3.6,
+       0.8
+      ],
+      [
+       3.75,
+       1.25
+      ],
+      [
+       2.45,
+       1.68
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.37,
+      1.45
+     ],
+     "to": [
+      1,
+      1.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      2.2
+     ],
+     "text": "{{Tn}} N"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      0.7
+     ],
+     "text": "smooth incline"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "before the string is cut",
+    "after the string is cut"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{Tn}} N",
+     "{{Wt - Tn}} N"
+    ],
+    [
+     "B.",
+     "{{Tn}} N",
+     "{{Tn}} N"
+    ],
+    [
+     "C.",
+     "0 N",
+     "{{Wt - Tn}} N"
+    ],
+    [
+     "D.",
+     "0 N",
+     "{{Tn}} N"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Before: the block is stationary, so the net force is zero.",
+   "The tension balances the component of weight along the incline: W sin θ = {{Tn}} N.",
+   "After cutting, the normal reaction still balances W cos θ, so the net force is W sin θ = {{Tn}} N down the incline. D."
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM3"
+ ]
+}

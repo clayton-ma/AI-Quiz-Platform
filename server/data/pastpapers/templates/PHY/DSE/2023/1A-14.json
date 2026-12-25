@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sc": {
+    "choice": [
+     1,
+     2,
+     0.5,
+     1.5
+    ]
+   },
+   "v": {
+    "choice": [
+     10,
+     8,
+     5,
+     20,
+     4
+    ]
+   },
+   "lam": {
+    "expr": "2*sc"
+   }
+  },
+  "original": {
+   "sc": 1,
+   "v": 10
+  },
+  "stem": "The figure shows the displacement-distance graph of a wave travelling at a speed of {{v}} m s⁻¹: the displacement is a maximum at distance 0 and zero at {{0.5*sc}} m, {{1.5*sc}} m and {{2.5*sc}} m. What is the period of this wave?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1.6,
+    7.4,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -1.2
+     ],
+     "to": [
+      0,
+      1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      0
+     ],
+     "to": [
+      5.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      1.5
+     ],
+     "text": "displacement"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      -0.35
+     ],
+     "text": "distance / m"
+    },
+    {
+     "type": "function",
+     "y": "cos(pi*x/2)",
+     "domain": [
+      -1,
+      5.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "{{0.5*sc}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.3
+     ],
+     "text": "{{1.5*sc}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.3
+     ],
+     "text": "{{2.5*sc}}"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "${{lam/(2*v)|sfz(2)}}$ s",
+   "${{1.5*sc/v|sfz(2)}}$ s",
+   "${{lam/v|sfz(2)}}$ s",
+   "${{2.5*sc/v|sfz(2)}}$ s"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Adjacent zeros are half a wavelength apart: $\\lambda = 2 \\times ({{1.5*sc}} - {{0.5*sc}}) = {{lam}}$ m",
+   "$T = \\dfrac{\\lambda}{v} = \\dfrac{ {{lam}} }{ {{v}} } = {{lam/v|sfz(2)}}$ s"
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

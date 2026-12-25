@@ -1,0 +1,204 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "To": {
+    "choice": [
+     35,
+     33,
+     36,
+     32
+    ]
+   },
+   "Ti": {
+    "choice": [
+     28,
+     26,
+     25,
+     24
+    ]
+   },
+   "d1": {
+    "choice": [
+     1,
+     1.5,
+     2
+    ]
+   },
+   "d2": {
+    "choice": [
+     2,
+     3,
+     2.5,
+     4
+    ]
+   },
+   "g1": {
+    "expr": "0.15/d1"
+   },
+   "g2": {
+    "expr": "0.03/d2"
+   },
+   "h1": {
+    "expr": "0.15/d2"
+   },
+   "h2": {
+    "expr": "0.03/d1"
+   }
+  },
+  "original": {
+   "To": 35,
+   "Ti": 28,
+   "d1": 1,
+   "d2": 2
+  },
+  "constraints": [
+   "d2 > d1",
+   "d2 < 4*d1"
+  ],
+  "stem": "A wall is composed of wood and glass wool of thickness {{d1}} cm and {{d2}} cm respectively. The outer surface of the wall is at a temperature of {{To}} °C while its inner surface is kept at {{Ti}} °C.\nGiven: thermal conductivity of wood = 0.15 W m⁻¹ K⁻¹; thermal conductivity of glass wool = 0.03 W m⁻¹ K⁻¹. Estimate the temperature at the wood and glass wool interface.",
+  "figure": {
+   "width": 400,
+   "equal": true,
+   "view": [
+    -3.6,
+    9.6,
+    -0.8,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       "d1",
+       0
+      ],
+      [
+       "d1",
+       2.6
+      ],
+      [
+       0,
+       2.6
+      ]
+     ],
+     "fill": "#ccc"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "d1",
+       0
+      ],
+      [
+       "d1 + d2",
+       0
+      ],
+      [
+       "d1 + d2",
+       2.6
+      ],
+      [
+       "d1",
+       2.6
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "text",
+     "at": [
+      "d1/2",
+      2.9
+     ],
+     "text": "wood"
+    },
+    {
+     "type": "text",
+     "at": [
+      "d1 + d2/2",
+      3.3
+     ],
+     "text": "glass wool"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      2.2
+     ],
+     "text": "{{To}} °C (outer)"
+    },
+    {
+     "type": "text",
+     "at": [
+      "d1 + d2 + 1.8",
+      2.2
+     ],
+     "text": "{{Ti}} °C (inner)"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      1
+     ],
+     "to": [
+      -0.2,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "text": "energy flow"
+    },
+    {
+     "type": "text",
+     "at": [
+      "d1/2",
+      -0.4
+     ],
+     "text": "{{d1}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      "d1 + d2/2",
+      -0.4
+     ],
+     "text": "{{d2}} cm"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "${{(g2*To + g1*Ti)/(g1 + g2)|sfz(3)}}$ °C",
+   "${{(h2*To + h1*Ti)/(h1 + h2)|sfz(3)}}$ °C",
+   "${{(h1*To + h2*Ti)/(h1 + h2)|sfz(3)}}$ °C",
+   "${{(g1*To + g2*Ti)/(g1 + g2)|sfz(3)}}$ °C"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "In the steady state the same heat flows through both layers: $\\dfrac{k_1A(T_o - T)}{d_1} = \\dfrac{k_2A(T - T_i)}{d_2}$",
+   "$\\dfrac{0.15}{ {{d1}} }({{To}} - T) = \\dfrac{0.03}{ {{d2}} }(T - {{Ti}})$",
+   "$T = \\dfrac{ {{g1|sf(4)}}({{To}}) + {{g2|sf(4)}}({{Ti}}) }{ {{g1|sf(4)}} + {{g2|sf(4)}} } = {{(g1*To + g2*Ti)/(g1 + g2)|sf(3)}}$ °C",
+   "(A swaps the two layers; B and C mix up the thicknesses.)"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

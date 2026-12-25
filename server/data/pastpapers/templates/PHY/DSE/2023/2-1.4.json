@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "The escape velocity from planet P of radius r is v. What is the escape velocity from another planet Q of radius {{k}}r and having the same mass as P?",
+  "choices": [
+   "$\\dfrac{v}{\\sqrt{ {{k}} }}$",
+   "v",
+   "$\\sqrt{ {{k}} }\\,v$",
+   "It depends on the mass of the object escaping from the planet."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\tfrac{1}{2}mv^2 = \\dfrac{GMm}{r} \\Rightarrow v = \\sqrt{\\dfrac{2GM}{r}}$: independent of m.",
+   "Radius ×{{k}} with the same M: $v_Q = \\dfrac{v}{\\sqrt{ {{k}} }}$. A."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

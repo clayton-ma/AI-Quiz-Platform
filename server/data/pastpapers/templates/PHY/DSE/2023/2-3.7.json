@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "L1": {
+    "expr": "[6, 5, 6, 4, 8, 6, 5, 7, 9, 6][ti]"
+   },
+   "e1": {
+    "expr": "[23, 20, 20, 22, 25, 24, 22, 21, 24, 25][ti]"
+   },
+   "L2": {
+    "expr": "[8, 6, 7, 5, 10, 7, 6, 8, 10, 8][ti]"
+   },
+   "e2": {
+    "expr": "[28, 25, 25, 30, 30, 30, 28, 26, 30, 35][ti]"
+   },
+   "N0": {
+    "expr": "[100, 100, 120, 100, 80, 90, 150, 100, 120, 100][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "There are a total of {{N0}} wind turbines used to generate electricity. Each turbine has blade length {{L1}} m and an efficiency of {{e1}}%. Now they are replaced by N turbines of a newer model, with blade length {{L2}} m and an efficiency of {{e2}}%. Estimate N assuming the total output power is almost unchanged.",
+  "choices": [
+   "{{round(N0*L1^2*e1/(L2^2*e2))}}",
+   "{{round(N0*L1*e1/(L2*e2))}}",
+   "{{ceil(N0*L1^2*e2/(L2^2*e1))}}",
+   "{{round(N0*L1*e2/(L2*e1))}}"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Wind power through the blades $= \\tfrac{1}{2}\\rho Av^3$ with $A = \\pi L^2$, so output $\\propto \\eta L^2$.",
+   "${{N0}} \\times {{L1}}^2 \\times {{e1}} = N \\times {{L2}}^2 \\times {{e2}}$",
+   "$N = {{N0*L1^2*e1/(L2^2*e2)|sf(3)}} \\approx {{round(N0*L1^2*e1/(L2^2*e2))}}$"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

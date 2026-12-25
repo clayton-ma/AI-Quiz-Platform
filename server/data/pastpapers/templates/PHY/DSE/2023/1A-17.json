@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "Ds": {
+    "expr": "[1.8, 1.5, 2, 1.2, 2.4, 1.6, 2, 1.5][ti]"
+   },
+   "n": {
+    "expr": "[5, 5, 4, 6, 5, 4, 6, 4][ti]"
+   },
+   "w": {
+    "expr": "[4, 3, 3, 5, 6, 2.4, 5, 4.5][ti]"
+   },
+   "y": {
+    "expr": "w/(n - 1)"
+   },
+   "k": {
+    "expr": "Ds/(w/(n - 1)/1000)"
+   },
+   "kb": {
+    "expr": "Ds/(w/n/1000)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "In Young’s double-slit experiment, monochromatic light of wavelength λ is used and the slit separation is a. On a screen placed at a distance of ${{Ds|sfz(2)}}$ m from the double slits, the separation between {{n}} consecutive bright fringes is ${{w|sfz(2)}}$ mm. Which relationship below is correct?",
+  "choices": [
+   "a = {{round(k)}} λ",
+   "a = {{round(kb)}} λ",
+   "a = {{round(k*(n - 1))}} λ",
+   "a = {{round(kb*n)}} λ"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "{{n}} consecutive bright fringes span {{n - 1}} fringe separations: $\\Delta y = \\dfrac{ {{w}} }{ {{n - 1}} } = {{y|sf(3)}}$ mm",
+   "$\\Delta y = \\dfrac{\\lambda D}{a} \\Rightarrow a = \\dfrac{ {{Ds}} }{ {{y|sf(3)}} \\times 10^{-3} }\\lambda = {{round(k)}}\\lambda$"
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

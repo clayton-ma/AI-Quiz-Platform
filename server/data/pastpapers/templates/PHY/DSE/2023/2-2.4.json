@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A monochromatic light is used to illuminate the cathodes of two photocells X and Y, with each photocell connected to a sensitive galvanometer. The galvanometer connected to X shows a reading while that connected to Y does not. Which statements are correct?\n(1) Electrons can escape from the cathode of X but not from the cathode of Y.\n(2) Compared to Y, the metallic cathode of X has a smaller threshold frequency.\n(3) Compared to Y, the metallic cathode of X has a larger work function.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Only X gives a photocurrent: photoelectrons escape from X but not from Y. (1) correct.",
+   "The photon energy exceeds X’s work function but not Y’s: X has the smaller work function and threshold frequency. (2) correct, (3) wrong. A."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

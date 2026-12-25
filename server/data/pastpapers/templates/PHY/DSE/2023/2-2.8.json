@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which phenomena below is/are due to the fact that materials in nanoscale have a much greater surface effect than in their bulk form?\n(1) Titanium dioxide (TiO₂) in nanoscale is a more efficient catalyst.\n(2) Silver in nano-sized form has a lower melting point.\n(3) An electric current can flow between two surfaces separated at nanoscale even though they are not in contact.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) A larger surface-area-to-volume ratio gives more active sites for catalysis. Surface effect.",
+   "(2) A larger fraction of atoms at the surface are less tightly bound, lowering the melting point. Surface effect.",
+   "(3) This is quantum tunnelling, not a surface effect. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

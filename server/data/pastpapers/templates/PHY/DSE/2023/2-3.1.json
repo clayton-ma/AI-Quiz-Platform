@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The energy label of a 12 W compact fluorescent lamp shows: Grade 1 (more efficient end of the scale 1 to 5); 63 Lumen/W. Which of the following statements are correct?\n(1) The efficacy of the lamp is 63 lm W⁻¹.\n(2) The illuminance of the lamp is 756 lx.\n(3) Compared to other 12 W compact fluorescent lamps, the efficacy of this lamp is above average.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: luminous efficacy = 63 lm W⁻¹.",
+   "(2) Wrong: 63 × 12 = 756 lm is the luminous flux, not illuminance (lux depends on the area lit).",
+   "(3) Correct: Grade 1 is the most efficient grade. B."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

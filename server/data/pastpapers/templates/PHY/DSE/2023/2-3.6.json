@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Solar panels usually have a dark appearance. This is because",
+  "choices": [
+   "the cost to manufacture dark colour solar panels is lower.",
+   "a transparent anti-reflection film is coated onto the top surface of the panel.",
+   "the panels are painted dark so as to absorb more radiation.",
+   "the panels are painted dark so that it won’t be necessary to clean them as frequently."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "An anti-reflection coating reduces the light reflected from the silicon surface, so more light enters the cells and little is reflected: the panel looks dark.",
+   "Paint would block light from reaching the cells. B."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

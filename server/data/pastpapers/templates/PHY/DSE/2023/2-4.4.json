@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about computed tomography (CT) scan is INCORRECT?",
+  "choices": [
+   "The grey levels in CT images correspond to X-ray attenuation coefficient of the body tissue.",
+   "CT image reconstruction involves back projecting the intensity readings of X-ray beams across an image plane viewed at different angles.",
+   "CT scans provide both anatomical and functional information of an organ.",
+   "The radiation dose received by the patient in a CT scan is higher than that in a conventional X-ray imaging."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "CT shows structure (anatomy) only, from X-ray attenuation; it does not show the organ’s function (that needs e.g. radionuclide imaging). C is incorrect."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

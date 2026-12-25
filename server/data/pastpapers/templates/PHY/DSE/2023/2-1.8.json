@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "On the Hertzsprung-Russell (H-R) diagram, the Sun is one of the main sequence stars. Which of the statements about the stars in the H-R diagram is/are correct?\n(1) All supergiant stars are of lower surface temperature than the Sun.\n(2) All main sequence stars with surface temperature higher than the Sun have size larger than the Sun.\n(3) All white dwarf stars are less luminous than the Sun.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Blue supergiants (e.g. Rigel) are much hotter than the Sun. Wrong.",
+   "(2) Along the main sequence, hotter stars are more massive and larger. Correct.",
+   "(3) White dwarfs lie below the main sequence, far less luminous than the Sun. Correct. D."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

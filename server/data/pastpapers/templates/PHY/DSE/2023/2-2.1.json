@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In a Rutherford scattering experiment, most α particles can pass straight through the gold foil while a few being deflected significantly. This proves that an atom has a tiny massive nucleus. Suppose the mass of an atom is evenly distributed within the whole atom,",
+  "choices": [
+   "most α particles would be stopped by the gold foil.",
+   "nearly all α particles would pass straight through the gold foil.",
+   "most α particles would be deflected significantly and only a few would be able to pass straight through the gold foil.",
+   "most α particles would rebound by 180°."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "With mass and charge spread thinly through the atom (plum-pudding), the electric field anywhere is weak.",
+   "Each α particle is deflected only slightly: nearly all pass (almost) straight through. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

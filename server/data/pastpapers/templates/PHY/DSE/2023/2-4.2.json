@@ -1,0 +1,165 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dd": {
+    "choice": [
+     20,
+     30,
+     40
+    ]
+   }
+  },
+  "original": {
+   "dd": 20
+  },
+  "stem": "The curve below shows sounds of different frequencies that have a loudness of 70 phons. X and Y are two notes on the curve: X at {{70 + dd}} dB and Y at 70 dB. Which statement below is correct?",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -1.6,
+    6.4,
+    -1,
+    11.5
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      11
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      11.3
+     ],
+     "text": "sound intensity level / dB"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.7
+     ],
+     "text": "frequency"
+    },
+    {
+     "type": "function",
+     "y": "6.2 + 4*exp(-2*(x - 0.9)) + 0.9*max(0, x - 3.2)^2",
+     "domain": [
+      0.9,
+      5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.09,
+      9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      9.3
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      1.7,
+      7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      7.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      9
+     ],
+     "to": [
+      1.09,
+      9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      7
+     ],
+     "to": [
+      1.7,
+      7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      9
+     ],
+     "text": "{{70 + dd}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.7,
+      7
+     ],
+     "text": "70"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "X is louder than Y by {{dd}} dB.",
+   "Y is louder than X by {{dd}} dB.",
+   "The notes are equally loud but the sound intensity of X is {{dd}} times that of Y.",
+   "The notes are equally loud but the sound intensity of X is {{10^(dd/10)}} times that of Y."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Both notes lie on the same equal-loudness (70 phon) curve: equally loud.",
+   "Their intensity levels differ by {{dd}} dB: $\\dfrac{I_X}{I_Y} = 10^{ {{dd}}/10} = {{10^(dd/10)}}$. D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

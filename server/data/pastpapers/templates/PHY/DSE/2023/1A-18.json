@@ -1,0 +1,807 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A diffraction grating is used to observe the α (656 nm) and β (486 nm) lines emitted from a gas discharge tube. Which of the following best represents the pattern observed (zeroth order line at the centre; first and second orders on each side)?",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -7.6,
+    6.8,
+    -0.3,
+    8.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -6.5,
+       6
+      ],
+      [
+       6.5,
+       6
+      ],
+      [
+       6.5,
+       6.9
+      ],
+      [
+       -6.5,
+       6.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      6.1
+     ],
+     "to": [
+      0,
+      6.8
+     ],
+     "strokeWidth": 3
+    },
+    {
+     "type": "text",
+     "at": [
+      -7.1,
+      6.45
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      6.1
+     ],
+     "to": [
+      -1.5,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      7.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      6.1
+     ],
+     "to": [
+      1.5,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      7.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      6.1
+     ],
+     "to": [
+      -2.5,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      7.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      6.1
+     ],
+     "to": [
+      2.5,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      7.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.2,
+      6.1
+     ],
+     "to": [
+      -4.2,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.2,
+      7.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      6.1
+     ],
+     "to": [
+      4.2,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      7.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5.5,
+      6.1
+     ],
+     "to": [
+      -5.5,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -5.5,
+      7.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.5,
+      6.1
+     ],
+     "to": [
+      5.5,
+      6.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      7.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -6.5,
+       4
+      ],
+      [
+       6.5,
+       4
+      ],
+      [
+       6.5,
+       4.9
+      ],
+      [
+       -6.5,
+       4.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4.1
+     ],
+     "to": [
+      0,
+      4.8
+     ],
+     "strokeWidth": 3
+    },
+    {
+     "type": "text",
+     "at": [
+      -7.1,
+      4.45
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      4.1
+     ],
+     "to": [
+      -1.5,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      5.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      4.1
+     ],
+     "to": [
+      1.5,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      5.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.5,
+      4.1
+     ],
+     "to": [
+      -2.5,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.5,
+      5.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      4.1
+     ],
+     "to": [
+      2.5,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      5.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.2,
+      4.1
+     ],
+     "to": [
+      -4.2,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.2,
+      5.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      4.1
+     ],
+     "to": [
+      4.2,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      5.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5.5,
+      4.1
+     ],
+     "to": [
+      -5.5,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -5.5,
+      5.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.5,
+      4.1
+     ],
+     "to": [
+      5.5,
+      4.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      5.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -6.5,
+       2
+      ],
+      [
+       6.5,
+       2
+      ],
+      [
+       6.5,
+       2.9
+      ],
+      [
+       -6.5,
+       2.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.1
+     ],
+     "to": [
+      0,
+      2.8
+     ],
+     "strokeWidth": 3
+    },
+    {
+     "type": "text",
+     "at": [
+      -7.1,
+      2.45
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      2.1
+     ],
+     "to": [
+      -1.8,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      3.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      2.1
+     ],
+     "to": [
+      1.8,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      3.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      2.1
+     ],
+     "to": [
+      -2.4,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      3.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      2.1
+     ],
+     "to": [
+      2.4,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      3.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.6,
+      2.1
+     ],
+     "to": [
+      -4.6,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.6,
+      3.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      2.1
+     ],
+     "to": [
+      4.6,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      3.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5.2,
+      2.1
+     ],
+     "to": [
+      -5.2,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -5.2,
+      3.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      2.1
+     ],
+     "to": [
+      5.2,
+      2.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      3.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -6.5,
+       0
+      ],
+      [
+       6.5,
+       0
+      ],
+      [
+       6.5,
+       0.9
+      ],
+      [
+       -6.5,
+       0.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.1
+     ],
+     "to": [
+      0,
+      0.8
+     ],
+     "strokeWidth": 3
+    },
+    {
+     "type": "text",
+     "at": [
+      -7.1,
+      0.45
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      0.1
+     ],
+     "to": [
+      -1.8,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      1.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      0.1
+     ],
+     "to": [
+      1.8,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      1.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      0.1
+     ],
+     "to": [
+      -2.4,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      1.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0.1
+     ],
+     "to": [
+      2.4,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      1.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -4.6,
+      0.1
+     ],
+     "to": [
+      -4.6,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.6,
+      1.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      0.1
+     ],
+     "to": [
+      4.6,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      1.1
+     ],
+     "text": "β"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5.2,
+      0.1
+     ],
+     "to": [
+      -5.2,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -5.2,
+      1.1
+     ],
+     "text": "α"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      0.1
+     ],
+     "to": [
+      5.2,
+      0.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      1.1
+     ],
+     "text": "α"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$d\\sin\\theta = n\\lambda$: in each order the longer wavelength (α) is deviated more, so β is nearer the centre.",
+   "$\\sin\\theta \\propto n\\lambda$: 486, 656, 972, 1312 (in units of nm/d): β₁, α₁, β₂, α₂ outward, the second-order lines no longer paired close together. B."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

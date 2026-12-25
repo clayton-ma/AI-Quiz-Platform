@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When measuring electromagnetic waves from outer space on the Earth’s surface, the percentage of absorption by the atmosphere is about 100% for wavelengths below 300 nm (gamma, X-rays, most UV), falls to nearly 0% in the visible band, varies between about 30% and 100% in the infra-red (1 μm to 1 mm), is about 0% for radio waves from about 1 cm to 10 m, and rises to 100% beyond about 20 m. Referring to this absorption information, determine which statement below is correct.",
+  "choices": [
+   "Gamma rays from galaxies can be observed on Earth’s surface.",
+   "Nearly all ultra-violet radiation can reach Earth’s surface.",
+   "Infra-red radiation from stars can reach Earth’s surface without absorption.",
+   "GHz radio waves (wavelength about 0.5 m) are the best for communications between ground station and space station in the upper atmosphere."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Gamma rays and most UV are absorbed (A, B wrong); much of the infra-red is absorbed (C wrong).",
+   "Radio waves around 0.5 m pass through the atmosphere almost without absorption: best for ground-to-space links. D."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

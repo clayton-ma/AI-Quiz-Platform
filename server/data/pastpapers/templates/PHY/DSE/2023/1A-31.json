@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A radioactive source contains a radioactive nuclide X which decays to become a stable nuclide Y. Besides X there is no other radioactive nuclides in this source. Which of the following statements must be correct after a time of one half-life of X has elapsed?\n(1) The number of nuclides of X decreases to about half of its initial value.\n(2) The number of nuclides of Y increases to about twice of its initial value.\n(3) The activity of the radioactive source falls to about half of its initial value.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) By definition of half-life. Correct.",
+   "(2) Y gains half the initial number of X, but its initial amount is unknown (it may be zero). Not necessarily.",
+   "(3) Only X is radioactive and activity ∝ number of X nuclei: halves. Correct. (1) and (3) only."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

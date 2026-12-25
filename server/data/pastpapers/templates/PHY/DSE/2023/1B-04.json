@@ -1,0 +1,201 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "choice": [
+     78.5,
+     62.8,
+     94.2,
+     104.7,
+     125.7
+    ]
+   },
+   "R": {
+    "choice": [
+     0.25,
+     0.2,
+     0.3
+    ]
+   },
+   "m": {
+    "choice": [
+     0.00002,
+     0.00003,
+     0.00001
+    ]
+   }
+  },
+  "original": {
+   "w": 78.5,
+   "R": 0.25,
+   "m": 0.00002
+  },
+  "stem": "(a) A hollow cylindrical drum rotates uniformly about its central vertical axis. With a high enough rotation speed, a block appears ‘pinned’ to the inside of the wall of the drum without falling.\n(b) A washing machine has a hollow cylindrical drum with numerous small holes that allow water droplets to escape. In ‘spin’ mode, the drum’s angular speed ω is {{w}} rad s⁻¹. The drum is of radius {{R}} m. In the top view the drum spins anticlockwise about its central vertical axis through O, and a water droplet is on the wall at the left-most point.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -1.8,
+    2.6,
+    -1.4,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1,
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -0.2
+     ],
+     "text": "O"
+    },
+    {
+     "type": "point",
+     "at": [
+      -1,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      0.35
+     ],
+     "text": "water droplet"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      0.15
+     ],
+     "text": "{{R}} m"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.2,
+     "from": 120,
+     "to": 170
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.17,
+      0.27
+     ],
+     "to": [
+      -1.19,
+      0.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      -0.9
+     ],
+     "text": "Top view"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Besides the block’s own weight mg, there are two more forces acting on it. Name them and state their directions.",
+    "answer": "Normal reaction from the wall (horizontal, towards the axis) and friction from the wall (vertically upward, balancing mg).",
+    "steps": [
+     "The wall pushes on the block towards the centre: the normal reaction.",
+     "Friction from the wall acts upward and balances the weight, so the block does not fall."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Which force provides the centripetal force for the block?",
+    "answer": "The normal reaction from the wall.",
+    "steps": [
+     "Only the normal reaction points towards the axis: it provides the centripetal force."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "What is the rotation speed of the drum in revolutions per minute?",
+    "answer": "{{w*60/(2*pi)|sf(3)}} rev min⁻¹",
+    "steps": [
+     "$f = \\dfrac{\\omega}{2\\pi} = \\dfrac{ {{w}} }{2\\pi} = {{w/(2*pi)|sf(3)}}$ rev s⁻¹",
+     "$\\times 60 = {{w*60/(2*pi)|sf(3)}}$ rev min⁻¹"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Estimate the centripetal force acting on the water droplet. The mass of the droplet is $ {{m|sci(1)}} $ kg.",
+    "answer": "{{m*w^2*R|sf(3)}} N",
+    "steps": [
+     "$F = m\\omega^2 r = {{m|sci(1)}} \\times {{w}}^2 \\times {{R}} = {{m*w^2*R|sf(3)}}$ N"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Suppose that the water droplet is about to escape via a small hole on the wall of the drum. Estimate the speed of the water droplet.",
+    "answer": "{{w*R|sf(3)}} m s⁻¹",
+    "steps": [
+     "$v = \\omega r = {{w}} \\times {{R}} = {{w*R|sf(3)}}$ m s⁻¹"
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 1,
+    "text": "Along which direction would the droplet travel just as it escapes from the drum: I (down the page), II (down-left), III (left, away from O), IV (up-left) or V (up the page)?",
+    "answer": "I (along the tangent, down the page)",
+    "steps": [
+     "Once free of the wall, the droplet moves along the tangent in the direction of its velocity.",
+     "At the left-most point, anticlockwise motion is down the page: direction I."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

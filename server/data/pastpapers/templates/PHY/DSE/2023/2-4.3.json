@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The table shows the typical frequencies and some properties of ultrasound used in ultrasound scans. Which of the following statements is/are correct?\n(1) Ultrasound beams of higher frequency give a better resolution.\n(2) Large penetration depth and high resolution can be achieved by ultrasound of a certain frequency.\n(3) To investigate the whole liver, it is best to use a 5 – 10 MHz ultrasound scan.",
+  "table": {
+   "header": [
+    "frequency (MHz)",
+    "typical penetration depth",
+    "resolution along the beam direction (mm)"
+   ],
+   "rows": [
+    [
+     "3 – 5",
+     "10 cm – 20 cm",
+     "1.0"
+    ],
+    [
+     "5 – 10",
+     "5 cm",
+     "0.2"
+    ],
+    [
+     "10 – 15",
+     "1 cm",
+     "0.1"
+    ],
+    [
+     "50",
+     "a few mm",
+     "0.05"
+    ]
+   ]
+  },
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: the resolution value gets smaller (better) as the frequency rises.",
+   "(2) Wrong: higher frequency gives better resolution but less penetration; both cannot be achieved together.",
+   "(3) Wrong: the liver is a large deep organ needing 10–20 cm penetration: 3–5 MHz. A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

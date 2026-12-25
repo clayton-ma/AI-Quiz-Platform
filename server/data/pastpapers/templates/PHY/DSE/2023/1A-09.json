@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     2,
+     3,
+     1
+    ]
+   }
+  },
+  "original": {
+   "n": 2
+  },
+  "stem": "The figure shows a set-up in which a weight of mass m is attached to {{n == 1 ? 'a trolley' : (n == 2 ? 'two trolleys stacked together' : 'three trolleys stacked together')}}, each trolley of mass m, via a light inextensible string over a fixed light pulley at the edge of the bench. After the weight is released from rest, which of the following is correct? Assume that all contact surfaces are smooth and neglect air resistance. g is the acceleration due to gravity.",
+  "table": {
+   "header": [
+    "",
+    "magnitude of the acceleration",
+    "tension in the string"
+   ],
+   "rows": [
+    [
+     "A.",
+     "g/{{n}}",
+     "smaller than mg"
+    ],
+    [
+     "B.",
+     "g/{{n}}",
+     "equal to mg"
+    ],
+    [
+     "C.",
+     "g/{{n + 1}}",
+     "smaller than mg"
+    ],
+    [
+     "D.",
+     "g/{{n + 1}}",
+     "equal to mg"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The whole system (mass ${{n + 1}}m$) is pulled by the weight mg: $a = \\dfrac{mg}{ {{n + 1}}m} = \\dfrac{g}{ {{n + 1}} }$",
+   "The weight accelerates downward, so mg − T = ma > 0: the tension is smaller than mg. C."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

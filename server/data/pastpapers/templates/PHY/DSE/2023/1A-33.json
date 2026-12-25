@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement about nuclear fission is correct?",
+  "choices": [
+   "It involves two nuclei combined together.",
+   "All nuclear fission reactions are spontaneous.",
+   "Rate of fission reaction is temperature dependent.",
+   "Fission of heavy nuclei yields products that are more stable in terms of energy."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Fission splits a heavy nucleus (A describes fusion); induced fission needs a neutron (B wrong); the rate does not depend on temperature (C wrong).",
+   "The products have a higher binding energy per nucleon: more stable. D."
+  ]
+ },
+ "topics": [
+  "RN3"
+ ]
+}

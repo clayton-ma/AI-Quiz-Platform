@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "choice": [
+     400,
+     350,
+     420,
+     380,
+     450,
+     500
+    ]
+   },
+   "f": {
+    "expr": "(6400/(6400 + h))^2"
+   }
+  },
+  "original": {
+   "h": 400
+  },
+  "stem": "The Tiangong space station orbits the Earth at an altitude of about {{h}} km above the Earth’s surface. What is the gravitational acceleration of the scientist inside the space station? Given that the radius of the Earth is 6400 km and the gravitational acceleration on the Earth’s surface is g.",
+  "choices": [
+   "zero",
+   "between zero and g, and closer to zero",
+   "between zero and g, and closer to g",
+   "g"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$g' = g\\left(\\dfrac{R}{R + h}\\right)^2 = g\\left(\\dfrac{6400}{ {{6400 + h}} }\\right)^2 = {{f|sf(3)}}g$",
+   "The scientist looks weightless because she is in free fall with the station, but her gravitational acceleration is about {{f|sf(2)}}g: between zero and g, closer to g. C."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     45,
+     40,
+     50,
+     55,
+     35,
+     60
+    ]
+   },
+   "n": {
+    "choice": [
+     1.325,
+     1.33,
+     1.331
+    ]
+   },
+   "rr": {
+    "expr": "asind(sind(i)/n)"
+   },
+   "c": {
+    "expr": "asind(1/n)"
+   }
+  },
+  "original": {
+   "i": 45,
+   "n": 1.325
+  },
+  "stem": "Rainbows: tiny water droplets in the air each act like a prism to disperse sunlight into a spectrum of colours. In a primary rainbow, the white light from the sun undergoes reflection once within each water droplet; in a secondary rainbow (seen above the primary rainbow) the light is reflected twice within each droplet. Assume that water droplets are spherical. Given: refractive index for red light in water = {{n}}. A red light ray enters a water droplet at A, is reflected at B on the far side and leaves at C.",
+  "figure": {
+   "width": 230,
+   "equal": true,
+   "view": [
+    -2.6,
+    2,
+    -1.8,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.2,
+     "fill": "#777"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.15
+     ],
+     "text": "O"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.4,
+      1.6
+     ],
+     "to": [
+      -0.4,
+      1.13
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.8,
+      1.75
+     ],
+     "text": "red light ray"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      1.13
+     ],
+     "to": [
+      1.15,
+      0.35
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.15,
+      0.35
+     ],
+     "to": [
+      0.1,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      -1.2
+     ],
+     "to": [
+      -0.8,
+      -1.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      1.4
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.35,
+      0.4
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1.4
+     ],
+     "text": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.4,
+      1.13
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.15,
+      0.35
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "When the angle of incidence is {{i}}°, find the angle of refraction r at point A.",
+    "answer": "${{rr|sfz(3)}}$°",
+    "steps": [
+     "$n = \\dfrac{\\sin i}{\\sin r}$: $\\sin r = \\dfrac{\\sin {{i}}°}{ {{n}} } \\Rightarrow r = {{rr|sfz(3)}}°$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Calculate the critical angle c for red light at the water-air interface and justify whether the reflection at point B is a total internal reflection or not.",
+    "answer": "c = ${{c|sfz(3)}}$°; the angle of incidence at B is r = ${{rr|sfz(3)}}$° < c, so it is not total internal reflection (it is a partial reflection).",
+    "steps": [
+     "$\\sin c = \\dfrac{1}{n} = \\dfrac{1}{ {{n}} } \\Rightarrow c = {{c|sfz(3)}}°$",
+     "OA = OB (radii), so triangle OAB is isosceles: the angle of incidence at B equals r = ${{rr|sfz(3)}}$°.",
+     "${{rr|sfz(3)}}$° < ${{c|sfz(3)}}$°, so the reflection at B is not total internal reflection (only partial reflection)."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The lower water droplet enables a violet light ray from sunlight to be seen by the observer (the red ray R₂ from it passes below the observer). Describe the path of this violet light ray starting from the point P where it enters the lower water droplet, given that the refractive index for violet light in water is slightly greater than that for red light.",
+    "answer": "At P the violet ray is refracted more than red (towards the normal), so it hits the back of the droplet at a different point, reflects, and leaves the droplet more steeply upward than R₂, reaching the observer.",
+    "steps": [
+     "Violet has a larger refractive index, so at P it bends more (smaller angle of refraction) than red.",
+     "It reflects at the back of the droplet and refracts out again, emerging at a smaller angle to the incident sunlight than red, so it travels upward (above R₂) to the observer’s eye."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "For a secondary rainbow to be formed, a light ray has to undergo reflection twice within each of those water droplets situated higher above. Explain why a secondary rainbow is dimmer than the primary rainbow.",
+    "answer": "At each reflection inside the droplet only part of the light is reflected (it is not total internal reflection); some escapes by refraction. With one more reflection, less light energy reaches the observer.",
+    "steps": [
+     "The reflections inside the droplet are partial: at each one some light is refracted out of the droplet.",
+     "The secondary rainbow involves an extra reflection, so a smaller fraction of the light reaches the observer: it is dimmer."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

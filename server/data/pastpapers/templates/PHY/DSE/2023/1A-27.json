@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A solenoid is tightly wound around a smooth horizontal glass tube. A movable aluminium ring is threaded on the right side of the tube, beyond the end of the solenoid. A 2-way switch S connects the solenoid to cell (1) or to cell (2), which are connected with opposite polarities. Initially the ring is at rest and S is in open circuit. In what direction would the ring move at the moment when S is connected in turns to (1) and (2)?",
+  "table": {
+   "header": [
+    "",
+    "when S is connected to (1)",
+    "when S is connected to (2)"
+   ],
+   "rows": [
+    [
+     "A.",
+     "to the left",
+     "to the left"
+    ],
+    [
+     "B.",
+     "to the right",
+     "to the right"
+    ],
+    [
+     "C.",
+     "to the right",
+     "to the left"
+    ],
+    [
+     "D.",
+     "to the left",
+     "to the right"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Each time S is closed the current and flux through the ring increase from zero.",
+   "By Lenz’s law the induced current in the ring opposes the increase of flux: the ring is repelled away from the solenoid, whichever direction the current flows. To the right both times. B."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

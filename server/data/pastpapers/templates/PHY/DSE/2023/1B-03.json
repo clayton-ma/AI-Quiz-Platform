@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     8,
+     6,
+     10,
+     7
+    ]
+   },
+   "F": {
+    "choice": [
+     17,
+     15,
+     20,
+     12
+    ]
+   },
+   "tr": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4
+    ]
+   },
+   "tb": {
+    "choice": [
+     1.6,
+     1.4,
+     1.8,
+     2
+    ]
+   },
+   "d0": {
+    "choice": [
+     9,
+     10,
+     12,
+     8
+    ]
+   },
+   "M": {
+    "choice": [
+     65,
+     70,
+     80,
+     60
+    ]
+   },
+   "a": {
+    "expr": "v/tb"
+   },
+   "s": {
+    "expr": "v*tr + 0.5*v*tb"
+   }
+  },
+  "original": {
+   "v": 8,
+   "F": 17,
+   "tr": 0.2,
+   "tb": 1.6,
+   "d0": 9,
+   "M": 65
+  },
+  "constraints": [
+   "d0 - s > 0.2"
+  ],
+  "stem": "A cyclist rides on a bicycle travelling with a constant velocity of ${{v|sfz(2)}}$ m s⁻¹ on a rough horizontal road (to the right).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "The rear wheel is rotating clockwise without slipping on the ground and P is the contact point with the road at that moment. State the direction of the frictional force acting on the rear wheel at P.",
+    "answer": "Forward (to the right, in the direction of motion).",
+    "steps": [
+     "The driven rear wheel pushes backward on the road at P; the road’s friction on the wheel therefore acts forward, to the right. This is what drives the bicycle."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If the effective resistive force experienced by the cyclist and the bicycle is ${{F|sfz(3)}}$ N when riding at this constant velocity, estimate the mechanical power delivered by the cyclist.",
+    "answer": "{{F*v|sf(3)}} W",
+    "steps": [
+     "At constant velocity the driving force equals the resistive force.",
+     "$P = Fv = {{F}} \\times {{v}} = {{F*v|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "At time t = 2.0 s, the cyclist sees a small obstacle {{d0}} m directly in front of the bicycle and applies the brakes as soon as possible. The reaction time of the cyclist is {{tr}} s. The bicycle then decelerates uniformly and finally stops at t = ${{2 + tr + tb|sfz(2)}}$ s. Describe the velocity-time graph from t = 2.0 s to t = ${{2 + tr + tb|sfz(2)}}$ s.",
+    "answer": "Horizontal at ${{v|sfz(2)}}$ m s⁻¹ from 2.0 s to ${{2 + tr|sfz(2)}}$ s, then a straight line down to 0 at ${{2 + tr + tb|sfz(2)}}$ s.",
+    "steps": [
+     "During the reaction time the speed stays at {{v}} m s⁻¹ (horizontal line to t = {{2 + tr}} s).",
+     "Uniform deceleration: a straight line falling to zero at t = {{2 + tr + tb}} s."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "The total mass of the cyclist and the bicycle is {{M}} kg. Calculate the resistive force for the deceleration.",
+    "answer": "{{M*a|sf(3)}} N",
+    "steps": [
+     "$a = \\dfrac{ {{v}} }{ {{tb}} } = {{a|sf(3)}}$ m s⁻²",
+     "$F = Ma = {{M}} \\times {{a|sf(3)}} = {{M*a|sf(3)}}$ N"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "Find the distance between the bicycle and the obstacle when the bicycle just stops.",
+    "answer": "${{d0 - s|sfz(2)}}$ m",
+    "steps": [
+     "Distance during the reaction time: ${{v}} \\times {{tr}} = {{v*tr|sf(3)}}$ m",
+     "Braking distance (area of the triangle): $\\tfrac{1}{2} \\times {{v}} \\times {{tb}} = {{0.5*v*tb|sf(3)}}$ m",
+     "Gap left $= {{d0}} - {{s|sf(3)}} = {{d0 - s|sfz(2)}}$ m"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "A knee pad has a padded cushion on the front to protect the cyclist in the event the knee hits the ground. Explain the working principle of this padded cushion.",
+    "answer": "The soft cushion lengthens the time of impact; for the same change of momentum the average impact force (F = Δp/Δt) is reduced.",
+    "steps": [
+     "The knee’s change of momentum on stopping is fixed.",
+     "The soft cushion deforms, so the knee stops over a longer time; F = Δp/Δt is smaller, reducing injury."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM3",
+  "FM4",
+  "FM5"
+ ]
+}

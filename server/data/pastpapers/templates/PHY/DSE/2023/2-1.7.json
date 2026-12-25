@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "mX": {
+    "expr": "[-0.8, 1.2, 0.5, 2.4, -0.3, 1.5, 3, 0.2, -1.4, 0.9][ti]"
+   },
+   "MX": {
+    "expr": "[-3.4, -1, 2.5, -0.6, -2.1, 0.2, -1.5, -1.3, 1, -2.2][ti]"
+   },
+   "mY": {
+    "expr": "[1.3, 2, 3.1, 0.8, 2.2, -0.4, 1, 4.1, 2.5, -1.5][ti]"
+   },
+   "MY": {
+    "expr": "[2.7, 3.5, 0.4, -3, 3.9, 1.6, 2, 2, -0.5, 0.3][ti]"
+   },
+   "mZ": {
+    "expr": "[-2.7, -0.5, -1.2, 1.1, -1.9, 2.6, -0.6, 1.8, 0, 2.1][ti]"
+   },
+   "MZ": {
+    "expr": "[-4.3, -3.8, -1.8, 4, -5, -1.1, -2, 4.2, -1.3, 0.7][ti]"
+   },
+   "k": {
+    "expr": "[0, 1, 2, 3, 1, 1, 0, 3, 2, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The apparent magnitude and absolute magnitude of stars X, Y and Z are tabulated below. Arrange the stars in descending order of parallax as observed from Earth.",
+  "table": {
+   "header": [
+    "star",
+    "apparent magnitude",
+    "absolute magnitude"
+   ],
+   "rows": [
+    [
+     "X",
+     "{{mX|dp(1)}}",
+     "{{MX|dp(1)}}"
+    ],
+    [
+     "Y",
+     "{{mY|dp(1)}}",
+     "{{MY|dp(1)}}"
+    ],
+    [
+     "Z",
+     "{{mZ|dp(1)}}",
+     "{{MZ|dp(1)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "Y Z X",
+   "Y X Z",
+   "X Z Y",
+   "Z X Y"
+  ],
+  "correct": "k",
+  "order": "fixed",
+  "steps": [
+   "Distance modulus $m - M = 5\\log\\dfrac{d}{10\\ \\text{pc}}$: the larger $m - M$, the farther the star and the smaller its parallax.",
+   "$m - M$: X {{mX - MX|dp(1)}}, Y {{mY - MY|dp(1)}}, Z {{mZ - MZ|dp(1)}}",
+   "Descending parallax = ascending distance modulus: {{k == 0 ? 'Y Z X' : k == 1 ? 'Y X Z' : k == 2 ? 'X Z Y' : 'Z X Y'}}."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

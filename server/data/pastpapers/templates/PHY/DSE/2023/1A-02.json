@@ -1,0 +1,197 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "m": {
+    "expr": "[0.3, 0.4, 0.5, 0.2, 0.25, 0.6, 0.3, 0.4][ti]"
+   },
+   "Ch": {
+    "expr": "[600, 800, 1000, 500, 450, 1200, 750, 900][ti]"
+   },
+   "rt": {
+    "expr": "[2, 3, 2, 4, 3, 1.5, 2, 2.5][ti]"
+   },
+   "t": {
+    "expr": "[20, 15, 25, 10, 20, 30, 16, 18][ti]"
+   },
+   "Q": {
+    "expr": "Ch*rt*t"
+   },
+   "l": {
+    "expr": "Ch*rt*t/m"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A hot liquid substance of mass {{m}} kg and with heat capacity {{Ch}} J °C⁻¹ is left to cool in air. Its temperature falls at a rate of {{rt}} °C per minute just before it begins to solidify. Then its temperature remains steady for {{t}} minutes until all the liquid just solidifies. Estimate the specific latent heat of fusion of the substance.",
+  "figure": {
+   "width": 240,
+   "equal": false,
+   "view": [
+    -1.6,
+    7.4,
+    -0.8,
+    4.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      4.4
+     ],
+     "text": "temperature"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.9,
+      -0.4
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "function",
+     "y": "1.5 + 2.2*exp(-(x - 0.2)*6)",
+     "domain": [
+      0.2,
+      0.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9,
+      1.52
+     ],
+     "to": [
+      4.8,
+      1.52
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.52 - 0.6*(x - 4.8)^2",
+     "domain": [
+      4.8,
+      5.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9,
+      0
+     ],
+     "to": [
+      0.9,
+      1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.8,
+      0
+     ],
+     "to": [
+      4.8,
+      1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.85,
+      1.85
+     ],
+     "to": [
+      0.9,
+      1.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.85,
+      1.85
+     ],
+     "to": [
+      4.8,
+      1.85
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.85,
+      2.2
+     ],
+     "text": "{{t}} min."
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{l/4|sf(3)}} J kg⁻¹",
+   "{{Q|sf(3)}} J kg⁻¹",
+   "{{2*Q|sf(3)}} J kg⁻¹",
+   "{{l|sf(3)}} J kg⁻¹"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Just before solidifying it loses heat at the rate $C\\dfrac{\\Delta T}{\\Delta t} = {{Ch}} \\times {{rt}} = {{Ch*rt}}$ J per minute. While solidifying its surroundings are the same, so it loses heat at about the same rate.",
+   "Heat released while solidifying: ${{Ch*rt}} \\times {{t}} = {{Q}}$ J",
+   "$ml = Q \\Rightarrow l = \\dfrac{ {{Q}} }{ {{m}} } = {{l|sf(3)}}$ J kg⁻¹"
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

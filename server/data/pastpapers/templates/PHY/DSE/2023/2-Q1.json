@@ -1,0 +1,240 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "TX": {
+    "choice": [
+     20000,
+     15000,
+     25000,
+     12000
+    ]
+   },
+   "Lr": {
+    "choice": [
+     1000,
+     500,
+     2000,
+     800
+    ]
+   },
+   "lo": {
+    "choice": [
+     485.7,
+     485.5,
+     486.6,
+     485.9,
+     486.9
+    ]
+   },
+   "d": {
+    "choice": [
+     50,
+     40,
+     100,
+     25
+    ]
+   },
+   "aZ": {
+    "choice": [
+     10,
+     5,
+     20,
+     8
+    ]
+   },
+   "Rr": {
+    "expr": "sqrt(Lr)*(5800/TX)^2"
+   },
+   "v": {
+    "expr": "3e5*abs(lo - 486.1)/486.1"
+   }
+  },
+  "original": {
+   "TX": 20000,
+   "Lr": 1000,
+   "lo": 485.7,
+   "d": 50,
+   "aZ": 10
+  },
+  "stem": "Star X of surface temperature T_X = {{TX}} K is a main sequence star which shines at a luminosity {{Lr}} times that of the Sun.",
+  "figure": {
+   "width": 360,
+   "equal": true,
+   "view": [
+    -1.6,
+    9.6,
+    -1.6,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.3
+     ],
+     "text": "star X"
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      -0.71,
+      0.71
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      1.05
+     ],
+     "text": "planet Z"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      -0.69,
+      0.69
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      0.55
+     ],
+     "text": "{{aZ}} AU"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      4.6,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      0.3
+     ],
+     "text": "Sun"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      0.6
+     ],
+     "text": "☆ distant stars"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      0
+     ],
+     "text": "☆"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.2,
+      -0.6
+     ],
+     "text": "☆"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      -1.2
+     ],
+     "text": "orbit of Z"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Given that the surface temperature of the Sun is 5800 K, find the radius of X in terms of the solar radius R_S.",
+    "answer": "{{Rr|sf(3)}} R_S",
+    "steps": [
+     "$L = 4\\pi R^2\\sigma T^4 \\Rightarrow \\dfrac{R}{R_S} = \\sqrt{\\dfrac{L}{L_S}}\\left(\\dfrac{T_S}{T_X}\\right)^2$",
+     "$= \\sqrt{ {{Lr}} } \\times \\left(\\dfrac{5800}{ {{TX}} }\\right)^2 = {{Rr|sf(3)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Star Y in the main sequence has the same apparent magnitude as X. A student thought that with this information one can determine whether the surface temperature of Y is equal to, greater than or smaller than T_X. Do you agree? Explain.",
+    "answer": "No. The apparent magnitude depends on both the luminosity and the distance. Without the distance of Y its luminosity (hence its position on the main sequence and its temperature) cannot be found.",
+    "steps": [
+     "Apparent brightness depends on luminosity and on distance.",
+     "The same apparent magnitude does not mean the same luminosity unless the distances are equal, which is not given.",
+     "So the luminosity of Y, and hence (along the main sequence) its temperature, cannot be determined. Disagree."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "The wavelength of a hydrogen emission line measured in the laboratory is 486.1 nm. In the observed spectrum of X, the same spectral line is detected at {{lo}} nm. Determine the motion of X relative to the Earth and estimate its minimum speed in km s⁻¹.",
+    "answer": "X is moving {{lo < 486.1 ? 'towards' : 'away from'}} the Earth ({{lo < 486.1 ? 'blue' : 'red'}} shift); minimum speed ≈ {{v|sf(3)}} km s⁻¹",
+    "steps": [
+     "The observed wavelength is {{lo < 486.1 ? 'shorter' : 'longer'}} than the laboratory value: {{lo < 486.1 ? 'blue' : 'red'}} shift, so X is moving {{lo < 486.1 ? 'towards' : 'away from'}} the Earth.",
+     "$v_r = c\\dfrac{\\Delta\\lambda}{\\lambda_0} = 3 \\times 10^{5} \\times \\dfrac{ {{abs(lo - 486.1)|sf(2)}} }{486.1} = {{v|sf(3)}}$ km s⁻¹",
+     "The Doppler shift gives only the radial component, so this is the minimum speed."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "The Sun is at a distance of {{d}} pc from X. There is a planet Z orbiting X in a circular orbit of radius {{aZ}} AU. Suppose that an observer on planet Z is able to use the parallax method to measure the distance between star X and the Sun. Calculate the parallax angle p of the Sun for this observer in units of arcseconds.",
+    "answer": "{{aZ/d|sf(3)}} arcsec",
+    "steps": [
+     "With a baseline of 1 AU, $p = \\dfrac{1}{d} = \\dfrac{1}{ {{d}} }$ arcsec.",
+     "The baseline is {{aZ}} AU, so $p = \\dfrac{ {{aZ}} }{ {{d}} } = {{aZ/d|sf(3)}}$ arcsec."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "dt": {
+    "choice": [
+     1.25,
+     1,
+     1.5,
+     0.75,
+     1.75
+    ]
+   },
+   "D": {
+    "expr": "dt*60*28/3"
+   }
+  },
+  "original": {
+   "dt": 1.25
+  },
+  "stem": "Earthquakes produce P-waves (longitudinal) and S-waves (transverse) which travel at 7.0 km s⁻¹ and 4.0 km s⁻¹ respectively. On a given day, a seismometer detected the P- and S- waves from a shallow earthquake with its quake centre located at a distance D from the seismometer. On the record, the first disturbance X starts at 2.75 minutes and a much larger disturbance Y starts at ${{2.75 + dt|sfz(3)}}$ minutes. Which deduction below is correct?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -0.4,
+    7.4,
+    -1,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.4
+     ],
+     "to": [
+      7.2,
+      -0.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.75
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.75
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.75
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.75
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.75
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.75
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.75
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -0.75
+     ],
+     "text": "7"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -1
+     ],
+     "text": "time / minutes"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.4
+     ],
+     "to": [
+      2.75,
+      0.4
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.4 + 0.15*sin(80*x)",
+     "domain": [
+      2.75,
+      "2.75 + dt"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.4 + 0.6*sin(90*x)*exp(-1.2*(x - 2.75 - dt))",
+     "domain": [
+      "2.75 + dt",
+      7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.75,
+      0.2
+     ],
+     "to": [
+      2.75,
+      1.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      1.45
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "2.75 + dt",
+      0.2
+     ],
+     "to": [
+      "2.75 + dt",
+      1.3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      "2.75 + dt",
+      1.45
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Y in the figure denotes the arrival of",
+    "D / km"
+   ],
+   "rows": [
+    [
+     "A.",
+     "P-waves",
+     "{{round(dt*60*3)}}"
+    ],
+    [
+     "B.",
+     "P-waves",
+     "{{round(D)}}"
+    ],
+    [
+     "C.",
+     "S-waves",
+     "{{round(dt*60*3)}}"
+    ],
+    [
+     "D.",
+     "S-waves",
+     "{{round(D)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The faster P-waves arrive first (X); Y is the arrival of the S-waves.",
+   "$\\dfrac{D}{4.0} - \\dfrac{D}{7.0} = {{dt*60}}$ s $\\Rightarrow D \\times \\dfrac{3}{28} = {{dt*60}} \\Rightarrow D = {{round(D)}}$ km. D."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A hydrogen atom at ground state has an ionization energy of 13.6 eV. Which of the following photons can be absorbed by this hydrogen atom?\n(1) 3.4 eV\n(2) 10.2 eV\n(3) 13.7 eV",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$E_n = -\\dfrac{13.6}{n^2}$ eV: −13.6, −3.4, −1.51, … eV.",
+   "(1) −13.6 + 3.4 = −10.2 eV: not a level. Not absorbed.",
+   "(2) −13.6 + 10.2 = −3.4 eV (n = 2). Absorbed.",
+   "(3) 13.7 eV > 13.6 eV: ionizes the atom (the extra 0.1 eV becomes KE). Absorbed. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

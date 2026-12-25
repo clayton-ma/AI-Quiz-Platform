@@ -1,0 +1,382 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.667,
+     0.5,
+     0.8,
+     0.6
+    ]
+   },
+   "c0": {
+    "choice": [
+     0.49,
+     0.4,
+     0.6,
+     0.55
+    ]
+   }
+  },
+  "original": {
+   "k": 0.667,
+   "c0": 0.49
+  },
+  "stem": "A student conducts an experiment to study the force on a straight current-carrying wire AB placed between the poles of a magnet providing a uniform magnetic field perpendicular to the wire. An adjustable power source and an ammeter are connected to the wire, which is held horizontally by an insulated support placed on an electronic balance; the magnet is not on the balance. The variation of the magnetic force on the wire is registered by the balance. The plotted graph of balance reading against current is a straight line from about {{c0 + 0.5*k|sf(2)}} g at 0.5 A to {{c0 + 3.5*k|sf(2)}} g at 3.5 A.",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -0.6,
+    4.8,
+    -0.4,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      0.5,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5,
+      0
+     ],
+     "to": [
+      1.5,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.5,
+      0
+     ],
+     "to": [
+      2.5,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      0
+     ],
+     "to": [
+      3.5,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      3.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.5
+     ],
+     "to": [
+      4.2,
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4.2,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.5
+     ],
+     "to": [
+      4.2,
+      1.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      4.2,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.5
+     ],
+     "to": [
+      4.2,
+      2.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4.2,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.2
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.2
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.2
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      3
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      3.35
+     ],
+     "text": "balance reading / g"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      -0.3
+     ],
+     "text": "I / A"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      "c0 + 0.5*k"
+     ],
+     "to": [
+      3.5,
+      "c0 + 3.5*k"
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "How should the ammeter be connected?",
+    "answer": "In series with the wire, with its positive (+) terminal connected towards the positive terminal of the power source (current enters at +).",
+    "steps": [
+     "An ammeter is connected in series, and current must enter at its + terminal, i.e. its + side is joined (through the circuit) to the + terminal of the power source."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "In the side view of wire AB seen by the observer, the magnetic field from the N pole to the S pole points into the paper. Given that the balance reading increases as the current increases, state the directions of the current I and the magnetic force F_B on the wire.",
+    "answer": "F_B on the wire is vertically downward (the reading increases); by Fleming’s left-hand rule the current flows from B to A.",
+    "steps": [
+     "The balance reading increases with the current, so the magnetic force pushes the wire (and support) downward.",
+     "With the field into the paper and the force downward, Fleming’s left-hand rule gives the current from B to A (right to left)."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "State how each of the following would affect the magnitude of the magnetic force F_B (increase, decrease or unchanged): using a stronger magnet of the same dimensions; using another support such that the position of the horizontal wire is slightly lowered; using a longer wire while the current is kept unchanged.",
+    "answer": "stronger magnet: increase; wire slightly lowered: unchanged; longer wire: unchanged",
+    "steps": [
+     "$F = BIL$ where L is the length of wire in the field.",
+     "A stronger magnet increases B: F increases.",
+     "The field is uniform between the poles, so lowering the wire slightly leaves F unchanged.",
+     "Only the part of the wire within the poles (length L) feels the force, so a longer wire with the same current gives the same F."
+    ]
+   },
+   {
+    "label": "d(i)",
+    "marks": 2,
+    "text": "Describe the corresponding experimental procedures to be carried out.",
+    "answer": "Record the balance reading with no current; switch on and adjust the power source to set currents of 0.5 A, 1.0 A, … 3.5 A, reading the ammeter and the balance each time; plot the balance reading against the current.",
+    "steps": [
+     "Zero/record the balance reading with the power source off.",
+     "Adjust the power source so the ammeter reads 0.5 A, 1.0 A, …, 3.5 A, recording the balance reading for each current.",
+     "Plot the balance reading against the current."
+    ]
+   },
+   {
+    "label": "d(ii)",
+    "marks": 1,
+    "text": "Describe how the balance reading varies with the current as revealed by the graph.",
+    "answer": "It increases linearly with the current (by about {{k|sf(2)}} g per ampere).",
+    "steps": [
+     "A straight line with positive slope: the reading increases linearly with the current, about {{k|sf(2)}} g per A."
+    ]
+   },
+   {
+    "label": "d(iii)",
+    "marks": 1,
+    "text": "Explain why the graph does not pass through the origin when the current is zero.",
+    "answer": "At zero current the balance still reads the weight of the wire and support (about {{c0|sf(2)}} g); the magnetic force only adds to it.",
+    "steps": [
+     "The balance supports the wire and its support, so even with no current it reads their weight (intercept about {{c0|sf(2)}} g); the magnetic force adds a part proportional to I."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

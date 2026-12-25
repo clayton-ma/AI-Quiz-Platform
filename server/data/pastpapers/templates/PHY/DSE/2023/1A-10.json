@@ -1,0 +1,387 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A block is projected upwards along a rough incline which has a constant frictional force acting on the block. Which of the following correctly shows the variation of potential energy Eₚ and kinetic energy Eₖ with distance s that the block travelled up the incline? Neglect air resistance.",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -0.8,
+    6,
+    -0.4,
+    4.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      0,
+      4.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      2.4,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1,
+      4.55
+     ],
+     "text": "Energy"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.55,
+      2.4
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      2.4
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      4.55
+     ],
+     "text": "A."
+    },
+    {
+     "type": "function",
+     "y": "2.4 + 1.3 + 0.12*x",
+     "domain": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      4.15
+     ],
+     "text": "Eₚ"
+    },
+    {
+     "type": "function",
+     "y": "2.4 + 1.2 - 0.45*(x - 0)",
+     "domain": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      2.8
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      2.4
+     ],
+     "to": [
+      3.2,
+      4.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      2.4
+     ],
+     "to": [
+      5.6,
+      2.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3000000000000003,
+      4.55
+     ],
+     "text": "Energy"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      2.4
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.4
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      4.55
+     ],
+     "text": "B."
+    },
+    {
+     "type": "function",
+     "y": "2.4 + 1.4 + 0.12*(x - 3.2)",
+     "domain": [
+      3.2,
+      5.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.45,
+      4.15
+     ],
+     "text": "Eₚ"
+    },
+    {
+     "type": "function",
+     "y": "2.4 + 1.2 - 0.2*(x - 3.2)^2",
+     "domain": [
+      3.2,
+      5.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.45,
+      2.8
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1,
+      2.15
+     ],
+     "text": "Energy"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.55,
+      0
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      2.15
+     ],
+     "text": "C."
+    },
+    {
+     "type": "function",
+     "y": "1.4 + 0.15*x",
+     "domain": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      1.75
+     ],
+     "text": "Eₚ"
+    },
+    {
+     "type": "function",
+     "y": "0.5 + 0.7*exp(-0.8*x)",
+     "domain": [
+      0,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.25,
+      0.4
+     ],
+     "text": "Eₖ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      3.2,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3000000000000003,
+      2.15
+     ],
+     "text": "Energy"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      0
+     ],
+     "text": "s"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      2.15
+     ],
+     "text": "D."
+    },
+    {
+     "type": "function",
+     "y": "1.9 - 0.6*exp(-0.9*(x - 3.2))",
+     "domain": [
+      3.2,
+      5.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.45,
+      1.75
+     ],
+     "text": "Eₚ"
+    },
+    {
+     "type": "function",
+     "y": "0.4 + 0.8*exp(-0.8*(x - 3.2))",
+     "domain": [
+      3.2,
+      5.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.45,
+      0.4
+     ],
+     "text": "Eₖ"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$E_p = mgs\\sin\\theta$: increases linearly with s.",
+   "Work-energy: $E_k = E_{k0} - (mg\\sin\\theta + f)s$, with constant forces: decreases linearly. A."
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}
