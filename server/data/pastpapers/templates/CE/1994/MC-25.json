@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $x$, $y$ and $z$ are the exterior angles of $\\triangle ABC$. If $x:y:z=4:5:6$, then $\\angle BAC=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     2.4347,
+     3.6096
+    ],
+    "B": [
+     4.6985,
+     1.7101
+    ],
+    "C": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      3.1057,
+      4.6044
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      5.6178,
+      0.9388
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": [
+      -1.1276,
+      -0.4104
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": [
+      3.1057,
+      4.6044
+     ],
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": [
+      5.6178,
+      0.9388
+     ],
+     "label": "y"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": [
+      -1.1276,
+      -0.4104
+     ],
+     "label": "z"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$48^\\circ$",
+   "$84^\\circ$",
+   "$96^\\circ$",
+   "$120^\\circ$",
+   "$132^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The exterior angles add up to $360^\\circ$: $x=\\dfrac4{15}\\times360^\\circ=96^\\circ$.",
+   "$\\angle BAC=180^\\circ-96^\\circ=84^\\circ$"
+  ]
+ }
+}

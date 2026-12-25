@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\log2=a$ and $\\log9=b$, then $\\log12=$",
+  "choices": [
+   "$2a+\\dfrac b3$",
+   "$2a+\\dfrac b2$",
+   "$\\dfrac23a+\\dfrac23b$",
+   "$a^2+b^{\\frac12}$",
+   "$a^2b^{\\frac12}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\log3=\\dfrac12\\log9=\\dfrac b2$",
+   "$\\log12=\\log(2^2\\times3)=2a+\\dfrac b2$"
+  ]
+ }
+}

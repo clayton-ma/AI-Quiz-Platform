@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The bearing of $A$ from $B$ is $075^\\circ$. What is the bearing of $B$ from $A$?",
+  "choices": [
+   "$015^\\circ$",
+   "$075^\\circ$",
+   "$105^\\circ$",
+   "$195^\\circ$",
+   "$255^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The two bearings differ by $180^\\circ$.",
+   "Bearing of $B$ from $A$ $=075^\\circ+180^\\circ=255^\\circ$"
+  ]
+ }
+}

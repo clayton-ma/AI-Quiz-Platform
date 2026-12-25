@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $y=\\dfrac{2x-1}{x+2}$, then $x=$",
+  "choices": [
+   "$\\dfrac{1+3y}2$",
+   "$\\dfrac{1+2y}{2+y}$",
+   "$\\dfrac{1+2y}{2-y}$",
+   "$\\dfrac{1-2y}{2+y}$",
+   "$\\dfrac{1-2y}{2-y}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$xy+2y=2x-1\\Rightarrow xy-2x=-1-2y$",
+   "$x(y-2)=-(1+2y)\\Rightarrow x=\\dfrac{1+2y}{2-y}$"
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     143900,
+     158000,
+     126500
+    ]
+   },
+   "r": {
+    "choice": [
+     10,
+     15
+    ]
+   }
+  },
+  "original": {
+   "V": 143900,
+   "r": 10
+  },
+  "stem": "Mr. Chan bought a car for $\\${{V | sep}}$. If the value of the car goes down by ${{r}}\\%$ each year, find its value at the end of the third year. (Give your answer correct to the nearest hundred dollars.)",
+  "choices": [
+   {
+    "text": "$\\${{round(V*(1-r/100)^4/100)*100 | sep}}$",
+    "value": "round(V*(1-r/100)^4/100)*100"
+   },
+   {
+    "text": "$\\${{round(V*(1-3*r/100)/100)*100 | sep}}$",
+    "value": "round(V*(1-3*r/100)/100)*100"
+   },
+   {
+    "text": "$\\${{round(V*(1-r/100)^3/100)*100 | sep}}$",
+    "value": "round(V*(1-r/100)^3/100)*100"
+   },
+   {
+    "text": "$\\${{round(V*(1-2*r/100)/100)*100 | sep}}$",
+    "value": "round(V*(1-2*r/100)/100)*100"
+   },
+   {
+    "text": "$\\${{round(V*(1-r/100)^2/100)*100 | sep}}$",
+    "value": "round(V*(1-r/100)^2/100)*100"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "constraints": [
+   "abs((round(V*(1-r/100)^4/100)*100) - (round(V*(1-3*r/100)/100)*100)) > 1e-9",
+   "abs((round(V*(1-r/100)^4/100)*100) - (round(V*(1-r/100)^3/100)*100)) > 1e-9",
+   "abs((round(V*(1-r/100)^4/100)*100) - (round(V*(1-2*r/100)/100)*100)) > 1e-9",
+   "abs((round(V*(1-r/100)^4/100)*100) - (round(V*(1-r/100)^2/100)*100)) > 1e-9",
+   "abs((round(V*(1-3*r/100)/100)*100) - (round(V*(1-r/100)^3/100)*100)) > 1e-9",
+   "abs((round(V*(1-3*r/100)/100)*100) - (round(V*(1-2*r/100)/100)*100)) > 1e-9",
+   "abs((round(V*(1-3*r/100)/100)*100) - (round(V*(1-r/100)^2/100)*100)) > 1e-9",
+   "abs((round(V*(1-r/100)^3/100)*100) - (round(V*(1-2*r/100)/100)*100)) > 1e-9",
+   "abs((round(V*(1-r/100)^3/100)*100) - (round(V*(1-r/100)^2/100)*100)) > 1e-9",
+   "abs((round(V*(1-2*r/100)/100)*100) - (round(V*(1-r/100)^2/100)*100)) > 1e-9"
+  ],
+  "steps": [
+   "Value $={{V | sep}}\\times(1-{{r/100}})^3={{V*(1-r/100)^3 | dp(1)}}$",
+   "$\\approx\\${{round(V*(1-r/100)^3/100)*100 | sep}}$"
+  ]
+ }
+}

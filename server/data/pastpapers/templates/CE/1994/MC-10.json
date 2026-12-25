@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A wholesaler sells an article to a retailer at a profit of $20\\%$. The retailer sells it to a customer for $\\$3\\,600$ at a profit of $\\$720$. Find the original cost of the article to the wholesaler.",
+  "choices": [
+   "$\\$2\\,304$",
+   "$\\$2\\,400$",
+   "$\\$2\\,880$",
+   "$\\$3\\,000$",
+   "$\\$3\\,456$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The retailer's cost $=3\\,600-720=\\$2\\,880$.",
+   "$1.2\\times\\text{cost}=2\\,880\\Rightarrow\\text{cost}=\\$2\\,400$"
+  ]
+ }
+}

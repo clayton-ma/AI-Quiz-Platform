@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\alpha\\ne\\beta$ and $\\begin{cases}3\\alpha^2-h\\alpha-b=0\\\\3\\beta^2-h\\beta-b=0\\end{cases}$, then $\\alpha+\\beta=$",
+  "choices": [
+   "$-\\dfrac b3$",
+   "$\\dfrac b3$",
+   "$h$",
+   "$-\\dfrac h3$",
+   "$\\dfrac h3$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha$ and $\\beta$ are the two distinct roots of $3t^2-ht-b=0$.",
+   "Sum of roots $=\\dfrac h3$"
+  ]
+ }
+}

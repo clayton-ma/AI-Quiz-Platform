@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PC$ is a vertical pole standing on the horizontal plane $ABC$. If $\\angle ABC=90^\\circ$, $\\angle BAC=30^\\circ$, $AC=6$ and $PC=5$, find $\\tan\\theta$.",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.2,
+     -0.7
+    ],
+    "C": [
+     4.6,
+     0.6
+    ],
+    "P": [
+     4.6,
+     3.3
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "P",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.85,
+      2
+     ],
+     "text": "5"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "P"
+   ]
+  },
+  "choices": [
+   "$\\dfrac35$",
+   "$\\dfrac56$",
+   "$\\dfrac53$",
+   "$\\dfrac{3\\sqrt3}5$",
+   "$\\dfrac{5\\sqrt3}9$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$BC=AC\\sin30^\\circ=3$.",
+   "$\\theta=\\angle PBC$ with $PC\\perp BC$: $\\tan\\theta=\\dfrac{PC}{BC}=\\dfrac53$"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $CDEF$ is a sector of a circle which touches $AB$ at $E$. If $AB=25$ and $BC=15$, find the radius of the sector.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     3
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     1.6,
+     0
+    ],
+    "E": [
+     2.56,
+     1.92
+    ],
+    "F": [
+     4,
+     2.4
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      4,
+      0
+     ],
+     "r": 2.4,
+     "from": 90,
+     "to": 180
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "right": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   "$9$",
+   "$10$",
+   "$11.25$",
+   "$12$",
+   "$12.5$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AC=\\sqrt{25^2-15^2}=20$. The radius is $CE$, perpendicular to the tangent $AB$.",
+   "Area: $\\dfrac12(25)(CE)=\\dfrac12(20)(15)\\Rightarrow CE=12$"
+  ]
+ }
+}

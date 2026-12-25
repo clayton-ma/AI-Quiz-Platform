@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A box contains $5$ eggs, $2$ of which are rotten. If $2$ eggs are chosen at random, find the probability that exactly one of them is rotten.",
+  "choices": [
+   "$\\dfrac25$",
+   "$\\dfrac35$",
+   "$\\dfrac{12}{25}$",
+   "$\\dfrac6{25}$",
+   "$\\dfrac3{10}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "P(rotten then good) + P(good then rotten) $=\\dfrac25\\times\\dfrac34+\\dfrac35\\times\\dfrac24$",
+   "$=\\dfrac3{10}+\\dfrac3{10}=\\dfrac35$"
+  ]
+ }
+}

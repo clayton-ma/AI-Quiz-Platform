@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The mean, standard deviation and interquartile range of $n$ numbers are $m$, $s$ and $q$ respectively. If $3$ is added to each of the $n$ numbers, what will be their new mean, standard deviation and interquartile range?",
+  "choices": [
+   "mean $m$, s.d. $s$, IQR $q$",
+   "mean $m$, s.d. $s+3$, IQR $q+3$",
+   "mean $m+3$, s.d. $s$, IQR $q$",
+   "mean $m+3$, s.d. $s$, IQR $q+3$",
+   "mean $m+3$, s.d. $s+3$, IQR $q+3$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Adding a constant shifts every number, so the mean becomes $m+3$.",
+   "Measures of spread (standard deviation and interquartile range) are unchanged: $s$ and $q$."
+  ]
+ }
+}

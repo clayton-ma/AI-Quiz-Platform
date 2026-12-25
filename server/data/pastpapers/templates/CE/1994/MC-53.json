@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB\\parallel DC$ and $\\angle DAB=\\angle DBC$. Which of the following is/are true?\nI. $\\frac{AB}{BD}=\\frac{BD}{DC}$\nII. $\\frac{AB}{BD}=\\frac{AD}{BC}$\nIII. $\\frac{AD}{BD}=\\frac{BD}{CD}$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0.09,
+     2
+    ],
+    "B": [
+     2.29,
+     2
+    ],
+    "C": [
+     4.2,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.09,
+      2
+     ],
+     "to": [
+      1.3,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.19,
+      2
+     ],
+     "to": [
+      2.29,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.31,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      0
+     ],
+     "to": [
+      4.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "C"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ABD=\\angle BDC$ (alt. ∠s, $AB\\parallel DC$) and $\\angle DAB=\\angle DBC$, so $\\triangle ABD\\sim\\triangle BDC$.",
+   "Corresponding sides: $\\dfrac{AB}{BD}=\\dfrac{BD}{DC}=\\dfrac{AD}{BC}$, so I and II are true; III does not follow. I and II only."
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\sin A:\\sin B:\\sin C=4:5:6$. If $AB=8$, find $AC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     4.5,
+     6.6144
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5.3333,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      3.7
+     ],
+     "text": "8"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$5\\frac13$",
+   "$6\\frac23$",
+   "$9\\frac35$",
+   "$10$",
+   "$12$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "By the sine formula, $BC:CA:AB=\\sin A:\\sin B:\\sin C=4:5:6$.",
+   "$AC=8\\times\\dfrac56=\\dfrac{20}3=6\\frac23$"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, area of $\\triangle ABC$ : area of square $BCDE=2:1$. Find $PQ:BC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     1,
+     8
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     2,
+     2
+    ],
+    "E": [
+     0,
+     2
+    ],
+    "P": [
+     0.25,
+     2
+    ],
+    "Q": [
+     1.75,
+     2
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "P",
+    "Q"
+   ]
+  },
+  "choices": [
+   "$1:2$",
+   "$1:3$",
+   "$1:4$",
+   "$2:3$",
+   "$3:4$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Let the side of the square be $s$ and the height of $\\triangle ABC$ be $h$: $\\dfrac12sh=2s^2\\Rightarrow h=4s$.",
+   "$PQ$ is at height $s$, so $\\triangle APQ\\sim\\triangle ABC$ with ratio $\\dfrac{h-s}h=\\dfrac34$.",
+   "$PQ:BC=3:4$"
+  ]
+ }
+}

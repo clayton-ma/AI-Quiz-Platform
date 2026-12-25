@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The points $A(4,-1)$, $B(-2,3)$ and $C(x,5)$ lie on a straight line. Find $x$.",
+  "choices": [
+   "$-5$",
+   "$-4$",
+   "$0$",
+   "$2$",
+   "$3$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Slope $AB=\\dfrac{3-(-1)}{-2-4}=-\\dfrac23$",
+   "Slope $AC=\\dfrac{5+1}{x-4}=-\\dfrac23\\Rightarrow x-4=-9\\Rightarrow x=-5$"
+  ]
+ }
+}

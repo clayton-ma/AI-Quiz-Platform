@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OACB$ is a sector of radius $r$. If $\\angle AOB=\\dfrac\\pi3$, find the area of the shaded part.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2.5981,
+     1.5
+    ],
+    "B": [
+     2.5981,
+     -1.5
+    ],
+    "C": [
+     3,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       2.5981,
+       -1.5
+      ],
+      [
+       2.6906,
+       -1.3269
+      ],
+      [
+       2.7716,
+       -1.1481
+      ],
+      [
+       2.8408,
+       -0.9643
+      ],
+      [
+       2.8978,
+       -0.7765
+      ],
+      [
+       2.9424,
+       -0.5853
+      ],
+      [
+       2.9743,
+       -0.3916
+      ],
+      [
+       2.9936,
+       -0.1962
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       2.9936,
+       0.1962
+      ],
+      [
+       2.9743,
+       0.3916
+      ],
+      [
+       2.9424,
+       0.5853
+      ],
+      [
+       2.8978,
+       0.7765
+      ],
+      [
+       2.8408,
+       0.9643
+      ],
+      [
+       2.7716,
+       1.1481
+      ],
+      [
+       2.6906,
+       1.3269
+      ],
+      [
+       2.5981,
+       1.5
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3,
+     "from": -30,
+     "to": 30
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "B",
+     "to": "A",
+     "label": "π/3"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.1
+     ],
+     "text": "r"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$\\left(\\dfrac\\pi6-\\dfrac{\\sqrt3}4\\right)r^2$",
+   "$\\left(\\dfrac\\pi6-\\dfrac14\\right)r^2$",
+   "$\\left(\\dfrac\\pi3-\\dfrac{\\sqrt3}2\\right)r^2$",
+   "$\\left(\\dfrac\\pi3-\\dfrac12\\right)r^2$",
+   "$\\dfrac\\pi3r-\\dfrac{\\sqrt3}4r^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Sector $=\\dfrac12r^2\\cdot\\dfrac\\pi3=\\dfrac\\pi6r^2$; $\\triangle OAB=\\dfrac12r^2\\sin\\dfrac\\pi3=\\dfrac{\\sqrt3}4r^2$",
+   "Shaded segment $=\\left(\\dfrac\\pi6-\\dfrac{\\sqrt3}4\\right)r^2$"
+  ]
+ }
+}

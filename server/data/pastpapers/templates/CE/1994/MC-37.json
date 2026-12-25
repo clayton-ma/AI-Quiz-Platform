@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$P(x)$ is a polynomial. When $P(x)$ is divided by $(5x-2)$, the remainder is $R$. If $P(x)$ is divided by $(2-5x)$, then the remainder is",
+  "choices": [
+   "$R$",
+   "$-R$",
+   "$\\dfrac25R$",
+   "$\\dfrac25$",
+   "$-\\dfrac25$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Both divisors vanish at $x=\\dfrac25$, so by the remainder theorem both remainders equal $P\\left(\\dfrac25\\right)=R$."
+  ]
+ }
+}

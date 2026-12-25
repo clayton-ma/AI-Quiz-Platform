@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a=\\sqrt3+\\sqrt2$, then $a-\\dfrac1a=$",
+  "choices": [
+   "$0$",
+   "$2\\sqrt2$",
+   "$2\\sqrt3$",
+   "$\\sqrt3-\\sqrt2$",
+   "$\\dfrac{2\\sqrt3}3+\\dfrac{\\sqrt2}2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac1a=\\dfrac1{\\sqrt3+\\sqrt2}=\\dfrac{\\sqrt3-\\sqrt2}{3-2}=\\sqrt3-\\sqrt2$",
+   "$a-\\dfrac1a=(\\sqrt3+\\sqrt2)-(\\sqrt3-\\sqrt2)=2\\sqrt2$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x=3$, $y=2$ satisfy the simultaneous equations $\\begin{cases}ax+by=2\\\\bx-ay=3\\end{cases}$, find the values of $a$ and $b$.",
+  "choices": [
+   "$a=0$, $b=1$",
+   "$a=0$, $b=-1$",
+   "$a=\\dfrac56$, $b=-\\dfrac14$",
+   "$a=-\\dfrac1{13}$, $b=\\dfrac{37}{39}$",
+   "$a=-\\dfrac{12}{13}$, $b=\\dfrac5{13}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$3a+2b=2$ and $3b-2a=3$.",
+   "From these, $13b=13\\Rightarrow b=1$ and $a=0$."
+  ]
+ }
+}

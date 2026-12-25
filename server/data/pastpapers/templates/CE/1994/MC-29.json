@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The equations of two circles are $\\begin{cases}x^2+y^2-4x-6y=0\\\\x^2+y^2+4x+6y=0\\end{cases}$ Which of the following is/are true?\nI. The two circles have the same centre.\nII. The two circles have equal radii.\nIII. The two circles pass through the origin.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Centres $(2,3)$ and $(-2,-3)$: I is false.",
+   "Radii $\\sqrt{4+9}=\\sqrt{13}$ for both: II is true. Both have no constant term, so both pass through $(0,0)$: III is true."
+  ]
+ }
+}

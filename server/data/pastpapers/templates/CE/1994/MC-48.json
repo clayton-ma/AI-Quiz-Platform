@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The largest value of $(3\\cos2\\theta-1)^2+1$ is",
+  "choices": [
+   "$2$",
+   "$5$",
+   "$17$",
+   "$26$",
+   "$50$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$-1\\le\\cos2\\theta\\le1$, so $-4\\le3\\cos2\\theta-1\\le2$.",
+   "$(3\\cos2\\theta-1)^2\\le16$; largest value $=16+1=17$"
+  ]
+ }
+}

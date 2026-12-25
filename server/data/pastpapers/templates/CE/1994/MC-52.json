@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OABCD$ is a sector of a circle. If $\\overset\\frown{AB}=\\overset\\frown{BC}=\\overset\\frown{CD}$, then $x=$",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     -1.5,
+     2.5981
+    ],
+    "C": [
+     -2.5981,
+     1.5
+    ],
+    "D": [
+     -3,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3,
+     "from": 90,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      -1.9019,
+      1.9019
+     ],
+     "from": "D",
+     "to": "A",
+     "label": "x"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$105^\\circ$",
+   "$120^\\circ$",
+   "$135^\\circ$",
+   "$144^\\circ$",
+   "$150^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\angle AOD=90^\\circ$, so each of the three equal arcs subtends $30^\\circ$ at $O$.",
+   "Inscribed angles (on the full circle): $\\angle ADB=\\dfrac12(30^\\circ)=15^\\circ$ and $\\angle CAD=\\dfrac12(30^\\circ)=15^\\circ$.",
+   "In the triangle formed with $AD$: $x=180^\\circ-15^\\circ-15^\\circ=150^\\circ$"
+  ]
+ }
+}

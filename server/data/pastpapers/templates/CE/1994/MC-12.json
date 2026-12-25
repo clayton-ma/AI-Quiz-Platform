@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the sum to infinity of a G.S. is $\\dfrac{81}4$ and its second term is $-9$, the common ratio is",
+  "choices": [
+   "$-\\dfrac13$",
+   "$\\dfrac13$",
+   "$-\\dfrac43$",
+   "$\\dfrac43$",
+   "$-\\dfrac49$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$ar=-9$ and $\\dfrac a{1-r}=\\dfrac{81}4$, so $\\dfrac{-9}{r(1-r)}=\\dfrac{81}4\\Rightarrow r(1-r)=-\\dfrac49$.",
+   "$9r^2-9r-4=0\\Rightarrow(3r-4)(3r+1)=0$",
+   "$|r|<1$ for a sum to infinity, so $r=-\\dfrac13$"
+  ]
+ }
+}

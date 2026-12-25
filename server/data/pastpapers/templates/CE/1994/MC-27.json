@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     4,
+     7
+    ]
+   },
+   "h": {
+    "int": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 5,
+   "h": 3
+  },
+  "constraints": [
+   "h < k"
+  ],
+  "stem": "In the figure, the shaded part is bounded by the axes, the lines $x={{h}}$ and $x+y={{k}}$. Find its area.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -0.6,
+    6.6,
+    -0.8,
+    6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       5
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      5.4
+     ],
+     "to": [
+      5.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -0.3
+     ],
+     "to": [
+      3,
+      5.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.6
+     ],
+     "text": "x = {{h}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.3
+     ],
+     "text": "x + y = {{k}}"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{(2*k-h)*h/2}}$",
+    "value": "(2*k-h)*h/2"
+   },
+   {
+    "text": "${{(2*k-h)*h/2 + 1.5}}$",
+    "value": "(2*k-h)*h/2 + 1.5"
+   },
+   {
+    "text": "${{k*h}}$",
+    "value": "k*h"
+   },
+   {
+    "text": "${{(2*k+3)*h/2}}$",
+    "value": "(2*k+3)*h/2"
+   },
+   {
+    "text": "${{(k+2)*h}}$",
+    "value": "(k+2)*h"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "The shaded part is a trapezium with parallel sides ${{k}}$ (at $x=0$) and ${{k-h}}$ (at $x={{h}}$), and width ${{h}}$.",
+   "Area $=\\dfrac12({{k}}+{{k-h}})({{h}})={{(2*k-h)*h/2}}$"
+  ]
+ }
+}

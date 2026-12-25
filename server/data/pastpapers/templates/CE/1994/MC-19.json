@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a cyclic quadrilateral with $AB=5$, $BC=2$ and $\\angle ADC=120^\\circ$. Find $AC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     0.9736,
+     0.2284
+    ],
+    "C": [
+     0.5,
+     0.866
+    ],
+    "D": [
+     -0.342,
+     0.9397
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "label": "120°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.0132,
+      -0.0058
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8568,
+      0.5472
+     ],
+     "text": "2"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$\\sqrt{19}$",
+   "$\\sqrt{21}$",
+   "$2\\sqrt6$",
+   "$\\sqrt{34}$",
+   "$\\sqrt{39}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ABC=180^\\circ-120^\\circ=60^\\circ$ (opp. ∠s, cyclic quad.)",
+   "$AC^2=5^2+2^2-2(5)(2)\\cos60^\\circ=29-10=19$, $AC=\\sqrt{19}$"
+  ]
+ }
+}

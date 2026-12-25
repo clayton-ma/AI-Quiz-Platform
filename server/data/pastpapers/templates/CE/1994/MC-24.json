@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=AD$ and $BC=CD$. If $\\angle BAD=80^\\circ$ and $\\angle ADC=65^\\circ$, then $\\angle BCD=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1.9284,
+     -2.2981
+    ],
+    "C": [
+     0,
+     -2.8148
+    ],
+    "D": [
+     1.9284,
+     -2.2981
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8297,
+      -1.1444
+     ],
+     "to": [
+      -0.9829,
+      -1.0158
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9455,
+      -1.2823
+     ],
+     "to": [
+      -1.0987,
+      -1.1537
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9829,
+      -1.0158
+     ],
+     "to": [
+      0.8297,
+      -1.1444
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.0987,
+      -1.1537
+     ],
+     "to": [
+      0.9455,
+      -1.2823
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9331,
+      -2.4405
+     ],
+     "to": [
+      -0.9953,
+      -2.6723
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9331,
+      -2.4405
+     ],
+     "to": [
+      0.9953,
+      -2.6723
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "label": "80°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "label": "65°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$100^\\circ$",
+   "$130^\\circ$",
+   "$145^\\circ$",
+   "$150^\\circ$",
+   "$160^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$ABCD$ is a kite, symmetric about $AC$, so $\\angle ABC=\\angle ADC=65^\\circ$.",
+   "$\\angle BCD=360^\\circ-80^\\circ-65^\\circ-65^\\circ=150^\\circ$"
+  ]
+ }
+}

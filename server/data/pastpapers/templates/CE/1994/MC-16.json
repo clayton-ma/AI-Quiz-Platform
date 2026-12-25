@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos\\theta}{\\sin\\theta+1}-\\dfrac{\\cos\\theta}{\\sin\\theta-1}=$",
+  "choices": [
+   "$\\dfrac2{\\cos\\theta}$",
+   "$-\\dfrac2{\\cos\\theta}$",
+   "$0$",
+   "$2\\tan\\theta$",
+   "$-2\\tan\\theta$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{\\cos\\theta[(\\sin\\theta-1)-(\\sin\\theta+1)]}{\\sin^2\\theta-1}=\\dfrac{-2\\cos\\theta}{-\\cos^2\\theta}$",
+   "$=\\dfrac2{\\cos\\theta}$"
+  ]
+ }
+}

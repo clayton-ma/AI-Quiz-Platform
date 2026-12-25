@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\dfrac2x-\\dfrac1y}{\\dfrac{4y}x-\\dfrac xy}=$",
+  "choices": [
+   "$2y-x$",
+   "$2y+x$",
+   "$\\dfrac1{2y-x}$",
+   "$\\dfrac1{2y+x}$",
+   "$\\dfrac1{4y-x}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Multiply top and bottom by $xy$: $\\dfrac{2y-x}{4y^2-x^2}$",
+   "$=\\dfrac{2y-x}{(2y-x)(2y+x)}=\\dfrac1{2y+x}$"
+  ]
+ }
+}

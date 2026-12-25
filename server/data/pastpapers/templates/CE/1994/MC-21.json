@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 3
+  },
+  "stem": "In the figure, $O$ is the centre of the circle. If $AC={{a}}$ and $\\angle BAC=\\dfrac\\pi6$, find the diameter $AB$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.9397,
+     -0.342
+    ],
+    "B": [
+     0.9397,
+     0.342
+    ],
+    "C": [
+     0.1736,
+     0.9848
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4903,
+      -0.1146
+     ],
+     "to": [
+      -0.4493,
+      -0.2274
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4493,
+      0.2274
+     ],
+     "to": [
+      0.4903,
+      0.1146
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "π/6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5031,
+      0.3714
+     ],
+     "text": "{{a}}"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$\\dfrac{ {{a}} }2$",
+   "${{2*a}}$",
+   "$\\dfrac{ {{a}}\\sqrt3}2$",
+   "${{2*a/3 | frac}}\\sqrt3$",
+   "${{a}}\\sqrt3$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACB=\\dfrac\\pi2$ (angle in a semicircle).",
+   "$AB=\\dfrac{AC}{\\cos\\frac\\pi6}=\\dfrac{ {{a}} }{\\frac{\\sqrt3}2}={{2*a/3 | frac}}\\sqrt3$"
+  ]
+ }
+}

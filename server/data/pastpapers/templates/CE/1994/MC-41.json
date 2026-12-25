@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "choice": [
+     45,
+     55,
+     66,
+     80
+    ]
+   }
+  },
+  "original": {
+   "N": 55
+  },
+  "stem": "If the product of the first $n$ terms of the sequence $10,\\ 10^2,\\ 10^3,\\ \\ldots,\\ 10^n$ exceeds $10^{ {{N}} }$, find the minimum value of $n$.",
+  "choices": [
+   {
+    "text": "${{floor((sqrt(8*N+1)-1)/2) + 1 - 2}}$",
+    "value": "floor((sqrt(8*N+1)-1)/2) + 1 - 2"
+   },
+   {
+    "text": "${{floor((sqrt(8*N+1)-1)/2) + 1 - 1}}$",
+    "value": "floor((sqrt(8*N+1)-1)/2) + 1 - 1"
+   },
+   {
+    "text": "${{floor((sqrt(8*N+1)-1)/2) + 1}}$",
+    "value": "floor((sqrt(8*N+1)-1)/2) + 1"
+   },
+   {
+    "text": "${{floor((sqrt(8*N+1)-1)/2) + 2}}$",
+    "value": "floor((sqrt(8*N+1)-1)/2) + 2"
+   },
+   {
+    "text": "${{N + 1}}$",
+    "value": "N + 1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Product $=10^{1+2+\\cdots+n}=10^{\\frac{n(n+1)}2}$",
+   "Need $\\dfrac{n(n+1)}2>{{N}}$: the smallest such $n$ is ${{floor((sqrt(8*N+1)-1)/2) + 1}}$."
+  ]
+ }
+}

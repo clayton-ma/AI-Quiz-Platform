@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PA$ is tangent to the circle at $A$, $\\angle CAP=28^\\circ$ and $BA=BC$. Find $x$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     -1
+    ],
+    "B": [
+     -0.4695,
+     0.8829
+    ],
+    "C": [
+     0.829,
+     -0.5592
+    ],
+    "P": [
+     1.2259,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      -1
+     ],
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1906,
+      0.0124
+     ],
+     "to": [
+      -0.307,
+      -0.0166
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1625,
+      -0.1005
+     ],
+     "to": [
+      -0.2789,
+      -0.1295
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1854,
+      0.2452
+     ],
+     "to": [
+      0.0962,
+      0.165
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2633,
+      0.1587
+     ],
+     "to": [
+      0.1741,
+      0.0785
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "P",
+     "to": "C",
+     "label": "28°"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "B",
+     "to": "A",
+     "label": "x"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "P"
+   ]
+  },
+  "choices": [
+   "$28^\\circ$",
+   "$48^\\circ$",
+   "$56^\\circ$",
+   "$62^\\circ$",
+   "$76^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Tangent–chord: $\\angle ABC=\\angle CAP=28^\\circ$.",
+   "$BA=BC\\Rightarrow\\angle BCA=\\dfrac{180^\\circ-28^\\circ}2=76^\\circ$, so $\\angle ACP=104^\\circ$.",
+   "In $\\triangle ACP$: $x=180^\\circ-104^\\circ-28^\\circ=48^\\circ$"
+  ]
+ }
+}

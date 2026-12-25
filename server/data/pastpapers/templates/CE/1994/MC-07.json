@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is/are an identity/identities?\nI. $(x+2)(x-2)=x^2-4$\nII. $(x+2)(x-2)=0$\nIII. $(x+2)^3=x^3+8$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I is true for every $x$ (difference of squares).",
+   "II holds only for $x=\\pm2$; III holds only for $x=0$ or $-2$. I only."
+  ]
+ }
+}

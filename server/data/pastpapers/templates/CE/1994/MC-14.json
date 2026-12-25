@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangular field of length $p$ metres and width $q$ metres. The path around the field is of width $2$ metres. Find the area of the path.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0.5,
+     3.5
+    ],
+    "B": [
+     5.5,
+     3.5
+    ],
+    "C": [
+     5.5,
+     0.5
+    ],
+    "D": [
+     0.5,
+     0.5
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "shade",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$(4p+4q)\\text{ m}^2$",
+   "$(2p+2q+4)\\text{ m}^2$",
+   "$(2p+2q+16)\\text{ m}^2$",
+   "$(4p+4q+16)\\text{ m}^2$",
+   "$(pq+4p+4q+16)\\text{ m}^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The outer rectangle is $(p+4)\\text{ m}$ by $(q+4)\\text{ m}$.",
+   "Area of path $=(p+4)(q+4)-pq=(4p+4q+16)\\text{ m}^2$"
+  ]
+ }
+}

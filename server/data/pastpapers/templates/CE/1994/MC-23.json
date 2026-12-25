@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the inscribed circle of $\\triangle ABC$. If $\\angle OAC=30^\\circ$ and $\\angle OCA=25^\\circ$, find $\\angle ABC$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     1.5127,
+     4.156
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "O": [
+     1.9987,
+     1.3995
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.9987,
+      1.3995
+     ],
+     "r": 1.3995
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "O",
+     "to": "C",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "O",
+     "label": "25°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "O"
+   ]
+  },
+  "choices": [
+   "$50^\\circ$",
+   "$55^\\circ$",
+   "$60^\\circ$",
+   "$62.5^\\circ$",
+   "$70^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The incentre lies on the angle bisectors: $\\angle BAC=60^\\circ$ and $\\angle BCA=50^\\circ$.",
+   "$\\angle ABC=180^\\circ-60^\\circ-50^\\circ=70^\\circ$"
+  ]
+ }
+}

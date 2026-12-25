@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\sin(180^\\circ+\\theta)}{\\cos(90^\\circ-\\theta)}=$",
+  "choices": [
+   "$\\tan\\theta$",
+   "$-\\tan\\theta$",
+   "$1$",
+   "$\\dfrac1{\\tan\\theta}$",
+   "$-1$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\sin(180^\\circ+\\theta)=-\\sin\\theta$ and $\\cos(90^\\circ-\\theta)=\\sin\\theta$.",
+   "$\\dfrac{-\\sin\\theta}{\\sin\\theta}=-1$"
+  ]
+ }
+}

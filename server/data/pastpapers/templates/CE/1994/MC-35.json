@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Factorize $a^2-2ab+b^2-a+b$.",
+  "choices": [
+   "$(a-b)(a-b-1)$",
+   "$(a-b)(a-b+1)$",
+   "$(a-b)(a+b-1)$",
+   "$(a+b)(a-b+1)$",
+   "$(a-b-1)^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$=(a-b)^2-(a-b)=(a-b)(a-b-1)$"
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=p$, $\\angle ACB=\\theta$. Find $CD$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     1.44,
+     1.92
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1.5
+     ],
+     "text": "p"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$p\\sin\\theta$",
+   "$p\\cos\\theta$",
+   "$\\dfrac{p\\sin\\theta}{\\cos^2\\theta}$",
+   "$\\dfrac{p\\sin^2\\theta}{\\cos\\theta}$",
+   "$\\dfrac{p\\cos^2\\theta}{\\sin\\theta}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$BC=\\dfrac p{\\tan\\theta}$.",
+   "In right-angled $\\triangle BDC$: $CD=BC\\cos\\theta=\\dfrac{p\\cos\\theta}{\\tan\\theta}=\\dfrac{p\\cos^2\\theta}{\\sin\\theta}$"
+  ]
+ }
+}
