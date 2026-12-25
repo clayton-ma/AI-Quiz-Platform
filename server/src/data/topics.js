@@ -5,6 +5,7 @@
  * Maths: taken from "HKDSE Maths Topic Map 2012-2025.xlsx" (compiler's own classification,
  * a teaching aid rather than an HKEAA classification). Grouped by strand for display.
  * Physics: the HKDSE Physics curriculum (compulsory parts I–V and the four electives).
+ * M1: the Extended Part Module 1 curriculum's learning units.
  */
 export const MATH_TOPIC_GROUPS = [
   {
@@ -114,13 +115,48 @@ export const PHY_TOPIC_GROUPS = [
   },
 ];
 
-export const SUBJECTS = ["MATH", "PHY"];
-export const TOPIC_GROUPS_BY_SUBJECT = { MATH: MATH_TOPIC_GROUPS, PHY: PHY_TOPIC_GROUPS };
+/**
+ * HKDSE Mathematics Extended Part Module 1 (Calculus and Statistics): the curriculum's
+ * learning units, grouped by area. Codes are prefixed M1 so they never clash with Maths.
+ */
+export const M1_TOPIC_GROUPS = [
+  {
+    strand: "Foundation Knowledge",
+    topics: [
+      { code: "M1BIN", name: "Binomial expansion" },
+      { code: "M1EXP", name: "Exponential & logarithmic functions" },
+    ],
+  },
+  {
+    strand: "Calculus",
+    topics: [
+      { code: "M1DIF", name: "Derivatives & differentiation" },
+      { code: "M1APD", name: "Applications of differentiation" },
+      { code: "M1IND", name: "Indefinite integrals" },
+      { code: "M1DEF", name: "Definite integrals & applications" },
+    ],
+  },
+  {
+    strand: "Statistics",
+    topics: [
+      { code: "M1PRB", name: "Further probability (conditional, Bayes)" },
+      { code: "M1DRV", name: "Discrete random variables" },
+      { code: "M1BGP", name: "Binomial, geometric & Poisson distributions" },
+      { code: "M1NOR", name: "Normal distribution" },
+      { code: "M1EST", name: "Point & interval estimation" },
+    ],
+  },
+];
+
+export const SUBJECTS = ["MATH", "PHY", "M1"];
+export const TOPIC_GROUPS_BY_SUBJECT = { MATH: MATH_TOPIC_GROUPS, PHY: PHY_TOPIC_GROUPS, M1: M1_TOPIC_GROUPS };
 
 /** Maths groups, kept under the old name for existing imports. */
 export const TOPIC_GROUPS = MATH_TOPIC_GROUPS;
 
 const codes = (groups) => groups.flatMap((g) => g.topics.map((t) => t.code));
-export const TOPIC_CODES_BY_SUBJECT = { MATH: codes(MATH_TOPIC_GROUPS), PHY: codes(PHY_TOPIC_GROUPS) };
+export const TOPIC_CODES_BY_SUBJECT = Object.fromEntries(
+  Object.entries(TOPIC_GROUPS_BY_SUBJECT).map(([subject, groups]) => [subject, codes(groups)]),
+);
 /** Every code of every subject (codes never clash between subjects). */
-export const TOPIC_CODES = [...TOPIC_CODES_BY_SUBJECT.MATH, ...TOPIC_CODES_BY_SUBJECT.PHY];
+export const TOPIC_CODES = Object.values(TOPIC_CODES_BY_SUBJECT).flat();

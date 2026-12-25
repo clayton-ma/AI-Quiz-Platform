@@ -81,7 +81,7 @@ function present(q, isAdmin) {
 }
 
 /**
- * @route GET /api/pastpaper/meta?subject=MATH|PHY
+ * @route GET /api/pastpaper/meta?subject=MATH|PHY|M1
  * Topics, papers and counts (total / practice-ready) for the browse page.
  */
 export const getMeta = asyncHandler(async (req, res) => {

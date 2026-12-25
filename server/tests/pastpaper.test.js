@@ -171,6 +171,29 @@ test("physics topics are validated per subject and scans use the physics names",
   }
 });
 
+test("M1 questions: own subject, topics and scan names", async () => {
+  const auth = { Authorization: `Bearer ${adminToken}` };
+  const [sa, lq] = await PastQuestion.insertMany([
+    { subject: "M1", exam: "DSE", paper: "2012 SP", year: 2012, variant: "SP", paperNo: 1, section: "A", qno: 3, type: "SQ",
+      topics: ["M1EST"], sortKey: 20120, template: { version: 1, stem: "estimate" }, templateStatus: "approved" },
+    { subject: "M1", exam: "DSE", paper: "2012 SP", year: 2012, variant: "SP", paperNo: 1, section: "B", qno: 11, type: "LQ", topics: [], sortKey: 20120 },
+  ]);
+  const list = await request(app).get("/api/pastpaper/questions?subject=M1");
+  assert.deepEqual(list.body.data.map((q) => [q.section, q.qno]), [["A", 3], ["B", 11]]);
+  const meta = await request(app).get("/api/pastpaper/meta?subject=M1");
+  const codes = meta.body.data.topicGroups.flatMap((g) => g.topics.map((t) => t.code));
+  assert.ok(codes.includes("M1NOR") && !codes.includes("FM5") && !codes.includes("STA"));
+  assert.deepEqual(meta.body.data.papers.map((p) => [p.paper, p.total, p.ready]), [["2012 SP", 2, 1]]);
+  const practice = await request(app).get("/api/pastpaper/practice?subject=M1");
+  assert.deepEqual(practice.body.data.map((q) => q.template.stem), ["estimate"]);
+  const wrong = await request(app).put(`/api/pastpaper/questions/${lq._id}`).set(auth).send({ topics: ["STA"] });
+  assert.equal(wrong.status, 400, "a Maths topic on an M1 question");
+  const up = await request(app).put(`/api/pastpaper/questions/${sa._id}/image`)
+    .set({ ...auth, "Content-Type": "image/png" }).send(Buffer.from([137, 80, 78, 71, 9]));
+  assert.equal(up.status, 200);
+  assert.ok(fs.existsSync(path.join(storage, "M1/DSE/2012-SP/Q-03.png")));
+});
+
 test("invalid ids return 404", async () => {
   assert.equal((await request(app).get("/api/pastpaper/questions/not-an-id")).status, 404);
 });

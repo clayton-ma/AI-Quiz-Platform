@@ -43,7 +43,7 @@ export default function PracticePage() {
   const title = filters.topic
     ? filters.topic.split(",").map(topicName).join(", ")
     : filters.paper
-      ? `${filters.exam === "CE" ? "HKCEE" : "HKDSE"} ${filters.paper}${filters.subject === "PHY" ? " Physics" : ""}`
+      ? `${filters.exam === "CE" ? "HKCEE" : "HKDSE"} ${filters.paper}${{ PHY: " Physics", M1: " M1" }[filters.subject] || ""}`
       : `Mixed ${SUBJECT_LABEL[filters.subject] || "Maths"} practice`;
 
   useEffect(() => {

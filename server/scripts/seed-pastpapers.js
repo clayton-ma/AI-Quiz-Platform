@@ -1,6 +1,7 @@
 /**
  * Loads data/pastpapers/catalog.json (Maths, built by scripts/build_catalog.py) and
- * data/pastpapers/catalog-phy.json (Physics, built by scripts/build_catalog_phy.py) into MongoDB.
+ * data/pastpapers/catalog-phy.json (Physics, built by scripts/build_catalog_phy.py) and
+ * data/pastpapers/catalog-m1.json (M1, built by scripts/build_catalog_m1.py) into MongoDB.
  *
  *   node scripts/seed-pastpapers.js [--overwrite-topics] [--approve] [--force-templates] [--dry-run]
  *
@@ -26,7 +27,7 @@ import { TOPIC_CODES_BY_SUBJECT } from "../src/data/topics.js";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const args = new Set(process.argv.slice(2));
 const DATA = path.join(__dirname, "../data/pastpapers");
-const catalog = ["catalog.json", "catalog-phy.json"]
+const catalog = ["catalog.json", "catalog-phy.json", "catalog-m1.json"]
   .filter((f) => fs.existsSync(path.join(DATA, f)))
   .flatMap((f) => JSON.parse(fs.readFileSync(path.join(DATA, f), "utf8")))
   .map((q) => ({ subject: "MATH", ...q }));

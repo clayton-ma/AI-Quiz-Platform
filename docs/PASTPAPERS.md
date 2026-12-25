@@ -1,12 +1,14 @@
-# HKDSE / HKCEE Maths and HKDSE Physics past-paper bank
+# HKDSE / HKCEE Maths, HKDSE Physics and HKDSE M1 past-paper bank
 
 Public practice of every HKDSE (2012 SP – 2025) and HKCEE (1990 – 2011) Mathematics
 question, by **topic** or by **year**, as **MC**, **short (SQ)** or **long (LQ)** questions,
-and of HKDSE Physics questions (see [Physics](#physics) below).
+of HKDSE Physics questions (see [Physics](#physics) below) and of HKDSE M1 questions
+(see [M1](#m1-mathematics-extended-part-module-1)).
 Each practice question is a re-typed *template*: its numbers and figure change on every
 attempt, and the worked solution is generated for the student's numbers.
 
-* `/pastpaper` — browse by topic / year, start practice (no login needed); `?subject=PHY` for Physics
+* `/pastpaper` — browse by topic / year, start practice (no login needed); `?subject=PHY` for Physics,
+  `?subject=M1` for M1
 * `/pastpaper/practice?topic=VAR&type=MC` — random practice set
 * `/pastpaper/q/<id>?seed=abc` — one question; the seed reproduces the same numbers
   (share it with a class); `seed=original` shows the real paper's numbers
@@ -84,6 +86,25 @@ papers to PDF with Microsoft Word. MC keys are typed from the marking schemes in
 and electives (`server/src/data/topics.js`); Paper 2 questions are tagged with their elective
 automatically, others when their template is written. Source gaps: 2017 (marking schemes only),
 2025 (no papers), and no HKCEE Physics.
+
+## M1 (Mathematics Extended Part Module 1)
+
+Questions carry `subject: "M1"`: one paper per year (2012 SP, 2012 PP, 2012 – 2026), numbered
+on from Section A (type `SQ`) into Section B (type `LQ`); codes `Q-NN`, templates in
+`templates/M1/DSE/<paper>/Q-NN.json`. Topics are the curriculum's eleven learning units
+(`M1BIN` … `M1EST`).
+
+```bash
+# Build catalog-m1.json and copy the question crops from the M1 folder
+python server/scripts/build_catalog_m1.py --source "<path to>/Teaching Resources/Mathematics/M1 pp"
+#    -> server/data/pastpapers/catalog-m1.json   (metadata, committed)
+#    -> server/storage/pastpapers/M1/...          (question crops, NOT committed)
+cd server && npm run seed:pastpapers          # loads all three catalogs
+```
+
+Section, marks and topic come from the by-topic Word files (`DSE M1 by Topic (SP-2026) Word`),
+which list every question once under its (latest) topic; binomial-expansion questions are also
+tagged `M1BIN` from the note in Topic 1. Browse with `/pastpaper?subject=M1`.
 
 ## Tests
 

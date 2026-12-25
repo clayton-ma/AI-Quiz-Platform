@@ -11,7 +11,7 @@ const { Schema } = mongoose;
  * question whose numbers (and figures) are regenerated on every attempt.
  * See client/webapp/src/features/pastpaper/engine/README.md for the template format.
  *
- * @property {"MATH"|"PHY"} subject
+ * @property {"MATH"|"PHY"|"M1"} subject
  * @property {"DSE"|"CE"} exam
  * @property {string} paper - Paper label, e.g. "2019", "2012 SP", "2012 PP".
  * @property {number} year
@@ -40,7 +40,7 @@ const PartSchema = new Schema(
 
 const PastQuestionSchema = new Schema(
   {
-    subject: { type: String, enum: ["MATH", "PHY"], default: "MATH", required: true },
+    subject: { type: String, enum: ["MATH", "PHY", "M1"], default: "MATH", required: true },
     exam: { type: String, enum: ["DSE", "CE"], required: true },
     paper: { type: String, required: true },
     year: { type: Number, required: true },

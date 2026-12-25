@@ -13,7 +13,7 @@ import { checkTemplate } from "../src/features/pastpaper/engine/instantiate.js";
 import { paperKey } from "../../../server/src/data/paperKey.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../../server/data/pastpapers");
-const catalog = ["catalog.json", "catalog-phy.json"]
+const catalog = ["catalog.json", "catalog-phy.json", "catalog-m1.json"]
   .filter((f) => fs.existsSync(path.join(root, f)))
   .flatMap((f) => JSON.parse(fs.readFileSync(path.join(root, f), "utf8")))
   .map((q) => ({ subject: "MATH", ...q }));

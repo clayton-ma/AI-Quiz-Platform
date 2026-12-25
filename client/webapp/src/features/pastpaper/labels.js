@@ -3,7 +3,7 @@
  * @description Display helpers shared by the past-paper pages.
  */
 
-export const SUBJECT_LABEL = { MATH: "Maths", PHY: "Physics" };
+export const SUBJECT_LABEL = { MATH: "Maths", PHY: "Physics", M1: "M1" };
 
 export const TYPE_LABEL = { MC: "MC", SQ: "SQ", LQ: "LQ" };
 const PHY_TYPE_LABEL = { MC: "MC", SQ: "Structured", LQ: "Structured" };
@@ -22,6 +22,7 @@ export const ELECTIVES = {
 const CATEGORY = {
   MATH: { MC: "MC (Paper 2)", SQLQ: "SQ & LQ (Paper 1)" },
   PHY: { MC: "Multiple choice", SQLQ: "Structured questions" },
+  M1: { MC: "Multiple choice", SQLQ: "Questions" },
 };
 export const CATEGORY_LABEL = CATEGORY.MATH;
 export const categoryLabel = (subject, cat) => (CATEGORY[subject] || CATEGORY.MATH)[cat];
@@ -38,10 +39,12 @@ export function physicsPart(q) {
   return q.section === "B" ? "Paper 1B" : "Paper 1A";
 }
 
-/** e.g. "HKDSE 2019 · Paper 2 · Q12", "HKDSE 2019 Physics · Paper 1A · Q5" */
+/** e.g. "HKDSE 2019 · Paper 2 · Q12", "HKDSE 2019 Physics · Paper 1A · Q5", "HKDSE 2019 M1 · Section B · Q10" */
 export const paperLabel = (q) =>
   q.subject === "PHY"
     ? `HKDSE ${q.paper} Physics · ${physicsPart(q)} · Q${qnoLabel(q)}`
+    : q.subject === "M1"
+    ? `HKDSE ${q.paper} M1 · Section ${q.section} · Q${q.qno}`
     : `${q.exam === "DSE" ? "HKDSE" : "HKCEE"} ${q.paper} · Paper ${q.paperNo === 2 ? "2" : "1"} · Q${q.qno}`;
 
 /** e.g. "HKDSE 2012 Sample Paper" */
@@ -57,6 +60,9 @@ export const physicsGroup = (q) =>
   q.paperNo === 2
     ? `Paper 2 · ${ELECTIVES[q.section] || q.section}`
     : q.section === "B" ? "Paper 1B (structured)" : "Paper 1A (multiple choice)";
+
+/** Group heading inside one M1 paper in the year view. */
+export const m1Group = (q) => (q.section === "B" ? "Section B (long questions)" : "Section A (short questions)");
 
 /** sessionStorage key: ordered ids of the browse list, for Prev / Next on the review page. */
 export const REVIEW_QUEUE_KEY = "pastpaper-review-queue";

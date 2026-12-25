@@ -25,7 +25,9 @@ const topicList = (subject) => TOPIC_GROUPS_BY_SUBJECT[subject || "MATH"].flatMa
 
 function describe(q) {
   const lines = [
-    q.subject === "PHY"
+    q.subject === "M1"
+      ? `Exam: HKDSE Mathematics Extended Part Module 1 (Calculus and Statistics) ${q.paper}, Section ${q.section}, Question ${q.qno}`
+      : q.subject === "PHY"
       ? `Exam: HKDSE Physics ${q.paper}, question ${questionCode(q)} (Paper ${q.paperNo}, Section ${q.section})`
       : `Exam: ${q.exam === "DSE" ? "HKDSE" : "HKCEE"} Mathematics ${q.paper}, Paper ${q.paperNo}, Question ${q.qno}`,
     `Type: ${{ MC: "multiple choice", SQ: "short question (Section A)", LQ: "long question (Section B)" }[q.type]}`,
@@ -52,7 +54,7 @@ export async function draftTemplate(question, imagePath, opts = {}) {
   if (!mimeType) throw new Error("Unsupported image type");
   const image = fs.readFileSync(imagePath).toString("base64");
 
-  const prompt = `You convert Hong Kong secondary-school ${question.subject === "PHY" ? "physics" : "mathematics"} exam questions into
+  const prompt = `You convert Hong Kong secondary-school ${{ PHY: "physics", M1: "Mathematics Module 1 (calculus and statistics)" }[question.subject] || "mathematics"} exam questions into
 randomisable JSON templates for a practice website. Students get the same question with
 new numbers (and a redrawn figure) every time, plus a worked solution for their numbers.
 

@@ -8,12 +8,18 @@ import { IconPlayerPlay } from "@tabler/icons-react";
 import { fetchQuestions } from "../api";
 import { topicGroupsFor } from "../topics";
 import {
-  categoryLabel, categoriesToTypes, categoryOf, paperTitle, physicsGroup, qnoLabel, REVIEW_QUEUE_KEY, SUBJECT_LABEL, typeLabel,
+  categoryLabel, categoriesToTypes, categoryOf, m1Group, paperTitle, physicsGroup, qnoLabel, REVIEW_QUEUE_KEY, SUBJECT_LABEL, typeLabel,
 } from "../labels";
 import { useAuth } from "../../../app/providers/AuthContext";
 import LoadingState from "../../../components/ui/LoadingState";
 import ShowErrorNotification from "../../../components/ui/ShowErrorNotification";
 
+
+const PAGE_TITLE = {
+  MATH: "HKDSE & HKCEE Maths Past Papers",
+  PHY: "HKDSE Physics Past Papers",
+  M1: "HKDSE Maths M1 (Calculus and Statistics) Past Papers",
+};
 
 const STATUS_COLOR = { approved: "blue", draft: "yellow", none: "gray" };
 
@@ -48,7 +54,9 @@ const topicLabel = (q) => `${typeLabel(q)} · ${q.topics?.length ? q.topics.join
 /** Heading a question is listed under: its paper section (year view) or its paper (topic view). */
 const groupKey = (q, groupBy) => {
   if (groupBy !== "type") return paperTitle(q.exam, q.paper);
-  return q.subject === "PHY" ? physicsGroup(q) : categoryLabel(q.subject, categoryOf(q.type));
+  if (q.subject === "PHY") return physicsGroup(q);
+  if (q.subject === "M1") return m1Group(q);
+  return categoryLabel(q.subject, categoryOf(q.type));
 };
 
 function QuestionGrid({ items, isAdmin, onOpen, groupBy = "type" }) {
@@ -85,9 +93,9 @@ export default function BrowsePage() {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const view = params.get("view") || "topic";
-  const subject = params.get("subject") === "PHY" ? "PHY" : "MATH";
+  const subject = SUBJECT_LABEL[params.get("subject")] ? params.get("subject") : "MATH";
   // HKCEE papers exist for Maths only
-  const exam = subject === "PHY" ? "DSE" : params.get("exam") || "DSE";
+  const exam = subject === "MATH" ? params.get("exam") || "DSE" : "DSE";
   const topicGroups = topicGroupsFor(subject);
   const typeParam = params.get("type") || "";
   // "MC" or "SQ,LQ" (short + long questions together); empty = both
@@ -165,7 +173,7 @@ export default function BrowsePage() {
     <Container size="lg" py="lg">
       <Stack gap="md">
         <div>
-          <Title order={2}>{subject === "PHY" ? "HKDSE Physics Past Papers" : "HKDSE & HKCEE Maths Past Papers"}</Title>
+          <Title order={2}>{PAGE_TITLE[subject]}</Title>
           <Text c="dimmed">
             Every past-paper question, by year or by topic. Practice questions are re-typed versions of the
             real ones with <b>new numbers and figures every time</b>, and a worked solution for your numbers.
@@ -189,13 +197,15 @@ export default function BrowsePage() {
               <SegmentedControl value={exam} onChange={(v) => setParam("exam", v)}
                 data={[{ label: "HKDSE", value: "DSE" }, { label: "HKCEE", value: "CE" }, { label: "All", value: "ALL" }]} />
             )}
-            <Chip.Group multiple value={categories}
-              onChange={(v) => v.length && setParam("type", v.length === 2 ? [] : categoriesToTypes(v))}>
-              <Group gap={6}>
-                <Chip value="MC" size="sm">MC</Chip>
-                <Chip value="SQLQ" size="sm">{subject === "PHY" ? "Structured" : "SQ & LQ"}</Chip>
-              </Group>
-            </Chip.Group>
+            {subject !== "M1" && (
+              <Chip.Group multiple value={categories}
+                onChange={(v) => v.length && setParam("type", v.length === 2 ? [] : categoriesToTypes(v))}>
+                <Group gap={6}>
+                  <Chip value="MC" size="sm">MC</Chip>
+                  <Chip value="SQLQ" size="sm">{subject === "PHY" ? "Structured" : "SQ & LQ"}</Chip>
+                </Group>
+              </Chip.Group>
+            )}
             {view === "year" && (
               <MultiSelect placeholder="Filter topics" size="xs" w={220} searchable clearable value={topicFilter}
                 onChange={(v) => setParam("topic", v)}
@@ -267,7 +277,7 @@ export default function BrowsePage() {
               <Card withBorder>
                 <Text fw={600} mb="xs">Not yet tagged by topic ({untagged.length})</Text>
                 <Text size="sm" c="dimmed" mb="sm">
-                  {subject === "PHY" ? "Tagged as their templates are written" : "Mostly HKCEE questions"} — browse them by year.
+                  {subject === "MATH" ? "Mostly HKCEE questions" : "Tagged as their templates are written"} — browse them by year.
                 </Text>
                 {isAdmin && <QuestionGrid items={untagged.slice(0, 120)} isAdmin onOpen={open} groupBy="paper" />}
               </Card>

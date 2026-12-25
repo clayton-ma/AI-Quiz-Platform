@@ -1,0 +1,3605 @@
+[
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DIF"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 9,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 10,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1EXP"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 13,
+  "type": "LQ",
+  "marks": 10,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-13.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 SP",
+  "year": 2012,
+  "variant": "SP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 14,
+  "type": "LQ",
+  "marks": 15,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20120,
+  "image": "M1/DSE/2012-SP/Q-14.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DIF"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 9,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 10,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 15,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 10,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012 PP",
+  "year": 2012,
+  "variant": "PP",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 13,
+  "type": "LQ",
+  "marks": 15,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20121,
+  "image": "M1/DSE/2012-PP/Q-13.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EXP"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DIF"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 9,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2012",
+  "year": 2012,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 13,
+  "type": "LQ",
+  "marks": 10,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20122,
+  "image": "M1/DSE/2012/Q-13.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 8,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EXP"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 9,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2013",
+  "year": 2013,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 13,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20132,
+  "image": "M1/DSE/2013/Q-13.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 3,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 9,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2014",
+  "year": 2014,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 13,
+  "type": "LQ",
+  "marks": 11,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20142,
+  "image": "M1/DSE/2014/Q-13.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2015",
+  "year": 2015,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20152,
+  "image": "M1/DSE/2015/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2016",
+  "year": 2016,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20162,
+  "image": "M1/DSE/2016/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2017",
+  "year": 2017,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20172,
+  "image": "M1/DSE/2017/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2018",
+  "year": 2018,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20182,
+  "image": "M1/DSE/2018/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2019",
+  "year": 2019,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20192,
+  "image": "M1/DSE/2019/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2020",
+  "year": 2020,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20202,
+  "image": "M1/DSE/2020/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 11,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 11,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2021",
+  "year": 2021,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20212,
+  "image": "M1/DSE/2021/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2022",
+  "year": 2022,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 11,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20222,
+  "image": "M1/DSE/2022/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BIN",
+   "M1DIF"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2023",
+  "year": 2023,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20232,
+  "image": "M1/DSE/2023/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 4,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 11,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2024",
+  "year": 2024,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20242,
+  "image": "M1/DSE/2024/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 8,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 9,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1NOR"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 14,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2025",
+  "year": 2025,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20252,
+  "image": "M1/DSE/2025/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 1,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DRV"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-01.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 2,
+  "type": "SQ",
+  "marks": 3,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-02.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 3,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1PRB"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-03.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 4,
+  "type": "SQ",
+  "marks": 5,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-04.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 5,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-05.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 6,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1IND"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-06.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 7,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1BIN",
+   "M1EXP"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-07.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 8,
+  "type": "SQ",
+  "marks": 6,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-08.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "A",
+  "qno": 9,
+  "type": "SQ",
+  "marks": 7,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-09.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 10,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1EST"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-10.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 11,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1BGP"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-11.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 12,
+  "type": "LQ",
+  "marks": 12,
+  "topics": [
+   "M1DEF"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-12.png"
+ },
+ {
+  "subject": "M1",
+  "exam": "DSE",
+  "paper": "2026",
+  "year": 2026,
+  "variant": "",
+  "paperNo": 1,
+  "section": "B",
+  "qno": 13,
+  "type": "LQ",
+  "marks": 13,
+  "topics": [
+   "M1APD"
+  ],
+  "sortKey": 20262,
+  "image": "M1/DSE/2026/Q-13.png"
+ }
+]

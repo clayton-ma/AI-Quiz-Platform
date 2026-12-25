@@ -69,6 +69,11 @@ combinations(n,k) permutations(n,k) factorial isInteger`, plus helpers:
 * degree trig: `sind cosd tand asind acosd atand`
 * `round(x, n)` rounds to n decimal places; `sigfig(x, n)` to n significant figures
 * `quantile(L, p)` (inclusive), `count(L, v)`, `range(L) = max - min`
+* distributions (M1): `normcdf(z)` = Φ(z); `ztable(z)` = the HKEAA table's area between 0
+  and z (z rounded to 2 d.p., area to 4 d.p.: use it so answers match what candidates read
+  from the table); `invnorm(p)` = Φ⁻¹(p); `binompdf(n, p, k)`, `binomcdf(n, p, k)` (P(X ≤ k)),
+  `poissonpdf(λ, k)`, `poissoncdf(λ, k)`, `geompdf(p, k)` = (1−p)^(k−1) p. Also math.js's
+  `exp`, `log(x)` (natural log, written $\ln$), `erf`.
 
 ## Placeholders `{{ expr }}` and `{{ expr | filter }}`
 Placeholders appear in `stem`, table cells, `choices`, part `text` / `answer` / `steps`,
@@ -200,3 +205,26 @@ Physics papers are re-typed the same way; a few conventions differ from Maths.
   question code: `1A-NN` (Paper 1 MC), `1B-NN` (Paper 1 Section B), `2-x.y` (Paper 2
   elective MC), `2-Qx` (Paper 2 structured). A file may also list `"topics"` (codes from
   `server/src/data/topics.js`), applied when the question has none.
+
+## M1 questions (Mathematics Extended Part Module 1)
+M1 papers (Calculus and Statistics) are re-typed the same way as Maths Paper 1.
+
+* Every question is written: Section A as `SQ`, Section B as `LQ`, both with `parts`.
+  Files live in `server/data/pastpapers/templates/M1/DSE/<paper>/Q-NN.json` (questions
+  are numbered on through Section B), with `"topics"` from the M1 codes in
+  `server/src/data/topics.js` (`M1BIN` … `M1EST`).
+* **Exact answers stay exact.** Where the paper wants an exact value, build it from the
+  variables with LaTeX: `\ln {{a}}`, `e^{ {{k}} }`, `{{ p/q | frac }}`, `{{ n | surd }}`. Where
+  it asks for a decimal ("correct to 4 decimal places", "4 significant figures"), use
+  `{{ x | dp(4) }}` / `{{ x | sf(4) }}`.
+* **Calculus.** Choose coefficients so the working stays the same kind of work as on the
+  paper (a substitution that still cancels, a stationary point inside the interval, a
+  positive area, a model whose limit still exists). Use `constraints` for that. The
+  `steps` follow the marking scheme's method (logarithmic differentiation, the given
+  substitution, "hence" parts that use the previous result).
+* **Statistics.** Keep probabilities between 0 and 1 and parameters realistic for the
+  context. Normal-distribution steps standardise and quote the table value
+  (`ztable`); interval estimates use the paper's z (1.645, 1.96, 2.575) or `invnorm`.
+  Conditional-probability questions give every probability as a sum or product the
+  student can follow.
+* Contexts (bacteria, a factory, a flat's value) keep their wording; only numbers change.
