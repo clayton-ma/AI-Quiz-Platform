@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a circle centred at $C$ and passing through $O(0,0)$, $A(6,0)$ and $B(0,8)$. Which of the following must be true?\nI. $C$ lies on the line $\\dfrac x6+\\dfrac y8=1$.\nII. The radius of the circle is $10$.\nIII. $OC$ is perpendicular to $AB$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "view": [
+    -2.6,
+    9.6,
+    -1.6,
+    9.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     6,
+     0
+    ],
+    "B": [
+     0,
+     8
+    ],
+    "C": [
+     3,
+     4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      3,
+      4
+     ],
+     "r": 5
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\angle AOB=90^\\circ$, so $AB$ is a diameter and $C$ is its midpoint $(3,4)$.",
+   "I: $\\dfrac36+\\dfrac48=1$. True. II: radius $=\\dfrac12\\sqrt{6^2+8^2}=5$. False.",
+   "III: slope of $OC=\\dfrac43$, slope of $AB=-\\dfrac43$; product $\\ne-1$. False."
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AEB$ and $ADC$ are straight lines. Find $ED$.",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     4.800000000000001
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     1.2308,
+     1.8462
+    ],
+    "E": [
+     0,
+     1.3333
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "E",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      3.4
+     ],
+     "text": "8 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.05,
+      0.9
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "5 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{10}{3}\\text{ cm}$",
+   "$\\dfrac{40}{13}\\text{ cm}$",
+   "$3\\text{ cm}$",
+   "$\\sqrt{40}\\text{ cm}$",
+   "$\\sqrt{80}\\text{ cm}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AC=8+5=13$, so $AB=\\sqrt{13^2-5^2}=12\\text{ cm}$.",
+   "$\\triangle ADE\\sim\\triangle ABC$ (common $\\angle A$, right angles at $D$ and $B$): $\\dfrac{ED}{AD}=\\dfrac{CB}{AB}$.",
+   "$ED=8\\times\\dfrac{5}{12}=\\dfrac{10}{3}\\text{ cm}$"
+  ]
+ }
+}

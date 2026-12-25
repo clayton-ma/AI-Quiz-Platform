@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $4^x=a$, then $16^x=$",
+  "choices": [
+   "$4a$.",
+   "$a^2$.",
+   "$a^4$.",
+   "$2^a$.",
+   "$4^a$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$16^x=(4^2)^x=(4^x)^2$",
+   "$=a^2$"
+  ]
+ }
+}

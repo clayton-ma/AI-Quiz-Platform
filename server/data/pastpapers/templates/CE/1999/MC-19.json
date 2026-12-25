@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$ correct to $1$ decimal place.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P": [
+     2,
+     0
+    ],
+    "Q": [
+     2,
+     1
+    ],
+    "R": [
+     2,
+     2
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "P",
+      "R"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "Q"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "R",
+     "to": "O",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "Q",
+     "to": "R",
+     "label": "x°"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      1.5
+     ],
+     "text": "1 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.5
+     ],
+     "text": "1 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.22
+     ],
+     "text": "2 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$15.0$",
+   "$18.4$",
+   "$22.5$",
+   "$24.1$",
+   "$26.6$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The upper line makes angle $\\tan^{-1}\\dfrac22=45^\\circ$ with the base; the lower line makes $\\tan^{-1}\\dfrac12\\approx26.57^\\circ$.",
+   "$x\\approx45-26.57=18.4$"
+  ]
+ }
+}

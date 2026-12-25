@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a=\\dfrac{1+b}{1-b}$, then $b=$",
+  "choices": [
+   "$\\dfrac{a-1}{2}$.",
+   "$\\dfrac{a-1}{2a}$.",
+   "$\\dfrac{a+1}{a-1}$.",
+   "$\\dfrac{a-1}{a+1}$.",
+   "$\\dfrac{1-a}{a+1}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$a(1-b)=1+b\\Rightarrow a-ab=1+b$",
+   "$a-1=b(a+1)\\Rightarrow b=\\dfrac{a-1}{a+1}$"
+  ]
+ }
+}

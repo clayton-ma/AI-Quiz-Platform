@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     11,
+     40
+    ]
+   }
+  },
+  "original": {
+   "k": 23
+  },
+  "constraints": [
+   "k != 26"
+  ],
+  "stem": "If $x:y=3:4$ and $2x+5y={{26*k}}$, find $x$.",
+  "choices": [
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{26}}$",
+    "value": "26"
+   },
+   {
+    "text": "${{3*k}}$",
+    "value": "3*k"
+   },
+   {
+    "text": "${{78}}$",
+    "value": "78"
+   },
+   {
+    "text": "${{104}}$",
+    "value": "104"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let $x=3t$, $y=4t$. Then $6t+20t={{26*k}}\\Rightarrow t={{k}}$.",
+   "$x=3({{k}})={{3*k}}$"
+  ]
+ }
+}

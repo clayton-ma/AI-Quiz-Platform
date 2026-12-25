@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AT$ is tangent to the circle at $T$ and $ABC$ is a straight line. Find $AT$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     15,
+     0
+    ],
+    "B": [
+     9.6,
+     7.2
+    ],
+    "C": [
+     0,
+     20
+    ],
+    "T": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      10
+     ],
+     "r": 10
+    },
+    {
+     "type": "segment",
+     "from": [
+      -12,
+      0
+     ],
+     "to": [
+      16,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "T"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.8,
+      16.6
+     ],
+     "text": "16 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      15.4,
+      5.2
+     ],
+     "text": "9 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$9\\text{ cm}$",
+   "$12\\text{ cm}$",
+   "$15\\text{ cm}$",
+   "$16\\text{ cm}$",
+   "$20\\text{ cm}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Tangent–secant theorem: $AT^2=AB\\times AC$.",
+   "$AT^2=9\\times(9+16)=225\\Rightarrow AT=15\\text{ cm}$"
+  ]
+ }
+}

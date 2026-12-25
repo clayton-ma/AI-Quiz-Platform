@@ -1,0 +1,298 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following may represent the graph of $y=\\cos x^\\circ$ for $0\\le x\\le90$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -14,
+      112,
+      -0.25,
+      1.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "cos(x*pi/180)",
+       "domain": [
+        0,
+        90
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        90,
+        -0.12
+       ],
+       "text": "90"
+      },
+      {
+       "type": "text",
+       "at": [
+        -6,
+        1
+       ],
+       "text": "1"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -14,
+      112,
+      -0.25,
+      1.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "sin(x*pi/180)",
+       "domain": [
+        0,
+        90
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        90,
+        -0.12
+       ],
+       "text": "90"
+      },
+      {
+       "type": "text",
+       "at": [
+        -6,
+        1
+       ],
+       "text": "1"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        90,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        90,
+        0
+       ],
+       "to": [
+        90,
+        1
+       ],
+       "dashed": true
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -14,
+      112,
+      -0.25,
+      5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "tan(x*pi/180)",
+       "domain": [
+        0,
+        78.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        90,
+        -0.4285714285714286
+       ],
+       "text": "90"
+      },
+      {
+       "type": "segment",
+       "from": [
+        90,
+        0
+       ],
+       "to": [
+        90,
+        5
+       ],
+       "dashed": true
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -14,
+      112,
+      -0.25,
+      1.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(1 - x/90)^3",
+       "domain": [
+        0,
+        90
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        90,
+        -0.12
+       ],
+       "text": "90"
+      },
+      {
+       "type": "text",
+       "at": [
+        -6,
+        1
+       ],
+       "text": "1"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -14,
+      112,
+      -0.25,
+      1.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "1 - cos(x*pi/180)",
+       "domain": [
+        0,
+        90
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        90,
+        -0.12
+       ],
+       "text": "90"
+      },
+      {
+       "type": "text",
+       "at": [
+        -6,
+        1
+       ],
+       "text": "1"
+      },
+      {
+       "type": "segment",
+       "from": [
+        0,
+        1
+       ],
+       "to": [
+        90,
+        1
+       ],
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": [
+        90,
+        0
+       ],
+       "to": [
+        90,
+        1
+       ],
+       "dashed": true
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos0^\\circ=1$ and $\\cos90^\\circ=0$, so the graph falls from $(0,1)$ to $(90,0)$ (A or D).",
+   "$\\cos x^\\circ$ decreases slowly at first and faster near $x=90$, so the curve bends downwards as in A."
+  ]
+ }
+}

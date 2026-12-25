@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a1": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "a2": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b1": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b2": {
+    "int": [
+     -6,
+     -1
+    ]
+   },
+   "n": {
+    "expr": "a1^2 + a2^2 - b1^2 - b2^2"
+   },
+   "d": {
+    "expr": "2*(a2 - b2)"
+   },
+   "c": {
+    "expr": "n/d"
+   }
+  },
+  "original": {
+   "a1": -4,
+   "a2": 2,
+   "b1": 1,
+   "b2": -3
+  },
+  "constraints": [
+   "mod(n, d) == 0",
+   "c != 0",
+   "a1 + b1 != 0"
+  ],
+  "stem": "$A({{a1}},{{a2}})$ and $B({{b1}},{{b2}})$ are two points. $C$ is a point on the $y$-axis such that $AC=CB$. Find the coordinates of $C$.",
+  "choices": [
+   "$\\left({{(a1 + b1)/2 | frac}},{{(a2 + b2)/2 | frac}}\\right)$",
+   "$({{-c}},0)$",
+   "$({{c}},0)$",
+   "$(0,{{-c}})$",
+   "$(0,{{c}})$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Let $C=(0,c)$. $AC^2=CB^2$: $({{a1}})^2+(c-{{a2}})^2=({{b1}})^2+(c-({{b2}}))^2$",
+   "${{a1^2 + a2^2}}-{{2*a2}}c={{b1^2 + b2^2}}-({{2*b2}})c\\Rightarrow{{d}}c={{n}}\\Rightarrow c={{c}}$",
+   "$C=(0,{{c}})$"
+  ]
+ }
+}

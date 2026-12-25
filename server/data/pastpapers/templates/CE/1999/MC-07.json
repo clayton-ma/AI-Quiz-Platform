@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve $x^2+10x-24>0$.",
+  "choices": [
+   "$x<-12$ or $x>2$",
+   "$x<-6$ or $x>-4$",
+   "$x<-2$ or $x>12$",
+   "$-12<x<2$",
+   "$-2<x<12$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x^2+10x-24=(x+12)(x-2)>0$",
+   "So $x<-12$ or $x>2$."
+  ]
+ }
+}

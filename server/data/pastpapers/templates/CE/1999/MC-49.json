@@ -1,0 +1,181 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a cuboid. Find the inclination of $EM$ to the plane $ABCD$ correct to the nearest degree.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     5.2,
+     0.9
+    ],
+    "D": [
+     1.2,
+     0.9
+    ],
+    "E": [
+     1.2,
+     6.35
+    ],
+    "F": [
+     0,
+     5.45
+    ],
+    "G": [
+     4,
+     5.45
+    ],
+    "H": [
+     5.2,
+     6.35
+    ],
+    "M": [
+     2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "F",
+      "G",
+      "H",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "M",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "M",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0.1
+     ],
+     "to": [
+      1,
+      -0.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.1
+     ],
+     "to": [
+      3,
+      -0.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      6.65
+     ],
+     "text": "24 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.15,
+      3.2
+     ],
+     "text": "36 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.75,
+      0.3
+     ],
+     "text": "9 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$23^\\circ$",
+   "$25^\\circ$",
+   "$65^\\circ$",
+   "$71^\\circ$",
+   "$75^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$ED\\perp$ plane $ABCD$, so the required angle is $\\angle EMD$.",
+   "$AM=12\\text{ cm}$, $AD=9\\text{ cm}$, so $DM=\\sqrt{12^2+9^2}=15\\text{ cm}$.",
+   "$\\cos\\angle EMD=\\dfrac{15}{36}\\Rightarrow\\angle EMD\\approx65^\\circ$"
+  ]
+ }
+}

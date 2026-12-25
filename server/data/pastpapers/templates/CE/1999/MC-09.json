@@ -1,0 +1,167 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following may represent the graph of $y=x^2-3x-18$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3.6,
+      3.6,
+      -3.2,
+      3.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x - 2)*(x + 1)",
+       "domain": [
+        -3.2,
+        3.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3.6,
+      3.6,
+      -3.2,
+      3.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x + 2)*(x - 1)",
+       "domain": [
+        -3.2,
+        3.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3.6,
+      3.6,
+      -3.2,
+      3.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x - 1)^2 + 0.6",
+       "domain": [
+        -3.2,
+        3.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3.6,
+      3.6,
+      -3.2,
+      3.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x - 2)*(x + 1)",
+       "domain": [
+        -3.2,
+        3.2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3.6,
+      3.6,
+      -3.2,
+      3.4
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x + 2)*(x - 1)",
+       "domain": [
+        -3.2,
+        3.2
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The coefficient of $x^2$ is positive, so the graph opens upwards (not D or E).",
+   "$x^2-3x-18=(x-6)(x+3)$: the graph cuts the $x$-axis at $x=-3$ and $x=6$, so the axis of symmetry $x=\\dfrac32$ is to the right of the $y$-axis and the $y$-intercept $-18$ is negative.",
+   "Only A fits."
+  ]
+ }
+}

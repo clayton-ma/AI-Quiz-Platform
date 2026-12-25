@@ -1,0 +1,421 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows five sectors. Which of the marked angles is $2$ radians?",
+  "figure": {
+   "width": 440,
+   "vary": false,
+   "view": [
+    -0.6,
+    7.8,
+    -4.9,
+    1.4
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.7321,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.7321,
+      -1
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2,
+     "from": -30,
+     "to": 30
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      1.7321,
+      -1
+     ],
+     "to": [
+      1.7321,
+      1
+     ],
+     "label": "a"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7321,
+      1
+     ],
+     "to": [
+      1.7321,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      0.85
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      -0.85
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.55,
+      0
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      0
+     ],
+     "to": [
+      5.9552,
+      0.9589
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      0
+     ],
+     "to": [
+      5.9552,
+      -0.9589
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      4.2,
+      0
+     ],
+     "r": 2,
+     "from": -28.64788975654116,
+     "to": 28.64788975654116
+    },
+    {
+     "type": "angle",
+     "at": [
+      4.2,
+      0
+     ],
+     "from": [
+      5.9552,
+      -0.9589
+     ],
+     "to": [
+      5.9552,
+      0.9589
+     ],
+     "label": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      0.85
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.85
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.45,
+      0
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -2.6
+     ],
+     "to": [
+      0.2,
+      -4.6
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0.2,
+      -3.6
+     ],
+     "r": 1,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "type": "arc",
+     "center": [
+      0.2,
+      -3.6
+     ],
+     "r": 0.18,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "type": "text",
+     "at": [
+      0.55,
+      -3.6
+     ],
+     "text": "c"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      -3.1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      -4.1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      -3.6
+     ],
+     "to": [
+      3.7,
+      -2.734
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.2,
+      -3.6
+     ],
+     "to": [
+      3.7,
+      -4.466
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      3.2,
+      -3.6
+     ],
+     "r": 1,
+     "from": -60,
+     "to": 60
+    },
+    {
+     "type": "angle",
+     "at": [
+      3.2,
+      -3.6
+     ],
+     "from": [
+      3.7,
+      -4.466
+     ],
+     "to": [
+      3.7,
+      -2.734
+     ],
+     "label": "d"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.7,
+      -2.734
+     ],
+     "to": [
+      4.2,
+      -3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.7,
+      -4.466
+     ],
+     "to": [
+      4.2,
+      -3.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -2.95
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -4.25
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      -3.3
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      -3.9
+     ],
+     "text": "1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.6
+     ],
+     "to": [
+      6.5403,
+      -2.7585
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3.6
+     ],
+     "to": [
+      6.5403,
+      -4.4415
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      6,
+      -3.6
+     ],
+     "r": 1,
+     "from": -57.29577951308232,
+     "to": 57.29577951308232
+    },
+    {
+     "type": "angle",
+     "at": [
+      6,
+      -3.6
+     ],
+     "from": [
+      6.5403,
+      -4.4415
+     ],
+     "to": [
+      6.5403,
+      -2.7585
+     ],
+     "label": "e"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -2.9
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -4.3
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.25,
+      -3.6
+     ],
+     "text": "2"
+    }
+   ]
+  },
+  "choices": [
+   "$a$",
+   "$b$",
+   "$c$",
+   "$d$",
+   "$e$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "An angle at the centre is $\\theta=\\dfrac{\\text{arc length}}{\\text{radius}}$ radians.",
+   "$a$: equilateral, $\\dfrac\\pi3$. $b$: $\\dfrac22=1$. $c$: $\\pi$. $d$: two equilateral triangles, $\\dfrac{2\\pi}3$. $e$: $\\dfrac21=2$.",
+   "The answer is $e$."
+  ]
+ }
+}

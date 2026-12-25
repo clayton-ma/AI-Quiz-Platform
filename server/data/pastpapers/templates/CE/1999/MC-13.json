@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $1$ Australian dollar is equivalent to $4.69$ H.K. dollars and $100$ Japanese yen are equivalent to $5.35$ H.K. dollars, how many Japanese yen are equivalent to $1$ Australian dollar? Give your answer correct to the nearest Japanese yen.",
+  "choices": [
+   "$4$",
+   "$25$",
+   "$88$",
+   "$114$",
+   "$2509$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$1$ H.K. dollar $=\\dfrac{100}{5.35}$ yen.",
+   "$1$ Australian dollar $=4.69\\times\\dfrac{100}{5.35}\\approx87.66$ yen $\\approx88$ yen"
+  ]
+ }
+}

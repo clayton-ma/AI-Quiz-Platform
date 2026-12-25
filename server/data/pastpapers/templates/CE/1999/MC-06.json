@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $(3x-1)(x-a)\\equiv3x^2+bx-2$, then",
+  "choices": [
+   "$a=2$, $b=-1$.",
+   "$a=2$, $b=-7$.",
+   "$a=-2$, $b=5$.",
+   "$a=-2$, $b=-5$.",
+   "$a=-2$, $b=-7$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "LHS $=3x^2-(3a+1)x+a$",
+   "Constant terms: $a=-2$. $x$ terms: $b=-(3a+1)=-(-6+1)=5$."
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The two circles $(x+1)^2+(y+1)^2=25$ and $(x-11)^2+(y-8)^2=100$ touch each other externally at a point $P$. Find the coordinates of $P$.",
+  "choices": [
+   "$(-3,-2)$",
+   "$\\left(\\dfrac75,\\dfrac45\\right)$",
+   "$(3,2)$",
+   "$\\left(5,\\dfrac72\\right)$",
+   "$(7,5)$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Centres $(-1,-1)$ and $(11,8)$, radii $5$ and $10$; distance between centres $=\\sqrt{12^2+9^2}=15=5+10$.",
+   "$P$ divides the line of centres in the ratio $5:10=1:2$: $P=\\left(-1+\\dfrac13(12),-1+\\dfrac13(9)\\right)=(3,2)$"
+  ]
+ }
+}

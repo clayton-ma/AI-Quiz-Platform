@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The method of bisection is used to find the only root of $\\sin x+x-1=0$, taking $[0,2]$ as the first interval containing the root. After the first approximation, the interval containing the root becomes $[0,1]$. Find the interval containing the root after the third approximation.",
+  "choices": [
+   "$[0,0.25]$",
+   "$[0.25,0.75]$",
+   "$[0.5,0.75]$",
+   "$[0.5,1]$",
+   "$[0.75,1]$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $f(x)=\\sin x+x-1$ ($x$ in radians). $f(0)=-1<0$, $f(1)\\approx0.84>0$.",
+   "Second: $f(0.5)\\approx-0.02<0$, so the root is in $[0.5,1]$.",
+   "Third: $f(0.75)\\approx0.43>0$, so the root is in $[0.5,0.75]$."
+  ]
+ }
+}

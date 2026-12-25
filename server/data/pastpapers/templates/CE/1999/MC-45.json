@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is given that $y$ varies inversely as $x^3$. If $x$ is increased by $100\\%$, then $y$",
+  "choices": [
+   "is increased by $800\\%$.",
+   "is increased by $700\\%$.",
+   "is decreased by $300\\%$.",
+   "is decreased by $87.5\\%$.",
+   "is decreased by $12.5\\%$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$y=\\dfrac{k}{x^3}$. Doubling $x$ multiplies $y$ by $\\dfrac1{2^3}=\\dfrac18$.",
+   "Change $=\\left(\\dfrac18-1\\right)\\times100\\%=-87.5\\%$: $y$ is decreased by $87.5\\%$."
+  ]
+ }
+}

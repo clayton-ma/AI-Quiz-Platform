@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A student scored $50$ marks in a test and his standard score was $-0.5$. If the mean of the test scores was $60$ marks, find the standard deviation.",
+  "choices": [
+   "$\\sqrt{20}$ marks",
+   "$5$ marks",
+   "$9.5$ marks",
+   "$10$ marks",
+   "$20$ marks"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Standard score $=\\dfrac{x-\\bar x}{\\sigma}$: $-0.5=\\dfrac{50-60}{\\sigma}$",
+   "$\\sigma=\\dfrac{-10}{-0.5}=20$ marks"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0\\le\\theta\\le2\\pi$, solve $(\\cos\\theta-3)(3\\sin\\theta-2)=0$ correct to $3$ significant figures.",
+  "choices": [
+   "$0.730$ or $1.23$",
+   "$0.730$ or $2.41$",
+   "$0.730$ or $3.87$",
+   "$0.730$ or $6.21$",
+   "$0.734$ or $2.41$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\cos\\theta=3$ has no solution, so $\\sin\\theta=\\dfrac23$.",
+   "$\\theta\\approx0.7297$ or $\\pi-0.7297\\approx2.4119$, i.e. $0.730$ or $2.41$."
+  ]
+ }
+}

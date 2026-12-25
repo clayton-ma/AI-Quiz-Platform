@@ -1,0 +1,168 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right prism. Find its total surface area.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      2.2,
+      5.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      4
+     ],
+     "to": [
+      7.2,
+      5.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      10.2,
+      1.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      5.1
+     ],
+     "to": [
+      7.2,
+      5.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.2,
+      5.1
+     ],
+     "to": [
+      10.2,
+      1.1
+     ]
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      0,
+      4
+     ],
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      4
+     ],
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5,
+      4
+     ],
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.8,
+      2
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.45
+     ],
+     "text": "8 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      4.35
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.8,
+      0.4
+     ],
+     "text": "4 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$104\\text{ cm}^2$",
+   "$108\\text{ cm}^2$",
+   "$114\\text{ cm}^2$",
+   "$120\\text{ cm}^2$",
+   "$140\\text{ cm}^2$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The cross-section is a trapezium with parallel sides $5$ and $8$ and height $4$; its slant side is $\\sqrt{(8-5)^2+4^2}=5\\text{ cm}$.",
+   "Two ends: $2\\times\\dfrac12(5+8)(4)=52\\text{ cm}^2$. Sides: perimeter $\\times$ length $=(4+8+5+5)\\times4=88\\text{ cm}^2$.",
+   "Total $=52+88=140\\text{ cm}^2$"
+  ]
+ }
+}

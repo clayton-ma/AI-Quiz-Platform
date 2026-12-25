@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\dfrac{AC}{AB}=$",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     0.951,
+     3.549
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "75°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "60°"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac43$.",
+   "$\\dfrac54$.",
+   "$\\dfrac{\\sqrt2}{2}$.",
+   "$\\dfrac{\\sqrt6}{2}$.",
+   "$\\dfrac{\\sqrt6}{3}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle C=180^\\circ-75^\\circ-60^\\circ=45^\\circ$",
+   "Sine rule: $\\dfrac{AC}{AB}=\\dfrac{\\sin B}{\\sin C}=\\dfrac{\\sin60^\\circ}{\\sin45^\\circ}=\\dfrac{\\sqrt3/2}{\\sqrt2/2}=\\dfrac{\\sqrt6}{2}$"
+  ]
+ }
+}

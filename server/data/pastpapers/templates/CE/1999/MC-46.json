@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos(90^\\circ-A)\\cos(-A)}{\\sin(360^\\circ-A)}=$",
+  "choices": [
+   "$-\\cos A$.",
+   "$\\cos A$.",
+   "$\\sin A$.",
+   "$-\\dfrac{\\cos^2A}{\\sin A}$.",
+   "$\\dfrac{\\cos^2A}{\\sin A}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos(90^\\circ-A)=\\sin A$, $\\cos(-A)=\\cos A$, $\\sin(360^\\circ-A)=-\\sin A$.",
+   "Expression $=\\dfrac{\\sin A\\cos A}{-\\sin A}=-\\cos A$"
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a semicircle. Find the area of the shaded region correct to the nearest $0.01\\text{ cm}^2$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     -5,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     3.2139,
+     3.8302
+    ],
+    "D": [
+     -3.0783,
+     3.9401
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       5,
+       0
+      ],
+      [
+       4.9868,
+       0.3633
+      ],
+      [
+       4.9472,
+       0.7247
+      ],
+      [
+       4.8815,
+       1.0822
+      ],
+      [
+       4.7899,
+       1.434
+      ],
+      [
+       4.6731,
+       1.7783
+      ],
+      [
+       4.5315,
+       2.1131
+      ],
+      [
+       4.366,
+       2.4368
+      ],
+      [
+       4.1774,
+       2.7475
+      ],
+      [
+       3.9668,
+       3.0438
+      ],
+      [
+       3.7351,
+       3.324
+      ],
+      [
+       3.4837,
+       3.5866
+      ],
+      [
+       3.2139,
+       3.8302
+      ]
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 5,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "25°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.5
+     ],
+     "text": "10 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$5.33\\text{ cm}^2$",
+   "$2.87\\text{ cm}^2$",
+   "$2.67\\text{ cm}^2$",
+   "$1.33\\text{ cm}^2$",
+   "$0.17\\text{ cm}^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The radius is $5\\text{ cm}$. The arc $BC$ subtends $2\\times25^\\circ=50^\\circ$ at the centre.",
+   "Shaded segment $=\\dfrac{50}{360}\\pi(5)^2-\\dfrac12(5)^2\\sin50^\\circ\\approx10.908-9.576\\approx1.33\\text{ cm}^2$"
+  ]
+ }
+}

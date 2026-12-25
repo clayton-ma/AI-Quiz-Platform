@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "k": {
+    "int": [
+     -2,
+     -1
+    ]
+   },
+   "c": {
+    "expr": "h^2 + k^2 - 25"
+   }
+  },
+  "original": {
+   "h": 1,
+   "k": -1
+  },
+  "stem": "In the figure, find the equation of the circle with $AB$ as a diameter.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -5.2,
+    7.4,
+    -6.6,
+    4.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      1,
+      -1
+     ],
+     "r": 5
+    },
+    {
+     "type": "point",
+     "at": [
+      -2,
+      3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4,
+      -5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.4,
+      3.7
+     ],
+     "text": "A({{h - 3}}, {{k + 4}})"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -5.6
+     ],
+     "text": "B({{h + 3}}, {{k - 4}})"
+    }
+   ]
+  },
+  "choices": [
+   "$x^2+y^2{{-2*h | signed}}x{{-2*k | signed}}y{{c | signed}}=0$",
+   "$x^2+y^2{{-2*h | signed}}x{{-2*k | signed}}y{{h^2 + k^2 - 5 | signed}}=0$",
+   "$x^2+y^2{{2*h | signed}}x{{2*k | signed}}y{{c | signed}}=0$",
+   "$x^2+y^2{{2*h | signed}}x{{2*k | signed}}y{{h^2 + k^2 - 5 | signed}}=0$",
+   "$x^2+y^2-25=0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Centre = midpoint of $AB$ $=({{h}},{{k}})$; radius $=\\dfrac12\\sqrt{6^2+8^2}=5$.",
+   "$(x-{{h}})^2+(y{{-k | signed}})^2=25$",
+   "$x^2+y^2{{-2*h | signed}}x{{-2*k | signed}}y{{c | signed}}=0$"
+  ]
+ }
+}

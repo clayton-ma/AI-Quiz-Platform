@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In a class, students study either History or Geography, but not both. If the number of students studying Geography is $50\\%$ more than those studying History, what is the percentage of students studying History?",
+  "choices": [
+   "$25\\%$",
+   "$33\\frac13\\%$",
+   "$40\\%$",
+   "$60\\%$",
+   "$66\\frac23\\%$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $h$ students study History. Then $1.5h$ study Geography and the class has $2.5h$ students.",
+   "Percentage $=\\dfrac{h}{2.5h}\\times100\\%=40\\%$"
+  ]
+ }
+}

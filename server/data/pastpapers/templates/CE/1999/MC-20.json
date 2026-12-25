@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. Find $\\angle ABC$ correct to the nearest degree.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     5.5,
+     3.9686
+    ],
+    "D": [
+     0.5,
+     3.9686
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.35
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.9,
+      1.8
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.25,
+      2.4
+     ],
+     "text": "6 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$83^\\circ$",
+   "$97^\\circ$",
+   "$104^\\circ$",
+   "$124^\\circ$",
+   "$139^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$DC=AB=5\\text{ cm}$. In $\\triangle BCD$: $\\cos C=\\dfrac{4^2+5^2-6^2}{2(4)(5)}=\\dfrac18$, so $\\angle BCD\\approx82.8^\\circ$.",
+   "Adjacent angles of a parallelogram are supplementary: $\\angle ABC\\approx180^\\circ-82.8^\\circ\\approx97^\\circ$."
+  ]
+ }
+}

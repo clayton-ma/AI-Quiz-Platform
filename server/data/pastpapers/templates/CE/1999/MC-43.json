@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find the point $(x,y)$ in the shaded region (including the boundary) at which $bx-ay+3$ attains its maximum value.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    -3.6,
+    4.6,
+    -3,
+    4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       -2,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       3,
+       -2
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       3,
+       -2
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.6,
+      3.35
+     ],
+     "text": "(−a, b)"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      3.35
+     ],
+     "text": "(a, b)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.85,
+      2.1
+     ],
+     "text": "(b, a)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.85,
+      -2.2
+     ],
+     "text": "(b, −a)"
+    }
+   ]
+  },
+  "choices": [
+   "$(0,0)$",
+   "$(-a,b)$",
+   "$(a,b)$",
+   "$(b,-a)$",
+   "$(b,a)$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "From the figure, $b>a>0$. The maximum of a linear expression occurs at a vertex.",
+   "$(0,0)\\to3$; $(-a,b)\\to-2ab+3$; $(a,b)\\to3$; $(b,a)\\to b^2-a^2+3$; $(b,-a)\\to b^2+a^2+3$.",
+   "The largest is $a^2+b^2+3$, at $(b,-a)$."
+  ]
+ }
+}

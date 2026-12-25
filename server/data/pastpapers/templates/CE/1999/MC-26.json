@@ -1,0 +1,104 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. Find $x$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "L": [
+     -1.9696,
+     -0.3473
+    ],
+    "R": [
+     1.9696,
+     -0.3473
+    ],
+    "Q": [
+     0,
+     -2
+    ]
+   },
+   "labels": [
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "L"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "L"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "L",
+     "to": "R"
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "L"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.62
+     ],
+     "text": "4x"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.4
+     ],
+     "text": "x + 60°"
+    }
+   ]
+  },
+  "choices": [
+   "$12^\\circ$",
+   "$20^\\circ$",
+   "$24^\\circ$",
+   "$40^\\circ$",
+   "$60^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The angle $x+60^\\circ$ at the circumference stands on the upper arc, whose angle at the centre is the reflex angle $360^\\circ-4x$.",
+   "$360^\\circ-4x=2(x+60^\\circ)\\Rightarrow6x=240^\\circ\\Rightarrow x=40^\\circ$"
+  ]
+ }
+}

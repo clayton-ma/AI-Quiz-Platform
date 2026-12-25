@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Four cards are numbered $1$, $2$, $3$ and $4$ respectively. If two cards are drawn randomly, find the probability that the sum of the numbers drawn is odd.",
+  "choices": [
+   "$\\dfrac16$",
+   "$\\dfrac14$",
+   "$\\dfrac13$",
+   "$\\dfrac12$",
+   "$\\dfrac23$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "There are $6$ equally likely pairs: $12,13,14,23,24,34$.",
+   "The sum is odd when one card is odd and the other even: $12,14,23,34$, i.e. $4$ pairs.",
+   "Probability $=\\dfrac46=\\dfrac23$"
+  ]
+ }
+}

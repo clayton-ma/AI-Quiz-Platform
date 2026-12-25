@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the median and the mode of the ten numbers $6$, $8$, $3$, $3$, $5$, $5$, $5$, $7$, $7$, $11$.",
+  "choices": [
+   "median $=5$, mode $=5$",
+   "median $=5$, mode $=5.5$",
+   "median $=5.5$, mode $=5$",
+   "median $=5.5$, mode $=6$",
+   "median $=6$, mode $=5$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "In order: $3,3,5,5,5,6,7,7,8,11$.",
+   "Median $=\\dfrac{5+6}{2}=5.5$; mode $=5$ (appears three times)."
+  ]
+ }
+}

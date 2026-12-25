@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "L": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "m": 2,
+   "L": 3
+  },
+  "constraints": [
+   "m != L"
+  ],
+  "stem": "In the figure, $OABC$ is a parallelogram. If the equation of $OC$ is ${{m}}x-y=0$ and the length of $CB$ is ${{L}}$, find the equation of $AB$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     3,
+     0
+    ],
+    "B": [
+     4.5,
+     3
+    ],
+    "C": [
+     1.5,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "view": [
+    -0.6,
+    5.6,
+    -0.6,
+    3.8
+   ]
+  },
+  "choices": [
+   "$x-{{m}}y-{{L}}=0$",
+   "${{m}}x-y-{{L}}=0$",
+   "${{m}}x-y+{{L}}=0$",
+   "${{m}}x-y-{{m*L}}=0$",
+   "${{m}}x-y+{{m*L}}=0$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$OA=CB={{L}}$, so $A=({{L}},0)$.",
+   "$AB\\parallel OC$, so the slope of $AB$ is ${{m}}$: $y={{m}}(x-{{L}})$.",
+   "${{m}}x-y-{{m*L}}=0$"
+  ]
+ }
+}

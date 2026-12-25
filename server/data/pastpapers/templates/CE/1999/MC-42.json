@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "t": {
+    "int": [
+     40,
+     80
+    ]
+   }
+  },
+  "original": {
+   "d": 2,
+   "t": 54
+  },
+  "constraints": [
+   "t != 60"
+  ],
+  "stem": "John goes to school and returns home at speeds $x\\text{ km/h}$ and $(x+1)\\text{ km/h}$ respectively. The school is ${{d}}\\text{ km}$ from John's home and the total time for the two journeys is ${{t}}$ minutes. Which of the following equations can be used to find $x$?",
+  "choices": [
+   "$\\dfrac x{ {{d}} }+\\dfrac{x+1}{ {{d}} }=\\dfrac{ {{t}} }{60}$",
+   "$\\dfrac{ {{d}} }x+\\dfrac{ {{d}} }{x+1}=\\dfrac{ {{t}} }{60}$",
+   "$\\dfrac{\\frac12[x+(x+1)]}{ {{2*d}} }=\\dfrac{ {{t}} }{60}$",
+   "$\\dfrac{ {{2*d}} }{\\frac12[x+(x+1)]}=\\dfrac{ {{t}} }{60}$",
+   "${{d}}x+{{d}}(x+1)=\\dfrac{ {{t}} }{60}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Time $=\\dfrac{\\text{distance}}{\\text{speed}}$: going takes $\\dfrac{ {{d}} }{x}$ h and returning takes $\\dfrac{ {{d}} }{x+1}$ h.",
+   "Total ${{t}}$ minutes $=\\dfrac{ {{t}} }{60}$ h, so $\\dfrac{ {{d}} }x+\\dfrac{ {{d}} }{x+1}=\\dfrac{ {{t}} }{60}$."
+  ]
+ }
+}

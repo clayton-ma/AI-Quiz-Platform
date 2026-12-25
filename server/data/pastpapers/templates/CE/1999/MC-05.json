@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "h": 3
+  },
+  "stem": "In the figure, the graph of $y=x^2-{{2*h}}x+k$ touches the $x$-axis. Find $k$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1,
+    6.5,
+    -1,
+    6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "(x - 3)^2/1.5",
+     "domain": [
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$k\\ge0$",
+   "$k\\ge{{h^2}}$",
+   "$k={{-h^2}}$",
+   "$k=0$",
+   "$k={{h^2}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The graph touches the $x$-axis, so $x^2-{{2*h}}x+k=0$ has equal roots: $\\Delta=0$.",
+   "$({{2*h}})^2-4k=0\\Rightarrow k={{h^2}}$"
+  ]
+ }
+}

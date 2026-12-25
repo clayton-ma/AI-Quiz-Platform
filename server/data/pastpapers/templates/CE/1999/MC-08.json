@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\begin{cases}y=x^2+3x-2\\\\y=-x+3\\end{cases}$, then",
+  "choices": [
+   "$x=-1$.",
+   "$x=-1$ or $5$.",
+   "$x=-2$ or $1$.",
+   "$x=-5$ or $1$.",
+   "$x=-5$ or $8$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x^2+3x-2=-x+3\\Rightarrow x^2+4x-5=0$",
+   "$(x+5)(x-1)=0\\Rightarrow x=-5$ or $1$"
+  ]
+ }
+}

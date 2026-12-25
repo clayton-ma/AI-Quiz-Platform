@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $F(x)=x^3-4x^2+ax+b$. $F(x)$ is divisible by $x-1$. When it is divided by $x+1$, the remainder is $12$. Find $a$ and $b$.",
+  "choices": [
+   "$a=5$, $b=10$",
+   "$a=1$, $b=2$",
+   "$a=-3$, $b=6$",
+   "$a=-4$, $b=7$",
+   "$a=-7$, $b=10$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$F(1)=1-4+a+b=0\\Rightarrow a+b=3$",
+   "$F(-1)=-1-4-a+b=12\\Rightarrow b-a=17$",
+   "Adding: $2b=20$, so $b=10$ and $a=-7$."
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$ correct to $3$ significant figures.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     1.2856,
+     0
+    ],
+    "T": [
+     0.6428,
+     0.766
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2574,
+      0.3845
+     ],
+     "to": [
+      0.334,
+      0.3203
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3088,
+      0.4457
+     ],
+     "to": [
+      0.3854,
+      0.3815
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.9768,
+      0.4457
+     ],
+     "to": [
+      0.9002,
+      0.3815
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.0282,
+      0.3845
+     ],
+     "to": [
+      0.9516,
+      0.3203
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "L",
+     "to": "R",
+     "label": "80°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      0.55
+     ],
+     "text": "1 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6427876096865393,
+      -0.13
+     ],
+     "text": "x cm"
+    }
+   ]
+  },
+  "choices": [
+   "$1.28$",
+   "$1.29$",
+   "$1.35$",
+   "$1.53$",
+   "$1.65$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The triangle is isosceles; the perpendicular from the top vertex bisects the base and the $80^\\circ$ angle.",
+   "$\\dfrac x2=1\\times\\sin40^\\circ\\Rightarrow x=2\\sin40^\\circ\\approx1.29$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$x^2-y^2-x+y=$",
+  "choices": [
+   "$(x-y)(x-y-1)$.",
+   "$(x-y)(x+y-1)$.",
+   "$(x-y)(x+y+1)$.",
+   "$(x+y)(x-y-1)$.",
+   "$(x+y)(x-y+1)$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x^2-y^2-x+y=(x-y)(x+y)-(x-y)$",
+   "$=(x-y)(x+y-1)$"
+  ]
+ }
+}

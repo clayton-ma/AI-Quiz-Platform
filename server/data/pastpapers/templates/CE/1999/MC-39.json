@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac12\\log y=1+\\log x$, then",
+  "choices": [
+   "$y=\\sqrt{10x}$.",
+   "$y=100+x^2$.",
+   "$y=(10+x)^2$.",
+   "$y=10x^2$.",
+   "$y=100x^2$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\log y=2+2\\log x=\\log100+\\log x^2=\\log(100x^2)$",
+   "$y=100x^2$"
+  ]
+ }
+}

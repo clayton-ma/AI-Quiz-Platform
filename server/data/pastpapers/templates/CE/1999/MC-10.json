@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The $n$-th term of an arithmetic sequence is $2+5n$. Find the sum of the first $100$ terms of the sequence.",
+  "choices": [
+   "$502$",
+   "$12450$",
+   "$25200$",
+   "$25450$",
+   "$25700$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "First term $=2+5=7$, $100$th term $=2+500=502$.",
+   "Sum $=\\dfrac{100}{2}(7+502)=25450$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=x^2-1$, then $f(a-1)=$",
+  "choices": [
+   "$a^2-2a$.",
+   "$a^2-3a$.",
+   "$a^2-3a-2$.",
+   "$a^2-1$.",
+   "$a^2-2$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$f(a-1)=(a-1)^2-1=a^2-2a+1-1$",
+   "$=a^2-2a$"
+  ]
+ }
+}

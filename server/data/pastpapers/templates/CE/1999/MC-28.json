@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ACD$ and $ECB$ are straight lines. If $\\angle EAC=\\angle CAB$ and $EA=EB$, find $x$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     1.5717,
+     1.0601
+    ],
+    "D": [
+     3.6695,
+     2.4751
+    ],
+    "E": [
+     1,
+     2.4751
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      1.1,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      2.4751
+     ],
+     "to": [
+      2.4682,
+      2.4751
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.3348,
+      2.4751
+     ],
+     "to": [
+      3.6695,
+      2.4751
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "A",
+     "to": "B",
+     "label": "44°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "E",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$22^\\circ$",
+   "$34^\\circ$",
+   "$44^\\circ$",
+   "$46^\\circ$",
+   "$68^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$EA=EB$, so $\\angle EAB=\\angle EBA=\\dfrac{180^\\circ-44^\\circ}{2}=68^\\circ$.",
+   "$AC$ bisects $\\angle EAB$: $\\angle CAB=34^\\circ$.",
+   "$ED\\parallel AB$, so $x=\\angle CAB=34^\\circ$ (alternate angles)."
+  ]
+ }
+}

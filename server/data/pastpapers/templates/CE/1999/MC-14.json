@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $m$ be a positive integer. Which of the following must be true?\nI. $m^2$ is even.\nII. $m(m+1)$ is even.\nIII. $m(m+2)$ is even.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: $m=1$ gives $m^2=1$, odd. False.",
+   "II: one of $m$, $m+1$ is even, so the product is even. True.",
+   "III: $m=1$ gives $1\\times3=3$, odd. False."
+  ]
+ }
+}

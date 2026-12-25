@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The sum of the first two terms of a geometric sequence is $3$ and the sum to infinity of the sequence is $4$. Find the common ratio of the sequence.",
+  "choices": [
+   "$-\\dfrac17$",
+   "$\\dfrac17$",
+   "$\\dfrac14$",
+   "$-\\dfrac12$",
+   "$-\\dfrac12$ or $\\dfrac12$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$a(1+r)=3$ and $\\dfrac{a}{1-r}=4\\Rightarrow a=4(1-r)$.",
+   "$4(1-r)(1+r)=3\\Rightarrow1-r^2=\\dfrac34\\Rightarrow r=\\pm\\dfrac12$ (both satisfy $|r|<1$)."
+  ]
+ }
+}
