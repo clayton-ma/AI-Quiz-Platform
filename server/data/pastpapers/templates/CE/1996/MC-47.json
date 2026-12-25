@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $\\theta$ correct to the nearest degree.",
+  "figure": {
+   "width": 160,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "F": [
+     4,
+     0
+    ],
+    "M": [
+     4,
+     2.8008
+    ],
+    "T": [
+     4,
+     5.6017
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "F",
+      "T"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "M"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "T",
+     "to": "O",
+     "right": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.88,
+      1.4004
+     ],
+     "to": [
+      4.12,
+      1.4004
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.88,
+      4.2012
+     ],
+     "to": [
+      4.12,
+      4.2012
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "F",
+     "to": "M",
+     "label": "35°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "M",
+     "to": "T",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$16^\\circ$",
+   "$19^\\circ$",
+   "$26^\\circ$",
+   "$35^\\circ$",
+   "$36^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the base be $1$. The lower point is at height $\\tan35^\\circ$ and the top is at height $2\\tan35^\\circ$ (equal parts).",
+   "Angle of the upper line $=\\tan^{-1}(2\\tan35^\\circ)=54.46^\\circ$",
+   "$\\theta=54.46^\\circ-35^\\circ\\approx19^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the remainder when $x^3-x^2+1$ is divided by $2x+1$.",
+  "choices": [
+   "$-11$",
+   "$\\dfrac58$",
+   "$\\dfrac78$",
+   "$\\dfrac98$",
+   "$5$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Remainder theorem: remainder $=f\\left(-\\dfrac12\\right)$.",
+   "$-\\dfrac18-\\dfrac14+1=\\dfrac58$"
+  ]
+ }
+}

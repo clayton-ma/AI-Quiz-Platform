@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. $AP$, $AB$ and $BR$ are tangents to the circle at $P$, $Q$ and $R$ respectively. Which of the following must be true?\nI. $AP+BR=AB$\nII. $OQ$ bisects $\\angle AOB$\nIII. $\\angle AOB=\\dfrac12\\angle POR$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P": [
+     -0.4226,
+     0.9063
+    ],
+    "Q": [
+     -0.9659,
+     -0.2588
+    ],
+    "R": [
+     0,
+     -1
+    ],
+    "A": [
+     -1.1831,
+     0.5517
+    ],
+    "B": [
+     -0.7673,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      0.566,
+      1.3673
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      1.4,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "Q",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "R",
+     "dashed": true
+    }
+   ],
+   "labels": [
+    "O",
+    "P",
+    "Q",
+    "R",
+    "A",
+    "B"
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Tangents from an external point are equal: $AP=AQ$, $BR=BQ$, so $AP+BR=AQ+QB=AB$ ✓",
+   "$OA$ bisects $\\angle POQ$ and $OB$ bisects $\\angle QOR$, so $\\angle AOB=\\dfrac12\\angle POQ+\\dfrac12\\angle QOR=\\dfrac12\\angle POR$ ✓",
+   "$OQ$ bisects $\\angle AOB$ only when $AQ=QB$, which need not hold ✗. I and III only."
+  ]
+ }
+}

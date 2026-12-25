@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The equation of the circle centred at $(a,b)$ and tangential to the $x$-axis is",
+  "choices": [
+   "$x^2+y^2-2ax-2by+a^2=0$",
+   "$x^2+y^2-2ax-2by+b^2=0$",
+   "$x^2+y^2-2ax-2by+a^2+b^2=0$",
+   "$x^2+y^2+2ax+2by+a^2=0$",
+   "$x^2+y^2+2ax+2by+b^2=0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Tangent to the $x$-axis, so the radius is $|b|$.",
+   "$(x-a)^2+(y-b)^2=b^2\\Rightarrow x^2+y^2-2ax-2by+a^2=0$"
+  ]
+ }
+}

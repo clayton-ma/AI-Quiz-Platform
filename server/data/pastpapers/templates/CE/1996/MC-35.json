@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4
+    ]
+   }
+  },
+  "original": {
+   "p": 0.3
+  },
+  "stem": "In a certain game, the probability that John will win is ${{p}}$. If he plays the game $3$ times, find the probability that he will win at least once.",
+  "choices": [
+   {
+    "text": "${{p*(1-p)^2 | sf(3)}}$",
+    "value": "p*(1-p)^2"
+   },
+   {
+    "text": "${{3*p*(1-p)^2 | sf(3)}}$",
+    "value": "3*p*(1-p)^2"
+   },
+   {
+    "text": "${{1-(1-p)^3 | sf(3)}}$",
+    "value": "1-(1-p)^3"
+   },
+   {
+    "text": "${{3*p | sf(3)}}$",
+    "value": "3*p"
+   },
+   {
+    "text": "${{1-p^3 | sf(3)}}$",
+    "value": "1-p^3"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "constraints": [
+   "abs((p*(1-p)^2) - (3*p*(1-p)^2)) > 1e-9",
+   "abs((p*(1-p)^2) - (1-(1-p)^3)) > 1e-9",
+   "abs((p*(1-p)^2) - (3*p)) > 1e-9",
+   "abs((p*(1-p)^2) - (1-p^3)) > 1e-9",
+   "abs((3*p*(1-p)^2) - (1-(1-p)^3)) > 1e-9",
+   "abs((3*p*(1-p)^2) - (3*p)) > 1e-9",
+   "abs((3*p*(1-p)^2) - (1-p^3)) > 1e-9",
+   "abs((1-(1-p)^3) - (3*p)) > 1e-9",
+   "abs((1-(1-p)^3) - (1-p^3)) > 1e-9",
+   "abs((3*p) - (1-p^3)) > 1e-9"
+  ],
+  "steps": [
+   "P(loses all three) $=(1-{{p}})^3={{(1-p)^3 | sf(3)}}$",
+   "P(wins at least once) $=1-{{(1-p)^3 | sf(3)}}={{1-(1-p)^3 | sf(3)}}$"
+  ]
+ }
+}

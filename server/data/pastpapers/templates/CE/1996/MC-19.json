@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0^\\circ\\le\\theta\\le360^\\circ$, solve $2\\sin\\theta=-\\sqrt3$.",
+  "choices": [
+   "$120^\\circ$ or $240^\\circ$",
+   "$120^\\circ$ or $300^\\circ$",
+   "$150^\\circ$ or $330^\\circ$",
+   "$210^\\circ$ or $330^\\circ$",
+   "$240^\\circ$ or $300^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\sin\\theta=-\\dfrac{\\sqrt3}2$; reference angle $60^\\circ$, $\\theta$ in quadrants III and IV.",
+   "$\\theta=180^\\circ+60^\\circ=240^\\circ$ or $\\theta=360^\\circ-60^\\circ=300^\\circ$"
+  ]
+ }
+}

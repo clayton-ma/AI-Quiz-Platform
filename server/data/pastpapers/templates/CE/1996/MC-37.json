@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$m$ and $n$ are multiples of $3$ and $4$ respectively. Which of the following must be true?\nI. $mn$ is a multiple of $12$.\nII. The H.C.F. of $m$ and $n$ is even.\nIII. The L.C.M. of $m$ and $n$ is even.",
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "I: $m=3p$, $n=4q\\Rightarrow mn=12pq$ ✓",
+   "II: $m=3$, $n=4$ gives H.C.F. $1$ ✗",
+   "III: $n$ is even and divides the L.C.M., so the L.C.M. is even ✓. I and III only."
+  ]
+ }
+}

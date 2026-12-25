@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$C_1: x^2+y^2=4$ and $C_2: x^2+y^2=9$ are two circles. A chord $AB$ of $C_2$ touches $C_1$. Find the length of $AB$.",
+  "choices": [
+   "$\\sqrt5$",
+   "$2\\sqrt5$",
+   "$\\sqrt{65}$",
+   "$2\\sqrt{65}$",
+   "$10$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The chord is at distance $2$ (radius of $C_1$) from the centre of $C_2$ (radius $3$).",
+   "Half-chord $=\\sqrt{3^2-2^2}=\\sqrt5$, so $AB=2\\sqrt5$"
+  ]
+ }
+}

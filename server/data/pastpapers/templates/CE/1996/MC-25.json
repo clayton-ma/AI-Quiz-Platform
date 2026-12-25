@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. Find $x$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "L": [
+     -0.8192,
+     0.5736
+    ],
+    "T": [
+     -0.2588,
+     0.9659
+    ],
+    "R": [
+     0.8192,
+     0.5736
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "T",
+      "R"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "L"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "R"
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "35°"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "T",
+     "to": "L",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "R",
+     "to": "L",
+     "label": "110°"
+    }
+   ],
+   "labels": [
+    "O",
+    "L",
+    "T",
+    "R"
+   ]
+  },
+  "choices": [
+   "$20^\\circ$",
+   "$27.5^\\circ$",
+   "$35^\\circ$",
+   "$37.5^\\circ$",
+   "$40^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The angle at the third vertex (on the minor arc) subtends the reflex angle $360^\\circ-110^\\circ=250^\\circ$ at the centre, so it equals $125^\\circ$.",
+   "Angle sum of the triangle: $x=180^\\circ-125^\\circ-35^\\circ=20^\\circ$"
+  ]
+ }
+}

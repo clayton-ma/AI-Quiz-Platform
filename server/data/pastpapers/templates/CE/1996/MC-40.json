@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r1": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "original": {
+   "r1": 3
+  },
+  "stem": "If ${{r1}}$ is a root of the equation $x^2-x+c=0$, solve $x^2-x+c>0$.",
+  "choices": [
+   "$x<{{1-r1}}$ or $x>{{r1}}$",
+   "$x<{{r1-1}}$ or $x>{{r1}}$",
+   "$x>{{-r1*(r1-1)}}$",
+   "${{1-r1}}<x<{{r1}}$",
+   "${{r1-1}}<x<{{r1}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "${{r1}}^2-{{r1}}+c=0\\Rightarrow c={{-r1*(r1-1)}}$",
+   "Sum of roots $=1$, so the other root is ${{1-r1}}$: $(x-{{r1}})(x+{{r1-1}})>0$",
+   "$x<{{1-r1}}$ or $x>{{r1}}$"
+  ]
+ }
+}

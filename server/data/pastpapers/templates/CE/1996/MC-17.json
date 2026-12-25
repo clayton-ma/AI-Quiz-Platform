@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the area of $ABCD$ is",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5.2195,
+     -2.9593
+    ],
+    "D": [
+     9.1652,
+     4
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      2
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      -2
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.9,
+      0.5
+     ],
+     "text": "8"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$36$",
+   "$40$",
+   "$44$",
+   "$4\\sqrt{21}+24$",
+   "$4\\sqrt{29}+24$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$BD^2=6^2+8^2=100\\Rightarrow BD=10$",
+   "$AD=\\sqrt{10^2-4^2}=\\sqrt{84}=2\\sqrt{21}$",
+   "Area $=\\dfrac12(6)(8)+\\dfrac12(4)(2\\sqrt{21})=24+4\\sqrt{21}$"
+  ]
+ }
+}

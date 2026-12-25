@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following has/have $b-c$ as a factor?\nI. $ab-ac$\nII. $a(b-c)-b+c$\nIII. $a(b-c)-b-c$",
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: $ab-ac=a(b-c)$ ✓",
+   "II: $a(b-c)-(b-c)=(a-1)(b-c)$ ✓",
+   "III: $a(b-c)-(b+c)$ has no common factor $b-c$. So I and II only."
+  ]
+ }
+}

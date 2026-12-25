@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the bearings of two ships $A$ and $B$ from a lighthouse $L$ are $020^\\circ$ and $080^\\circ$ respectively. $B$ is $400\\text{ m}$ and at a bearing of $130^\\circ$ from $A$. Find the distance of $B$ from $L$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "A": [
+     1.2101,
+     3.3248
+    ],
+    "B": [
+     4.2743,
+     0.7537
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "L",
+     "to": [
+      0,
+      1.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      1.2101,
+      4.3248
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.5
+     ],
+     "text": "N"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2101,
+      4.5248
+     ],
+     "text": "N"
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "A",
+     "to": [
+      0,
+      1.3
+     ],
+     "label": "20°"
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "B",
+     "to": [
+      0,
+      1.3
+     ],
+     "label": "80°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": [
+      1.2101,
+      4.3248
+     ],
+     "label": "130°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1922,
+      2.2893
+     ],
+     "text": "400 m"
+    }
+   ],
+   "labels": [
+    "L",
+    "A",
+    "B"
+   ]
+  },
+  "choices": [
+   "$400\\text{ m}$",
+   "$\\dfrac{400}{\\sin60^\\circ}\\text{ m}$",
+   "$\\dfrac{400\\sin50^\\circ}{\\sin60^\\circ}\\text{ m}$",
+   "$\\dfrac{400\\sin70^\\circ}{\\sin60^\\circ}\\text{ m}$",
+   "$\\dfrac{400\\sin70^\\circ}{\\sin80^\\circ}\\text{ m}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ALB=80^\\circ-20^\\circ=60^\\circ$.",
+   "The bearing of $L$ from $A$ is $200^\\circ$, so $\\angle LAB=200^\\circ-130^\\circ=70^\\circ$.",
+   "Sine formula: $\\dfrac{LB}{\\sin70^\\circ}=\\dfrac{400}{\\sin60^\\circ}\\Rightarrow LB=\\dfrac{400\\sin70^\\circ}{\\sin60^\\circ}\\text{ m}$"
+  ]
+ }
+}

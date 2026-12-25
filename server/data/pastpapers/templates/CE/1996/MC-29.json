@@ -1,0 +1,166 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a$, $b$ and $c$ are all positive, which of the following may represent the graph of $ax+by+c=0$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x",
+       "domain": [
+        -2.6,
+        2.6
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x + 1.2",
+       "domain": [
+        -2.6,
+        2.6
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x - 1.5",
+       "domain": [
+        -2.6,
+        2.6
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-x + 1.5",
+       "domain": [
+        -2.6,
+        2.6
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-x - 1.5",
+       "domain": [
+        -2.6,
+        2.6
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$y=-\\dfrac abx-\\dfrac cb$: slope $-\\dfrac ab<0$ and $y$-intercept $-\\dfrac cb<0$.",
+   "The line slopes downwards and cuts the $y$-axis below $O$: graph E."
+  ]
+ }
+}

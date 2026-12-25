@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $(x,y)$ is any point in the shaded region (including the boundary). Which of the following is/are true?\nI. $x\\le y$\nII. $x+y\\le4$\nIII. $x\\le6$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -1.6,
+    8.4,
+    -3.2,
+    8.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       2,
+       2
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       6,
+       -2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      5
+     ],
+     "to": [
+      7,
+      -3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -1
+     ],
+     "to": [
+      7.2,
+      7.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -3
+     ],
+     "to": [
+      6,
+      7.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      5.6
+     ],
+     "text": "x + y = 4"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      7.95
+     ],
+     "text": "x = 6"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      6.9
+     ],
+     "text": "x = y"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The shaded triangle has vertices $(2,2)$, $(6,6)$ and $(6,-2)$: it lies below $y=x$, above $x+y=4$ and to the left of $x=6$.",
+   "So $x\\ge y$ and $x+y\\ge4$; I and II are false. III $x\\le6$ is true."
+  ]
+ }
+}

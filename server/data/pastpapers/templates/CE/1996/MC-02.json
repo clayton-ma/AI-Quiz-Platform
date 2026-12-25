@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{27^x}{3^y}=$",
+  "choices": [
+   "$\\dfrac{9x}{y}$",
+   "$9^{\\frac xy}$",
+   "$9^{x-y}$",
+   "$3^{\\frac{3x}{y}}$",
+   "$3^{3x-y}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$27^x=(3^3)^x=3^{3x}$",
+   "$\\dfrac{3^{3x}}{3^y}=3^{3x-y}$"
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. $PA$ is the tangent to the circle at $A$ and $CB\\parallel PA$. Find $x$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     -1
+    ],
+    "B": [
+     0.6691,
+     0.7431
+    ],
+    "C": [
+     -0.6691,
+     0.7431
+    ],
+    "P": [
+     -1.5,
+     -1
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6691,
+      0.7431
+     ],
+     "to": [
+      0.0669,
+      0.7431
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.7431
+     ],
+     "to": [
+      0.6691,
+      0.7431
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.5,
+      -1
+     ],
+     "to": [
+      -0.675,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.75,
+      -1
+     ],
+     "to": [
+      0,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      -0.6691,
+      -0.7431
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6691,
+      -0.7431
+     ],
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": [
+      -0.6691,
+      -0.7431
+     ],
+     "to": "C",
+     "label": "48°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": [
+      -0.6691,
+      -0.7431
+     ],
+     "to": "P",
+     "label": "x"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "P"
+   ]
+  },
+  "choices": [
+   "$21^\\circ$",
+   "$24^\\circ$",
+   "$42^\\circ$",
+   "$45^\\circ$",
+   "$48^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $BO$ meet the circle again at $Q$. $OA\\perp PA$ and $CB\\parallel PA$, so $OA\\perp CB$.",
+   "$\\angle AOQ=90^\\circ-48^\\circ=42^\\circ$ ($OA$ makes $90^\\circ$ with $CB$, $OB$ makes $48^\\circ$).",
+   "$x=\\angle ABQ=\\dfrac12\\angle AOQ=21^\\circ$ (tangent–chord angle)"
+  ]
+ }
+}

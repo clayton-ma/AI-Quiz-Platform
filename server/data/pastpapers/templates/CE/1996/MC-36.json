@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac1{x-1}+\\dfrac1{x+1}+\\dfrac{3x-1}{1-x^2}$.",
+  "choices": [
+   "$\\dfrac1{1-x}$",
+   "$\\dfrac1{1+x}$",
+   "$-\\dfrac1{1+x}$",
+   "$\\dfrac{3x+1}{1-x^2}$",
+   "$\\dfrac{1-5x}{1-x^2}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{(x+1)+(x-1)-(3x-1)}{x^2-1}=\\dfrac{1-x}{(x-1)(x+1)}$",
+   "$=-\\dfrac1{x+1}$"
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDE$ is a regular pentagon and $ABF$ is an equilateral triangle. Find $x$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0.5878,
+     0.809
+    ],
+    "B": [
+     -0.5878,
+     0.809
+    ],
+    "C": [
+     -0.9511,
+     -0.309
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     0.9511,
+     -0.309
+    ],
+    "F": [
+     0,
+     -0.2091
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "C",
+     "to": "E",
+     "label": "x"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  "choices": [
+   "$120^\\circ$",
+   "$126^\\circ$",
+   "$144^\\circ$",
+   "$156^\\circ$",
+   "$168^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Each interior angle of a regular pentagon is $108^\\circ$, so $\\angle FBC=108^\\circ-60^\\circ=48^\\circ$.",
+   "$BF=AB=BC$, so $\\triangle BFC$ is isosceles: $\\angle BFC=\\dfrac{180^\\circ-48^\\circ}2=66^\\circ$; similarly $\\angle AFE=66^\\circ$.",
+   "$x=360^\\circ-60^\\circ-66^\\circ-66^\\circ=168^\\circ$"
+  ]
+ }
+}

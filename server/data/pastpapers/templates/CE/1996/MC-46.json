@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, if $\\dfrac{\\text{Area of triangle }CDE}{\\text{Area of triangle }BCE}=\\dfrac12$, find $\\dfrac{\\text{Area of triangle }CDE}{\\text{Area of trapezium }ABCD}$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4.8,
+     0
+    ],
+    "C": [
+     3,
+     3
+    ],
+    "D": [
+     0.6,
+     3
+    ],
+    "E": [
+     2,
+     2
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      3
+     ],
+     "to": [
+      1.92,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      3
+     ],
+     "to": [
+      3,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.64,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      4.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "$\\dfrac1{10}$",
+   "$\\dfrac19$",
+   "$\\dfrac18$",
+   "$\\dfrac17$",
+   "$\\dfrac16$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle CDE$ and $\\triangle BCE$ share the height from $C$, so $DE:EB=1:2$; $\\triangle CDE\\sim\\triangle ABE$ with ratio $1:2$.",
+   "Let area $CDE=1$. Then $BCE=2$, $ADE=2$ and $ABE=4$.",
+   "Ratio $=\\dfrac1{1+2+2+4}=\\dfrac19$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Express $1.15\\div15$ as a decimal correct to $3$ significant figures.",
+  "choices": [
+   "$0.076$",
+   "$0.077$",
+   "$0.0766$",
+   "$0.0767$",
+   "$0.07\\dot{6}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$1.15\\div15=0.07666\\ldots$",
+   "Correct to $3$ significant figures: $0.0767$"
+  ]
+ }
+}

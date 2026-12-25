@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The following table shows the compositions of Tea A and Tea B which are mixtures of Chinese tea and Indian tea:\nTea A — ratio of Chinese tea to Indian tea by weight $3:1$\nTea B — ratio of Chinese tea to Indian tea by weight $2:3$\nIf $4\\text{ kg}$ of tea A and $10\\text{ kg}$ of tea B are mixed, find the ratio of Chinese tea and Indian tea in the mixture.",
+  "choices": [
+   "$2:5$",
+   "$16:17$",
+   "$1:1$",
+   "$5:4$",
+   "$23:17$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Tea A: Chinese $3\\text{ kg}$, Indian $1\\text{ kg}$. Tea B: Chinese $4\\text{ kg}$, Indian $6\\text{ kg}$.",
+   "Chinese : Indian $=7:7=1:1$"
+  ]
+ }
+}

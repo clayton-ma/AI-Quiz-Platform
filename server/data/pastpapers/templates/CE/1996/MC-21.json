@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=\\dfrac12\\cos2x$. The point $P$ is",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.4,
+    3.8,
+    -0.75,
+    0.75
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "0.5*cos(2*x)",
+     "domain": [
+      0,
+      3.1416
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.1416,
+      0
+     ],
+     "to": [
+      3.1416,
+      0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      3.1416,
+      0.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      0.6
+     ],
+     "text": "P"
+    }
+   ]
+  },
+  "choices": [
+   "$\\left(\\dfrac\\pi2,2\\right)$",
+   "$\\left(\\pi,\\dfrac12\\right)$",
+   "$(\\pi,1)$",
+   "$\\left(2\\pi,\\dfrac12\\right)$",
+   "$(2\\pi,1)$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The period of $\\cos2x$ is $\\pi$, so the first maximum after $x=0$ is at $x=\\pi$.",
+   "There $y=\\dfrac12\\cos2\\pi=\\dfrac12$, so $P=\\left(\\pi,\\dfrac12\\right)$."
+  ]
+ }
+}

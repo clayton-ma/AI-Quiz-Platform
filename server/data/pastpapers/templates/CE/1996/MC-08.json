@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac2{x^2-1}\\equiv\\dfrac a{x+1}+\\dfrac b{x-1}$, find $a$ and $b$.",
+  "choices": [
+   "$a=2$, $b=1$",
+   "$a=1$, $b=2$",
+   "$a=1$, $b=1$",
+   "$a=1$, $b=-1$",
+   "$a=-1$, $b=1$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$2\\equiv a(x-1)+b(x+1)$",
+   "$x=1$: $2=2b\\Rightarrow b=1$; $x=-1$: $2=-2a\\Rightarrow a=-1$"
+  ]
+ }
+}

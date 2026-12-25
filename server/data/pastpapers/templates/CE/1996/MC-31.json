@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the equation of the straight line which passes through $(3,-1)$ and is perpendicular to $2x-y+1=0$.",
+  "choices": [
+   "$x+2y-1=0$",
+   "$x+2y+1=0$",
+   "$x-2y-5=0$",
+   "$2x+y-5=0$",
+   "$2x-y-7=0$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Slope of $2x-y+1=0$ is $2$, so the required slope is $-\\dfrac12$.",
+   "$y+1=-\\dfrac12(x-3)\\Rightarrow 2y+2=-x+3\\Rightarrow x+2y-1=0$"
+  ]
+ }
+}

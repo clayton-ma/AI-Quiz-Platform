@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve $1<-3x+4<10$.",
+  "choices": [
+   "$-2<x<1$",
+   "$-1<x<2$",
+   "$x<-2$ or $x>1$",
+   "$x<-1$ or $x>2$",
+   "no solution"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Subtract $4$: $-3<-3x<6$",
+   "Divide by $-3$ (reverse the signs): $1>x>-2$, i.e. $-2<x<1$"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "d": {
+    "choice": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "a": 4,
+   "d": 2
+  },
+  "stem": "Find the $n$-th term of the A.P. ${{a}},\\ {{a-d}},\\ {{a-2*d}},\\ {{a-3*d}},\\ \\ldots$.",
+  "choices": [
+   "${{a-d}}+{{d}}n$",
+   "${{a}}-{{d}}n$",
+   "${{a}}+{{d}}n$",
+   "${{a+d}}-{{d}}n$",
+   "$({{a+1}}-n)n$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "First term ${{a}}$, common difference $-{{d}}$.",
+   "$T(n)={{a}}+(n-1)(-{{d}})={{a+d}}-{{d}}n$"
+  ]
+ }
+}

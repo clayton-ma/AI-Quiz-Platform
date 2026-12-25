@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Shop A offers a $10\\%$ discount on a book marked at $\\$P$. Shop B offers a $15\\%$ discount on the same book marked at $\\$Q$. If the selling price of the book is the same in both shops, express $Q$ in terms of $P$.",
+  "choices": [
+   "$Q=P+5$",
+   "$Q=\\dfrac{17}{18}P$",
+   "$Q=\\dfrac{20}{21}P$",
+   "$Q=\\dfrac{21}{20}P$",
+   "$Q=\\dfrac{18}{17}P$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$0.9P=0.85Q$",
+   "$Q=\\dfrac{0.9}{0.85}P=\\dfrac{18}{17}P$"
+  ]
+ }
+}

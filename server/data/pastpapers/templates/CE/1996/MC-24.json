@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "t": {
+    "choice": [
+     70,
+     75,
+     80
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3,
+   "t": 70
+  },
+  "constraints": [
+   "p != q",
+   "abs((round(sqrt(p^2+q^2-p*q*sin(t*pi/180)), 2)) - (round(sqrt(p^2+q^2-2*p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-p*q*sin(t*pi/180)), 2)) - (round(sqrt(p^2+q^2-p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-p*q*sin(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-p*q*sin(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+2*p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-2*p*q*cos(t*pi/180)), 2)) - (round(sqrt(p^2+q^2-p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-2*p*q*cos(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-2*p*q*cos(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+2*p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-p*q*cos(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2-p*q*cos(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+2*p*q*cos(t*pi/180)), 2))) > 1e-9",
+   "abs((round(sqrt(p^2+q^2+p*q*cos(t*pi/180)), 2)) - (round(sqrt(p^2+q^2+2*p*q*cos(t*pi/180)), 2))) > 1e-9"
+  ],
+  "stem": "In the figure, find $x$ correct to $3$ significant figures.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "T": [
+     0,
+     0
+    ],
+    "L": [
+     -0.6531,
+     -1.8904
+    ],
+    "R": [
+     2.3295,
+     -1.8904
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "T",
+      "L",
+      "R"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "L",
+     "to": "R",
+     "label": "{{t}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5766,
+      -0.8452
+     ],
+     "text": "{{p}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4147,
+      -0.8452
+     ],
+     "text": "{{q}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8382,
+      -2.1904
+     ],
+     "text": "x"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{sqrt(p^2+q^2-p*q*sin(t*pi/180)) | dp(2)}}$",
+    "value": "sqrt(p^2+q^2-p*q*sin(t*pi/180))"
+   },
+   {
+    "text": "${{sqrt(p^2+q^2-2*p*q*cos(t*pi/180)) | dp(2)}}$",
+    "value": "sqrt(p^2+q^2-2*p*q*cos(t*pi/180))"
+   },
+   {
+    "text": "${{sqrt(p^2+q^2-p*q*cos(t*pi/180)) | dp(2)}}$",
+    "value": "sqrt(p^2+q^2-p*q*cos(t*pi/180))"
+   },
+   {
+    "text": "${{sqrt(p^2+q^2+p*q*cos(t*pi/180)) | dp(2)}}$",
+    "value": "sqrt(p^2+q^2+p*q*cos(t*pi/180))"
+   },
+   {
+    "text": "${{sqrt(p^2+q^2+2*p*q*cos(t*pi/180)) | dp(2)}}$",
+    "value": "sqrt(p^2+q^2+2*p*q*cos(t*pi/180))"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Cosine formula: $x^2={{p}}^2+{{q}}^2-2({{p}})({{q}})\\cos{{t}}^\\circ={{p^2+q^2-2*p*q*cos(t*pi/180) | dp(3)}}$",
+   "$x\\approx{{sqrt(p^2+q^2-2*p*q*cos(t*pi/180)) | dp(2)}}$"
+  ]
+ }
+}

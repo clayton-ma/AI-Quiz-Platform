@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The length of a rectangle is decreased by $20\\%$. If the area remains unchanged, find the percentage increase of its width.",
+  "choices": [
+   "$1\\frac14\\%$",
+   "$12\\frac12\\%$",
+   "$16\\frac23\\%$",
+   "$20\\%$",
+   "$25\\%$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "New length $=0.8l$; to keep the area, new width $=\\dfrac{w}{0.8}=1.25w$.",
+   "Percentage increase $=25\\%$"
+  ]
+ }
+}

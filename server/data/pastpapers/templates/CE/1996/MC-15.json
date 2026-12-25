@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, area of $\\triangle ACD$ : area of $\\triangle BCD=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     2.3,
+     2
+    ],
+    "D": [
+     2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0.12
+     ],
+     "to": [
+      1,
+      -0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.12
+     ],
+     "to": [
+      3,
+      -0.12
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.95,
+      1.25
+     ],
+     "text": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      1.25
+     ],
+     "text": "a"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$1:1$",
+   "$a:b$",
+   "$b:a$",
+   "$a^2:b^2$",
+   "$b^2:a^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AD=DB$ and the two triangles have the same height from $C$.",
+   "So their areas are equal: $1:1$."
+  ]
+ }
+}

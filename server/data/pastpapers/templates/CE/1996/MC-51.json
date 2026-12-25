@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a trapezium with $AB\\parallel DC$. $AH$ bisects $\\angle BAD$ and $DH$ bisects $\\angle ADC$. Which of the following must be true?\nI. $\\angle AHD=90^\\circ$\nII. $\\angle ADC=\\angle BCD$\nIII. $\\angle BAD+\\angle BCD=180^\\circ$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     1.4,
+     2.6
+    ],
+    "B": [
+     3.2,
+     2.6
+    ],
+    "C": [
+     4.6,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "H": [
+     2.1764,
+     1.3
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      2.6
+     ],
+     "to": [
+      2.39,
+      2.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.3,
+      2.6
+     ],
+     "to": [
+      3.2,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.53,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.3,
+      0
+     ],
+     "to": [
+      4.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "H"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "H"
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AB\\parallel DC$, so $\\angle BAD+\\angle ADC=180^\\circ$ (int. ∠s).",
+   "Hence $\\angle HAD+\\angle HDA=90^\\circ$ and $\\angle AHD=90^\\circ$ ✓",
+   "II and III need the trapezium to be isosceles or a parallelogram, which is not given. I only."
+  ]
+ }
+}

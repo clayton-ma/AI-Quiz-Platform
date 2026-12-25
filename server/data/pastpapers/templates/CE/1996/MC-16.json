@@ -1,0 +1,212 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. $AB$ and $AC$ are tangents to the circle at $B$ and $C$ respectively. Area of the shaded region $=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     0.5,
+     -0.866
+    ],
+    "C": [
+     0.5,
+     0.866
+    ]
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0.5,
+       0.866
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0.5,
+       -0.866
+      ],
+      [
+       0.5,
+       -0.866
+      ],
+      [
+       0.5736,
+       -0.8192
+      ],
+      [
+       0.6428,
+       -0.766
+      ],
+      [
+       0.7071,
+       -0.7071
+      ],
+      [
+       0.766,
+       -0.6428
+      ],
+      [
+       0.8192,
+       -0.5736
+      ],
+      [
+       0.866,
+       -0.5
+      ],
+      [
+       0.9063,
+       -0.4226
+      ],
+      [
+       0.9397,
+       -0.342
+      ],
+      [
+       0.9659,
+       -0.2588
+      ],
+      [
+       0.9848,
+       -0.1736
+      ],
+      [
+       0.9962,
+       -0.0872
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0.9962,
+       0.0872
+      ],
+      [
+       0.9848,
+       0.1736
+      ],
+      [
+       0.9659,
+       0.2588
+      ],
+      [
+       0.9397,
+       0.342
+      ],
+      [
+       0.9063,
+       0.4226
+      ],
+      [
+       0.866,
+       0.5
+      ],
+      [
+       0.8192,
+       0.5736
+      ],
+      [
+       0.766,
+       0.6428
+      ],
+      [
+       0.7071,
+       0.7071
+      ],
+      [
+       0.6428,
+       0.766
+      ],
+      [
+       0.5736,
+       0.8192
+      ],
+      [
+       0.5,
+       0.866
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "B",
+     "to": "C",
+     "label": "120°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      0.55
+     ],
+     "text": "1 cm"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$\\left(2-\\dfrac\\pi6\\right)\\text{ cm}^2$",
+   "$\\left(2-\\dfrac\\pi3\\right)\\text{ cm}^2$",
+   "$\\left(\\sqrt3-\\dfrac\\pi6\\right)\\text{ cm}^2$",
+   "$\\left(\\sqrt3-\\dfrac\\pi3\\right)\\text{ cm}^2$",
+   "$\\left(\\dfrac{\\sqrt3}2-\\dfrac\\pi6\\right)\\text{ cm}^2$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\angle AOB=60^\\circ$, so $AB=\\tan60^\\circ=\\sqrt3\\text{ cm}$.",
+   "Area $OBAC=2\\times\\dfrac12(1)(\\sqrt3)=\\sqrt3$; sector $OBC=\\dfrac{120}{360}\\pi(1)^2=\\dfrac\\pi3$",
+   "Shaded area $=\\left(\\sqrt3-\\dfrac\\pi3\\right)\\text{ cm}^2$"
+  ]
+ }
+}

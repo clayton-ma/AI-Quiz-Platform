@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0\\le x\\le\\pi$, solve $2\\sin x+3\\cos x=0$ correct to $3$ significant figures.",
+  "choices": [
+   "$0.588$",
+   "$0.983$",
+   "$2.16$",
+   "$2.55$",
+   "no solution"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\tan x=-\\dfrac32$; reference angle $=\\tan^{-1}1.5=0.9828$",
+   "In $[0,\\pi]$, $\\tan x<0$ in quadrant II: $x=\\pi-0.9828=2.16$"
+  ]
+ }
+}

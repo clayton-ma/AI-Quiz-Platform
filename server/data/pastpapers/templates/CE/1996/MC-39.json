@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\left(\\dfrac{\\sqrt3}3-\\dfrac12\\right)x=1$, then $x=$",
+  "choices": [
+   "$-\\dfrac{\\sqrt3}3+\\dfrac12$",
+   "$\\dfrac{\\sqrt3}3+\\dfrac12$",
+   "$-4\\sqrt3-6$",
+   "$4\\sqrt3-6$",
+   "$4\\sqrt3+6$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{\\sqrt3}3-\\dfrac12=\\dfrac{2\\sqrt3-3}6$, so $x=\\dfrac6{2\\sqrt3-3}$.",
+   "$x=\\dfrac{6(2\\sqrt3+3)}{12-9}=2(2\\sqrt3+3)=4\\sqrt3+6$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following cannot be read directly from a cumulative frequency curve?\nI. Mean\nII. Median\nIII. Mode",
+  "choices": [
+   "I only",
+   "II only",
+   "I and II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The median (and quartiles) can be read at half the total frequency.",
+   "The mean and the mode need the individual frequencies or class marks, so they cannot be read directly: I and III only."
+  ]
+ }
+}

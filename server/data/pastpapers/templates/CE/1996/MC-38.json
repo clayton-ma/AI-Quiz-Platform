@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $x>y>0$. If $\\log(x+y)=a$ and $\\log(x-y)=b$, then $\\log\\sqrt{x^2-y^2}=$",
+  "choices": [
+   "$\\dfrac{a+b}2$",
+   "$\\dfrac{ab}2$",
+   "$\\sqrt{a+b}$",
+   "$\\sqrt{ab}$",
+   "$\\sqrt a+\\sqrt b$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\log\\sqrt{x^2-y^2}=\\dfrac12\\log[(x+y)(x-y)]$",
+   "$=\\dfrac12[\\log(x+y)+\\log(x-y)]=\\dfrac{a+b}2$"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     8,
+     10,
+     12
+    ]
+   }
+  },
+  "original": {
+   "n": 10
+  },
+  "stem": "There are ${{n}}$ parcels. Two of them contain one pen each. If a man opens the parcels at random, what is the probability that he can find the two pens by opening two parcels only?",
+  "choices": [
+   "${{1/(n^2/4) | frac}}$",
+   "${{2/(n*(n-1)) | frac}}$",
+   "${{1/(n^2/2) | frac}}$",
+   "${{1/(n*(n-1)) | frac}}$",
+   "${{1/n^2 | frac}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "constraints": [
+   "abs((1/(n^2/4)) - (2/(n*(n-1)))) > 1e-9",
+   "abs((1/(n^2/4)) - (1/(n^2/2))) > 1e-9",
+   "abs((1/(n^2/4)) - (1/(n*(n-1)))) > 1e-9",
+   "abs((1/(n^2/4)) - (1/n^2)) > 1e-9",
+   "abs((2/(n*(n-1))) - (1/(n^2/2))) > 1e-9",
+   "abs((2/(n*(n-1))) - (1/(n*(n-1)))) > 1e-9",
+   "abs((2/(n*(n-1))) - (1/n^2)) > 1e-9",
+   "abs((1/(n^2/2)) - (1/(n*(n-1)))) > 1e-9",
+   "abs((1/(n^2/2)) - (1/n^2)) > 1e-9",
+   "abs((1/(n*(n-1))) - (1/n^2)) > 1e-9"
+  ],
+  "steps": [
+   "P(first parcel has a pen) $=\\dfrac2{ {{n}} }$; then P(second has the other pen) $=\\dfrac1{ {{n-1}} }$.",
+   "Probability $=\\dfrac2{ {{n}} }\\times\\dfrac1{ {{n-1}} }={{2/(n*(n-1)) | frac}}$"
+  ]
+ }
+}

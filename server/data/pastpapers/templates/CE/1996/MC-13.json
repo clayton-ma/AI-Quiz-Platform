@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The sum to infinity of a G.P. is $2$. If the first term is $\\dfrac32$, find the common ratio.",
+  "choices": [
+   "$-\\dfrac12$",
+   "$-\\dfrac14$",
+   "$\\dfrac14$",
+   "$\\dfrac12$",
+   "$\\dfrac32$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac a{1-r}=2\\Rightarrow 1-r=\\dfrac{3/2}{2}=\\dfrac34$",
+   "$r=\\dfrac14$"
+  ]
+ }
+}
