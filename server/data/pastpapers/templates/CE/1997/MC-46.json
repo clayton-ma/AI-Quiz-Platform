@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A circle has $(a,0)$ and $(0,b)$ as the end points of a diameter. Which of the following points lie(s) on this circle?\nI. $(-a,-b)$\nII. $(0,0)$\nIII. $(a,b)$",
+  "choices": [
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A point $P$ is on the circle exactly when the diameter subtends a right angle at $P$.",
+   "At $(0,0)$ and at $(a,b)$ the lines to $(a,0)$ and $(0,b)$ are horizontal and vertical: right angles, so II and III lie on the circle.",
+   "Centre $\\left(\\dfrac a2,\\dfrac b2\\right)$: $(-a,-b)$ is at distance $3\\times$ the radius. I is false."
+  ]
+ }
+}

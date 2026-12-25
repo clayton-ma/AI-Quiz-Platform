@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\overset{\\frown}{AB}=2$, $\\overset{\\frown}{BC}=3$, $\\overset{\\frown}{CD}=4$ and $\\overset{\\frown}{DA}=6$. Find $\\angle BCD$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     -1,
+     1.7321
+    ],
+    "B": [
+     -1.9563,
+     0.4158
+    ],
+    "C": [
+     -1,
+     -1.7321
+    ],
+    "D": [
+     1.8271,
+     -0.8135
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.9012,
+      1.3813
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.1468,
+      -0.9558
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7262,
+      -2.235
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5725,
+      1.7464
+     ],
+     "text": "6"
+    }
+   ]
+  },
+  "choices": [
+   "$72^\\circ$",
+   "$84^\\circ$",
+   "$90^\\circ$",
+   "$96^\\circ$",
+   "$144^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The arcs are proportional to the angles they subtend at the centre; the whole circle is $2+3+4+6=15$ units.",
+   "$\\angle BCD$ stands on arc $BAD$ of $2+6=8$ units: $\\angle BCD=\\dfrac{8}{15}\\times180^\\circ=96^\\circ$"
+  ]
+ }
+}

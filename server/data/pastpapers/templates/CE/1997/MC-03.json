@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac{a+x}{b+x}=\\dfrac cd$ $(c\\ne d)$, then $x=$",
+  "choices": [
+   "$\\dfrac cd-\\dfrac ab$.",
+   "$\\dfrac{a-b}{c-d}$.",
+   "$\\dfrac{b-a}{c-d}$.",
+   "$\\dfrac{ad-bc}{c-d}$.",
+   "$\\dfrac{bc-ad}{c-d}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$d(a+x)=c(b+x)\\Rightarrow ad+dx=bc+cx$",
+   "$ad-bc=(c-d)x\\Rightarrow x=\\dfrac{ad-bc}{c-d}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the values of $x$ which satisfy both $-2x<3$ and $(x+3)(x-2)<0$.",
+  "choices": [
+   "$x<-3$",
+   "$x>2$",
+   "$-3<x<-\\dfrac32$",
+   "$-\\dfrac32<x<2$",
+   "$x<-3$ or $x>-\\dfrac32$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$-2x<3\\Rightarrow x>-\\dfrac32$; $(x+3)(x-2)<0\\Rightarrow-3<x<2$.",
+   "Both: $-\\dfrac32<x<2$"
+  ]
+ }
+}

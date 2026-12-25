@@ -1,0 +1,124 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following systems of inequalities has its solution represented by the shaded region in the figure?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -1,
+    8.2,
+    -1,
+    7.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       3,
+       3
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       6,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      6.6
+     ],
+     "to": [
+      6.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      -0.5
+     ],
+     "to": [
+      6.7,
+      6.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.5
+     ],
+     "to": [
+      6,
+      6.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.3,
+      6
+     ],
+     "to": [
+      6.6,
+      6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      6.3
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -0.4
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      6.4
+     ],
+     "text": "(6, 6)"
+    }
+   ]
+  },
+  "choices": [
+   "$\\begin{cases}x+y\\ge6\\\\x\\ge y\\\\x\\le6\\end{cases}$",
+   "$\\begin{cases}x+y\\ge6\\\\x\\ge y\\\\y\\le6\\end{cases}$",
+   "$\\begin{cases}x+y\\ge6\\\\x\\le y\\\\x\\le6\\end{cases}$",
+   "$\\begin{cases}x+y\\ge6\\\\x\\le y\\\\y\\le6\\end{cases}$",
+   "$\\begin{cases}x+y\\le6\\\\x\\ge y\\\\x\\le6\\end{cases}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The shaded triangle has vertices $(3,3)$, $(6,6)$ and $(6,0)$.",
+   "It lies above $x+y=6$ ($x+y\\ge6$), below $y=x$ ($x\\ge y$) and to the left of $x=6$ ($x\\le6$)."
+  ]
+ }
+}

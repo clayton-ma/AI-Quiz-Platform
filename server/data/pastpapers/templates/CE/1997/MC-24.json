@@ -1,0 +1,324 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The histogram below shows the distribution of the weights of $30$ students. Find the mean weight of these students.",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "equal": false,
+   "view": [
+    14,
+    54,
+    -2.6,
+    13.4
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      28,
+      0
+     ],
+     "to": [
+      53,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      0
+     ],
+     "to": [
+      28,
+      13
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      2
+     ],
+     "to": [
+      53,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      4
+     ],
+     "to": [
+      53,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      6
+     ],
+     "to": [
+      53,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      8
+     ],
+     "to": [
+      53,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      10
+     ],
+     "to": [
+      53,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      28,
+      12
+     ],
+     "to": [
+      53,
+      12
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      12
+     ],
+     "text": "12"
+    },
+    {
+     "type": "text",
+     "at": [
+      27,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       30,
+       0
+      ],
+      [
+       35,
+       0
+      ],
+      [
+       35,
+       6
+      ],
+      [
+       30,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       35,
+       0
+      ],
+      [
+       40,
+       0
+      ],
+      [
+       40,
+       12
+      ],
+      [
+       35,
+       12
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       40,
+       0
+      ],
+      [
+       45,
+       0
+      ],
+      [
+       45,
+       9
+      ],
+      [
+       40,
+       9
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       45,
+       0
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       50,
+       3
+      ],
+      [
+       45,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -0.9
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      35,
+      -0.9
+     ],
+     "text": "35"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -0.9
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      45,
+      -0.9
+     ],
+     "text": "45"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -0.9
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -2
+     ],
+     "text": "Weight (kg)"
+    },
+    {
+     "type": "text",
+     "at": [
+      19.5,
+      6.5
+     ],
+     "text": "Frequency"
+    }
+   ]
+  },
+  "choices": [
+   "$36.5\\text{ kg}$",
+   "$38.5\\text{ kg}$",
+   "$39\\text{ kg}$",
+   "$39.5\\text{ kg}$",
+   "$41.5\\text{ kg}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Class marks $32.5$, $37.5$, $42.5$, $47.5$ with frequencies $6$, $12$, $9$, $3$.",
+   "Mean $=\\dfrac{32.5(6)+37.5(12)+42.5(9)+47.5(3)}{30}=\\dfrac{1170}{30}=39\\text{ kg}$"
+  ]
+ }
+}

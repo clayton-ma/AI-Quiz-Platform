@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos(90^\\circ-A)\\sin(180^\\circ-A)}{\\tan(360^\\circ-A)}=$",
+  "choices": [
+   "$-\\sin A\\cos A$.",
+   "$\\sin A\\cos A$.",
+   "$-\\cos^2A$.",
+   "$\\cos^2A$.",
+   "$\\sin^2A$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos(90^\\circ-A)=\\sin A$, $\\sin(180^\\circ-A)=\\sin A$, $\\tan(360^\\circ-A)=-\\tan A$.",
+   "$\\dfrac{\\sin^2A}{-\\frac{\\sin A}{\\cos A}}=-\\sin A\\cos A$"
+  ]
+ }
+}

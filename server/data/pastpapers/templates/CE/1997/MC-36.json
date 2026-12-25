@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The first term of a geometric sequence is $a$. If the sum to infinity of the sequence is $\\dfrac34a$, then its common ratio is",
+  "choices": [
+   "$-\\dfrac13$.",
+   "$-\\dfrac14$.",
+   "$\\dfrac14$.",
+   "$\\dfrac13$.",
+   "$\\dfrac34$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{a}{1-r}=\\dfrac34a\\Rightarrow1-r=\\dfrac43$",
+   "$r=-\\dfrac13$"
+  ]
+ }
+}

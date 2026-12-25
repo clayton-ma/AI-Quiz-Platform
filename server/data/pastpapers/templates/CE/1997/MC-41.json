@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangle inclined at an angle of $45^\\circ$ to the horizontal plane $BCEF$. Find the inclination of $AC$ to the horizontal plane correct to the nearest degree.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     1.4,
+     3.2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2.6,
+     0
+    ],
+    "D": [
+     4,
+     3.2
+    ],
+    "E": [
+     4,
+     0.75
+    ],
+    "F": [
+     1.4,
+     0.75
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "D",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "D",
+     "label": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.7,
+      3.5
+     ],
+     "text": "1 m"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.5,
+      2
+     ],
+     "text": "1 m"
+    }
+   ]
+  },
+  "choices": [
+   "$27^\\circ$",
+   "$30^\\circ$",
+   "$35^\\circ$",
+   "$45^\\circ$",
+   "$55^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$DE=1\\text{ m}$ is vertical and $\\angle DCE=45^\\circ$, so $CD=\\sqrt2\\text{ m}$; $A$ is also $1\\text{ m}$ above the plane.",
+   "$AC=\\sqrt{AD^2+CD^2}=\\sqrt{1+2}=\\sqrt3\\text{ m}$.",
+   "$\\sin\\theta=\\dfrac{1}{\\sqrt3}\\Rightarrow\\theta\\approx35^\\circ$"
+  ]
+ }
+}

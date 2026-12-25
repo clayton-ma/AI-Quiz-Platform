@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two fair dice are thrown. Find the probability that the sum of the two numbers shown is $8$.",
+  "choices": [
+   "$\\dfrac14$",
+   "$\\dfrac16$",
+   "$\\dfrac1{11}$",
+   "$\\dfrac1{12}$",
+   "$\\dfrac5{36}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Sum $8$: $(2,6),(3,5),(4,4),(5,3),(6,2)$, i.e. $5$ of the $36$ outcomes.",
+   "Probability $=\\dfrac5{36}$"
+  ]
+ }
+}

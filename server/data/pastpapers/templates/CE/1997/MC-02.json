@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $2^x\\cdot8^x=64$, then $x=$",
+  "choices": [
+   "$\\dfrac32$.",
+   "$\\dfrac34$.",
+   "$\\dfrac65$.",
+   "$2$.",
+   "$4$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$2^x\\cdot2^{3x}=2^{4x}=2^6$",
+   "$4x=6\\Rightarrow x=\\dfrac32$"
+  ]
+ }
+}

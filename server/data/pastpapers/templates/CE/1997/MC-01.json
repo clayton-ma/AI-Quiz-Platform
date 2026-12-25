@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Express $\\pi^2$ as a decimal correct to $3$ significant figures.",
+  "choices": [
+   "$9.86$",
+   "$9.87$",
+   "$9.88$",
+   "$9.860$",
+   "$9.870$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\pi^2=9.8696\\ldots$",
+   "Correct to $3$ significant figures: $9.87$"
+  ]
+ }
+}

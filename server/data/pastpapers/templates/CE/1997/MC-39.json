@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Suppose $x$ varies directly as $y$ and inversely as $z$. When $y=2$ and $z=3$, $x=7$. When $y=6$ and $z=7$, $x=$",
+  "choices": [
+   "$1$.",
+   "$\\dfrac{49}9$.",
+   "$9$.",
+   "$\\dfrac{49}4$.",
+   "$49$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x=\\dfrac{ky}{z}$: $7=\\dfrac{2k}{3}\\Rightarrow k=\\dfrac{21}2$.",
+   "$x=\\dfrac{21}2\\times\\dfrac67=9$"
+  ]
+ }
+}

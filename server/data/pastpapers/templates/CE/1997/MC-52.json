@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. $PDC$, $PQRS$ and $ABS$ are straight lines. If $AQ=4$, $QD=2$ and $BR=RC=3$, then $PQ:QR:RS=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     0.6,
+     0
+    ],
+    "C": [
+     6.6,
+     0
+    ],
+    "D": [
+     6,
+     2
+    ],
+    "P": [
+     4.8,
+     6
+    ],
+    "Q": [
+     4,
+     2
+    ],
+    "R": [
+     3.6,
+     0
+    ],
+    "S": [
+     2.4,
+     -6
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "S"
+    }
+   ]
+  },
+  "choices": [
+   "$1:1:1$.",
+   "$1:2:6$.",
+   "$2:1:3$.",
+   "$2:3:4$.",
+   "$8:12:9$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$QD\\parallel RC$: $\\triangle PQD\\sim\\triangle PRC$, so $PQ:PR=QD:RC=2:3$ and $PQ:QR=2:1$.",
+   "$BR\\parallel AQ$: $\\triangle SBR\\sim\\triangle SAQ$, so $SR:SQ=BR:AQ=3:4$ and $RS=3QR$.",
+   "$PQ:QR:RS=2:1:3$"
+  ]
+ }
+}

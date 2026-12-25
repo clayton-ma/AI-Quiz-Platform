@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac{4}{x^2-4}-\\dfrac{3}{x^2-x-2}$.",
+  "choices": [
+   "$\\dfrac{1}{(x+1)(x+2)}$",
+   "$\\dfrac{1}{(x+1)(x-2)}$",
+   "$\\dfrac{1}{(x-1)(x-2)}$",
+   "$\\dfrac{x+10}{(x+1)(x-2)(x+2)}$",
+   "$\\dfrac{x-10}{(x-1)(x-2)(x+2)}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x^2-4=(x-2)(x+2)$, $x^2-x-2=(x-2)(x+1)$.",
+   "$\\dfrac{4(x+1)-3(x+2)}{(x-2)(x+2)(x+1)}=\\dfrac{x-2}{(x-2)(x+2)(x+1)}=\\dfrac1{(x+1)(x+2)}$"
+  ]
+ }
+}

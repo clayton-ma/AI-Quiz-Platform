@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The difference of the roots of the equation $2x^2-5x+k=0$ is $\\dfrac72$. Find $k$.",
+  "choices": [
+   "$-6$",
+   "$-3$",
+   "$-\\dfrac32$",
+   "$3$",
+   "$\\dfrac{51}{16}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha+\\beta=\\dfrac52$, $\\alpha\\beta=\\dfrac k2$; $(\\alpha-\\beta)^2=(\\alpha+\\beta)^2-4\\alpha\\beta$.",
+   "$\\dfrac{49}4=\\dfrac{25}4-2k\\Rightarrow k=-3$"
+  ]
+ }
+}

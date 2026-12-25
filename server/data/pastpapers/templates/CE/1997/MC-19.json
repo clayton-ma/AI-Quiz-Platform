@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDE$ is a regular pentagon and $ABF$ is an equilateral triangle. Find $\\theta$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "C": [
+     2.618,
+     1.9021
+    ],
+    "D": [
+     1,
+     3.0777
+    ],
+    "E": [
+     -0.618,
+     1.9021
+    ],
+    "F": [
+     1,
+     1.7321
+    ],
+    "P": [
+     1.409,
+     1.0237
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "B",
+     "to": "C",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$66^\\circ$",
+   "$84^\\circ$",
+   "$90^\\circ$",
+   "$96^\\circ$",
+   "$108^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "In the regular pentagon, $\\angle ABC=108^\\circ$ and $BA=BC$, so $\\angle BAC=36^\\circ$.",
+   "$\\angle ABF=60^\\circ$. Let $AC$ meet $BF$ at $P$: $\\angle APB=180^\\circ-36^\\circ-60^\\circ=84^\\circ$.",
+   "$\\theta=180^\\circ-84^\\circ=96^\\circ$"
+  ]
+ }
+}

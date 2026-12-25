@@ -1,0 +1,138 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0.6,
+     3
+    ],
+    "B": [
+     -1.0957,
+     0.2862
+    ],
+    "C": [
+     4.2298,
+     0.2862
+    ],
+    "D": [
+     3.8,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.0957,
+      0.2862
+     ],
+     "to": [
+      1.8333,
+      0.2862
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5671,
+      0.2862
+     ],
+     "to": [
+      4.2298,
+      0.2862
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      3.12
+     ],
+     "to": [
+      2.2,
+      2.88
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.1461,
+      1.5795
+     ],
+     "to": [
+      -0.3497,
+      1.7067
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "D",
+     "to": "B",
+     "label": "122°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "C",
+     "label": "70°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$52^\\circ$",
+   "$58^\\circ$",
+   "$61^\\circ$",
+   "$70^\\circ$",
+   "$81^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$AB=AD$, so $\\angle ADB=\\dfrac{180^\\circ-122^\\circ}{2}=29^\\circ$.",
+   "$AD\\parallel BC$: $\\angle DBC=\\angle ADB=29^\\circ$ (alternate angles).",
+   "$x=180^\\circ-29^\\circ-70^\\circ=81^\\circ$"
+  ]
+ }
+}

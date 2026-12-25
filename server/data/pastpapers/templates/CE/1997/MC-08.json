@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve $\\begin{cases}\\dfrac3x-y=1\\\\2y-\\dfrac1{2x}=1\\end{cases}$",
+  "choices": [
+   "$x=\\dfrac54$, $y=\\dfrac74$",
+   "$x=\\dfrac{11}4$, $y=\\dfrac1{11}$",
+   "$x=\\dfrac{11}4$, $y=\\dfrac{13}{22}$",
+   "$x=\\dfrac{11}6$, $y=\\dfrac7{11}$",
+   "$x=\\dfrac6{11}$, $y=\\dfrac7{11}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $u=\\dfrac1x$: $y=3u-1$ and $2y-\\dfrac u2=1$.",
+   "$6u-2-\\dfrac u2=1\\Rightarrow\\dfrac{11}2u=3\\Rightarrow u=\\dfrac6{11}$",
+   "$x=\\dfrac{11}6$, $y=\\dfrac{18}{11}-1=\\dfrac7{11}$"
+  ]
+ }
+}

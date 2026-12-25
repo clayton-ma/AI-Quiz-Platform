@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the interest on $\\$10000$ at $16\\%$ per annum for $2$ years, compounded half-yearly. Give the answer correct to the nearest dollar.",
+  "choices": [
+   "$\\$1664$",
+   "$\\$3456$",
+   "$\\$3605$",
+   "$\\$7424$",
+   "$\\$8106$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$8\\%$ per half-year for $4$ periods: amount $=10000(1.08)^4\\approx\\$13605$.",
+   "Interest $\\approx\\$13605-\\$10000=\\$3605$"
+  ]
+ }
+}

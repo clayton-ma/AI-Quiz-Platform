@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $2x^2+x+m$ is divisible by $x-2$, then it is also divisible by",
+  "choices": [
+   "$x+3$.",
+   "$2x-3$.",
+   "$2x+3$.",
+   "$2x-5$.",
+   "$2x+5$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Factor theorem: $2(2)^2+2+m=0\\Rightarrow m=-10$.",
+   "$2x^2+x-10=(x-2)(2x+5)$"
+  ]
+ }
+}

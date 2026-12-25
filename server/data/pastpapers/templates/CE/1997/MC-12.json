@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\sin\\theta+\\tan\\theta=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     4,
+     0
+    ],
+    "T": [
+     4,
+     2
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "T",
+     "to": "L",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      1.25
+     ],
+     "text": "c"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      1
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.35
+     ],
+     "text": "b"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac ac+\\dfrac ab$.",
+   "$\\dfrac ac+\\dfrac ba$.",
+   "$\\dfrac bc+\\dfrac ab$.",
+   "$\\dfrac bc+\\dfrac ba$.",
+   "$\\dfrac ca+\\dfrac ab$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$a$ is opposite $\\theta$, $b$ adjacent and $c$ the hypotenuse.",
+   "$\\sin\\theta+\\tan\\theta=\\dfrac ac+\\dfrac ab$"
+  ]
+ }
+}

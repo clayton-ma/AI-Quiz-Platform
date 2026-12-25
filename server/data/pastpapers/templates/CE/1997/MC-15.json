@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the area of $\\triangle ABC$ is $18$. Find $\\angle ABC$ correct to the nearest degree.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     10,
+     0
+    ],
+    "C": [
+     6.5298,
+     3.5997
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.7
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.2,
+      2.2
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$44^\\circ$",
+   "$46^\\circ$",
+   "$60^\\circ$",
+   "$69^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac12(10)(5)\\sin\\angle ABC=18\\Rightarrow\\sin\\angle ABC=0.72$",
+   "From the figure $\\angle ABC$ is acute: $\\angle ABC\\approx46^\\circ$"
+  ]
+ }
+}

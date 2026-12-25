@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$a$, $b$, $c$, $d$ are $4$ consecutive terms of a geometric sequence. Which of the following must be true?\nI. $b^2=ac$\nII. $\\dfrac ba=\\dfrac dc$\nIII. $\\dfrac da=\\left(\\dfrac cb\\right)^3$",
+  "choices": [
+   "II only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Let the common ratio be $r$: $b=ar$, $c=ar^2$, $d=ar^3$.",
+   "I: $a^2r^2=a\\cdot ar^2$. II: both $=r$. III: $\\dfrac da=r^3=\\left(\\dfrac cb\\right)^3$. All true."
+  ]
+ }
+}

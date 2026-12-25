@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangle. $CDE$ is a straight line and $AE\\parallel BD$. If the area of $ABCD$ is $24$ and $F$ is a point on $BC$ such that $BF:FC=3:1$, find the area of $\\triangle DEF$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     6,
+     2
+    ],
+    "E": [
+     6,
+     4
+    ],
+    "F": [
+     4.5,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      3.3,
+      3.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      3
+     ],
+     "to": [
+      6,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.3,
+      1.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      1
+     ],
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$6$",
+   "$8$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$ABDE$ is a parallelogram ($AE\\parallel BD$, $AB\\parallel DE$), so $DE=AB$.",
+   "$\\triangle DEF$ has base $DE=AB$ on line $CD$ and height $FC=\\dfrac14BC$.",
+   "Area $=\\dfrac12\\cdot AB\\cdot\\dfrac{BC}4=\\dfrac{24}{8}=3$"
+  ]
+ }
+}

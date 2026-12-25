@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AC$ is the angle bisector of $\\angle BAD$. Which of the following statements must be true?\nI. $\\triangle BCE\\sim\\triangle ADE$\nII. $\\triangle ABC\\sim\\triangle AED$\nIII. $\\triangle ABC\\sim\\triangle BDA$",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     0.3473,
+     1.9696
+    ],
+    "B": [
+     -1.8126,
+     -0.8452
+    ],
+    "C": [
+     -0.1743,
+     -1.9924
+    ],
+    "D": [
+     1.6383,
+     -1.1472
+    ],
+    "E": [
+     -0.0437,
+     -1
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: $\\angle CBE=\\angle CAD$ and $\\angle BCE=\\angle BDA$ (angles in the same segment): similar. True.",
+   "II: $\\angle BAC=\\angle EAD$ (bisector) and $\\angle ACB=\\angle ADB$ (same segment): similar. True.",
+   "III is not true in general (it needs extra equal angles)."
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AEB$ and $ADC$ are straight lines. $ED\\parallel BC$ and $ED:BC=2:3$. If the coordinates of $A$ and $B$ are $(4,7)$ and $(0,1)$ respectively, find the coordinates of $E$.",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     3.3333,
+     1.3333
+    ],
+    "E": [
+     0.6667,
+     1.3333
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6667,
+      1.3333
+     ],
+     "to": [
+      2.1333,
+      1.3333
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      1.3333
+     ],
+     "to": [
+      3.3333,
+      1.3333
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      4,
+      0
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\left(\\dfrac43,3\\right)$",
+   "$\\left(\\dfrac83,5\\right)$",
+   "$\\left(\\dfrac85,\\dfrac5{17}\\right)$",
+   "$\\left(\\dfrac{12}5,\\dfrac{23}5\\right)$",
+   "$\\left(\\dfrac87,\\dfrac{19}7\\right)$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle AED\\sim\\triangle ABC$, so $AE:AB=ED:BC=2:3$ and $AE:EB=2:1$.",
+   "$E=A+\\dfrac23(B-A)=\\left(4-\\dfrac83,7-4\\right)=\\left(\\dfrac43,3\\right)$"
+  ]
+ }
+}

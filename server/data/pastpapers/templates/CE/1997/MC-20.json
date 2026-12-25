@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $EC$ is the tangent to the circle at $C$. Find $\\angle CBD$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.9319,
+     0.5176
+    ],
+    "B": [
+     -1.8794,
+     -0.684
+    ],
+    "C": [
+     0.3473,
+     -1.9696
+    ],
+    "D": [
+     0.684,
+     1.8794
+    ],
+    "E": [
+     -2.0162,
+     -2.3864
+    ],
+    "Ax": [
+     -2.8475,
+     0.041
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "Ax",
+     "to": [
+      0.9456,
+      2.0156
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": [
+      1.726,
+      -1.7265
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "Ax",
+     "to": "B",
+     "label": "65°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "B",
+     "label": "40°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$40^\\circ$",
+   "$50^\\circ$",
+   "$65^\\circ$",
+   "$70^\\circ$",
+   "$75^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Alternate segment theorem: $\\angle BDC=\\angle BCE=40^\\circ$.",
+   "Exterior angle of the cyclic quadrilateral $ABCD$: $\\angle BCD=65^\\circ$.",
+   "$\\angle CBD=180^\\circ-40^\\circ-65^\\circ=75^\\circ$"
+  ]
+ }
+}

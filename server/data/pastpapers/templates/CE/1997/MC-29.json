@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{1}{\\sqrt2-1}-\\dfrac{1}{\\sqrt3-\\sqrt2}=$",
+  "choices": [
+   "$-1+\\sqrt3$.",
+   "$1-\\sqrt3$.",
+   "$-1+2\\sqrt2-\\sqrt3$.",
+   "$1-2\\sqrt2+\\sqrt3$.",
+   "$1+2\\sqrt2-\\sqrt3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Rationalize: $\\dfrac1{\\sqrt2-1}=\\sqrt2+1$ and $\\dfrac1{\\sqrt3-\\sqrt2}=\\sqrt3+\\sqrt2$.",
+   "Difference $=\\sqrt2+1-\\sqrt3-\\sqrt2=1-\\sqrt3$"
+  ]
+ }
+}

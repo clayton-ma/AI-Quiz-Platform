@@ -1,0 +1,174 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $BEA$ is a semicircle. $ABCD$ is a rectangle and $DC$ touches the semicircle at $E$. Find the area of the shaded region.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     12,
+     0
+    ],
+    "C": [
+     12,
+     6
+    ],
+    "D": [
+     0,
+     6
+    ],
+    "E": [
+     6,
+     6
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       0.0228,
+       0.5229
+      ],
+      [
+       0.0912,
+       1.0419
+      ],
+      [
+       0.2044,
+       1.5529
+      ],
+      [
+       0.3618,
+       2.0521
+      ],
+      [
+       0.5622,
+       2.5357
+      ],
+      [
+       0.8038,
+       3
+      ],
+      [
+       1.0851,
+       3.4415
+      ],
+      [
+       1.4037,
+       3.8567
+      ],
+      [
+       1.7574,
+       4.2426
+      ],
+      [
+       2.1433,
+       4.5963
+      ],
+      [
+       2.5585,
+       4.9149
+      ],
+      [
+       3,
+       5.1962
+      ],
+      [
+       3.4643,
+       5.4378
+      ],
+      [
+       3.9479,
+       5.6382
+      ],
+      [
+       4.4471,
+       5.7956
+      ],
+      [
+       4.9581,
+       5.9088
+      ],
+      [
+       5.4771,
+       5.9772
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       12,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      6,
+      0
+     ],
+     "r": 6,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.8
+     ],
+     "text": "12"
+    }
+   ]
+  },
+  "choices": [
+   "$9\\pi$",
+   "$18\\pi$",
+   "$36\\pi$",
+   "$36-9\\pi$",
+   "$36+9\\pi$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The radius is $6$ and $E=(6,6)$ taking $A$ as the origin. Diagonal $AC$: $y=\\dfrac x2$.",
+   "Left of $E$: quarter circle $9\\pi$ minus the area under $AC$ from $0$ to $6$ ($9$) gives $9\\pi-9$.",
+   "Right of $E$: between $y=6$ and $AC$ from $6$ to $12$: $\\dfrac12(6)(3)=9$. Total $9\\pi-9+9=9\\pi$."
+  ]
+ }
+}

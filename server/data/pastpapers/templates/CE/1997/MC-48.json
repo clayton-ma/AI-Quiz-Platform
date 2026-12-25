@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OXY$ is a sector with centre $O$. If $Z$ is the mid-point of $YO$, find area of $\\triangle OXZ$ : area of sector $OXY$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "O": [
+     4,
+     0
+    ],
+    "X": [
+     0.5359,
+     2
+    ],
+    "Y": [
+     0,
+     0
+    ],
+    "Z": [
+     2,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      4,
+      0
+     ],
+     "r": 4,
+     "from": 150,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "Y",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "X",
+     "to": "Z"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "X",
+     "to": "Y",
+     "label": "30°"
+    }
+   ]
+  },
+  "choices": [
+   "$1:2$",
+   "$2:\\sqrt3\\pi$",
+   "$2:3\\pi$",
+   "$3:2\\pi$",
+   "$3\\sqrt3:2\\pi$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the radius be $r$. $\\triangle OXZ=\\dfrac12\\cdot\\dfrac r2\\cdot r\\sin30^\\circ=\\dfrac{r^2}8$.",
+   "Sector $=\\dfrac{30}{360}\\pi r^2=\\dfrac{\\pi r^2}{12}$; ratio $=\\dfrac18:\\dfrac{\\pi}{12}=3:2\\pi$"
+  ]
+ }
+}

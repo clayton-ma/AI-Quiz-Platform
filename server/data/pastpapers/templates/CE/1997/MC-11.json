@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     200,
+     400,
+     500
+    ]
+   },
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "k": 500,
+   "a": 2,
+   "b": 3
+  },
+  "constraints": [
+   "a != b",
+   "abs((a*b*k/100) - (a*b*k^2/10000)) > 1e-9",
+   "abs((a*b*k/100) - (a*b*k^2/1000)) > 1e-9",
+   "abs((a*b*k/100) - (a*b*k)) > 1e-9",
+   "abs((a*b*k/100) - (a*b*k^2/100)) > 1e-9",
+   "abs((a*b*k^2/10000) - (a*b*k^2/1000)) > 1e-9",
+   "abs((a*b*k^2/10000) - (a*b*k)) > 1e-9",
+   "abs((a*b*k^2/10000) - (a*b*k^2/100)) > 1e-9",
+   "abs((a*b*k^2/1000) - (a*b*k)) > 1e-9",
+   "abs((a*b*k^2/1000) - (a*b*k^2/100)) > 1e-9",
+   "abs((a*b*k) - (a*b*k^2/100)) > 1e-9"
+  ],
+  "stem": "In a map of scale $1:{{k}}$, the length and breadth of a rectangular field are ${{a}}\\text{ cm}$ and ${{b}}\\text{ cm}$ respectively. Find the actual area of this field.",
+  "choices": [
+   {
+    "text": "${{a*b*k/100 | sep}}\\text{ m}^2$",
+    "value": "a*b*k/100"
+   },
+   {
+    "text": "${{a*b*k^2/10000 | sep}}\\text{ m}^2$",
+    "value": "a*b*k^2/10000"
+   },
+   {
+    "text": "${{a*b*k^2/1000 | sep}}\\text{ m}^2$",
+    "value": "a*b*k^2/1000"
+   },
+   {
+    "text": "${{a*b*k | sep}}\\text{ m}^2$",
+    "value": "a*b*k"
+   },
+   {
+    "text": "${{a*b*k^2/100 | sep}}\\text{ m}^2$",
+    "value": "a*b*k^2/100"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Actual sides: ${{a}}\\times{{k}}\\text{ cm}={{a*k/100}}\\text{ m}$ and ${{b}}\\times{{k}}\\text{ cm}={{b*k/100}}\\text{ m}$.",
+   "Area $={{a*k/100}}\\times{{b*k/100}}={{a*b*k^2/10000 | sep}}\\text{ m}^2$"
+  ]
+ }
+}

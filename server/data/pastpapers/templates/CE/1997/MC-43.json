@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0\\le\\theta\\le2\\pi$, how many roots does the equation $\\tan\\theta(\\tan\\theta-2)=0$ have?",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\tan\\theta=0$: $\\theta=0,\\pi,2\\pi$ ($3$ roots).",
+   "$\\tan\\theta=2$: one root in each of the first and third quadrants ($2$ roots). Total $5$."
+  ]
+ }
+}

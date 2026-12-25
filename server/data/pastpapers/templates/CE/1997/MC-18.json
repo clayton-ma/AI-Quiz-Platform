@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $BCA$ is a semicircle. If $AC=6$ and $CB=4$, find the area of the semicircle.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     -3.605551275463989,
+     0
+    ],
+    "B": [
+     3.605551275463989,
+     0
+    ],
+    "C": [
+     1.3868,
+     3.3282
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3.6056,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac52\\pi$",
+   "$\\dfrac{13}2\\pi$",
+   "$10\\pi$",
+   "$13\\pi$",
+   "$26\\pi$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACB=90^\\circ$ (angle in a semicircle), so $AB^2=6^2+4^2=52$.",
+   "$r^2=\\dfrac{52}4=13$; area $=\\dfrac12\\pi(13)=\\dfrac{13}2\\pi$"
+  ]
+ }
+}

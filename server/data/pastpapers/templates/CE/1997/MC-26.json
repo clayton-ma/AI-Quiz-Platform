@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "a": 2
+  },
+  "stem": "In a test, there are $3$ questions. For each question, the probability that John correctly answers it is ${{texfrac(a, 5)}}$. Find the probability that he gets exactly $2$ questions correct.",
+  "choices": [
+   "$\\dfrac23$",
+   "${{texfrac(a^2, 25)}}$",
+   "${{texfrac(3*a^2, 25)}}$",
+   "${{texfrac(a^2*(5 - a), 125)}}$",
+   "${{texfrac(3*a^2*(5 - a), 125)}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The wrong question can be any of the $3$ questions.",
+   "P $=3\\left({{texfrac(a, 5)}}\\right)^2\\left({{texfrac(5 - a, 5)}}\\right)={{texfrac(3*a^2*(5 - a), 125)}}$"
+  ]
+ }
+}

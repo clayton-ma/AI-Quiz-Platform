@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $CD=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.2,
+     0
+    ],
+    "C": [
+     2.2,
+     2.2
+    ],
+    "D": [
+     -1.5214,
+     3.2627
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "α"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D",
+     "label": "β"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C",
+     "label": "γ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      1.1
+     ],
+     "text": "r"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{r\\sin\\beta}{\\sin\\alpha\\sin\\gamma}$.",
+   "$\\dfrac{r\\sin\\beta}{\\cos\\alpha\\sin\\gamma}$.",
+   "$\\dfrac{r\\sin\\alpha\\sin\\beta}{\\sin\\gamma}$.",
+   "$\\dfrac{r\\cos\\alpha\\sin\\beta}{\\sin\\gamma}$.",
+   "$\\dfrac{r\\sin\\beta}{\\sin\\alpha}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In right-angled $\\triangle ABC$: $AC=\\dfrac{r}{\\sin\\alpha}$.",
+   "Sine rule in $\\triangle ACD$: $\\dfrac{CD}{\\sin\\beta}=\\dfrac{AC}{\\sin\\gamma}\\Rightarrow CD=\\dfrac{r\\sin\\beta}{\\sin\\alpha\\sin\\gamma}$"
+  ]
+ }
+}

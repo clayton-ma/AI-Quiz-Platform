@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following lines is perpendicular to the line $\\dfrac x2+\\dfrac y3=1$?",
+  "choices": [
+   "$3x+2y=1$",
+   "$3x-2y=1$",
+   "$2x+3y=1$",
+   "$2x-3y=1$",
+   "$\\dfrac x2-\\dfrac y3=1$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac x2+\\dfrac y3=1\\Rightarrow y=-\\dfrac32x+3$: slope $-\\dfrac32$.",
+   "A perpendicular line has slope $\\dfrac23$: $2x-3y=1$ (slope $\\dfrac23$)."
+  ]
+ }
+}

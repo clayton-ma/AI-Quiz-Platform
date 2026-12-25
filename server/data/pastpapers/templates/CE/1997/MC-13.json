@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $\\theta$ correct to the nearest degree.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     7,
+     0
+    ],
+    "T": [
+     4.1429,
+     2.7994
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "R",
+     "to": "L",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.7,
+      1.9
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.9,
+      1.7
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -0.4
+     ],
+     "text": "7"
+    }
+   ]
+  },
+  "choices": [
+   "$78^\\circ$",
+   "$91^\\circ$",
+   "$102^\\circ$",
+   "$114^\\circ$",
+   "$125^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Cosine rule: $\\cos\\theta=\\dfrac{5^2+4^2-7^2}{2(5)(4)}=-\\dfrac15$",
+   "$\\theta\\approx101.5^\\circ\\approx102^\\circ$"
+  ]
+ }
+}

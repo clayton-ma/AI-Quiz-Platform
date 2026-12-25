@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is/are an identity/identities?\nI. $x^2=4$\nII. $(2x+3)^2=4x^2+12x+9$\nIII. $(x+1)^2=x^2+1$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "An identity is true for every value of $x$.",
+   "I holds only for $x=\\pm2$; III holds only for $x=0$; II is true for all $x$ (expansion). Only II."
+  ]
+ }
+}

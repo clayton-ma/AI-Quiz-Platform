@@ -1,0 +1,204 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the rocket model consists of three parts. Parts I and III can be joined together to form a right circular cone. Part II is a right cylinder. Find the volume of the rocket model.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "view": [
+    -2.6,
+    5.2,
+    -0.9,
+    7.4
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       7
+      ],
+      [
+       -0.4,
+       6
+      ],
+      [
+       0.4,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       6
+      ],
+      [
+       0.4,
+       6
+      ],
+      [
+       0.4,
+       2
+      ],
+      [
+       -0.4,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.4,
+       2
+      ],
+      [
+       0.4,
+       2
+      ],
+      [
+       1.2,
+       0
+      ],
+      [
+       -1.2,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      6.35
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      4
+     ],
+     "text": "II"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.9
+     ],
+     "text": "III"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.7,
+      6.5
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.7,
+      4
+     ],
+     "text": "20 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.7,
+      1
+     ],
+     "text": "10 cm"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.2,
+      -0.45
+     ],
+     "to": [
+      1.2,
+      -0.45
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.75
+     ],
+     "text": "12 cm"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.8,
+       4.2
+      ],
+      [
+       2.6,
+       1.2
+      ],
+      [
+       5,
+       1.2
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.4,
+      3.2
+     ],
+     "to": [
+      4.2,
+      3.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      3.5
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      2.1
+     ],
+     "text": "III"
+    }
+   ]
+  },
+  "choices": [
+   "$260\\pi\\text{ cm}^3$",
+   "$360\\pi\\text{ cm}^3$",
+   "$620\\pi\\text{ cm}^3$",
+   "$720\\pi\\text{ cm}^3$",
+   "$900\\pi\\text{ cm}^3$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Parts I and III form a cone of height $5+10=15\\text{ cm}$ and base radius $6\\text{ cm}$: volume $\\dfrac13\\pi(6)^2(15)=180\\pi$.",
+   "The cylinder's radius is the radius of the cone $5\\text{ cm}$ from the top: $6\\times\\dfrac5{15}=2\\text{ cm}$. Volume $\\pi(2)^2(20)=80\\pi$.",
+   "Total $=260\\pi\\text{ cm}^3$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=3x^2+bx+1$ and $f(x)=f(-x)$, then $f(-3)=$",
+  "choices": [
+   "$-26$.",
+   "$0$.",
+   "$3$.",
+   "$25$.",
+   "$28$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$3x^2+bx+1=3x^2-bx+1$ for all $x\\Rightarrow b=0$.",
+   "$f(-3)=3(9)+1=28$"
+  ]
+ }
+}

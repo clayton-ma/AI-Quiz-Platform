@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 3,
+   "d": 2
+  },
+  "constraints": [
+   "abs((a + 50*d) - (25*(a + 50*d))) > 1e-9",
+   "abs((a + 50*d) - (50*a + 1275*d)) > 1e-9",
+   "abs((a + 50*d) - (50*a + 1300*d)) > 1e-9",
+   "abs((a + 50*d) - (2*(50*a + 1275*d))) > 1e-9",
+   "abs((25*(a + 50*d)) - (50*a + 1275*d)) > 1e-9",
+   "abs((25*(a + 50*d)) - (50*a + 1300*d)) > 1e-9",
+   "abs((25*(a + 50*d)) - (2*(50*a + 1275*d))) > 1e-9",
+   "abs((50*a + 1275*d) - (50*a + 1300*d)) > 1e-9",
+   "abs((50*a + 1275*d) - (2*(50*a + 1275*d))) > 1e-9",
+   "abs((50*a + 1300*d) - (2*(50*a + 1275*d))) > 1e-9"
+  ],
+  "stem": "The $n$-th term of an arithmetic sequence is ${{a}}+{{d}}n$. Find the sum of the first $50$ terms of the sequence.",
+  "choices": [
+   {
+    "text": "${{a + 50*d}}$",
+    "value": "a + 50*d"
+   },
+   {
+    "text": "${{25*(a + 50*d)}}$",
+    "value": "25*(a + 50*d)"
+   },
+   {
+    "text": "${{50*a + 1275*d}}$",
+    "value": "50*a + 1275*d"
+   },
+   {
+    "text": "${{50*a + 1300*d}}$",
+    "value": "50*a + 1300*d"
+   },
+   {
+    "text": "${{2*(50*a + 1275*d)}}$",
+    "value": "2*(50*a + 1275*d)"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "First term $={{a + d}}$, $50$th term $={{a + 50*d}}$.",
+   "Sum $=\\dfrac{50}{2}({{a + d}}+{{a + 50*d}})={{50*a + 1275*d}}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "There are $1200$ students in a school, of which $640$ are boys and $560$ are girls. If $55\\%$ of the boys and $40\\%$ of the girls wear glasses, what percentage of students in the school wear glasses?",
+  "choices": [
+   "$47\\%$",
+   "$47.5\\%$",
+   "$48\\%$",
+   "$52\\%$",
+   "$53\\%$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Boys with glasses $=0.55\\times640=352$; girls $=0.4\\times560=224$.",
+   "Percentage $=\\dfrac{352+224}{1200}\\times100\\%=48\\%$"
+  ]
+ }
+}

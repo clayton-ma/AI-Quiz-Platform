@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find the coordinates of the mid-point of $AB$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -7.6,
+    4,
+    -4,
+    40
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     -6,
+     36
+    ],
+    "B": [
+     1,
+     1
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "function",
+     "y": "x^2",
+     "domain": [
+      -6.3,
+      2.6
+     ]
+    },
+    {
+     "type": "function",
+     "y": "-5*x + 6",
+     "domain": [
+      -6.8,
+      1.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      36
+     ],
+     "text": "y = x²"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      9
+     ],
+     "text": "y = −5x + 6"
+    }
+   ]
+  },
+  "choices": [
+   "$\\left(-\\dfrac72,\\dfrac{35}2\\right)$",
+   "$\\left(-\\dfrac52,\\dfrac{25}4\\right)$",
+   "$\\left(-\\dfrac52,\\dfrac{37}2\\right)$",
+   "$\\left(\\dfrac52,\\dfrac{13}2\\right)$",
+   "$\\left(\\dfrac72,\\dfrac{35}2\\right)$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x^2=-5x+6\\Rightarrow(x+6)(x-1)=0$, so $A=(-6,36)$ and $B=(1,1)$.",
+   "Mid-point $=\\left(\\dfrac{-6+1}2,\\dfrac{36+1}2\\right)=\\left(-\\dfrac52,\\dfrac{37}2\\right)$"
+  ]
+ }
+}

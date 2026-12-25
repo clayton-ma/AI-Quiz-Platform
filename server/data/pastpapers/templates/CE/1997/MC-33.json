@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a<b<0$, then which of the following must be true?\nI. $a^2<b^2$\nII. $ab<a^2$\nIII. $\\dfrac1a<\\dfrac1b$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Try $a=-2$, $b=-1$: I gives $4<1$ (false); III gives $-\\dfrac12<-1$ (false).",
+   "II: $a^2-ab=a(a-b)$ is (negative)(negative) $>0$, so $ab<a^2$ always. Only II."
+  ]
+ }
+}

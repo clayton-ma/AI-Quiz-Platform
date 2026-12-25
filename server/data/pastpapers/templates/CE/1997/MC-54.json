@@ -1,0 +1,161 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "p < q",
+   "abs((p^2) - (q^2 - p^2)) > 1e-9",
+   "abs((p^2) - (p*q)) > 1e-9",
+   "abs((p^2) - ((p^2 + q^2)/2)) > 1e-9",
+   "abs((p^2) - (q^2)) > 1e-9",
+   "abs((q^2 - p^2) - (p*q)) > 1e-9",
+   "abs((q^2 - p^2) - ((p^2 + q^2)/2)) > 1e-9",
+   "abs((q^2 - p^2) - (q^2)) > 1e-9",
+   "abs((p*q) - ((p^2 + q^2)/2)) > 1e-9",
+   "abs((p*q) - (q^2)) > 1e-9",
+   "abs(((p^2 + q^2)/2) - (q^2)) > 1e-9"
+  ],
+  "stem": "In the figure, $AB\\parallel DC$. If the areas of $\\triangle ABE$ and $\\triangle CDE$ are ${{p^2}}$ and ${{q^2}}$ respectively, find the area of $\\triangle BCE$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     1,
+     1.6
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3.8,
+     0
+    ],
+    "D": [
+     5.3,
+     2.4
+    ],
+    "E": [
+     2.12,
+     0.96
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.55,
+      0.88
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0.8
+     ],
+     "to": [
+      1,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      0
+     ],
+     "to": [
+      4.625,
+      1.32
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.55,
+      1.2
+     ],
+     "to": [
+      5.3,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{p^2}}$",
+    "value": "p^2"
+   },
+   {
+    "text": "${{q^2 - p^2}}$",
+    "value": "q^2 - p^2"
+   },
+   {
+    "text": "${{p*q}}$",
+    "value": "p*q"
+   },
+   {
+    "text": "${{(p^2 + q^2)/2}}$",
+    "value": "(p^2 + q^2)/2"
+   },
+   {
+    "text": "${{q^2}}$",
+    "value": "q^2"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\triangle ABE\\sim\\triangle CDE$ with area ratio ${{p^2}}:{{q^2}}$, so $AE:EC={{p}}:{{q}}$.",
+   "$\\triangle ABE$ and $\\triangle BCE$ have the same height from $B$: $\\triangle BCE={{p^2}}\\times\\dfrac{ {{q}} }{ {{p}} }={{p*q}}$"
+  ]
+ }
+}

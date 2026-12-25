@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$9-a^2-b^2+2ab=$",
+  "choices": [
+   "$(3-a-b)(3-a+b)$.",
+   "$(3-a-b)(3+a-b)$.",
+   "$(3-a-b)(3+a+b)$.",
+   "$(3-a+b)(3+a-b)$.",
+   "$(3-a+b)(3+a+b)$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$9-(a^2-2ab+b^2)=3^2-(a-b)^2$",
+   "$=(3-a+b)(3+a-b)$"
+  ]
+ }
+}

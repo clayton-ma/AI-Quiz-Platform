@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\log(x+a)=2$, then $x=$",
+  "choices": [
+   "$2-a$.",
+   "$100-a$.",
+   "$\\dfrac{100}{a}$.",
+   "$2-\\log a$.",
+   "$100-\\log a$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x+a=10^2=100$",
+   "$x=100-a$"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find the area of $\\triangle ABC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -4.2,
+    7.6,
+    -1,
+    6.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     3,
+     5
+    ],
+    "B": [
+     -2,
+     1
+    ],
+    "C": [
+     5,
+     1
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      5.4
+     ],
+     "text": "A(3, 5)"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.2,
+      1.3
+     ],
+     "text": "B(−2, 1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2,
+      0.7
+     ],
+     "text": "C(5, 1)"
+    }
+   ]
+  },
+  "choices": [
+   "$6$",
+   "$7.5$",
+   "$14$",
+   "$17.5$",
+   "$28$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$BC$ is horizontal with length $5-(-2)=7$; the height from $A$ is $5-1=4$.",
+   "Area $=\\dfrac12(7)(4)=14$"
+  ]
+ }
+}
