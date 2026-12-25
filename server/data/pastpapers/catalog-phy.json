@@ -7836,7 +7836,7 @@
   "section": "A",
   "qno": 1,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-01.png",
   "sortKey": 20162
@@ -7851,7 +7851,7 @@
   "section": "A",
   "qno": 2,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-02.png",
   "sortKey": 20162
@@ -7866,7 +7866,7 @@
   "section": "A",
   "qno": 3,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-03.png",
   "sortKey": 20162
@@ -7881,7 +7881,7 @@
   "section": "A",
   "qno": 4,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-04.png",
   "sortKey": 20162
@@ -7896,7 +7896,7 @@
   "section": "A",
   "qno": 5,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-05.png",
   "sortKey": 20162
@@ -7911,7 +7911,7 @@
   "section": "A",
   "qno": 6,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-06.png",
   "sortKey": 20162
@@ -7926,7 +7926,7 @@
   "section": "A",
   "qno": 7,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-07.png",
   "sortKey": 20162
@@ -7941,7 +7941,7 @@
   "section": "A",
   "qno": 8,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-08.png",
   "sortKey": 20162
@@ -7956,7 +7956,7 @@
   "section": "A",
   "qno": 9,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-09.png",
   "sortKey": 20162
@@ -7971,7 +7971,7 @@
   "section": "A",
   "qno": 10,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-10.png",
   "sortKey": 20162
@@ -7986,7 +7986,7 @@
   "section": "A",
   "qno": 11,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-11.png",
   "sortKey": 20162
@@ -8001,7 +8001,7 @@
   "section": "A",
   "qno": 12,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-12.png",
   "sortKey": 20162
@@ -8016,7 +8016,7 @@
   "section": "A",
   "qno": 13,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-13.png",
   "sortKey": 20162
@@ -8031,7 +8031,7 @@
   "section": "A",
   "qno": 14,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-14.png",
   "sortKey": 20162
@@ -8046,7 +8046,7 @@
   "section": "A",
   "qno": 15,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-15.png",
   "sortKey": 20162
@@ -8061,7 +8061,7 @@
   "section": "A",
   "qno": 16,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-16.png",
   "sortKey": 20162
@@ -8076,7 +8076,7 @@
   "section": "A",
   "qno": 17,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-17.png",
   "sortKey": 20162
@@ -8091,7 +8091,7 @@
   "section": "A",
   "qno": 18,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-18.png",
   "sortKey": 20162
@@ -8106,7 +8106,7 @@
   "section": "A",
   "qno": 19,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-19.png",
   "sortKey": 20162
@@ -8121,7 +8121,7 @@
   "section": "A",
   "qno": 20,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-20.png",
   "sortKey": 20162
@@ -8136,7 +8136,7 @@
   "section": "A",
   "qno": 21,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-21.png",
   "sortKey": 20162
@@ -8151,7 +8151,7 @@
   "section": "A",
   "qno": 22,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-22.png",
   "sortKey": 20162
@@ -8166,7 +8166,7 @@
   "section": "A",
   "qno": 23,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-23.png",
   "sortKey": 20162
@@ -8181,7 +8181,7 @@
   "section": "A",
   "qno": 24,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-24.png",
   "sortKey": 20162
@@ -8196,7 +8196,7 @@
   "section": "A",
   "qno": 25,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-25.png",
   "sortKey": 20162
@@ -8211,7 +8211,7 @@
   "section": "A",
   "qno": 26,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-26.png",
   "sortKey": 20162
@@ -8226,7 +8226,7 @@
   "section": "A",
   "qno": 27,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-27.png",
   "sortKey": 20162
@@ -8241,7 +8241,7 @@
   "section": "A",
   "qno": 28,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-28.png",
   "sortKey": 20162
@@ -8256,7 +8256,7 @@
   "section": "A",
   "qno": 29,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2016/1A-29.png",
   "sortKey": 20162
@@ -8271,7 +8271,7 @@
   "section": "A",
   "qno": 30,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-30.png",
   "sortKey": 20162
@@ -8286,7 +8286,7 @@
   "section": "A",
   "qno": 31,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2016/1A-31.png",
   "sortKey": 20162
@@ -8301,7 +8301,7 @@
   "section": "A",
   "qno": 32,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2016/1A-32.png",
   "sortKey": 20162
@@ -8316,7 +8316,7 @@
   "section": "A",
   "qno": 33,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2016/1A-33.png",
   "sortKey": 20162
@@ -9078,7 +9078,7 @@
   "section": "A",
   "qno": 1,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-01.png",
   "sortKey": 20182
@@ -9093,7 +9093,7 @@
   "section": "A",
   "qno": 2,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-02.png",
   "sortKey": 20182
@@ -9108,7 +9108,7 @@
   "section": "A",
   "qno": 3,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-03.png",
   "sortKey": 20182
@@ -9123,7 +9123,7 @@
   "section": "A",
   "qno": 4,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-04.png",
   "sortKey": 20182
@@ -9138,7 +9138,7 @@
   "section": "A",
   "qno": 5,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-05.png",
   "sortKey": 20182
@@ -9153,7 +9153,7 @@
   "section": "A",
   "qno": 6,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-06.png",
   "sortKey": 20182
@@ -9168,7 +9168,7 @@
   "section": "A",
   "qno": 7,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-07.png",
   "sortKey": 20182
@@ -9183,7 +9183,7 @@
   "section": "A",
   "qno": 8,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-08.png",
   "sortKey": 20182
@@ -9198,7 +9198,7 @@
   "section": "A",
   "qno": 9,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-09.png",
   "sortKey": 20182
@@ -9213,7 +9213,7 @@
   "section": "A",
   "qno": 10,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-10.png",
   "sortKey": 20182
@@ -9228,7 +9228,7 @@
   "section": "A",
   "qno": 11,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-11.png",
   "sortKey": 20182
@@ -9243,7 +9243,7 @@
   "section": "A",
   "qno": 12,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-12.png",
   "sortKey": 20182
@@ -9258,7 +9258,7 @@
   "section": "A",
   "qno": 13,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-13.png",
   "sortKey": 20182
@@ -9273,7 +9273,7 @@
   "section": "A",
   "qno": 14,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-14.png",
   "sortKey": 20182
@@ -9288,7 +9288,7 @@
   "section": "A",
   "qno": 15,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-15.png",
   "sortKey": 20182
@@ -9303,7 +9303,7 @@
   "section": "A",
   "qno": 16,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-16.png",
   "sortKey": 20182
@@ -9318,7 +9318,7 @@
   "section": "A",
   "qno": 17,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-17.png",
   "sortKey": 20182
@@ -9333,7 +9333,7 @@
   "section": "A",
   "qno": 18,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-18.png",
   "sortKey": 20182
@@ -9348,7 +9348,7 @@
   "section": "A",
   "qno": 19,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-19.png",
   "sortKey": 20182
@@ -9363,7 +9363,7 @@
   "section": "A",
   "qno": 20,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-20.png",
   "sortKey": 20182
@@ -9378,7 +9378,7 @@
   "section": "A",
   "qno": 21,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-21.png",
   "sortKey": 20182
@@ -9393,7 +9393,7 @@
   "section": "A",
   "qno": 22,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-22.png",
   "sortKey": 20182
@@ -9408,7 +9408,7 @@
   "section": "A",
   "qno": 23,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-23.png",
   "sortKey": 20182
@@ -9423,7 +9423,7 @@
   "section": "A",
   "qno": 24,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-24.png",
   "sortKey": 20182
@@ -9438,7 +9438,7 @@
   "section": "A",
   "qno": 25,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-25.png",
   "sortKey": 20182
@@ -9453,7 +9453,7 @@
   "section": "A",
   "qno": 26,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-26.png",
   "sortKey": 20182
@@ -9468,7 +9468,7 @@
   "section": "A",
   "qno": 27,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [],
   "image": "PHY/DSE/2018/1A-27.png",
   "sortKey": 20182
@@ -9483,7 +9483,7 @@
   "section": "A",
   "qno": 28,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-28.png",
   "sortKey": 20182
@@ -9498,7 +9498,7 @@
   "section": "A",
   "qno": 29,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-29.png",
   "sortKey": 20182
@@ -9513,7 +9513,7 @@
   "section": "A",
   "qno": 30,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-30.png",
   "sortKey": 20182
@@ -9528,7 +9528,7 @@
   "section": "A",
   "qno": 31,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [],
   "image": "PHY/DSE/2018/1A-31.png",
   "sortKey": 20182
@@ -9543,7 +9543,7 @@
   "section": "A",
   "qno": 32,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [],
   "image": "PHY/DSE/2018/1A-32.png",
   "sortKey": 20182
@@ -9558,7 +9558,7 @@
   "section": "A",
   "qno": 33,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [],
   "image": "PHY/DSE/2018/1A-33.png",
   "sortKey": 20182
@@ -9740,7 +9740,7 @@
   "section": "A",
   "qno": 1.1,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "AST"
   ],
@@ -9757,7 +9757,7 @@
   "section": "A",
   "qno": 1.2,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "AST"
   ],
@@ -9774,7 +9774,7 @@
   "section": "A",
   "qno": 1.3,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "AST"
   ],
@@ -9791,7 +9791,7 @@
   "section": "A",
   "qno": 1.4,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "AST"
   ],
@@ -9808,7 +9808,7 @@
   "section": "A",
   "qno": 1.5,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "AST"
   ],
@@ -9825,7 +9825,7 @@
   "section": "A",
   "qno": 1.6,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "AST"
   ],
@@ -9842,7 +9842,7 @@
   "section": "A",
   "qno": 1.7,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "AST"
   ],
@@ -9859,7 +9859,7 @@
   "section": "A",
   "qno": 1.8,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "AST"
   ],
@@ -9893,7 +9893,7 @@
   "section": "B",
   "qno": 2.1,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "ATW"
   ],
@@ -9910,7 +9910,7 @@
   "section": "B",
   "qno": 2.2,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "ATW"
   ],
@@ -9927,7 +9927,7 @@
   "section": "B",
   "qno": 2.3,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "ATW"
   ],
@@ -9944,7 +9944,7 @@
   "section": "B",
   "qno": 2.4,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "ATW"
   ],
@@ -9961,7 +9961,7 @@
   "section": "B",
   "qno": 2.5,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "ATW"
   ],
@@ -9978,7 +9978,7 @@
   "section": "B",
   "qno": 2.6,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "ATW"
   ],
@@ -9995,7 +9995,7 @@
   "section": "B",
   "qno": 2.7,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "ATW"
   ],
@@ -10012,7 +10012,7 @@
   "section": "B",
   "qno": 2.8,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "ATW"
   ],
@@ -10046,7 +10046,7 @@
   "section": "C",
   "qno": 3.1,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "ENE"
   ],
@@ -10063,7 +10063,7 @@
   "section": "C",
   "qno": 3.2,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "ENE"
   ],
@@ -10080,7 +10080,7 @@
   "section": "C",
   "qno": 3.3,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "ENE"
   ],
@@ -10097,7 +10097,7 @@
   "section": "C",
   "qno": 3.4,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "ENE"
   ],
@@ -10114,7 +10114,7 @@
   "section": "C",
   "qno": 3.5,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "ENE"
   ],
@@ -10131,7 +10131,7 @@
   "section": "C",
   "qno": 3.6,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "ENE"
   ],
@@ -10148,7 +10148,7 @@
   "section": "C",
   "qno": 3.7,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "ENE"
   ],
@@ -10165,7 +10165,7 @@
   "section": "C",
   "qno": 3.8,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "ENE"
   ],
@@ -10199,7 +10199,7 @@
   "section": "D",
   "qno": 4.1,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "MED"
   ],
@@ -10216,7 +10216,7 @@
   "section": "D",
   "qno": 4.2,
   "type": "MC",
-  "answer": null,
+  "answer": "D",
   "topics": [
    "MED"
   ],
@@ -10233,7 +10233,7 @@
   "section": "D",
   "qno": 4.3,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "MED"
   ],
@@ -10250,7 +10250,7 @@
   "section": "D",
   "qno": 4.4,
   "type": "MC",
-  "answer": null,
+  "answer": "C",
   "topics": [
    "MED"
   ],
@@ -10267,7 +10267,7 @@
   "section": "D",
   "qno": 4.5,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "MED"
   ],
@@ -10284,7 +10284,7 @@
   "section": "D",
   "qno": 4.6,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "MED"
   ],
@@ -10301,7 +10301,7 @@
   "section": "D",
   "qno": 4.7,
   "type": "MC",
-  "answer": null,
+  "answer": "B",
   "topics": [
    "MED"
   ],
@@ -10318,7 +10318,7 @@
   "section": "D",
   "qno": 4.8,
   "type": "MC",
-  "answer": null,
+  "answer": "A",
   "topics": [
    "MED"
   ],
