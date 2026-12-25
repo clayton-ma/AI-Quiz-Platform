@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "Y": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "V0": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "U": {
+    "expr": "p*Y + 1"
+   },
+   "s": {
+    "expr": "sqrt(U)"
+   },
+   "D": {
+    "expr": "(2/3*(s^3 - 1) - 2*(s - 1))/p^2"
+   }
+  },
+  "original": {
+   "p": 4,
+   "Y": 2,
+   "V0": 3
+  },
+  "constraints": [
+   "isInteger(s)",
+   "U <= 49"
+  ],
+  "stem": "The rate of change of the value $V$ (in million dollars) of a flat is given by $\\dfrac{dV}{dt}=\\dfrac{t}{\\sqrt{ {{p}}t+1}}$, where $t$ is the number of years since the beginning of 2012. The value of the flat is ${{V0}}$ million dollars at the beginning of 2012.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "text": "Find the percentage change in the value of the flat from the beginning of 2012 to the beginning of ${{2012+Y}}$.",
+    "answer": "${{D/V0*100|sf(4)}}\\%$",
+    "steps": [
+     "Let $u={{p}}t+1$, so $du={{p}}\\,dt$ and $t=\\dfrac{u-1}{ {{p}} }$; $t=0\\Rightarrow u=1$, $t={{Y}}\\Rightarrow u={{U}}$.",
+     "Change in value $=\\displaystyle\\int_0^{ {{Y}} }\\frac{t}{\\sqrt{ {{p}}t+1}}dt=\\frac{1}{ {{p^2}} }\\int_1^{ {{U}} }\\left(u^{\\frac{1}{2}}-u^{-\\frac{1}{2}}\\right)du=\\frac{1}{ {{p^2}} }\\left[\\frac{2}{3}u^{\\frac{3}{2}}-2u^{\\frac{1}{2}}\\right]_1^{ {{U}} }={{D|frac}}$ (million dollars)",
+     "Percentage change $=\\dfrac{ {{D|frac}} }{ {{V0}} }\\times 100\\%\\approx {{D/V0*100|sf(4)}}\\%$"
+    ]
+   }
+  ]
+ }
+}

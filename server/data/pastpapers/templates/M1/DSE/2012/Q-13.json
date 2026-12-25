@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.5,
+     3
+    ],
+    "step": 0.1
+   },
+   "p": {
+    "expr": "1 - poissoncdf(lam, 1)"
+   },
+   "q4": {
+    "expr": "poissoncdf(lam, 4) - poissoncdf(lam, 1)"
+   },
+   "t10": {
+    "expr": "exp(-3*lam)*lam^10*13/1152"
+   }
+  },
+  "original": {
+   "lam": 2.3
+  },
+  "stem": "Drunk driving is against the law in a city. The police set up an inspection block at the entrance of a certain highway at night in order to arrest drunk drivers. From past experience, the number of drunk drivers arrested follows a Poisson distribution with mean ${{lam}}$ per hour.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that at least 2 drunk drivers are arrested in a certain hour.",
+    "answer": "${{p|dp(4)}}$",
+    "steps": [
+     "$P(X\\ge 2)=1-e^{-{{lam}}}-e^{-{{lam}}}({{lam}})\\approx {{p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Given that at least 2 drunk drivers are arrested in a certain hour, find the probability that not more than 4 drunk drivers are arrested.",
+    "answer": "${{q4/p|dp(4)}}$",
+    "steps": [
+     "$P(X\\le 4\\mid X\\ge 2)=\\dfrac{P(2\\le X\\le 4)}{P(X\\ge 2)}=\\dfrac{e^{-{{lam}}}\\left(\\frac{ {{lam}}^2}{2!}+\\frac{ {{lam}}^3}{3!}+\\frac{ {{lam}}^4}{4!}\\right)}{ {{p|dp(4)}} }\\approx {{q4/p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "In a certain week, the police sets up an inspection block for three nights, all at the same period from 1:00 am to 2:00 am. It is known that the numbers of drunk drivers arrested in different nights are independent. Find the probability that the third night is the first night to have at least 2 drunk drivers arrested.",
+    "answer": "${{(1-p)^2*p|dp(4)}}$",
+    "steps": [
+     "Probability $=(1-{{p|dp(4)}})^2({{p|dp(4)}})\\approx {{(1-p)^2*p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Find the probability that at least 2 drunk drivers are arrested in each of the 3 nights and there are totally 10 drunk drivers arrested.",
+    "answer": "${{t10|dp(4)}}$",
+    "steps": [
+     "With at least 2 each night and 10 in total, the numbers for the three nights are a rearrangement of $(2,2,6)$, $(2,3,5)$, $(2,4,4)$ or $(3,3,4)$: $3$, $6$, $3$ and $3$ arrangements.",
+     "Probability $=e^{-{{3*lam}}}({{lam}})^{10}\\left(\\dfrac{3}{2!\\,2!\\,6!}+\\dfrac{6}{2!\\,3!\\,5!}+\\dfrac{3}{2!\\,4!\\,4!}+\\dfrac{3}{3!\\,3!\\,4!}\\right)=e^{-{{3*lam}}}({{lam}})^{10}\\cdot\\dfrac{13}{1152}\\approx {{t10|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

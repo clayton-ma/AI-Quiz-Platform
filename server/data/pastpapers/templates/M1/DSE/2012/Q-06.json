@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "int": [
+     50,
+     75
+    ]
+   },
+   "sig": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "n": {
+    "choice": [
+     25,
+     36,
+     49,
+     64,
+     100
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "z": {
+    "expr": "d*sqrt(n)/sig"
+   },
+   "x": {
+    "int": [
+     "round(0.15*n)",
+     "round(0.6*n)"
+    ]
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1-ph)/n)"
+   }
+  },
+  "original": {
+   "mu": 67,
+   "sig": 15,
+   "n": 36,
+   "d": 3,
+   "x": 9
+  },
+  "constraints": [
+   "isInteger(z*100)",
+   "z >= 0.5",
+   "z <= 2.5"
+  ],
+  "stem": "The weights (in kg) of the students in a school can be modelled by the normal distribution with mean ${{mu}}$ and standard deviation ${{sig}}$. A random sample of ${{n}}$ students is taken.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the mean weight of the ${{n}}$ students is over ${{mu+d}}$ kg.",
+    "answer": "${{0.5 - ztable(z)|dp(4)}}$",
+    "steps": [
+     "$\\bar X\\sim N\\left({{mu}},\\ \\dfrac{ {{sig}}^2}{ {{n}} }\\right)$",
+     "$P(\\bar X>{{mu+d}})=P\\left(Z>\\dfrac{ {{mu+d}}-{{mu}} }{ {{sig}}/\\sqrt{ {{n}} }}\\right)=P(Z>{{z|dp(2)}})=0.5-{{ztable(z)|dp(4)}}={{0.5 - ztable(z)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "It is found that ${{x}}$ students in the sample like French fries. Find an approximate 95% confidence interval for the proportion of students in the school who like French fries.",
+    "answer": "$({{ph - 1.96*se|dp(4)}},\\ {{ph + 1.96*se|dp(4)}})$",
+    "steps": [
+     "$\\hat p=\\dfrac{ {{x}} }{ {{n}} }\\approx {{ph|sf(4)}}$",
+     "$\\left(\\hat p-1.96\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{ {{n}} }},\\ \\hat p+1.96\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{ {{n}} }}\\right)\\approx({{ph - 1.96*se|dp(4)}},\\ {{ph + 1.96*se|dp(4)}})$"
+    ]
+   }
+  ]
+ }
+}

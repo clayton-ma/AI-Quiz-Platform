@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Rp": {
+    "int": [
+     60,
+     85
+    ]
+   },
+   "m1": {
+    "int": [
+     55,
+     65
+    ]
+   },
+   "s1": {
+    "choice": [
+     8,
+     10,
+     12
+    ]
+   },
+   "m2": {
+    "real": [
+     30,
+     40
+    ],
+    "step": 0.2
+   },
+   "s2": {
+    "choice": [
+     10,
+     12,
+     15
+    ]
+   },
+   "c": {
+    "int": [
+     40,
+     50
+    ]
+   },
+   "z1": {
+    "expr": "round((m1 - c)/s1, 2)"
+   },
+   "z2": {
+    "expr": "round((c - m2)/s2, 2)"
+   },
+   "pR": {
+    "expr": "Rp/100*(0.5 + ztable(z1))"
+   },
+   "pN": {
+    "expr": "(1 - Rp/100)*(0.5 - ztable(z2))"
+   },
+   "pp": {
+    "expr": "pR + pN"
+   },
+   "q": {
+    "expr": "pN/pp"
+   }
+  },
+  "original": {
+   "Rp": 73,
+   "m1": 59,
+   "s1": 10,
+   "m2": 35.2,
+   "s2": 12,
+   "c": 43
+  },
+  "constraints": [
+   "m1 > c",
+   "z2 > 0.2",
+   "z2 < 1.5"
+  ],
+  "stem": "Among the students sitting for a Mathematics test, ${{Rp}}\\%$ of them had revised before the test. For those who had revised, their scores are real numbers which can be modelled by $N({{m1}}, {{s1}}^2)$; and for those who had not revised, their scores are real numbers which can be modelled by $N({{m2}}, {{s2}}^2)$. Students who scored at least ${{c}}$ passed the test.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that a randomly selected student passed the test.",
+    "answer": "${{pp|dp(4)}}$",
+    "steps": [
+     "Revised: $P(X\\ge {{c}})=P\\left(Z\\ge\\dfrac{ {{c}}-{{m1}} }{ {{s1}} }\\right)=P(Z\\ge -{{z1|dp(2)}})=0.5+{{ztable(z1)|dp(4)}}$",
+     "Not revised: $P(Y\\ge {{c}})=P\\left(Z\\ge\\dfrac{ {{c}}-{{m2}} }{ {{s2}} }\\right)=P(Z\\ge {{z2|dp(2)}})=0.5-{{ztable(z2)|dp(4)}}$",
+     "P(passed) $={{Rp/100}}({{0.5 + ztable(z1)|dp(4)}})+{{1 - Rp/100}}({{0.5 - ztable(z2)|dp(4)}})\\approx {{pp|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Given that a randomly selected student passed the test, find the probability that he had not revised before the test.",
+    "answer": "${{q|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{ {{1 - Rp/100}}({{0.5 - ztable(z2)|dp(4)}})}{ {{pp|dp(4)}} }\\approx {{q|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Ten students are randomly selected among those who passed the test. Find the probability that exactly four of them had not revised before the test.",
+    "answer": "${{binompdf(10, q, 4)|dp(4)}}$",
+    "steps": [
+     "Probability $=C^{10}_4({{q|dp(4)}})^4(1-{{q|dp(4)}})^6\\approx {{binompdf(10, q, 4)|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

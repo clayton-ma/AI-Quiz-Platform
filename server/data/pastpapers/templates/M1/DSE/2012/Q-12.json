@@ -1,0 +1,150 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     8,
+     9,
+     10,
+     12
+    ]
+   },
+   "L": {
+    "list": [
+     30,
+     75
+    ],
+    "length": 16
+   },
+   "xb": {
+    "expr": "sum(L)/16"
+   },
+   "conf": {
+    "choice": [
+     90,
+     95
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "W": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "nmin": {
+    "expr": "floor((2*z*sig/W)^2) + 1"
+   },
+   "mu": {
+    "real": [
+     45,
+     55
+    ],
+    "step": 0.5
+   },
+   "c": {
+    "int": [
+     60,
+     75
+    ]
+   },
+   "zc": {
+    "expr": "round((c - mu)/sig, 2)"
+   },
+   "p": {
+    "expr": "0.5 - ztable(zc)"
+   },
+   "kk": {
+    "choice": [
+     4,
+     5,
+     6
+    ]
+   },
+   "NN": {
+    "int": [
+     15,
+     25
+    ]
+   }
+  },
+  "original": {
+   "sig": 9,
+   "L": [
+    56,
+    36,
+    48,
+    63,
+    57,
+    41,
+    50,
+    43,
+    56,
+    55,
+    62,
+    46,
+    55,
+    69,
+    38,
+    50
+   ],
+   "conf": 90,
+   "W": 6,
+   "mu": 51.5,
+   "c": 65,
+   "kk": 5,
+   "NN": 20
+  },
+  "constraints": [
+   "zc >= 1",
+   "zc <= 2",
+   "abs(xb - mu) < 6"
+  ],
+  "stem": "A company provides cable-car service for tourists. Tourists complain that the waiting time for the cable-car is too long. From past experience, the waiting time (in minutes) of a randomly selected tourist follows a normal distribution with mean $\\mu$ and standard deviation ${{sig}}$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "The customer service manager of the company conducts a survey on the waiting time to estimate $\\mu$. A random sample of 16 tourists is taken and their waiting times are recorded as below: $${{L[1]}}\\quad {{L[2]}}\\quad {{L[3]}}\\quad {{L[4]}}\\quad {{L[5]}}\\quad {{L[6]}}\\quad {{L[7]}}\\quad {{L[8]}}$$ $${{L[9]}}\\quad {{L[10]}}\\quad {{L[11]}}\\quad {{L[12]}}\\quad {{L[13]}}\\quad {{L[14]}}\\quad {{L[15]}}\\quad {{L[16]}}$$ Construct a ${{conf}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{xb - z*sig/4|dp(4)}},\\ {{xb + z*sig/4|dp(4)}})$",
+    "steps": [
+     "Sample mean $=\\dfrac{ {{sum(L)}} }{16}={{xb}}$",
+     "A ${{conf}}\\%$ confidence interval: $\\left({{xb}}-{{z}}\\cdot\\dfrac{ {{sig}} }{\\sqrt{16}},\\ {{xb}}+{{z}}\\cdot\\dfrac{ {{sig}} }{\\sqrt{16}}\\right)\\approx({{xb - z*sig/4|dp(4)}},\\ {{xb + z*sig/4|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the least sample size to be taken such that the width of the ${{conf}}\\%$ confidence interval for $\\mu$ is less than ${{W}}$ minutes.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "$2\\left({{z}}\\cdot\\dfrac{ {{sig}} }{\\sqrt n}\\right)<{{W}}$, so $\\sqrt n>\\dfrac{2({{z}})({{sig}})}{ {{W}} }$ and $n>{{(2*z*sig/W)^2|dp(4)}}$.",
+     "The least sample size is ${{nmin}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Suppose that $\\mu={{mu}}$. The customer service manager of the company interviews tourists and will give a coupon to a tourist whose waiting time is more than ${{c}}$ minutes. Find the probability that he gives less than 2 coupons to the first 10 tourists interviewed.",
+    "answer": "${{binomcdf(10, p, 1)|dp(4)}}$",
+    "steps": [
+     "P(a tourist waits more than ${{c}}$ minutes) $=P\\left(Z>\\dfrac{ {{c}}-{{mu}} }{ {{sig}} }\\right)\\approx P(Z>{{zc|dp(2)}})={{p|dp(4)}}$",
+     "P(less than 2 coupons) $=(1-{{p|dp(4)}})^{10}+C^{10}_1(1-{{p|dp(4)}})^9({{p|dp(4)}})\\approx {{binomcdf(10, p, 1)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find the probability that the ${{kk}}$th coupon is given to the ${{NN}}$th tourist interviewed.",
+    "answer": "${{combinations(NN-1, kk-1)*p^kk*(1-p)^(NN-kk)|sfz(2)}}$",
+    "steps": [
+     "The ${{NN}}$th tourist gets a coupon, and exactly ${{kk-1}}$ of the first ${{NN-1}}$ tourists do.",
+     "Probability $=C^{ {{NN-1}} }_{ {{kk-1}} }(1-{{p|dp(4)}})^{ {{NN-kk}} }({{p|dp(4)}})^{ {{kk-1}} }\\cdot {{p|dp(4)}}\\approx {{combinations(NN-1, kk-1)*p^kk*(1-p)^(NN-kk)|sfz(2)}}$"
+    ]
+   }
+  ]
+ }
+}

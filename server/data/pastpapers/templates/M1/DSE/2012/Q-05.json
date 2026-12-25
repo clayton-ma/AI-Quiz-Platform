@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "c0": {
+    "expr": "1/k^2 + m/k + m^2/2"
+   }
+  },
+  "original": {
+   "k": 2,
+   "b": 1,
+   "m": 1
+  },
+  "stem": "The slope of the tangent to a curve $S$ at any point $(x, y)$ on $S$ is given by $\\dfrac{dy}{dx}=e^{ {{k|coef}}x}$. Let $L$ be the tangent to $S$ at the point $A(0, {{b}})$ on $S$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of $S$.",
+    "answer": "$y={{texfrac(1, k)}}e^{ {{k|coef}}x}{{b - 1/k|sfrac}}$",
+    "steps": [
+     "$y=\\displaystyle\\int e^{ {{k|coef}}x}dx={{texfrac(1, k)}}e^{ {{k|coef}}x}+C$",
+     "$A(0, {{b}})$ lies on $S$: ${{b}}={{texfrac(1, k)}}+C$, so $C={{b - 1/k|frac}}$ and $S:\\ y={{texfrac(1, k)}}e^{ {{k|coef}}x}{{b - 1/k|sfrac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the equation of $L$.",
+    "answer": "$y=x+{{b}}$",
+    "steps": [
+     "At $A(0, {{b}})$, $\\dfrac{dy}{dx}=e^0=1$, so $L:\\ y-{{b}}=1(x-0)$, i.e. $y=x+{{b}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find the area of the region bounded by $S$, $L$ and the line $x={{m}}$.",
+    "answer": "$\\dfrac{e^{ {{k*m}} }}{ {{k^2}} }-{{c0|frac}}$ (${{exp(k*m)/k^2 - c0|dp(4)}}$)",
+    "steps": [
+     "Area $=\\displaystyle\\int_0^{ {{m}} }\\left[\\left({{texfrac(1, k)}}e^{ {{k|coef}}x}{{b - 1/k|sfrac}}\\right)-(x+{{b}})\\right]dx=\\int_0^{ {{m}} }\\left({{texfrac(1, k)}}e^{ {{k|coef}}x}-{{texfrac(1, k)}}-x\\right)dx$",
+     "$=\\left[{{texfrac(1, k^2)}}e^{ {{k|coef}}x}-{{texfrac(1, k)}}x-\\dfrac{x^2}{2}\\right]_0^{ {{m}} }=\\dfrac{e^{ {{k*m}} }}{ {{k^2}} }-{{c0|frac}}\\approx {{exp(k*m)/k^2 - c0|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

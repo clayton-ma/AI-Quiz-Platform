@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E6": {
+    "expr": "0.25*(exp(-1/2)/sqrt(1) + exp(-4/2)/sqrt(4) + 2*(exp(-1.5/2)/sqrt(1.5) + exp(-2/2)/sqrt(2) + exp(-2.5/2)/sqrt(2.5) + exp(-3/2)/sqrt(3) + exp(-3.5/2)/sqrt(3.5)))"
+   },
+   "A": {
+    "expr": "ztable(2) - ztable(1)"
+   }
+  },
+  "original": {},
+  "stem": "Let $I=\\displaystyle\\int_1^4\\frac{1}{\\sqrt t}e^{-\\frac{t}{2}}dt$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "Use the trapezoidal rule with 6 sub-intervals to estimate $I$.",
+    "answer": "$I\\approx {{E6|dp(4)}}$",
+    "steps": [
+     "$h=0.5$: $I\\approx\\dfrac{0.5}{2}\\left[f(1)+f(4)+2\\left(f(1.5)+f(2)+f(2.5)+f(3)+f(3.5)\\right)\\right]$, where $f(t)=\\dfrac{1}{\\sqrt t}e^{-\\frac{t}{2}}$",
+     "$\\approx {{E6|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Is the estimate in (a)(i) an over-estimate or under-estimate? Justify your answer.",
+    "answer": "An over-estimate",
+    "steps": [
+     "$f(t)=t^{-\\frac{1}{2}}e^{-\\frac{t}{2}}$, $f'(t)=-\\dfrac{1}{2}t^{-\\frac{3}{2}}e^{-\\frac{t}{2}}-\\dfrac{1}{2}t^{-\\frac{1}{2}}e^{-\\frac{t}{2}}$",
+     "$f''(t)=e^{-\\frac{t}{2}}\\left(\\dfrac{3}{4}t^{-\\frac{5}{2}}+\\dfrac{1}{2}t^{-\\frac{3}{2}}+\\dfrac{1}{4}t^{-\\frac{1}{2}}\\right)>0$ for $1\\le t\\le 4$.",
+     "The graph is concave upwards, so the trapezoidal rule gives an over-estimate."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Using a suitable substitution, show that $I=2\\displaystyle\\int_1^2 e^{-\\frac{x^2}{2}}dx$.",
+    "answer": "",
+    "steps": [
+     "Let $t=x^2$, $dt=2x\\,dx$; $t=1\\Rightarrow x=1$, $t=4\\Rightarrow x=2$.",
+     "$I=\\displaystyle\\int_1^2\\frac{1}{x}e^{-\\frac{x^2}{2}}\\,2x\\,dx=2\\int_1^2 e^{-\\frac{x^2}{2}}dx$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Using the above results and the Standard Normal Distribution Table, show that $\\pi<3.25$.",
+    "answer": "",
+    "steps": [
+     "From the table, $\\displaystyle\\frac{1}{\\sqrt{2\\pi}}\\int_1^2 e^{-\\frac{x^2}{2}}dx=0.4772-0.3413=0.1359$.",
+     "So $I=2\\sqrt{2\\pi}(0.1359)$, and by (a), $2\\sqrt{2\\pi}(0.1359)<{{E6|dp(4)}}$.",
+     "$\\sqrt{2\\pi}<\\dfrac{ {{E6|dp(4)}} }{0.2718}$, so $\\pi<\\dfrac{1}{2}\\left(\\dfrac{ {{E6|dp(4)}} }{0.2718}\\right)^2\\approx {{(E6/0.2718)^2/2|dp(4)}}<3.25$"
+    ]
+   }
+  ]
+ }
+}

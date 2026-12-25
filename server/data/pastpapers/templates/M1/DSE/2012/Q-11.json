@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pk": {
+    "choice": [
+     20,
+     25,
+     30,
+     35,
+     40
+    ]
+   },
+   "sb": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "b": {
+    "expr": "sb^2"
+   },
+   "u": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "Rm": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "num": {
+    "expr": "(u+1)^2 + b"
+   },
+   "den": {
+    "expr": "u^2 + b"
+   },
+   "g": {
+    "expr": "gcd(num, den)"
+   }
+  },
+  "original": {
+   "Pk": 35,
+   "sb": 5,
+   "u": 5,
+   "Rm": 6
+  },
+  "constraints": [
+   "sb < Pk - 5"
+  ],
+  "stem": "In a research of the radiation intensity of a city, an expert modelled the rate of change of the radiation intensity $R$ (in suitable units) by $$\\frac{dR}{dt}=\\frac{a({{Pk-5}}-t)+10}{(t-{{Pk}})^2+b}$$ where $t$ $(0\\le t\\le T)$ is the number of days elapsed since the start of the research, $a$, $b$ and $T$ are positive constants. It is known that the intensity increased to the greatest value of ${{Rm}}$ units at $t={{Pk}}$, and then decreased to the level as at the start of the research at $t=T$. Moreover, the decrease of the intensity from $t={{Pk+u}}$ to $t={{Pk+u+1}}$ is $\\ln\\dfrac{ {{num/g}} }{ {{den/g}} }$ units.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the value of $a$.",
+    "answer": "$a=2$",
+    "steps": [
+     "At $t={{Pk}}$ the intensity is greatest, so $\\dfrac{dR}{dt}=0$: $a({{Pk-5}}-{{Pk}})+10=0$, i.e. $a=2$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Find the value of $T$.",
+    "answer": "$T={{2*Pk}}$",
+    "steps": [
+     "$\\dfrac{dR}{dt}=\\dfrac{2({{Pk-5}}-t)+10}{(t-{{Pk}})^2+b}=\\dfrac{-2(t-{{Pk}})}{(t-{{Pk}})^2+b}$. Let $u=(t-{{Pk}})^2+b$, $du=2(t-{{Pk}})dt$.",
+     "$R=\\displaystyle\\int\\frac{-2(t-{{Pk}})}{(t-{{Pk}})^2+b}dt=-\\ln\\left[(t-{{Pk}})^2+b\\right]+C$",
+     "$R(T)=R(0)$: $(T-{{Pk}})^2+b=(0-{{Pk}})^2+b$, so $T-{{Pk}}=\\pm {{Pk}}$ and $T={{2*Pk}}$ ($T=0$ rejected)."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "Express $R$ in terms of $t$.",
+    "answer": "$R=-\\ln\\left[(t-{{Pk}})^2+{{b}}\\right]+{{Rm}}+\\ln {{b}}$",
+    "steps": [
+     "$R({{Pk+u}})-R({{Pk+u+1}})=\\ln\\left[{{(u+1)^2}}+b\\right]-\\ln\\left[{{u^2}}+b\\right]=\\ln\\dfrac{ {{num/g}} }{ {{den/g}} }$",
+     "$\\dfrac{ {{(u+1)^2}}+b}{ {{u^2}}+b}=\\dfrac{ {{num/g}} }{ {{den/g}} }$, so $b={{b}}$.",
+     "$R({{Pk}})={{Rm}}$: $-\\ln {{b}}+C={{Rm}}$, so $C={{Rm}}+\\ln {{b}}$ and $R=-\\ln\\left[(t-{{Pk}})^2+{{b}}\\right]+{{Rm}}+\\ln {{b}}$."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 4,
+    "text": "For $0\\le t\\le {{Pk}}$, when would the rate of change of the radiation intensity attain its greatest value?",
+    "answer": "$t={{Pk - sb}}$",
+    "steps": [
+     "$\\dfrac{dR}{dt}=\\dfrac{-2(t-{{Pk}})}{(t-{{Pk}})^2+{{b}}}$, $\\dfrac{d^2R}{dt^2}=\\dfrac{-2\\left[(t-{{Pk}})^2+{{b}}\\right]+4(t-{{Pk}})^2}{\\left[(t-{{Pk}})^2+{{b}}\\right]^2}=\\dfrac{2\\left[(t-{{Pk}})^2-{{b}}\\right]}{\\left[(t-{{Pk}})^2+{{b}}\\right]^2}$",
+     "$\\dfrac{d^2R}{dt^2}=0$ when $t-{{Pk}}=\\pm {{sb}}$, i.e. $t={{Pk - sb}}$ ($t={{Pk + sb}}$ rejected).",
+     "$\\dfrac{d^2R}{dt^2}>0$ for $0\\le t<{{Pk - sb}}$ and $<0$ for ${{Pk - sb}}<t\\le {{Pk}}$, so the rate of change is greatest at $t={{Pk - sb}}$."
+    ]
+   }
+  ]
+ }
+}

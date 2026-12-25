@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.2,
+     3
+    ],
+    "step": 0.1
+   },
+   "p0": {
+    "expr": "round(exp(-lam), 4)"
+   },
+   "p3": {
+    "expr": "poissoncdf(lam, 2)"
+   },
+   "p6": {
+    "expr": "poissoncdf(2*lam, 2)"
+   }
+  },
+  "original": {
+   "lam": 1.8
+  },
+  "stem": "The number of goals scored in a randomly selected match by a football team follows a Poisson distribution with mean $\\lambda$. The probability that the team scores no goals in a match is ${{p0|dp(4)}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the value of $\\lambda$ correct to 1 decimal place.",
+    "answer": "$\\lambda={{lam|dp(1)}}$",
+    "steps": [
+     "$e^{-\\lambda}={{p0|dp(4)}}$, so $\\lambda=-\\ln {{p0|dp(4)}}\\approx {{-log(p0)|dp(4)}}\\approx {{lam|dp(1)}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the team scores less than 3 goals in a match.",
+    "answer": "${{p3|dp(4)}}$",
+    "steps": [
+     "$P(X<3)=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2!}\\right)\\approx {{p3|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "It is known that the numbers of goals scored by the team in any two matches are independent. Find the probability that the team totally scores less than 3 goals in two randomly selected matches.",
+    "answer": "${{p6|dp(4)}}$",
+    "steps": [
+     "The total number of goals in two matches follows a Poisson distribution with mean $2({{lam}})={{2*lam}}$.",
+     "Probability $=e^{-{{2*lam}}}\\left(1+{{2*lam}}+\\dfrac{ {{2*lam}}^2}{2!}\\right)\\approx {{p6|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
