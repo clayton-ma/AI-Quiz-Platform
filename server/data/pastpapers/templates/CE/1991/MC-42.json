@@ -1,0 +1,59 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     3,
+     5,
+     6
+    ]
+   },
+   "p": {
+    "choice": [
+     20,
+     30,
+     40
+    ]
+   },
+   "q": {
+    "choice": [
+     50,
+     60
+    ]
+   }
+  },
+  "original": {
+   "m": 3,
+   "p": 40,
+   "q": 50
+  },
+  "constraints": [
+   "q > p",
+   "abs((m*(q-p)/(100-q)) - (m*(q-p)/100)) > 1e-9",
+   "abs((m*(q-p)/(100-q)) - (m*q/200)) > 1e-9",
+   "abs((m*(q-p)/(100-q)) - (m*(q-p)/(100-q)*2.5)) > 1e-9",
+   "abs((m*(q-p)/(100-q)) - (m*(q-p)/(100-q)*6.25)) > 1e-9",
+   "abs((m*(q-p)/100) - (m*q/200)) > 1e-9",
+   "abs((m*(q-p)/100) - (m*(q-p)/(100-q)*2.5)) > 1e-9",
+   "abs((m*(q-p)/100) - (m*(q-p)/(100-q)*6.25)) > 1e-9",
+   "abs((m*q/200) - (m*(q-p)/(100-q)*2.5)) > 1e-9",
+   "abs((m*q/200) - (m*(q-p)/(100-q)*6.25)) > 1e-9",
+   "abs((m*(q-p)/(100-q)*2.5) - (m*(q-p)/(100-q)*6.25)) > 1e-9"
+  ],
+  "stem": "${{m}}\\text{ kg}$ of a solution contains ${{p}}\\%$ of alcohol by weight. How much alcohol should be added to obtain a solution containing ${{q}}\\%$ of alcohol by weight?",
+  "choices": [
+   "${{m*(q-p)/100 | sf(3)}}\\text{ kg}$",
+   "${{m*(q-p)/(100-q) | sf(3)}}\\text{ kg}$",
+   "${{m*q/200 | sf(3)}}\\text{ kg}$",
+   "${{m*(q-p)/(100-q)*2.5 | sf(3)}}\\text{ kg}$",
+   "${{m*(q-p)/(100-q)*6.25 | sf(3)}}\\text{ kg}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Alcohol present $={{m*p/100 | sf(3)}}\\text{ kg}$. Add $w\\text{ kg}$: $\\dfrac{ {{m*p/100 | sf(3)}}+w}{ {{m}}+w}={{q/100}}$.",
+   "$w=\\dfrac{ {{m}}({{q}}-{{p}})}{100-{{q}}}={{m*(q-p)/(100-q) | sf(3)}}\\text{ kg}$"
+  ]
+ }
+}

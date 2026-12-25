@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac1a:\\dfrac1b=2:3$ and $a:c=4:1$, then $a:b:c=$",
+  "choices": [
+   "$12:8:3$",
+   "$8:3:2$",
+   "$4:6:1$",
+   "$2:3:8$",
+   "$2:3:4$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac ba=\\dfrac23$, so $a:b=3:2=12:8$; $a:c=4:1=12:3$.",
+   "$a:b:c=12:8:3$"
+  ]
+ }
+}

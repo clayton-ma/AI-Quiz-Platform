@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. Find $a+c$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P1": [
+     -1.8271,
+     0.8135
+    ],
+    "P2": [
+     -1.4142,
+     -1.4142
+    ],
+    "P3": [
+     0.7815,
+     -1.841
+    ]
+   },
+   "labels": [
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "P1",
+      "O",
+      "P3",
+      "P2"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "P1",
+     "from": "P2",
+     "to": "O",
+     "label": "a"
+    },
+    {
+     "type": "angle",
+     "at": "P2",
+     "from": "P3",
+     "to": "P1",
+     "label": "b"
+    },
+    {
+     "type": "angle",
+     "at": "P3",
+     "from": "O",
+     "to": "P2",
+     "label": "c"
+    }
+   ]
+  },
+  "choices": [
+   "$b$",
+   "$2b$",
+   "$180^\\circ-b$",
+   "$360^\\circ-b$",
+   "$360^\\circ-2b$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The angle at the centre standing on the same arc as $b$ is the reflex angle $2b$, so the angle of the quadrilateral at $O$ is $360^\\circ-2b$.",
+   "Angle sum: $a+b+c+(360^\\circ-2b)=360^\\circ\\Rightarrow a+c=b$"
+  ]
+ }
+}

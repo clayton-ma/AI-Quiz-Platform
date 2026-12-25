@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x,y,z$ are in G.P., which of the following **must** be true?\nI. $x+3,\\ y+3,\\ z+3$ are in G.P.\nII. $3x,\\ 3y,\\ 3z$ are in G.P.\nIII. $x^2,\\ y^2,\\ z^2$ are in G.P.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$y^2=xz$. II: $(3y)^2=9xz=(3x)(3z)$. True. III: $(y^2)^2=x^2z^2$. True.",
+   "I: e.g. $1,2,4$ gives $4,5,7$, not a G.P. Answer: II and III only."
+  ]
+ }
+}

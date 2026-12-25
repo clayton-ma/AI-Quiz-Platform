@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "An equilateral triangle and a square have equal perimeters. $\\dfrac{\\text{Area of the triangle}}{\\text{Area of the square}}=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1.7321
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.6,
+       0.1
+      ],
+      [
+       4.1,
+       0.1
+      ],
+      [
+       4.1,
+       1.6
+      ],
+      [
+       2.6,
+       1.6
+      ]
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{9\\sqrt3}{16}$",
+   "$\\dfrac{\\sqrt3}4$",
+   "$\\dfrac{\\sqrt3}3$",
+   "$\\dfrac{4\\sqrt3}9$",
+   "$1$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the perimeter be $12$: the triangle has side $4$ (area $4\\sqrt3$), the square has side $3$ (area $9$).",
+   "Ratio $=\\dfrac{4\\sqrt3}9$"
+  ]
+ }
+}

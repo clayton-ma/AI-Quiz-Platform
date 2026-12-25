@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\angle A=30^\\circ$ and $\\angle B=120^\\circ$. The ratio of the altitudes of the triangle $ABC$ from $A$ and from $B$ is",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.5,
+     1.4434
+    ],
+    "C": [
+     5,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      2.5,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": [
+      1.25,
+      2.1651
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      1.25,
+      2.1651
+     ],
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      1.25,
+      2.1651
+     ],
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ],
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      2.5,
+      0
+     ],
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      2.5,
+      1.4434
+     ],
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "B",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "label": "120°"
+    }
+   ]
+  },
+  "choices": [
+   "$2:1$",
+   "$\\sqrt3:1$",
+   "$\\sqrt2:1$",
+   "$1:\\sqrt2$",
+   "$1:\\sqrt3$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Area $=\\dfrac12a\\,h_A=\\dfrac12b\\,h_B$, so $h_A:h_B=b:a=\\sin B:\\sin A$.",
+   "$=\\sin120^\\circ:\\sin30^\\circ=\\dfrac{\\sqrt3}2:\\dfrac12=\\sqrt3:1$"
+  ]
+ }
+}

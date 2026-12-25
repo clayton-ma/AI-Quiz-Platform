@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     -4,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     7
+    ]
+   }
+  },
+  "original": {
+   "p": -2,
+   "q": 6
+  },
+  "constraints": [
+   "p != 0",
+   "p != q",
+   "p + q != 0",
+   "q - p != 0",
+   "abs((p) - (q)) > 1e-9",
+   "abs((p) - (-q)) > 1e-9",
+   "abs((p) - (p+q)) > 1e-9",
+   "abs((q) - (-q)) > 1e-9",
+   "abs((q) - (p+q)) > 1e-9",
+   "abs((-q) - (p+q)) > 1e-9"
+  ],
+  "stem": "If $p(x^2-x)+q(x^2+x)={{p+q}}x^2{{q-p | sc}}x$, find $p$ and $q$.",
+  "choices": [
+   "$p={{p+q}}$, $q={{q-p}}$",
+   "$p={{p-q}}$, $q={{p+q}}$",
+   "$p={{p}}$, $q={{q}}$",
+   "$p={{-p}}$, $q={{q}}$",
+   "$p={{q}}$, $q={{p}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Comparing coefficients: $p+q={{p+q}}$ and $q-p={{q-p}}$.",
+   "$q={{q}}$, $p={{p}}$"
+  ]
+ }
+}

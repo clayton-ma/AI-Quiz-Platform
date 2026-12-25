@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\overset\\frown{AB}:\\overset\\frown{BC}:\\overset\\frown{CD}:\\overset\\frown{DE}:\\overset\\frown{EA}=1:2:3:4:5$. Find $\\theta$ $(=\\angle ACE)$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.8794,
+     -0.684
+    ],
+    "B": [
+     -1.4387,
+     -1.3893
+    ],
+    "C": [
+     0.0698,
+     -1.9988
+    ],
+    "D": [
+     1.9225,
+     -0.5513
+    ],
+    "E": [
+     0.3473,
+     1.9696
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "A",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$36^\\circ$",
+   "$60^\\circ$",
+   "$72^\\circ$",
+   "$120^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$1+2+3+4+5=15$ parts make $360^\\circ$, so one part is $24^\\circ$ and $\\overset\\frown{EA}=5\\times24^\\circ=120^\\circ$.",
+   "$\\theta=\\dfrac12\\times120^\\circ=60^\\circ$ (angle at circumference)"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$P$ sold an article to $Q$ at a profit of $25\\%$. $Q$ sold it to $R$ also at a profit of $25\\%$. If $Q$ gained $\\$500$, how much did $P$ gain?",
+  "choices": [
+   "$\\$250$",
+   "$\\$320$",
+   "$\\$333$",
+   "$\\$400$",
+   "$\\$500$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $P$'s cost be $\\$c$. $Q$ paid $1.25c$ and gained $0.25\\times1.25c=500\\Rightarrow c=1600$.",
+   "$P$ gained $0.25\\times1600=\\$400$"
+  ]
+ }
+}

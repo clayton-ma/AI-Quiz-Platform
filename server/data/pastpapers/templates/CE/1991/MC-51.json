@@ -1,0 +1,119 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     85,
+     110
+    ]
+   }
+  },
+  "original": {
+   "t": 95
+  },
+  "constraints": [
+   "abs((t-80) - (t-60)) > 1e-9",
+   "abs((t-80) - (t-55)) > 1e-9",
+   "abs((t-80) - (t-50)) > 1e-9",
+   "abs((t-80) - (t-45)) > 1e-9",
+   "abs((t-60) - (t-55)) > 1e-9",
+   "abs((t-60) - (t-50)) > 1e-9",
+   "abs((t-60) - (t-45)) > 1e-9",
+   "abs((t-55) - (t-50)) > 1e-9",
+   "abs((t-55) - (t-45)) > 1e-9",
+   "abs((t-50) - (t-45)) > 1e-9",
+   "t - 60 > 15"
+  ],
+  "stem": "In the figure, $ABC$ and $CDE$ are equilateral triangles and $\\angle BEC={{t}}^\\circ$. Find $\\angle ADE$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     1.5,
+     2.5981
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     3.501,
+     1.8698
+    ],
+    "E": [
+     1.6312,
+     1.3688
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "C",
+     "label": "{{t}}°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   "${{t-80}}^\\circ$",
+   "${{t-60}}^\\circ$",
+   "${{t-55}}^\\circ$",
+   "${{t-50}}^\\circ$",
+   "${{t-45}}^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$CA=CB$, $CD=CE$ and $\\angle ACD=60^\\circ-\\angle ACE=\\angle BCE$, so $\\triangle ACD\\cong\\triangle BCE$ (SAS).",
+   "$\\angle ADC=\\angle BEC={{t}}^\\circ$, so $\\angle ADE=\\angle ADC-\\angle EDC={{t}}^\\circ-60^\\circ={{t-60}}^\\circ$"
+  ]
+ }
+}

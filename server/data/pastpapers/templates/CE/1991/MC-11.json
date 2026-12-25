@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     5,
+     10,
+     15,
+     20
+    ]
+   },
+   "q": {
+    "choice": [
+     4,
+     6,
+     8,
+     12
+    ]
+   }
+  },
+  "original": {
+   "p": 10,
+   "q": 8
+  },
+  "constraints": [
+   "abs(((1-(1-p/100)*(1-q/100))*100) - (p+q)) > 1e-9",
+   "abs(((1-(1-p/100)*(1-q/100))*100) - (p+q-1)) > 1e-9",
+   "abs(((1-(1-p/100)*(1-q/100))*100) - (p)) > 1e-9",
+   "abs(((1-(1-p/100)*(1-q/100))*100) - (q)) > 1e-9",
+   "abs((p+q) - (p+q-1)) > 1e-9",
+   "abs((p+q) - (p)) > 1e-9",
+   "abs((p+q) - (q)) > 1e-9",
+   "abs((p+q-1) - (p)) > 1e-9",
+   "abs((p+q-1) - (q)) > 1e-9",
+   "abs((p) - (q)) > 1e-9"
+  ],
+  "stem": "A blanket loses ${{p}}\\%$ of its length and ${{q}}\\%$ of its width after washing. The percentage loss in area is",
+  "choices": [
+   {
+    "text": "${{p+q+p*q/100 | sf(4)}}\\%$",
+    "value": "p+q+p*q/100"
+   },
+   {
+    "text": "${{p+q | sf(4)}}\\%$",
+    "value": "p+q"
+   },
+   {
+    "text": "${{(1-(1-p/100)*(1-q/100))*100 | sf(4)}}\\%$",
+    "value": "(1-(1-p/100)*(1-q/100))*100"
+   },
+   {
+    "text": "${{p | sf(4)}}\\%$",
+    "value": "p"
+   },
+   {
+    "text": "${{q | sf(4)}}\\%$",
+    "value": "q"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "New area $={{1-p/100}}\\times{{1-q/100}}={{(1-p/100)*(1-q/100) | sf(4)}}$ of the original.",
+   "Loss $={{(1-(1-p/100)*(1-q/100))*100 | sf(4)}}\\%$"
+  ]
+ }
+}

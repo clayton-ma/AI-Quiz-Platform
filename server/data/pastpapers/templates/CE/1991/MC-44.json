@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "From a rectangular metal sheet of width $3\\text{ cm}$ and length $40\\text{ cm}$, at most how many circles each of radius $1\\text{ cm}$ can be cut?",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       8.6,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       8.6,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       10.4,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       14,
+       3
+      ],
+      [
+       10.4,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      2
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.7321,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      4.4641,
+      2
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      6.1962,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -0.45
+     ],
+     "text": "40 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      1.5
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.5,
+      1.5
+     ],
+     "text": "≈"
+    }
+   ]
+  },
+  "choices": [
+   "$20$",
+   "$21$",
+   "$22$",
+   "$23$",
+   "$24$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Stagger the circles with centres alternately at heights $1$ and $2\\text{ cm}$. Neighbouring centres are $2\\text{ cm}$ apart, so their horizontal spacing is $\\sqrt{2^2-1^2}=\\sqrt3\\text{ cm}$.",
+   "The centres run from $x=1$ to at most $x=39$: $(n-1)\\sqrt3\\le38\\Rightarrow n-1\\le21.9$, so $n=22$."
+  ]
+ }
+}

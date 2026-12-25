@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     60,
+     80
+    ]
+   },
+   "q": {
+    "int": [
+     20,
+     45
+    ]
+   }
+  },
+  "original": {
+   "p": 75,
+   "q": 35
+  },
+  "constraints": [
+   "p + q > 95",
+   "p + q < 170",
+   "abs((90-q) - (180-p-q)) > 1e-9",
+   "abs((90-q) - (p+q-90)) > 1e-9",
+   "abs((90-q) - (q)) > 1e-9",
+   "abs((90-q) - (p)) > 1e-9",
+   "abs((180-p-q) - (p+q-90)) > 1e-9",
+   "abs((180-p-q) - (q)) > 1e-9",
+   "abs((180-p-q) - (p)) > 1e-9",
+   "abs((p+q-90) - (q)) > 1e-9",
+   "abs((p+q-90) - (p)) > 1e-9",
+   "abs((q) - (p)) > 1e-9"
+  ],
+  "stem": "In the figure, $A$ and $B$ are the positions of two boats. The bearing of $B$ from $A$ is",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.9319,
+     0.5176
+    ],
+    "B": [
+     1.7329,
+     1.8515
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.6
+     ],
+     "to": [
+      0,
+      2.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0
+     ],
+     "to": [
+      3.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.05
+     ],
+     "text": "N"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.85,
+      0
+     ],
+     "text": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "O",
+     "to": "B",
+     "label": "{{q}}°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": [
+      0,
+      1
+     ],
+     "to": "A",
+     "label": "{{p}}°"
+    }
+   ]
+  },
+  "choices": [
+   "$\\text{N}{{90-q}}^\\circ\\text{E}$",
+   "$\\text{N}{{180-p-q}}^\\circ\\text{E}$",
+   "$\\text{N}{{p+q-90}}^\\circ\\text{E}$",
+   "$\\text{S}{{q}}^\\circ\\text{E}$",
+   "$\\text{S}{{p}}^\\circ\\text{E}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle NOA={{p}}^\\circ$, so the bearing of $O$ from $A$ is $\\text{S}{{p}}^\\circ\\text{E}$, i.e. ${{180-p}}^\\circ$ clockwise from north.",
+   "$AB$ is turned ${{q}}^\\circ$ further towards north: bearing ${{180-p}}^\\circ-{{q}}^\\circ={{180-p-q}}^\\circ$, i.e. $\\text{N}{{180-p-q}}^\\circ\\text{E}$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac1{1-x^2}-\\dfrac1{(1+x)^2}=$",
+  "choices": [
+   "$\\dfrac2{(1-x^2)(1+x^2)}$",
+   "$\\dfrac{2x^2}{(1-x^2)(1+x^2)}$",
+   "$\\dfrac{2x^2}{(1-x^2)(1+x)^2}$",
+   "$\\dfrac2{(1-x)(1+x)^2}$",
+   "$\\dfrac{2x}{(1-x)(1+x)^2}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "L.C.D. $=(1-x)(1+x)^2$: $\\dfrac{(1+x)-(1-x)}{(1-x)(1+x)^2}=\\dfrac{2x}{(1-x)(1+x)^2}$"
+  ]
+ }
+}

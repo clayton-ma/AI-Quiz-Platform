@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $(\\sqrt3+1)\\sqrt x=2$, then $x=$",
+  "choices": [
+   "$2-\\sqrt3$",
+   "$\\sqrt3-1$",
+   "$1$",
+   "$2(2-\\sqrt3)$",
+   "$4-\\sqrt3$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt x=\\dfrac2{\\sqrt3+1}=\\dfrac{2(\\sqrt3-1)}2=\\sqrt3-1$",
+   "$x=(\\sqrt3-1)^2=4-2\\sqrt3=2(2-\\sqrt3)$"
+  ]
+ }
+}

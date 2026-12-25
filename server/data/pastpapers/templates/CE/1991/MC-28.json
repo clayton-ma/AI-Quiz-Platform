@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$PQRS$ is a parallelogram with vertices $P=(0,0)$, $Q=(a,b)$ and $S=(-b,a)$. Find $R$.",
+  "choices": [
+   "$(-a,-b)$",
+   "$(a,-b)$",
+   "$(a-b,a-b)$",
+   "$(a-b,a+b)$",
+   "$(a+b,a+b)$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\overrightarrow{PR}=\\overrightarrow{PQ}+\\overrightarrow{PS}=(a,b)+(-b,a)$",
+   "$R=(a-b,a+b)$"
+  ]
+ }
+}

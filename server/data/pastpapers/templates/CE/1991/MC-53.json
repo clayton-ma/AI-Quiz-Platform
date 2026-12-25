@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $M$ is the mid-point of $BC$ and $AD=2DB$. $AM$ and $CD$ intersect at $K$. Find $\\dfrac{\\text{area of }\\triangle ADK}{\\text{area of }\\triangle AKC}$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     1.6,
+     3.2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     0.5333,
+     1.0667
+    ],
+    "K": [
+     1.92,
+     0.64
+    ],
+    "M": [
+     2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "K",
+    "M"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "M"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac23$",
+   "$\\dfrac34$",
+   "$\\dfrac45$",
+   "$1$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The triangles share the height from $A$ to $DC$, so the ratio is $DK:KC$.",
+   "Draw $MN\\parallel CD$ with $N$ on $AB$: $N$ is the mid-point of $BD$ (mid-point theorem), so $AD:DN=2:\\dfrac12=4:1$ and $DK=\\dfrac45MN=\\dfrac45\\cdot\\dfrac12DC=\\dfrac25DC$.",
+   "$DK:KC=2:3$, so the ratio is $\\dfrac23$."
+  ]
+ }
+}

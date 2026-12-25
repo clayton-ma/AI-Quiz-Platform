@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\sin(\\theta-90^\\circ)}{\\tan(\\theta+180^\\circ)}=$",
+  "choices": [
+   "$\\cos\\theta$",
+   "$-\\cos\\theta$",
+   "$\\dfrac{\\cos^2\\theta}{\\sin\\theta}$",
+   "$-\\dfrac{\\cos^2\\theta}{\\sin\\theta}$",
+   "$\\dfrac1{\\sin\\theta}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\sin(\\theta-90^\\circ)=-\\cos\\theta$ and $\\tan(\\theta+180^\\circ)=\\tan\\theta$.",
+   "$\\dfrac{-\\cos\\theta}{\\sin\\theta/\\cos\\theta}=-\\dfrac{\\cos^2\\theta}{\\sin\\theta}$"
+  ]
+ }
+}

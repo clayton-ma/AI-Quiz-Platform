@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     9
+    ]
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "The mean and standard deviation of a distribution of test scores are $m$ and $s$ respectively. If ${{k}}$ marks are added to each score of the distribution, what are the mean and standard deviation of the new distribution?",
+  "table": {
+   "header": [
+    "",
+    "Mean",
+    "Standard deviation"
+   ],
+   "rows": [
+    [
+     "A.",
+     "$m+{{k}}$",
+     "$s$"
+    ],
+    [
+     "B.",
+     "$m+{{k}}$",
+     "$s+{{k/2}}$"
+    ],
+    [
+     "C.",
+     "$m+{{k}}$",
+     "$s+{{k}}$"
+    ],
+    [
+     "D.",
+     "$m$",
+     "$s+{{k/2}}$"
+    ],
+    [
+     "E.",
+     "$m$",
+     "$s+{{k}}$"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Adding a constant shifts every score, so the mean increases by ${{k}}$ while the spread is unchanged.",
+   "New mean $m+{{k}}$, standard deviation $s$."
+  ]
+ }
+}

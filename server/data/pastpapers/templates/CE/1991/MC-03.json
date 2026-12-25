@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "t": {
+    "int": [
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "r": 1,
+   "s": 2,
+   "t": 3
+  },
+  "constraints": [
+   "s != t",
+   "r != s",
+   "r != t",
+   "r - s - t != 0",
+   "s*t - r*s - r*t != 0"
+  ],
+  "stem": "Which one of the following is a factor of $x^3{{-(s+t-r) | sc}}x^2{{(s*t-r*s-r*t) | sc}}x{{r*s*t | signed}}$?",
+  "choices": [
+   "$(x+{{r}})(x-{{s}})$",
+   "$(x+{{r}})(x+{{s}})$",
+   "$(x-{{r}})(x+{{s}})$",
+   "$(x-{{r}})(x-{{t}})$",
+   "$(x-{{r}})(x+{{t}})$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $f(x)$ be the expression. $f({{-r}})=0$ and $f({{s}})=0$, so $(x+{{r}})$ and $(x-{{s}})$ are factors.",
+   "$f(x)=(x+{{r}})(x-{{s}})(x-{{t}})$"
+  ]
+ }
+}

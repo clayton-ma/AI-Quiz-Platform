@@ -1,0 +1,36 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     10,
+     12,
+     14,
+     16,
+     20
+    ]
+   }
+  },
+  "original": {
+   "n": 20
+  },
+  "stem": "$\\cos\\dfrac\\pi2+\\cos\\pi+\\cos\\dfrac{3\\pi}2+\\cos2\\pi+\\cdots+\\cos{{n/2}}\\pi=$",
+  "choices": [
+   "$0$",
+   "$1$",
+   "$-1$",
+   "${{n/2}}$",
+   "${{-n/2}}$"
+  ],
+  "constraints": [
+   "n % 4 == 0"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The terms repeat in blocks of four: $0,-1,0,1$, each block summing to $0$.",
+   "There are ${{n}}$ terms, i.e. ${{n/4}}$ complete blocks, so the sum is $0$."
+  ]
+ }
+}

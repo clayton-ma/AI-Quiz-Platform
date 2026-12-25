@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "h": 2,
+   "k": 3
+  },
+  "constraints": [
+   "h < k"
+  ],
+  "stem": "If $(x-{{h}})(x-{{k}})=(a-{{h}})(a-{{k}})$, solve for $x$.",
+  "choices": [
+   "$x=0$ or ${{h+k}}$",
+   "$x={{h}}$ or ${{k}}$",
+   "$x=a$ or ${{h}}$",
+   "$x=a$ or ${{k}}$",
+   "$x=a$ or ${{h+k}}-a$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$x^2-{{h+k}}x-(a^2-{{h+k}}a)=0\\Rightarrow(x-a)(x+a-{{h+k}})=0$",
+   "$x=a$ or $x={{h+k}}-a$"
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PO$ is a vertical pole standing at $O$. The angles of elevation of $P$ from a point due south of $O$ and from a point due east of $O$ are $30^\\circ$ and $45^\\circ$ respectively, and these two points are $30\\text{ m}$ apart. The height of the pole $PO$ is",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P": [
+     0,
+     2.4
+    ]
+   },
+   "labels": [
+    "O",
+    "P"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      2.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": [
+      -1.9,
+      -1.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.9,
+      -1.2
+     ],
+     "to": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.9,
+      -1.2
+     ],
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      0
+     ],
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      0
+     ],
+     "text": "East"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.1,
+      -1.5
+     ],
+     "text": "South"
+    },
+    {
+     "type": "angle",
+     "at": [
+      -1.9,
+      -1.2
+     ],
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.4
+     ],
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": [
+      2.6,
+      0
+     ],
+     "from": [
+      0,
+      2.4
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "label": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -0.9
+     ],
+     "text": "30 m"
+    }
+   ]
+  },
+  "choices": [
+   "$7.5\\text{ m}$",
+   "$15\\text{ m}$",
+   "$15\\sqrt2\\text{ m}$",
+   "$15\\sqrt3\\text{ m}$",
+   "$45\\text{ m}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $PO=h$. From the east point the distance is $h$ ($45^\\circ$); from the south point it is $h\\sqrt3$ ($30^\\circ$).",
+   "The two directions are perpendicular: $h^2+3h^2=30^2\\Rightarrow h=15\\text{ m}$"
+  ]
+ }
+}

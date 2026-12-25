@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDE$ and $ABXYZ$ are two identical regular pentagons. Find $\\angle AEZ$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     1.2
+    ],
+    "C": [
+     -1.1413,
+     1.5708
+    ],
+    "D": [
+     -1.8466,
+     0.6
+    ],
+    "E": [
+     -1.1413,
+     -0.3708
+    ],
+    "X": [
+     1.1413,
+     1.5708
+    ],
+    "Y": [
+     1.8466,
+     0.6
+    ],
+    "Z": [
+     1.1413,
+     -0.3708
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "Z",
+      "Y",
+      "X",
+      "B"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "Z"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "Z",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   "$15^\\circ$",
+   "$18^\\circ$",
+   "$24^\\circ$",
+   "$30^\\circ$",
+   "$36^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Each interior angle of a regular pentagon is $108^\\circ$, so $\\angle EAZ=360^\\circ-108^\\circ-108^\\circ=144^\\circ$.",
+   "$AE=AZ$, so $\\angle AEZ=\\dfrac{180^\\circ-144^\\circ}2=18^\\circ$"
+  ]
+ }
+}

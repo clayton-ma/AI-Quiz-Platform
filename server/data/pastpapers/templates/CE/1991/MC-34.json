@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\log x:\\log y=m:n$, then $x=$",
+  "choices": [
+   "$\\dfrac{my}n$",
+   "$(m-n)y$",
+   "$m-n+y$",
+   "$y^{\\frac mn}$",
+   "$\\dfrac{m\\log y}n$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\log x=\\dfrac mn\\log y=\\log y^{\\frac mn}$",
+   "$x=y^{\\frac mn}$"
+  ]
+ }
+}

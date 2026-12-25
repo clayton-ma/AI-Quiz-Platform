@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $XPY$ and $YQZ$ are semicircles with areas $A_1$ and $A_2$ respectively. $\\angle YXZ=60^\\circ$ and $\\angle YZX=45^\\circ$. The ratio $A_1:A_2=$",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "X": [
+     0,
+     0
+    ],
+    "Y": [
+     1.4641,
+     2.5359
+    ],
+    "Z": [
+     4,
+     0
+    ],
+    "P": [
+     -0.5359,
+     2
+    ],
+    "Q": [
+     4,
+     2.5358
+    ]
+   },
+   "labels": [
+    "X",
+    "Y",
+    "Z",
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      "X",
+      "Y",
+      "Z",
+      "X"
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0.732,
+      1.2679
+     ],
+     "r": 1.4641,
+     "from": 60,
+     "to": 240
+    },
+    {
+     "type": "arc",
+     "center": [
+      2.7321,
+      1.2679
+     ],
+     "r": 1.7932,
+     "from": -45,
+     "to": 135
+    },
+    {
+     "type": "angle",
+     "at": "X",
+     "from": "Z",
+     "to": "Y",
+     "label": "60°"
+    },
+    {
+     "type": "angle",
+     "at": "Z",
+     "from": "Y",
+     "to": "X",
+     "label": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.1614,
+      1.5973
+     ],
+     "text": "A₁"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3027,
+      1.8385
+     ],
+     "text": "A₂"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt2:\\sqrt3$",
+   "$\\sqrt2:3$",
+   "$2:3$",
+   "$2:\\sqrt3$",
+   "$\\sqrt3:\\sqrt2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Sine formula: $\\dfrac{XY}{YZ}=\\dfrac{\\sin45^\\circ}{\\sin60^\\circ}=\\dfrac{\\sqrt2}{\\sqrt3}$.",
+   "Areas are in the ratio of the squares of the diameters: $A_1:A_2=2:3$"
+  ]
+ }
+}

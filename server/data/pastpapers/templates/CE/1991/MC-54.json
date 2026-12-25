@@ -1,0 +1,298 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, which of the pairs of triangles **must** be congruent?",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      1
+     ],
+     "text": "I."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       0.964,
+       1.149
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      0.75
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      -0.25
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      0.15
+     ],
+     "text": "50°"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.5,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       2.9715,
+       1.2257
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      0.85
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.25,
+      -0.25
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.55,
+      0.15
+     ],
+     "text": "50°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -1.4
+     ],
+     "text": "II."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -2.4
+      ],
+      [
+       1.572,
+       -2.4
+      ],
+      [
+       0.964,
+       -1.251
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      -1.65
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -1.75
+     ],
+     "text": "13"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      -2.25
+     ],
+     "text": "50°"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.4,
+       -1.25
+      ],
+      [
+       3.9,
+       -1.25
+      ],
+      [
+       2.888561,
+       -2.454918
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.15,
+      -1
+     ],
+     "text": "15"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      -1.8499999999999999
+     ],
+     "text": "13"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.55,
+      -1.4
+     ],
+     "text": "50°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      -3.8
+     ],
+     "text": "III."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -4.8
+      ],
+      [
+       1.6,
+       -4.8
+      ],
+      [
+       0.9478,
+       -3.6704
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      -5.05
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -4.6499999999999995
+     ],
+     "text": "50°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      -4.6499999999999995
+     ],
+     "text": "60°"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.4,
+       -4.8
+      ],
+      [
+       4,
+       -4.8
+      ],
+      [
+       3.5159,
+       -3.4701
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      -5.05
+     ],
+     "text": "16"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.8,
+      -4.6499999999999995
+     ],
+     "text": "50°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5658999999999996,
+      -3.7701
+     ],
+     "text": "60°"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: two sides $15$, $16$ and the included angle $50^\\circ$ — congruent (SAS).",
+   "II: two sides and a non-included angle (SSA) — not necessarily congruent.",
+   "III: in the first triangle the side $16$ lies between the $50^\\circ$ and $60^\\circ$ angles; in the second it lies between $50^\\circ$ and $70^\\circ$ — the sides do not correspond, so not congruent. Answer: I only."
+  ]
+ }
+}

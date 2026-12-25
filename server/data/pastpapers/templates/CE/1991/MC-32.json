@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     3,
+     5
+    ]
+   }
+  },
+  "original": {
+   "n": 3
+  },
+  "stem": "A fair die is thrown ${{n}}$ times. The probability that \"6\" occurs exactly once is",
+  "choices": [
+   "$\\dfrac1{ {{n}} }$",
+   "$\\left(\\dfrac16\\right)^{ {{n}} }$",
+   "$\\dfrac1{ {{n}} }\\times\\dfrac16$",
+   "$\\left(\\dfrac16\\right)\\left(\\dfrac56\\right)^{ {{n-1}} }$",
+   "${{n}}\\left(\\dfrac16\\right)\\left(\\dfrac56\\right)^{ {{n-1}} }$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The single \"6\" may occur on any of the ${{n}}$ throws; the other ${{n-1}}$ throws are not \"6\".",
+   "Probability $={{n}}\\left(\\dfrac16\\right)\\left(\\dfrac56\\right)^{ {{n-1}} }$"
+  ]
+ }
+}

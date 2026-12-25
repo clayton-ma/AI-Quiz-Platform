@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $A$ and $B$ be the points $(4,-7)$ and $(-6,5)$ respectively. The equation of the line passing through the mid-point of $AB$ and perpendicular to $3x-4y+14=0$ is",
+  "choices": [
+   "$3x-4y-1=0$",
+   "$3x+4y+7=0$",
+   "$4x-3y+1=0$",
+   "$4x+3y-7=0$",
+   "$4x+3y+7=0$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Mid-point $(-1,-1)$. The given line has slope $\\dfrac34$, so the required slope is $-\\dfrac43$.",
+   "$y+1=-\\dfrac43(x+1)\\Rightarrow4x+3y+7=0$"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3
+  },
+  "stem": "Let $y$ vary partly as $\\dfrac1x$ and partly as $x$. When $x=1$, $y={{a+b}}$ and when $x=4$, $y={{a/4+4*b | frac}}$. Find $y$ when $x=2$.",
+  "choices": [
+   "${{a/2+b/2 | frac}}$",
+   "${{a+b-1 | frac}}$",
+   "${{(a+b)^2/4 | frac}}$",
+   "${{a/2+2*b | frac}}$",
+   "${{a/2+2*b+3/2 | frac}}$"
+  ],
+  "constraints": [
+   "abs((a/2+b/2) - (a+b-1)) > 1e-9",
+   "abs((a/2+b/2) - ((a+b)^2/4)) > 1e-9",
+   "abs((a/2+b/2) - (a/2+2*b)) > 1e-9",
+   "abs((a/2+b/2) - (a/2+2*b+3/2)) > 1e-9",
+   "abs((a+b-1) - ((a+b)^2/4)) > 1e-9",
+   "abs((a+b-1) - (a/2+2*b)) > 1e-9",
+   "abs((a+b-1) - (a/2+2*b+3/2)) > 1e-9",
+   "abs(((a+b)^2/4) - (a/2+2*b)) > 1e-9",
+   "abs(((a+b)^2/4) - (a/2+2*b+3/2)) > 1e-9",
+   "abs((a/2+2*b) - (a/2+2*b+3/2)) > 1e-9"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $y=\\dfrac kx+mx$. $x=1$: $k+m={{a+b}}$; $x=4$: $\\dfrac k4+4m={{a/4+4*b | frac}}$.",
+   "Solving: $k={{a}}$, $m={{b}}$.",
+   "$x=2$: $y=\\dfrac{ {{a}} }2+{{2*b}}={{a/2+2*b | frac}}$"
+  ]
+ }
+}

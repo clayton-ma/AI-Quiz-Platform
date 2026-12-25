@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=x-\\dfrac1x$, then $f(x)-f\\left(\\dfrac1x\\right)=$",
+  "choices": [
+   "$0$",
+   "$2x$",
+   "$-\\dfrac2x$",
+   "$2\\left(x-\\dfrac1x\\right)$",
+   "$2\\left(\\dfrac1x-x\\right)$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$f\\left(\\dfrac1x\\right)=\\dfrac1x-x$",
+   "$f(x)-f\\left(\\dfrac1x\\right)=\\left(x-\\dfrac1x\\right)-\\left(\\dfrac1x-x\\right)=2\\left(x-\\dfrac1x\\right)$"
+  ]
+ }
+}

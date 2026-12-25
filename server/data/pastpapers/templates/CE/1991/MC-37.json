@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x<0<y$, then which one of the following **must** be positive?",
+  "choices": [
+   "$x+y$",
+   "$x-y$",
+   "$y-x$",
+   "$xy$",
+   "$\\dfrac yx$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$y>0$ and $-x>0$, so $y-x=y+(-x)>0$. The others are negative or may be negative."
+  ]
+ }
+}

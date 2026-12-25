@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A man borrows $\\$10\\,000$ from a bank at $12\\%$ per annum compounded monthly. He repays the bank $\\$2000$ at the end of each month. How much does he still owe the bank just after the second repayment?",
+  "choices": [
+   "$\\$6181$",
+   "$\\$6200$",
+   "$\\$6201$",
+   "$\\$8304$",
+   "$\\$8400$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Monthly rate $=1\\%$. After the first repayment: $10\\,000\\times1.01-2000=\\$8100$.",
+   "After the second: $8100\\times1.01-2000=\\$6181$"
+  ]
+ }
+}

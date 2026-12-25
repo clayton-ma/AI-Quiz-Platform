@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\dfrac1{x^3}+\\dfrac1{y^3}}{\\dfrac1x+\\dfrac1y}=$",
+  "choices": [
+   "$\\dfrac1{x^2}+\\dfrac1{y^2}$",
+   "$\\dfrac1{x^2}+\\dfrac1{xy}+\\dfrac1{y^2}$",
+   "$\\dfrac1{x^2}+\\dfrac2{xy}+\\dfrac1{y^2}$",
+   "$\\dfrac1{x^2}-\\dfrac2{xy}+\\dfrac1{y^2}$",
+   "$\\dfrac1{x^2}-\\dfrac1{xy}+\\dfrac1{y^2}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Sum of cubes with $u=\\dfrac1x$, $v=\\dfrac1y$: $u^3+v^3=(u+v)(u^2-uv+v^2)$.",
+   "Result $=\\dfrac1{x^2}-\\dfrac1{xy}+\\dfrac1{y^2}$"
+  ]
+ }
+}

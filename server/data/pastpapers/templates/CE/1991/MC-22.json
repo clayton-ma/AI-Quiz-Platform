@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "choice": [
+     62,
+     64,
+     66,
+     68,
+     70,
+     72,
+     74,
+     76
+    ]
+   }
+  },
+  "original": {
+   "e": 70
+  },
+  "constraints": [
+   "abs((180 - 2*e) - (e)) > 1e-9",
+   "abs((180 - 2*e) - (360 - 4*e)) > 1e-9",
+   "abs((180 - 2*e) - (90)) > 1e-9",
+   "abs((180 - 2*e) - (2*e)) > 1e-9",
+   "abs((e) - (360 - 4*e)) > 1e-9",
+   "abs((e) - (90)) > 1e-9",
+   "abs((e) - (2*e)) > 1e-9",
+   "abs((360 - 4*e) - (90)) > 1e-9",
+   "abs((360 - 4*e) - (2*e)) > 1e-9",
+   "abs((90) - (2*e)) > 1e-9"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle $BCD$. $ABC$ and $EDC$ are straight lines. $BC=DC$ and $\\angle AED={{e}}^\\circ$. Find $\\angle BOD$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.5916,
+     1.6713
+    ],
+    "B": [
+     1.234,
+     0.6428
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     1.234,
+     -0.6428
+    ],
+    "E": [
+     -1.5916,
+     -1.6713
+    ],
+    "O": [
+     2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      -0.6,
+      0
+     ],
+     "r": 1.9433
+    },
+    {
+     "type": "circle",
+     "center": [
+      2,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "C",
+     "to": "A",
+     "label": "{{e}}°"
+    }
+   ]
+  },
+  "choices": [
+   "${{180-2*e}}^\\circ$",
+   "${{e}}^\\circ$",
+   "${{360-4*e}}^\\circ$",
+   "$90^\\circ$",
+   "${{2*e}}^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$ABDE$ is cyclic, so $\\angle CBD=\\angle AED={{e}}^\\circ$ (ext. $\\angle$ of cyclic quad.).",
+   "$BC=DC\\Rightarrow\\angle CDB={{e}}^\\circ$, so $\\angle BCD={{180-2*e}}^\\circ$.",
+   "$\\angle BOD=2\\angle BCD={{360-4*e}}^\\circ$ (angle at centre)"
+  ]
+ }
+}

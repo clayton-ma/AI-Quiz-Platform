@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m": {
+    "int": [
+     5,
+     9
+    ]
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 3,
+   "m": 7
+  },
+  "constraints": [
+   "abs((p*(2*m-1)+q) - (p*(2*m-1)+q+2)) > 1e-9",
+   "abs((p*(2*m-1)+q) - (p*(m-1)^2+q*(m-1))) > 1e-9",
+   "abs((p*(2*m-1)+q) - (p*m*m+q*m)) > 1e-9",
+   "abs((p*(2*m-1)+q+2) - (p*(m-1)^2+q*(m-1))) > 1e-9",
+   "abs((p*(2*m-1)+q+2) - (p*m*m+q*m)) > 1e-9",
+   "abs((p*(m-1)^2+q*(m-1)) - (p*m*m+q*m)) > 1e-9"
+  ],
+  "stem": "If the sum to $n$ terms of an A.P. is ${{p | coef}}n^2+{{q}}n$, find the ${{m}}$th term of the A.P.",
+  "choices": [
+   "${{p*(2*m-1)+q}}$",
+   "${{p*(2*m-1)+q+2}}$",
+   "${{p*(m-1)^2+q*(m-1)}}$",
+   "${{p*m*m+q*m}}$",
+   "It cannot be found."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$T_{ {{m}} }=S_{ {{m}} }-S_{ {{m-1}} }={{p*m*m+q*m}}-{{p*(m-1)^2+q*(m-1)}}={{p*(2*m-1)+q}}$"
+  ]
+ }
+}

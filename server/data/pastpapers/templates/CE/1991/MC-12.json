@@ -1,0 +1,167 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a square of side $a$ and $MNPQ$ is a square of side $b$. The four trapeziums are identical. The area of the shaded region is",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     4,
+     4
+    ],
+    "D": [
+     0,
+     4
+    ],
+    "M": [
+     1,
+     1
+    ],
+    "N": [
+     3,
+     1
+    ],
+    "P": [
+     3,
+     3
+    ],
+    "Q": [
+     1,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "M",
+    "N",
+    "P",
+    "Q"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "M",
+      "N",
+      "P",
+      "Q"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "M"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "N"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.35
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      1.25
+     ],
+     "text": "b"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{3b^2+a^2}4$",
+   "$\\dfrac{3b^2-a^2}2$",
+   "$\\dfrac{5b^2+a^2}4$",
+   "$\\dfrac{5b^2-a^2}4$",
+   "$\\dfrac{(a-b)^2}4+b^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Each trapezium has area $\\dfrac{a^2-b^2}4$.",
+   "Shaded $=b^2+\\dfrac{a^2-b^2}4=\\dfrac{3b^2+a^2}4$"
+  ]
+ }
+}

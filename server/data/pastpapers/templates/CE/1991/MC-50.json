@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\angle ADC=90^\\circ$, $DC=10\\text{ cm}$, $\\angle ACD=45^\\circ$, $\\angle ACB=75^\\circ$ and $\\angle DBC=30^\\circ$. Find the length of $AB$, correct to the nearest cm.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     3
+    ],
+    "B": [
+     4.5,
+     2.5981
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "D",
+     "label": "45°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "label": "75°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "C",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.3
+     ],
+     "text": "10 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$14\\text{ cm}$",
+   "$15\\text{ cm}$",
+   "$16\\text{ cm}$",
+   "$17\\text{ cm}$",
+   "$18\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$AD=DC=10$. $\\angle DCB=120^\\circ$ and $\\angle DBC=30^\\circ$, so $\\angle BDC=30^\\circ$, $BC=DC=10$ and $BD=10\\sqrt3$.",
+   "$\\angle ADB=90^\\circ-30^\\circ=60^\\circ$: $AB^2=10^2+300-2(10)(10\\sqrt3)\\cos60^\\circ=400-100\\sqrt3\\approx226.8$",
+   "$AB\\approx15\\text{ cm}$"
+  ]
+ }
+}

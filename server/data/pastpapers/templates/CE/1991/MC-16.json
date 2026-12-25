@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\left[\\dfrac1{\\cos\\theta}+\\tan\\theta\\right](1-\\sin\\theta)=$",
+  "choices": [
+   "$\\sin\\theta$",
+   "$\\cos\\theta$",
+   "$\\cos^2\\theta$",
+   "$1+\\sin\\theta$",
+   "$\\sin\\theta\\tan\\theta$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{1+\\sin\\theta}{\\cos\\theta}(1-\\sin\\theta)=\\dfrac{1-\\sin^2\\theta}{\\cos\\theta}=\\dfrac{\\cos^2\\theta}{\\cos\\theta}=\\cos\\theta$"
+  ]
+ }
+}

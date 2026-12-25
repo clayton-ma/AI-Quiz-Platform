@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x0": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "y0": {
+    "int": [
+     -3,
+     5
+    ]
+   }
+  },
+  "original": {
+   "x0": 7,
+   "y0": 4
+  },
+  "constraints": [
+   "y0 != 0",
+   "x0 - 1 - y0 != 0"
+  ],
+  "stem": "Solve the following equations: $x-1=y{{x0 - 1 - y0 | signed}}=x+y-{{y0 + 1}}$",
+  "choices": [
+   "$x=1$, $y={{-y0+2}}$",
+   "$x=1$, $y={{y0}}$",
+   "$x={{y0}}$, $y=1$",
+   "$x={{x0}}$, $y={{-y0+2}}$",
+   "$x={{x0}}$, $y={{y0}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "From $x-1=x+y-{{y0+1}}$: $y={{y0}}$.",
+   "Then $x-1={{y0}}{{x0 - 1 - y0 | signed}}={{x0-1}}\\Rightarrow x={{x0}}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The L.C.M. of $x,\\ 2x^2,\\ 3x^3,\\ 4x^4,\\ 5x^5$ is",
+  "choices": [
+   "$x$",
+   "$5x^5$",
+   "$60x^5$",
+   "$120x^5$",
+   "$120x^{15}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "L.C.M. of $1,2,3,4,5$ is $60$; the highest power of $x$ is $x^5$.",
+   "L.C.M. $=60x^5$"
+  ]
+ }
+}
