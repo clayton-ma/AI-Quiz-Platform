@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "b": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "T": {
+    "choice": [
+     2,
+     4
+    ]
+   },
+   "h": {
+    "expr": "T/4"
+   },
+   "P": {
+    "choice": [
+     20,
+     25,
+     30,
+     35,
+     40
+    ]
+   },
+   "p0": {
+    "expr": "2*(0*h)*log((0*h)^2 + c)"
+   },
+   "p1": {
+    "expr": "2*(1*h)*log((1*h)^2 + c)"
+   },
+   "p2": {
+    "expr": "2*(2*h)*log((2*h)^2 + c)"
+   },
+   "p3": {
+    "expr": "2*(3*h)*log((3*h)^2 + c)"
+   },
+   "p4": {
+    "expr": "2*(4*h)*log((4*h)^2 + c)"
+   },
+   "a1": {
+    "expr": "h/2*(p0 + p4 + 2*(p1 + p2 + p3))"
+   },
+   "be": {
+    "expr": "(2/b)*(log(b*exp(T) + 1)^2 - log(b + 1)^2)"
+   },
+   "rt": {
+    "expr": "be/(a1 + be)"
+   },
+   "CB": {
+    "expr": "b == 2 ? '' : texfrac(2, b)"
+   },
+   "t1": {
+    "expr": "h"
+   },
+   "t2": {
+    "expr": "2*h"
+   },
+   "t3": {
+    "expr": "3*h"
+   }
+  },
+  "original": {
+   "c": 4,
+   "b": 2,
+   "T": 4,
+   "P": 30
+  },
+  "constraints": [
+   "rt > P/100 + 0.005"
+  ],
+  "stem": "A steel factory has two machines, $P$ and $Q$, for producing steel. The two machines start production at the same time. The manager of the factory models the rates of change of the amount of steel produced (in thousand tonnes per month) by $P$ and $Q$ respectively by $p(t)=2t\\ln(t^2+{{c}})$ and $q(t)=\\dfrac{4\\ln({{b|coef}}e^t+1)}{e^{-t}+{{b}}}$ $(0\\le t\\le {{T}})$, where $t$ is the number of months elapsed since the steel production begins. Denote the total amount of steel produced by $P$ in the first ${{T}}$ months by $\\alpha$ thousand tonnes. Let $\\alpha_1$ be the estimate of $\\alpha$ by using the trapezoidal rule with 4 sub-intervals.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find $\\alpha_1$.",
+    "answer": "${{a1|dp(4)}}$",
+    "steps": [
+     "$\\alpha_1=\\dfrac{1}{2}\\left(\\dfrac{ {{T}}-0}{4}\\right)\\left[p(0)+p({{T}})+2\\left(p({{t1}})+p({{t2}})+p({{t3}})\\right)\\right]\\approx {{a1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 4,
+    "text": "Is $\\alpha_1$ an over-estimate or an under-estimate? Explain your answer.",
+    "answer": "Over-estimate",
+    "steps": [
+     "$\\dfrac{d\\,p(t)}{dt}=\\dfrac{4t^2}{t^2+{{c}}}+2\\ln(t^2+{{c}})$",
+     "$\\dfrac{d^2p(t)}{dt^2}=4\\left(\\dfrac{(t^2+{{c}})(2t)-t^2(2t)}{(t^2+{{c}})^2}\\right)+\\dfrac{4t}{t^2+{{c}}}=\\dfrac{4t(t^2+{{3*c}})}{(t^2+{{c}})^2}$",
+     "$\\dfrac{d^2p(t)}{dt^2}=0$ when $t=0$ and $\\dfrac{d^2p(t)}{dt^2}>0$ for $0<t\\le {{T}}$. Thus, $\\alpha_1$ is an over-estimate."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "Let $\\beta$ thousand tonnes be the total amount of steel produced by $Q$ in the first ${{T}}$ months. Using the substitution $u=\\ln({{b|coef}}e^t+1)$, find $\\beta$.",
+    "answer": "${{CB}}\\left[(\\ln({{b|coef}}e^{ {{T}} }+1))^2-(\\ln {{b + 1}})^2\\right]\\approx {{be|dp(4)}}$",
+    "steps": [
+     "$\\dfrac{du}{dt}=\\dfrac{ {{b|coef}}e^t}{ {{b|coef}}e^t+1}$",
+     "$\\beta=\\displaystyle\\int_0^{ {{T}} }\\frac{4e^t\\ln({{b|coef}}e^t+1)}{ {{b|coef}}e^t+1}\\,dt=\\frac{4}{ {{b}} }\\int_{\\ln {{b + 1}}}^{\\ln({{b|coef}}e^{ {{T}} }+1)}u\\,du$",
+     "$={{CB}}\\left[(\\ln({{b|coef}}e^{ {{T}} }+1))^2-(\\ln {{b + 1}})^2\\right]\\approx {{be|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "The manager claims that the total amount of steel produced by $Q$ in the first ${{T}}$ months exceeds ${{P}}\\%$ of the sum of the total amount of steel produced by $P$ and $Q$ in the first ${{T}}$ months. Do you agree? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "By (a)(ii), $\\alpha_1>\\alpha$, so $\\dfrac{\\beta}{\\alpha+\\beta}>\\dfrac{\\beta}{\\alpha_1+\\beta}$.",
+     "$\\dfrac{\\beta}{\\alpha_1+\\beta}\\approx {{rt|dp(4)}}>{{P/100}}$, so $\\dfrac{\\beta}{\\alpha+\\beta}>{{P}}\\%$. Thus, the claim is agreed."
+    ]
+   }
+  ]
+ }
+}

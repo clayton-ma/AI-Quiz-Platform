@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.25,
+     0.5,
+     1,
+     2
+    ]
+   },
+   "t0": {
+    "choice": [
+     2,
+     4
+    ]
+   },
+   "Bc": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "V0": {
+    "choice": [
+     8,
+     27
+    ]
+   },
+   "y0": {
+    "expr": "k*t0"
+   },
+   "A": {
+    "expr": "2*Bc*V0"
+   },
+   "cr": {
+    "expr": "cbrt(V0)"
+   },
+   "ka": {
+    "expr": "A*k"
+   },
+   "kb": {
+    "expr": "A*k^2"
+   },
+   "ds": {
+    "expr": "-k*cr^2/3"
+   },
+   "dd": {
+    "expr": "-k^2*cr^2/18"
+   },
+   "ts": {
+    "expr": "1/k"
+   }
+  },
+  "original": {
+   "k": 0.5,
+   "t0": 2,
+   "Bc": 4,
+   "V0": 8
+  },
+  "constraints": [
+   "y0 <= 4"
+  ],
+  "stem": "A tank contains some water. Water is now leaking from the tank. Let $V$ m$^3$ be the volume of water in the tank. It is given that $V=\\dfrac{ {{A}} }{he^{kt}+{{Bc}}}$, where $t\\ (\\ge 0)$ is the number of hours elapsed since the leaking begins and $h$ and $k$ are constants.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express $\\ln\\left(\\dfrac{ {{A}} }{V}-{{Bc}}\\right)$ as a linear function of $t$.",
+    "answer": "$\\ln\\left(\\dfrac{ {{A}} }{V}-{{Bc}}\\right)=kt+\\ln h$",
+    "steps": [
+     "$\\dfrac{ {{A}} }{V}-{{Bc}}=he^{kt}$, so $\\ln\\left(\\dfrac{ {{A}} }{V}-{{Bc}}\\right)=kt+\\ln h$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "It is given that the graph of the linear function obtained in (a) passes through the origin and the point $({{t0}},\\ {{y0}})$. Find $h$ and $k$.",
+    "answer": "$h=1$, $k={{k}}$",
+    "steps": [
+     "$\\ln h=0$, so $h=1$.",
+     "$k=\\dfrac{ {{y0}}-0}{ {{t0}}-0}={{k}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find $\\dfrac{dV}{dt}$.",
+    "answer": "$\\dfrac{-{{ka}}e^{ {{k|coef}}t}}{(e^{ {{k|coef}}t}+{{Bc}})^2}$",
+    "steps": [
+     "$V=\\dfrac{ {{A}} }{e^{ {{k|coef}}t}+{{Bc}}}$",
+     "$\\dfrac{dV}{dt}=-{{A}}(e^{ {{k|coef}}t}+{{Bc}})^{-2}({{k}})e^{ {{k|coef}}t}=\\dfrac{-{{ka}}e^{ {{k|coef}}t}}{(e^{ {{k|coef}}t}+{{Bc}})^2}$"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 4,
+    "text": "Find the value of $V$ when $\\dfrac{dV}{dt}$ attains its least value.",
+    "answer": "$V={{V0}}$",
+    "steps": [
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dV}{dt}\\right)=\\dfrac{ {{kb}}e^{ {{k|coef}}t}(e^{ {{k|coef}}t}-{{Bc}})}{(e^{ {{k|coef}}t}+{{Bc}})^3}$",
+     "For $\\dfrac{d}{dt}\\left(\\dfrac{dV}{dt}\\right)=0$, we have $e^{ {{k|coef}}t}={{Bc}}$, so $t={{ts|coef}}\\ln {{Bc}}$.",
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dV}{dt}\\right)<0$ for $0\\le t<{{ts|coef}}\\ln {{Bc}}$ and $>0$ for $t>{{ts|coef}}\\ln {{Bc}}$, so $\\dfrac{dV}{dt}$ attains its least value when $t={{ts|coef}}\\ln {{Bc}}$.",
+     "The required value of $V=\\dfrac{ {{A}} }{ {{Bc}}+{{Bc}} }={{V0}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The owner of the tank finds that $S=V^{\\frac{2}{3}}$, where $S$ m$^2$ is the wet total surface area of the tank. Find the value of $\\dfrac{dS}{dt}$ when $\\dfrac{dV}{dt}$ attains its least value.",
+    "answer": "${{ds|frac}}$",
+    "steps": [
+     "$\\dfrac{dS}{dt}=\\dfrac{2}{3}V^{-\\frac{1}{3}}\\dfrac{dV}{dt}$",
+     "When $t={{ts|coef}}\\ln {{Bc}}$, $\\dfrac{dS}{dt}=\\dfrac{2}{3}({{V0}})^{-\\frac{1}{3}}\\left(\\dfrac{-{{ka}}({{Bc}})}{({{Bc}}+{{Bc}})^2}\\right)={{ds|frac}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "The owner claims that $\\dfrac{dS}{dt}$ attains its least value when $\\dfrac{dV}{dt}$ attains its least value. Is the claim correct? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dS}{dt}\\right)=\\dfrac{2}{3}V^{-\\frac{1}{3}}\\dfrac{d}{dt}\\left(\\dfrac{dV}{dt}\\right)-\\dfrac{2}{9}V^{-\\frac{4}{3}}\\left(\\dfrac{dV}{dt}\\right)^2$",
+     "When $t={{ts|coef}}\\ln {{Bc}}$, $\\dfrac{d}{dt}\\left(\\dfrac{dS}{dt}\\right)=\\dfrac{2}{3}({{V0}})^{-\\frac{1}{3}}(0)-\\dfrac{2}{9}({{V0}})^{-\\frac{4}{3}}\\left({{ka/(4*Bc)|frac}}\\right)^2={{dd|frac}}\\neq 0$",
+     "Thus, the claim is not correct."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     1.5,
+     2,
+     2.5,
+     3,
+     4
+    ]
+   },
+   "a": {
+    "real": [
+     0.1,
+     0.45
+    ],
+    "step": 0.05
+   },
+   "c": {
+    "expr": "round((1 - a)*(1 - m*a), 4)"
+   },
+   "a2": {
+    "expr": "round((m + 1)/m - a, 6)"
+   },
+   "pB": {
+    "expr": "c/(1 - a)"
+   }
+  },
+  "original": {
+   "m": 2,
+   "a": 0.4
+  },
+  "constraints": [
+   "m*a < 1",
+   "c > 0.05",
+   "a2 > 1",
+   "isInteger(round(pB*10000, 6))"
+  ],
+  "stem": "Let $A$ and $B$ be two events. Denote the complementary events of $A$ and $B$ by $A'$ and $B'$ respectively. Suppose that $P(A'\\cap B)={{c}}$ and $P(B'|A')={{m|coef}}P(A)$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "By considering $P(A'\\cap B')$, or otherwise, find $P(A)$.",
+    "answer": "$P(A)={{a}}$",
+    "steps": [
+     "Let $P(A)=a$. $P(A'\\cap B')=P(B'|A')P(A')={{m|coef}}a(1-a)$",
+     "$P(A')=P(A'\\cap B')+P(A'\\cap B)$: $1-a={{m|coef}}a(1-a)+{{c}}$",
+     "${{poly('a', m, -(m + 1), round(1 - c, 4))}}=0$, so $a={{a}}$ or $a={{round(a2, 4)}}$ (rejected). Thus, $P(A)={{a}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If $A$ and $B$ are independent, find $P(B)$.",
+    "answer": "${{round(pB, 4)}}$",
+    "steps": [
+     "$P(A)P(B)=P(A\\cap B)=P(B)-P(A'\\cap B)$",
+     "${{a}}P(B)=P(B)-{{c}}$, so ${{round(1 - a, 2)}}P(B)={{c}}$ and $P(B)\\approx {{round(pB, 4)}}$"
+    ]
+   }
+  ]
+ }
+}

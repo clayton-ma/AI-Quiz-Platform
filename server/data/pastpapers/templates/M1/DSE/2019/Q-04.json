@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "choice": [
+     0.25,
+     0.3,
+     0.35,
+     0.4,
+     0.45
+    ]
+   },
+   "p1": {
+    "choice": [
+     0.6,
+     0.7,
+     0.75,
+     0.8
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.2,
+     0.25,
+     0.28,
+     0.3
+    ]
+   },
+   "N": {
+    "choice": [
+     8,
+     10,
+     12,
+     15
+    ]
+   },
+   "P1": {
+    "expr": "round(d*p1 + (1 - d)*p2, 4)"
+   },
+   "pd": {
+    "expr": "round(d*p1, 4)"
+   },
+   "pc": {
+    "expr": "1 - (1 - P1)^N - N*(1 - P1)^(N - 1)*P1"
+   }
+  },
+  "original": {
+   "d": 0.35,
+   "p1": 0.7,
+   "p2": 0.28,
+   "N": 12
+  },
+  "stem": "In each month, the probability that a store offers a discount to its products is ${{d}}$. If a discount is offered in a certain month, then the probability that the store makes a profit in that month is ${{p1}}$; otherwise, the probability of making a profit in that month is ${{p2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the store makes a profit in a certain month.",
+    "answer": "${{P1}}$",
+    "steps": [
+     "Probability $=({{d}})({{p1}})+(1-{{d}})({{p2}})={{P1}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Given that the store makes a profit in a certain month, find the probability that the store offers a discount in that month.",
+    "answer": "${{texfrac(pd*10000, P1*10000)}}$",
+    "steps": [
+     "Probability $=\\dfrac{({{d}})({{p1}})}{ {{P1}} }={{texfrac(pd*10000, P1*10000)}}\\approx {{pd/P1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the probability that the store makes a profit in at least 2 months out of ${{N}}$ months.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "Probability $=1-(1-{{P1}})^{ {{N}} }-C^{ {{N}} }_1(1-{{P1}})^{ {{N - 1}} }({{P1}})\\approx {{pc|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

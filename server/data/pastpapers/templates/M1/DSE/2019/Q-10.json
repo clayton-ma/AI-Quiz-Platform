@@ -1,0 +1,151 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "d": {
+    "int": [
+     -5,
+     6
+    ]
+   },
+   "sig": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "xb": {
+    "expr": "20.75 + d"
+   },
+   "c2": {
+    "choice": [
+     98,
+     99,
+     99.5
+    ]
+   },
+   "z2": {
+    "expr": "c2 == 98 ? 2.33 : (c2 == 99 ? 2.575 : 2.81)"
+   },
+   "W": {
+    "choice": [
+     2,
+     2.5,
+     3
+    ]
+   },
+   "nr": {
+    "expr": "(2*z2*sig/W)^2"
+   },
+   "nm": {
+    "expr": "floor(nr) + 1"
+   },
+   "mu0": {
+    "expr": "20 + d"
+   },
+   "zl": {
+    "choice": [
+     0.25,
+     0.5,
+     0.75
+    ]
+   },
+   "zu": {
+    "choice": [
+     0.5,
+     0.75,
+     1
+    ]
+   },
+   "Lo": {
+    "expr": "round(mu0 - zl*sig, 2)"
+   },
+   "Up": {
+    "expr": "round(mu0 + zu*sig, 2)"
+   },
+   "p": {
+    "expr": "round(ztable(zl) + ztable(zu), 4)"
+   },
+   "K": {
+    "choice": [
+     8,
+     9,
+     10
+    ]
+   },
+   "den": {
+    "expr": "1 - p^3*(1 + 3*(1 - p) + 6*(1 - p)^2 + 10*(1 - p)^3)"
+   },
+   "pk": {
+    "expr": "combinations(K - 1, 2)*(1 - p)^(K - 3)*p^3/den"
+   }
+  },
+  "original": {
+   "d": 0,
+   "sig": 4,
+   "conf": 95,
+   "c2": 99.5,
+   "W": 3,
+   "zl": 0.5,
+   "zu": 0.75,
+   "K": 9
+  },
+  "constraints": [
+   "not isInteger(round(nr, 6))"
+  ],
+  "stem": "In city $H$, the water consumption (in m$^3$) of each family in a certain month follows a normal distribution with a mean of $\\mu$ m$^3$ and a standard deviation of ${{sig}}$ m$^3$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "A survey is conducted to estimate $\\mu$. A random sample of 16 families is selected and their water consumptions (in m$^3$) in that month are recorded as follows: ${{17 + d}}\\ \\ {{17 + d}}\\ \\ {{18 + d}}\\ \\ {{19 + d}}\\ \\ {{19 + d}}\\ \\ {{20 + d}}\\ \\ {{20 + d}}\\ \\ {{21 + d}}\\ \\ {{21 + d}}\\ \\ {{21 + d}}\\ \\ {{22 + d}}\\ \\ {{23 + d}}\\ \\ {{23 + d}}\\ \\ {{23 + d}}\\ \\ {{24 + d}}\\ \\ {{24 + d}}$. Find a ${{conf}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{round(xb - z*sig/4, 4)}},\\ {{round(xb + z*sig/4, 4)}})$",
+    "steps": [
+     "The sample mean $=\\dfrac{\\text{sum of data}}{16}={{xb}}$ m$^3$",
+     "A ${{conf}}\\%$ confidence interval for $\\mu$ $=\\left({{xb}}-{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{16}}\\right),\\ {{xb}}+{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{16}}\\right)\\right)\\approx({{round(xb - z*sig/4, 4)}},\\ {{round(xb + z*sig/4, 4)}})$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the least sample size to be taken such that the width of a ${{c2}}\\%$ confidence interval for $\\mu$ is less than ${{W}}$.",
+    "answer": "${{nm}}$",
+    "steps": [
+     "Let $n$ be the sample size. $2({{z2}})\\left(\\dfrac{ {{sig}} }{\\sqrt n}\\right)<{{W}}$, so $n>{{nr|dp(4)}}$",
+     "Thus, the least sample size is ${{nm}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose that $\\mu={{mu0}}$. If the water consumption of a family in that month lies between ${{Lo}}$ m$^3$ and ${{Up}}$ m$^3$, the family is regarded as ordinary. Find the percentage of ordinary families in city $H$.",
+    "answer": "${{round(p*100, 2)}}\\%$",
+    "steps": [
+     "Percentage $=P\\left(\\dfrac{ {{Lo}}-{{mu0}} }{ {{sig}} }<Z<\\dfrac{ {{Up}}-{{mu0}} }{ {{sig}} }\\right)\\times 100\\%=P(-{{zl}}<Z<{{zu}})\\times 100\\%$",
+     "$=({{ztable(zl)}}+{{ztable(zu)}})\\times 100\\%={{round(p*100, 2)}}\\%$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "The families in city $H$ are randomly selected one by one and their water consumptions in that month are recorded. The recording stops when 3 ordinary families are found. Given that more than 6 families are selected in this recording process, find the probability that the water consumptions of exactly ${{K}}$ families are recorded.",
+    "answer": "${{pk|dp(4)}}$",
+    "steps": [
+     "Take $p={{p}}$.",
+     "Probability $=\\dfrac{C^{ {{K - 1}} }_2(1-p)^{ {{K - 3}} }p^3}{1-p^3-C^3_1(1-p)p^3-C^4_2(1-p)^2p^3-C^5_3(1-p)^3p^3}\\approx {{pk|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

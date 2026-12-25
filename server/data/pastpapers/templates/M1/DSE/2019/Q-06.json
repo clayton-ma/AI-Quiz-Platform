@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     20
+    ],
+    "step": 2
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "K": {
+    "expr": "q^2*n*(n - 1)/2 - p*q*n + p^2/2"
+   },
+   "n2": {
+    "expr": "1 + 2*p/q - n"
+   },
+   "two": {
+    "expr": "isInteger(round(n2, 6)) and n2 > 0 and abs(n2 - n) > 1e-9"
+   }
+  },
+  "original": {
+   "p": 18,
+   "q": 4,
+   "n": 5
+  },
+  "constraints": [
+   "K != 0",
+   "abs(K) <= 500"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Expand $e^{-{{p}}x}$ in ascending powers of $x$ as far as the term in $x^2$.",
+    "answer": "$1-{{p}}x+{{p^2/2}}x^2+\\cdots$",
+    "steps": [
+     "$e^{-{{p}}x}=1+(-{{p}}x)+\\dfrac{(-{{p}}x)^2}{2!}+\\cdots=1-{{p}}x+{{p^2/2}}x^2+\\cdots$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Let $n$ be a positive integer. If the coefficient of $x^2$ in the expansion of $e^{-{{p}}x}(1+{{q|coef}}x)^n$ is ${{K}}$, find $n$.",
+    "answer": "{{two ? concat('$n=', string(min(n, n2)), '$ or $n=', string(max(n, n2)), '$') : concat('$n=', string(n), '$')}}",
+    "steps": [
+     "$(1+{{q|coef}}x)^n=1+C^n_1({{q|coef}}x)+C^n_2({{q|coef}}x)^2+\\cdots=1+{{q|coef}}C^n_1x+{{q^2}}C^n_2x^2+\\cdots$",
+     "${{q^2}}C^n_2-{{p*q}}C^n_1+{{p^2/2}}={{K}}$, so ${{q^2}}\\left(\\dfrac{n(n-1)}{2}\\right)-{{p*q}}n+{{p^2/2}}={{K}}$",
+     "${{poly('n', q^2/2, -q^2/2 - p*q, p^2/2 - K)}}=0$",
+     "{{two ? concat('$n=', string(min(n, n2)), '$ or $n=', string(max(n, n2)), '$') : (abs(n2 - n) < 1e-9 ? concat('$n=', string(n), '$') : concat('$n=', string(n), '$ (the other root is not a positive integer)'))}}"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10
+    ]
+   }
+  },
+  "original": {
+   "b": 7
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express ${{b}}^{\\frac{-1}{\\ln {{b}}}}$ in terms of $e$.",
+    "answer": "$\\dfrac{1}{e}$",
+    "steps": [
+     "$\\ln {{b}}^{\\frac{-1}{\\ln {{b}}}}=\\dfrac{-1}{\\ln {{b}}}(\\ln {{b}})=-1$, so ${{b}}^{\\frac{-1}{\\ln {{b}}}}=e^{-1}=\\dfrac{1}{e}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "By considering $\\dfrac{d}{dx}(x\\cdot {{b}}^{-x})$, find $\\displaystyle\\int x\\cdot {{b}}^{-x}\\,dx$.",
+    "answer": "$\\dfrac{-1}{\\ln {{b}}}\\left(\\dfrac{1}{\\ln {{b}}}+x\\right){{b}}^{-x}+\\text{constant}$",
+    "steps": [
+     "$\\dfrac{d}{dx}(x\\cdot {{b}}^{-x})={{b}}^{-x}-x({{b}}^{-x}\\ln {{b}})$, so $x\\cdot {{b}}^{-x}=\\dfrac{1}{\\ln {{b}}}\\left({{b}}^{-x}-\\dfrac{d}{dx}(x\\cdot {{b}}^{-x})\\right)$",
+     "$\\displaystyle\\int x\\cdot {{b}}^{-x}\\,dx=\\frac{1}{\\ln {{b}}}\\left(\\frac{-{{b}}^{-x}}{\\ln {{b}}}-x\\cdot {{b}}^{-x}\\right)+\\text{constant}=\\frac{-1}{\\ln {{b}}}\\left(\\frac{1}{\\ln {{b}}}+x\\right){{b}}^{-x}+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Define $h(x)=x\\cdot {{b}}^{-x}$ for all real numbers $x$. It is given that the equation $h'(x)=0$ has only one real root $\\alpha$. Find $\\alpha$. Also express $\\displaystyle\\int_0^\\alpha h(x)\\,dx$ in terms of $e$.",
+    "answer": "$\\alpha=\\dfrac{1}{\\ln {{b}}}$; $\\dfrac{e-2}{e(\\ln {{b}})^2}$",
+    "steps": [
+     "$h'(x)={{b}}^{-x}(1-x\\ln {{b}})=0$, so $\\alpha=\\dfrac{1}{\\ln {{b}}}\\approx {{1/log(b)|dp(4)}}$",
+     "$\\displaystyle\\int_0^\\alpha h(x)\\,dx=\\left[\\frac{-1}{\\ln {{b}}}\\left(\\frac{1}{\\ln {{b}}}+x\\right){{b}}^{-x}\\right]_0^{\\frac{1}{\\ln {{b}}}}=\\frac{-1}{\\ln {{b}}}\\left(\\frac{2\\left({{b}}^{\\frac{-1}{\\ln {{b}}}}\\right)}{\\ln {{b}}}-\\frac{1}{\\ln {{b}}}\\right)$",
+     "$=\\dfrac{1}{(\\ln {{b}})^2}\\left(1-\\dfrac{2}{e}\\right)$ (by (a)) $=\\dfrac{e-2}{e(\\ln {{b}})^2}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pi": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "p1": {
+    "expr": "[0.2, 0.1, 0.1, 0.2, 0.3][pi]"
+   },
+   "p2": {
+    "expr": "[0.1, 0.2, 0.3, 0.2, 0.1][pi]"
+   },
+   "p3": {
+    "expr": "[0.3, 0.4, 0.2, 0.2, 0.2][pi]"
+   },
+   "p4": {
+    "expr": "[0.3, 0.2, 0.3, 0.2, 0.1][pi]"
+   },
+   "p5": {
+    "expr": "[0.1, 0.1, 0.1, 0.2, 0.3][pi]"
+   },
+   "x1": {
+    "int": [
+     2,
+     10
+    ]
+   },
+   "x2": {
+    "int": [
+     "x1 + 2",
+     "x1 + 5"
+    ]
+   },
+   "k": {
+    "int": [
+     "x2 + 3",
+     "x2 + 10"
+    ]
+   },
+   "x4": {
+    "int": [
+     "k + 3",
+     "k + 10"
+    ]
+   },
+   "x5": {
+    "int": [
+     "x4 + 2",
+     "x4 + 6"
+    ]
+   },
+   "S1": {
+    "expr": "round(p1*x1 + p2*x2 + p4*x4 + p5*x5, 4)"
+   },
+   "S2": {
+    "expr": "round(p1*x1^2 + p2*x2^2 + p4*x4^2 + p5*x5^2, 4)"
+   },
+   "EX": {
+    "expr": "round(S1 + p3*k, 4)"
+   },
+   "VX": {
+    "expr": "round(S2 + p3*k^2 - EX^2, 4)"
+   },
+   "qa": {
+    "expr": "round(p3*(1 - p3), 4)"
+   },
+   "qb": {
+    "expr": "round(-2*p3*S1, 4)"
+   },
+   "qc": {
+    "expr": "round(S2 - S1^2 - VX, 4)"
+   },
+   "k2": {
+    "expr": "2*S1/(1 - p3) - k"
+   },
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     -5,
+     8
+    ],
+    "not": 0
+   }
+  },
+  "original": {
+   "pi": 1,
+   "x1": 8,
+   "x2": 11,
+   "k": 20,
+   "x4": 27,
+   "x5": 32,
+   "a": 3,
+   "b": 5
+  },
+  "constraints": [
+   "abs(k2 - k) < 1e-9 or k2 <= x2 or k2 >= x4"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant. It is given that $\\mathrm{Var}(X)={{VX}}$.",
+  "table": {
+   "header": [
+    "$x$",
+    "${{x1}}$",
+    "${{x2}}$",
+    "$k$",
+    "${{x4}}$",
+    "${{x5}}$"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p1}}$",
+     "${{p2}}$",
+     "${{p3}}$",
+     "${{p4}}$",
+     "${{p5}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "$E(X)={{p1}}({{x1}})+{{p2}}({{x2}})+{{p3}}k+{{p4}}({{x4}})+{{p5}}({{x5}})={{S1}}+{{p3}}k$",
+     "$E(X^2)={{p1}}({{x1}}^2)+{{p2}}({{x2}}^2)+{{p3}}k^2+{{p4}}({{x4}}^2)+{{p5}}({{x5}}^2)={{S2}}+{{p3}}k^2$",
+     "${{VX}}={{S2}}+{{p3}}k^2-({{S1}}+{{p3}}k)^2$, so ${{poly('k', qa, qb, qc)}}=0$",
+     "{{abs(k2 - k) < 1e-9 ? concat('$k=', string(k), '$') : concat('$k=', string(k), '$ or $k=', texfrac(k2, 1), '$ (rejected, since $', string(x2), '<k<', string(x4), '$)')}}"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find $E({{a}}X{{b|signed}})$ and $\\mathrm{Var}({{a}}X{{b|signed}})$.",
+    "answer": "$E={{a*EX + b}}$, $\\mathrm{Var}={{round(a^2*VX, 4)}}$",
+    "steps": [
+     "$E({{a}}X{{b|signed}})={{a}}E(X){{b|signed}}={{a}}({{EX}}){{b|signed}}={{a*EX + b}}$",
+     "$\\mathrm{Var}({{a}}X{{b|signed}})={{a^2}}\\mathrm{Var}(X)={{a^2}}({{VX}})={{round(a^2*VX, 4)}}$"
+    ]
+   }
+  ]
+ }
+}

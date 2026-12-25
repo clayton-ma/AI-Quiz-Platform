@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     2,
+     2.5,
+     3,
+     3.5,
+     4
+    ]
+   },
+   "mu": {
+    "int": [
+     55,
+     80
+    ]
+   },
+   "sig": {
+    "choice": [
+     8,
+     10,
+     12,
+     15
+    ]
+   },
+   "z": {
+    "choice": [
+     0.25,
+     0.4,
+     0.5,
+     0.6,
+     0.8
+    ]
+   },
+   "T": {
+    "expr": "round(mu + z*sig, 2)"
+   },
+   "q": {
+    "expr": "round(0.5 - ztable(z), 4)"
+   },
+   "pa": {
+    "expr": "poissoncdf(lam, 5)"
+   },
+   "b4": {
+    "expr": "4*q^3*(1 - q) + q^4"
+   },
+   "b5": {
+    "expr": "10*q^3*(1 - q)^2 + 5*q^4*(1 - q) + q^5"
+   },
+   "c1": {
+    "expr": "q^3*poissonpdf(lam, 3)"
+   },
+   "pc": {
+    "expr": "(c1 + b4*poissonpdf(lam, 4) + b5*poissonpdf(lam, 5))/pa"
+   }
+  },
+  "original": {
+   "lam": 3,
+   "mu": 66,
+   "sig": 10,
+   "z": 0.4
+  },
+  "stem": "The number of matches won by a basketball team in a season follows a Poisson distribution with a mean of ${{lam}}$ matches per season. The points scored by the team in a match follows a normal distribution with a mean of ${{mu}}$ points and a standard deviation of ${{sig}}$ points.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that the team wins fewer than 6 matches in a certain season.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "Probability $=e^{-{{lam}}}\\left(\\dfrac{ {{lam}}^0}{0!}+\\dfrac{ {{lam}}^1}{1!}+\\dfrac{ {{lam}}^2}{2!}+\\dfrac{ {{lam}}^3}{3!}+\\dfrac{ {{lam}}^4}{4!}+\\dfrac{ {{lam}}^5}{5!}\\right)\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the team scores higher than ${{T}}$ points in a certain match.",
+    "answer": "${{q}}$",
+    "steps": [
+     "Probability $=P\\left(Z>\\dfrac{ {{T}}-{{mu}} }{ {{sig}} }\\right)=P(Z>{{z}})=0.5-{{ztable(z)}}={{q}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The team receives a certificate if the team wins a match and scores more than ${{T}}$ points in that match. The team is awarded a bonus in a certain season if the team receives more than 2 certificates in that season. Find the probability that the team wins exactly 3 matches in a certain season and is awarded a bonus in that season.",
+    "answer": "${{c1|dp(4)}}$",
+    "steps": [
+     "Probability $=({{q}})^3\\left(\\dfrac{ {{lam}}^3e^{-{{lam}}}}{3!}\\right)\\approx {{c1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "If the team wins exactly 4 matches in a certain season, find the probability that the team is awarded a bonus in that season.",
+    "answer": "${{b4|dp(4)}}$",
+    "steps": [
+     "Probability $=C^4_3({{q}})^3(1-{{q}})+({{q}})^4\\approx {{b4|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "Given that the team wins fewer than 6 matches in a certain season, find the probability that the team is awarded a bonus in that season.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "If the team wins exactly 5 matches, the probability of a bonus $=C^5_3({{q}})^3(1-{{q}})^2+C^5_4({{q}})^4(1-{{q}})+({{q}})^5\\approx {{b5|sf(9)}}$",
+     "Probability $=\\dfrac{ {{c1|sf(9)}}+({{b4|sf(9)}})\\frac{ {{lam}}^4e^{-{{lam}}}}{4!}+({{b5|sf(9)}})\\frac{ {{lam}}^5e^{-{{lam}}}}{5!}}{ {{pa|sf(9)}} }\\approx {{pc|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

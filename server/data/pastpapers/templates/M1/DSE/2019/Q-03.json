@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.1,
+     0.15,
+     0.2,
+     0.25,
+     0.3,
+     0.4
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "w": {
+    "expr": "1 - (1 - p)^n"
+   },
+   "nw": {
+    "expr": "(1 - p)^n"
+   }
+  },
+  "original": {
+   "p": 0.2,
+   "n": 4,
+   "d": 5
+  },
+  "constraints": [
+   "abs(w - 0.5) > 0.01",
+   "nw^d >= 0.0001"
+  ],
+  "stem": "A lucky draw is held in a shop. In each day, there is a big prize in this lucky draw. When the big prize is won, the lucky draw on that day stops. For each draw, the probability of winning the big prize is ${{p}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Write down the mean and the variance of the number of draws for winning the big prize in a day.",
+    "answer": "Mean $={{round(1/p, 4)}}$, variance $={{round((1 - p)/p^2, 4)}}$",
+    "steps": [
+     "The number of draws follows a geometric distribution with $p={{p}}$.",
+     "Mean $=\\dfrac{1}{ {{p}} }={{round(1/p, 4)}}$, variance $=\\dfrac{1-{{p}}}{ {{p}}^2}={{round((1 - p)/p^2, 4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Within the first ${{n}}$ draws in a day, are winning the big prize and not winning the big prize of equal chance? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "The probability of winning the big prize within the first ${{n}}$ draws $=1-(1-{{p}})^{ {{n}} }\\approx {{w|dp(4)}}$",
+     "${{w|dp(4)}}{{w > 0.5 ? '>' : '<'}}0.5$, so winning the big prize and not winning the big prize within the first ${{n}}$ draws are not of equal chance."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the probability of not winning the big prize within the first ${{n}}$ draws in each day for ${{d}}$ days.",
+    "answer": "${{nw^d|dp(4)}}$",
+    "steps": [
+     "Probability $=\\left((1-{{p}})^{ {{n}} }\\right)^{ {{d}} }\\approx {{nw^d|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
