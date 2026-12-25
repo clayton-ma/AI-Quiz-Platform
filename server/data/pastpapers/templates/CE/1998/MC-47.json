@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le x\\le360^\\circ$, how many roots does the equation $3\\sin^2x+2\\sin x-1=0$ have?",
+  "choices": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(3\\sin x-1)(\\sin x+1)=0$",
+   "$\\sin x=\\dfrac13$ gives two roots; $\\sin x=-1$ gives one root ($x=270^\\circ$). Total $3$."
+  ]
+ }
+}

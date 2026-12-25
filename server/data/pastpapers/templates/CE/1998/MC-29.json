@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AD$ is a diameter of the circle. If $\\overset{\\frown}{AB}:\\overset{\\frown}{BC}:\\overset{\\frown}{CD}=3:5:7$, then $\\angle ADC=$",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     0
+    ],
+    "B": [
+     1.618,
+     1.1756
+    ],
+    "C": [
+     -0.2091,
+     1.989
+    ],
+    "D": [
+     -2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "D",
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$36^\\circ$.",
+   "$45^\\circ$.",
+   "$48^\\circ$.",
+   "$49^\\circ$.",
+   "$72^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The arcs $AB$, $BC$, $CD$ make up a semicircle, which subtends $180^\\circ$ at the centre: they subtend $36^\\circ$, $60^\\circ$ and $84^\\circ$.",
+   "$\\angle ADC$ stands on arc $ABC$, which subtends $96^\\circ$ at the centre: $\\angle ADC=48^\\circ$."
+  ]
+ }
+}

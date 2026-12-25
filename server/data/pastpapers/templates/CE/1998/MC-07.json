@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{(2^m)^2}{8^m}=$",
+  "choices": [
+   "$\\dfrac23$.",
+   "$2^{-m}$.",
+   "$2^m$.",
+   "$2^{m^2-3m}$.",
+   "$2^{2m^2-3m}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{(2^m)^2}{8^m}=\\dfrac{2^{2m}}{2^{3m}}$",
+   "$=2^{-m}$"
+  ]
+ }
+}

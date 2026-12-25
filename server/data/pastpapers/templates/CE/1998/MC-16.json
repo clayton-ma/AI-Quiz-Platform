@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac ab=\\dfrac cd$, which of the following must be true?\nI. $\\dfrac ac=\\dfrac bd$\nII. $\\dfrac{a+b}{b}=\\dfrac{c+d}{d}$\nIII. $\\dfrac{a-b}{b}=\\dfrac{c-d}{d}$",
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "I: $ad=bc\\Rightarrow\\dfrac ac=\\dfrac bd$. True.",
+   "II: $\\dfrac ab+1=\\dfrac cd+1$. True.",
+   "III: $\\dfrac ab-1=\\dfrac cd-1$. True."
+  ]
+ }
+}

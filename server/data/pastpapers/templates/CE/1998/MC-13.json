@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a$, $b$, $c$, $d$ are consecutive terms of an arithmetic sequence, which of the following must be true?\nI. $b-a=d-c$\nII. $d$, $c$, $b$, $a$ are consecutive terms of an arithmetic sequence\nIII. $a<b<c<d$",
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I: both equal the common difference. True.",
+   "II: reversed, the terms have common difference $-(b-a)$. True.",
+   "III: false if the common difference is negative or zero."
+  ]
+ }
+}

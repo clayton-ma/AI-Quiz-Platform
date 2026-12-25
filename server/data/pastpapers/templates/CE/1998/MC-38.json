@@ -1,0 +1,168 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a trapezium. Which of the following must be true?\nI. $AED$ is an equilateral triangle\nII. $EBCD$ is a parallelogram\nIII. $AB=2DC$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     4.4,
+     1.9053
+    ],
+    "D": [
+     1.1,
+     1.9053
+    ],
+    "E": [
+     2.2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      1.1,
+      1.9053
+     ],
+     "to": [
+      2.915,
+      1.9053
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.75,
+      1.9053
+     ],
+     "to": [
+      4.4,
+      1.9053
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4021,
+      0.9364
+     ],
+     "to": [
+      0.6099,
+      0.8164
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4901,
+      1.0889
+     ],
+     "to": [
+      0.6979,
+      0.9689
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7099,
+      1.0889
+     ],
+     "to": [
+      1.5021,
+      0.9689
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7979,
+      0.9364
+     ],
+     "to": [
+      1.5901,
+      0.8164
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "label": "60°"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AD=DE$ and $\\angle DAE=60^\\circ$, so $\\angle DEA=60^\\circ$ and $\\triangle AED$ is equilateral. I is true.",
+   "Nothing makes $DE\\parallel CB$, so $EBCD$ need not be a parallelogram, and $AB$ need not be $2DC$. II and III need not be true."
+  ]
+ }
+}

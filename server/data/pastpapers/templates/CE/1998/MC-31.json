@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=2BC$. Find $BC$ correct to $3$ significant figures.",
+  "figure": {
+   "width": 120,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2.68
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     1.34,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.55
+     ],
+     "text": "3 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$0.775\\text{ cm}$",
+   "$1.00\\text{ cm}$",
+   "$1.34\\text{ cm}$",
+   "$1.73\\text{ cm}$",
+   "$1.80\\text{ cm}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Pythagoras: $(2BC)^2+BC^2=3^2\\Rightarrow5BC^2=9$",
+   "$BC=\\dfrac{3}{\\sqrt5}\\approx1.34\\text{ cm}$"
+  ]
+ }
+}

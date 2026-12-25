@@ -1,0 +1,282 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $b<0$ and $c<0$, which of the following shaded regions may represent the solution of $x+by+c\\ge0$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         -2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         -3,
+         3
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        -2
+       ],
+       "to": [
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -2,
+         -3
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         -3,
+         3
+        ],
+        [
+         -3,
+         -3
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -2,
+        -3
+       ],
+       "to": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -2,
+         -3
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         -3
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -2,
+        -3
+       ],
+       "to": [
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         2.5
+        ],
+        [
+         -3,
+         3
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         3,
+         -3
+        ],
+        [
+         2.5,
+         -3
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        2.5
+       ],
+       "to": [
+        2.5,
+        -3
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "shade",
+       "points": [
+        [
+         -3,
+         2
+        ],
+        [
+         2,
+         -3
+        ],
+        [
+         -3,
+         -3
+        ]
+       ]
+      },
+      {
+       "type": "segment",
+       "from": [
+        -3,
+        2
+       ],
+       "to": [
+        2,
+        -3
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The boundary $y=-\\dfrac1bx-\\dfrac cb$ has slope $-\\dfrac1b>0$ and $y$-intercept $-\\dfrac cb<0$ (B or C).",
+   "At the origin $x+by+c=c<0$, so the origin is not in the region: C."
+  ]
+ }
+}

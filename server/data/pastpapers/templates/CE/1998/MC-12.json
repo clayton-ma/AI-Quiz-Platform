@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=ax^2+bx+c$. Which of the following is true?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1,
+    4.5,
+    -0.6,
+    5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "1.5*(x - 1)^2 + 0.6",
+     "domain": [
+      -0.6,
+      2.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      2.4
+     ],
+     "text": "y = ax² + bx + c"
+    }
+   ]
+  },
+  "choices": [
+   "$a>0$, $c>0$ and $b^2-4ac>0$",
+   "$a>0$, $c>0$ and $b^2-4ac<0$",
+   "$a>0$, $c<0$ and $b^2-4ac<0$",
+   "$a<0$, $c>0$ and $b^2-4ac>0$",
+   "$a<0$, $c<0$ and $b^2-4ac>0$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The graph opens upwards: $a>0$.",
+   "The $y$-intercept $c$ is positive: $c>0$.",
+   "The graph does not meet the $x$-axis: $b^2-4ac<0$."
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x=\\dfrac{y(z-3)}{3z}$, then $z=$",
+  "choices": [
+   "$\\dfrac{3}{3x-y}$.",
+   "$\\dfrac{-3}{3x-y}$.",
+   "$\\dfrac{3y}{3x-y}$.",
+   "$\\dfrac{-3y}{3x-y}$.",
+   "$\\dfrac{3x-y}{3y}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$3xz=yz-3y\\Rightarrow3xz-yz=-3y$",
+   "$z(3x-y)=-3y\\Rightarrow z=\\dfrac{-3y}{3x-y}$"
+  ]
+ }
+}

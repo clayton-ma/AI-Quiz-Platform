@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $CE$ is tangent to the circle at $C$. Find $\\angle DCE$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.684,
+     1.8794
+    ],
+    "B": [
+     -1.9951,
+     -0.1395
+    ],
+    "C": [
+     -0.1395,
+     -1.9951
+    ],
+    "D": [
+     1.9406,
+     0.4838
+    ],
+    "E": [
+     2.0551,
+     -2.1486
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.3366,
+      -1.9114
+     ],
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "41°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "B",
+     "label": "37°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "D",
+     "label": "48°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$40^\\circ$",
+   "$42^\\circ$",
+   "$49^\\circ$",
+   "$54^\\circ$",
+   "$78^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Angles in the same segment: $\\angle ADB=\\angle ACB$ and $\\angle BDC=\\angle BAC=41^\\circ$, so $\\angle ADC=37^\\circ+41^\\circ=78^\\circ$.",
+   "In $\\triangle ACD$: $\\angle CAD=180^\\circ-78^\\circ-48^\\circ=54^\\circ$.",
+   "Alternate segment theorem: $\\angle DCE=\\angle CAD=54^\\circ$."
+  ]
+ }
+}

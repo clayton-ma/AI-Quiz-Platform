@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the function",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.6,
+    7.6,
+    -1.5,
+    1.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-cos(x)",
+     "domain": [
+      0,
+      6.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.14,
+      -0.25
+     ],
+     "text": "π"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.28,
+      -0.25
+     ],
+     "text": "2π"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.14,
+      -0.06
+     ],
+     "to": [
+      3.14,
+      0.06
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.28,
+      -0.06
+     ],
+     "to": [
+      6.28,
+      0.06
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      -1
+     ],
+     "text": "−1"
+    }
+   ]
+  },
+  "choices": [
+   "$y=\\cos x$.",
+   "$y=\\cos(-x)$.",
+   "$y=\\cos\\left(\\dfrac\\pi2-x\\right)$.",
+   "$y=\\cos\\left(\\dfrac\\pi2+x\\right)$.",
+   "$y=\\cos(\\pi-x)$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The graph passes through $(0,-1)$ and $(\\pi,1)$: it is $y=-\\cos x$.",
+   "$\\cos(\\pi-x)=-\\cos x$, so the answer is $y=\\cos(\\pi-x)$. (A and B are $\\cos x$; C is $\\sin x$; D is $-\\sin x$.)"
+  ]
+ }
+}

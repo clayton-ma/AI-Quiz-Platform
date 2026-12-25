@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$ correct to $3$ significant figures.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     8,
+     0
+    ],
+    "T": [
+     2,
+     6.7082
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "L",
+     "from": "R",
+     "to": "T",
+     "label": "x°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      3.6
+     ],
+     "text": "7 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.9,
+      3.6
+     ],
+     "text": "9 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.55
+     ],
+     "text": "8 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$48.2$",
+   "$55.1$",
+   "$58.4$",
+   "$67.5$",
+   "$73.4$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Cosine rule: $\\cos x^\\circ=\\dfrac{7^2+8^2-9^2}{2(7)(8)}=\\dfrac{32}{112}$",
+   "$x\\approx73.4$"
+  ]
+ }
+}

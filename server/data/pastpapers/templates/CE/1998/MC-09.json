@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "h": 3
+  },
+  "stem": "If the equation $x^2-{{2*h}}x+k=0$ has real roots, find all possible values of $k$.",
+  "choices": [
+   "$k\\ge{{h^2}}$",
+   "$k\\ge{{-h^2}}$",
+   "$k={{h^2}}$",
+   "$k\\le{{h^2}}$",
+   "$k\\le{{-h^2}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Real roots: $\\Delta\\ge0$.",
+   "$({{2*h}})^2-4k\\ge0\\Rightarrow k\\le{{h^2}}$"
+  ]
+ }
+}

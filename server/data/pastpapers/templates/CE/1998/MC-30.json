@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=BC=CA=CD$. Find $\\angle CBD$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     1.3,
+     2.2517
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2.6,
+     0
+    ],
+    "D": [
+     4.5917,
+     1.6712
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D",
+     "label": "50°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "$20^\\circ$",
+   "$25^\\circ$",
+   "$27.5^\\circ$",
+   "$30^\\circ$",
+   "$35^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$CA=CD$, so $\\angle CDA=\\angle CAD=50^\\circ$ and $\\angle ACD=80^\\circ$.",
+   "$\\angle BCD=60^\\circ+80^\\circ=140^\\circ$ ($\\triangle ABC$ is equilateral).",
+   "$CB=CD$, so $\\angle CBD=\\dfrac{180^\\circ-140^\\circ}{2}=20^\\circ$."
+  ]
+ }
+}

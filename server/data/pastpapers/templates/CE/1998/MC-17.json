@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x$ varies inversely as $y$ and directly as $z^2$, then",
+  "choices": [
+   "$\\dfrac{x}{yz^2}$ is a constant.",
+   "$\\dfrac{xy}{z^2}$ is a constant.",
+   "$\\dfrac{xz^2}{y}$ is a constant.",
+   "$\\dfrac{z^2}{y}$ is a constant.",
+   "$\\dfrac1y+z^2$ is a constant."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x=\\dfrac{kz^2}{y}$ for some constant $k$.",
+   "$\\dfrac{xy}{z^2}=k$ is a constant."
+  ]
+ }
+}

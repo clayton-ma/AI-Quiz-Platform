@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     8
+    ]
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 3
+  },
+  "constraints": [
+   "a + 1 != b",
+   "a != b"
+  ],
+  "stem": "Solve $(x-{{a}})(x-{{b}})=x-{{b}}$.",
+  "choices": [
+   "$x={{a}}$",
+   "$x={{a + 1}}$",
+   "$x=0$ or ${{b}}$",
+   "$x={{a}}$ or ${{b}}$",
+   "$x={{a + 1}}$ or ${{b}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$(x-{{a}})(x-{{b}})-(x-{{b}})=0\\Rightarrow(x-{{b}})(x-{{a + 1}})=0$",
+   "$x={{a + 1}}$ or ${{b}}$ (do not cancel $x-{{b}}$, which loses a root)"
+  ]
+ }
+}

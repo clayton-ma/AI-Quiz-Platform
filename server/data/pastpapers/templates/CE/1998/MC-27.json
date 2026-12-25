@@ -1,0 +1,236 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PQ$ and $RS$ are two vertical poles standing on the horizontal ground. The angle of elevation of $R$ from $P$ is $20^\\circ$ and the angle of depression of $S$ from $P$ is $40^\\circ$. If $RS=5\\text{ m}$, then $PR=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     3.4873
+    ],
+    "Q": [
+     0,
+     0
+    ],
+    "R": [
+     4.156,
+     5
+    ],
+    "S": [
+     4.156,
+     0
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.7,
+      0
+     ],
+     "to": [
+      5.156,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      -0.9,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.15,
+      0
+     ],
+     "to": [
+      -0.45,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0
+     ],
+     "to": [
+      0,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.75,
+      0
+     ],
+     "to": [
+      0.45,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0
+     ],
+     "to": [
+      0.9,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.65,
+      0
+     ],
+     "to": [
+      1.35,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.1,
+      0
+     ],
+     "to": [
+      1.8,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.55,
+      0
+     ],
+     "to": [
+      2.25,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      2.7,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.45,
+      0
+     ],
+     "to": [
+      3.15,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.9,
+      0
+     ],
+     "to": [
+      3.6,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.35,
+      0
+     ],
+     "to": [
+      4.05,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.8,
+      0
+     ],
+     "to": [
+      4.5,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.25,
+      0
+     ],
+     "to": [
+      4.95,
+      -0.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "S"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "S"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{5\\sin40^\\circ}{\\sin70^\\circ}\\text{ m}$.",
+   "$\\dfrac{5\\sin50^\\circ}{\\sin60^\\circ}\\text{ m}$.",
+   "$\\dfrac{5\\sin60^\\circ}{\\sin50^\\circ}\\text{ m}$.",
+   "$\\dfrac{5\\sin70^\\circ}{\\sin40^\\circ}\\text{ m}$.",
+   "$\\dfrac{5}{\\sin50^\\circ\\sin60^\\circ}\\text{ m}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle PRS$: $\\angle RPS=20^\\circ+40^\\circ=60^\\circ$; $PS$ makes $40^\\circ$ with the horizontal, so $\\angle PSR=90^\\circ-40^\\circ=50^\\circ$.",
+   "Sine rule: $\\dfrac{PR}{\\sin50^\\circ}=\\dfrac{5}{\\sin60^\\circ}\\Rightarrow PR=\\dfrac{5\\sin50^\\circ}{\\sin60^\\circ}\\text{ m}$"
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find the area of the pentagon $ABCDE$.",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     6
+    ],
+    "B": [
+     0,
+     4
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     4,
+     0
+    ],
+    "E": [
+     4,
+     4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "E",
+     "right": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.1861,
+      4.9739
+     ],
+     "to": [
+      0.9739,
+      5.1861
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.0261,
+      4.8139
+     ],
+     "to": [
+      0.8139,
+      5.0261
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.0261,
+      5.1861
+     ],
+     "to": [
+      2.8139,
+      4.9739
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.1861,
+      5.0261
+     ],
+     "to": [
+      2.9739,
+      4.8139
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      2
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.1,
+      2
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.45
+     ],
+     "text": "4 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$16\\text{ cm}^2$",
+   "$18\\text{ cm}^2$",
+   "$20\\text{ cm}^2$",
+   "$24\\text{ cm}^2$",
+   "$32\\text{ cm}^2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$BCDE$ is a square of area $16\\text{ cm}^2$ with $BE=4\\text{ cm}$.",
+   "$\\triangle ABE$ is right-angled isosceles with hypotenuse $4$: its height is $2$, area $\\dfrac12(4)(2)=4\\text{ cm}^2$.",
+   "Area $=16+4=20\\text{ cm}^2$"
+  ]
+ }
+}

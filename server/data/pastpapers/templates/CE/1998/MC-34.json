@@ -1,0 +1,300 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $C_A$ and $C_B$ are the cumulative frequency curves of two distributions of weights $A$ and $B$ respectively. Which of the following is/are true?\nI. median of $A>$ median of $B$\nII. range of $A>$ range of $B$\nIII. inter-quartile range of $A>$ inter-quartile range of $B$",
+  "figure": {
+   "width": 300,
+   "vary": false,
+   "equal": false,
+   "view": [
+    4,
+    63,
+    -9,
+    46
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      62,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      0
+     ],
+     "to": [
+      20,
+      44
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      10
+     ],
+     "to": [
+      60,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      20
+     ],
+     "to": [
+      60,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      30
+     ],
+     "to": [
+      60,
+      30
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      30
+     ],
+     "text": "30"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      40
+     ],
+     "to": [
+      60,
+      40
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      40
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      20,
+      -3.5
+     ],
+     "text": "20"
+    },
+    {
+     "type": "text",
+     "at": [
+      30,
+      -3.5
+     ],
+     "text": "30"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -3.5
+     ],
+     "text": "40"
+    },
+    {
+     "type": "text",
+     "at": [
+      50,
+      -3.5
+     ],
+     "text": "50"
+    },
+    {
+     "type": "text",
+     "at": [
+      60,
+      -3.5
+     ],
+     "text": "60"
+    },
+    {
+     "type": "text",
+     "at": [
+      18,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       30,
+       0
+      ],
+      [
+       33,
+       1.5
+      ],
+      [
+       36,
+       5
+      ],
+      [
+       38,
+       10
+      ],
+      [
+       40,
+       16
+      ],
+      [
+       43,
+       27
+      ],
+      [
+       45,
+       34
+      ],
+      [
+       47,
+       38.5
+      ],
+      [
+       49,
+       40
+      ]
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       27,
+       0
+      ],
+      [
+       30,
+       2
+      ],
+      [
+       33,
+       6
+      ],
+      [
+       36,
+       12
+      ],
+      [
+       40,
+       20
+      ],
+      [
+       43,
+       27
+      ],
+      [
+       46,
+       32
+      ],
+      [
+       50,
+       36.5
+      ],
+      [
+       55,
+       40
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      48,
+      43
+     ],
+     "text": "CA"
+    },
+    {
+     "type": "text",
+     "at": [
+      56,
+      43
+     ],
+     "text": "CB"
+    },
+    {
+     "type": "text",
+     "at": [
+      40,
+      -7.5
+     ],
+     "text": "Weights (kg)"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      27
+     ],
+     "text": "Cum. freq."
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "At cumulative frequency $20$, $C_A$ is to the right of $C_B$: median of $A>$ median of $B$. I is true.",
+   "$C_A$ runs from about $30$ to $49\\text{ kg}$, $C_B$ from about $27$ to $55\\text{ kg}$: range of $A<$ range of $B$. II is false.",
+   "$C_A$ is steeper in the middle, so its quartiles are closer together: III is false."
+  ]
+ }
+}

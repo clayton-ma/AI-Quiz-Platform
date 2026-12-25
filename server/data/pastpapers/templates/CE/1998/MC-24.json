@@ -1,0 +1,93 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $CD$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     3.4641
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     8,
+     0
+    ],
+    "D": [
+     2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "60°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "D",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2.3
+     ],
+     "text": "4 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$6\\text{ cm}$",
+   "$4\\text{ cm}$",
+   "$4\\sqrt3\\text{ cm}$",
+   "$2\\sqrt3\\text{ cm}$",
+   "$\\dfrac{2\\sqrt3}{3}\\text{ cm}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AD=4\\sin60^\\circ=2\\sqrt3\\text{ cm}$",
+   "$CD=\\dfrac{AD}{\\tan30^\\circ}=2\\sqrt3\\times\\sqrt3=6\\text{ cm}$"
+  ]
+ }
+}

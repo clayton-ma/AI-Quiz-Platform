@@ -1,0 +1,177 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is a semicircle. Find the area of the shaded part.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     -6,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     3,
+     5.1962
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       3,
+       5.1962
+      ],
+      [
+       2.4404,
+       5.4813
+      ],
+      [
+       1.8541,
+       5.7063
+      ],
+      [
+       1.2475,
+       5.8689
+      ],
+      [
+       0.6272,
+       5.9671
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       -0.6272,
+       5.9671
+      ],
+      [
+       -1.2475,
+       5.8689
+      ],
+      [
+       -1.8541,
+       5.7063
+      ],
+      [
+       -2.4404,
+       5.4813
+      ],
+      [
+       -3,
+       5.1962
+      ],
+      [
+       -3.5267,
+       4.8541
+      ],
+      [
+       -4.0148,
+       4.4589
+      ],
+      [
+       -4.4589,
+       4.0148
+      ],
+      [
+       -4.8541,
+       3.5267
+      ],
+      [
+       -5.1962,
+       3
+      ],
+      [
+       -5.4813,
+       2.4404
+      ],
+      [
+       -5.7063,
+       1.8541
+      ],
+      [
+       -5.8689,
+       1.2475
+      ],
+      [
+       -5.9671,
+       0.6272
+      ],
+      [
+       -6,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 6,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.6,
+      0.55
+     ],
+     "text": "π/6"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.7
+     ],
+     "text": "12 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$6\\pi\\text{ cm}^2$",
+   "$15\\pi\\text{ cm}^2$",
+   "$(6\\pi-9\\sqrt3)\\text{ cm}^2$",
+   "$(6\\pi+9\\sqrt3)\\text{ cm}^2$",
+   "$(12\\pi-9\\sqrt3)\\text{ cm}^2$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Radius $6\\text{ cm}$. Arc $BC$ subtends $\\dfrac\\pi3$ at the centre, so arc $AC$ subtends $\\dfrac{2\\pi}3$.",
+   "Shaded segment $=\\dfrac12(6)^2\\left(\\dfrac{2\\pi}3-\\sin\\dfrac{2\\pi}3\\right)=12\\pi-9\\sqrt3\\text{ cm}^2$"
+  ]
+ }
+}

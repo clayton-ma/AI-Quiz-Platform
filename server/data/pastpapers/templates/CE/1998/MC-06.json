@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)=2x^3-x^2-7x+6$. It is known that $f(-2)=0$ and $f(1)=0$. $f(x)$ can be factorized as",
+  "choices": [
+   "$(x+1)(x+2)(2x-3)$.",
+   "$(x+1)(x-2)(2x+3)$.",
+   "$(x-1)(x+2)(2x+3)$.",
+   "$(x-1)(x+2)(2x-3)$.",
+   "$(x-1)(x-2)(2x+3)$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "By the factor theorem, $x+2$ and $x-1$ are factors.",
+   "$f(x)=(x-1)(x+2)(2x+k)$; comparing constant terms: $-2k=6\\Rightarrow k=-3$.",
+   "$f(x)=(x-1)(x+2)(2x-3)$"
+  ]
+ }
+}

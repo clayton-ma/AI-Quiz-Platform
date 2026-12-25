@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the sum to infinity of the geometric sequence $-1,\\dfrac1x,-\\dfrac1{x^2},\\dfrac1{x^3},\\dots$, where $x>1$.",
+  "choices": [
+   "$\\dfrac{-1}{x-1}$",
+   "$\\dfrac{-1}{x+1}$",
+   "$\\dfrac{-x}{x-1}$",
+   "$\\dfrac{-x}{x+1}$",
+   "$\\dfrac{x}{x+1}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "First term $-1$, common ratio $r=-\\dfrac1x$ with $|r|<1$.",
+   "$S_\\infty=\\dfrac{-1}{1+\\frac1x}=\\dfrac{-x}{x+1}$"
+  ]
+ }
+}

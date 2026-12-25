@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "p": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     -4,
+     4
+    ]
+   },
+   "c": {
+    "expr": "-(a*p + b*q)"
+   }
+  },
+  "original": {
+   "a": 5,
+   "b": 4,
+   "p": -1,
+   "q": 1
+  },
+  "constraints": [
+   "a != b",
+   "c != 0",
+   "p != 0",
+   "q != 0",
+   "a*q - b*p != 0",
+   "b*q - a*p != 0",
+   "b*p + a*q != 0"
+  ],
+  "stem": "Find the equation of the straight line passing through $({{p}},{{q}})$ and parallel to ${{a}}x+{{b}}y=0$.",
+  "choices": [
+   "${{b}}x-{{a}}y{{a*q - b*p | signed}}=0$",
+   "${{b}}x+{{a}}y{{-(b*p + a*q) | signed}}=0$",
+   "${{a}}x-{{b}}y{{b*q - a*p | signed}}=0$",
+   "${{a}}x+{{b}}y{{-c | signed}}=0$",
+   "${{a}}x+{{b}}y{{c | signed}}=0$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "A parallel line has the form ${{a}}x+{{b}}y+k=0$.",
+   "Through $({{p}},{{q}})$: ${{a}}({{p}})+{{b}}({{q}})+k=0\\Rightarrow k={{c}}$",
+   "${{a}}x+{{b}}y{{c | signed}}=0$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two cards are drawn randomly from five cards numbered $2$, $2$, $3$, $5$ and $5$ respectively. Find the probability that the sum of the numbers on the cards drawn is $5$.",
+  "choices": [
+   "$\\dfrac15$",
+   "$\\dfrac25$",
+   "$\\dfrac1{10}$",
+   "$\\dfrac2{25}$",
+   "$\\dfrac4{25}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "There are $\\dfrac{5\\times4}{2}=10$ equally likely pairs of cards.",
+   "A sum of $5$ needs a $2$ and the $3$: $2$ pairs.",
+   "Probability $=\\dfrac2{10}=\\dfrac15$"
+  ]
+ }
+}

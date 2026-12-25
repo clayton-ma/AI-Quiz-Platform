@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A man bought a box of $200$ apples for $\\$500$. $10$ of the apples were rotten and the rest were sold at $\\$4$ each. Find his percentage profit correct to $2$ significant figures.",
+  "choices": [
+   "$34\\%$",
+   "$38\\%$",
+   "$52\\%$",
+   "$57\\%$",
+   "$60\\%$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Selling price $=190\\times\\$4=\\$760$; profit $=\\$760-\\$500=\\$260$.",
+   "Percentage profit $=\\dfrac{260}{500}\\times100\\%=52\\%$"
+  ]
+ }
+}

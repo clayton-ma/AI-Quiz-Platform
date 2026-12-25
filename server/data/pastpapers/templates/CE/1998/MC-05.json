@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $(x+3)^2-(x+1)(x-3)\\equiv P(x+1)+Q$, find $P$ and $Q$.",
+  "choices": [
+   "$P=2$, $Q=4$",
+   "$P=2$, $Q=10$",
+   "$P=4$, $Q=2$",
+   "$P=4$, $Q=8$",
+   "$P=8$, $Q=4$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "LHS $=x^2+6x+9-(x^2-2x-3)=8x+12$",
+   "$=8(x+1)+4$, so $P=8$, $Q=4$."
+  ]
+ }
+}

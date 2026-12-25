@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $a$ and $b$ be two consecutive positive integers. Which of the following must be true?\nI. $a+b$ is odd.\nII. $ab$ is odd.\nIII. $a^2+b^2$ is odd.",
+  "choices": [
+   "III only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "One of $a$, $b$ is odd and the other is even.",
+   "I: odd + even is odd. True. II: the product contains an even factor, so $ab$ is even. False.",
+   "III: one square is odd and the other even, so the sum is odd. True."
+  ]
+ }
+}

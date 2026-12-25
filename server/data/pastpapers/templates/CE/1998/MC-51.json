@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the mean deviation of the five numbers $x-2$, $x-1$, $x$, $x+1$ and $x+2$.",
+  "choices": [
+   "$x$",
+   "$0$",
+   "$\\dfrac65$",
+   "$\\sqrt2$",
+   "$\\dfrac{\\sqrt{30}}{5}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The mean is $x$; the absolute deviations are $2,1,0,1,2$.",
+   "Mean deviation $=\\dfrac{2+1+0+1+2}{5}=\\dfrac65$"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a square of side $10\\text{ cm}$. If $AE=AF$ and the area of $\\triangle CEF$ is $20\\text{ cm}^2$, which of the following equations can be used to find $AF$?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     10,
+     10
+    ],
+    "B": [
+     0,
+     10
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     10,
+     0
+    ],
+    "E": [
+     10,
+     6
+    ],
+    "F": [
+     6,
+     10
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "C",
+      "F",
+      "E"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      10.7
+     ],
+     "text": "x cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.4,
+      8
+     ],
+     "text": "x cm"
+    }
+   ]
+  },
+  "choices": [
+   "$x^2+10(10-x)+20=100$",
+   "$x^2+20(10-x)+20=100$",
+   "$\\dfrac12x^2+10x+20=100$",
+   "$\\dfrac12x^2+10(10-x)+20=100$",
+   "$\\dfrac12x^2+\\dfrac{10(10-x)}{2}+20=100$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The square is made of $\\triangle AFE$, $\\triangle FBC$, $\\triangle EDC$ and $\\triangle CEF$.",
+   "$\\triangle AFE=\\dfrac12x^2$; $\\triangle FBC=\\triangle EDC=\\dfrac12(10)(10-x)$.",
+   "$\\dfrac12x^2+10(10-x)+20=100$"
+  ]
+ }
+}

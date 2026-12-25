@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3
+  },
+  "constraints": [
+   "a < b",
+   "gcd(a, b) == 1",
+   "abs(((b - a)^2) - (a*(b - a))) > 1e-9",
+   "abs(((b - a)^2) - (a^2)) > 1e-9",
+   "abs(((b - a)^2) - (a*b)) > 1e-9",
+   "abs(((b - a)^2) - (b^2 - (b - a)^2)) > 1e-9",
+   "abs((a*(b - a)) - (a^2)) > 1e-9",
+   "abs((a*(b - a)) - (a*b)) > 1e-9",
+   "abs((a*(b - a)) - (b^2 - (b - a)^2)) > 1e-9",
+   "abs((a^2) - (a*b)) > 1e-9",
+   "abs((a^2) - (b^2 - (b - a)^2)) > 1e-9",
+   "abs((a*b) - (b^2 - (b - a)^2)) > 1e-9"
+  ],
+  "stem": "In a shooting game, the probability that Mr. Tung will hit the target is ${{texfrac(a, b)}}$. If he shoots twice, find the probability that he will hit the target at least once.",
+  "choices": [
+   {
+    "text": "${{texfrac((b - a)^2, b^2)}}$",
+    "value": "(b - a)^2"
+   },
+   {
+    "text": "${{texfrac(a*(b - a), b^2)}}$",
+    "value": "a*(b - a)"
+   },
+   {
+    "text": "${{texfrac(a^2, b^2)}}$",
+    "value": "a^2"
+   },
+   {
+    "text": "${{texfrac(a*b, b^2)}}$",
+    "value": "a*b"
+   },
+   {
+    "text": "${{texfrac(b^2 - (b - a)^2, b^2)}}$",
+    "value": "b^2 - (b - a)^2"
+   }
+  ],
+  "correct": 4,
+  "order": "sort",
+  "steps": [
+   "P(miss both) $=\\left({{texfrac(b - a, b)}}\\right)^2={{texfrac((b - a)^2, b^2)}}$",
+   "P(at least once) $=1-{{texfrac((b - a)^2, b^2)}}={{texfrac(b^2 - (b - a)^2, b^2)}}$"
+  ]
+ }
+}

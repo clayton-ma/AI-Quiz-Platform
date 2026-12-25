@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The circle $x^2+y^2-2x-7y-8=0$ intersects the $x$-axis at $A$ and $B$. Find the length of $AB$.",
+  "choices": [
+   "$2$",
+   "$6$",
+   "$7$",
+   "$9$",
+   "$\\sqrt{85}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Put $y=0$: $x^2-2x-8=0\\Rightarrow(x-4)(x+2)=0$.",
+   "$A$, $B$ are $(4,0)$ and $(-2,0)$: $AB=6$."
+  ]
+ }
+}

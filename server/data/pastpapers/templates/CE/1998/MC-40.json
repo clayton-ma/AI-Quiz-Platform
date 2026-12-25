@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Suppose $\\log_{10}2=a$ and $\\log_{10}3=b$. Express $\\log_{10}15$ in terms of $a$ and $b$.",
+  "choices": [
+   "$-a+b+1$",
+   "$-a+10b$",
+   "$a+2b$",
+   "$(a+b)b$",
+   "$\\dfrac{10b}{a}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$15=\\dfrac{3\\times10}{2}$",
+   "$\\log15=\\log3+\\log10-\\log2=b+1-a$"
+  ]
+ }
+}

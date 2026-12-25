@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve the simultaneous equations: $\\begin{cases}2x+\\dfrac3y=-1\\\\x-\\dfrac1y=7\\end{cases}$",
+  "choices": [
+   "$(0,-3)$",
+   "$(1,-1)$",
+   "$\\left(4,-\\dfrac13\\right)$",
+   "$(4,-3)$",
+   "$\\left(22,-\\dfrac1{15}\\right)$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $u=\\dfrac1y$: $2x+3u=-1$ and $x-u=7$.",
+   "$x=7+u\\Rightarrow14+2u+3u=-1\\Rightarrow u=-3$, so $y=-\\dfrac13$ and $x=4$."
+  ]
+ }
+}

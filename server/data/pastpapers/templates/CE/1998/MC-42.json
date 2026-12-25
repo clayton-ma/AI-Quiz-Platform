@@ -1,0 +1,532 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, a right pyramid with a square base is divided into three parts $A$, $B$ and $C$ by two planes parallel to the base such that the lengths of their slant edges are $1\\text{ cm}$, $2\\text{ cm}$ and $3\\text{ cm}$ respectively. Find volume of $A$ : volume of $B$ : volume of $C$.",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "view": [
+    -2,
+    7.6,
+    -0.9,
+    5.6
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": [
+      0.4,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      -0.6
+     ],
+     "to": [
+      1.6,
+      0.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0.1
+     ],
+     "to": [
+      -0.4,
+      0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0.7
+     ],
+     "to": [
+      -1.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      -1.6,
+      0
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      0.4,
+      -0.6
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      1.6,
+      0.1
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      -0.4,
+      0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.2,
+       2.3
+      ],
+      [
+       2.7,
+       2.3
+      ],
+      [
+       2.7,
+       2.6
+      ],
+      [
+       3.05,
+       2.1
+      ],
+      [
+       2.7,
+       1.6
+      ],
+      [
+       2.7,
+       1.9
+      ],
+      [
+       2.2,
+       1.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.9333,
+      4.5333
+     ],
+     "to": [
+      5.2667,
+      4.4333
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2667,
+      4.4333
+     ],
+     "to": [
+      5.4667,
+      4.55
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4667,
+      4.55
+     ],
+     "to": [
+      5.1333,
+      4.65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.1333,
+      4.65
+     ],
+     "to": [
+      4.9333,
+      4.5333
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      5.2
+     ],
+     "to": [
+      4.9333,
+      4.5333
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      5.2
+     ],
+     "to": [
+      5.2667,
+      4.4333
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      5.2
+     ],
+     "to": [
+      5.4667,
+      4.55
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2,
+      5.2
+     ],
+     "to": [
+      5.1333,
+      4.65
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      2.6
+     ],
+     "to": [
+      5.4,
+      2.3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      2.3
+     ],
+     "to": [
+      6,
+      2.65
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2.65
+     ],
+     "to": [
+      5,
+      2.95
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      2.95
+     ],
+     "to": [
+      4.4,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.9333,
+       3.9333
+      ],
+      [
+       5.2667,
+       3.8333
+      ],
+      [
+       5.4667,
+       3.95
+      ],
+      [
+       5.1333,
+       4.05
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.9333,
+      3.9333
+     ],
+     "to": [
+      4.4,
+      2.6
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.2667,
+      3.8333
+     ],
+     "to": [
+      5.4,
+      2.3
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4667,
+      3.95
+     ],
+     "to": [
+      6,
+      2.65
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.1333,
+      4.05
+     ],
+     "to": [
+      5,
+      2.95
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      0
+     ],
+     "to": [
+      5.6,
+      -0.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      -0.6
+     ],
+     "to": [
+      6.8,
+      0.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.8,
+      0.1
+     ],
+     "to": [
+      4.8,
+      0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.8,
+      0.7
+     ],
+     "to": [
+      3.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.4,
+       2
+      ],
+      [
+       5.4,
+       1.7
+      ],
+      [
+       6,
+       2.05
+      ],
+      [
+       5,
+       2.35
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      2
+     ],
+     "to": [
+      3.6,
+      0
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.4,
+      1.7
+     ],
+     "to": [
+      5.6,
+      -0.6
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2.05
+     ],
+     "to": [
+      6.8,
+      0.1
+     ],
+     "dashed": false
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      2.35
+     ],
+     "to": [
+      4.8,
+      0.7
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      4.9
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      3.6
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      1.3
+     ],
+     "text": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      5
+     ],
+     "text": "1 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      3.7
+     ],
+     "text": "2 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.3,
+      1.2
+     ],
+     "text": "3 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$1:2:3$",
+   "$1:4:9$",
+   "$1:8:27$",
+   "$1:26:189$",
+   "$1:27:216$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The pyramids cut off at the top have slant edges $1$, $1+2=3$ and $1+2+3=6\\text{ cm}$; they are similar, so their volumes are in the ratio $1^3:3^3:6^3=1:27:216$.",
+   "$A:B:C=1:(27-1):(216-27)=1:26:189$"
+  ]
+ }
+}

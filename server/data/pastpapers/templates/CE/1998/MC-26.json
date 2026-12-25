@@ -1,0 +1,146 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PQRS$ is a trapezium. Find $x$ correct to $3$ significant figures.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "P": [
+     3,
+     5.1962
+    ],
+    "Q": [
+     0,
+     0
+    ],
+    "R": [
+     10,
+     0
+    ],
+    "S": [
+     8,
+     5.1962
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      3,
+      5.1962
+     ],
+     "to": [
+      5.75,
+      5.1962
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.5,
+      5.1962
+     ],
+     "to": [
+      8,
+      5.1962
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      5.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "R"
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      5.75
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      3.2
+     ],
+     "text": "6 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      3.2
+     ],
+     "text": "x cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.6
+     ],
+     "text": "10 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$3.01$",
+   "$5.57$",
+   "$5.77$",
+   "$6.00$",
+   "$9.54$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Height of the trapezium $=6\\sin60^\\circ=3\\sqrt3$; $P$ is $6\\cos60^\\circ=3$ to the right of $Q$, so $S$ is $8$ to the right of $Q$ and $2$ to the left of $R$.",
+   "$x=\\sqrt{2^2+(3\\sqrt3)^2}=\\sqrt{31}\\approx5.57$"
+  ]
+ }
+}

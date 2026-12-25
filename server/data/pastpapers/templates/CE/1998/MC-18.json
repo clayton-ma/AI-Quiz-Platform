@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OAB$ is an equilateral triangle. Find the bearing of $B$ from $A$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.4141,
+     1.6853
+    ],
+    "B": [
+     0.7524,
+     2.0673
+    ],
+    "W": [
+     -1.8,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.2
+     ],
+     "to": [
+      0,
+      2.6
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.85
+     ],
+     "text": "N"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0
+     ],
+     "text": "E"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "W",
+     "label": "50°"
+    }
+   ]
+  },
+  "choices": [
+   "$010^\\circ$",
+   "$080^\\circ$",
+   "$170^\\circ$",
+   "$260^\\circ$",
+   "$350^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$OA$ makes $50^\\circ$ with the west, so the bearing of $A$ from $O$ is $270^\\circ+50^\\circ=320^\\circ$; $\\angle AOB=60^\\circ$ gives the bearing of $B$ from $O$ as $020^\\circ$.",
+   "In the equilateral triangle, $AB$ is $OB$ turned through $60^\\circ$ further: the bearing of $B$ from $A$ is $020^\\circ+60^\\circ=080^\\circ$."
+  ]
+ }
+}

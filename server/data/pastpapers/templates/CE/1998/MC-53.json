@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The equations of two circles are $x^2+y^2+ax-by=0$ and $x^2+y^2-ax+by=0$. Which of the following must be true?\nI. The two circles have the same centre.\nII. The two circles have equal radii.\nIII. The line joining the centres of the two circles passes through the origin.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Centres $\\left(-\\dfrac a2,\\dfrac b2\\right)$ and $\\left(\\dfrac a2,-\\dfrac b2\\right)$: different unless $a=b=0$, so I need not be true.",
+   "Both radii are $\\sqrt{\\dfrac{a^2}4+\\dfrac{b^2}4}$: II is true.",
+   "The centres are symmetric about the origin, so the line joining them passes through the origin: III is true."
+  ]
+ }
+}

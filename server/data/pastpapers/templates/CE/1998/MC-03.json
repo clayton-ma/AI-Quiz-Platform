@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve $x^2+5x-6\\le0$.",
+  "choices": [
+   "$-6\\le x\\le1$",
+   "$-3\\le x\\le-2$",
+   "$-1\\le x\\le6$",
+   "$x\\le-6$ or $x\\ge1$",
+   "$x\\le-1$ or $x\\ge6$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x^2+5x-6=(x+6)(x-1)\\le0$",
+   "$-6\\le x\\le1$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac{x+2y}{3x-4y}=5$, then $x:y=$",
+  "choices": [
+   "$3:7$.",
+   "$7:3$.",
+   "$7:11$.",
+   "$9:7$.",
+   "$11:7$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$x+2y=15x-20y\\Rightarrow22y=14x$",
+   "$\\dfrac xy=\\dfrac{22}{14}=\\dfrac{11}{7}$, so $x:y=11:7$."
+  ]
+ }
+}

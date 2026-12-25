@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right pyramid with a square base $ABCD$. Let $\\theta$ be the angle between the planes $VAB$ and $VCD$. Find $\\sin\\dfrac\\theta2$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     1.2,
+     1.1
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     4.2,
+     1.1
+    ],
+    "V": [
+     2.1,
+     3.9
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "V"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "A",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7,
+      2.7
+     ],
+     "text": "2 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      0.35
+     ],
+     "text": "2 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac{\\sqrt3}{2}$",
+   "$\\dfrac1{\\sqrt3}$",
+   "$\\dfrac1{\\sqrt5}$",
+   "$\\dfrac2{\\sqrt5}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "All edges are $2\\text{ cm}$, so each face is equilateral. Let $M$, $N$ be the midpoints of $AB$ and $CD$: $VM=VN=\\sqrt{2^2-1^2}=\\sqrt3$ and $MN=2$.",
+   "The planes meet along a line through $V$ parallel to $AB$, and $VM$, $VN$ are perpendicular to it, so $\\theta=\\angle MVN$.",
+   "$\\sin\\dfrac\\theta2=\\dfrac{MN/2}{VM}=\\dfrac1{\\sqrt3}$"
+  ]
+ }
+}
