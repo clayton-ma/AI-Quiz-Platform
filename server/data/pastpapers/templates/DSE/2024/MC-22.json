@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     40,
+     50
+    ]
+   },
+   "d": {
+    "int": [
+     12,
+     20
+    ]
+   },
+   "x": {
+    "expr": "2*a+d"
+   }
+  },
+  "original": {
+   "a": 46,
+   "d": 16
+  },
+  "stem": "In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE={{a}}^\\circ$ and $\\angle DBE={{d}}^\\circ$, then $\\angle APD=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0.8452,
+     1.8126
+    ],
+    "B": [
+     1.841,
+     -0.7815
+    ],
+    "C": [
+     -0.8452,
+     -1.8126
+    ],
+    "D": [
+     -1.9754,
+     -0.3129
+    ],
+    "E": [
+     -1.841,
+     0.7815
+    ],
+    "P": [
+     -0.245,
+     -0.5254
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "A",
+     "to": "D"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "P"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{x-4}}^\\circ$",
+    "value": "x-4"
+   },
+   {
+    "text": "${{x}}^\\circ$",
+    "value": "x"
+   },
+   {
+    "text": "${{x+12}}^\\circ$",
+    "value": "x+12"
+   },
+   {
+    "text": "${{x+27}}^\\circ$",
+    "value": "x+27"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let $O$ be the centre (where $AC$ meets $BE$). $OA=OB$, so $\\angle BAP=\\angle BAO=\\angle ABO={{a}}^\\circ$.",
+   "$\\angle ABP=\\angle ABE+\\angle EBD={{a+d}}^\\circ$.",
+   "$\\angle APD$ is an exterior angle of $\\triangle ABP$: $\\angle APD={{a}}^\\circ+{{a+d}}^\\circ={{x}}^\\circ$"
+  ]
+ }
+}

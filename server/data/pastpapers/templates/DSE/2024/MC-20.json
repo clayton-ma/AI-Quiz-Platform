@@ -1,0 +1,33 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "S": {
+    "expr": "(n-2)*180"
+   }
+  },
+  "original": {
+   "n": 7
+  },
+  "stem": "If the sum of the interior angles of a regular polygon is ${{S}}^\\circ$, which of the following is/are true?\nI. The number of diagonals of the polygon is ${{n}}$.\nII. The number of folds of rotational symmetry of the polygon is ${{n}}$.\nIII. The number of axes of reflectional symmetry of the polygon is ${{n}}$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(n-2)\\times180^\\circ={{S}}^\\circ\\Rightarrow n={{n}}$.",
+   "Diagonals: $\\dfrac{ {{n}}({{n-3}})}2={{n*(n-3)/2}}$, so I is false.",
+   "A regular ${{n}}$-gon has ${{n}}$-fold rotational symmetry and ${{n}}$ axes of symmetry: II and III are true."
+  ]
+ }
+}

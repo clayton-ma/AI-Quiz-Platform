@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "Y": {
+    "expr": "[32,27,16][i]"
+   },
+   "Xi": {
+    "expr": "[2,3,4][i]"
+   },
+   "s": {
+    "expr": "[6,6,20][i]"
+   },
+   "y": {
+    "expr": "[-4,-3,-4][i]"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "The graph in the figure shows the linear relation between $y^3$ and $\\sqrt x$. If $x={{s*s}}$, then $y=$",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.6,
+    2.9,
+    -0.5,
+    4
+   ],
+   "axes": {
+    "x": "√x",
+    "y": "y³",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.2
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      3.2
+     ],
+     "text": "{{Y}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.3
+     ],
+     "text": "{{Xi}}"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{y^3}}$",
+    "value": "y^3"
+   },
+   {
+    "text": "${{4*y}}$",
+    "value": "4*y"
+   },
+   {
+    "text": "${{2*y}}$",
+    "value": "2*y"
+   },
+   {
+    "text": "${{y}}$",
+    "value": "y"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "The line has intercepts ${{Y}}$ (on the $y^3$-axis) and ${{Xi}}$ (on the $\\sqrt x$-axis): $y^3={{Y}}-{{Y/Xi}}\\sqrt x$.",
+   "When $x={{s*s}}$, $\\sqrt x={{s}}$: $y^3={{Y}}-{{Y/Xi*s}}={{y^3}}$, so $y={{y}}$"
+  ]
+ }
+}

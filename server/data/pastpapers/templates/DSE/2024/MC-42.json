@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "f": {
+    "expr": "factorial(n)"
+   },
+   "ans": {
+    "expr": "f*(n+1)*n"
+   }
+  },
+  "original": {
+   "n": 7
+  },
+  "stem": "A queue is formed by $2$ managers and ${{n}}$ officers. If no managers are next to each other, how many different queues can be formed?",
+  "choices": [
+   {
+    "text": "${{2*f*(n+1)|sep}}$",
+    "value": "2*f*(n+1)"
+   },
+   {
+    "text": "${{ans/2|sep}}$",
+    "value": "ans/2"
+   },
+   {
+    "text": "${{ans|sep}}$",
+    "value": "ans"
+   },
+   {
+    "text": "${{f*(n+1)*(n+2)|sep}}$",
+    "value": "f*(n+1)*(n+2)"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Arrange the officers: ${{n}}!={{f|sep}}$ ways. This leaves ${{n+1}}$ gaps (including both ends).",
+   "Put the two managers in two different gaps, in order: $P^{ {{n+1}} }_2={{(n+1)*n}}$ ways.",
+   "Total $={{f|sep}}\\times{{(n+1)*n}}={{ans|sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "expr": "b*k"
+   },
+   "rem": {
+    "expr": "-1+k-b+c"
+   },
+   "f1": {
+    "expr": "1+k+b+c"
+   }
+  },
+  "original": {
+   "b": 5,
+   "k": 2
+  },
+  "constraints": [
+   "abs((-k) - (k)) > 1e-9",
+   "abs((-k) - (rem)) > 1e-9",
+   "abs((-k) - (f1)) > 1e-9",
+   "abs((k) - (rem)) > 1e-9",
+   "abs((k) - (f1)) > 1e-9",
+   "abs((rem) - (f1)) > 1e-9"
+  ],
+  "stem": "Let $f(x)=x^3+kx^2+{{b}}x+{{c}}$, where $k$ is a constant. If $f(x)$ is divisible by $x+k$, find the remainder when $f(x)$ is divided by $x+1$.",
+  "choices": [
+   {
+    "text": "${{-k}}$",
+    "value": "-k"
+   },
+   {
+    "text": "${{k}}$",
+    "value": "k"
+   },
+   {
+    "text": "${{rem}}$",
+    "value": "rem"
+   },
+   {
+    "text": "${{f1}}$",
+    "value": "f1"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$f(-k)=0$: $-k^3+k^3-{{b}}k+{{c}}=0\\Rightarrow k={{k}}$.",
+   "Remainder $=f(-1)=-1+{{k}}-{{b}}+{{c}}={{rem}}$"
+  ]
+ }
+}

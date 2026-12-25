@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     20,
+     30,
+     40
+    ]
+   },
+   "X": {
+    "expr": "60*b/40"
+   },
+   "beta": {
+    "expr": "100 - X"
+   }
+  },
+  "original": {
+   "b": 30
+  },
+  "stem": "In a school, $40\\%$ of the students are girls and $\\beta\\%$ of the girls are foreign students. It is given that ${{b}}\\%$ of the boys in the school are foreign students. In the school, the number of foreign students and the number of girls are equal. Find $\\beta$.",
+  "choices": [
+   {
+    "text": "${{b-10}}$",
+    "value": "b-10"
+   },
+   {
+    "text": "${{X}}$",
+    "value": "X"
+   },
+   {
+    "text": "${{beta}}$",
+    "value": "beta"
+   },
+   {
+    "text": "${{beta+25}}$",
+    "value": "beta+25"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Let there be $N$ students: $0.4N$ girls and $0.6N$ boys.",
+   "Foreign students: $0.4N\\cdot\\dfrac\\beta{100}+0.6N\\cdot{{b/100}}=0.4N$.",
+   "$0.4\\beta={{40-0.6*b}}\\Rightarrow\\beta={{beta}}$"
+  ]
+ }
+}

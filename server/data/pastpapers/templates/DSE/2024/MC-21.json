@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Let $F$ be a point such that $BH\\parallel EF$ and $CFHG$ is a rectangle, where $G$ and $H$ are points lying on $AC$ produced and $BC$ produced respectively. Denote the point of intersection of $CD$ and $EF$ by $I$. Which of the following must be true?\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\triangle ADE\\cong\\triangle HCF$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     4.362,
+     2.673
+    ],
+    "D": [
+     1.362,
+     2.673
+    ],
+    "E": [
+     2.181,
+     1.3365
+    ],
+    "F": [
+     3.543,
+     4.0095
+    ],
+    "G": [
+     6.543,
+     4.0095
+    ],
+    "H": [
+     5.724,
+     5.346
+    ],
+    "I": [
+     2.862,
+     2.673
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "C",
+      "F",
+      "H",
+      "G"
+     ]
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$E$ is the mid-point of $BD$ and $EI\\parallel BC$, so $I$ is the mid-point of $CD$ (mid-point theorem).",
+   "$CF\\perp AC$ and $BD\\perp AC$, so $CF\\parallel DE$; then $\\triangle DIE\\cong\\triangle CIF$ (ASA) and $DE=CF$.",
+   "I: $\\angle ECF=90^\\circ$ and $I$ is the mid-point of the hypotenuse $EF$, so $CI=FI$. True.",
+   "III: $\\angle AED=90^\\circ=\\angle HFC$, $DE=CF$ and $\\angle HCF=90^\\circ-\\angle HCG=90^\\circ-\\angle ACB=90^\\circ-\\angle DAC=\\angle ADE$. So $\\triangle ADE\\cong\\triangle HCF$ (AAS). True.",
+   "II: $\\angle GCH=\\angle ACB=\\angle BAC$, while $\\angle ABE=90^\\circ-\\angle BAC$; they are equal only if $ABCD$ is a square. Not necessarily true."
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "l": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "T1": {
+    "expr": "2*a+3*l"
+   },
+   "T2": {
+    "expr": "3*a+2*l"
+   },
+   "ans": {
+    "expr": "4*a+7*l"
+   }
+  },
+  "original": {
+   "a": 13,
+   "l": 4
+  },
+  "constraints": [
+   "a != l"
+  ],
+  "stem": "The price of $2$ apples and $3$ lemons is $\\${{T1}}$. If the price of $3$ apples and $2$ lemons is $\\${{T2}}$, then the price of $4$ apples and $7$ lemons is",
+  "choices": [
+   {
+    "text": "$\\${{ans-2}}$",
+    "value": "ans-2"
+   },
+   {
+    "text": "$\\${{ans}}$",
+    "value": "ans"
+   },
+   {
+    "text": "$\\${{ans+2}}$",
+    "value": "ans+2"
+   },
+   {
+    "text": "$\\${{ans+4}}$",
+    "value": "ans+4"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Let an apple cost $\\$a$ and a lemon $\\$l$: $2a+3l={{T1}}$, $3a+2l={{T2}}$.",
+   "Adding: $5(a+l)={{T1+T2}}\\Rightarrow a+l={{a+l}}$; subtracting: $a-l={{a-l}}$. So $a={{a}}$, $l={{l}}$.",
+   "$4({{a}})+7({{l}})={{ans}}$, i.e. $\\${{ans}}$"
+  ]
+ }
+}

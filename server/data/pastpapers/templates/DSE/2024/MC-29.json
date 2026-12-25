@@ -1,0 +1,253 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     120,
+     140
+    ]
+   },
+   "d1": {
+    "int": [
+     20,
+     30
+    ]
+   },
+   "k": {
+    "int": [
+     100,
+     120
+    ]
+   },
+   "Q1": {
+    "expr": "L + d1"
+   },
+   "md": {
+    "expr": "Q1 + round(0.55*k)"
+   },
+   "H": {
+    "expr": "L + 3*k"
+   }
+  },
+  "original": {
+   "L": 136,
+   "d1": 27,
+   "k": 112
+  },
+  "constraints": [
+   "L != k"
+  ],
+  "stem": "The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.",
+  "figure": {
+   "width": 340,
+   "vary": false,
+   "equal": false,
+   "view": [
+    11,
+    60,
+    -1.1,
+    2.3
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      12.5,
+      0
+     ],
+     "to": [
+      48.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      53,
+      0.35
+     ],
+     "text": "Number of tokens"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       18.5,
+       0.9
+      ],
+      [
+       31.5,
+       0.9
+      ],
+      [
+       31.5,
+       1.9
+      ],
+      [
+       18.5,
+       1.9
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      25.5,
+      0.9
+     ],
+     "to": [
+      25.5,
+      1.9
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.6,
+      1.6
+     ],
+     "to": [
+      18.5,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      31.5,
+      1.6
+     ],
+     "to": [
+      47.2,
+      1.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.6,
+      0
+     ],
+     "to": [
+      13.6,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      18.5,
+      0
+     ],
+     "to": [
+      18.5,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      25.5,
+      0
+     ],
+     "to": [
+      25.5,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      31.5,
+      0
+     ],
+     "to": [
+      31.5,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      47.2,
+      0
+     ],
+     "to": [
+      47.2,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      13.6,
+      -0.5
+     ],
+     "text": "{{L}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      18.5,
+      -0.5
+     ],
+     "text": "{{Q1}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      25.5,
+      -0.5
+     ],
+     "text": "{{md}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      31.5,
+      -0.5
+     ],
+     "text": "m"
+    },
+    {
+     "type": "text",
+     "at": [
+      47.2,
+      -0.5
+     ],
+     "text": "{{H}}"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{L+k}}$",
+    "value": "L+k"
+   },
+   {
+    "text": "${{Q1+k}}$",
+    "value": "Q1+k"
+   },
+   {
+    "text": "${{3*k}}$",
+    "value": "3*k"
+   },
+   {
+    "text": "${{H-k}}$",
+    "value": "H-k"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "Range $={{H}}-{{L}}={{3*k}}$, so the inter-quartile range is $\\dfrac{ {{3*k}} }3={{k}}$.",
+   "$m-{{Q1}}={{k}}\\Rightarrow m={{Q1+k}}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $z=(a-5)i+\\dfrac{(a+2)i}{2+i}$. If $a$ and $z$ are real numbers, then $a-z=$",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{(a+2)i}{2+i}=\\dfrac{(a+2)i(2-i)}{5}=\\dfrac{a+2}5+\\dfrac{2(a+2)}5i$.",
+   "$z$ is real: $a-5+\\dfrac{2(a+2)}5=0\\Rightarrow7a=21\\Rightarrow a=3$, and $z=\\dfrac{3+2}5=1$.",
+   "$a-z=3-1=2$"
+  ]
+ }
+}

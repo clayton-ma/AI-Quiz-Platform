@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "t": {
+    "expr": "[12,10,15][i]"
+   },
+   "cnt": {
+    "expr": "[7,8,5][i]"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Two numbers are randomly drawn at the same time from six cards numbered $1$, $2$, $3$, $4$, $5$ and $6$ respectively. Find the probability that the product of the numbers drawn is not less than ${{t}}$.",
+  "choices": [
+   "$\\dfrac13$",
+   "$\\dfrac23$",
+   "$\\dfrac7{15}$",
+   "$\\dfrac8{15}$"
+  ],
+  "correct": "[2,3,0][i]",
+  "order": "fixed",
+  "steps": [
+   "There are $C^6_2=15$ equally likely pairs.",
+   "Listing the pairs with product $\\ge{{t}}$ gives ${{cnt}}$ pairs (for example $5\\times6$, $4\\times6$, $4\\times5$, $3\\times6$, $3\\times5$, …).",
+   "Probability $=\\dfrac{ {{cnt}} }{15}$"
+  ]
+ }
+}

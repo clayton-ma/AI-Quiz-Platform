@@ -1,0 +1,128 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     4,
+     8,
+     12
+    ]
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF\\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is ${{k}}\\text{ cm}^2$, then the area of the trapezium $AEGH$ is",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     4,
+     4
+    ],
+    "E": [
+     3,
+     4
+    ],
+    "F": [
+     5,
+     0
+    ],
+    "G": [
+     4,
+     2
+    ],
+    "H": [
+     1.6,
+     0.8
+    ],
+    "M": [
+     2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "M"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "M"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{3*k}}\\text{ cm}^2$",
+    "value": "3*k"
+   },
+   {
+    "text": "${{8.25*k}}\\text{ cm}^2$",
+    "value": "8.25*k"
+   },
+   {
+    "text": "${{9.75*k}}\\text{ cm}^2$",
+    "value": "9.75*k"
+   },
+   {
+    "text": "${{11.25*k}}\\text{ cm}^2$",
+    "value": "11.25*k"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Put $B=(0,0)$ and side $a$: $A=(0,a)$, $M=(\\tfrac a2,0)$, $E=(\\tfrac{3a}4,a)$. $EF\\parallel AM$ gives $F=(\\tfrac{5a}4,0)$ and $G=(a,\\tfrac a2)$.",
+   "$BG$: $y=\\tfrac x2$; $AM$: $y=a-2x$. They meet at $H=(\\tfrac{2a}5,\\tfrac a5)$.",
+   "Area $\\triangle BMH=\\dfrac12\\cdot\\dfrac a2\\cdot\\dfrac a5=\\dfrac{a^2}{20}={{k}}\\Rightarrow a^2={{20*k}}$.",
+   "By the shoelace formula on $A(0,a)$, $E(\\tfrac{3a}4,a)$, $G(a,\\tfrac a2)$, $H(\\tfrac{2a}5,\\tfrac a5)$: area $AEGH=\\dfrac{39}{80}a^2=\\dfrac{39}{80}\\times{{20*k}}={{9.75*k}}\\text{ cm}^2$"
+  ]
+ }
+}

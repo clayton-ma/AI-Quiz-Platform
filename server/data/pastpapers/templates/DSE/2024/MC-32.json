@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\mathrm{AF000000000BC}_{16}=$",
+  "choices": [
+   "$175\\times16^{11}+188$",
+   "$192\\times16^{11}+205$",
+   "$175\\times16^{12}+188$",
+   "$192\\times16^{12}+205$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The number has $13$ digits: $\\mathrm{AF}$ followed by nine zeros and $\\mathrm{BC}$, so $\\mathrm{AF}$ is multiplied by $16^{11}$.",
+   "$\\mathrm{AF}_{16}=10\\times16+15=175$ and $\\mathrm{BC}_{16}=11\\times16+12=188$, giving $175\\times16^{11}+188$"
+  ]
+ }
+}

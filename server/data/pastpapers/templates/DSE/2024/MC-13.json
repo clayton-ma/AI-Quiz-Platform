@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     10,
+     20
+    ]
+   },
+   "R": {
+    "expr": "round(100*(1.44/(1-q/100) - 1))"
+   }
+  },
+  "original": {
+   "q": 20
+  },
+  "stem": "It is given that $z$ varies directly as the square of $x$ and inversely as $y$. If $x$ is increased by $20\\%$ and $y$ is decreased by ${{q}}\\%$, then $z$",
+  "choices": [
+   "is increased by $20\\%$.",
+   "is decreased by $20\\%$.",
+   "is increased by ${{R}}\\%$.",
+   "is decreased by ${{R}}\\%$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$z=\\dfrac{kx^2}y$. New $z=\\dfrac{k(1.2x)^2}{ {{1-q/100}}y}=\\dfrac{1.44}{ {{1-q/100}} }\\cdot\\dfrac{kx^2}y={{1+R/100}}z$.",
+   "So $z$ is increased by ${{R}}\\%$"
+  ]
+ }
+}

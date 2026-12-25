@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "v": {
+    "expr": "6*p + q - p + 1"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "q != p"
+  ],
+  "stem": "The sum of the first $n$ terms of a sequence is $n({{p}}n+{{q}})$. Which of the following are true?\nI. ${{v}}$ is a term of the sequence.\nII. The $n$th term of the sequence is ${{2*p}}n{{q-p|sc}}$.\nIII. The sequence is an arithmetic sequence.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$T(n)=S(n)-S(n-1)={{p}}n^2+{{q}}n-[{{p}}(n-1)^2+{{q}}(n-1)]={{2*p}}n{{q-p|sc}}$, and $T(1)=S(1)={{p+q}}$ fits. II true.",
+   "Consecutive terms differ by ${{2*p}}$, so it is arithmetic. III true.",
+   "I: ${{2*p}}n{{q-p|sc}}={{v}}\\Rightarrow n=\\dfrac{ {{v-q+p}} }{ {{2*p}} }$, not an integer, so I is false."
+  ]
+ }
+}

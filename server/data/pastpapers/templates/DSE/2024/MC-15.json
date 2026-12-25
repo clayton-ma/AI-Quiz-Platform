@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "th": {
+    "expr": "[36,45,60,72][i]"
+   },
+   "rr": {
+    "choice": [
+     20,
+     40
+    ]
+   },
+   "s": {
+    "expr": "rr*th/180"
+   },
+   "A": {
+    "expr": "rr*rr*th/360"
+   }
+  },
+  "original": {
+   "i": 4,
+   "rr": 20
+  },
+  "stem": "If the arc length and the area of a sector are ${{s}}\\pi\\text{ cm}$ and ${{A}}\\pi\\text{ cm}^2$ respectively, then the angle of the sector is",
+  "choices": [
+   "$36^\\circ$",
+   "$45^\\circ$",
+   "$60^\\circ$",
+   "$72^\\circ$"
+  ],
+  "correct": "i-1",
+  "order": "fixed",
+  "steps": [
+   "Area $=\\dfrac12rs$: ${{A}}\\pi=\\dfrac12r({{s}}\\pi)\\Rightarrow r={{rr}}$.",
+   "$2\\pi({{rr}})\\cdot\\dfrac\\theta{360^\\circ}={{s}}\\pi\\Rightarrow\\theta={{th}}^\\circ$"
+  ]
+ }
+}

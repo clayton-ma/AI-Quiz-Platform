@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "h": {
+    "int": [
+     3,
+     7
+    ]
+   },
+   "k": {
+    "int": [
+     3,
+     9
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "h": 6,
+   "k": 7
+  },
+  "stem": "Which of the following statements about the graph of $y={{a}}({{h}}-x)^2-{{k}}$ is true?",
+  "choices": [
+   "The graph opens upwards.",
+   "The graph does not cut the $x$-axis.",
+   "The $y$-intercept of the graph is ${{-k}}$.",
+   "The graph passes through the point $({{-h}},{{-k}})$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y={{a}}(x-{{h}})^2-{{k}}$: the coefficient of $x^2$ is ${{a}}>0$, so it opens upwards (A true).",
+   "The vertex $({{h}},{{-k}})$ is below the $x$-axis, so it cuts the $x$-axis (B false). $y$-intercept $={{a*h*h-k}}$ (C false). The vertex is $({{h}},{{-k}})$, not $({{-h}},{{-k}})$; at $x={{-h}}$, $y={{4*a*h*h-k}}$ (D false)."
+  ]
+ }
+}

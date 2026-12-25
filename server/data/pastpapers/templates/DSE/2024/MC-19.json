@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following must be true?",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "P1": [
+     7.15,
+     -1.13
+    ],
+    "T0": [
+     4.6084,
+     -1.6782
+    ],
+    "Q": [
+     5.98,
+     -2.05
+    ],
+    "R": [
+     7.18,
+     -2.28
+    ],
+    "S": [
+     6.5,
+     -3.1
+    ],
+    "B0": [
+     4.936,
+     -3.4373
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polyline",
+     "points": [
+      [
+       4.6084,
+       -1.6782
+      ],
+      [
+       7.15,
+       -1.13
+      ],
+      [
+       5.98,
+       -2.05
+      ],
+      [
+       7.18,
+       -2.28
+      ],
+      [
+       6.5,
+       -3.1
+      ],
+      [
+       4.936,
+       -3.4373
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6084,
+      -1.6782
+     ],
+     "to": [
+      6.0063,
+      -1.3767
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.936,
+      -3.4373
+     ],
+     "to": [
+      5.7962,
+      -3.2518
+     ],
+     "arrow": true
+    },
+    {
+     "type": "angle",
+     "at": "P1",
+     "from": "Q",
+     "to": "T0",
+     "label": "p",
+     "reflex": true
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P1",
+     "label": "q"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "S",
+     "to": "Q",
+     "label": "r",
+     "reflex": true
+    },
+    {
+     "type": "angle",
+     "at": "S",
+     "from": "R",
+     "to": "B0",
+     "label": "s"
+    }
+   ]
+  },
+  "choices": [
+   "$p+q-r=90^\\circ$",
+   "$p-r+s=180^\\circ$",
+   "$p+q-r+s=270^\\circ$",
+   "$p+q+r-s=540^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The interior angles at the vertices of $p$ and $r$ are $360^\\circ-p$ and $360^\\circ-r$; at the vertex of $s$ the angle between the segment and the lower parallel line is $180^\\circ-s$.",
+   "For a zigzag between two parallel lines, the angles opening one way add up to the angles opening the other way (draw parallels through each vertex and use alternate angles): $(360^\\circ-p)+(360^\\circ-r)=q+(180^\\circ-s)$.",
+   "Hence $p+q+r-s=540^\\circ$"
+  ]
+ }
+}

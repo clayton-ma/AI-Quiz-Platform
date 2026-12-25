@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "b": {
+    "choice": [
+     0.6,
+     0.7,
+     0.8
+    ]
+   },
+   "c": {
+    "choice": [
+     0.7,
+     0.8,
+     0.9
+    ]
+   },
+   "q": {
+    "expr": "(1-a)*(1-b)*(1-c)"
+   },
+   "e1": {
+    "expr": "a*(1-b)*(1-c) + (1-a)*b*(1-c) + (1-a)*(1-b)*c"
+   }
+  },
+  "original": {
+   "a": 0.6,
+   "b": 0.7,
+   "c": 0.8
+  },
+  "constraints": [
+   "abs((q) - (e1)) > 1e-9",
+   "abs((q) - (1-e1)) > 1e-9",
+   "abs((q) - (1-q)) > 1e-9",
+   "abs((e1) - (1-e1)) > 1e-9",
+   "abs((e1) - (1-q)) > 1e-9",
+   "abs((1-e1) - (1-q)) > 1e-9"
+  ],
+  "stem": "There are three questions in a test. The probabilities that a student answers the first question correctly, the second question correctly and the third question correctly are ${{a}}$, ${{b}}$ and ${{c}}$ respectively. Find the probability that the student answers at least $1$ question correctly in this test.",
+  "choices": [
+   {
+    "text": "${{q|sf(4)}}$",
+    "value": "q"
+   },
+   {
+    "text": "${{e1|sf(4)}}$",
+    "value": "e1"
+   },
+   {
+    "text": "${{1-e1|sf(4)}}$",
+    "value": "1-e1"
+   },
+   {
+    "text": "${{1-q|sf(4)}}$",
+    "value": "1-q"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "P(all wrong) $=(1-{{a}})(1-{{b}})(1-{{c}})={{q|sf(4)}}$.",
+   "P(at least one correct) $=1-{{q|sf(4)}}={{1-q|sf(4)}}$"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     3,
+     5,
+     7
+    ]
+   },
+   "q": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 5,
+   "q": 2
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "If $k=\\dfrac{ {{p}} }{ {{q}}m }+n$, then $m=$",
+  "choices": [
+   "$\\dfrac{ {{p}} }{ {{q}}(k-n)}$",
+   "$\\dfrac{ {{p}} }{ {{q}}(n-k)}$",
+   "$\\dfrac{ {{q}}(k-n)}{ {{p}} }$",
+   "$\\dfrac{ {{q}}(n-k)}{ {{p}} }$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$k-n=\\dfrac{ {{p}} }{ {{q}}m }$",
+   "${{q}}m(k-n)={{p}}\\Rightarrow m=\\dfrac{ {{p}} }{ {{q}}(k-n)}$"
+  ]
+ }
+}

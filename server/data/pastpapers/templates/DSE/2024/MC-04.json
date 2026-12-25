@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\sqrt{333}=$",
+  "choices": [
+   "$18$ (correct to the nearest integer).",
+   "$18.24$ (correct to 2 decimal places).",
+   "$18.248$ (correct to 3 significant figures).",
+   "$18.2482$ (correct to 4 decimal places)."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt{333}=18.248287\\ldots$",
+   "Nearest integer: $18$ ✓. 2 d.p.: $18.25$; 3 s.f.: $18.2$; 4 d.p.: $18.2483$. Only A is correct."
+  ]
+ }
+}

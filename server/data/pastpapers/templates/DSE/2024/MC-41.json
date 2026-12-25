@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     18,
+     30
+    ]
+   }
+  },
+  "original": {
+   "b": 22
+  },
+  "stem": "Let $G$, $H$, $I$ and $J$ be the centroid, the orthocentre, the in-centre and the circumcentre of $\\triangle PQR$ respectively. If $\\angle PQR=\\angle PRQ={{b}}^\\circ$, which of the following are true?\nI. $G$ lies inside $\\triangle PQR$.\nII. $H$ lies outside $\\triangle PQR$.\nIII. $I$, $J$ and $Q$ are collinear.",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: the centroid of any triangle lies inside it. True.",
+   "II: $\\angle QPR=180^\\circ-2({{b}}^\\circ)={{180-2*b}}^\\circ>90^\\circ$, an obtuse triangle, so the orthocentre lies outside. True.",
+   "III: the triangle is isosceles with $PQ=PR$, so $I$ and $J$ lie on the axis of symmetry through $P$, which does not pass through $Q$. False."
+  ]
+ }
+}

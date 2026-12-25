@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "P": [
+     3.4,
+     0
+    ],
+    "Q": [
+     1.8,
+     0.7
+    ],
+    "R": [
+     0,
+     0
+    ],
+    "S": [
+     1.8,
+     2.5
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "S",
+     "dashed": true
+    }
+   ],
+   "labels": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ]
+  },
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac34$",
+   "$\\dfrac{\\sqrt2}4$",
+   "$\\dfrac{\\sqrt3}6$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Let $QS=h$. $\\triangle PQS$: $PQ=\\dfrac h{\\tan30^\\circ}=\\sqrt3h$, $PS=2h$. $\\triangle RQS$: $QR=h$, $RS=\\sqrt2h$.",
+   "$\\triangle PQR$: $PR=\\sqrt{3h^2+h^2}=2h$.",
+   "$\\cos\\angle PRS=\\dfrac{PR^2+RS^2-PS^2}{2(PR)(RS)}=\\dfrac{4+2-4}{2(2)(\\sqrt2)}=\\dfrac{\\sqrt2}4$"
+  ]
+ }
+}

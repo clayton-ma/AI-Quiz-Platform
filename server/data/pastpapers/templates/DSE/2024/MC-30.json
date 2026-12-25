@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the following positive integers:\n$5\\quad5\\quad5\\quad6\\quad9\\quad9\\quad11\\quad13\\quad m\\quad n$\nLet $p$, $q$ and $r$ be the standard deviation, the mode and the median of the above positive integers respectively. If the mean of the above positive integers is $7$, which of the following must be true?\nI. $p>3$\nII. $q=5$\nIII. $r<7$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The sum is $70$, so $m+n=70-63=7$; hence $m,n\\le6$.",
+   "II: $5$ appears at least $3$ times and no other value can appear $3$ times ($9$ would need $m=9$), so $q=5$. True.",
+   "III: at least six of the numbers ($5,5,5,6,m,n$) are $\\le6$, so the 5th and 6th values are $\\le6$ and $r\\le6<7$. True.",
+   "I: $\\sum x^2=563+m^2+n^2\\ge563+3^2+4^2=588$, so the variance $\\ge\\dfrac{588}{10}-7^2=9.8$ and $p\\ge\\sqrt{9.8}>3$. True."
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The coordinates of the points $A$ and $B$ are $(-3,1)$ and $(-7,-5)$ respectively. If $P$ is a point lying on the straight line $x-y+13=0$ such that $AP=PB$, then the $y$-coordinate of $P$ is",
+  "choices": [
+   "$-11$",
+   "$-2$",
+   "$2$",
+   "$11$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$P$ lies on the perpendicular bisector of $AB$: mid-point $(-5,-2)$, slope of $AB=\\dfrac{-5-1}{-7+3}=\\dfrac32$, so the bisector is $y+2=-\\dfrac23(x+5)$.",
+   "With $y=x+13$: $3(x+15)=-2(x+5)\\Rightarrow5x=-55\\Rightarrow x=-11$, $y=2$"
+  ]
+ }
+}

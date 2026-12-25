@@ -1,0 +1,149 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     40,
+     46
+    ]
+   },
+   "t": {
+    "int": [
+     52,
+     58
+    ]
+   },
+   "c": {
+    "int": [
+     26,
+     32
+    ]
+   },
+   "x": {
+    "expr": "t + a - c"
+   }
+  },
+  "original": {
+   "a": 43,
+   "t": 55,
+   "c": 29
+  },
+  "stem": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB={{a}}^\\circ$, $\\angle DAT={{t}}^\\circ$ and $\\angle CPD={{c}}^\\circ$, then $\\angle CBE=$",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "points": {
+    "A": [
+     1.9696,
+     0.3473
+    ],
+    "B": [
+     0.4838,
+     -1.9406
+    ],
+    "C": [
+     -1.9696,
+     -0.3473
+    ],
+    "D": [
+     -1,
+     1.7321
+    ],
+    "E": [
+     1.2313,
+     1.576
+    ],
+    "P": [
+     -5.6751,
+     2.0592
+    ],
+    "T": [
+     1.7265,
+     1.726
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "T",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "E"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "P",
+    "T"
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{x-5}}^\\circ$",
+    "value": "x-5"
+   },
+   {
+    "text": "${{x}}^\\circ$",
+    "value": "x"
+   },
+   {
+    "text": "${{x+3}}^\\circ$",
+    "value": "x+3"
+   },
+   {
+    "text": "${{x+9}}^\\circ$",
+    "value": "x+9"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "$\\angle DAT=\\angle DCA={{t}}^\\circ$ (tangent–chord, angle in alternate segment).",
+   "Let $\\angle CBE=x$. Then $\\angle CDE=180^\\circ-x$ (opp. $\\angle$s, cyclic quad. $BCDE$), so $\\angle PDC=x$ and $\\angle PCD=180^\\circ-{{c}}^\\circ-x$.",
+   "$\\angle PCD=180^\\circ-\\angle BCD=180^\\circ-(\\angle ACB+\\angle ACD)=180^\\circ-{{a}}^\\circ-{{t}}^\\circ$.",
+   "So $180-{{c}}-x=180-{{a}}-{{t}}\\Rightarrow x={{x}}^\\circ$"
+  ]
+ }
+}

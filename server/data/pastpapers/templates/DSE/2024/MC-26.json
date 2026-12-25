@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   },
+   "a": {
+    "expr": "[6,3,9][i]"
+   },
+   "b": {
+    "expr": "[8,4,6][i]"
+   },
+   "d": {
+    "expr": "[12,12,12][i]"
+   },
+   "Kk": {
+    "expr": "a*d/b"
+   },
+   "L": {
+    "expr": "b*d/a"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "constraints": [
+   "abs(Kk - L) > 0"
+  ],
+  "stem": "Find the constant $k$ such that the straight lines ${{a}}x-{{b}}y=7k$ and $kx+{{d}}y=5$ do not intersect with each other.",
+  "choices": [
+   {
+    "text": "${{-L}}$",
+    "value": "-L"
+   },
+   {
+    "text": "${{-Kk}}$",
+    "value": "-Kk"
+   },
+   {
+    "text": "${{Kk}}$",
+    "value": "Kk"
+   },
+   {
+    "text": "${{L}}$",
+    "value": "L"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The lines do not intersect, so they are parallel: equal slopes $\\dfrac{ {{a}} }{ {{b}} }=-\\dfrac k{ {{d}} }$.",
+   "$k=-\\dfrac{ {{a}}\\times{{d}} }{ {{b}} }={{-Kk}}$ (then the lines are distinct, not the same line)."
+  ]
+ }
+}

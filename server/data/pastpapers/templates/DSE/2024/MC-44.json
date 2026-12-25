@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In an examination, the scores (in marks) of the candidates are as follows:\n$39\\quad10\\quad13\\quad16\\quad17\\quad19\\quad25\\quad26\\quad28\\quad30\\quad30\\quad32$\nWhich of the following is/are true?\nI. The median of the examination scores of the candidates is $22$ marks.\nII. The standard score of each candidate in the examination is lower than $2$.\nIII. The standard deviation of the examination scores of the candidates exceeds $8$ marks.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "In order: $10,13,16,17,19,25,26,28,30,30,32,39$. Median $=\\dfrac{25+26}2=25.5$, so I is false.",
+   "Mean $=\\dfrac{285}{12}=23.75$; standard deviation $\\approx8.348>8$, so III is true.",
+   "The highest standard score is $\\dfrac{39-23.75}{8.348}\\approx1.83<2$ (the lowest is about $-1.65$), so II is true."
+  ]
+ }
+}

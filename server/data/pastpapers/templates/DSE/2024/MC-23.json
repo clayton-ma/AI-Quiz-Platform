@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2.6,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     6,
+     3.5
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "D",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "D",
+     "label": "φ"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "A",
+     "right": true
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$\\dfrac{\\sin\\theta}{\\tan\\phi}$",
+   "$\\dfrac{\\tan\\phi}{\\sin\\theta}$",
+   "$\\dfrac{\\cos\\theta}{\\tan\\phi}$",
+   "$\\dfrac{\\tan\\phi}{\\cos\\theta}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle BCD$: $BC=\\dfrac{CD}{\\tan\\phi}$. In $\\triangle ACD$: $AD=\\dfrac{CD}{\\sin\\theta}$.",
+   "$\\dfrac{BC}{AD}=\\dfrac{CD/\\tan\\phi}{CD/\\sin\\theta}=\\dfrac{\\sin\\theta}{\\tan\\phi}$"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "s": {
+    "choice": [
+     3,
+     5
+    ]
+   }
+  },
+  "original": {
+   "q": 2,
+   "s": 3
+  },
+  "constraints": [
+   "q != s"
+  ],
+  "stem": "If $a$, $b$ and $c$ are non-zero constants such that $4x^2+{{q}}ax+{{s}}a\\equiv x(4x+b)+2c$, then $a:b:c=$",
+  "choices": [
+   "$2:{{2*q}}:{{s}}$",
+   "${{s}}:{{2*q}}:2$",
+   "${{2*q}}:{{2*s}}:{{s}}$",
+   "${{2*s}}:{{2*q}}:{{s}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$x(4x+b)+2c=4x^2+bx+2c$. Comparing: $b={{q}}a$ and $2c={{s}}a$, so $c=\\dfrac{ {{s}} }2a$.",
+   "$a:b:c=1:{{q}}:\\dfrac{ {{s}} }2=2:{{2*q}}:{{s}}$"
+  ]
+ }
+}

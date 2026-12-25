@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "s": {
+    "choice": [
+     3,
+     5,
+     7,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "A": {
+    "expr": "1-2*p"
+   },
+   "B": {
+    "expr": "-q"
+   },
+   "T": {
+    "expr": "s - b*q"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 2,
+   "s": 7,
+   "b": 5
+  },
+  "stem": "The solution of $\\dfrac{1-x}2\\ge{{p}}$ or ${{s}}+{{b}}x\\le{{T}}$ is",
+  "choices": [
+   "$x\\le{{A}}$",
+   "$x\\le{{B}}$",
+   "${{A}}\\le x\\le{{B}}$",
+   "$x\\le{{A}}$ or $x\\ge{{B}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1-x}2\\ge{{p}}\\Rightarrow1-x\\ge{{2*p}}\\Rightarrow x\\le{{A}}$.",
+   "${{s}}+{{b}}x\\le{{T}}\\Rightarrow{{b}}x\\le{{-b*q}}\\Rightarrow x\\le{{B}}$.",
+   "\"Or\" means the union of the two solutions: $x\\le{{A}}$ or $x\\le{{B}}$, which is $x\\le{{B}}$"
+  ]
+ }
+}

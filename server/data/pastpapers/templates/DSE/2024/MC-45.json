@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "a": {
+    "int": [
+     3,
+     9
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "v": {
+    "expr": "s*s"
+   }
+  },
+  "original": {
+   "s": 4,
+   "a": 9,
+   "b": 5
+  },
+  "constraints": [
+   "abs((a*s-b) - (a*s)) > 1e-9",
+   "abs((a*s-b) - (a*v-b)) > 1e-9",
+   "abs((a*s-b) - (a*v)) > 1e-9",
+   "abs((a*s) - (a*v-b)) > 1e-9",
+   "abs((a*s) - (a*v)) > 1e-9",
+   "abs((a*v-b) - (a*v)) > 1e-9"
+  ],
+  "stem": "If the variance of the seven numbers $x_1$, $x_2$, $x_3$, $x_4$, $x_5$, $x_6$ and $x_7$ is ${{v}}$, then the standard deviation of the seven numbers ${{a}}x_1-{{b}}$, ${{a}}x_2-{{b}}$, ${{a}}x_3-{{b}}$, ${{a}}x_4-{{b}}$, ${{a}}x_5-{{b}}$, ${{a}}x_6-{{b}}$ and ${{a}}x_7-{{b}}$ is",
+  "choices": [
+   {
+    "text": "${{a*s-b}}$",
+    "value": "a*s-b"
+   },
+   {
+    "text": "${{a*s}}$",
+    "value": "a*s"
+   },
+   {
+    "text": "${{a*v-b}}$",
+    "value": "a*v-b"
+   },
+   {
+    "text": "${{a*v}}$",
+    "value": "a*v"
+   }
+  ],
+  "correct": 1,
+  "order": "sort",
+  "steps": [
+   "The standard deviation of the $x_i$ is $\\sqrt{ {{v}} }={{s}}$.",
+   "Multiplying by ${{a}}$ multiplies the standard deviation by ${{a}}$; subtracting ${{b}}$ does not change it. New s.d. $={{a}}\\times{{s}}={{a*s}}$"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "p": 3
+  },
+  "stem": "$(x+{{p}}y)^2-(x-{{p}}y)^2=$",
+  "choices": [
+   "$2x^2$",
+   "${{2*p}}xy$",
+   "${{4*p}}xy$",
+   "$2x^2+{{2*p*p}}y^2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$(x+{{p}}y)^2=x^2+{{2*p}}xy+{{p*p}}y^2$ and $(x-{{p}}y)^2=x^2-{{2*p}}xy+{{p*p}}y^2$.",
+   "Difference: ${{2*p}}xy-(-{{2*p}}xy)={{4*p}}xy$"
+  ]
+ }
+}

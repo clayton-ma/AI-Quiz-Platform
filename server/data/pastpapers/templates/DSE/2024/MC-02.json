@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     2,
+     4
+    ]
+   },
+   "n": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "hi": {
+    "expr": "8/b"
+   },
+   "lo": {
+    "expr": "8*b"
+   }
+  },
+  "original": {
+   "b": 4,
+   "n": 5
+  },
+  "stem": "$\\dfrac{(2\\alpha)^3}{(\\,{{b}}\\alpha^{ {{-n}} })^{-1}}=$",
+  "choices": [
+   "${{hi}}\\alpha^{ {{3+n}} }$",
+   "${{lo}}\\alpha^{ {{3+n}} }$",
+   "$\\dfrac{ {{hi}} }{\\alpha^{ {{n-3}} }}$",
+   "$\\dfrac{ {{lo}} }{\\alpha^{ {{n-3}} }}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(2\\alpha)^3=8\\alpha^3$ and $\\dfrac1{({{b}}\\alpha^{ {{-n}} })^{-1}}={{b}}\\alpha^{ {{-n}} }$.",
+   "So the expression is $8\\alpha^3\\cdot{{b}}\\alpha^{ {{-n}} }={{lo}}\\alpha^{ {{3-n}} }=\\dfrac{ {{lo}} }{\\alpha^{ {{n-3}} }}$"
+  ]
+ }
+}

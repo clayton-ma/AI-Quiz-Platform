@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $x=\\log_2y-2$ and $(\\log_2y)^2=5\\log_2y+x-7$, then $y=$",
+  "choices": [
+   "$1$",
+   "$8$",
+   "$1$ or $3$",
+   "$3$ or $8$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $t=\\log_2y$: $t^2=5t+(t-2)-7=6t-9$.",
+   "$t^2-6t+9=0\\Rightarrow(t-3)^2=0\\Rightarrow t=3$, so $y=2^3=8$"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "R": {
+    "choice": [
+     25,
+     50,
+     75
+    ]
+   }
+  },
+  "original": {
+   "R": 25
+  },
+  "stem": "The ratio of the height of a right circular cylinder to the height of a right circular cone is $32:15$ while the ratio of the volume of the circular cylinder to the volume of the circular cone is $10:9$. If the base radius of the circular cylinder is ${{R}}\\text{ cm}$, then the base radius of the circular cone is",
+  "choices": [
+   {
+    "text": "${{0.8*R}}\\text{ cm}$",
+    "value": "0.8*R"
+   },
+   {
+    "text": "${{0.96*R}}\\text{ cm}$",
+    "value": "0.96*R"
+   },
+   {
+    "text": "${{1.92*R}}\\text{ cm}$",
+    "value": "1.92*R"
+   },
+   {
+    "text": "${{2.4*R}}\\text{ cm}$",
+    "value": "2.4*R"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Let the heights be $32k$ and $15k$, and the cone's radius $r$.",
+   "$\\dfrac{\\pi({{R}})^2(32k)}{\\frac13\\pi r^2(15k)}=\\dfrac{10}9\\Rightarrow r^2=\\dfrac{9\\times3\\times32\\times{{R*R}}}{10\\times15}={{5.76*R*R}}$",
+   "$r={{2.4*R}}\\text{ cm}$"
+  ]
+ }
+}
