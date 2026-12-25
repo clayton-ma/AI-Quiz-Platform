@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     4,
+     6,
+     8,
+     9,
+     10,
+     12
+    ]
+   },
+   "b": {
+    "choice": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "b2": {
+    "expr": "b^2"
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 2
+  },
+  "stem": "An engineer develops a software. Define $u=e^{ {{a}}-{{b|coef}}t}$, where $t\\ (t\\ge 0)$ is the number of months elapsed since the start of the development of the software. The engineer models the total number of bugs found $N$ in the software by $N=Ae^{-u}$, where $A$ is a positive constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\dfrac{du}{dt}$. Hence, express $\\dfrac{dN}{dt}$ in terms of $u$.",
+    "answer": "$\\dfrac{du}{dt}=-{{b|coef}}u$, $\\dfrac{dN}{dt}={{b|coef}}Aue^{-u}$",
+    "steps": [
+     "$\\dfrac{du}{dt}=-{{b|coef}}e^{ {{a}}-{{b|coef}}t}=-{{b|coef}}u$",
+     "$\\dfrac{dN}{dt}=\\dfrac{dN}{du}\\cdot\\dfrac{du}{dt}=(-Ae^{-u})(-{{b|coef}}u)={{b|coef}}Aue^{-u}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find a polynomial $p(u)$ in $u$ such that $\\dfrac{d^2N}{dt^2}=Np(u)$.",
+    "answer": "$p(u)={{b2|coef}}u^2-{{b2|coef}}u$",
+    "steps": [
+     "$\\dfrac{d^2N}{dt^2}=\\dfrac{d}{du}({{b|coef}}Aue^{-u})\\dfrac{du}{dt}=({{b|coef}}Ae^{-u}-{{b|coef}}Aue^{-u})(-{{b|coef}}u)=N({{b2|coef}}u^2-{{b2|coef}}u)$",
+     "$\\therefore p(u)={{b2|coef}}u^2-{{b2|coef}}u$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "It is given that $\\dfrac{dN}{dt}$ attains its extreme value when $t=t_0$. Find $t_0$.",
+    "answer": "$t_0={{texfrac(a, b)}}$",
+    "steps": [
+     "When $\\dfrac{d}{dt}\\left(\\dfrac{dN}{dt}\\right)=0$, we have $u=1$ or $u=0$ (rejected).",
+     "$e^{ {{a}}-{{b|coef}}t}=1$, so $t={{texfrac(a, b)}}$. Thus, $t_0={{texfrac(a, b)}}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Determine whether the extreme value of $\\dfrac{dN}{dt}$ is a maximum value or a minimum value. Explain your answer.",
+    "answer": "Maximum value",
+    "steps": [
+     "For $0<t<{{texfrac(a, b)}}$, $u>1$ and $\\dfrac{d}{dt}\\left(\\dfrac{dN}{dt}\\right)=N({{b2|coef}}u)(u-1)>0$; for $t>{{texfrac(a, b)}}$, $0<u<1$ and $\\dfrac{d}{dt}\\left(\\dfrac{dN}{dt}\\right)<0$.",
+     "Thus, the extreme value of $\\dfrac{dN}{dt}$ is a maximum value."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Estimate the total number of bugs found, in terms of $A$, after a very long time.",
+    "answer": "$A$",
+    "steps": [
+     "Note that $\\displaystyle\\lim_{t\\to\\infty}u=\\lim_{t\\to\\infty}e^{ {{a}}-{{b|coef}}t}=0$.",
+     "$\\displaystyle\\lim_{t\\to\\infty}N=\\lim_{t\\to\\infty}Ae^{-u}=A$"
+    ]
+   }
+  ]
+ }
+}

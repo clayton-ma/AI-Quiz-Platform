@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v1": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "v2": {
+    "int": [
+     "v1 + 1",
+     "v1 + 4"
+    ]
+   },
+   "p0": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "a": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "b": {
+    "expr": "round(1 - p0 - a, 2)"
+   },
+   "s": {
+    "expr": "round(a + b, 2)"
+   },
+   "EX": {
+    "expr": "round(v1*a + v2*b, 4)"
+   },
+   "VX": {
+    "expr": "round(v1^2*a + v2^2*b - EX^2, 4)"
+   },
+   "n": {
+    "choice": [
+     100,
+     144,
+     225,
+     400
+    ]
+   },
+   "se": {
+    "expr": "sqrt(VX/n)"
+   },
+   "zt": {
+    "choice": [
+     1,
+     1.25,
+     1.5,
+     2
+    ]
+   },
+   "T": {
+    "expr": "round(EX + zt*se, 2)"
+   },
+   "z": {
+    "expr": "round((T - EX)/se, 2)"
+   },
+   "pr": {
+    "expr": "round(0.5 - ztable(z), 4)"
+   }
+  },
+  "original": {
+   "v1": 4,
+   "v2": 6,
+   "p0": 0.1,
+   "a": 0.4,
+   "n": 225,
+   "zt": 1.25
+  },
+  "constraints": [
+   "b >= 0.1",
+   "z > 0.3",
+   "z < 3"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants. It is given that $E(X)={{EX}}$.",
+  "table": {
+   "header": [
+    "$x$",
+    "0",
+    "${{v1}}$",
+    "${{v2}}$"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p0}}$",
+     "$a$",
+     "$b$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $a$, $b$ and $\\mathrm{Var}(X)$.",
+    "answer": "$a={{a}}$, $b={{b}}$, $\\mathrm{Var}(X)={{VX}}$",
+    "steps": [
+     "${{p0}}+a+b=1$, so $a+b={{s}}$",
+     "$E(X)={{EX}}$: ${{v1}}a+{{v2}}b={{EX}}$",
+     "Solving, $a={{a}}$ and $b={{b}}$.",
+     "$\\mathrm{Var}(X)=({{v1}}^2)({{a}})+({{v2}}^2)({{b}})-{{EX}}^2={{VX}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Let $\\overline{X}$ be the mean of ${{n}}$ independent random observations of $X$. Using central limit theorem, estimate $P(\\overline{X}>{{T}})$.",
+    "answer": "${{pr}}$",
+    "steps": [
+     "By central limit theorem, $\\overline{X}\\sim N\\left({{EX}},\\ \\left(\\dfrac{\\sqrt{ {{VX}} }}{\\sqrt{ {{n}} }}\\right)^2\\right)$ approximately.",
+     "Probability $\\approx P\\left(Z>\\dfrac{ {{T}}-{{EX}} }{ {{se|sf(6)}} }\\right)=P(Z>{{z}})={{pr}}$"
+    ]
+   }
+  ]
+ }
+}

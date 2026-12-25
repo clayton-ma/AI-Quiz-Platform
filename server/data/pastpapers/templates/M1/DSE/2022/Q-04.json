@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     0.3,
+     0.4,
+     0.5,
+     0.6
+    ]
+   },
+   "n": {
+    "choice": [
+     64,
+     100,
+     144,
+     400
+    ]
+   },
+   "mb": {
+    "real": [
+     0.8,
+     2.5
+    ],
+    "step": 0.05
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "S": {
+    "expr": "round(mb*n, 2)"
+   },
+   "se": {
+    "expr": "sig/sqrt(n)"
+   }
+  },
+  "original": {
+   "sig": 0.4,
+   "n": 100,
+   "mb": 1.5,
+   "conf": 95
+  },
+  "stem": "Let $T$ hours be the time spent by a student to complete an online exercise. It is given that the standard deviation of $T$ is ${{sig}}$. A teacher wants to estimate $\\mu$, the mean of $T$. The teacher randomly selects ${{n}}$ students, and finds that the total time spent by those students to complete the exercise is ${{S}}$ hours.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Construct a ${{conf}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{round(mb - z*se, 4)}},\\ {{round(mb + z*se, 4)}})$",
+    "steps": [
+     "A ${{conf}}\\%$ confidence interval for $\\mu$ $=\\left(\\dfrac{ {{S}} }{ {{n}} }-{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{ {{n}} }}\\right),\\ \\dfrac{ {{S}} }{ {{n}} }+{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{ {{n}} }}\\right)\\right)=({{round(mb - z*se, 4)}},\\ {{round(mb + z*se, 4)}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Several selected students encounter network problem when doing the exercise. The teacher constructs a new ${{conf}}\\%$ confidence interval for $\\mu$ after deleting the data of these students. Will the width of this new confidence interval be greater than, equal to or less than the width of the confidence interval obtained in (a)? Explain your answer.",
+    "answer": "Greater",
+    "steps": [
+     "Let $n$ be the number of students. The width of the new confidence interval $=(2)({{z}})\\left(\\dfrac{ {{sig}} }{\\sqrt n}\\right)$",
+     "When $n<{{n}}$, $\\dfrac{ {{sig}} }{\\sqrt n}>\\dfrac{ {{sig}} }{\\sqrt{ {{n}} }}$. Thus, the width of the new confidence interval is greater."
+    ]
+   }
+  ]
+ }
+}

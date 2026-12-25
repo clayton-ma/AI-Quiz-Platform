@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   },
+   "c": {
+    "choice": [
+     0.3,
+     0.35,
+     0.4,
+     0.45,
+     0.5
+    ]
+   },
+   "q": {
+    "choice": [
+     0.6,
+     0.65,
+     0.7,
+     0.75
+    ]
+   },
+   "g": {
+    "expr": "gcd(2, k + 1)"
+   },
+   "N": {
+    "expr": "2/g"
+   },
+   "D": {
+    "expr": "(k + 1)/g"
+   },
+   "PA": {
+    "expr": "N == 1 ? concat('\\\\dfrac{p}{', string(D), '}') : concat('\\\\dfrac{', string(N), 'p}{', string(D), '}')"
+   },
+   "PAB": {
+    "expr": "concat('\\\\dfrac{p}{', string(k + 1), '}')"
+   },
+   "pi": {
+    "expr": "round((1 - c*(k + 1))/2, 4)"
+   }
+  },
+  "original": {
+   "k": 5,
+   "c": 0.45,
+   "q": 0.6
+  },
+  "constraints": [
+   "c*(k + 1) > 1",
+   "c + q > 1"
+  ],
+  "stem": "Let $A$ and $B$ be two events. Denote the complementary events of $A$ and $B$ by $A'$ and $B'$ respectively. It is given that $P(A'|B)={{k}}P(A|B)$ and $P(A\\cap B')=P(A\\cap B)+{{c}}$. Suppose that $P(B)=p$, where $p\\neq 0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Prove that $P(A)={{PA}}+{{c}}$.",
+    "answer": "",
+    "steps": [
+     "$\\dfrac{P(A'\\cap B)}{P(B)}={{k}}\\left(\\dfrac{P(A\\cap B)}{P(B)}\\right)$, so $P(A'\\cap B)={{k}}P(A\\cap B)$",
+     "$P(A\\cap B)+P(A'\\cap B)=p$, so $P(A\\cap B)={{PAB}}$",
+     "$P(A)=P(A\\cap B)+P(A\\cap B')=2P(A\\cap B)+{{c}}={{PA}}+{{c}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Are $A$ and $B$ independent? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Assume that $A$ and $B$ are independent. $P(A\\cap B)=P(A)P(B)$: ${{PAB}}=\\left({{PA}}+{{c}}\\right)p$",
+     "Since $p\\neq 0$, $1=2p+{{round(c*(k + 1), 4)}}$, so $p={{pi}}<0$.",
+     "Thus, $A$ and $B$ are not independent."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Let $C$ be an event such that $P(C)={{q}}$. Are $A$ and $C$ mutually exclusive? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$P(A)+P(C)={{PA}}+{{c}}+{{q}}={{round(c + q, 2)}}+{{PA}}>1\\ge P(A\\cup C)$",
+     "Thus, $A$ and $C$ are not mutually exclusive."
+    ]
+   }
+  ]
+ }
+}

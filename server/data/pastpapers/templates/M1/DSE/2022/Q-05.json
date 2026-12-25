@@ -1,0 +1,90 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     2,
+     4,
+     8,
+     16
+    ]
+   },
+   "b": {
+    "choice": [
+     -2,
+     -3
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     5,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "M": {
+    "expr": "m^2"
+   },
+   "cn": {
+    "expr": "combinations(n, 2)"
+   },
+   "K": {
+    "expr": "m*(k^2/8 - n*b*k/2 + cn*b^2)"
+   },
+   "k2": {
+    "expr": "4*n*b - k"
+   }
+  },
+  "original": {
+   "m": 8,
+   "b": -2,
+   "n": 5,
+   "k": 3
+  },
+  "constraints": [
+   "isInteger(round(K, 6))",
+   "K > 0",
+   "K < 5000"
+  ],
+  "stem": "Let $k$ be a positive constant.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Expand $e^{\\frac{-kx}{2}}$ in ascending powers of $x$ as far as the term in $x^2$.",
+    "answer": "$1-\\dfrac{k}{2}x+\\dfrac{k^2}{8}x^2+\\cdots$",
+    "steps": [
+     "$e^{\\frac{-kx}{2}}=1+\\left(\\dfrac{-kx}{2}\\right)+\\dfrac{1}{2!}\\left(\\dfrac{-kx}{2}\\right)^2+\\cdots=1-\\dfrac{k}{2}x+\\dfrac{k^2}{8}x^2+\\cdots$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Let $y={{M}}e^{-kx}$. Express $\\ln y$ as a linear function of $x$.",
+    "answer": "$\\ln y=-kx+\\ln {{M}}$",
+    "steps": [
+     "$\\ln y=\\ln {{M}}+\\ln e^{-kx}=-kx+\\ln {{M}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "It is given that the coefficient of $x^2$ in the expansion of $\\sqrt{y}(1{{b|signed}}x)^{ {{n}} }$ is ${{K}}$. Find the slope of the graph of the linear function obtained in (b)(i).",
+    "answer": "$-{{k}}$",
+    "steps": [
+     "$\\sqrt{y}(1{{b|signed}}x)^{ {{n}} }={{m}}e^{\\frac{-kx}{2}}(1{{b|signed}}x)^{ {{n}} }={{m}}\\left(1-\\dfrac{k}{2}x+\\dfrac{k^2}{8}x^2+\\cdots\\right)\\left(1{{n*b|signed}}x+{{cn*b^2}}x^2+\\cdots\\right)$",
+     "${{m}}\\left((1)({{cn*b^2}})+\\left(-\\dfrac{k}{2}\\right)({{n*b}})+\\left(\\dfrac{k^2}{8}\\right)(1)\\right)={{K}}$",
+     "${{poly('k', 1, -4*n*b, 8*cn*b^2 - 8*K/m)}}=0$, so $k={{k}}$ or $k={{k2}}$ (rejected).",
+     "Thus, the slope of the graph of the linear function in (b)(i) is $-{{k}}$."
+    ]
+   }
+  ]
+ }
+}

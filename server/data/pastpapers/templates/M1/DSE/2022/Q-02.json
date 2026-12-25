@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     50,
+     300
+    ],
+    "step": 10
+   },
+   "d": {
+    "choice": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "VXv": {
+    "int": [
+     5,
+     16
+    ]
+   },
+   "m": {
+    "real": [
+     2,
+     15
+    ],
+    "step": 0.2
+   },
+   "V": {
+    "expr": "d^2*VXv"
+   },
+   "EY": {
+    "expr": "round(c - d*m, 4)"
+   },
+   "pp": {
+    "expr": "texfrac(round((m - VXv)*10), round(m*10))"
+   }
+  },
+  "original": {
+   "c": 200,
+   "d": 4,
+   "VXv": 9,
+   "m": 8.8
+  },
+  "constraints": [
+   "VXv > m",
+   "EY != V",
+   "EY > 0"
+  ],
+  "stem": "Let $X$ and $Y$ be discrete random variables such that $Y={{c}}-{{d}}X$. It is given that $E(X)={{m}}$ and $\\mathrm{Var}(Y)={{V}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mathrm{Var}(X)$ and $E(Y)$.",
+    "answer": "$\\mathrm{Var}(X)={{VXv}}$, $E(Y)={{EY}}$",
+    "steps": [
+     "$\\mathrm{Var}(X)=\\dfrac{\\mathrm{Var}(Y)}{ {{d}}^2}={{VXv}}$",
+     "$E(Y)={{c}}-{{d}}E(X)={{EY}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Is it possible that $Y$ follows a Poisson distribution? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$E(Y)={{EY}}\\neq {{V}}=\\mathrm{Var}(Y)$",
+     "Since $E(Y)\\neq\\mathrm{Var}(Y)$, it is not possible that $Y$ follows a Poisson distribution."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Is it possible that $X$ follows a binomial distribution? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Assume that $X\\sim B(n,p)$. Then $E(X)=np$ and $\\mathrm{Var}(X)=np(1-p)$, so $\\mathrm{Var}(X)=(1-p)E(X)$.",
+     "${{VXv}}=(1-p)({{m}})$, so $p={{pp}}<0$.",
+     "Thus, it is not possible that $X$ follows a binomial distribution."
+    ]
+   }
+  ]
+ }
+}

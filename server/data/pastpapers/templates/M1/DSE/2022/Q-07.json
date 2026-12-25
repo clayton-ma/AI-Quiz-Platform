@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "bs": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "r": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "s": {
+    "int": [
+     "r + 1",
+     "r + 3"
+    ]
+   },
+   "r2": {
+    "expr": "r^2"
+   },
+   "s2": {
+    "expr": "s^2"
+   },
+   "Kn": {
+    "expr": "r*bs^(s - r)"
+   },
+   "G": {
+    "expr": "2*(bs^s - bs^r)"
+   }
+  },
+  "original": {
+   "bs": 3,
+   "r": 2,
+   "s": 3
+  },
+  "stem": "Let $g(x)$ be a function such that $g'(x)=x^\\beta {{bs}}^{\\sqrt{x}}$ for all $x>0$, where $\\beta$ is a constant. It is given that $g'({{s2}})={{texfrac(Kn, s)}}g'({{r2}})$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\beta=\\dfrac{-1}{2}$.",
+    "answer": "",
+    "steps": [
+     "${{s2}}^\\beta {{bs}}^{\\sqrt{ {{s2}} }}={{texfrac(Kn, s)}}({{r2}}^\\beta)({{bs}}^{\\sqrt{ {{r2}} }})$, so $\\left(\\dfrac{ {{s2}} }{ {{r2}} }\\right)^\\beta={{texfrac(Kn, s)}}\\cdot {{bs}}^{ {{r - s}} }={{texfrac(r, s)}}$",
+     "$\\left(\\dfrac{ {{s}} }{ {{r}} }\\right)^{2\\beta}=\\left(\\dfrac{ {{s}} }{ {{r}} }\\right)^{-1}$, so $\\beta=\\dfrac{-1}{2}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "If $g({{r2}})=0$, find the exact value of $g({{s2}})$.",
+    "answer": "$\\dfrac{ {{G}} }{\\ln {{bs}}}$",
+    "steps": [
+     "Let $u=\\sqrt{x}$, so $\\dfrac{du}{dx}=\\dfrac{1}{2}x^{-\\frac{1}{2}}$.",
+     "$g({{s2}})=\\displaystyle\\int_{ {{r2}} }^{ {{s2}} }x^{-\\frac{1}{2}}{{bs}}^{\\sqrt{x}}\\,dx+g({{r2}})=2\\int_{ {{r}} }^{ {{s}} }{{bs}}^u\\,du=2\\left[\\frac{ {{bs}}^u}{\\ln {{bs}}}\\right]_{ {{r}} }^{ {{s}} }$",
+     "$=\\dfrac{ {{G}} }{\\ln {{bs}}}$"
+    ]
+   }
+  ]
+ }
+}

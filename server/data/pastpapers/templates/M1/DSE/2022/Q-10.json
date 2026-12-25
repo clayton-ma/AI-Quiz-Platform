@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "real": [
+     11.8,
+     13
+    ],
+    "step": 0.1
+   },
+   "sig": {
+    "choice": [
+     0.4,
+     0.5,
+     0.6
+    ]
+   },
+   "z": {
+    "choice": [
+     -0.2,
+     -0.3,
+     -0.4,
+     -0.5,
+     -0.6
+    ]
+   },
+   "T": {
+    "expr": "round(mu + z*sig, 2)"
+   },
+   "zr": {
+    "expr": "round((T - mu)/sig, 2)"
+   },
+   "q": {
+    "expr": "round(0.5 + ztable(zr), 4)"
+   },
+   "r": {
+    "expr": "q^8 + 8*q^7*(1 - q) + 28*q^6*(1 - q)^2"
+   },
+   "c1": {
+    "expr": "q^7"
+   },
+   "c2": {
+    "expr": "21*q^5*(1 - q)^2"
+   },
+   "c22": {
+    "expr": "7*q^6*(1 - q)"
+   },
+   "s1": {
+    "expr": "10*r^2*(1 - r)^3 + 10*r^3*(1 - r)^2 + 5*r^4*(1 - r) + r^5"
+   },
+   "tot": {
+    "expr": "c1 + c22 + c2*s1"
+   }
+  },
+  "original": {
+   "mu": 12.3,
+   "sig": 0.5,
+   "z": -0.4
+  },
+  "stem": "There are 48 athletes in a running competition. In the first stage, the 48 athletes are randomly divided into 6 groups with 8 athletes in each group. It is given that the time taken by each athlete to finish the race follows a normal distribution with a mean of ${{mu}}$ seconds and a standard deviation of ${{sig}}$ seconds. Assume that the time taken by each athlete to finish the race is independent of each other.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that a certain athlete finishes the race in more than ${{T}}$ seconds.",
+    "answer": "${{q}}$",
+    "steps": [
+     "Probability $=P\\left(Z>\\dfrac{ {{T}}-{{mu}} }{ {{sig}} }\\right)=P(Z>{{zr}})={{q}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that at least 6 athletes finish the race in more than ${{T}}$ seconds in a certain group.",
+    "answer": "${{r|dp(4)}}$",
+    "steps": [
+     "Probability $=({{q}})^8+C^8_1({{q}})^7(1-{{q}})+C^8_2({{q}})^6(1-{{q}})^2\\approx {{r|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "It is given that Peter finishes the race in ${{T}}$ seconds in a certain group. Find the probability that Peter is the 1st athlete to finish the race in his group.",
+    "answer": "${{c1|dp(4)}}$",
+    "steps": [
+     "Probability $=({{q}})^7\\approx {{c1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Find the probability that Peter is the 3rd athlete to finish the race in his group.",
+    "answer": "${{c2|dp(4)}}$",
+    "steps": [
+     "Probability $=C^7_2({{q}})^5(1-{{q}})^2\\approx {{c2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)(1)",
+    "marks": 3,
+    "text": "Among the 48 athletes, 16 of them proceed to the next stage: the 1st and 2nd athletes to finish the race in each group proceed, and among the 6 athletes who are the 3rd athlete to finish the race in each group, the 4 athletes who finish the race in the shortest times proceed. Given that Peter is the 3rd athlete to finish the race in his group, find the probability that he proceeds to the next stage.",
+    "answer": "${{s1|dp(4)}}$",
+    "steps": [
+     "Peter proceeds if the 3rd athlete in at least 2 other groups finishes in more than ${{T}}$ seconds, i.e. at least 6 athletes in each such group finish in more than ${{T}}$ seconds.",
+     "Probability $=C^5_2({{r|sf(9)}})^2(1-{{r|sf(9)}})^3+C^5_3({{r|sf(9)}})^3(1-{{r|sf(9)}})^2+C^5_4({{r|sf(9)}})^4(1-{{r|sf(9)}})+({{r|sf(9)}})^5\\approx {{s1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)(2)",
+    "marks": 2,
+    "text": "Find the probability that Peter proceeds to the next stage.",
+    "answer": "${{tot|dp(4)}}$",
+    "steps": [
+     "P(Peter is the 2nd in the group) $=C^7_1({{q}})^6(1-{{q}})\\approx {{c22|sf(9)}}$",
+     "Probability $\\approx {{c1|sf(9)}}+{{c22|sf(9)}}+({{c2|sf(9)}})({{s1|sf(9)}})\\approx {{tot|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

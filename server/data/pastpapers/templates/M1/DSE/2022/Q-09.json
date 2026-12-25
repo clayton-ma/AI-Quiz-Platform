@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "z1": {
+    "choice": [
+     0.4,
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "z2": {
+    "choice": [
+     0.9,
+     1,
+     1.1,
+     1.2
+    ]
+   },
+   "lam": {
+    "real": [
+     1.5,
+     3
+    ],
+    "step": 0.1
+   },
+   "Wt": {
+    "choice": [
+     3.5,
+     3.6,
+     3.7,
+     3.8
+    ]
+   },
+   "pb": {
+    "expr": "round(0.5 - ztable(z1), 4)"
+   },
+   "pg": {
+    "expr": "round(0.5 - ztable(z2), 4)"
+   },
+   "w": {
+    "expr": "round(0.5*pb + 0.5*pg, 5)"
+   },
+   "pc": {
+    "expr": "exp(-lam)*lam^2/2*w^2"
+   },
+   "num": {
+    "expr": "exp(-lam)*lam*0.5*pb + exp(-lam)*lam^2/2*2*(0.5*pb)*(0.5*pg)"
+   },
+   "den": {
+    "expr": "exp(-lam)*(1 + lam*w + lam^2*w^2/2)"
+   },
+   "v": {
+    "expr": "exp(-lam*(1 - w))"
+   },
+   "T": {
+    "expr": "round(v*100)/100"
+   }
+  },
+  "original": {
+   "z1": 0.5,
+   "z2": 1,
+   "lam": 2.1,
+   "Wt": 3.7
+  },
+  "constraints": [
+   "abs(v - T) > 1e-7"
+  ],
+  "stem": "In a hospital, the probability that a newborn baby boy is of weight above ${{Wt}}$ kg is ${{pb}}$, while the probability that a newborn baby girl is of weight above ${{Wt}}$ kg is ${{pg}}$. Assume that the probability for a newborn baby to be a boy is equal to the probability for the newborn baby to be a girl.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the probability that a newborn baby in the hospital is of weight above ${{Wt}}$ kg.",
+    "answer": "${{w}}$",
+    "steps": [
+     "Probability $=(0.5)({{pb}})+(0.5)({{pg}})={{w}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If a newborn baby in the hospital is of weight above ${{Wt}}$ kg, find the probability that the baby is a boy.",
+    "answer": "${{texfrac(round(pb*10000), round((pb + pg)*10000))}}$",
+    "steps": [
+     "Probability $=\\dfrac{(0.5)({{pb}})}{ {{w}} }={{texfrac(round(pb*10000), round((pb + pg)*10000))}}\\approx {{pb/(pb + pg)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "It is given that the number of newborn babies per day in the hospital follows a Poisson distribution with a mean of ${{lam}}$. Find the probability that there are exactly 2 newborn babies and no newborn babies are of weight ${{Wt}}$ kg or below on a certain day in the hospital.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{e^{-{{lam}}}({{lam}}^2)}{2!}({{w}}^2)\\approx {{pc|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Given that there are at most 2 newborn babies and no newborn babies are of weight ${{Wt}}$ kg or below on a certain day in the hospital, find the probability that there is exactly 1 newborn baby boy on that day in the hospital.",
+    "answer": "${{num/den|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{\\frac{e^{-{{lam}}}({{lam}}^1)}{1!}(0.5)({{pb}})+\\frac{e^{-{{lam}}}({{lam}}^2)}{2!}(2)(0.5)({{pb}})(0.5)({{pg}})}{\\frac{e^{-{{lam}}}({{lam}}^0)}{0!}({{w}}^0)+\\frac{e^{-{{lam}}}({{lam}}^1)}{1!}({{w}}^1)+\\frac{e^{-{{lam}}}({{lam}}^2)}{2!}({{w}}^2)}\\approx {{num/den|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "Consider the statement: 'The probability that no newborn babies are of weight ${{Wt}}$ kg or below on a certain day in the hospital is lower than ${{T}}$.' Is the statement correct? Explain your answer.",
+    "answer": "{{v < T ? 'Yes' : 'No'}}",
+    "steps": [
+     "Probability $=\\displaystyle\\sum_{k=0}^{\\infty}\\frac{e^{-{{lam}}}({{lam}}^k)}{k!}({{w}}^k)=e^{-{{lam}}}\\sum_{k=0}^{\\infty}\\frac{({{round(lam*w, 6)}})^k}{k!}=e^{-{{lam}}}e^{ {{round(lam*w, 6)}} }=e^{-{{round(lam*(1 - w), 6)}}}$",
+     "$\\approx {{v|dp(9)}}{{v < T ? '<' : '>'}}{{T}}$. Thus, the statement is {{v < T ? 'correct' : 'not correct'}}."
+    ]
+   }
+  ]
+ }
+}

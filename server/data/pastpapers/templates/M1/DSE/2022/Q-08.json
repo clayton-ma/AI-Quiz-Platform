@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "a": {
+    "choice": [
+     5,
+     10,
+     15
+    ]
+   },
+   "B": {
+    "expr": "8*a*(p^3 - q^3)/5"
+   },
+   "Cc": {
+    "expr": "4*a*p^3*q^3"
+   },
+   "fq": {
+    "expr": "a*q^8 + B*q^5 - Cc*q^2"
+   },
+   "fp": {
+    "expr": "a*p^8 - B*p^5 - Cc*p^2"
+   },
+   "lv": {
+    "expr": "min(fq, fp)"
+   }
+  },
+  "original": {
+   "p": 3,
+   "q": 2,
+   "a": 5
+  },
+  "constraints": [
+   "p != q",
+   "isInteger(B)",
+   "fq != fp"
+  ],
+  "stem": "Let $a$ be a constant. Define $f(x)=ax^8{{-B|signed}}x^5-{{Cc}}x^2$ for all real numbers $x$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $f(x)$ attains its maximum value at $x=0$.",
+    "answer": "",
+    "steps": [
+     "$f'(x)=8ax^7{{-5*B|signed}}x^4-{{2*Cc}}x$, so $f'(0)=0$.",
+     "$f''(x)=56ax^6{{-20*B|signed}}x^3-{{2*Cc}}$, so $f''(0)=-{{2*Cc}}<0$.",
+     "Thus, $f(x)$ attains its maximum value at $x=0$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "It is given that $f(x)$ attains its minimum value at $x=-{{q}}$. Prove that $a={{a}}$.",
+    "answer": "",
+    "steps": [
+     "$f'(-{{q}})=0$: $8a(-{{q}})^7{{-5*B|signed}}(-{{q}})^4-{{2*Cc}}(-{{q}})=0$, so $a={{a}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "Find the least value of $f(x)$.",
+    "answer": "${{lv}}$",
+    "steps": [
+     "$f'(x)={{8*a}}x^7{{-5*B|signed}}x^4-{{2*Cc}}x={{8*a}}x(x^6{{-(p^3 - q^3)|signed}}x^3-{{p^3*q^3}})={{8*a}}x(x^3-{{p^3}})(x^3+{{q^3}})$",
+     "$f'(x)=0$ gives $x=0$, $x={{p}}$ or $x=-{{q}}$.",
+     "$f'(x)<0$ for $x<-{{q}}$, $>0$ for $-{{q}}<x<0$, $<0$ for $0<x<{{p}}$ and $>0$ for $x>{{p}}$.",
+     "$f(-{{q}})={{fq}}$ and $f({{p}})={{fp}}$. Thus, the least value of $f(x)$ is ${{lv}}$."
+    ]
+   }
+  ]
+ }
+}
