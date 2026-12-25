@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "fa": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "gi": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "gn": {
+    "expr": "[1, 2, 3, 3][gi]"
+   },
+   "gd": {
+    "expr": "[2, 3, 5, 4][gi]"
+   },
+   "PAn": {
+    "expr": "(100 - f)*(gd - gn)"
+   },
+   "PAd": {
+    "expr": "gd*(100 - fa)"
+   },
+   "Cn": {
+    "expr": "(100 - f)*gn*(100 - fa)"
+   },
+   "Cd": {
+    "expr": "100*(gd*(100 - fa) - (100 - f)*(gd - gn))"
+   }
+  },
+  "original": {
+   "f": 4,
+   "fa": 2,
+   "gi": 2
+  },
+  "constraints": [
+   "fa < f",
+   "PAn/PAd*fa < f",
+   "Cn < Cd"
+  ],
+  "stem": "A company produces microwave ovens by production lines $A$ and $B$. It is known that ${{f}}\\%$ of all microwave ovens fail to function properly and that ${{fa}}\\%$ of microwave ovens produced by line $A$ fail to function properly. Among the microwave ovens which function properly, $\\dfrac{ {{gn}} }{ {{gd}} }$ of them are produced by line $B$. Suppose a microwave oven is randomly selected.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "What is the probability that the microwave oven is produced by line $B$ and functions properly?",
+    "answer": "${{(100 - f)*gn/(100*gd)|frac}}$",
+    "steps": [
+     "Probability $=(1-{{f/100}})\\times\\dfrac{ {{gn}} }{ {{gd}} }={{(100 - f)*gn/(100*gd)|frac}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "What is the probability that the microwave oven is produced by line $A$?",
+    "answer": "${{texfrac(PAn, PAd)}}$ (${{PAn/PAd|dp(4)}}$)",
+    "steps": [
+     "$P(A)P(\\text{functions properly}|A)=P(\\text{functions properly})P(A|\\text{functions properly})$",
+     "$P(A)(1-{{fa/100}})=(1-{{f/100}})\\left(1-\\dfrac{ {{gn}} }{ {{gd}} }\\right)$, so $P(A)={{texfrac(PAn, PAd)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If the microwave oven is produced by line $B$, what is the probability that it functions properly?",
+    "answer": "${{texfrac(Cn, Cd)}}$ (${{Cn/Cd|dp(4)}}$)",
+    "steps": [
+     "$P(\\text{functions properly}|B)=\\dfrac{ {{(100 - f)*gn/(100*gd)|frac}} }{1-{{texfrac(PAn, PAd)}} }={{texfrac(Cn, Cd)}}$"
+    ]
+   }
+  ]
+ }
+}

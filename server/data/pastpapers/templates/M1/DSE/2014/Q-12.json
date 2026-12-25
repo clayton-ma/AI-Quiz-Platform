@@ -1,0 +1,185 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "int": [
+     3,
+     8
+    ]
+   },
+   "zd": {
+    "choice": [
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     1
+    ]
+   },
+   "z1": {
+    "choice": [
+     0.4,
+     0.5,
+     0.6,
+     0.8
+    ]
+   },
+   "mu": {
+    "int": [
+     15,
+     40
+    ]
+   },
+   "d": {
+    "expr": "zd*sig"
+   },
+   "T1": {
+    "expr": "mu + z1*sig"
+   },
+   "pc1": {
+    "expr": "round((0.5 - ztable(z1))*100, 2)"
+   },
+   "pc2": {
+    "expr": "round(2*ztable(zd)*100, 2)"
+   },
+   "pp": {
+    "choice": [
+     0.01,
+     0.025,
+     0.05
+    ]
+   },
+   "N": {
+    "choice": [
+     200,
+     400
+    ]
+   },
+   "e0": {
+    "expr": "pp*N"
+   },
+   "zp": {
+    "expr": "pp == 0.05 ? 1.645 : (pp == 0.025 ? 1.96 : 2.33)"
+   },
+   "kr": {
+    "expr": "mu + zp*sig"
+   },
+   "kmin": {
+    "expr": "ceil(kr)"
+   },
+   "s2": {
+    "real": [
+     3,
+     6
+    ],
+    "step": 0.1
+   },
+   "sh": {
+    "int": [
+     -3,
+     3
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "ym": {
+    "expr": "21 + sh"
+   },
+   "e3": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "cf": {
+    "choice": [
+     0.95,
+     0.99
+    ]
+   },
+   "zc": {
+    "expr": "cf == 0.95 ? 1.96 : 2.575"
+   },
+   "nr": {
+    "expr": "(zc*s2/e3)^2"
+   },
+   "nmin": {
+    "expr": "floor(nr) + 1"
+   }
+  },
+  "original": {
+   "sig": 5,
+   "zd": 0.7,
+   "z1": 0.6,
+   "mu": 22,
+   "pp": 0.025,
+   "N": 200,
+   "s2": 4.7,
+   "sh": 0,
+   "conf": 90,
+   "e3": 3,
+   "cf": 0.99
+  },
+  "constraints": [
+   "isInteger(e0)",
+   "not isInteger(kr)",
+   "not isInteger(nr)",
+   "nmin >= 4",
+   "isInteger(round(d*10, 6))"
+  ],
+  "stem": "The delivery time $X$ (in minutes) of an order received by a pizza restaurant follows a normal distribution with mean $\\mu$ and standard deviation $\\sigma$. It is known that ${{pc1}}\\%$ of the delivery times are longer than ${{T1}}$ minutes and ${{pc2}}\\%$ of the delivery times fall within ${{d}}$ minutes of $\\mu$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $\\mu$ and $\\sigma$.",
+    "answer": "$\\mu={{mu}}$, $\\sigma={{sig}}$",
+    "steps": [
+     "$P(\\mu-{{d}}\\le X\\le\\mu+{{d}})={{round(pc2/100, 4)}}$, so $P\\left(0\\le Z\\le\\dfrac{ {{d}} }{\\sigma}\\right)={{ztable(zd)}}$, $\\dfrac{ {{d}} }{\\sigma}={{zd}}$ and $\\sigma={{sig}}$.",
+     "$P(X>{{T1}})={{round(pc1/100, 4)}}$, so $P\\left(0<Z<\\dfrac{ {{T1}}-\\mu}{ {{sig}} }\\right)={{ztable(z1)}}$, $\\dfrac{ {{T1}}-\\mu}{ {{sig}} }={{z1}}$ and $\\mu={{mu}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If the delivery time of an order is longer than $k$ minutes, then a coupon will be given as a compensation to the customer who has made the order. Suppose that a total of ${{N}}$ orders are received in a day. Assuming independence among delivery times of different orders, find the minimum integral value of $k$ such that the expected number of coupons given out is at most ${{e0}}$ in that day.",
+    "answer": "$k={{kmin}}$",
+    "steps": [
+     "$P(X>k)\\le\\dfrac{ {{e0}} }{ {{N}} }={{pp}}$, so $P\\left(0<Z<\\dfrac{k-{{mu}} }{ {{sig}} }\\right)\\ge {{0.5 - pp}}$",
+     "$\\dfrac{k-{{mu}} }{ {{sig}} }\\ge {{zp}}$, so $k\\ge {{kr|sf(6)}}$",
+     "The minimum integral value of $k$ is ${{kmin}}$."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "The employees of the pizza restaurant recently received training to improve their efficiency. After training, the delivery time $Y$ (in minutes) of an order follows a normal distribution with mean $\\theta$ and standard deviation ${{s2}}$. Manager $A$ draws a random sample of 12 orders and the delivery times (in minutes) are recorded as follows: ${{22 + sh}}$, ${{15 + sh}}$, ${{18 + sh}}$, ${{21 + sh}}$, ${{22 + sh}}$, ${{31 + sh}}$, ${{20 + sh}}$, ${{16 + sh}}$, ${{21 + sh}}$, ${{19 + sh}}$, ${{23 + sh}}$, ${{24 + sh}}$. Construct a ${{conf}}\\%$ confidence interval for $\\theta$.",
+    "answer": "$({{ym - z*s2/sqrt(12)|dp(4)}},\\ {{ym + z*s2/sqrt(12)|dp(4)}})$",
+    "steps": [
+     "Sample mean $=\\dfrac{ {{22 + sh}}+{{15 + sh}}+\\cdots+{{24 + sh}} }{12}={{ym}}$",
+     "A ${{conf}}\\%$ confidence interval is $\\left({{ym}}-{{z}}\\times\\dfrac{ {{s2}} }{\\sqrt{12}},\\ {{ym}}+{{z}}\\times\\dfrac{ {{s2}} }{\\sqrt{12}}\\right)\\approx({{ym - z*s2/sqrt(12)|dp(4)}},\\ {{ym + z*s2/sqrt(12)|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Manager $B$ is going to draw another random sample of $n$ orders. He requires that the probability that the mean delivery time of the $n$ orders falls within ${{e3}}$ minutes of $\\theta$ be greater than ${{cf}}$. Find the minimum value of $n$ to meet his requirement.",
+    "answer": "$n={{nmin}}$",
+    "steps": [
+     "$P(\\theta-{{e3}}\\le\\bar Y\\le\\theta+{{e3}})>{{cf}}$, so $P\\left(\\dfrac{-{{e3}}}{\\frac{ {{s2}} }{\\sqrt n}}\\le Z\\le\\dfrac{ {{e3}} }{\\frac{ {{s2}} }{\\sqrt n}}\\right)>{{cf}}$",
+     "$\\dfrac{ {{e3}}\\sqrt n}{ {{s2}} }>{{zc}}$, so $n>{{nr|dp(4)}}$",
+     "The minimum value of $n$ is ${{nmin}}$."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     100,
+     400
+    ],
+    "step": 20
+   },
+   "x": {
+    "int": [
+     "round(0.25*n)",
+     "round(0.7*n)"
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1 - ph)/n)"
+   },
+   "p0": {
+    "choice": [
+     0.8,
+     0.85,
+     0.9
+    ]
+   },
+   "N": {
+    "choice": [
+     80,
+     100,
+     120,
+     150
+    ]
+   },
+   "al": {
+    "choice": [
+     0.05,
+     0.025,
+     0.01
+    ]
+   },
+   "za": {
+    "expr": "al == 0.05 ? 1.645 : (al == 0.025 ? 1.96 : 2.33)"
+   },
+   "s0": {
+    "expr": "sqrt(p0*(1 - p0))"
+   },
+   "rt": {
+    "expr": "(-za*s0 + sqrt(za^2*s0^2 + 4*p0*N))/(2*p0)"
+   },
+   "nmax": {
+    "expr": "floor(rt^2)"
+   }
+  },
+  "original": {
+   "n": 200,
+   "x": 80,
+   "conf": 95,
+   "p0": 0.85,
+   "N": 100,
+   "al": 0.05
+  },
+  "constraints": [
+   "not isInteger(rt^2)"
+  ],
+  "stem": "The manager of a fitness centre wants to promote aerobic classes.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "The manager randomly selected ${{n}}$ Hong Kong residents and found out that ${{x}}$ of them had taken part in aerobic classes. Let $p$ be the proportion of Hong Kong residents who had taken part in aerobic classes. Find an approximate ${{conf}}\\%$ confidence interval for $p$.",
+    "answer": "$({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$",
+    "steps": [
+     "An estimate of $p$ is $\\hat p=\\dfrac{ {{x}} }{ {{n}} }\\approx {{ph|sf(4)}}$.",
+     "An approximate ${{conf}}\\%$ confidence interval is $\\left(\\hat p-{{z}}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{ {{n}} }},\\ \\hat p+{{z}}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{ {{n}} }}\\right)\\approx({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "The manager wants to randomly select $n$ Hong Kong residents and invite them to take part in a free aerobic class. The probability that an invited resident will show up is ${{p0}}$. Let $X$ be the proportion of the $n$ invited residents who will show up. Assume that $X$ can be modelled by a normal distribution with mean ${{p0}}$ and variance $\\dfrac{ {{p0}}(1-{{p0}})}{n}$. Find the maximum number of $n$ such that the probability that more than ${{N}}$ invited residents will show up is less than ${{al}}$.",
+    "answer": "${{nmax}}$",
+    "steps": [
+     "$P\\left(X>\\dfrac{ {{N}} }{n}\\right)<{{al}}$, so $P\\left(Z>\\dfrac{\\frac{ {{N}} }{n}-{{p0}}}{\\sqrt{\\frac{ {{p0}}(1-{{p0}})}{n}}}\\right)<{{al}}$",
+     "$\\dfrac{ {{N}}-{{p0}}n}{\\sqrt{ {{round(p0*(1 - p0), 4)}}n}}>{{za}}$, i.e. ${{p0}}n+{{za}}\\sqrt{ {{round(p0*(1 - p0), 4)}}n}-{{N}}<0$",
+     "Solving the quadratic in $\\sqrt n$: $0<\\sqrt n<{{rt|dp(4)}}$, so $n<{{rt^2|dp(4)}}$.",
+     "The maximum number of $n$ is ${{nmax}}$."
+    ]
+   }
+  ]
+ }
+}

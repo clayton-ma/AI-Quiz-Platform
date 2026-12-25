@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "K": {
+    "int": [
+     100,
+     500
+    ],
+    "step": 20
+   },
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "w0": {
+    "expr": "b/(2*c)"
+   },
+   "ymin": {
+    "expr": "K/(a + b^2/(4*c))"
+   },
+   "ymax": {
+    "expr": "K/(a + b - c)"
+   },
+   "yl": {
+    "expr": "K/a"
+   },
+   "T": {
+    "expr": "floor(K/a) + 1"
+   },
+   "dis": {
+    "expr": "b^2 - 4*c^2*exp(-s)"
+   },
+   "w1": {
+    "expr": "(b + sqrt(dis))/(2*c)"
+   },
+   "alp": {
+    "expr": "-log(w1)"
+   }
+  },
+  "original": {
+   "K": 340,
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "s": 3
+  },
+  "constraints": [
+   "b < c",
+   "a + b - c > 0",
+   "dis > 0.05",
+   "w1 < 1"
+  ],
+  "stem": "Let $y$ be the amount (in suitable units) of suspended particulate in a laboratory. It is given that $(E):\\ y=\\dfrac{ {{K}} }{ {{a}}+{{b|coef}}e^{-t}-{{c}}e^{-2t}}\\ (t\\ge 0)$, where $t$ is the time (in hours) which has elapsed since an experiment started.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Will the value of $y$ exceed ${{T}}$ in the long run? Justify your answer.",
+    "answer": "No",
+    "steps": [
+     "$\\displaystyle\\lim_{t\\to\\infty}\\frac{ {{K}} }{ {{a}}+{{b|coef}}e^{-t}-{{c}}e^{-2t}}=\\frac{ {{K}} }{ {{a}}+0-0}={{yl|frac}}$",
+     "Hence the value of $y$ will not exceed ${{T}}$ in the long run."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 6,
+    "text": "Find the greatest value and least value of $y$.",
+    "answer": "Greatest ${{ymax|frac}}$, least ${{ymin|frac}}$",
+    "steps": [
+     "$\\dfrac{dy}{dt}=\\dfrac{ {{K}}({{b|coef}}e^{-t}-{{2*c}}e^{-2t})}{({{a}}+{{b|coef}}e^{-t}-{{c}}e^{-2t})^2}$",
+     "$\\dfrac{dy}{dt}=0$ when $e^{-t}={{texfrac(b, 2*c)}}$, i.e. $t=\\ln {{texfrac(2*c, b)}}$; $\\dfrac{dy}{dt}<0$ for $0\\le t<\\ln {{texfrac(2*c, b)}}$ and $>0$ after.",
+     "So $y$ is minimum when $t=\\ln {{texfrac(2*c, b)}}$: $y=\\dfrac{ {{K}} }{ {{a}}+{{texfrac(b^2, 2*c)}}-{{texfrac(b^2, 4*c)}}}={{ymin|frac}}$.",
+     "When $t=0$, $y=\\dfrac{ {{K}} }{ {{a + b - c}} }={{ymax|frac}}$; since $y\\to {{yl|frac}}<{{ymax|frac}}$ as $t\\to\\infty$, the greatest value is ${{ymax|frac}}$ and the least value is ${{ymin|frac}}$."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "Rewrite $(E)$ as a quadratic equation in $e^{-t}$.",
+    "answer": "${{c}}y(e^{-t})^2-{{b|coef}}ye^{-t}+{{K}}-{{a|coef}}y=0$",
+    "steps": [
+     "${{a|coef}}y+{{b|coef}}ye^{-t}-{{c}}ye^{-2t}={{K}}$, so ${{c}}y(e^{-t})^2-{{b|coef}}ye^{-t}+{{K}}-{{a|coef}}y=0$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "It is known that the amounts of suspended particulate are the same at the time $t=\\alpha$ and $t={{s}}-\\alpha$. Given that $0\\le\\alpha<{{s}}-\\alpha$, find $\\alpha$.",
+    "answer": "$\\alpha=-\\ln\\dfrac{ {{b}}+\\sqrt{ {{b^2}}-{{4*c^2}}e^{-{{s}}}}}{ {{2*c}} }$ (${{alp|dp(4)}}$)",
+    "steps": [
+     "$e^{-\\alpha}$ and $e^{\\alpha-{{s}}}$ are the roots of the equation in (i), so their product $\\dfrac{ {{K}}-{{a|coef}}y}{ {{c}}y}=e^{-{{s}}}$.",
+     "The equation becomes ${{c}}(e^{-t})^2-{{b|coef}}e^{-t}+{{c}}e^{-{{s}}}=0$.",
+     "$e^{-\\alpha}=\\dfrac{ {{b}}+\\sqrt{ {{b^2}}-{{4*c^2}}e^{-{{s}}}}}{ {{2*c}} }$ (the other root is rejected as $e^{-\\alpha}$ is the greater root)",
+     "$\\alpha=-\\ln\\dfrac{ {{b}}+\\sqrt{ {{b^2}}-{{4*c^2}}e^{-{{s}}}}}{ {{2*c}} }\\approx {{alp|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

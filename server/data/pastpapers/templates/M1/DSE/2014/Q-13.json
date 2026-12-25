@@ -1,0 +1,121 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     3,
+     6
+    ],
+    "step": 0.1
+   },
+   "m": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "nd": {
+    "choice": [
+     3,
+     4
+    ]
+   },
+   "bb": {
+    "int": [
+     4,
+     6
+    ]
+   },
+   "r": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "L": {
+    "choice": [
+     4,
+     5
+    ]
+   },
+   "p": {
+    "expr": "poissoncdf(lam, m)"
+   },
+   "k": {
+    "expr": "1 - poissoncdf(lam, bb)"
+   },
+   "pb": {
+    "expr": "1 - p^nd"
+   },
+   "pg": {
+    "expr": "1/k - 1"
+   },
+   "pr": {
+    "expr": "combinations(6, r - 1)*k^r*(1 - k)^(7 - r)"
+   },
+   "pL": {
+    "expr": "k^L*(1 + (7 - L)*(1 - k))"
+   }
+  },
+  "original": {
+   "lam": 4.8,
+   "m": 3,
+   "nd": 3,
+   "bb": 5,
+   "r": 3,
+   "L": 4
+  },
+  "stem": "The number of delays in a day of a railway system follows the Poisson distribution with mean ${{lam}}$. Assume that the daily numbers of delays are independent.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that there are not more than ${{m}}$ delays in a day.",
+    "answer": "${{p|dp(4)}}$",
+    "steps": [
+     "Probability $=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2!}+\\cdots+\\dfrac{ {{lam}}^{ {{m}} }}{ {{m}}!}\\right)\\approx {{p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that, in ${{nd}}$ consecutive days, there are at most ${{nd - 1}}$ days with not more than ${{m}}$ delays in each day.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Probability $=1-({{p|dp(4)}})^{ {{nd}} }\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "A day is called a bad day if there are more than ${{bb}}$ delays in that day; otherwise it is called a good day. Suppose today is a bad day. Find the mean number of good days between today and next bad day.",
+    "answer": "${{pg|dp(4)}}$",
+    "steps": [
+     "Let $k=P(\\text{bad day})=1-e^{-{{lam}}}\\left(1+{{lam}}+\\cdots+\\dfrac{ {{lam}}^{ {{bb}} }}{ {{bb}}!}\\right)\\approx {{k|dp(4)}}$",
+     "The number of days until the next bad day is geometric with mean $\\dfrac{1}{k}$, so the mean number of good days in between is $\\dfrac{1}{k}-1\\approx {{pg|dp(4)}}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Find the probability that the last day of a week is the {{['', 'second', 'third', 'fourth'][r]}} bad day in that week.",
+    "answer": "${{pr|dp(4)}}$",
+    "steps": [
+     "Probability $=C^6_{ {{r - 1}} }k^{ {{r - 1}} }(1-k)^{ {{7 - r}} }\\cdot k\\approx {{pr|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "Find the probability that there are at least ${{L}}$ consecutive bad days in a week.",
+    "answer": "${{pL|dp(4)}}$",
+    "steps": [
+     "The first run of ${{L}}$ consecutive bad days ends on day ${{L}}$, or on a later day (${{7 - L}}$ cases) with a good day just before it.",
+     "Probability $=k^{ {{L}} }+{{7 - L}}(1-k)k^{ {{L}} }\\approx {{pL|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

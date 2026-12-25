@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     -5,
+     -1
+    ]
+   },
+   "v3": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "v4": {
+    "int": [
+     "v3 + 1",
+     9
+    ]
+   },
+   "p1": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "p3": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4
+    ]
+   },
+   "p4": {
+    "expr": "round(1 - p1 - p2 - p3, 2)"
+   },
+   "EX": {
+    "expr": "round(p1*k + p3*v3 + p4*v4, 4)"
+   },
+   "EX2": {
+    "expr": "round(p1*k^2 + p3*v3^2 + p4*v4^2, 4)"
+   },
+   "VX": {
+    "expr": "round(EX2 - EX^2, 4)"
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "k": -2,
+   "v3": 4,
+   "v4": 6,
+   "p1": 0.1,
+   "p2": 0.2,
+   "p3": 0.3,
+   "c": 3,
+   "b": 4
+  },
+  "constraints": [
+   "p4 >= 0.1"
+  ],
+  "stem": "Let $X$ be a discrete random variable with probability function as shown in the following table. It is given that $E(X)={{EX}}$.",
+  "table": {
+   "header": [
+    "$x$",
+    "$k$",
+    "0",
+    "${{v3}}$",
+    "${{v4}}$"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p1}}$",
+     "${{p2}}$",
+     "${{p3}}$",
+     "${{p4}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the value of $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "${{p1}}k+{{p2}}(0)+{{p3}}({{v3}})+{{p4}}({{v4}})={{EX}}$, so $k={{k}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find $\\mathrm{Var}({{c}}-{{b}}X)$.",
+    "answer": "${{round(b^2*VX, 4)}}$",
+    "steps": [
+     "$\\mathrm{Var}({{c}}-{{b}}X)={{b^2}}\\mathrm{Var}(X)={{b^2}}\\left[E(X^2)-E(X)^2\\right]$",
+     "$={{b^2}}\\left[{{p1}}({{k}})^2+{{p2}}(0)^2+{{p3}}({{v3}})^2+{{p4}}({{v4}})^2-{{EX}}^2\\right]={{round(b^2*VX, 4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Let $G$ be the event that $X<{{v3}}$ and $H$ be the event that $X\\ge {{k + 1}}$. Find $P(G\\cap H)$.",
+    "answer": "${{p2}}$",
+    "steps": [
+     "$P(G\\cap H)=P({{k + 1}}\\le X<{{v3}})=P(X=0)={{p2}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "t1": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "t2": {
+    "int": [
+     "t1 + 1",
+     "t1 + 4"
+    ]
+   },
+   "q": {
+    "expr": "p^2 + c"
+   },
+   "u1": {
+    "expr": "(t1 + p)^2 + c"
+   },
+   "u2": {
+    "expr": "(t2 + p)^2 + c"
+   },
+   "g": {
+    "expr": "gcd(u1, u2)"
+   }
+  },
+  "original": {
+   "p": 2,
+   "c": 7,
+   "t1": 1,
+   "t2": 3
+  },
+  "constraints": [
+   "q - p != 0"
+  ],
+  "stem": "Evaluate the following definite integrals. [Note: For definite integrals, answers obtained by using numerical integration functions in calculators are not accepted.]",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "$\\displaystyle\\int_{ {{t1}} }^{ {{t2}} }\\frac{t+{{p}}}{ {{poly('t', 1, 2*p, q)}} }dt$",
+    "answer": "$\\dfrac{1}{2}\\ln {{texfrac(u2/g, u1/g)}}$ (${{log(u2/u1)/2|dp(4)}}$)",
+    "steps": [
+     "Let $u={{poly('t', 1, 2*p, q)}}$, so $du=(2t+{{2*p}})dt$; $t={{t1}}\\Rightarrow u={{u1}}$, $t={{t2}}\\Rightarrow u={{u2}}$.",
+     "$\\displaystyle\\int_{ {{t1}} }^{ {{t2}} }\\frac{t+{{p}}}{ {{poly('t', 1, 2*p, q)}} }dt=\\int_{ {{u1}} }^{ {{u2}} }\\frac{1}{u}\\cdot\\frac{du}{2}=\\frac{1}{2}\\left[\\ln u\\right]_{ {{u1}} }^{ {{u2}} }=\\dfrac{\\ln {{u2}}-\\ln {{u1}} }{2}=\\dfrac{1}{2}\\ln {{texfrac(u2/g, u1/g)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "$\\displaystyle\\int_{ {{t1}} }^{ {{t2}} }\\frac{ {{poly('t', 1, 2*p - 1, q - p)}} }{ {{poly('t', 1, 2*p, q)}} }dt$",
+    "answer": "${{t2 - t1}}-\\dfrac{1}{2}\\ln {{texfrac(u2/g, u1/g)}}$ (${{t2 - t1 - log(u2/u1)/2|dp(4)}}$)",
+    "steps": [
+     "$\\displaystyle\\int_{ {{t1}} }^{ {{t2}} }\\frac{ {{poly('t', 1, 2*p - 1, q - p)}} }{ {{poly('t', 1, 2*p, q)}} }dt=\\int_{ {{t1}} }^{ {{t2}} }\\left(1-\\frac{t+{{p}}}{ {{poly('t', 1, 2*p, q)}} }\\right)dt=[t]_{ {{t1}} }^{ {{t2}} }-\\int_{ {{t1}} }^{ {{t2}} }\\frac{t+{{p}}}{ {{poly('t', 1, 2*p, q)}} }dt$",
+     "$={{t2 - t1}}-\\dfrac{1}{2}\\ln {{texfrac(u2/g, u1/g)}}$ by (a)"
+    ]
+   }
+  ]
+ }
+}

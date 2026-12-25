@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "y0": {
+    "int": [
+     -4,
+     8
+    ]
+   },
+   "s": {
+    "expr": "(a - k)^3"
+   },
+   "C0": {
+    "expr": "y0 - a^3/4 + 3*a^2*k/2 - k^3/2"
+   },
+   "TK": {
+    "expr": "k == 1 ? '\\\\dfrac{1}{2x^2}' : '\\\\dfrac{4}{x^2}'"
+   }
+  },
+  "original": {
+   "a": 2,
+   "k": 1,
+   "y0": 5
+  },
+  "constraints": [
+   "a > k",
+   "C0 != 0"
+  ],
+  "stem": "The slope of the tangent to a curve $S$ at any point $(x, y)$ on $S$ is given by $\\dfrac{dy}{dx}=\\left({{a}}x-\\dfrac{ {{k}} }{x}\\right)^3$, where $x>0$. A point $P(1, {{y0}})$ lies on $S$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of the tangent to $S$ at $P$.",
+    "answer": "$y={{poly('x', s, y0 - s)}}$",
+    "steps": [
+     "At $P$, $\\dfrac{dy}{dx}=({{a}}-{{k}})^3={{s}}$",
+     "The tangent is $y-({{y0}})={{s}}(x-1)$, i.e. $y={{poly('x', s, y0 - s)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Expand $\\left({{a}}x-\\dfrac{ {{k}} }{x}\\right)^3$.",
+    "answer": "${{a^3}}x^3-{{3*a^2*k}}x+\\dfrac{ {{3*a*k^2}} }{x}-\\dfrac{ {{k^3}} }{x^3}$",
+    "steps": [
+     "$\\left({{a}}x-\\dfrac{ {{k}} }{x}\\right)^3=({{a}}x)^3-3({{a}}x)^2\\left(\\dfrac{ {{k}} }{x}\\right)+3({{a}}x)\\left(\\dfrac{ {{k}} }{x}\\right)^2-\\left(\\dfrac{ {{k}} }{x}\\right)^3$",
+     "$={{a^3}}x^3-{{3*a^2*k}}x+\\dfrac{ {{3*a*k^2}} }{x}-\\dfrac{ {{k^3}} }{x^3}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Find the equation of $S$ for $x>0$.",
+    "answer": "$y={{texfrac(a^3, 4)}}x^4-{{texfrac(3*a^2*k, 2)}}x^2+{{3*a*k^2}}\\ln x+{{TK}}{{C0|sfrac}}$",
+    "steps": [
+     "$y=\\displaystyle\\int\\left({{a^3}}x^3-{{3*a^2*k}}x+\\frac{ {{3*a*k^2}} }{x}-\\frac{ {{k^3}} }{x^3}\\right)dx={{texfrac(a^3, 4)}}x^4-{{texfrac(3*a^2*k, 2)}}x^2+{{3*a*k^2}}\\ln x+{{TK}}+C$",
+     "$P(1, {{y0}})$ lies on $S$: ${{y0}}={{texfrac(a^3, 4)}}-{{texfrac(3*a^2*k, 2)}}+0+{{texfrac(k^3, 2)}}+C$, so $C={{C0|frac}}$.",
+     "$S:\\ y={{texfrac(a^3, 4)}}x^4-{{texfrac(3*a^2*k, 2)}}x^2+{{3*a*k^2}}\\ln x+{{TK}}{{C0|sfrac}}$"
+    ]
+   }
+  ]
+ }
+}

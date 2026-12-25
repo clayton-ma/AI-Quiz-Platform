@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     0.2,
+     0.25,
+     0.4,
+     0.5
+    ]
+   },
+   "c": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.6
+    ]
+   },
+   "a": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "ab": {
+    "expr": "round(b*c, 4)"
+   },
+   "u": {
+    "expr": "round(a + b - b*c, 4)"
+   },
+   "ind": {
+    "expr": "abs(a - c) < 1e-9"
+   }
+  },
+  "original": {
+   "b": 0.25,
+   "c": 0.4,
+   "a": 0.3
+  },
+  "constraints": [
+   "u <= 0.95",
+   "a >= ab + 0.05"
+  ],
+  "stem": "Let $A$ and $B$ be two events such that $P(A|B)={{c}}$, $P(A\\cup B)={{u}}$ and $P(B')={{1 - b}}$, where $B'$ is the complementary event of $B$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $P(A\\cap B)$ and $P(A)$.",
+    "answer": "$P(A\\cap B)={{ab}}$, $P(A)={{a}}$",
+    "steps": [
+     "$P(A\\cap B)=P(B)P(A|B)=(1-{{1 - b}})\\times {{c}}={{ab}}$",
+     "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$: ${{u}}=P(A)+{{b}}-{{ab}}$, so $P(A)={{a}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Are events $A$ and $B$ independent? Justify your answer.",
+    "answer": "{{ind ? 'Yes' : 'No'}}",
+    "steps": [
+     "$P(A|B)={{c}}{{ind ? '=' : '\\\\neq'}}P(A)$",
+     "Hence $A$ and $B$ are {{ind ? '' : 'not '}}independent events."
+    ]
+   }
+  ]
+ }
+}

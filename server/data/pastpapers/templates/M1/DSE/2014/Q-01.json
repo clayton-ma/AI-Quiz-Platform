@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Vr": {
+    "int": [
+     20,
+     200
+    ],
+    "step": 10
+   },
+   "r0": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "g": {
+    "expr": "gcd(Vr, 4*r0^2)"
+   },
+   "nu": {
+    "expr": "Vr/g"
+   },
+   "de": {
+    "expr": "4*r0^2/g"
+   }
+  },
+  "original": {
+   "Vr": 100,
+   "r0": 10
+  },
+  "constraints": [
+   "de > 1"
+  ],
+  "stem": "Air is leaking from a spherical balloon at a constant rate of ${{Vr}}\\text{ cm}^3$ per second.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 3,
+    "text": "Find the rate of change of the radius of the balloon at the instant when the radius is ${{r0}}$ cm.",
+    "answer": "$-\\dfrac{ {{nu}} }{ {{de}}\\pi}\\text{ cm s}^{-1}$ (${{-Vr/(4*pi*r0^2)|dp(4)}}$)",
+    "steps": [
+     "$V=\\dfrac{4}{3}\\pi r^3$, so $\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}$.",
+     "$-{{Vr}}=4\\pi({{r0}})^2\\dfrac{dr}{dt}$, so $\\dfrac{dr}{dt}=-\\dfrac{ {{nu}} }{ {{de}}\\pi}\\approx {{-Vr/(4*pi*r0^2)|dp(4)}}\\text{ cm s}^{-1}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     0,
+     4
+    ]
+   },
+   "b": {
+    "expr": "n*a + d"
+   }
+  },
+  "original": {
+   "a": 2,
+   "n": 6,
+   "d": 1
+  },
+  "stem": "Let $f(x)=\\dfrac{x^x}{({{poly('x', a, b)}})^{ {{n}} }}$, where $x>1$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "By considering $\\ln f(x)$, find $f'(x)$.",
+    "answer": "$f'(x)=\\left(\\ln x+\\dfrac{ {{poly('x', a, d)}} }{ {{poly('x', a, b)}} }\\right)\\dfrac{x^x}{({{poly('x', a, b)}})^{ {{n}} }}$",
+    "steps": [
+     "$\\ln f(x)=x\\ln x-{{n}}\\ln({{poly('x', a, b)}})$",
+     "$\\dfrac{f'(x)}{f(x)}=\\ln x+x\\cdot\\dfrac{1}{x}-{{n}}\\cdot\\dfrac{ {{a}} }{ {{poly('x', a, b)}} }=\\ln x+1-\\dfrac{ {{n*a}} }{ {{poly('x', a, b)}} }$",
+     "$f'(x)=\\left(\\ln x+\\dfrac{ {{poly('x', a, d)}} }{ {{poly('x', a, b)}} }\\right)\\dfrac{x^x}{({{poly('x', a, b)}})^{ {{n}} }}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Show that $f(x)$ is increasing for $x>1$.",
+    "answer": "",
+    "steps": [
+     "For $x>1$: $\\ln x>0$, $\\dfrac{ {{poly('x', a, d)}} }{ {{poly('x', a, b)}} }>0$ and $\\dfrac{x^x}{({{poly('x', a, b)}})^{ {{n}} }}>0$.",
+     "So $f'(x)>0$ and $f(x)$ is increasing for $x>1$."
+    ]
+   }
+  ]
+ }
+}
