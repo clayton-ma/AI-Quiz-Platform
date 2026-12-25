@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     10,
+     12,
+     15,
+     16,
+     20
+    ]
+   },
+   "zL": {
+    "choice": [
+     1,
+     1.2,
+     1.25,
+     1.5
+    ]
+   },
+   "za": {
+    "choice": [
+     0.5,
+     0.8,
+     1,
+     1.2,
+     1.25
+    ]
+   },
+   "mu": {
+    "int": [
+     150,
+     300
+    ],
+    "step": 5
+   },
+   "U": {
+    "expr": "mu + zL*sig"
+   },
+   "Aw": {
+    "expr": "mu - za*sig"
+   },
+   "pL": {
+    "expr": "round(0.5 - ztable(zL), 4)"
+   },
+   "pM": {
+    "expr": "round(ztable(zL) + ztable(za), 4)"
+   },
+   "pS": {
+    "expr": "round(1 - pL - pM, 4)"
+   },
+   "pb": {
+    "expr": "combinations(8, 6)*pM^6*(1 - pM)^2 + 8*pM^7*(1 - pM) + pM^8"
+   },
+   "pc": {
+    "expr": "1856*pM^21*pS^3"
+   }
+  },
+  "original": {
+   "sig": 16,
+   "zL": 1.25,
+   "za": 1,
+   "mu": 240
+  },
+  "constraints": [
+   "isInteger(round(U, 6))",
+   "isInteger(round(Aw, 6))",
+   "pS >= 0.05",
+   "pM >= 0.6"
+  ],
+  "stem": "A fruit wholesaler, John, grades a batch of apples according to their weights ($W$ g) as shown in the table, where $a$ is a constant. The weights of the apples follow a normal distribution with a mean of $\\mu$ g and a standard deviation of ${{sig}}$ g. It is known that ${{round(pL*100, 2)}}\\%$ and ${{round(pM*100, 2)}}\\%$ of the apples are \\textit{large} and \\textit{medium} respectively. Every 8 of the apples are packed in a box. A box of apples is regarded as \\textit{regular} if there are at least 6 \\textit{medium} apples in the box.",
+  "table": {
+   "header": [
+    "Weight of an apple ($W$ g)",
+    "$W\\le a$",
+    "$a<W\\le {{U}}$",
+    "$W>{{U}}$"
+   ],
+   "rows": [
+    [
+     "Classification",
+     "small",
+     "medium",
+     "large"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mu$ and $a$.",
+    "answer": "$\\mu={{mu}}$, $a={{Aw}}$",
+    "steps": [
+     "$P(W>{{U}})={{pL}}$, so $P\\left(0<Z\\le\\dfrac{ {{U}}-\\mu}{ {{sig}} }\\right)={{round(0.5 - pL, 4)}}$",
+     "$\\dfrac{ {{U}}-\\mu}{ {{sig}} }={{zL}}$, so $\\mu={{mu}}$.",
+     "$P(a<W\\le {{mu}})={{pM}}-{{round(0.5 - pL, 4)}}={{ztable(za)}}$, so $\\dfrac{a-{{mu}}}{ {{sig}} }=-{{za}}$ and $a={{Aw}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that a randomly chosen box of apples is regular.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Probability $=C^8_6({{pM}})^6(1-{{pM}})^2+C^8_7({{pM}})^7(1-{{pM}})+({{pM}})^8\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "John randomly chooses 3 boxes of apples. Find the probability that these 3 boxes of apples are regular and there are totally 21 medium apples and 3 small apples.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "The numbers of medium apples in the boxes are $7,7,7$ (each with 1 small) or $6,7,8$ in any order.",
+     "Probability $=\\left(C^8_7({{pM}})^7({{pS}})\\right)^3+6\\left(C^8_6({{pM}})^6({{pS}})^2\\right)\\left(C^8_7({{pM}})^7({{pS}})\\right)({{pM}})^8$",
+     "$=1856({{pM}})^{21}({{pS}})^3\\approx {{pc|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Given that these 3 boxes of apples are regular, find the probability that there are totally 21 medium apples and 3 small apples.",
+    "answer": "${{pc/pb^3|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{1856({{pM}})^{21}({{pS}})^3}{({{pb|sf(9)}})^3}\\approx {{pc/pb^3|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "Given that there are totally 21 medium apples and 3 small apples in these 3 boxes of apples, find the probability that these 3 boxes of apples are regular.",
+    "answer": "$\\dfrac{232}{253}$ (or $0.9170$)",
+    "steps": [
+     "Probability $=\\dfrac{1856({{pM}})^{21}({{pS}})^3}{C^{24}_{21}({{pM}})^{21}({{pS}})^3}=\\dfrac{1856}{2024}=\\dfrac{232}{253}\\approx 0.9170$"
+    ]
+   }
+  ]
+ }
+}

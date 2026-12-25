@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "h": {
+    "expr": "[20, 45, 45, 80, 80, 125][i]"
+   },
+   "x0": {
+    "expr": "[4, 20, 44, 16, 76, 124][i]"
+   },
+   "D": {
+    "expr": "[30, 160, -880, 240, -1140, -7440][i]"
+   },
+   "qa": {
+    "expr": "[256, 6400, 30976, 4096, 92416, 246016][i]"
+   },
+   "qb": {
+    "expr": "[-6160, -422400, -6504960, -394240, -22757440, -297679360][i]"
+   },
+   "qc": {
+    "expr": "[20800, 6048000, 229996800, 5324800, 1229132800, 33365920000][i]"
+   },
+   "H2": {
+    "expr": "['\\\\dfrac{65}{16}', '21', '165', '\\\\dfrac{65}{4}', '\\\\dfrac{665}{4}', '1085'][i]"
+   },
+   "h2v": {
+    "expr": "[4.0625, 21.0, 165.0, 16.25, 166.25, 1085.0][i]"
+   },
+   "ym": {
+    "expr": "[512, 3888, 3888, 16384, 16384, 50000][i]"
+   },
+   "xm": {
+    "expr": "[16, 36, 36, 64, 64, 100][i]"
+   },
+   "rt": {
+    "expr": "sqrt(h - x0)"
+   },
+   "nm": {
+    "expr": "4*h*x0 - 5*x0^2"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Let $h$ be a constant. Consider the curve $C:\\ y=x^2\\sqrt{h-x}$, where $0<x<h$. It is given that $\\dfrac{dy}{dx}={{D}}$ when $x={{x0}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Prove that $h={{h}}$.",
+    "answer": "",
+    "steps": [
+     "$\\dfrac{dy}{dx}=2x\\sqrt{h-x}+x^2\\left(\\dfrac{1}{2}\\right)(h-x)^{-\\frac{1}{2}}(-1)=\\dfrac{4hx-5x^2}{2\\sqrt{h-x}}$",
+     "$\\dfrac{ {{4*x0}}h-{{5*x0^2}} }{2\\sqrt{h-{{x0}}}}={{D}}$, so $({{4*x0}}h-{{5*x0^2}})^2=({{2*D}})^2(h-{{x0}})$",
+     "${{poly('h', qa, qb, qc)}}=0$, so $h={{h}}$ or $h={{H2}}$.",
+     "When $h={{H2}}$, the left side has the wrong sign (or $h\\le {{x0}}$), so it is rejected. Thus, $h={{h}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the maximum point(s) of $C$.",
+    "answer": "$({{xm}},\\ {{ym}})$",
+    "steps": [
+     "$\\dfrac{dy}{dx}=\\dfrac{ {{4*h}}x-5x^2}{2\\sqrt{ {{h}}-x}}=0$, so $x={{xm}}$ or $x=0$ (rejected).",
+     "$\\dfrac{dy}{dx}>0$ for $0<x<{{xm}}$ and $\\dfrac{dy}{dx}<0$ for ${{xm}}<x<{{h}}$.",
+     "Thus, the maximum point of $C$ is $({{xm}},\\ {{ym}})$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Write down the equation(s) of the horizontal tangent(s) to $C$.",
+    "answer": "$y={{ym}}$",
+    "steps": [
+     "$y={{ym}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     18
+    ]
+   },
+   "Y": {
+    "expr": "['\\\\dfrac{(x-1)(\\\\ln x-1)}{x}', '\\\\dfrac{(x-1)(\\\\ln x-2)}{x}', '\\\\dfrac{(x-1)(\\\\ln x-3)}{x}', '\\\\dfrac{(x-e)(\\\\ln x-2)}{x}', '\\\\dfrac{(x-e)(\\\\ln x-3)}{x}', '\\\\dfrac{(x-e)(\\\\ln x-4)}{x}', '\\\\dfrac{2(x-1)(\\\\ln x-1)}{x}', '\\\\dfrac{2(x-1)(\\\\ln x-2)}{x}', '\\\\dfrac{2(x-1)(\\\\ln x-3)}{x}', '\\\\dfrac{2(x-e)(\\\\ln x-2)}{x}', '\\\\dfrac{2(x-e)(\\\\ln x-3)}{x}', '\\\\dfrac{2(x-e)(\\\\ln x-4)}{x}', '\\\\dfrac{3(x-1)(\\\\ln x-1)}{x}', '\\\\dfrac{3(x-1)(\\\\ln x-2)}{x}', '\\\\dfrac{3(x-1)(\\\\ln x-3)}{x}', '\\\\dfrac{3(x-e)(\\\\ln x-2)}{x}', '\\\\dfrac{3(x-e)(\\\\ln x-3)}{x}', '\\\\dfrac{3(x-e)(\\\\ln x-4)}{x}'][i]"
+   },
+   "em": {
+    "expr": "['1', '1', '1', 'e', 'e', 'e', '1', '1', '1', 'e', 'e', 'e', '1', '1', '1', 'e', 'e', 'e'][i]"
+   },
+   "en": {
+    "expr": "['e', 'e^{2}', 'e^{3}', 'e^{2}', 'e^{3}', 'e^{4}', 'e', 'e^{2}', 'e^{3}', 'e^{2}', 'e^{3}', 'e^{4}', 'e', 'e^{2}', 'e^{3}', 'e^{2}', 'e^{3}', 'e^{4}'][i]"
+   },
+   "Ar": {
+    "expr": "['e-\\\\dfrac{5}{2}', 'e^{2}-5', 'e^{3}-\\\\dfrac{17}{2}', 'e^{2}-\\\\dfrac{5}{2}e', 'e^{3}-5e', 'e^{4}-\\\\dfrac{17}{2}e', '2e-5', '2e^{2}-10', '2e^{3}-17', '2e^{2}-5e', '2e^{3}-10e', '2e^{4}-17e', '3e-\\\\dfrac{15}{2}', '3e^{2}-15', '3e^{3}-\\\\dfrac{51}{2}', '3e^{2}-\\\\dfrac{15}{2}e', '3e^{3}-15e', '3e^{4}-\\\\dfrac{51}{2}e'][i]"
+   },
+   "Ig": {
+    "expr": "['\\\\left(\\\\ln x-1-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{1}{x}\\\\right)', '\\\\left(\\\\ln x-2-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{2}{x}\\\\right)', '\\\\left(\\\\ln x-3-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{3}{x}\\\\right)', '\\\\left(\\\\ln x-2-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{2e}{x}\\\\right)', '\\\\left(\\\\ln x-3-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{3e}{x}\\\\right)', '\\\\left(\\\\ln x-4-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{4e}{x}\\\\right)', '2\\\\left(\\\\ln x-1-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{1}{x}\\\\right)', '2\\\\left(\\\\ln x-2-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{2}{x}\\\\right)', '2\\\\left(\\\\ln x-3-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{3}{x}\\\\right)', '2\\\\left(\\\\ln x-2-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{2e}{x}\\\\right)', '2\\\\left(\\\\ln x-3-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{3e}{x}\\\\right)', '2\\\\left(\\\\ln x-4-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{4e}{x}\\\\right)', '3\\\\left(\\\\ln x-1-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{1}{x}\\\\right)', '3\\\\left(\\\\ln x-2-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{2}{x}\\\\right)', '3\\\\left(\\\\ln x-3-\\\\dfrac{\\\\ln x}{x}+\\\\dfrac{3}{x}\\\\right)', '3\\\\left(\\\\ln x-2-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{2e}{x}\\\\right)', '3\\\\left(\\\\ln x-3-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{3e}{x}\\\\right)', '3\\\\left(\\\\ln x-4-\\\\dfrac{e\\\\ln x}{x}+\\\\dfrac{4e}{x}\\\\right)'][i]"
+   },
+   "An": {
+    "expr": "['\\\\left[x\\\\ln x-2x-\\\\dfrac{(\\\\ln x)^2}{2}+\\\\ln x\\\\right]', '\\\\left[x\\\\ln x-3x-\\\\dfrac{(\\\\ln x)^2}{2}+2\\\\ln x\\\\right]', '\\\\left[x\\\\ln x-4x-\\\\dfrac{(\\\\ln x)^2}{2}+3\\\\ln x\\\\right]', '\\\\left[x\\\\ln x-3x-\\\\dfrac{e(\\\\ln x)^2}{2}+2e\\\\ln x\\\\right]', '\\\\left[x\\\\ln x-4x-\\\\dfrac{e(\\\\ln x)^2}{2}+3e\\\\ln x\\\\right]', '\\\\left[x\\\\ln x-5x-\\\\dfrac{e(\\\\ln x)^2}{2}+4e\\\\ln x\\\\right]', '2\\\\left[x\\\\ln x-2x-\\\\dfrac{(\\\\ln x)^2}{2}+\\\\ln x\\\\right]', '2\\\\left[x\\\\ln x-3x-\\\\dfrac{(\\\\ln x)^2}{2}+2\\\\ln x\\\\right]', '2\\\\left[x\\\\ln x-4x-\\\\dfrac{(\\\\ln x)^2}{2}+3\\\\ln x\\\\right]', '2\\\\left[x\\\\ln x-3x-\\\\dfrac{e(\\\\ln x)^2}{2}+2e\\\\ln x\\\\right]', '2\\\\left[x\\\\ln x-4x-\\\\dfrac{e(\\\\ln x)^2}{2}+3e\\\\ln x\\\\right]', '2\\\\left[x\\\\ln x-5x-\\\\dfrac{e(\\\\ln x)^2}{2}+4e\\\\ln x\\\\right]', '3\\\\left[x\\\\ln x-2x-\\\\dfrac{(\\\\ln x)^2}{2}+\\\\ln x\\\\right]', '3\\\\left[x\\\\ln x-3x-\\\\dfrac{(\\\\ln x)^2}{2}+2\\\\ln x\\\\right]', '3\\\\left[x\\\\ln x-4x-\\\\dfrac{(\\\\ln x)^2}{2}+3\\\\ln x\\\\right]', '3\\\\left[x\\\\ln x-3x-\\\\dfrac{e(\\\\ln x)^2}{2}+2e\\\\ln x\\\\right]', '3\\\\left[x\\\\ln x-4x-\\\\dfrac{e(\\\\ln x)^2}{2}+3e\\\\ln x\\\\right]', '3\\\\left[x\\\\ln x-5x-\\\\dfrac{e(\\\\ln x)^2}{2}+4e\\\\ln x\\\\right]'][i]"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "By considering $\\dfrac{d}{dx}(x\\ln x)$, find $\\displaystyle\\int\\ln x\\,dx$.",
+    "answer": "$x\\ln x-x+\\text{constant}$",
+    "steps": [
+     "$\\dfrac{d}{dx}(x\\ln x)=x\\left(\\dfrac{1}{x}\\right)+\\ln x=1+\\ln x$, so $\\ln x=\\dfrac{d}{dx}(x\\ln x)-1$.",
+     "$\\displaystyle\\int\\ln x\\,dx=x\\ln x-x+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Find $\\displaystyle\\int\\frac{\\ln x}{x}\\,dx$.",
+    "answer": "$\\dfrac{(\\ln x)^2}{2}+\\text{constant}$",
+    "steps": [
+     "$\\displaystyle\\int\\frac{\\ln x}{x}\\,dx=\\int\\ln x\\,d(\\ln x)=\\frac{(\\ln x)^2}{2}+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "Let $C$ be the curve $y={{Y}}$, where $x>0$. Express, in terms of $e$, the area of the region bounded by $C$ and the $x$-axis.",
+    "answer": "${{Ar}}$",
+    "steps": [
+     "$y=0$ gives $x={{em}}$ or $x={{en}}$; the curve lies below the $x$-axis between them.",
+     "Area $=-\\displaystyle\\int_{ {{em}} }^{ {{en}} }{{Ig}}\\,dx=-{{An}}_{ {{em}} }^{ {{en}} }$ (by (a) and (b))",
+     "$={{Ar}}$"
+    ]
+   }
+  ]
+ }
+}

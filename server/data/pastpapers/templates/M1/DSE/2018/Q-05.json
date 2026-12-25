@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "Ev": {
+    "int": [
+     -5,
+     8
+    ]
+   },
+   "Cc": {
+    "expr": "Ev + k"
+   }
+  },
+  "original": {
+   "a": 3,
+   "h": 4,
+   "k": 2,
+   "Ev": 5
+  },
+  "constraints": [
+   "Cc != 0"
+  ],
+  "stem": "Let $f(x)$ be a continuous function such that $f'(x)=\\dfrac{ {{poly('x', 2*a*k, -2*a*k*h)}} }{({{poly('x', a, -2*a*h, a*h^2 + 1)}})^2}$ for all real numbers $x$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "If $f(x)$ attains its minimum value at $x=\\alpha$, find $\\alpha$.",
+    "answer": "$\\alpha={{h}}$",
+    "steps": [
+     "Note that ${{poly('x', a, -2*a*h, a*h^2 + 1)}}={{a|coef}}(x-{{h}})^2+1\\neq 0$.",
+     "$f'(x)=0$ gives $x={{h}}$; $f'(x)<0$ for $x<{{h}}$ and $f'(x)>0$ for $x>{{h}}$.",
+     "So $f(x)$ attains its minimum value at $x={{h}}$, i.e. $\\alpha={{h}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "It is given that the extreme value of $f(x)$ is ${{Ev}}$. Find $f(x)$.",
+    "answer": "$f(x)=\\dfrac{-{{k}}}{ {{poly('x', a, -2*a*h, a*h^2 + 1)}} }{{Cc|signed}}$",
+    "steps": [
+     "Let $v={{poly('x', a, -2*a*h, a*h^2 + 1)}}$, then $\\dfrac{dv}{dx}={{poly('x', 2*a, -2*a*h)}}$.",
+     "$f(x)=\\displaystyle\\int\\frac{ {{k}}\\,dv}{v^2}=\\frac{-{{k}}}{v}+C=\\frac{-{{k}}}{ {{poly('x', a, -2*a*h, a*h^2 + 1)}} }+C$",
+     "$f({{h}})={{Ev}}$: $-{{k}}+C={{Ev}}$, so $C={{Cc}}$ and $f(x)=\\dfrac{-{{k}}}{ {{poly('x', a, -2*a*h, a*h^2 + 1)}} }{{Cc|signed}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Find $\\displaystyle\\lim_{x\\to\\infty}f(x)$.",
+    "answer": "${{Cc}}$",
+    "steps": [
+     "$\\displaystyle\\lim_{x\\to\\infty}f(x)={{Cc}}$"
+    ]
+   }
+  ]
+ }
+}

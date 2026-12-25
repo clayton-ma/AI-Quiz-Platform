@@ -1,0 +1,138 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.2,
+     2.5
+    ],
+    "step": 0.1
+   },
+   "T": {
+    "choice": [
+     4,
+     5,
+     6
+    ]
+   },
+   "S2": {
+    "choice": [
+     6000,
+     8000,
+     10000
+    ]
+   },
+   "rho": {
+    "choice": [
+     0.5,
+     0.6,
+     0.75,
+     0.8
+    ]
+   },
+   "p": {
+    "expr": "exp(-lam)*(1 + lam)"
+   },
+   "E1": {
+    "expr": "5000*p^4 + 2500*4*p^3*(1 - p) + 1500*6*p^2*(1 - p)^2 + 600*4*p*(1 - p)^3"
+   },
+   "q2": {
+    "expr": "poissoncdf(4*lam, T - 1)"
+   },
+   "E2": {
+    "expr": "S2*q2"
+   },
+   "lm": {
+    "expr": "round(lam*(1/rho - 1), 6)"
+   },
+   "P0": {
+    "expr": "round(rho^2, 4)"
+   },
+   "lr": {
+    "expr": "round(-lam - lam/rho, 6)"
+   },
+   "L4": {
+    "expr": "round(4*lam, 2)"
+   },
+   "hl": {
+    "expr": "round(lam^2/2, 4)"
+   }
+  },
+  "original": {
+   "lam": 1.8,
+   "T": 5,
+   "S2": 8000,
+   "rho": 0.6
+  },
+  "constraints": [
+   "abs(E1 - E2) > 20",
+   "isInteger(round(lm*100, 6))",
+   "lm >= 0.2"
+  ],
+  "stem": "A company records the numbers of lateness of its staff monthly. The performance of a staff member in a month is regarded as \\textit{good} if the staff member is late for fewer than 2 times in that month. Albert is a staff member of the company. The number of lateness of Albert in a month follows a Poisson distribution with a mean of ${{lam}}$.",
+  "table": {
+   "header": [
+    "Suggestion I: number of months with good performance",
+    "4",
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "rows": [
+    [
+     "Bonus",
+     "$\\$5000$",
+     "$\\$2500$",
+     "$\\$1500$",
+     "$\\$600$",
+     "$\\$0$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that Albert's performance in a certain month is good.",
+    "answer": "${{p|dp(4)}}$",
+    "steps": [
+     "Probability $=e^{-{{lam}}}\\left(\\dfrac{ {{lam}}^0}{0!}+\\dfrac{ {{lam}}^1}{1!}\\right)={{round(1 + lam, 2)}}e^{-{{lam}}}\\approx {{p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 6,
+    "text": "To improve the performance of the staff, the company launches a bonus scheme on staff performance in the coming four months. Suggestion I is shown in the table. Suggestion II: a bonus of $\\${{S2}}$ if the total number of lateness in these four months is fewer than ${{T}}$, and $\\$0$ otherwise. Which one of the suggestions is more favourable to Albert? Explain your answer.",
+    "answer": "Suggestion {{E1 > E2 ? 'I' : 'II'}}",
+    "steps": [
+     "Let $p={{round(1 + lam, 2)}}e^{-{{lam}}}$. Expected bonus (I) $=5000p^4+2500C^4_3p^3(1-p)+1500C^4_2p^2(1-p)^2+600C^4_1p(1-p)^3\\approx\\${{E1|dp(4)}}$",
+     "The total number of lateness in four months follows a Poisson distribution with mean ${{L4}}$; $P(\\text{fewer than } {{T}})\\approx {{q2|dp(4)}}$",
+     "Expected bonus (II) $={{S2}}({{q2|dp(4)}})\\approx\\${{E2|dp(4)}}$",
+     "Since the expected bonus according to Suggestion {{E1 > E2 ? 'I' : 'II'}} is larger, Suggestion {{E1 > E2 ? 'I' : 'II'}} is more favourable to Albert."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "The number of early leaves of Albert in a month follows a Poisson distribution with a mean of $\\lambda$. Assume that whether Albert is late and whether he leaves early are independent events. Express, in terms of $e$ and $\\lambda$, the probability that Albert is late for 2 times and does not leave early in a certain month.",
+    "answer": "${{hl}}e^{-{{lam}}-\\lambda}$",
+    "steps": [
+     "Probability $=\\left(\\dfrac{ {{lam}}^2}{2!}e^{-{{lam}}}\\right)\\left(\\dfrac{\\lambda^0}{0!}e^{-\\lambda}\\right)={{hl}}e^{-{{lam}}-\\lambda}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Given that the sum of the number of lateness and the number of early leaves of Albert in a certain month is 2, the probability that Albert is late for 2 times and does not leave early in that month is ${{P0}}$. Find $\\lambda$.",
+    "answer": "$\\lambda={{lm}}$",
+    "steps": [
+     "$\\dfrac{ {{hl}}e^{-{{lam}}-\\lambda}}{ {{hl}}e^{-{{lam}}-\\lambda}+{{lam}}\\lambda e^{-{{lam}}-\\lambda}+\\frac{\\lambda^2}{2}e^{-{{lam}}-\\lambda}}={{P0}}$",
+     "$\\dfrac{ {{hl}} }{ {{hl}}+{{lam}}\\lambda+0.5\\lambda^2}={{P0}}$, so $(\\lambda+{{lam}})^2=\\dfrac{ {{round(lam^2, 4)}} }{ {{P0}} }$",
+     "$\\lambda={{lm}}$ or $\\lambda={{lr}}$ (rejected). Thus, $\\lambda={{lm}}$."
+    ]
+   }
+  ]
+ }
+}

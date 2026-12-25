@@ -1,0 +1,107 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ph": {
+    "choice": [
+     0.1,
+     0.15,
+     0.2,
+     0.25,
+     0.3,
+     0.4
+    ]
+   },
+   "n": {
+    "choice": [
+     64,
+     100,
+     144,
+     400
+    ]
+   },
+   "z": {
+    "choice": [
+     1.75,
+     1.88,
+     1.96,
+     2.05,
+     2.17,
+     2.33
+    ]
+   },
+   "se": {
+    "expr": "sqrt(ph*(1 - ph)/n)"
+   },
+   "L": {
+    "expr": "round(ph - z*se, 4)"
+   },
+   "U": {
+    "expr": "round(ph + z*se, 4)"
+   },
+   "zc": {
+    "expr": "round((U - L)/(2*se), 2)"
+   },
+   "beta": {
+    "expr": "round(2*ztable(z)*100)"
+   },
+   "c": {
+    "choice": [
+     0.99,
+     0.995,
+     0.999
+    ]
+   },
+   "nr": {
+    "expr": "log(1 - c)/log(1 - ph)"
+   },
+   "nm": {
+    "expr": "floor(nr) + 1"
+   }
+  },
+  "original": {
+   "ph": 0.2,
+   "n": 64,
+   "z": 2.17,
+   "c": 0.999
+  },
+  "constraints": [
+   "zc == z",
+   "L > 0",
+   "not isInteger(round(nr, 6))"
+  ],
+  "stem": "In an estate, Peter wants to study the proportion $p$ of households who keep pets. He conducts a survey of a random sample of ${{n}}$ households and finds that an approximate $\\beta\\%$ confidence interval for $p$ is $({{L}},\\ {{U}})$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Find the sample proportion of households who keep pets.",
+    "answer": "${{ph}}$",
+    "steps": [
+     "The sample proportion $=\\dfrac{ {{L}}+{{U}} }{2}={{ph}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Find $\\beta$.",
+    "answer": "$\\beta={{beta}}$",
+    "steps": [
+     "$z=\\dfrac{ {{U}}-{{L}} }{2\\sqrt{\\frac{ {{ph}}(1-{{ph}})}{ {{n}} }}}={{zc}}$",
+     "$P(-{{zc}}<Z<{{zc}})\\approx {{round(2*ztable(z), 4)}}$, so $\\beta={{beta}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Using the sample proportion obtained in (a)(i), find the least number of households such that the probability of at least 1 of these households who keeps pets is greater than ${{c}}$.",
+    "answer": "${{nm}}$",
+    "steps": [
+     "Let $n$ be the number of households. $1-(1-{{ph}})^n>{{c}}$, so ${{round(1 - c, 3)}}>{{round(1 - ph, 2)}}^n$",
+     "$\\log {{round(1 - c, 3)}}>n\\log {{round(1 - ph, 2)}}$, so $n>\\dfrac{\\log {{round(1 - c, 3)}}}{\\log {{round(1 - ph, 2)}}}\\approx {{nr|dp(4)}}$",
+     "Thus, the least number of households is ${{nm}}$."
+    ]
+   }
+  ]
+ }
+}

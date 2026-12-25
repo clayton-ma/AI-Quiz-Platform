@@ -1,0 +1,111 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "r": {
+    "choice": [
+     0.1,
+     0.2,
+     0.25,
+     0.3,
+     0.4
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     3,
+     10
+    ]
+   },
+   "c": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "s": {
+    "expr": "round(1 - 2*r, 2)"
+   },
+   "A": {
+    "expr": "round(2*r*s, 4)"
+   },
+   "B": {
+    "expr": "round(2*r*a^2, 4)"
+   },
+   "k": {
+    "expr": "round(c^2*(A*m^2 + B)/(c*s*m - d), 6)"
+   },
+   "m2": {
+    "expr": "(c^2*B + k*d)/(c^2*A*m)"
+   }
+  },
+  "original": {
+   "r": 0.25,
+   "a": 2,
+   "m": 4,
+   "c": 2,
+   "d": 1
+  },
+  "constraints": [
+   "c*s*m - d > 0",
+   "isInteger(k)",
+   "k > 0",
+   "k <= 60",
+   "m != a"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $Y$, where $m$ and $p$ are constants:",
+  "table": {
+   "header": [
+    "$y$",
+    "$-{{a}}$",
+    "${{a}}$",
+    "$m$"
+   ],
+   "rows": [
+    [
+     "$P(Y=y)$",
+     "$p$",
+     "${{r}}$",
+     "${{s}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Prove that $\\mathrm{Var}(Y)={{A}}m^2+{{B}}$.",
+    "answer": "",
+    "steps": [
+     "$p+{{r}}+{{s}}=1$, so $p={{r}}$.",
+     "$E(Y)=-{{a}}({{r}})+{{a}}({{r}})+{{s}}m={{s}}m$",
+     "$\\mathrm{Var}(Y)=(-{{a}})^2({{r}})+({{a}})^2({{r}})+m^2({{s}})-({{s}}m)^2={{A}}m^2+{{B}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If $\\mathrm{Var}({{c}}Y-{{d}})={{k}}E({{c}}Y-{{d}})$, find $m$.",
+    "answer": "{{abs(m2 - m) < 1e-9 ? concat('$m=', string(m), '$') : concat('$m=', texfrac(min(m, m2), 1), '$ or $m=', texfrac(max(m, m2), 1), '$')}}",
+    "steps": [
+     "$E({{c}}Y-{{d}})={{c}}E(Y)-{{d}}$ and $\\mathrm{Var}({{c}}Y-{{d}})={{c^2}}\\mathrm{Var}(Y)$",
+     "${{c^2}}({{A}}m^2+{{B}})={{k}}({{c*s|coef}}m-{{d}})$",
+     "${{poly('m', c^2*A, -k*c*s, c^2*B + k*d)}}=0$",
+     "{{abs(m2 - m) < 1e-9 ? concat('$m=', string(m), '$') : concat('$m=', texfrac(min(m, m2), 1), '$ or $m=', texfrac(max(m, m2), 1), '$')}}"
+    ]
+   }
+  ]
+ }
+}

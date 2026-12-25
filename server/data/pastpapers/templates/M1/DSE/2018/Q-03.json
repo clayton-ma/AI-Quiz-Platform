@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "choice": [
+     8,
+     9,
+     10,
+     12,
+     15
+    ]
+   },
+   "sig": {
+    "choice": [
+     0.1,
+     0.125,
+     0.15,
+     0.2,
+     0.25
+    ]
+   },
+   "zk": {
+    "choice": [
+     1.2,
+     1.25,
+     1.28,
+     1.4,
+     1.5,
+     1.6
+    ]
+   },
+   "T": {
+    "expr": "round(mu + zk*sig, 4)"
+   },
+   "q": {
+    "expr": "round(0.5 - ztable(zk), 4)"
+   },
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "pk": {
+    "expr": "1 - (1 - q)^k"
+   }
+  },
+  "original": {
+   "mu": 9,
+   "sig": 0.125,
+   "zk": 1.28,
+   "k": 3
+  },
+  "stem": "A factory manufactures a batch of marbles. The diameters of the marbles follow a normal distribution with a mean of ${{mu}}$ mm and a standard deviation of ${{sig}}$ mm. A marble is classified as \\textit{oversized} if its diameter is more than ${{T}}$ mm.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that a randomly selected marble from the batch is oversized.",
+    "answer": "${{q}}$",
+    "steps": [
+     "Probability $=P\\left(Z>\\dfrac{ {{T}}-{{mu}} }{ {{sig}} }\\right)=P(Z>{{zk}})={{q}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The diameters of the marbles are measured one by one. Let $X$ be the random variable representing the number of measurements taken when the first oversized marble is found. Find $P(X\\le {{k}})$.",
+    "answer": "${{pk|dp(4)}}$",
+    "steps": [
+     "$X$ follows a geometric distribution with $p={{q}}$.",
+     "$P(X\\le {{k}})=1-(1-{{q}})^{ {{k}} }\\approx {{pk|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find $E(X)$.",
+    "answer": "${{1/q|dp(4)}}$",
+    "steps": [
+     "$E(X)=\\dfrac{1}{ {{q}} }\\approx {{1/q|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Pa": {
+    "choice": [
+     50,
+     60,
+     80
+    ]
+   },
+   "Qb": {
+    "choice": [
+     40,
+     50,
+     60
+    ]
+   },
+   "L": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "U": {
+    "expr": "round(L + 0.4, 1)"
+   },
+   "f0": {
+    "expr": "Pa*(1 + 10*(L + 0.0))*exp(-2*(L + 0.0))"
+   },
+   "f1": {
+    "expr": "Pa*(1 + 10*(L + 0.1))*exp(-2*(L + 0.1))"
+   },
+   "f2": {
+    "expr": "Pa*(1 + 10*(L + 0.2))*exp(-2*(L + 0.2))"
+   },
+   "f3": {
+    "expr": "Pa*(1 + 10*(L + 0.3))*exp(-2*(L + 0.3))"
+   },
+   "f4": {
+    "expr": "Pa*(1 + 10*(L + 0.4))*exp(-2*(L + 0.4))"
+   },
+   "D1": {
+    "expr": "0.05*(f0 + f4 + 2*(f1 + f2 + f3))"
+   },
+   "D2": {
+    "expr": "Qb*(5*(U - L) - 2*log((1 + 2*U)/(1 + 2*L)))"
+   },
+   "nr": {
+    "expr": "round(10*(1 + 2*U))"
+   },
+   "dr": {
+    "expr": "round(10*(1 + 2*L))"
+   },
+   "t1": {
+    "expr": "round(L + 0.1, 1)"
+   },
+   "t2": {
+    "expr": "round(L + 0.2, 1)"
+   },
+   "t3": {
+    "expr": "round(L + 0.3, 1)"
+   }
+  },
+  "original": {
+   "Pa": 60,
+   "Qb": 50,
+   "L": 0.1
+  },
+  "constraints": [
+   "D2 < D1"
+  ],
+  "stem": "In a research, the rate of change of the distance (in cm/s) travelled by a particle is given by $A(t)={{Pa}}(1+10t)e^{-2t}$, where $t$ is the number of seconds elapsed since the start of the research. Let $D$ cm be the distance travelled by the particle from $t={{L}}$ to $t={{U}}$. Denote the estimate of $D$ by using the trapezoidal rule with 4 sub-intervals by $D_1$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find $D_1$.",
+    "answer": "${{D1|dp(4)}}$",
+    "steps": [
+     "$D_1=\\dfrac{1}{2}\\left(\\dfrac{ {{U}}-{{L}} }{4}\\right)\\left[A({{L}})+A({{U}})+2\\left(A({{t1}})+A({{t2}})+A({{t3}})\\right)\\right]\\approx {{D1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 4,
+    "text": "Is $D_1$ an over-estimate or an under-estimate? Explain your answer.",
+    "answer": "Under-estimate",
+    "steps": [
+     "$\\dfrac{dA}{dt}={{Pa}}\\left(10e^{-2t}-2(1+10t)e^{-2t}\\right)={{8*Pa}}e^{-2t}-{{20*Pa}}te^{-2t}$",
+     "$\\dfrac{d^2A}{dt^2}={{40*Pa}}te^{-2t}-{{36*Pa}}e^{-2t}={{4*Pa}}e^{-2t}(10t-9)<0$ for all $t\\in[{{L}},{{U}}]$",
+     "Thus, $D_1$ is an under-estimate of $D$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "In order to estimate $D$, a researcher, Mary, models the rate of change of the distance travelled by the particle by $B(t)=\\dfrac{ {{Qb}}(1+10t)}{1+2t}$. Let $D_2$ cm be the distance travelled by the particle from $t={{L}}$ to $t={{U}}$ under this model. Find $D_2$.",
+    "answer": "${{round(Qb*2, 6)}}-{{2*Qb}}\\ln {{texfrac(nr, dr)}}\\approx {{D2|dp(4)}}$",
+    "steps": [
+     "Note that $\\dfrac{1+10t}{1+2t}=5-\\dfrac{4}{1+2t}$.",
+     "$D_2=\\displaystyle\\int_{ {{L}} }^{ {{U}} }B(t)\\,dt={{Qb}}\\left[5t-2\\ln(1+2t)\\right]_{ {{L}} }^{ {{U}} }$",
+     "$={{round(Qb*2, 6)}}-{{2*Qb}}\\ln {{texfrac(nr, dr)}}\\approx {{D2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Mary claims that in order to estimate $D$, $D_2$ is more accurate than $D_1$. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "By (a)(ii), $D_1$ is an under-estimate of $D$, so $D_1<D$.",
+     "Since $D_2\\approx {{D2|dp(4)}}<{{D1|dp(4)}}\\approx D_1$, we have $D_2<D_1<D$.",
+     "Thus, the claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

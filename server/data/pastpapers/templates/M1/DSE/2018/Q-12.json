@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.05,
+     0.1,
+     0.125,
+     0.2,
+     0.25
+    ]
+   },
+   "M": {
+    "choice": [
+     20,
+     30,
+     40,
+     50
+    ]
+   },
+   "s": {
+    "expr": "-2*k"
+   },
+   "Cn": {
+    "expr": "3*M"
+   },
+   "n0": {
+    "expr": "M/10"
+   },
+   "ts": {
+    "expr": "1/(2*k)"
+   },
+   "c1": {
+    "expr": "2*k*M"
+   },
+   "c2": {
+    "expr": "4*k^2*M"
+   },
+   "tn": {
+    "expr": "-1/(2*k)"
+   },
+   "N0": {
+    "expr": "M/4"
+   },
+   "e2": {
+    "expr": "round(2*k, 4)"
+   }
+  },
+  "original": {
+   "k": 0.1,
+   "M": 40
+  },
+  "stem": "In an experiment, the number of certain bacteria in a room under controlled conditions is recorded. The temperature $Q$ (in $^\\circ$C) in the room can be modelled by the linear function $Q=\\ln r+(s\\ln 3)t$, where $r$ and $s$ are constants and $t\\ (0\\le t\\le 20)$ is the number of hours elapsed since the start of the experiment. It is given that the slope and the intercept on the vertical axis of the graph of this linear function of $t$ are $-{{k}}\\ln 9$ and $\\ln 9$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $r$ and $s$.",
+    "answer": "$r=9$, $s={{s}}$",
+    "steps": [
+     "$r=9$",
+     "$s\\ln 3=-{{k}}\\ln 9=-{{e2}}\\ln 3$, so $s={{s}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "It is given that $Q=\\ln\\left(\\dfrac{ {{Cn}}-3N}{N}\\right)$, where $N$ is the number in millions of bacteria. Prove that $N=\\dfrac{ {{M}} }{3^{1-{{e2}}t}+1}$.",
+    "answer": "",
+    "steps": [
+     "$\\ln\\left(\\dfrac{ {{Cn}}-3N}{N}\\right)=\\ln 9-({{e2}}\\ln 3)t=\\ln 9+\\ln 3^{-{{e2}}t}$",
+     "$\\dfrac{ {{Cn}}-3N}{N}=3^{2-{{e2}}t}$, so $N=\\dfrac{ {{Cn}} }{3^{2-{{e2}}t}+3}=\\dfrac{ {{M}} }{3^{1-{{e2}}t}+1}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Is it possible that there are ${{n0}}$ million bacteria in the room during the experiment? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "${{n0}}=\\dfrac{ {{M}} }{3^{1-{{e2}}t}+1}$ gives $3^{1-{{e2}}t}=9$, so $t={{tn}}$.",
+     "Note that $0\\le t\\le 20$. Thus, it is not possible that there are ${{n0}}$ million bacteria in the room during the experiment."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 4,
+    "text": "Find $\\dfrac{dN}{dt}$ and $\\dfrac{d^2N}{dt^2}$.",
+    "answer": "$\\dfrac{dN}{dt}={{c1|frac}}\\cdot\\dfrac{(\\ln 3)3^{1-{{e2}}t}}{(3^{1-{{e2}}t}+1)^2}$, $\\dfrac{d^2N}{dt^2}={{c2|frac}}\\cdot\\dfrac{(\\ln 3)^2 3^{1-{{e2}}t}(3^{1-{{e2}}t}-1)}{(3^{1-{{e2}}t}+1)^3}$",
+    "steps": [
+     "$\\dfrac{dN}{dt}=-{{M}}(3^{1-{{e2}}t}+1)^{-2}(3^{1-{{e2}}t})(\\ln 3)(-{{e2}})={{c1|frac}}\\cdot\\dfrac{(\\ln 3)3^{1-{{e2}}t}}{(3^{1-{{e2}}t}+1)^2}$",
+     "By the quotient rule, $\\dfrac{d^2N}{dt^2}={{c2|frac}}\\cdot\\dfrac{(\\ln 3)^2 3^{1-{{e2}}t}(3^{1-{{e2}}t}-1)}{(3^{1-{{e2}}t}+1)^3}$"
+    ]
+   },
+   {
+    "label": "b(iv)",
+    "marks": 3,
+    "text": "Describe how $\\dfrac{dN}{dt}$ varies during the experiment. Explain your answer.",
+    "answer": "$\\dfrac{dN}{dt}$ increases for $0\\le t\\le {{ts}}$ and decreases for ${{ts}}\\le t\\le 20$",
+    "steps": [
+     "$\\dfrac{d^2N}{dt^2}=0$ when $3^{1-{{e2}}t}=1$, i.e. $t={{ts}}$.",
+     "$\\dfrac{d^2N}{dt^2}>0$ for $0\\le t<{{ts}}$ and $\\dfrac{d^2N}{dt^2}<0$ for ${{ts}}<t\\le 20$.",
+     "Thus, $\\dfrac{dN}{dt}$ increases for $0\\le t\\le {{ts}}$ and decreases for ${{ts}}\\le t\\le 20$."
+    ]
+   }
+  ]
+ }
+}

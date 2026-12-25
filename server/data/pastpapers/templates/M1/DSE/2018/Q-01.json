@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.6,
+     0.7,
+     0.75,
+     0.8
+    ]
+   },
+   "b": {
+    "choice": [
+     0.3,
+     0.35,
+     0.45,
+     0.5
+    ]
+   },
+   "c": {
+    "choice": [
+     0.4,
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "na": {
+    "expr": "round(1 - a, 2)"
+   },
+   "ab": {
+    "expr": "round(a*b, 4)"
+   },
+   "nab": {
+    "expr": "round(c*(1 - a), 4)"
+   },
+   "pB": {
+    "expr": "round(ab + nab, 4)"
+   },
+   "pAB": {
+    "expr": "ab/pB"
+   },
+   "U": {
+    "expr": "round(a + pB - ab, 4)"
+   }
+  },
+  "original": {
+   "a": 0.8,
+   "b": 0.45,
+   "c": 0.6
+  },
+  "constraints": [
+   "abs(b - c) > 0.05"
+  ],
+  "stem": "Let $A$ and $B$ be two events. It is given that $P(A)={{a}}$, $P(B|A)={{b}}$ and $P(B|A')={{c}}$, where $A'$ is the complementary event of $A$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $P(B)$.",
+    "answer": "${{pB}}$",
+    "steps": [
+     "$P(B)=P(B|A)P(A)+P(B|A')P(A')=({{b}})({{a}})+({{c}})(1-{{a}})={{pB}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find $P(A|B)$.",
+    "answer": "${{pAB|dp(4)}}$",
+    "steps": [
+     "$P(A|B)=\\dfrac{P(B|A)P(A)}{P(B)}=\\dfrac{({{b}})({{a}})}{ {{pB}} }\\approx {{pAB|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Find $P(A\\cup B)$.",
+    "answer": "${{U}}$",
+    "steps": [
+     "$P(B\\cap A)=P(B|A)P(A)=({{b}})({{a}})={{ab}}$",
+     "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)={{a}}+{{pB}}-{{ab}}={{U}}$"
+    ]
+   }
+  ]
+ }
+}
