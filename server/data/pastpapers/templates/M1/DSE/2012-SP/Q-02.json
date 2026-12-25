@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "B": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "Cc": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "t0": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "R": {
+    "expr": "A - B/(Cc+t0)"
+   },
+   "rate": {
+    "expr": "4*R^2*B/(Cc+t0)^2"
+   }
+  },
+  "original": {
+   "A": 3,
+   "B": 2,
+   "Cc": 2,
+   "t0": 2
+  },
+  "constraints": [
+   "A - B/Cc > 0.5",
+   "isInteger(R*100)"
+  ],
+  "stem": "When a hot air balloon is being blown up, its radius $r$ (in m) will increase with time $t$ (in hr). They are related by $r={{A}}-\\dfrac{ {{B}} }{ {{Cc}}+t}$, where $t\\ge 0$. It is known that the volume $V$ (in m$^3$) of the balloon is given by $V=\\dfrac{4}{3}\\pi r^3$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 4,
+    "text": "Find the rate of change, in terms of $\\pi$, of the volume of the balloon when the radius is ${{R}}$ m.",
+    "answer": "${{rate|frac}}\\pi$ m$^3$ per hr",
+    "steps": [
+     "$\\dfrac{dr}{dt}=\\dfrac{ {{B}} }{({{Cc}}+t)^2}$",
+     "When $r={{R}}$: $\\dfrac{ {{B}} }{ {{Cc}}+t}={{A}}-{{R}}={{A-R|frac}}$, so ${{Cc}}+t={{Cc+t0}}$, i.e. $t={{t0}}$, and $\\dfrac{dr}{dt}=\\dfrac{ {{B}} }{ {{(Cc+t0)^2}} }$.",
+     "$\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}=4\\pi({{R}})^2\\cdot\\dfrac{ {{B}} }{ {{(Cc+t0)^2}} }={{rate|frac}}\\pi$ m$^3$ per hr"
+    ]
+   }
+  ]
+ }
+}

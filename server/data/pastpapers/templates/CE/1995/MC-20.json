@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the bearing of $B$ from $A$ is",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     1.2,
+     2.0785
+    ],
+    "B": [
+     2.0785,
+     -1.2
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -0.9
+     ],
+     "to": [
+      0,
+      2.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.05
+     ],
+     "text": "N"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.5,
+      0
+     ],
+     "to": [
+      0.9,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "O",
+      "A",
+      "B"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": [
+      0,
+      1
+     ],
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "B",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4961,
+      1.0993
+     ],
+     "to": [
+      0.7039,
+      0.9793
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.0993,
+      -0.4961
+     ],
+     "to": [
+      0.9793,
+      -0.7039
+     ]
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B"
+   ]
+  },
+  "choices": [
+   "$015^\\circ$",
+   "$045^\\circ$",
+   "$075^\\circ$",
+   "$165^\\circ$",
+   "$345^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$OA=OB$ and $\\angle AOB=90^\\circ$, so $\\angle OAB=45^\\circ$.",
+   "The bearing of $O$ from $A$ is $030^\\circ+180^\\circ=210^\\circ$.",
+   "$B$ is $45^\\circ$ anticlockwise from $AO$: bearing $=210^\\circ-45^\\circ=165^\\circ$"
+  ]
+ }
+}

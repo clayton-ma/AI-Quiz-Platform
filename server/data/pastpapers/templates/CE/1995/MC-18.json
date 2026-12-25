@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The greatest value of $\\dfrac1{2^{1-\\sin x}}$ is",
+  "choices": [
+   "$\\dfrac12$",
+   "$\\dfrac14$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac1{2^{1-\\sin x}}=2^{\\sin x-1}$ is greatest when $\\sin x=1$.",
+   "Greatest value $=2^0=1$"
+  ]
+ }
+}

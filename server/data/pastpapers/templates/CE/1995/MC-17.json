@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0<x<2\\pi$, solve $\\sin x=\\dfrac13$ correct to $3$ significant figures.",
+  "choices": [
+   "$0.327$ or $2.81$",
+   "$0.327$ or $3.47$",
+   "$0.340$ or $2.80$",
+   "$0.340$ or $3.48$",
+   "$0.340$ or $5.94$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x=\\sin^{-1}\\dfrac13=0.3398$ (radians)",
+   "$\\sin x>0$ in quadrants I and II: $x=0.340$ or $x=\\pi-0.3398=2.80$"
+  ]
+ }
+}

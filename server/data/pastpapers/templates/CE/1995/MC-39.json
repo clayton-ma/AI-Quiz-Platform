@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 3
+  },
+  "constraints": [
+   "abs((-p^2+q) - (p^2-3*q-2)) > 1e-9",
+   "abs((-p^2+q) - (p^2-q)) > 1e-9",
+   "abs((-p^2+q) - (p^2)) > 1e-9",
+   "abs((-p^2+q) - (p^2+q)) > 1e-9",
+   "abs((p^2-3*q-2) - (p^2-q)) > 1e-9",
+   "abs((p^2-3*q-2) - (p^2)) > 1e-9",
+   "abs((p^2-3*q-2) - (p^2+q)) > 1e-9",
+   "abs((p^2-q) - (p^2)) > 1e-9",
+   "abs((p^2-q) - (p^2+q)) > 1e-9",
+   "abs((p^2) - (p^2+q)) > 1e-9"
+  ],
+  "stem": "If $\\alpha$, $\\beta$ are the roots of the equation $x^2-{{p}}x-{{q}}=0$, then $\\alpha^2+\\alpha\\beta+\\beta^2=$",
+  "choices": [
+   {
+    "text": "${{-p^2+q}}$",
+    "value": "-p^2+q"
+   },
+   {
+    "text": "${{p^2-3*q-2}}$",
+    "value": "p^2-3*q-2"
+   },
+   {
+    "text": "${{p^2-q}}$",
+    "value": "p^2-q"
+   },
+   {
+    "text": "${{p^2}}$",
+    "value": "p^2"
+   },
+   {
+    "text": "${{p^2+q}}$",
+    "value": "p^2+q"
+   }
+  ],
+  "correct": 4,
+  "order": "sort",
+  "steps": [
+   "$\\alpha+\\beta={{p}}$, $\\alpha\\beta=-{{q}}$",
+   "$\\alpha^2+\\alpha\\beta+\\beta^2=(\\alpha+\\beta)^2-\\alpha\\beta={{p^2}}+{{q}}={{p^2+q}}$"
+  ]
+ }
+}

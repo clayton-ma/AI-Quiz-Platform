@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a cyclic quadrilateral. If $\\angle DAB=110^\\circ$ and $BC=BD$, find $\\angle DAC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.866,
+     0.5
+    ],
+    "B": [
+     -0.9397,
+     -0.342
+    ],
+    "C": [
+     0.9397,
+     -0.342
+    ],
+    "D": [
+     0.5,
+     0.866
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "label": "110°"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$20^\\circ$",
+   "$35^\\circ$",
+   "$40^\\circ$",
+   "$55^\\circ$",
+   "$70^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle BCD=180^\\circ-110^\\circ=70^\\circ$ (opp. ∠s, cyclic quad.)",
+   "$BC=BD\\Rightarrow\\angle BDC=70^\\circ$, so $\\angle CBD=40^\\circ$.",
+   "$\\angle DAC=\\angle DBC=40^\\circ$ (∠s in the same segment)"
+  ]
+ }
+}

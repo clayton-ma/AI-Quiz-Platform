@@ -1,0 +1,158 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following must be true?",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      1,
+      4
+     ],
+     "to": [
+      2.32,
+      4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      4
+     ],
+     "to": [
+      3.4,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      -0.08,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      0
+     ],
+     "to": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      [
+       1,
+       4
+      ],
+      [
+       0,
+       2.5
+      ],
+      [
+       2,
+       1.5
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "angle",
+     "at": [
+      1,
+      4
+     ],
+     "from": [
+      0,
+      2.5
+     ],
+     "to": [
+      3,
+      4
+     ],
+     "label": "a"
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      2.5
+     ],
+     "from": [
+      2,
+      1.5
+     ],
+     "to": [
+      1,
+      4
+     ],
+     "label": "b"
+    },
+    {
+     "type": "angle",
+     "at": [
+      2,
+      1.5
+     ],
+     "from": [
+      0,
+      2.5
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "label": "c"
+    },
+    {
+     "type": "angle",
+     "at": [
+      1,
+      0
+     ],
+     "from": [
+      2,
+      1.5
+     ],
+     "to": [
+      -1,
+      0
+     ],
+     "label": "d"
+    }
+   ]
+  },
+  "choices": [
+   "$a+b=c+d$",
+   "$a+d=b+c$",
+   "$a+b+c+d=360^\\circ$",
+   "$a+b+c+d=540^\\circ$",
+   "$2a+2b-c-d=720^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Draw lines through the vertices of $b$ and $c$ parallel to the two given lines.",
+   "Using alternate and co-interior angles, the angles pointing one way add up to the angles pointing the other way: $a+b=c+d$."
+  ]
+ }
+}

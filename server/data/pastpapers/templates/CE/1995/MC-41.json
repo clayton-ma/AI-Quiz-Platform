@@ -1,0 +1,246 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following may represent the graph of $y=-x^2+3x+10$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -7,
+      7,
+      -5,
+      5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x+2)*(x-5)/3",
+       "domain": [
+        -6.5,
+        6.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -2,
+        -0.7
+       ],
+       "text": "−2"
+      },
+      {
+       "type": "text",
+       "at": [
+        5,
+        -0.7
+       ],
+       "text": "5"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -7,
+      7,
+      -5,
+      5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x+2)*(x-5)/3",
+       "domain": [
+        -6.5,
+        6.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -2,
+        -0.7
+       ],
+       "text": "−2"
+      },
+      {
+       "type": "text",
+       "at": [
+        5,
+        -0.7
+       ],
+       "text": "5"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -7,
+      7,
+      -5,
+      5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x+5)*(x-2)/3",
+       "domain": [
+        -6.5,
+        6.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -5,
+        -0.7
+       ],
+       "text": "−5"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        -0.7
+       ],
+       "text": "2"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -7,
+      7,
+      -5,
+      5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "(x+5)*(x-2)/3",
+       "domain": [
+        -6.5,
+        6.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        -5,
+        -0.7
+       ],
+       "text": "−5"
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        -0.7
+       ],
+       "text": "2"
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 130,
+     "vary": false,
+     "equal": false,
+     "view": [
+      -7,
+      7,
+      -5,
+      5
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-(x-2)*(x-5)*1.5",
+       "domain": [
+        -6.5,
+        6.5
+       ]
+      },
+      {
+       "type": "text",
+       "at": [
+        2,
+        -0.7
+       ],
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "at": [
+        5,
+        -0.7
+       ],
+       "text": "5"
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y=-(x^2-3x-10)=-(x+2)(x-5)$",
+   "The parabola opens downwards with $x$-intercepts $-2$ and $5$ and $y$-intercept $10>0$: graph A."
+  ]
+ }
+}

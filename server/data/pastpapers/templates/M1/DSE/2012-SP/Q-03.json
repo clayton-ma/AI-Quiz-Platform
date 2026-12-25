@@ -1,0 +1,67 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     100,
+     400
+    ],
+    "step": 50
+   },
+   "x": {
+    "int": [
+     "round(0.2*n)",
+     "round(0.8*n)"
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1-ph)/n)"
+   }
+  },
+  "original": {
+   "n": 150,
+   "x": 57,
+   "conf": 90
+  },
+  "constraints": [
+   "x != n/2"
+  ],
+  "stem": "A political party conducted an opinion poll on a certain government policy. A random sample of ${{n}}$ people was taken and ${{x}}$ of them supported this policy.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Estimate the population proportion supporting this policy.",
+    "answer": "${{ph}}$",
+    "steps": [
+     "$\\hat p=\\dfrac{ {{x}} }{ {{n}} }={{ph}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find an approximate ${{conf}}\\%$ confidence interval for the population proportion.",
+    "answer": "$({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$",
+    "steps": [
+     "For a ${{conf}}\\%$ confidence interval, $z={{z}}$.",
+     "$\\left(\\hat p-{{z}}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}},\\ \\hat p+{{z}}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}\\right)=\\left({{ph|dp(4)}}\\mp {{z}}\\sqrt{\\dfrac{({{ph|dp(4)}})({{1-ph|dp(4)}})}{ {{n}} }}\\right)$",
+     "$=({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$"
+    ]
+   }
+  ]
+ }
+}

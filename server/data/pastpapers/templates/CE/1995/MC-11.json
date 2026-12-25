@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$x$ and $y$ are two variables. The table below shows some values of $x$ and their corresponding values of $y$. Which of the following may be a relation between $x$ and $y$?",
+  "table": {
+   "header": [
+    "$x$",
+    "2",
+    "3",
+    "6",
+    "12"
+   ],
+   "rows": [
+    [
+     "$y$",
+     "36",
+     "16",
+     "4",
+     "1"
+    ]
+   ]
+  },
+  "choices": [
+   "$x\\propto\\sqrt y$",
+   "$x\\propto y$",
+   "$x\\propto\\dfrac1{\\sqrt y}$",
+   "$x\\propto\\dfrac1y$",
+   "$x\\propto\\dfrac1{y^2}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x^2y=4\\times36=9\\times16=36\\times4=144\\times1=144$ is constant.",
+   "So $x^2=\\dfrac{144}y$, i.e. $x=\\dfrac{12}{\\sqrt y}$: $x\\propto\\dfrac1{\\sqrt y}$"
+  ]
+ }
+}

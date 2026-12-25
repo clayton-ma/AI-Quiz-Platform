@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $5^a=2^b=10^c$ and $a$, $b$, $c$ are non-zero, then $\\dfrac ca+\\dfrac cb=$",
+  "choices": [
+   "$\\dfrac7{10}$",
+   "$1$",
+   "$7$",
+   "$\\log7$",
+   "$\\dfrac1{\\log2}+\\dfrac1{\\log5}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Take logs: $a\\log5=b\\log2=c$.",
+   "$\\dfrac ca=\\log5$, $\\dfrac cb=\\log2$; sum $=\\log10=1$"
+  ]
+ }
+}

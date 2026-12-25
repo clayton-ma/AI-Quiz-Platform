@@ -1,0 +1,57 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "int": [
+     60,
+     95
+    ],
+    "step": 5
+   },
+   "s": {
+    "int": [
+     2,
+     15
+    ]
+   },
+   "w": {
+    "int": [
+     20,
+     60
+    ],
+    "step": 5
+   },
+   "pS": {
+    "expr": "L/100*s/100 + (1-L/100)*(1-w/100)"
+   }
+  },
+  "original": {
+   "L": 90,
+   "s": 5,
+   "w": 35
+  },
+  "stem": "Of all Year One students in a certain university, ${{L}}\\%$ are local students, among whom ${{s}}\\%$ are enrolled with a scholarship. For non-local Year One students, ${{w}}\\%$ of them are enrolled **without** a scholarship.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "If a Year One student is selected at random, find the probability that the student is enrolled with a scholarship.",
+    "answer": "${{pS|sf(4)}}$",
+    "steps": [
+     "P(scholarship) $=({{L/100}})({{s/100}})+({{1-L/100}})({{1-w/100}})={{L*s/10000}}+{{(1-L/100)*(1-w/100)}}={{pS|sf(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Given that a selected Year One student is enrolled with a scholarship, find the probability that this student is a non-local student.",
+    "answer": "${{(1-L/100)*(1-w/100)/pS|frac}}$ (or ${{(1-L/100)*(1-w/100)/pS|dp(4)}}$)",
+    "steps": [
+     "P(non-local | scholarship) $=\\dfrac{\\text{P(non-local and scholarship)}}{\\text{P(scholarship)}}=\\dfrac{({{1-L/100}})({{1-w/100}})}{ {{pS}} }$",
+     "$={{(1-L/100)*(1-w/100)/pS|frac}}\\approx {{(1-L/100)*(1-w/100)/pS|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

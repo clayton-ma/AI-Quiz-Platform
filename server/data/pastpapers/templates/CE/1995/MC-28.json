@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OA=AB$. If the slope of $AB$ is $m$, find the slope of $OA$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "view": [
+    -0.8,
+    5.2,
+    -0.8,
+    5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     2,
+     4
+    ],
+    "B": [
+     4,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "$-1$",
+   "$\\dfrac1m$",
+   "$-\\dfrac1m$",
+   "$m$",
+   "$-m$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$OA=AB$, so $A$ lies on the perpendicular bisector of $OB$: $A=(h,k)$, $B=(2h,0)$.",
+   "Slope of $AB=\\dfrac{0-k}{2h-h}=-\\dfrac kh=m$, so slope of $OA=\\dfrac kh=-m$"
+  ]
+ }
+}

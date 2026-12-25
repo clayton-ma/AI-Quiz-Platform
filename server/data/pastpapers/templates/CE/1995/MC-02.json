@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac{x+y}{xy}=1$, then $y=$",
+  "choices": [
+   "$\\dfrac{1-x}x$",
+   "$\\dfrac{x-1}x$",
+   "$\\dfrac x{1-x}$",
+   "$\\dfrac x{x-1}$",
+   "$\\dfrac{1-x}{1+x}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x+y=xy\\Rightarrow xy-y=x\\Rightarrow y(x-1)=x$",
+   "$y=\\dfrac x{x-1}$"
+  ]
+ }
+}

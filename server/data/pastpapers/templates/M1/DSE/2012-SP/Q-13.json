@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "name": {
+    "name": "male"
+   },
+   "Nop": {
+    "int": [
+     50,
+     100
+    ],
+    "step": 10
+   },
+   "lam": {
+    "real": [
+     5,
+     7.5
+    ],
+    "step": 0.1
+   },
+   "pt": {
+    "choice": [
+     0.8,
+     0.9,
+     0.95
+    ]
+   },
+   "p": {
+    "expr": "poissoncdf(lam, 2)"
+   },
+   "nmin": {
+    "expr": "floor(log(1 - pt)/log(1 - p)) + 1"
+   }
+  },
+  "original": {
+   "name": "Calvin",
+   "Nop": 80,
+   "lam": 6.2,
+   "pt": 0.9
+  },
+  "constraints": [
+   "p > 0.015",
+   "p < 0.15"
+  ],
+  "stem": "There are ${{Nop}}$ operators in an emergency hotline centre. Assume that the number of incoming calls for the operators are independent and the number of incoming calls for each operator is distributed as Poisson with mean ${{lam}}$ in a ten-minute time interval (TMTI). An operator is said to be *idle* if the number of incoming calls received is less than three in a certain TMTI.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that a certain operator is *idle* in a TMTI.",
+    "answer": "${{p|dp(4)}}$",
+    "steps": [
+     "P(idle) $=P(X\\le 2)=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2!}\\right)\\approx {{p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that there are at most two *idle* operators in a TMTI.",
+    "answer": "${{binomcdf(Nop, p, 2)|dp(4)}}$",
+    "steps": [
+     "The number $Y$ of idle operators follows $B({{Nop}},\\ {{p|dp(4)}})$.",
+     "$P(Y\\le 2)=(1-p)^{ {{Nop}} }+C^{ {{Nop}} }_1p(1-p)^{ {{Nop-1}} }+C^{ {{Nop}} }_2p^2(1-p)^{ {{Nop-2}} }$ with $p\\approx {{p|dp(4)}}$",
+     "$\\approx {{binomcdf(Nop, p, 2)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "A manager, {{name}}, checks the numbers of incoming calls of the operators one by one in a TMTI. What is the least number of operators to be checked so that the probability of finding an *idle* operator is greater than ${{pt}}$?",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "If $n$ operators are checked, P(at least one idle) $=1-(1-p)^n$.",
+     "$1-(1-{{p|dp(4)}})^n>{{pt}}\\iff n>\\dfrac{\\ln {{1-pt}} }{\\ln(1-{{p|dp(4)}})}\\approx {{log(1-pt)/log(1-p)|dp(2)}}$",
+     "The least number of operators to be checked is ${{nmin}}$."
+    ]
+   }
+  ]
+ }
+}

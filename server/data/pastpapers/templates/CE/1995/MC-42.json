@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the sum of the first $2$ terms of an A.P. is $3$ and the sum of the first $3$ terms is $2$, the common difference is",
+  "choices": [
+   "$-\\dfrac53$",
+   "$-1$",
+   "$1$",
+   "$\\dfrac53$",
+   "$\\dfrac73$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$2a+d=3$ and $3a+3d=2$, i.e. $a+d=\\dfrac23$.",
+   "Subtract: $a=\\dfrac73$, so $d=\\dfrac23-\\dfrac73=-\\dfrac53$"
+  ]
+ }
+}

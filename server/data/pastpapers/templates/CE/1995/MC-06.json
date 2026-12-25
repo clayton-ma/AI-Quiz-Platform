@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The L.C.M. of $x^3-x$ and $x^4-1$ is",
+  "choices": [
+   "$x-1$",
+   "$(x-1)(x+1)$",
+   "$x(x-1)(x+1)(x^2+1)$",
+   "$(x-1)(x+1)(x^2+1)(x^2+x+1)$",
+   "$x(x-1)^2(x+1)^2(x^2+1)$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$x^3-x=x(x-1)(x+1)$; $x^4-1=(x-1)(x+1)(x^2+1)$",
+   "L.C.M. $=x(x-1)(x+1)(x^2+1)$"
+  ]
+ }
+}

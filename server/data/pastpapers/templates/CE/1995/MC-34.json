@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the frequency curves of two symmetric distributions $A$ and $B$. Which of the following is/are true?\nI. The mean of $A$ = the mean of $B$.\nII. The inter-quartile range of $A$ > the inter-quartile range of $B$.\nIII. The standard deviation of $A$ > the standard deviation of $B$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1.4,
+    10.4,
+    -0.6,
+    5
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      10,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      5
+     ]
+    },
+    {
+     "type": "function",
+     "y": "4*exp(-((x-5)^2)/2)",
+     "domain": [
+      1.2,
+      8.8
+     ]
+    },
+    {
+     "type": "function",
+     "y": "3*exp(-((x-5)^2)/6)",
+     "domain": [
+      0.4,
+      9.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      4.3
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.4,
+      0.6
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2.5
+     ],
+     "text": "freq."
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Both curves are symmetric about the same vertical line, so the means are equal ✓.",
+   "$A$ is more spread out than $B$, so its inter-quartile range and standard deviation are both larger ✓✓. I, II and III."
+  ]
+ }
+}

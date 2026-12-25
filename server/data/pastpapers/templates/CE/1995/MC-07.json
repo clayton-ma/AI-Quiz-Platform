@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Solve the simultaneous equations: $\\begin{cases}4x-\\dfrac y3=6\\\\2x+\\dfrac y6=-1\\end{cases}$",
+  "choices": [
+   "$x=-\\dfrac12$, $y=-12$",
+   "$x=-\\dfrac12$, $y=12$",
+   "$x=\\dfrac12$, $y=-12$",
+   "$x=\\dfrac12$, $y=12$",
+   "$x=\\dfrac5{24}$, $y=-\\dfrac72$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Double the second equation: $4x+\\dfrac y3=-2$.",
+   "Subtract from the first: $-\\dfrac{2y}3=8\\Rightarrow y=-12$",
+   "$4x=6+\\dfrac{-12}3=2\\Rightarrow x=\\dfrac12$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac{\\left(\\dfrac yx-1\\right)\\left(1-\\dfrac xy\\right)}{\\dfrac xy-\\dfrac yx}$.",
+  "choices": [
+   "$\\dfrac{x-y}{x+y}$",
+   "$-\\dfrac{x-y}{x+y}$",
+   "$\\dfrac{x+y}{x-y}$",
+   "$-\\dfrac{x+y}{x-y}$",
+   "$-1$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Numerator $=\\dfrac{y-x}x\\cdot\\dfrac{y-x}y=\\dfrac{(x-y)^2}{xy}$; denominator $=\\dfrac{x^2-y^2}{xy}$",
+   "$\\dfrac{(x-y)^2}{(x-y)(x+y)}=\\dfrac{x-y}{x+y}$"
+  ]
+ }
+}

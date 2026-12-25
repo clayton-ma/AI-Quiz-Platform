@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "m": {
+    "choice": [
+     2,
+     3,
+     5,
+     7
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3,
+   "a": 1,
+   "b": 2,
+   "m": 3
+  },
+  "constraints": [
+   "a < b",
+   "q > p*a",
+   "q != p*b"
+  ],
+  "stem": "Let $u=\\sqrt{\\dfrac{ {{p|coef}}x+{{q}} }{(x+{{a}})(x+{{b}})}}$, where $x>-{{a}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Use logarithmic differentiation to express $\\dfrac{du}{dx}$ in terms of $u$ and $x$.",
+    "answer": "$\\dfrac{du}{dx}=\\dfrac{u}{2}\\left(\\dfrac{ {{p}} }{ {{p|coef}}x+{{q}} }-\\dfrac{1}{x+{{a}}}-\\dfrac{1}{x+{{b}}}\\right)$",
+    "steps": [
+     "$\\ln u=\\dfrac{1}{2}\\left[\\ln({{p|coef}}x+{{q}})-\\ln(x+{{a}})-\\ln(x+{{b}})\\right]$",
+     "$\\dfrac{1}{u}\\dfrac{du}{dx}=\\dfrac{1}{2}\\left(\\dfrac{ {{p}} }{ {{p|coef}}x+{{q}} }-\\dfrac{1}{x+{{a}}}-\\dfrac{1}{x+{{b}}}\\right)$",
+     "$\\dfrac{du}{dx}=\\dfrac{u}{2}\\left(\\dfrac{ {{p}} }{ {{p|coef}}x+{{q}} }-\\dfrac{1}{x+{{a}}}-\\dfrac{1}{x+{{b}}}\\right)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Suppose $u={{m}}^y$, express $\\dfrac{dy}{dx}$ in terms of $x$.",
+    "answer": "$\\dfrac{dy}{dx}=\\dfrac{1}{2\\ln {{m}} }\\left(\\dfrac{ {{p}} }{ {{p|coef}}x+{{q}} }-\\dfrac{1}{x+{{a}}}-\\dfrac{1}{x+{{b}}}\\right)$",
+    "steps": [
+     "$y=\\dfrac{\\ln u}{\\ln {{m}} }$, so $\\dfrac{dy}{dx}=\\dfrac{1}{u\\ln {{m}} }\\cdot\\dfrac{du}{dx}$.",
+     "By (a), $\\dfrac{dy}{dx}=\\dfrac{1}{2\\ln {{m}} }\\left(\\dfrac{ {{p}} }{ {{p|coef}}x+{{q}} }-\\dfrac{1}{x+{{a}}}-\\dfrac{1}{x+{{b}}}\\right)$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     4,
+     8
+    ]
+   }
+  },
+  "original": {
+   "a": 4,
+   "b": 5
+  },
+  "constraints": [
+   "b > 0"
+  ],
+  "stem": "Find the values of $x$ which satisfy both $-x<{{a}}$ and $\\dfrac{2x-{{2*b+6}}}3>-2$.",
+  "choices": [
+   "$-{{a}}<x<{{b}}$",
+   "$x<-{{a}}$",
+   "$x>-{{a}}$",
+   "$x<{{b}}$",
+   "$x>{{b}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$-x<{{a}}\\Rightarrow x>-{{a}}$",
+   "$2x-{{2*b+6}}>-6\\Rightarrow 2x>{{2*b}}\\Rightarrow x>{{b}}$",
+   "Both: $x>{{b}}$"
+  ]
+ }
+}

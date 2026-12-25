@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. Find the area of the major segment $ABC$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.0607,
+     -1.0607
+    ],
+    "B": [
+     0,
+     1.5
+    ],
+    "C": [
+     1.0607,
+     -1.0607
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.5
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.65,
+      -0.35
+     ],
+     "text": "r"
+    }
+   ],
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$\\dfrac\\pi4r^2$",
+   "$\\dfrac{3\\pi}4r^2$",
+   "$\\left(\\dfrac\\pi4-\\dfrac12\\right)r^2$",
+   "$\\left(\\dfrac{3\\pi}4-\\dfrac12\\right)r^2$",
+   "$\\left(\\dfrac{3\\pi}4+\\dfrac12\\right)r^2$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Major segment = major sector $AOC$ ($270^\\circ$) + $\\triangle AOC$.",
+   "$=\\dfrac{270}{360}\\pi r^2+\\dfrac12r^2=\\left(\\dfrac{3\\pi}4+\\dfrac12\\right)r^2$"
+  ]
+ }
+}

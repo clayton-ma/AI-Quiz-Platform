@@ -83,6 +83,7 @@ integers as integers, other numbers to at most 4 decimal places (trailing zeros 
 | filter | example (value) | output |
 |---|---|---|
 | `frac` | `{{ 6/4 \| frac }}` | `\frac{3}{2}` (exact fraction, negative sign in front) |
+| `sfrac` | `x^2 {{ -3/2 \| sfrac }}` | `-\frac{3}{2}`, `+\frac{3}{2}`, `+4` — signed fraction for a term |
 | `dp(n)` | `{{ x \| dp(2) }}` | `3.10` (fixed n decimal places) |
 | `sf(n)` | `{{ x \| sf(3) }}` | 3 significant figures (trailing zeros dropped) |
 | `sfz(n)` | `{{ 2.5 \| sfz(3) }}` | `2.50` — n s.f. keeping zeros; scientific below 0.001 or from 10⁵ (physics answers) |
@@ -98,7 +99,8 @@ integers as integers, other numbers to at most 4 decimal places (trailing zeros 
 
 Helper functions that return LaTeX (use without filters):
 `poly("x", 2, -3, 1)` -> `2x^{2}-3x+1` (coefficients from highest power, zero terms
-dropped), `linexp("x", "y", 3, -2)` -> `3x-2y`, `texfrac(n, d)` -> simplified `\frac{n}{d}`.
+dropped), `fpoly("x", 1, -9/2, 0, 3)` -> `x^{3}-\frac{9}{2}x^{2}+3` (the same, coefficients as exact fractions),
+`linexp("x", "y", 3, -2)` -> `3x-2y`, `texfrac(n, d)` -> simplified `\frac{n}{d}`.
 
 ## Multiple choice
 * `choices`: options **in the order printed on the paper** (A, B, C, D).

@@ -103,6 +103,20 @@ export function latexPoly(v, coeffs) {
   return out || "0";
 }
 
+/** fpoly("x", [1, -9/2, 0, 3]) -> x^{3}-\frac{9}{2}x^{2}+3: like latexPoly, coefficients as exact fractions. */
+export function latexFracPoly(v, coeffs) {
+  const deg = coeffs.length - 1;
+  let out = "";
+  coeffs.forEach((c, i) => {
+    if (Math.abs(c) < EPS) return;
+    const p = deg - i;
+    const sign = c < 0 ? "-" : out === "" ? "" : "+";
+    const body = latexFraction(Math.abs(c));
+    out += sign + (p > 0 && body === "1" ? "" : body) + (p === 0 ? "" : v + (p === 1 ? "" : `^{${p}}`));
+  });
+  return out || "0";
+}
+
 /** linexp(["x","y"], [3,-2]) -> 3x-2y. Use "" as the variable for a constant term. */
 export function latexLinear(vars, coeffs) {
   let out = "";
@@ -149,6 +163,9 @@ export function applyFilter(value, filter) {
   switch (name) {
     case "frac":
       return latexFraction(x);
+    case "sfrac":
+      // signed fraction for a term: +\frac{3}{2}, -\frac{3}{2}, +4
+      return (x < 0 ? "-" : "+") + latexFraction(Math.abs(x));
     case "dp":
       return x.toFixed(n ?? 2);
     case "sf":

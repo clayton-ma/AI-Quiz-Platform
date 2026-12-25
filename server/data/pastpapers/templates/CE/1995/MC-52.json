@@ -1,0 +1,91 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $PB$ touches the semicircle $ADB$ at $B$. $PD=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0
+    ],
+    "D": [
+     1.1736,
+     0.9848
+    ],
+    "P": [
+     2,
+     1.6782
+    ]
+   },
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      1,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "P"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "P",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.25
+     ],
+     "text": "d"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "D",
+    "P"
+   ]
+  },
+  "choices": [
+   "$\\dfrac d{2\\cos\\theta}$",
+   "$d\\sin\\theta\\tan\\theta$",
+   "$\\dfrac d{\\sin\\theta\\tan\\theta}$",
+   "$\\dfrac{d\\cos\\theta}{\\tan\\theta}$",
+   "$\\dfrac{d\\tan\\theta}{\\cos\\theta}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ADB=90^\\circ$ (angle in a semicircle), so $AD=d\\cos\\theta$; $PB\\perp AB$, so $AP=\\dfrac d{\\cos\\theta}$.",
+   "$PD=\\dfrac d{\\cos\\theta}-d\\cos\\theta=\\dfrac{d(1-\\cos^2\\theta)}{\\cos\\theta}=\\dfrac{d\\sin^2\\theta}{\\cos\\theta}=d\\sin\\theta\\tan\\theta$"
+  ]
+ }
+}

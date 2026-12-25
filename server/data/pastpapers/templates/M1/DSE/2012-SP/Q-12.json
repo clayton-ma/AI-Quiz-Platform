@@ -1,0 +1,241 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "name": {
+    "name": "female"
+   },
+   "d": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "a": {
+    "expr": "d - 9"
+   },
+   "f1": {
+    "expr": "round(exp(-1) + a*exp(-0.5) + 8, 2)"
+   },
+   "disc": {
+    "expr": "a^2 - 4*(8 - f1)"
+   },
+   "u1": {
+    "expr": "(-a - sqrt(disc))/2"
+   },
+   "u2": {
+    "expr": "(-a + sqrt(disc))/2"
+   },
+   "f12": {
+    "expr": "97 + 2*a - exp(-12) - 2*a*exp(-6)"
+   },
+   "G": {
+    "choice": [
+     3.2,
+     3.3,
+     3.4,
+     3.5,
+     3.6
+    ]
+   },
+   "Tp": {
+    "choice": [
+     6,
+     7.5,
+     9
+    ]
+   },
+   "g3": {
+    "expr": "G*3*exp(-3/Tp)"
+   },
+   "g6": {
+    "expr": "G*6*exp(-6/Tp)"
+   },
+   "g9": {
+    "expr": "G*9*exp(-9/Tp)"
+   },
+   "g12": {
+    "expr": "G*12*exp(-12/Tp)"
+   },
+   "est": {
+    "expr": "1.5*(2*(g3 + g6 + g9) + g12)"
+   }
+  },
+  "original": {
+   "name": "Jenny",
+   "d": 3,
+   "G": 3.3,
+   "Tp": 7.5
+  },
+  "constraints": [
+   "u2 > 1",
+   "abs(log(u1) + 0.5) < 0.005",
+   "est > f12 + 0.1"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 3,
+    "text": "Let $f(t)$ be a function defined for all $t\\ge 0$. It is given that $$f'(t)=e^{2bt}+ae^{bt}+8,$$ where $a$ and $b$ are negative constants and $f(0)=0$, $f'(0)={{d}}$ and $f'(1)={{f1}}$. Find the values of $a$ and $b$.",
+    "answer": "$a={{a}}$, $b\\approx {{log(u1)|dp(1)}}$",
+    "steps": [
+     "$f'(0)=1+a+8={{d}}$, so $a={{a}}$.",
+     "$f'(1)=e^{2b}{{a|signed}}e^{b}+8={{f1}}$. Let $u=e^b$: $u^2{{a|signed}}u+{{8-f1}}=0$, so $u\\approx {{u1|dp(4)}}$ or $u\\approx {{u2|dp(4)}}$.",
+     "Since $b<0$, $0<e^b<1$, so $e^b\\approx {{u1|dp(4)}}$ and $b\\approx {{log(u1)|dp(4)}}\\approx {{log(u1)|dp(1)}}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "By taking $b=-0.5$, find $f(12)$.",
+    "answer": "$f(12)={{97+2*a}}-e^{-12}{{-2*a|sc}}e^{-6}\\approx {{f12|dp(4)}}$",
+    "steps": [
+     "$f(12)=\\displaystyle\\int_0^{12}\\left(e^{-t}{{a|signed}}e^{-0.5t}+8\\right)dt=\\left[-e^{-t}{{-2*a|signed}}e^{-0.5t}+8t\\right]_0^{12}$",
+     "$=(-e^{-12}{{-2*a|signed}}e^{-6}+96)-(-1{{-2*a|signed}})={{97+2*a}}-e^{-12}{{-2*a|sc}}e^{-6}\\approx {{f12|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Let $g(t)$ be another function defined for all $t\\ge 0$. It is given that $$g'(t)={{texfrac(G*10, 10)}}te^{-kt},$$ where $k$ is a positive constant. Figure 1 shows a sketch of the graph of $g'(t)$ against $t$. It is given that $g'(t)$ attains the greatest value at $t={{Tp}}$ and $g(0)=0$. Find the value of $k$.",
+    "answer": "$k={{texfrac(10, Tp*10)}}$",
+    "steps": [
+     "$g''(t)={{texfrac(G*10, 10)}}\\left(e^{-kt}-kte^{-kt}\\right)={{texfrac(G*10, 10)}}e^{-kt}(1-kt)$",
+     "$g''(t)=0$ when $t=\\dfrac{1}{k}$. The greatest value is at $t={{Tp}}$, so $k=\\dfrac{1}{ {{Tp}} }={{texfrac(10, Tp*10)}}$."
+    ],
+    "figure": {
+     "width": 360,
+     "equal": false,
+     "view": [
+      -1,
+      15,
+      "-0.12*g6*1.1",
+      "1.15*G*Tp*exp(-1)"
+     ],
+     "axes": {
+      "x": "t",
+      "y": "g'(t)",
+      "origin": "0",
+      "ticks": 0
+     },
+     "caption": "Figure 1",
+     "vary": false,
+     "points": {
+      "A3": [
+       3,
+       0
+      ],
+      "B3": [
+       3,
+       "g3"
+      ],
+      "A6": [
+       6,
+       0
+      ],
+      "B6": [
+       6,
+       "g6"
+      ],
+      "A9": [
+       9,
+       0
+      ],
+      "B9": [
+       9,
+       "g9"
+      ],
+      "A12": [
+       12,
+       0
+      ],
+      "B12": [
+       12,
+       "g12"
+      ]
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "G*x*exp(-x/Tp)",
+       "domain": [
+        0,
+        14
+       ]
+      },
+      {
+       "type": "segment",
+       "from": "A3",
+       "to": "B3",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "A6",
+       "to": "B6",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "A9",
+       "to": "B9",
+       "dashed": true
+      },
+      {
+       "type": "segment",
+       "from": "A12",
+       "to": "B12",
+       "dashed": true
+      },
+      {
+       "type": "point",
+       "at": "A3",
+       "label": "3",
+       "pos": "s"
+      },
+      {
+       "type": "point",
+       "at": "A6",
+       "label": "6",
+       "pos": "s"
+      },
+      {
+       "type": "point",
+       "at": "A9",
+       "label": "9",
+       "pos": "s"
+      },
+      {
+       "type": "point",
+       "at": "A12",
+       "label": "12",
+       "pos": "s"
+      }
+     ]
+    }
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "Use the trapezoidal rule with four sub-intervals to estimate $g(12)$.",
+    "answer": "$g(12)\\approx {{est|dp(4)}}$",
+    "steps": [
+     "$g(12)=g(12)-g(0)=\\displaystyle\\int_0^{12}g'(t)\\,dt$",
+     "$\\approx\\dfrac{3}{2}\\left[g'(0)+2\\left(g'(3)+g'(6)+g'(9)\\right)+g'(12)\\right]=\\dfrac{3}{2}\\left[0+2({{g3|dp(4)}}+{{g6|dp(4)}}+{{g9|dp(4)}})+{{g12|dp(4)}}\\right]$",
+     "$\\approx {{est|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "From the estimated value obtained in (b)(ii) and Figure 1, {{name}} claims that $g(12)>f(12)$. Do you agree? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "From Figure 1, the graph of $g'(t)$ is concave downwards for $0\\le t\\le 12$, so the trapezoidal rule underestimates: $g(12)>{{est|dp(4)}}$.",
+     "Since ${{est|dp(4)}}>{{f12|dp(4)}}=f(12)$, we have $g(12)>f(12)$. The claim is agreed."
+    ]
+   }
+  ]
+ }
+}

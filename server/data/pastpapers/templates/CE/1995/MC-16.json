@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\cos^2\\theta}{1+\\sin\\theta}-1=$",
+  "choices": [
+   "$-\\sin\\theta$",
+   "$\\sin\\theta$",
+   "$\\sin\\theta-2$",
+   "$-\\dfrac{\\sin\\theta(1-\\sin\\theta)}{1+\\sin\\theta}$",
+   "$\\dfrac{\\sin\\theta(1-\\sin\\theta)}{1+\\sin\\theta}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{\\cos^2\\theta}{1+\\sin\\theta}=\\dfrac{(1-\\sin\\theta)(1+\\sin\\theta)}{1+\\sin\\theta}=1-\\sin\\theta$",
+   "$1-\\sin\\theta-1=-\\sin\\theta$"
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a semicircle. $\\angle CAD=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -0.6428,
+     0.766
+    ],
+    "C": [
+     0.1736,
+     0.9848
+    ],
+    "D": [
+     1,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8865,
+      0.3854
+     ],
+     "to": [
+      -0.7777,
+      0.3346
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8651,
+      0.4314
+     ],
+     "to": [
+      -0.7563,
+      0.3806
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2746,
+      0.9268
+     ],
+     "to": [
+      -0.2436,
+      0.8108
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2256,
+      0.94
+     ],
+     "to": [
+      -0.1946,
+      0.824
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "B",
+     "to": "A",
+     "label": "25°"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$25^\\circ$",
+   "$40^\\circ$",
+   "$45^\\circ$",
+   "$50^\\circ$",
+   "$65^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$AB=BC$, so $\\angle BAC=\\angle BCA=25^\\circ$ and $\\angle ABC=130^\\circ$.",
+   "$\\angle ACD=90^\\circ$ (angle in a semicircle) and $\\angle ADC=180^\\circ-130^\\circ=50^\\circ$ (opp. ∠s, cyclic quad.)",
+   "$\\angle CAD=180^\\circ-90^\\circ-50^\\circ=40^\\circ$"
+  ]
+ }
+}

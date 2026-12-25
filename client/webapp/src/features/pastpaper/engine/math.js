@@ -4,7 +4,7 @@
  * the helpers documented in server/src/data/templateSpec.md.
  */
 import { create, all } from "mathjs";
-import { latexFraction, latexPoly, latexLinear, toNumber } from "./format.js";
+import { latexFraction, latexFracPoly, latexPoly, latexLinear, toNumber } from "./format.js";
 
 export const math = create(all, { number: "number", precision: 14 });
 
@@ -80,6 +80,7 @@ math.import(
     count: (L, v) => arr(L).filter((x) => x === toNumber(v)).length,
     range: (L) => Math.max(...arr(L)) - Math.min(...arr(L)),
     poly: (v, ...cs) => latexPoly(String(v), cs.map(toNumber)),
+    fpoly: (v, ...cs) => latexFracPoly(String(v), cs.map(toNumber)),
     linexp: (...args) => {
       const n = args.length / 2;
       return latexLinear(args.slice(0, n).map(String), args.slice(n).map(toNumber));

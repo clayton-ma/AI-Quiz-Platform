@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $f(x)=\\dfrac x{1-x}$, then $f\\left(\\dfrac1x\\right)f(-x)=$",
+  "choices": [
+   "$-\\dfrac12$",
+   "$-1$",
+   "$-\\dfrac{1-x}{1+x}$",
+   "$\\dfrac x{1-x^2}$",
+   "$\\dfrac x{x^2-1}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$f\\left(\\dfrac1x\\right)=\\dfrac{1/x}{1-1/x}=\\dfrac1{x-1}$; $f(-x)=\\dfrac{-x}{1+x}$",
+   "Product $=\\dfrac{-x}{(x-1)(x+1)}=\\dfrac x{1-x^2}$"
+  ]
+ }
+}

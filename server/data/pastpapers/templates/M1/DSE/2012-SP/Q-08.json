@@ -1,0 +1,46 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.2,
+     2.5
+    ],
+    "step": 0.1
+   },
+   "L3": {
+    "expr": "3*lam"
+   },
+   "q": {
+    "expr": "1 - poissoncdf(3*lam, 3)"
+   }
+  },
+  "original": {
+   "lam": 1.7
+  },
+  "stem": "The monthly number of traffic accidents occurred in a certain highway follows a Poisson distribution with mean ${{lam}}$. Assume that the monthly numbers of traffic accidents occurred in this highway are independent.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that at least four traffic accidents will occur in this highway in the first quarter of a certain year.",
+    "answer": "${{q|dp(4)}}$",
+    "steps": [
+     "The number of accidents in a quarter (3 months) follows a Poisson distribution with mean $3({{lam}})={{L3}}$.",
+     "P(at least 4) $=1-e^{-{{L3}}}\\left(1+{{L3}}+\\dfrac{ {{L3}}^2}{2!}+\\dfrac{ {{L3}}^3}{3!}\\right)\\approx {{q|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that there is exactly one quarter with at least four traffic accidents in a certain year.",
+    "answer": "${{4*q*(1-q)^3|dp(4)}}$",
+    "steps": [
+     "The number of quarters (out of 4) with at least four accidents follows a binomial distribution $B(4,\\ {{q|dp(4)}})$.",
+     "P(exactly one) $=C^4_1({{q|dp(4)}})(1-{{q|dp(4)}})^3\\approx {{4*q*(1-q)^3|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

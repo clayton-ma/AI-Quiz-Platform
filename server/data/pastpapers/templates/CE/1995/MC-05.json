@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac1{2+\\sqrt6}-\\dfrac1{2-\\sqrt6}=$",
+  "choices": [
+   "$-\\sqrt6$",
+   "$-\\dfrac{\\sqrt6}2$",
+   "$0$",
+   "$\\dfrac{\\sqrt6}2$",
+   "$\\sqrt6$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{(2-\\sqrt6)-(2+\\sqrt6)}{(2+\\sqrt6)(2-\\sqrt6)}=\\dfrac{-2\\sqrt6}{4-6}$",
+   "$=\\sqrt6$"
+  ]
+ }
+}

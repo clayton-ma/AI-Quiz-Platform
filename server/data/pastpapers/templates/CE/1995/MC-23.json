@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle, $POQR$ is a straight line. $TR$ is the tangent to the circle at $T$. $\\angle PRT=$",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P": [
+     -0.4226,
+     0.9063
+    ],
+    "Q": [
+     0.4226,
+     -0.9063
+    ],
+    "R": [
+     0.5517,
+     -1.1831
+    ],
+    "T": [
+     0.9063,
+     -0.4226
+    ]
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": [
+      1.2867,
+      0.3931
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "T"
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": [
+      1.1176,
+      0.0306
+     ],
+     "to": "P",
+     "label": "70°"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "T",
+     "to": "P"
+    }
+   ],
+   "labels": [
+    "O",
+    "P",
+    "Q",
+    "R",
+    "T"
+   ]
+  },
+  "choices": [
+   "$20^\\circ$",
+   "$35^\\circ$",
+   "$45^\\circ$",
+   "$50^\\circ$",
+   "$70^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Join $QT$. $\\angle PTQ=90^\\circ$ (angle in a semicircle).",
+   "Tangent–chord: $\\angle PQT=70^\\circ$, so $\\angle TQR=110^\\circ$; also $\\angle QTR=180^\\circ-70^\\circ-90^\\circ=20^\\circ$.",
+   "$\\angle PRT=180^\\circ-110^\\circ-20^\\circ=50^\\circ$"
+  ]
+ }
+}

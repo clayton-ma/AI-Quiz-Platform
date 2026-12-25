@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the function",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -40,
+    400,
+    -1.4,
+    1.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "cos(x*pi/360)",
+     "domain": [
+      0,
+      360
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      180,
+      -0.15
+     ],
+     "text": "180"
+    },
+    {
+     "type": "text",
+     "at": [
+      360,
+      -0.15
+     ],
+     "text": "360"
+    },
+    {
+     "type": "text",
+     "at": [
+      -15,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -18,
+      -1
+     ],
+     "text": "−1"
+    }
+   ]
+  },
+  "choices": [
+   "$y=\\cos\\dfrac{x^\\circ}2$",
+   "$y=\\dfrac12\\cos x^\\circ$",
+   "$y=\\cos x^\\circ$",
+   "$y=2\\cos x^\\circ$",
+   "$y=\\cos2x^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The graph goes from $1$ at $x=0$ to $0$ at $x=180$ and $-1$ at $x=360$: half a period over $360^\\circ$, so the period is $720^\\circ$ and the amplitude is $1$.",
+   "$y=\\cos\\dfrac{x^\\circ}2$"
+  ]
+ }
+}

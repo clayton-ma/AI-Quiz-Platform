@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0^\\circ\\le x\\le360^\\circ$, the number of points of intersection of the graphs $y=\\sin x$ and $y=\\tan x$ is",
+  "choices": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\sin x=\\dfrac{\\sin x}{\\cos x}\\Rightarrow\\sin x(\\cos x-1)=0$",
+   "$\\sin x=0$ or $\\cos x=1$: $x=0^\\circ,180^\\circ,360^\\circ$, so $3$ points."
+  ]
+ }
+}

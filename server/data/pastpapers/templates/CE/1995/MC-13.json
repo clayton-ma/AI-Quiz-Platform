@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the interest on $\\$P$ at $r\\%$ p.a. for $n$ years, compounded half-yearly.",
+  "choices": [
+   "$\\$P(1+2r\\%)^n-\\$P$",
+   "$\\$P(1+r\\%)^n-\\$P$",
+   "$\\$P(1+r\\%)^{2n}-\\$P$",
+   "$\\$P\\left(1+\\dfrac r2\\%\\right)^n-\\$P$",
+   "$\\$P\\left(1+\\dfrac r2\\%\\right)^{2n}-\\$P$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Half-yearly: the rate per period is $\\dfrac r2\\%$ and there are $2n$ periods.",
+   "Interest $=\\$P\\left(1+\\dfrac r2\\%\\right)^{2n}-\\$P$"
+  ]
+ }
+}

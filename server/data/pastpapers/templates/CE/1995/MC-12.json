@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $125^x=25^y$ and $x$, $y$ are non-zero, find $x:y$.",
+  "choices": [
+   "$1:25$",
+   "$1:5$",
+   "$2:3$",
+   "$3:2$",
+   "$5:1$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$5^{3x}=5^{2y}\\Rightarrow3x=2y$",
+   "$x:y=2:3$"
+  ]
+ }
+}

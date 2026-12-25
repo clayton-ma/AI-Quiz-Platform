@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\left(\\dfrac{a^6}{b^{12}}\\right)^{-\\frac23}$.",
+  "choices": [
+   "$\\dfrac{b^8}{a^4}$",
+   "$\\dfrac{b^{18}}{a^9}$",
+   "$\\dfrac{a^4}{b^8}$",
+   "$\\dfrac{a^9}{b^{18}}$",
+   "$\\dfrac1{a^4b^{12}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\left(\\dfrac{a^6}{b^{12}}\\right)^{-\\frac23}=\\dfrac{a^{-4}}{b^{-8}}=\\dfrac{b^8}{a^4}$"
+  ]
+ }
+}

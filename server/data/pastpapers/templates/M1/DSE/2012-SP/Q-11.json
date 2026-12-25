@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "name": {
+    "name": "female"
+   },
+   "T": {
+    "choice": [
+     20,
+     25,
+     40,
+     50
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "D": {
+    "choice": [
+     20,
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "N0": {
+    "int": [
+     5,
+     20
+    ]
+   },
+   "r": {
+    "expr": "1/T"
+   },
+   "k": {
+    "expr": "D/T"
+   },
+   "K": {
+    "expr": "D/c"
+   },
+   "Nmax": {
+    "expr": "D/c*log(1 + c*T*exp(-1)) + N0"
+   },
+   "H": {
+    "expr": "10*floor(Nmax/10)"
+   }
+  },
+  "original": {
+   "T": 25,
+   "c": 4,
+   "D": 50,
+   "N0": 10,
+   "name": "Mary"
+  },
+  "constraints": [
+   "Nmax - H > 1",
+   "H > N0"
+  ],
+  "stem": "The manager, {{name}}, of a theme park starts a promotion plan to increase **the daily number of visits** to the park. The rate of change of **the daily number of visits** to the park can be modelled by $$\\frac{dN}{dt}=\\frac{k({{T}}-t)}{e^{ {{r}}t}+{{c}}t}\\qquad(t\\ge 0),$$ where $N$ is **the daily number of visits** (in hundreds) recorded at the end of a day, $t$ is the number of days elapsed since the start of the plan and $k$ is a positive constant. {{name}} finds that at the start of the plan, $N={{N0}}$ and $\\dfrac{dN}{dt}={{D}}$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Let $v=1+{{c}}te^{-{{r}}t}$, find $\\dfrac{dv}{dt}$.",
+    "answer": "$\\dfrac{dv}{dt}={{c*r}}e^{-{{r}}t}({{T}}-t)$",
+    "steps": [
+     "$\\dfrac{dv}{dt}={{c}}e^{-{{r}}t}+{{c}}t(-{{r}})e^{-{{r}}t}={{c}}e^{-{{r}}t}(1-{{r}}t)={{c*r}}e^{-{{r}}t}({{T}}-t)$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 5,
+    "text": "Find the value of $k$, and hence express $N$ in terms of $t$.",
+    "answer": "$k={{k}}$; $N={{K}}\\ln(1+{{c}}te^{-{{r}}t})+{{N0}}$",
+    "steps": [
+     "At $t=0$: $\\dfrac{dN}{dt}=\\dfrac{k({{T}})}{1+0}={{D}}$, so $k={{k}}$.",
+     "$\\dfrac{dN}{dt}=\\dfrac{ {{k}}({{T}}-t)}{e^{ {{r}}t}(1+{{c}}te^{-{{r}}t})}=\\dfrac{ {{k}}({{T}}-t)e^{-{{r}}t}}{v}=\\dfrac{ {{k}} }{ {{c*r}} }\\cdot\\dfrac{1}{v}\\dfrac{dv}{dt}$",
+     "$N=\\displaystyle\\int {{K}}\\cdot\\frac{1}{v}\\frac{dv}{dt}\\,dt={{K}}\\ln v+C={{K}}\\ln(1+{{c}}te^{-{{r}}t})+C$",
+     "At $t=0$, $N={{N0}}$: ${{N0}}={{K}}\\ln 1+C$, so $C={{N0}}$ and $N={{K}}\\ln(1+{{c}}te^{-{{r}}t})+{{N0}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "When will **the daily number of visits** attain the greatest value?",
+    "answer": "At $t={{T}}$ (${{T}}$ days after the start of the plan)",
+    "steps": [
+     "$\\dfrac{dN}{dt}>0$ for $0\\le t<{{T}}$ and $\\dfrac{dN}{dt}<0$ for $t>{{T}}$ (the denominator is positive), so $N$ is greatest at $t={{T}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "{{name}} claims that there will be more than ${{H}}$ hundred visits on a certain day after the start of the plan. Do you agree? Explain your answer.",
+    "answer": "Yes: the greatest value is about ${{Nmax|dp(2)}}$ hundred $>{{H}}$ hundred",
+    "steps": [
+     "The greatest daily number of visits is $N\\big|_{t={{T}}}={{K}}\\ln(1+{{c*T}}e^{-1})+{{N0}}\\approx {{Nmax|dp(2)}}$ (hundred).",
+     "Since ${{Nmax|dp(2)}}>{{H}}$, the claim is agreed."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "{{name}}'s supervisor believes that **the daily number of visits** to the park will return to the original one at the start of the plan after a long period of time. Do you agree? Explain your answer. (Hint: $\\lim\\limits_{t\\to\\infty}te^{-{{r}}t}=0$.)",
+    "answer": "Yes: $N\\to {{N0}}$ as $t\\to\\infty$",
+    "steps": [
+     "$\\lim\\limits_{t\\to\\infty}N=\\lim\\limits_{t\\to\\infty}\\left[{{K}}\\ln(1+{{c}}te^{-{{r}}t})+{{N0}}\\right]={{K}}\\ln(1+0)+{{N0}}={{N0}}$",
+     "This is the number of visits at the start of the plan, so the supervisor is correct."
+    ]
+   }
+  ]
+ }
+}

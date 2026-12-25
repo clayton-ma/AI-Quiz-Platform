@@ -1,0 +1,152 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "choice": [
+     400,
+     500,
+     600,
+     800
+    ]
+   },
+   "a": {
+    "choice": [
+     60,
+     80,
+     100,
+     120,
+     150
+    ]
+   },
+   "k": {
+    "choice": [
+     0.2,
+     0.3
+    ]
+   },
+   "N1": {
+    "int": [
+     "floor(M/(1 + a*exp(-k*5)))-1",
+     "ceil(M/(1 + a*exp(-k*5)))"
+    ]
+   },
+   "N2": {
+    "int": [
+     "floor(M/(1 + a*exp(-k*10)))-1",
+     "ceil(M/(1 + a*exp(-k*10)))"
+    ]
+   },
+   "N3": {
+    "int": [
+     "floor(M/(1 + a*exp(-k*15)))-1",
+     "ceil(M/(1 + a*exp(-k*15)))"
+    ]
+   },
+   "N4": {
+    "int": [
+     "floor(M/(1 + a*exp(-k*20)))-1",
+     "ceil(M/(1 + a*exp(-k*20)))"
+    ]
+   },
+   "y1": {
+    "expr": "log(M/N1 - 1)"
+   },
+   "y2": {
+    "expr": "log(M/N2 - 1)"
+   },
+   "y3": {
+    "expr": "log(M/N3 - 1)"
+   },
+   "y4": {
+    "expr": "log(M/N4 - 1)"
+   },
+   "sl": {
+    "expr": "(-7.5*y1 - 2.5*y2 + 2.5*y3 + 7.5*y4)/125"
+   },
+   "ic": {
+    "expr": "(y1+y2+y3+y4)/4 - 12.5*sl"
+   },
+   "kh": {
+    "expr": "round(-sl, 1)"
+   },
+   "T": {
+    "expr": "10*round(M*0.054)"
+   },
+   "tt": {
+    "expr": "(ic - log(M/T - 1))/kh"
+   }
+  },
+  "original": {
+   "M": 500,
+   "a": 100,
+   "k": 0.2,
+   "N1": 13,
+   "N2": 34,
+   "N3": 83,
+   "N4": 175
+  },
+  "constraints": [
+   "N1 >= 3",
+   "N4 < M - 5",
+   "N1 < N2",
+   "N2 < N3",
+   "N3 < N4",
+   "abs(-sl - k) < 0.04",
+   "T > N4",
+   "T < M - 20"
+  ],
+  "stem": "The number $N$ of fish, which are infected by a certain disease in a pool, can be modelled by $$N=\\frac{ {{M}} }{1+ae^{-kt}},$$ where $a$, $k$ are positive constants and $t$ is the number of days elapsed since the outbreak of the disease. The values of $N$ when $t=5, 10, 15, 20$ are as follows:",
+  "table": {
+   "header": [
+    "$t$",
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "rows": [
+    [
+     "$N$",
+     "${{N1}}$",
+     "${{N2}}$",
+     "${{N3}}$",
+     "${{N4}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express $\\ln\\left(\\dfrac{ {{M}} }{N}-1\\right)$ as a linear function of $t$.",
+    "answer": "$\\ln\\left(\\dfrac{ {{M}} }{N}-1\\right)=-kt+\\ln a$",
+    "steps": [
+     "$\\dfrac{ {{M}} }{N}=1+ae^{-kt}$, so $\\dfrac{ {{M}} }{N}-1=ae^{-kt}$.",
+     "Taking logarithms: $\\ln\\left(\\dfrac{ {{M}} }{N}-1\\right)=-kt+\\ln a$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Estimate graphically the values of $a$ and $k$ (correct your answers to 1 decimal place).",
+    "answer": "$k\\approx {{kh|dp(1)}}$, $a\\approx {{exp(ic)|dp(1)}}$ (graphical estimates: nearby values are accepted)",
+    "steps": [
+     "At $t=5, 10, 15, 20$: $\\ln\\left(\\dfrac{ {{M}} }{N}-1\\right)\\approx {{y1|dp(2)}},\\ {{y2|dp(2)}},\\ {{y3|dp(2)}},\\ {{y4|dp(2)}}$.",
+     "Plot these against $t$: the points lie close to a straight line with slope $\\approx {{sl|dp(2)}}$ and vertical-axis intercept $\\approx {{ic|dp(2)}}$.",
+     "So $-k\\approx {{sl|dp(2)}}$, i.e. $k\\approx {{kh|dp(1)}}$, and $\\ln a\\approx {{ic|dp(2)}}$, i.e. $a\\approx e^{ {{ic|dp(2)}} }\\approx {{exp(ic)|dp(1)}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "How many days after the outbreak of the disease will the number of fish infected by the disease reach ${{T}}$?",
+    "answer": "About ${{ceil(tt)}}$ days (${{tt|dp(1)}}$ days)",
+    "steps": [
+     "$\\ln\\left(\\dfrac{ {{M}} }{ {{T}} }-1\\right)=-{{kh|dp(1)}}t+{{ic|dp(2)}}$",
+     "$t=\\dfrac{ {{ic|dp(2)}}-\\ln\\left(\\frac{ {{M}} }{ {{T}} }-1\\right)}{ {{kh|dp(1)}} }\\approx {{tt|dp(1)}}$, i.e. about ${{ceil(tt)}}$ days."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\angle ADE=\\angle ACB$. Find $x$.",
+  "figure": {
+   "width": 300,
+   "vary": false,
+   "points": {
+    "A": [
+     2.0521,
+     5.6382
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     12.6451,
+     0
+    ],
+    "D": [
+     0.684,
+     1.8794
+    ],
+    "E": [
+     3.8176,
+     4.6985
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.968,
+      3.8588
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.058,
+      1.0397
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.0348,
+      5.5684
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4313,
+      2.7493
+     ],
+     "text": "x"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "$4$",
+   "$8$",
+   "$10$",
+   "$12$",
+   "$16$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle ADE\\sim\\triangle ACB$ ($\\angle A$ common, $\\angle ADE=\\angle ACB$).",
+   "$\\dfrac{AD}{AC}=\\dfrac{AE}{AB}\\Rightarrow\\dfrac4{2+x}=\\dfrac26$",
+   "$2+x=12\\Rightarrow x=10$"
+  ]
+ }
+}

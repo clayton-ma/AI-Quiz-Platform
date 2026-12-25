@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the geometric mean of two positive numbers $a$ and $b$ is $10$, then $\\log a+\\log b=$",
+  "choices": [
+   "$\\dfrac12$",
+   "$1$",
+   "$2$",
+   "$10$",
+   "$100$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt{ab}=10\\Rightarrow ab=100$",
+   "$\\log a+\\log b=\\log100=2$"
+  ]
+ }
+}

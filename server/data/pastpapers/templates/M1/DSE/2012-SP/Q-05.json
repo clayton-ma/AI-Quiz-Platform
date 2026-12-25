@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mu": {
+    "int": [
+     500,
+     900
+    ],
+    "step": 10
+   },
+   "sig": {
+    "int": [
+     20,
+     60
+    ],
+    "step": 5
+   },
+   "n": {
+    "choice": [
+     16,
+     25,
+     36,
+     49,
+     64,
+     100
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     20
+    ]
+   },
+   "z": {
+    "expr": "d*sqrt(n)/sig"
+   }
+  },
+  "original": {
+   "mu": 640,
+   "sig": 40,
+   "n": 25,
+   "d": 10
+  },
+  "constraints": [
+   "isInteger(z*100)",
+   "z >= 0.5",
+   "z <= 2.5"
+  ],
+  "stem": "A manufacturer produces a large batch of light bulbs, with a mean lifetime of ${{mu}}$ hours and a standard deviation of ${{sig}}$ hours. A random sample of ${{n}}$ bulbs is taken.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "text": "Find the probability that the sample mean lifetime of the ${{n}}$ bulbs is greater than ${{mu-d}}$ hours.",
+    "answer": "${{0.5 + ztable(z)|dp(4)}}$",
+    "steps": [
+     "The sample mean $\\bar X$ is approximately $N\\left({{mu}},\\ \\dfrac{ {{sig}}^2}{ {{n}} }\\right)$, so its standard deviation is $\\dfrac{ {{sig}} }{\\sqrt{ {{n}} }}={{sig/sqrt(n)}}$.",
+     "$P(\\bar X>{{mu-d}})=P\\left(Z>\\dfrac{ {{mu-d}}-{{mu}} }{ {{sig/sqrt(n)}} }\\right)=P(Z>-{{z|dp(2)}})$",
+     "$=0.5+{{ztable(z)|dp(4)}}={{0.5 + ztable(z)|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

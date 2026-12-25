@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $BDC$ is a straight line. Arrange $AD$, $BD$ and $DC$ in ascending order of magnitude.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     2.6309,
+     2.5406
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "D": [
+     2.5866,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "44°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "label": "47°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "B",
+     "label": "91°"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "choices": [
+   "$AD<BD<DC$",
+   "$AD<DC<BD$",
+   "$DC<AD<BD$",
+   "$DC<BD<AD$",
+   "$BD<AD<DC$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "In $\\triangle ABD$: $\\angle BAD=180^\\circ-44^\\circ-91^\\circ=45^\\circ>44^\\circ$, so $BD>AD$.",
+   "In $\\triangle ADC$: $\\angle ADC=89^\\circ$, $\\angle DAC=180^\\circ-89^\\circ-47^\\circ=44^\\circ<47^\\circ$, so $DC<AD$.",
+   "$DC<AD<BD$"
+  ]
+ }
+}

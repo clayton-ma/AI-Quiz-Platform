@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=AC$ and $AD=AE$. $\\angle DAC=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     2.8563
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     1.2347,
+     0
+    ],
+    "E": [
+     3.6961,
+     0.434
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "55°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "E",
+     "label": "10°"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "choices": [
+   "$45^\\circ$",
+   "$50^\\circ$",
+   "$55^\\circ$",
+   "$60^\\circ$",
+   "$65^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle C=55^\\circ$, $\\angle BAC=70^\\circ$. Let $\\angle BAD=y$, so $\\angle DAE=70^\\circ-y$.",
+   "$\\angle ADE=\\dfrac{180^\\circ-(70^\\circ-y)}2=55^\\circ+\\dfrac y2$ and $\\angle ADC=55^\\circ+y$ (ext. ∠).",
+   "$55^\\circ+\\dfrac y2+10^\\circ=55^\\circ+y\\Rightarrow y=20^\\circ$, so $\\angle DAC=50^\\circ$"
+  ]
+ }
+}

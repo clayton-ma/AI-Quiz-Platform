@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "a": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "m": {
+    "expr": "3*k*a^2"
+   },
+   "y0": {
+    "expr": "k*a^3 + c"
+   },
+   "b0": {
+    "expr": "c - 2*k*a^3"
+   }
+  },
+  "original": {
+   "k": 1,
+   "c": 7,
+   "a": 2
+  },
+  "stem": "$L$ is the tangent to the curve $C:\\ y={{k|coef}}x^3+{{c}}$ at $x={{a}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the equation of the tangent $L$.",
+    "answer": "$y={{m}}x{{b0|signed}}$",
+    "steps": [
+     "$\\dfrac{dy}{dx}={{3*k|coef}}x^2$; at $x={{a}}$, the slope is ${{m}}$ and $y={{y0}}$.",
+     "$L:\\ y-{{y0}}={{m}}(x-{{a}})$, i.e. $y={{m}}x{{b0|signed}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Using the result of (a), find the area bounded by the $y$-axis, the tangent $L$ and the curve $C$.",
+    "answer": "${{3*k*a^4/4|frac}}$",
+    "steps": [
+     "For $0\\le x\\le {{a}}$ the curve lies above the tangent, so the area is $\\displaystyle\\int_0^{ {{a}} }\\left[({{k|coef}}x^3+{{c}})-({{m}}x{{b0|signed}})\\right]dx=\\int_0^{ {{a}} }\\left({{k|coef}}x^3-{{m}}x+{{2*k*a^3}}\\right)dx$",
+     "$=\\left[{{k/4|frac}}x^4-{{m/2|frac}}x^2+{{2*k*a^3}}x\\right]_0^{ {{a}} }={{k*a^4/4|frac}}-{{m*a^2/2|frac}}+{{2*k*a^4}}={{3*k*a^4/4|frac}}$"
+    ]
+   }
+  ]
+ }
+}

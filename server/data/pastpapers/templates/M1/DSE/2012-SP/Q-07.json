@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "x1": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "p1": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "p2": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "p3": {
+    "expr": "10 - p1 - p2"
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "EX": {
+    "expr": "(x1*p1 + (x1+1)*p2 + (x1+2)*p3)/10"
+   },
+   "EX2": {
+    "expr": "(x1^2*p1 + (x1+1)^2*p2 + (x1+2)^2*p3)/10"
+   }
+  },
+  "original": {
+   "x1": 1,
+   "p1": 1,
+   "p2": 6,
+   "c": 3,
+   "b": 2
+  },
+  "constraints": [
+   "p3 >= 1"
+  ],
+  "stem": "The random variable $X$ has probability distribution $P(X=x)$ for $x={{x1}}$, ${{x1+1}}$ and ${{x1+2}}$ as shown in the following table.",
+  "table": {
+   "header": [
+    "$x$",
+    "${{x1}}$",
+    "${{x1+1}}$",
+    "${{x1+2}}$"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p1/10}}$",
+     "${{p2/10}}$",
+     "${{p3/10}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate $E(X)$.",
+    "answer": "${{EX}}$",
+    "steps": [
+     "$E(X)={{x1}}({{p1/10}})+{{x1+1}}({{p2/10}})+{{x1+2}}({{p3/10}})={{EX}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Calculate $\\mathrm{Var}({{c}}-{{b}}X)$.",
+    "answer": "${{b^2*(EX2-EX^2)}}$",
+    "steps": [
+     "$E(X^2)={{x1}}^2({{p1/10}})+{{x1+1}}^2({{p2/10}})+{{x1+2}}^2({{p3/10}})={{EX2}}$",
+     "$\\mathrm{Var}(X)=E(X^2)-[E(X)]^2={{EX2}}-{{EX}}^2={{EX2-EX^2}}$",
+     "$\\mathrm{Var}({{c}}-{{b}}X)=(-{{b}})^2\\,\\mathrm{Var}(X)={{b^2}}({{EX2-EX^2}})={{b^2*(EX2-EX^2)}}$"
+    ]
+   }
+  ]
+ }
+}

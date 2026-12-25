@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equation of the straight line $L$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -1,
+    8,
+    -1.5,
+    6.5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "L": [
+     7.5,
+     4.5
+    ]
+   },
+   "labels": [
+    "L"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -1
+     ],
+     "to": [
+      7.5,
+      4.5
+     ]
+    },
+    {
+     "type": "angle",
+     "at": [
+      3,
+      0
+     ],
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      2
+     ],
+     "label": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.4
+     ],
+     "text": "3"
+    }
+   ]
+  },
+  "choices": [
+   "$x-3=0$",
+   "$x-y-3=0$",
+   "$x-y+3=0$",
+   "$x+y-3=0$",
+   "$x+y+3=0$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Slope $=\\tan45^\\circ=1$ and the line passes through $(3,0)$.",
+   "$y=x-3\\Rightarrow x-y-3=0$"
+  ]
+ }
+}

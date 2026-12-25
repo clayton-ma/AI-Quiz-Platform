@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equation of the circle is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "view": [
+    -5.2,
+    1.6,
+    -1.6,
+    4.1
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      -2,
+      1
+     ],
+     "r": 2.2361
+    },
+    {
+     "type": "text",
+     "at": [
+      -4.2,
+      -0.35
+     ],
+     "text": "−4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      2.2
+     ],
+     "text": "2"
+    }
+   ]
+  },
+  "choices": [
+   "$x^2+y^2-5=0$",
+   "$x^2+y^2-2x+y=0$",
+   "$x^2+y^2+2x-y=0$",
+   "$x^2+y^2-4x+2y=0$",
+   "$x^2+y^2+4x-2y=0$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The circle passes through $(0,0)$, $(-4,0)$ and $(0,2)$: $x^2+y^2+Dx+Ey=0$.",
+   "$(-4,0)$: $16-4D=0\\Rightarrow D=4$; $(0,2)$: $4+2E=0\\Rightarrow E=-2$",
+   "$x^2+y^2+4x-2y=0$"
+  ]
+ }
+}

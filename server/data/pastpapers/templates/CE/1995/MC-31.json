@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In a shooting game, the probability that A will hit a target is $\\dfrac35$ and the probability that B will hit it is $\\dfrac23$. If each fires once, what is the probability that they will both miss the target?",
+  "choices": [
+   "$\\dfrac13$",
+   "$\\dfrac14$",
+   "$\\dfrac25$",
+   "$\\dfrac2{15}$",
+   "$\\dfrac{11}{15}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "P(both miss) $=\\left(1-\\dfrac35\\right)\\left(1-\\dfrac23\\right)=\\dfrac25\\times\\dfrac13=\\dfrac2{15}$"
+  ]
+ }
+}

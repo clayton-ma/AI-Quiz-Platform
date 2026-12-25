@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Round off the number $0.044449$ to $3$ significant figures.",
+  "choices": [
+   "$0.04$",
+   "$0.044$",
+   "$0.045$",
+   "$0.0444$",
+   "$0.0445$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The first three significant figures are $4,4,4$; the next digit is $4<5$, so round down.",
+   "$0.044449\\approx0.0444$"
+  ]
+ }
+}

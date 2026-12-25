@@ -1,0 +1,144 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     4,
+     4.5,
+     5
+    ]
+   },
+   "L": {
+    "list": [
+     150,
+     245
+    ],
+    "length": 9
+   },
+   "xb": {
+    "expr": "sum(L)/90"
+   },
+   "mu": {
+    "real": [
+     17.5,
+     19.5
+    ],
+    "step": 0.1
+   },
+   "dd": {
+    "real": [
+     0.5,
+     1.5
+    ],
+    "step": 0.1
+   },
+   "z1": {
+    "expr": "round(dd*5/sig, 2)"
+   },
+   "W": {
+    "int": [
+     24,
+     27
+    ]
+   },
+   "z2": {
+    "expr": "round((W - mu)/sig, 2)"
+   },
+   "p": {
+    "expr": "0.5 - ztable(z2)"
+   },
+   "q8": {
+    "expr": "(1-p)^8 + 8*p*(1-p)^7"
+   },
+   "p10": {
+    "expr": "9*p^2*(1-p)^8"
+   }
+  },
+  "original": {
+   "sig": 4.5,
+   "L": [
+    160,
+    183,
+    152,
+    178,
+    195,
+    159,
+    186,
+    225,
+    236
+   ],
+   "mu": 18.7,
+   "dd": 0.9,
+   "W": 25
+  },
+  "constraints": [
+   "z2 >= 1",
+   "z2 <= 2.2",
+   "z1 >= 0.5",
+   "z1 <= 2",
+   "abs(xb - mu) < 2"
+  ],
+  "stem": "The Body Mass Index (BMI) value (in kg/m$^2$) of children aged 12 in a city are assumed to follow a normal distribution with mean $\\mu$ kg/m$^2$ and standard deviation ${{sig}}$ kg/m$^2$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "A random sample of nine children aged 12 is drawn and their BMI values (in kg/m$^2$) are recorded as follows: $${{L[1]/10|dp(1)}},\\ {{L[2]/10|dp(1)}},\\ {{L[3]/10|dp(1)}},\\ {{L[4]/10|dp(1)}},\\ {{L[5]/10|dp(1)}},\\ {{L[6]/10|dp(1)}},\\ {{L[7]/10|dp(1)}},\\ {{L[8]/10|dp(1)}},\\ {{L[9]/10|dp(1)}}$$ Find an unbiased estimate for $\\mu$.",
+    "answer": "${{xb|sf(4)}}$",
+    "steps": [
+     "An unbiased estimate for $\\mu$ is the sample mean $\\bar x=\\dfrac{ {{sum(L)/10|dp(1)}} }{9}\\approx {{xb|sf(4)}}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Construct a $95\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{xb - 1.96*sig/3|dp(2)}},\\ {{xb + 1.96*sig/3|dp(2)}})$",
+    "steps": [
+     "A $95\\%$ confidence interval is $\\left(\\bar x-1.96\\cdot\\dfrac{ {{sig}} }{\\sqrt 9},\\ \\bar x+1.96\\cdot\\dfrac{ {{sig}} }{\\sqrt 9}\\right)$",
+     "$=({{xb - 1.96*sig/3|dp(2)}},\\ {{xb + 1.96*sig/3|dp(2)}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Assume $\\mu={{mu}}$. If a random sample of 25 children aged 12 is drawn and their BMI values are recorded, find the probability that the sample mean is less than ${{mu-dd|dp(1)}}$ kg/m$^2$.",
+    "answer": "${{0.5 - ztable(z1)|dp(4)}}$",
+    "steps": [
+     "$\\bar X\\sim N\\left({{mu}},\\ \\dfrac{ {{sig}}^2}{25}\\right)$, so its standard deviation is $\\dfrac{ {{sig}} }{5}={{sig/5}}$.",
+     "$P(\\bar X<{{mu-dd|dp(1)}})=P\\left(Z<\\dfrac{ {{mu-dd|dp(1)}}-{{mu}} }{ {{sig/5}} }\\right)\\approx P(Z<-{{z1|dp(2)}})=0.5-{{ztable(z1)|dp(4)}}={{0.5 - ztable(z1)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "A child aged 12 having a BMI value greater than ${{W}}$ kg/m$^2$ is said to be *overweight*. Children aged 12 are randomly selected one after another and their BMI values are recorded until two *overweight* children are found. Assume that $\\mu={{mu}}$. Find the probability that a selected child is *overweight*.",
+    "answer": "${{p|dp(4)}}$",
+    "steps": [
+     "$P(X>{{W}})=P\\left(Z>\\dfrac{ {{W}}-{{mu}} }{ {{sig}} }\\right)\\approx P(Z>{{z2|dp(2)}})=0.5-{{ztable(z2)|dp(4)}}={{p|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Find the probability that more than eight children have to be selected in this sampling process.",
+    "answer": "${{q8|dp(4)}}$",
+    "steps": [
+     "More than eight children are needed exactly when at most one of the first eight children is overweight.",
+     "Probability $=(1-{{p|dp(4)}})^8+C^8_1({{p|dp(4)}})(1-{{p|dp(4)}})^7\\approx {{q8|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 3,
+    "text": "Given that more than eight children will be selected in this sampling process, find the probability that exactly ten children are selected.",
+    "answer": "${{p10/q8|dp(4)}}$",
+    "steps": [
+     "P(exactly ten selected) $=$ P(one overweight among the first nine, and the tenth overweight) $=C^9_1({{p|dp(4)}})^2(1-{{p|dp(4)}})^8\\approx {{p10|dp(4)}}$",
+     "Exactly ten selected implies more than eight selected, so the required probability $=\\dfrac{ {{p10|dp(4)}} }{ {{q8|dp(4)}} }\\approx {{p10/q8|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

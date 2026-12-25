@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following must be true?",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     2.1512,
+     0.6577
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "B",
+     "label": "150°"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.0756,
+      0.5788
+     ],
+     "text": "c"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.7256,
+      0.5788
+     ],
+     "text": "b"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.3
+     ],
+     "text": "a"
+    }
+   ],
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "choices": [
+   "$a^2=b^2+c^2-\\sqrt3bc$",
+   "$a^2=b^2+c^2-bc$",
+   "$a^2=b^2+c^2+\\dfrac{\\sqrt3}2bc$",
+   "$a^2=b^2+c^2+bc$",
+   "$a^2=b^2+c^2+\\sqrt3bc$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Cosine formula: $a^2=b^2+c^2-2bc\\cos150^\\circ$",
+   "$\\cos150^\\circ=-\\dfrac{\\sqrt3}2$, so $a^2=b^2+c^2+\\sqrt3bc$"
+  ]
+ }
+}

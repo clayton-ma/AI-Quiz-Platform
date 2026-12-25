@@ -4,6 +4,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { evaluate } from "./math.js";
+import { applyFilter } from "./format.js";
 
 const near = (a, b, eps = 1e-6) => assert.ok(Math.abs(a - b) < eps, `${a} != ${b}`);
 
@@ -25,4 +26,11 @@ test("binomial, Poisson and geometric probabilities", () => {
   near(evaluate("poissonpdf(2, 3)"), (Math.exp(-2) * 8) / 6);
   near(evaluate("poissoncdf(2, 1)"), 3 * Math.exp(-2));
   near(evaluate("geompdf(0.2, 3)"), 0.128);
+});
+
+test("fraction polynomials and signed fractions", () => {
+  assert.equal(evaluate('fpoly("x", 1, -9/2, 0, 3)'), "x^{3}-\\frac{9}{2}x^{2}+3");
+  assert.equal(evaluate('fpoly("x", -1, 1/3)'), "-x+\\frac{1}{3}");
+  assert.equal(applyFilter(-1.5, "sfrac"), "-\\frac{3}{2}");
+  assert.equal(applyFilter(4, "sfrac"), "+4");
 });
