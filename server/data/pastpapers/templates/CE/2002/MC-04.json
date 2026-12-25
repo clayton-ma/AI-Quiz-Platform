@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a<0$ and $b>0$, which of the following may represent the graph of $y=ax+b$?",
+  "choices": [
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x + 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "x - 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-x - 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "text": "",
+    "figure": {
+     "width": 140,
+     "vary": false,
+     "view": [
+      -3,
+      3,
+      -3,
+      3
+     ],
+     "axes": {
+      "x": "x",
+      "y": "y",
+      "origin": "O",
+      "ticks": 0
+     },
+     "items": [
+      {
+       "type": "function",
+       "y": "-x + 1",
+       "domain": [
+        -2.8,
+        2.8
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The slope $a<0$: the line slopes downwards.",
+   "The $y$-intercept $b>0$: it cuts the positive $y$-axis. That is D."
+  ]
+ }
+}

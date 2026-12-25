@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The cost price of a toy is $\\$100$ and the marked price is $\\$140$. If the toy is sold at $10\\%$ discount of the marked price, the profit is",
+  "choices": [
+   "$\\$26$.",
+   "$\\$30$.",
+   "$\\$36$.",
+   "$\\$50$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Selling price $=140\\times0.9=\\$126$",
+   "Profit $=126-100=\\$26$"
+  ]
+ }
+}

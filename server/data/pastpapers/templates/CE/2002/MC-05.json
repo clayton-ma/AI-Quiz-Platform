@@ -1,0 +1,63 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of $y=x^2+bx+c$. Find $b$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.8,
+    4.8,
+    -1,
+    7.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "x^2 - 5*x + 6",
+     "domain": [
+      0,
+      4.7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.05,
+      -0.55
+     ],
+     "text": "3"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{-11}{2}$",
+   "$-5$",
+   "$5$",
+   "$\\dfrac{11}{2}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The graph passes through $(0,6)$, so $c=6$.",
+   "It passes through $(3,0)$: $9+3b+6=0\\Rightarrow b=-5$"
+  ]
+ }
+}

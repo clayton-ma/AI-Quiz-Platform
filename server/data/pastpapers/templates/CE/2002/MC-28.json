@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the semicircle $ABCD$ and $BC\\parallel AD$. If $\\angle COD=42^\\circ$, then $x=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -2,
+     0
+    ],
+    "B": [
+     -1.4863,
+     1.3383
+    ],
+    "C": [
+     1.4863,
+     1.3383
+    ],
+    "D": [
+     2,
+     0
+    ],
+    "I": [
+     0.5978,
+     0.5383
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 2,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      0.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4863,
+      1.3383
+     ],
+     "to": [
+      0.1486,
+      1.3383
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.3383
+     ],
+     "to": [
+      1.4863,
+      1.3383
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "D",
+     "to": "C",
+     "label": "42°"
+    },
+    {
+     "type": "angle",
+     "at": "I",
+     "from": "D",
+     "to": "C",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$48^\\circ$.",
+   "$63^\\circ$.",
+   "$84^\\circ$.",
+   "$90^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle CBD=\\dfrac12\\angle COD=21^\\circ$ ($\\angle$ at centre twice $\\angle$ at circumference).",
+   "$\\angle BCO=\\angle COD=42^\\circ$ (alt. $\\angle$s, $BC\\parallel AD$).",
+   "$x$ is an exterior angle of the triangle formed by $B$, $C$ and the intersection: $x=21^\\circ+42^\\circ=63^\\circ$."
+  ]
+ }
+}

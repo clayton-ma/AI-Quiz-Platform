@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$P$ and $Q$ are two right cylindrical vessels each containing some water. The two vessels are placed on the same horizontal surface. The internal base radii of $P$ and $Q$ are in the ratio $1:3$. $A$ and $B$ are two cubes with sides in the ratio $1:2$. $A$ and $B$ are put into $P$ and $Q$ respectively. Suppose both cubes are totally immersed in water without any overflow. If the rise in water level in $P$ is $1\\text{ cm}$, then the rise in water level in $Q$ is",
+  "choices": [
+   "$\\dfrac23\\text{ cm}$.",
+   "$\\dfrac98\\text{ cm}$.",
+   "$\\dfrac89\\text{ cm}$.",
+   "$\\dfrac8{27}\\text{ cm}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Volumes of the cubes are in the ratio $1^3:2^3=1:8$; base areas of the vessels are in the ratio $1^2:3^2=1:9$.",
+   "Rise = volume ÷ base area, so the rises are in the ratio $\\dfrac11:\\dfrac89$.",
+   "Rise in $Q=\\dfrac89\\text{ cm}$"
+  ]
+ }
+}

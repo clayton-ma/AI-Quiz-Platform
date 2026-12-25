@@ -1,0 +1,103 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $OCD$ and $OAB$ are two sectors. The length of $\\overset{\\frown}{AB}$ is",
+  "figure": {
+   "width": 250,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     4,
+     6.9282
+    ],
+    "B": [
+     -4,
+     6.9282
+    ],
+    "C": [
+     3,
+     5.1962
+    ],
+    "D": [
+     -3,
+     5.1962
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "B"
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 6,
+     "from": 60,
+     "to": 120
+    },
+    {
+     "type": "arc",
+     "center": "O",
+     "r": 8,
+     "from": 60,
+     "to": 120
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "B",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      5.4
+     ],
+     "text": "2π cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      6.0622
+     ],
+     "text": "2 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac83\\pi\\text{ cm}$.",
+   "$\\dfrac{10}3\\pi\\text{ cm}$.",
+   "$(2\\pi+2)\\text{ cm}$.",
+   "$4\\pi\\text{ cm}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\overset{\\frown}{CD}=OC\\times\\dfrac{\\pi}{3}=2\\pi\\Rightarrow OC=6\\text{ cm}$",
+   "$OA=6+2=8\\text{ cm}$",
+   "$\\overset{\\frown}{AB}=8\\times\\dfrac{\\pi}{3}=\\dfrac83\\pi\\text{ cm}$"
+  ]
+ }
+}

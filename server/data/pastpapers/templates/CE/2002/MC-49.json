@@ -1,0 +1,170 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a rectangular block with a square base $ABCD$. Find $\\angle FBH$ correct to the nearest degree.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "view3d": {
+    "turn": -25,
+    "tilt": 0.3
+   },
+   "points": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     2,
+     0,
+     0
+    ],
+    "C": [
+     2,
+     2,
+     0
+    ],
+    "D": [
+     0,
+     2,
+     0
+    ],
+    "F": [
+     0,
+     0,
+     3.4641
+    ],
+    "G": [
+     2,
+     0,
+     3.4641
+    ],
+    "H": [
+     2,
+     2,
+     3.4641
+    ],
+    "E": [
+     0,
+     2,
+     3.4641
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "H"
+    },
+    {
+     "type": "segment",
+     "from": "H",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "H"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "G",
+     "to": "F",
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "H",
+     "to": "G",
+     "label": "30°"
+    }
+   ]
+  },
+  "choices": [
+   "$21^\\circ$",
+   "$41^\\circ$",
+   "$45^\\circ$",
+   "$60^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let $AB=BC=1$. In the right-angled $\\triangle FGB$ ($FG=1$), $\\angle FBG=30^\\circ$ gives $BF=\\dfrac{1}{\\sin30^\\circ}=2$. In the right-angled $\\triangle HGB$ ($GH=1$), $\\angle GBH=30^\\circ$ gives $BH=2$.",
+   "$FH$ is the diagonal of the square top: $FH=\\sqrt2$.",
+   "$\\cos\\angle FBH=\\dfrac{2^2+2^2-(\\sqrt2)^2}{2(2)(2)}=\\dfrac34\\Rightarrow\\angle FBH\\approx41^\\circ$"
+  ]
+ }
+}

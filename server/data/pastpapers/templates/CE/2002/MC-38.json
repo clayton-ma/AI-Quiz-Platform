@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The remainder when $x^2+ax+b$ is divided by $x+2$ is $-4$. The remainder when $ax^2+bx+1$ is divided by $x-2$ is $9$. The value of $a$ is",
+  "choices": [
+   "$-3$.",
+   "$-1$.",
+   "$1$.",
+   "$3$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$4-2a+b=-4\\Rightarrow b=2a-8$",
+   "$4a+2b+1=9\\Rightarrow4a+2b=8$",
+   "$4a+4a-16=8\\Rightarrow a=3$"
+  ]
+ }
+}

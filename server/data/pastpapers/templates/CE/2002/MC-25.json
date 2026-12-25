@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AC=3AB$. Find $AB$ correct to 3 significant figures.",
+  "figure": {
+   "width": 130,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.414,
+     0
+    ],
+    "C": [
+     1.414,
+     4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1,
+      2
+     ],
+     "text": "4 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$1.26\\text{ cm}$",
+   "$1.41\\text{ cm}$",
+   "$1.79\\text{ cm}$",
+   "$2.83\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "By Pythagoras' theorem, $(3AB)^2=AB^2+4^2$.",
+   "$8AB^2=16\\Rightarrow AB=\\sqrt2\\approx1.41\\text{ cm}$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "It is given that $y$ varies inversely as $x$. If $x$ is increased by $50\\%$, then $y$ is decreased by",
+  "choices": [
+   "$33\\frac13\\%$.",
+   "$50\\%$.",
+   "$66\\frac23\\%$.",
+   "$100\\%$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y=\\dfrac kx$. New $y=\\dfrac{k}{1.5x}=\\dfrac23y$.",
+   "Decrease $=\\dfrac13=33\\frac13\\%$"
+  ]
+ }
+}

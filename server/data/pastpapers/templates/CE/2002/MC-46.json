@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\sin\\theta=\\dfrac35$ and $\\theta$ lies in the first quadrant, then $\\sin(90^\\circ-\\theta)+\\sin(180^\\circ+\\theta)=$",
+  "choices": [
+   "$\\dfrac15$.",
+   "$\\dfrac{-1}5$.",
+   "$\\dfrac75$.",
+   "$\\dfrac{-7}5$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\cos\\theta=\\dfrac45$ (first quadrant).",
+   "$\\sin(90^\\circ-\\theta)+\\sin(180^\\circ+\\theta)=\\cos\\theta-\\sin\\theta=\\dfrac45-\\dfrac35=\\dfrac15$"
+  ]
+ }
+}

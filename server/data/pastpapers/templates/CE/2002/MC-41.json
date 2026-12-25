@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows part of a page torn off from a mathematics book. According to the information shown, which of the following is a root of the equation $f(x)=0$?\n**Solution** Let $f(x)=$ …, $\\because$ $f(0)=$ …\n$\\therefore$ $f(x)=0$ has only one root between $0$ and $1$. Using the method of bisection,",
+  "table": {
+   "header": [
+    "Interval ($a<x<b$)",
+    "Mid-value ($m$)",
+    "Sign of $f(m)$"
+   ],
+   "rows": [
+    [
+     "$0<x<1$",
+     "$0.5$",
+     "$+$"
+    ],
+    [
+     "$\\_\\_<x<1$",
+     "",
+     "$+$"
+    ],
+    [
+     "",
+     "",
+     "$-$"
+    ],
+    [
+     "",
+     "",
+     "$-$"
+    ]
+   ]
+  },
+  "choices": [
+   "$0.6$ (correct to 1 decimal place)",
+   "$0.7$ (correct to 1 decimal place)",
+   "$0.8$ (correct to 1 decimal place)",
+   "$0.9$ (correct to 1 decimal place)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$f(0.5)>0$ and the next interval is $0.5<x<1$, so $f(1)<0$.",
+   "$f(0.75)>0\\Rightarrow0.75<x<1$; $f(0.875)<0\\Rightarrow0.75<x<0.875$; $f(0.8125)<0\\Rightarrow0.75<x<0.8125$.",
+   "Every number in $0.75<x<0.8125$ is $0.8$ correct to 1 decimal place."
+  ]
+ }
+}

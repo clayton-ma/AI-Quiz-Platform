@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following equations has/have equal roots?\nI. $x^2=x$\nII. $x^2+2x+1=0$\nIII. $(x+3)^2=1$",
+  "choices": [
+   "II only",
+   "III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $x(x-1)=0\\Rightarrow x=0$ or $1$ (distinct).",
+   "II: $(x+1)^2=0\\Rightarrow x=-1$ (equal roots).",
+   "III: $x+3=\\pm1\\Rightarrow x=-2$ or $-4$ (distinct). Only II."
+  ]
+ }
+}

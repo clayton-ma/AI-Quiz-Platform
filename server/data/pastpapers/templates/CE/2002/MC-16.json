@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AC=$",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5,
+     0
+    ],
+    "C": [
+     3.7602,
+     5.3701
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "55°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "A",
+     "to": "B",
+     "label": "48°"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.5
+     ],
+     "text": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac{x\\sin77^\\circ}{\\sin48^\\circ}$.",
+   "$\\dfrac{x\\sin55^\\circ}{\\sin48^\\circ}$.",
+   "$\\dfrac{x\\sin48^\\circ}{\\sin77^\\circ}$.",
+   "$\\dfrac{x\\sin77^\\circ}{\\sin55^\\circ}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\angle B=180^\\circ-55^\\circ-48^\\circ=77^\\circ$",
+   "Sine formula: $\\dfrac{AC}{\\sin B}=\\dfrac{AB}{\\sin C}\\Rightarrow AC=\\dfrac{x\\sin77^\\circ}{\\sin48^\\circ}$"
+  ]
+ }
+}

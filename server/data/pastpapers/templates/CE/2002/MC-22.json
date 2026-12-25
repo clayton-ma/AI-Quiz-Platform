@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $45^\\circ<\\theta<90^\\circ$, which of the following must be true?\nI. $\\tan\\theta>\\sin\\theta$\nII. $\\tan\\theta>\\cos\\theta$\nIII. $\\cos\\theta>\\sin\\theta$",
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}$ with $0<\\cos\\theta<1$, so $\\tan\\theta>\\sin\\theta$.",
+   "II: $\\tan\\theta>1>\\cos\\theta$.",
+   "III: for $\\theta>45^\\circ$, $\\sin\\theta>\\cos\\theta$, so III is false."
+  ]
+ }
+}

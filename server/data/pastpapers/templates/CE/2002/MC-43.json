@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the geometric mean of two positive numbers $a$ and $b$ is $100$, then the arithmetic mean of $\\log a$ and $\\log b$ is",
+  "choices": [
+   "$\\dfrac12$.",
+   "$1$.",
+   "$2$.",
+   "$10$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\sqrt{ab}=100\\Rightarrow ab=10^4$",
+   "$\\dfrac{\\log a+\\log b}{2}=\\dfrac{\\log(ab)}{2}=\\dfrac42=2$"
+  ]
+ }
+}

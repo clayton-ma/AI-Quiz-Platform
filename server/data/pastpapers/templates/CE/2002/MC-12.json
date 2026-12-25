@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The simple interest on a sum of money at $r\\%$ p.a. for $4$ years is equal to the compound interest on the same amount at $4\\%$ p.a. for $4$ years compounded half-yearly. The value of $r$, correct to 2 significant figures, is",
+  "choices": [
+   "$2.1$.",
+   "$4.2$.",
+   "$4.3$.",
+   "$9.2$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Compound interest on $\\$1$: $(1.02)^8-1\\approx0.17166$",
+   "Simple interest on $\\$1$: $\\dfrac{4r}{100}$",
+   "$r=\\dfrac{100\\times0.17166}{4}\\approx4.3$"
+  ]
+ }
+}

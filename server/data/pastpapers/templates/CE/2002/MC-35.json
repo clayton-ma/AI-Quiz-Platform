@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two numbers are drawn randomly from five cards numbered $3$, $4$, $5$, $6$ and $7$ respectively. Find the probability that the product of the numbers drawn is even.",
+  "choices": [
+   "$\\dfrac35$",
+   "$\\dfrac1{10}$",
+   "$\\dfrac7{10}$",
+   "$\\dfrac{16}{25}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The product is odd only when both numbers are odd (from $3,5,7$).",
+   "P(both odd) $=\\dfrac35\\times\\dfrac24=\\dfrac3{10}$",
+   "P(even product) $=1-\\dfrac3{10}=\\dfrac7{10}$"
+  ]
+ }
+}

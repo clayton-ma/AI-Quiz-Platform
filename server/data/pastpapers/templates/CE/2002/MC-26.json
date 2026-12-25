@@ -1,0 +1,134 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABC$ and $AFED$ are straight lines. $\\angle ABF=\\angle CDE$ and $BE\\parallel CD$. Which of the following triangles are similar?\nI. $\\triangle ABF$\nII. $\\triangle AEB$\nIII. $\\triangle ADC$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     2,
+     4
+    ],
+    "B": [
+     0.5,
+     1
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     6,
+     0
+    ],
+    "E": [
+     5,
+     1
+    ],
+    "F": [
+     3.875,
+     2.125
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      1
+     ],
+     "to": [
+      2.975,
+      1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.75,
+      1
+     ],
+     "to": [
+      5,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "F",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "All three triangles contain $\\angle A$.",
+   "$\\angle ABF=\\angle CDE=\\angle ADC$ (given), and $\\angle AEB=\\angle ADC$ (corr. $\\angle$s, $BE\\parallel CD$).",
+   "So each triangle has $\\angle A$ and an angle equal to $\\angle ADC$: all three are similar (AAA)."
+  ]
+ }
+}

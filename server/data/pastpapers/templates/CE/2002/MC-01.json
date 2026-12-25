@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac{x}{1+x}=\\dfrac{a}{1-a}$, then $x=$",
+  "choices": [
+   "$a$.",
+   "$\\dfrac{2a}{1-a}$.",
+   "$\\dfrac{a}{1+2a}$.",
+   "$\\dfrac{a}{1-2a}$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x(1-a)=a(1+x)\\Rightarrow x-ax=a+ax$",
+   "$x(1-2a)=a\\Rightarrow x=\\dfrac{a}{1-2a}$"
+  ]
+ }
+}

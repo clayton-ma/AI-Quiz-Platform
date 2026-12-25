@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     9,
+     10,
+     12,
+     14,
+     15
+    ]
+   },
+   "c": {
+    "expr": "n - floor(n/3) - 1"
+   }
+  },
+  "original": {
+   "n": 12
+  },
+  "stem": "How many different triangles can be constructed so that the lengths of the three sides are $x\\text{ cm}$, $2x\\text{ cm}$ and ${{n}}\\text{ cm}$, where $x$ is an integer?",
+  "choices": [
+   "${{c - 2}}$",
+   "${{c}}$",
+   "${{c + 2}}$",
+   "${{n - 1}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Triangle inequality: $x+2x>{{n}}\\Rightarrow x>\\dfrac{ {{n}} }{3}$, and $x+{{n}}>2x\\Rightarrow x<{{n}}$. (The third inequality $2x+{{n}}>x$ always holds.)",
+   "$x={{floor(n/3) + 1}},\\dots,{{n - 1}}$: ${{c}}$ triangles."
+  ]
+ }
+}

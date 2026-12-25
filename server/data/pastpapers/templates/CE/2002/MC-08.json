@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $(x,y)=(-2,1)$ is a solution of the simultaneous equations $\\begin{cases}ax-by+8=0\\\\bx+ay+1=0\\end{cases}$, then $a=$",
+  "choices": [
+   "$-3$.",
+   "$2$.",
+   "$\\dfrac94$.",
+   "$3$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$-2a-b+8=0$ and $-2b+a+1=0$.",
+   "From the second, $a=2b-1$; then $-4b+2-b+8=0\\Rightarrow b=2$.",
+   "$a=3$"
+  ]
+ }
+}

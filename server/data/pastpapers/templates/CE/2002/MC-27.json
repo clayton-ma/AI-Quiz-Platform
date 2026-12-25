@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCDEFGH$ is a regular octagon. $x+y+z=$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "B": [
+     -0.7654,
+     1.8478
+    ],
+    "A": [
+     0.7654,
+     1.8478
+    ],
+    "H": [
+     1.8478,
+     0.7654
+    ],
+    "G": [
+     1.8478,
+     -0.7654
+    ],
+    "F": [
+     0.7654,
+     -1.8478
+    ],
+    "E": [
+     -0.7654,
+     -1.8478
+    ],
+    "D": [
+     -1.8478,
+     -0.7654
+    ],
+    "C": [
+     -1.8478,
+     0.7654
+    ]
+   },
+   "labels": [
+    "B",
+    "A",
+    "H",
+    "G",
+    "F",
+    "E",
+    "D",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "H"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "C",
+     "label": "x"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "F",
+     "to": "E",
+     "label": "y"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "H",
+     "label": "z"
+    }
+   ]
+  },
+  "choices": [
+   "$60^\\circ$.",
+   "$67.5^\\circ$.",
+   "$82.5^\\circ$.",
+   "$90^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The octagon is cyclic and each side subtends $\\dfrac{360^\\circ}{8}=45^\\circ$ at the centre.",
+   "So each side subtends $22.5^\\circ$ at the circumference: $x=\\angle CBD$, $y=\\angle EBF$, $z=\\angle HBA$ are each $22.5^\\circ$.",
+   "$x+y+z=67.5^\\circ$"
+  ]
+ }
+}

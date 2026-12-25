@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the area of $\\triangle ABC$ is",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "view": [
+    -3.6,
+    5.6,
+    -1.8,
+    4.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "C": [
+     -2,
+     0
+    ],
+    "A": [
+     4,
+     0
+    ],
+    "B": [
+     4,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "function",
+     "y": "(x + 2)/2",
+     "domain": [
+      -3.4,
+      5.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -1.4
+     ],
+     "to": [
+      4,
+      3.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.05,
+      -0.4
+     ],
+     "text": "-2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.4,
+      -1.2
+     ],
+     "text": "x - 2y + 2 = 0"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      -1.2
+     ],
+     "text": "x = 4"
+    }
+   ]
+  },
+  "choices": [
+   "$3$.",
+   "$8$.",
+   "$9$.",
+   "$18$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$C=(-2,0)$ and $A=(4,0)$, so $CA=6$.",
+   "At $x=4$: $4-2y+2=0\\Rightarrow y=3$, so $AB=3$.",
+   "Area $=\\dfrac12\\times6\\times3=9$"
+  ]
+ }
+}

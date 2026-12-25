@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$ correct to 3 significant figures.",
+  "figure": {
+   "width": 140,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     1.049,
+     0
+    ],
+    "T": [
+     0.3314,
+     1.9715
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "T",
+     "to": "L",
+     "label": "70°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.1
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.95,
+      1.2
+     ],
+     "text": "2x"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.52,
+      -0.2
+     ],
+     "text": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$0.963$",
+   "$1.05$",
+   "$1.10$",
+   "$1.57$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The side $2$ is opposite the $70^\\circ$ angle. By the cosine formula, $2^2=x^2+(2x)^2-2(x)(2x)\\cos70^\\circ$.",
+   "$4=x^2(5-4\\cos70^\\circ)$",
+   "$x=\\sqrt{\\dfrac{4}{5-4\\cos70^\\circ}}\\approx1.05$"
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $EAF$ is a common tangent to the circles at the point $A$. Chords $AC$ and $BC$ of the smaller circle are produced to meet the larger circle at $G$ and $D$ respectively. Which of the following must be true?\nI. $\\angle ADG=\\angle EAG$\nII. $\\angle ABD=\\angle AGD$\nIII. $\\angle BAE=\\angle ADB$",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -0.9397,
+     1.342
+    ],
+    "C": [
+     0.866,
+     1.5
+    ],
+    "D": [
+     2.6836,
+     1.659
+    ],
+    "G": [
+     2.598,
+     4.5
+    ],
+    "E": [
+     -3.2,
+     0
+    ],
+    "F": [
+     3.2,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      3
+     ],
+     "r": 3
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "G"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "G",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: In the larger circle, the angle between the tangent $AE$ and the chord $AG$ equals the angle in the alternate segment: $\\angle EAG=\\angle ADG$. True.",
+   "II: $\\angle ABD=\\angle ABC=\\angle CAF$ (∠ in alt. segment, smaller circle) $=\\angle GAF$. In the larger circle $\\angle GAF$ equals the angle in the segment on the other side of $AG$ from $D$; it is not $\\angle AGD$ in general. False.",
+   "III: $\\angle BAE=\\angle BCA$ (smaller circle), which need not equal $\\angle ADB$. False. Answer: I only."
+  ]
+ }
+}

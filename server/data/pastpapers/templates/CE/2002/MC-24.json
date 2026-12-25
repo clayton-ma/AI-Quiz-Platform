@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB$ and $CD$ are the heights of two buildings on the same level ground. If $AB=9\\text{ m}$, $AC=20\\text{ m}$ and the angle of depression of $A$ from $D$ is $50^\\circ$, find the angle of elevation of $D$ from $B$ correct to the nearest $0.1^\\circ$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     9
+    ],
+    "C": [
+     20,
+     0
+    ],
+    "D": [
+     20,
+     23.8351
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       -6,
+       -1.2
+      ],
+      [
+       26,
+       -1.2
+      ],
+      [
+       26,
+       0
+      ],
+      [
+       -6,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -6,
+      0
+     ],
+     "to": [
+      26,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       9
+      ],
+      [
+       -3,
+       9
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       20,
+       0
+      ],
+      [
+       23,
+       0
+      ],
+      [
+       23,
+       23.8351
+      ],
+      [
+       20,
+       23.8351
+      ]
+     ]
+    }
+   ]
+  },
+  "choices": [
+   "$21.3^\\circ$",
+   "$24.2^\\circ$",
+   "$36.6^\\circ$",
+   "$53.4^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$CD=20\\tan50^\\circ\\approx23.835\\text{ m}$",
+   "From $B$, $D$ is $23.835-9=14.835\\text{ m}$ higher and $20\\text{ m}$ away horizontally.",
+   "Angle of elevation $=\\tan^{-1}\\dfrac{14.835}{20}\\approx36.6^\\circ$"
+  ]
+ }
+}

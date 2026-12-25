@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the equation of the straight line $L$ is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "view": [
+    -5,
+    2.2,
+    -3.2,
+    3
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "K": [
+     -2,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-x - 2",
+     "domain": [
+      -4.6,
+      1
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "K",
+     "from": [
+      -4,
+      0
+     ],
+     "to": [
+      -3,
+      1
+     ],
+     "label": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -2,
+      -0.45
+     ],
+     "text": "-2"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      -2.9
+     ],
+     "text": "L"
+    }
+   ]
+  },
+  "choices": [
+   "$x+y+2=0$.",
+   "$x+y-2=0$.",
+   "$x-y+2=0$.",
+   "$x-y-2=0$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$L$ makes $45^\\circ$ with the $x$-axis and slopes downwards, so its slope is $-\\tan45^\\circ=-1$.",
+   "It passes through $(-2,0)$: $y=-(x+2)$, i.e. $x+y+2=0$."
+  ]
+ }
+}

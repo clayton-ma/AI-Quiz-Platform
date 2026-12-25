@@ -1,0 +1,84 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\overset{\\frown}{AED}=1$ and $\\overset{\\frown}{CFD}=4$. If $\\angle ABC=100^\\circ$, then $\\angle ABD=$",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.6383,
+     1.1472
+    ],
+    "B": [
+     0.3473,
+     1.9696
+    ],
+    "C": [
+     1.9319,
+     -0.5176
+    ],
+    "D": [
+     -1.9924,
+     -0.1743
+    ],
+    "E": [
+     -1.9319,
+     0.5176
+    ],
+    "F": [
+     -0.1743,
+     -1.9924
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$18^\\circ$.",
+   "$20^\\circ$.",
+   "$24^\\circ$.",
+   "$25^\\circ$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ABC=100^\\circ$ stands on arc $AEDFC$ of length $1+4=5$.",
+   "Angles at the circumference are proportional to the arcs they stand on: $\\dfrac{\\angle ABD}{100^\\circ}=\\dfrac15$.",
+   "$\\angle ABD=20^\\circ$"
+  ]
+ }
+}

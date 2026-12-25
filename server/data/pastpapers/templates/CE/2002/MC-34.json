@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For the five numbers $x$, $x-1$, $x-2$, $x$, $x+8$, which of the following must be true?\nI. The median is $x-2$.\nII. The mean is $x+1$.\nIII. The mode is $2$.",
+  "choices": [
+   "I only",
+   "II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In order: $x-2,x-1,x,x,x+8$. The median is $x$: I is false.",
+   "Mean $=\\dfrac{5x+5}{5}=x+1$: II is true.",
+   "The mode is $x$ (not $2$ in general): III is false."
+  ]
+ }
+}

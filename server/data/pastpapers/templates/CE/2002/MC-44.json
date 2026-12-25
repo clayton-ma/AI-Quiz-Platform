@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. $E$ and $F$ are points on $AD$ and $BC$ respectively such that $AB\\parallel EF$. $EF$ meets $AC$ at $G$. If $AG:GC=1:2$, then area of $ABFG$ : area of $EGCD=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     1.5,
+     3
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     7.5,
+     3
+    ],
+    "E": [
+     3.5,
+     3
+    ],
+    "F": [
+     2,
+     0
+    ],
+    "G": [
+     3,
+     2
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F"
+    }
+   ]
+  },
+  "choices": [
+   "$1:2$.",
+   "$1:4$.",
+   "$3:4$.",
+   "$5:8$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let the area of $ABCD$ be $S$; then $\\triangle ABC$ and $\\triangle ACD$ each have area $\\dfrac S2$.",
+   "$GF\\parallel AB$: $\\triangle CGF\\sim\\triangle CAB$ with ratio $2:3$, so its area is $\\dfrac49\\cdot\\dfrac S2=\\dfrac{2S}9$ and $ABFG=\\dfrac S2-\\dfrac{2S}9=\\dfrac{5S}{18}$.",
+   "$EG\\parallel DC$: $\\triangle AEG\\sim\\triangle ADC$ with ratio $1:3$, so its area is $\\dfrac19\\cdot\\dfrac S2=\\dfrac S{18}$ and $EGCD=\\dfrac S2-\\dfrac S{18}=\\dfrac{8S}{18}$.",
+   "Ratio $=5:8$"
+  ]
+ }
+}

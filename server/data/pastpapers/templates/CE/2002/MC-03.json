@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$2^x\\cdot8^y=$",
+  "choices": [
+   "$2^{x+3y}$.",
+   "$2^{3xy}$.",
+   "$16^{x+y}$.",
+   "$16^{xy}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$8^y=2^{3y}$",
+   "$2^x\\cdot2^{3y}=2^{x+3y}$"
+  ]
+ }
+}

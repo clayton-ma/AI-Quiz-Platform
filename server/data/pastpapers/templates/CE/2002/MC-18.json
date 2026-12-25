@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a parallelogram $ABCD$ with its diagonals meeting at $E$. If $AE=3\\text{ cm}$ and $BE=2\\text{ cm}$, find the area of the parallelogram correct to the nearest $0.1\\text{ cm}^2$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     -2.2369,
+     -1.999
+    ],
+    "B": [
+     0.0623,
+     -1.999
+    ],
+    "C": [
+     2.2369,
+     1.999
+    ],
+    "D": [
+     -0.0623,
+     1.999
+    ],
+    "E": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "A",
+     "to": "B",
+     "label": "50°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      0.15
+     ],
+     "text": "E"
+    }
+   ]
+  },
+  "choices": [
+   "$2.3\\text{ cm}^2$",
+   "$7.7\\text{ cm}^2$",
+   "$9.2\\text{ cm}^2$",
+   "$18.3\\text{ cm}^2$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The diagonals bisect each other, so the parallelogram is made of four triangles at $E$ with sides $3$ and $2$; their angles at $E$ are $50^\\circ$ or $130^\\circ$, and $\\sin130^\\circ=\\sin50^\\circ$.",
+   "Area $=4\\times\\dfrac12(3)(2)\\sin50^\\circ=12\\sin50^\\circ\\approx9.2\\text{ cm}^2$"
+  ]
+ }
+}

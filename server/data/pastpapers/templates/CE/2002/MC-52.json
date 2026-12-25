@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $x=0$, $y-a=0$ and $y+a=0$ are tangents to the circle. The equation of the circle is",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "view": [
+    -1.2,
+    4.4,
+    -2.6,
+    3
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      1.5,
+      0
+     ],
+     "r": 1.5
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8,
+      1.5
+     ],
+     "to": [
+      4.2,
+      1.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.8,
+      -1.5
+     ],
+     "to": [
+      4.2,
+      -1.5
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      1.85
+     ],
+     "text": "y - a = 0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      -1.85
+     ],
+     "text": "y + a = 0"
+    }
+   ]
+  },
+  "choices": [
+   "$x^2+y^2=a^2$.",
+   "$x^2+y^2-2ax=0$.",
+   "$x^2+y^2-2ay=0$.",
+   "$x^2+y^2+2ax+2ay+a^2=0$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The circle touches $y=a$ and $y=-a$, so its radius is $a$ and its centre is on the $x$-axis.",
+   "It touches the $y$-axis on the right, so the centre is $(a,0)$.",
+   "$(x-a)^2+y^2=a^2\\Rightarrow x^2+y^2-2ax=0$"
+  ]
+ }
+}

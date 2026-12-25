@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The standard deviation of the four numbers $m-7$, $m-1$, $m+1$ and $m+7$ is",
+  "choices": [
+   "$2.5$.",
+   "$4$.",
+   "$5$.",
+   "$10$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Mean $=m$; the deviations are $-7,-1,1,7$.",
+   "Variance $=\\dfrac{49+1+1+49}{4}=25$",
+   "Standard deviation $=5$"
+  ]
+ }
+}

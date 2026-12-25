@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the length of the line segment joining the points $(2,3)$ and $(k,1-k)$ is $4$, then $k=$",
+  "choices": [
+   "$2$.",
+   "$4$.",
+   "$0$ or $4$.",
+   "$-2$ or $2$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$(k-2)^2+(1-k-3)^2=16\\Rightarrow(k-2)^2+(k+2)^2=16$",
+   "$2k^2+8=16\\Rightarrow k^2=4\\Rightarrow k=\\pm2$"
+  ]
+ }
+}

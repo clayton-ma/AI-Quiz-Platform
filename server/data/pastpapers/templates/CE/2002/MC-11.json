@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The 10th term of an arithmetic sequence is $29$ and the sum of the first $10$ terms is $155$. The 2nd term of the sequence is",
+  "choices": [
+   "$2$.",
+   "$4.7$.",
+   "$5$.",
+   "$43$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{10(a+29)}{2}=155\\Rightarrow a=2$",
+   "$a+9d=29\\Rightarrow d=3$",
+   "2nd term $=2+3=5$"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $2x=3y=4z$, then $\\dfrac{x+y-z}{x-y+z}=$",
+  "choices": [
+   "$\\dfrac15$.",
+   "$\\dfrac13$.",
+   "$\\dfrac53$.",
+   "$\\dfrac75$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $2x=3y=4z=12k$: $x=6k$, $y=4k$, $z=3k$.",
+   "$\\dfrac{6k+4k-3k}{6k-4k+3k}=\\dfrac{7}{5}$"
+  ]
+ }
+}

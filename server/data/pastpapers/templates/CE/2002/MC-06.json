@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $(x+1)^2+P(x+1)\\equiv x^2+Q$, then",
+  "choices": [
+   "$P=-2$, $Q=-1$.",
+   "$P=-2$, $Q=1$.",
+   "$P=2$, $Q=-1$.",
+   "$P=2$, $Q=1$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "LHS $=x^2+(2+P)x+(1+P)$",
+   "$2+P=0\\Rightarrow P=-2$; $Q=1+P=-1$"
+  ]
+ }
+}

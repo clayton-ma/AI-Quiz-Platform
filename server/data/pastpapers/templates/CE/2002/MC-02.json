@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)=x^2-x-3$. If $f(k)=k$, then $k=$",
+  "choices": [
+   "$1$.",
+   "$-1$ or $3$.",
+   "$-3$ or $1$.",
+   "$-\\sqrt3$ or $\\sqrt3$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$k^2-k-3=k\\Rightarrow k^2-2k-3=0$",
+   "$(k+1)(k-3)=0\\Rightarrow k=-1$ or $3$"
+  ]
+ }
+}

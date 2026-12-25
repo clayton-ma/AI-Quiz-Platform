@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "For $0^\\circ\\le x\\le360^\\circ$, how many roots does the equation $\\tan x=2\\sin x$ have?",
+  "choices": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{\\sin x}{\\cos x}=2\\sin x\\Rightarrow\\sin x(1-2\\cos x)=0$",
+   "$\\sin x=0\\Rightarrow x=0^\\circ,180^\\circ,360^\\circ$; $\\cos x=\\dfrac12\\Rightarrow x=60^\\circ,300^\\circ$.",
+   "$5$ roots"
+  ]
+ }
+}
