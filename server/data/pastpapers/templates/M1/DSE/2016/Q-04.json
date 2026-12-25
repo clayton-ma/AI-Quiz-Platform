@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     100,
+     200
+    ]
+   },
+   "x": {
+    "int": [
+     "round(0.4*n)",
+     "round(0.85*n)"
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1 - ph)/n)"
+   },
+   "sg": {
+    "choice": [
+     0.04,
+     0.05,
+     0.06
+    ]
+   },
+   "c2": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z2": {
+    "expr": "c2 == 90 ? 1.645 : (c2 == 95 ? 1.96 : 2.575)"
+   },
+   "W": {
+    "choice": [
+     0.03,
+     0.04,
+     0.05
+    ]
+   },
+   "nr": {
+    "expr": "(2*z2*sg/W)^2"
+   },
+   "nmin": {
+    "expr": "floor(nr) + 1"
+   }
+  },
+  "original": {
+   "n": 100,
+   "x": 64,
+   "conf": 95,
+   "sg": 0.05,
+   "c2": 90,
+   "W": 0.04
+  },
+  "constraints": [
+   "not isInteger(round(nr, 6))"
+  ],
+  "stem": "There are many packs of seeds and each pack contains ${{n}}$ seeds. Let $p$ be the population proportion of seeds that germinate in a pack.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "A pack of seeds is randomly selected, ${{x}}$ seeds germinate. Find an approximate ${{conf}}\\%$ confidence interval for $p$.",
+    "answer": "$({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$",
+    "steps": [
+     "The point estimate of $p$ is $\\dfrac{ {{x}} }{ {{n}} }={{ph}}$.",
+     "An approximate ${{conf}}\\%$ confidence interval is $\\left({{ph}}-{{z}}\\sqrt{\\dfrac{({{ph}})({{round(1 - ph, 4)}})}{ {{n}} }},\\ {{ph}}+{{z}}\\sqrt{\\dfrac{({{ph}})({{round(1 - ph, 4)}})}{ {{n}} }}\\right)\\approx({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "It is given that the proportion of seeds that germinate in these packs of seeds follows a normal distribution with a mean of $p$ and a standard deviation of ${{sg}}$. Find the least sample size to be taken such that the width of a ${{c2}}\\%$ confidence interval for $p$ is less than ${{W}}$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "Let $n$ be the number of packs in the sample. The width of a ${{c2}}\\%$ confidence interval is $2({{z2}})\\left(\\dfrac{ {{sg}} }{\\sqrt n}\\right)$.",
+     "$2({{z2}})\\left(\\dfrac{ {{sg}} }{\\sqrt n}\\right)<{{W}}$, so $n>{{nr|dp(4)}}$",
+     "The least sample size is ${{nmin}}$."
+    ]
+   }
+  ]
+ }
+}

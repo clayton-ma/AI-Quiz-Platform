@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "b": {
+    "choice": [
+     0.3,
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "c": {
+    "choice": [
+     0.3,
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "ab": {
+    "expr": "round(a*c, 4)"
+   },
+   "pa": {
+    "expr": "round(a*b, 4)"
+   },
+   "u": {
+    "expr": "round(a + b - a*c, 4)"
+   },
+   "ind": {
+    "expr": "abs(b - c) < 1e-9"
+   }
+  },
+  "original": {
+   "a": 0.4,
+   "b": 0.7,
+   "c": 0.5
+  },
+  "constraints": [
+   "u <= 1",
+   "ab <= b"
+  ],
+  "stem": "Let $X$ and $Y$ be two events such that $P(X)={{a}}$, $P(Y)={{b}}$ and $P(Y|X)={{c}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Are $X$ and $Y$ independent? Explain your answer.",
+    "answer": "{{ind ? 'Yes' : 'No'}}",
+    "steps": [
+     "$P(Y|X)={{c}}{{ind ? '=' : '\\\\neq'}}{{b}}=P(Y)$",
+     "Thus, $X$ and $Y$ are {{ind ? '' : 'not '}}independent."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find $P(X\\cup Y)$.",
+    "answer": "${{u}}$",
+    "steps": [
+     "$P(X\\cap Y)=P(Y|X)P(X)=({{c}})({{a}})={{ab}}$",
+     "$P(X\\cup Y)=P(X)+P(Y)-P(X\\cap Y)={{a}}+{{b}}-{{ab}}={{u}}$"
+    ]
+   }
+  ]
+ }
+}

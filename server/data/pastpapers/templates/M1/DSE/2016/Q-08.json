@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "V": {
+    "expr": "k*n^(n+1)/(n+1)"
+   }
+  },
+  "original": {
+   "n": 2,
+   "k": 1
+  },
+  "stem": "Define $f(x)=\\dfrac{ {{k|coef}}(\\ln x)^{ {{n}} }}{x}$ for all $x>0$. Let $\\alpha$ and $\\beta$ be the two roots of the equation $f'(x)=0$, where $\\alpha>\\beta$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Express $\\alpha$ in terms of $e$. Also find $\\beta$.",
+    "answer": "$\\alpha=e^{ {{n}} }$, $\\beta=1$",
+    "steps": [
+     "$f'(x)={{k|coef}}\\cdot\\dfrac{x\\cdot {{n}}(\\ln x)^{ {{n - 1}} }\\cdot\\frac{1}{x}-(\\ln x)^{ {{n}} }}{x^2}=\\dfrac{ {{k|coef}}(\\ln x)^{ {{n - 1}} }({{n}}-\\ln x)}{x^2}$",
+     "$f'(x)=0$: $\\ln x={{n}}$ or $\\ln x=0$, so $x=e^{ {{n}} }$ or $x=1$; $\\alpha=e^{ {{n}} }$ and $\\beta=1$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Using integration by substitution, evaluate $\\displaystyle\\int_\\beta^\\alpha f(x)\\,dx$.",
+    "answer": "${{V|frac}}$",
+    "steps": [
+     "Let $u=\\ln x$, so $du=\\dfrac{1}{x}dx$; $x=1\\Rightarrow u=0$, $x=e^{ {{n}} }\\Rightarrow u={{n}}$.",
+     "$\\displaystyle\\int_1^{e^{ {{n}} }}\\frac{ {{k|coef}}(\\ln x)^{ {{n}} }}{x}dx={{k|coef}}\\int_0^{ {{n}} }u^{ {{n}} }du={{k|coef}}\\left[\\frac{u^{ {{n + 1}} }}{ {{n + 1}} }\\right]_0^{ {{n}} }={{V|frac}}$"
+    ]
+   }
+  ]
+ }
+}

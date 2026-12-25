@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.2,
+     3
+    ],
+    "step": 0.1
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "T": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "r": {
+    "int": [
+     3,
+     5
+    ]
+   },
+   "pb": {
+    "expr": "poissonpdf(T*lam, k)"
+   },
+   "q": {
+    "expr": "poissoncdf(lam, r - 1)"
+   },
+   "pc": {
+    "expr": "q*(1 - q)^2"
+   }
+  },
+  "original": {
+   "lam": 1.8,
+   "k": 3,
+   "T": 2,
+   "r": 4
+  },
+  "stem": "A museum opens at 10:00. The number of visitors entering the museum in a minute follows a Poisson distribution with a mean of ${{lam}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Write down the variance of the number of visitors entering the museum in a minute.",
+    "answer": "${{lam}}$",
+    "steps": [
+     "For a Poisson distribution the variance equals the mean, ${{lam}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that ${{k}}$ visitors entered the museum in the first {{T == 2 ? 'two' : 'three'}} minutes after the museum opens.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "The number of visitors in ${{T}}$ minutes follows a Poisson distribution with mean ${{T*lam}}$.",
+     "Probability $=\\dfrac{e^{-{{T*lam}}}({{T*lam}})^{ {{k}} }}{ {{k}}!}\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "At 10:00, only one gate at the entrance of the museum is opened. If in any two consecutive minutes, there are at least ${{r}}$ visitors entering the museum in each minute, then a second gate will be opened. Find the probability that the second gate is just opened three minutes after the museum opens.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "P(at most ${{r - 1}}$ visitors in a minute) $=e^{-{{lam}}}\\left(1+{{lam}}+\\cdots+\\dfrac{ {{lam}}^{ {{r - 1}} }}{ {{r - 1}}!}\\right)\\approx {{q|dp(4)}}$",
+     "The first minute has at most ${{r - 1}}$ visitors and the 2nd and 3rd minutes each have at least ${{r}}$.",
+     "Probability $\\approx({{q|dp(4)}})(1-{{q|dp(4)}})^2\\approx {{pc|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     4,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     "(12 - h)^2 + 1",
+     "(12 - h)^2 + 30"
+    ]
+   },
+   "q": {
+    "expr": "h^2 + d"
+   },
+   "b": {
+    "choice": [
+     3,
+     6
+    ]
+   },
+   "a": {
+    "int": [
+     "b + 1",
+     "b + 8"
+    ]
+   },
+   "A0": {
+    "expr": "log((0)^2 - 2*h*0 + q)"
+   },
+   "A1": {
+    "expr": "log((3)^2 - 2*h*3 + q)"
+   },
+   "A2": {
+    "expr": "log((6)^2 - 2*h*6 + q)"
+   },
+   "A3": {
+    "expr": "log((9)^2 - 2*h*9 + q)"
+   },
+   "A4": {
+    "expr": "log((12)^2 - 2*h*12 + q)"
+   },
+   "T": {
+    "expr": "1.5*(A0 + A4 + 2*(A1 + A2 + A3))"
+   },
+   "u2": {
+    "expr": "12 + b"
+   },
+   "al": {
+    "expr": "2*u2/3 + 2*(a - b)"
+   },
+   "be": {
+    "expr": "2*b/3 + 2*(a - b)"
+   },
+   "P2": {
+    "expr": "al*sqrt(u2) - be*sqrt(b)"
+   },
+   "D": {
+    "expr": "floor(P2 - T)"
+   }
+  },
+  "original": {
+   "h": 4,
+   "d": 79,
+   "b": 3,
+   "a": 8
+  },
+  "constraints": [
+   "D >= 1"
+  ],
+  "stem": "An investment consultant, Albert, predicts the total profit made by a factory in the coming year. He models the rate of change of profit (in million dollars per month) made by the factory by $A(t)=\\ln({{poly('t', 1, -2*h, q)}})$, where $t\\ (0\\le t\\le 12)$ is the number of months elapsed since the prediction begins. Let $P_1$ million dollars be the total profit made by the factory in the coming year under Albert's model.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Using the trapezoidal rule with 4 sub-intervals, estimate $P_1$.",
+    "answer": "$P_1\\approx {{T|dp(4)}}$",
+    "steps": [
+     "$P_1=\\displaystyle\\int_0^{12}A(t)\\,dt\\approx\\frac{1}{2}\\left(\\frac{12-0}{4}\\right)\\left[A(0)+A(12)+2\\left(A(3)+A(6)+A(9)\\right)\\right]\\approx {{T|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Find $\\dfrac{d^2A(t)}{dt^2}$.",
+    "answer": "$\\dfrac{-2({{poly('t', 1, -2*h, 2*h^2 - q)}})}{({{poly('t', 1, -2*h, q)}})^2}$",
+    "steps": [
+     "$\\dfrac{dA(t)}{dt}=\\dfrac{ {{poly('t', 2, -2*h)}} }{ {{poly('t', 1, -2*h, q)}} }$",
+     "$\\dfrac{d^2A(t)}{dt^2}=\\dfrac{2({{poly('t', 1, -2*h, q)}})-({{poly('t', 2, -2*h)}})^2}{({{poly('t', 1, -2*h, q)}})^2}=\\dfrac{-2({{poly('t', 1, -2*h, 2*h^2 - q)}})}{({{poly('t', 1, -2*h, q)}})^2}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "The factory manager, Christine, models the rate of change of profit (in million dollars per month) made by the factory in the coming year by $B(t)=\\dfrac{t+{{a}}}{\\sqrt{t+{{b}}}}$, where $t\\ (0\\le t\\le 12)$ is the number of months elapsed since the prediction begins. Let $P_2$ million dollars be the total profit made by the factory in the coming year under Christine's model. Find $P_2$.",
+    "answer": "$P_2={{al}}\\sqrt{ {{u2}} }-{{be}}\\sqrt{ {{b}} }$ (${{P2|dp(4)}}$)",
+    "steps": [
+     "Let $u=t+{{b}}$, so $du=dt$; $t=0\\Rightarrow u={{b}}$, $t=12\\Rightarrow u={{u2}}$.",
+     "$P_2=\\displaystyle\\int_0^{12}\\frac{t+{{a}}}{\\sqrt{t+{{b}}}}dt=\\int_{ {{b}} }^{ {{u2}} }\\left(u^{\\frac{1}{2}}+{{a - b}}u^{-\\frac{1}{2}}\\right)du=\\left[\\frac{2}{3}u^{\\frac{3}{2}}+{{2*(a - b)}}u^{\\frac{1}{2}}\\right]_{ {{b}} }^{ {{u2}} }$",
+     "$={{al}}\\sqrt{ {{u2}} }-{{be}}\\sqrt{ {{b}} }\\approx {{P2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 5,
+    "text": "Albert claims that the difference between $P_1$ and $P_2$ does not exceed ${{D}}$. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$\\dfrac{d^2A(t)}{dt^2}=\\dfrac{2\\left[{{d}}-(t-{{h}})^2\\right]}{({{poly('t', 1, -2*h, q)}})^2}>0$ for $0\\le t\\le 12$, since $(t-{{h}})^2\\le {{max(h, 12 - h)^2}}<{{d}}$.",
+     "So the estimate of $P_1$ is an over-estimate: $P_1<{{T|dp(4)}}$.",
+     "$P_2-P_1>{{P2|dp(4)}}-{{T|dp(4)}}\\approx {{P2 - T|dp(4)}}>{{D}}$. Thus, the claim is disagreed."
+    ]
+   }
+  ]
+ }
+}

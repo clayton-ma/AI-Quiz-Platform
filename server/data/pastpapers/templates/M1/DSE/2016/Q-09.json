@@ -1,0 +1,196 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L1": {
+    "int": [
+     35,
+     45
+    ]
+   },
+   "U1": {
+    "int": [
+     65,
+     75
+    ]
+   },
+   "L2": {
+    "int": [
+     40,
+     50
+    ]
+   },
+   "U2": {
+    "int": [
+     68,
+     78
+    ]
+   },
+   "i1": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "j1": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "i2": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "j2": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "zl1": {
+    "expr": "[2.51, 2.17, 2.12, 1.96, 2.33, 2.05, 1.88][i1]"
+   },
+   "zu1": {
+    "expr": "[2.51, 2.17, 2.12, 1.96, 2.33, 2.05, 1.88][j1]"
+   },
+   "zl2": {
+    "expr": "[2.51, 2.17, 2.12, 1.96, 2.33, 2.05, 1.88][i2]"
+   },
+   "zu2": {
+    "expr": "[2.51, 2.17, 2.12, 1.96, 2.33, 2.05, 1.88][j2]"
+   },
+   "tl1": {
+    "expr": "round((0.5 - ztable(zl1))*100, 2)"
+   },
+   "tu1": {
+    "expr": "round((0.5 - ztable(zu1))*100, 2)"
+   },
+   "tl2": {
+    "expr": "round((0.5 - ztable(zl2))*100, 2)"
+   },
+   "tu2": {
+    "expr": "round((0.5 - ztable(zu2))*100, 2)"
+   },
+   "s1": {
+    "expr": "(U1 - L1)/(zl1 + zu1)"
+   },
+   "m1": {
+    "expr": "L1 + zl1*s1"
+   },
+   "s2": {
+    "expr": "(U2 - L2)/(zl2 + zu2)"
+   },
+   "m2": {
+    "expr": "L2 + zl2*s2"
+   },
+   "G": {
+    "int": [
+     55,
+     65
+    ]
+   },
+   "g1": {
+    "expr": "round((G - m1)/s1, 2)"
+   },
+   "g2": {
+    "expr": "round((G - m2)/s2, 2)"
+   },
+   "q1": {
+    "expr": "g1 >= 0 ? 0.5 - ztable(g1) : 0.5 + ztable(g1)"
+   },
+   "q2": {
+    "expr": "g2 >= 0 ? 0.5 - ztable(g2) : 0.5 + ztable(g2)"
+   },
+   "low": {
+    "expr": "q1 < q2 ? 'X' : 'Y'"
+   },
+   "ql": {
+    "expr": "min(q1, q2)"
+   },
+   "kk": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "pb": {
+    "expr": "(kk - 1)*ql^2*(1 - ql)^(kk - 2)"
+   },
+   "pc": {
+    "choice": [
+     5,
+     10
+    ]
+   },
+   "zc": {
+    "expr": "pc == 5 ? 1.65 : 1.29"
+   },
+   "T1": {
+    "expr": "ceil(m1 + zc*s1)"
+   },
+   "T2": {
+    "expr": "ceil(m2 + zc*s2)"
+   },
+   "TT": {
+    "expr": "max(T1, T2)"
+   }
+  },
+  "original": {
+   "L1": 40,
+   "U1": 70,
+   "L2": 48,
+   "U2": 72,
+   "i1": 1,
+   "j1": 2,
+   "i2": 2,
+   "j2": 3,
+   "G": 60,
+   "kk": 4,
+   "pc": 10
+  },
+  "constraints": [
+   "abs(q1 - q2) > 0.05",
+   "m1 > L1 + 5",
+   "m2 > L2 + 5",
+   "abs(T1 - T2) >= 1"
+  ],
+  "stem": "$X$ and $Y$ are two schools with the same number of students. The daily reading times (in minutes) of the students in each school are assumed to be normally distributed. In school $X$, ${{tl1}}\\%$ of the students read less than ${{L1}}$ minutes daily while ${{tu1}}\\%$ read more than ${{U1}}$ minutes. In school $Y$, ${{tl2}}\\%$ of the students read less than ${{L2}}$ minutes daily while ${{tu2}}\\%$ read more than ${{U2}}$ minutes.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 6,
+    "text": "Which school has less students reading more than ${{G}}$ minutes daily? Explain your answer.",
+    "answer": "School ${{low}}$",
+    "steps": [
+     "School $X$: $\\dfrac{ {{L1}}-\\mu_1}{\\sigma_1}=-{{zl1}}$ and $\\dfrac{ {{U1}}-\\mu_1}{\\sigma_1}={{zu1}}$, so $\\mu_1\\approx {{m1|dp(4)}}$, $\\sigma_1\\approx {{s1|dp(4)}}$.",
+     "School $Y$: $\\dfrac{ {{L2}}-\\mu_2}{\\sigma_2}=-{{zl2}}$ and $\\dfrac{ {{U2}}-\\mu_2}{\\sigma_2}={{zu2}}$, so $\\mu_2\\approx {{m2|dp(4)}}$, $\\sigma_2\\approx {{s2|dp(4)}}$.",
+     "$P(\\text{more than } {{G}} \\text{ in } X)=P(Z>{{g1}})\\approx {{q1|dp(4)}}$; $P(\\text{more than } {{G}} \\text{ in } Y)=P(Z>{{g2}})\\approx {{q2|dp(4)}}$.",
+     "Thus, school ${{low}}$ has less students reading more than ${{G}}$ minutes daily."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "For the school that has less students reading more than ${{G}}$ minutes daily, find the probability that the ${{kk}}$th randomly selected student is the 2nd one who reads more than ${{G}}$ minutes daily.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Probability $=C^{ {{kk - 1}} }_1({{ql|dp(4)}})(1-{{ql|dp(4)}})^{ {{kk - 2}} }({{ql|dp(4)}})\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "Students reading $T$ minutes or more daily will be awarded. What should the least value of $T$ be so that no more than ${{pc}}\\%$ of students are awarded in each school? Give your answer in integral minutes.",
+    "answer": "$T={{TT}}$",
+    "steps": [
+     "School $X$: $\\dfrac{T-\\mu_1}{\\sigma_1}\\ge {{zc}}$, so $T\\ge {{m1 + zc*s1|dp(4)}}$, i.e. $T\\ge {{T1}}$.",
+     "School $Y$: $\\dfrac{T-\\mu_2}{\\sigma_2}\\ge {{zc}}$, so $T\\ge {{m2 + zc*s2|dp(4)}}$, i.e. $T\\ge {{T2}}$.",
+     "Thus, the least value of $T$ is ${{TT}}$."
+    ]
+   }
+  ]
+ }
+}

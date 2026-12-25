@@ -1,0 +1,145 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.8,
+     0.85,
+     0.9
+    ]
+   },
+   "l1": {
+    "choice": [
+     0.05,
+     0.1,
+     0.15
+    ]
+   },
+   "l2": {
+    "choice": [
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "nd": {
+    "int": [
+     5,
+     8
+    ]
+   },
+   "kd": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "g": {
+    "choice": [
+     0.6,
+     0.7,
+     0.8
+    ]
+   },
+   "j": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "pa": {
+    "expr": "p + (1 - p)*p"
+   },
+   "L": {
+    "expr": "p*l1 + (1 - p)*p*l2 + (1 - p)^2"
+   },
+   "pc": {
+    "expr": "combinations(nd, kd)*L^kd*(1 - L)^(nd - kd)"
+   },
+   "pd1": {
+    "expr": "L*g^6 + (1 - L)*(1 - g)^6"
+   },
+   "A": {
+    "expr": "L*combinations(6, j)*(1 - g)^j*g^(6 - j)"
+   },
+   "B": {
+    "expr": "(1 - L)*combinations(6, j - 1)*(1 - g)^(j - 1)*g^(7 - j)"
+   },
+   "pd2": {
+    "expr": "A + B"
+   },
+   "pd3": {
+    "expr": "A/(A + B)"
+   }
+  },
+  "original": {
+   "p": 0.9,
+   "l1": 0.1,
+   "l2": 0.4,
+   "nd": 6,
+   "kd": 2,
+   "g": 0.7,
+   "j": 3
+  },
+  "stem": "Tom arrives at the bus stop at 7:10. A bus arrives at 7:20 and another bus arrives at 7:30. The probability that Tom can take the bus is ${{p}}$ each time. If Tom takes the bus at 7:20, the probability for him to be late is ${{l1}}$. If Tom takes the bus at 7:30, the probability for him to be late is ${{l2}}$. Tom will be late if he cannot take these two buses.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that Tom takes a bus on or before 7:30 on a certain day.",
+    "answer": "${{round(pa, 4)}}$",
+    "steps": [
+     "Probability $={{p}}+(1-{{p}})({{p}})={{round(pa, 4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that Tom is late on a certain day.",
+    "answer": "${{L|sfz(4)}}$",
+    "steps": [
+     "Probability $=({{p}})({{l1}})+(1-{{p}})({{p}})({{l2}})+(1-{{p}})^2(1)={{L|sfz(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the probability that Tom is late ${{kd}}$ times in ${{nd}}$ days.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "Probability $=C^{ {{nd}} }_{ {{kd}} }({{L|sfz(4)}})^{ {{kd}} }(1-{{L|sfz(4)}})^{ {{nd - kd}} }\\approx {{pc|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d(i)",
+    "marks": 2,
+    "text": "There are 7 persons, including Tom, waiting for a lift at the lobby. If Tom is late, he will go to the second floor; otherwise he will go to the third floor. The probabilities for each of the other 6 persons to go to the second and third floor are ${{g}}$ and ${{round(1 - g, 2)}}$ respectively. When an empty lift arrives, the 7 persons enter the lift. No person enters the lift afterwards. Find the probability that the 7 persons are going to the same floor.",
+    "answer": "${{pd1|dp(4)}}$",
+    "steps": [
+     "Probability $=({{L|sfz(4)}})({{g}})^6+(1-{{L|sfz(4)}})({{round(1 - g, 2)}})^6\\approx {{pd1|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d(ii)",
+    "marks": 3,
+    "text": "Find the probability that exactly ${{j}}$ persons are going to the third floor.",
+    "answer": "${{pd2|dp(4)}}$",
+    "steps": [
+     "Tom late: ${{j}}$ of the other 6 go to the third floor; Tom not late: ${{j - 1}}$ of the other 6 do.",
+     "Probability $=({{L|sfz(4)}})C^6_{ {{j}} }({{g}})^{ {{6 - j}} }({{round(1 - g, 2)}})^{ {{j}} }+(1-{{L|sfz(4)}})C^6_{ {{j - 1}} }({{g}})^{ {{7 - j}} }({{round(1 - g, 2)}})^{ {{j - 1}} }\\approx {{pd2|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d(iii)",
+    "marks": 2,
+    "text": "Given that exactly ${{j}}$ persons are going to the third floor, find the probability that Tom is late.",
+    "answer": "${{pd3|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{({{L|sfz(4)}})C^6_{ {{j}} }({{g}})^{ {{6 - j}} }({{round(1 - g, 2)}})^{ {{j}} }}{ {{pd2|dp(4)}} }\\approx {{pd3|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

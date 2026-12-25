@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "x1": {
+    "int": [
+     -4,
+     -1
+    ]
+   },
+   "c": {
+    "expr": "w^2 - 2*x1"
+   },
+   "s": {
+    "expr": "-3*w - 2*k*x1"
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "x2": {
+    "expr": "(s^2 - 9*c)/(4*k^2*x1)"
+   },
+   "ok2": {
+    "expr": "x2 > -c/2 and -s - 2*k*x2 >= 0 and x2 != x1"
+   }
+  },
+  "original": {
+   "k": 3,
+   "w": 2,
+   "x1": -2,
+   "d": 4
+  },
+  "constraints": [
+   "s > 0",
+   "abs(x2 - x1) > 0.01"
+  ],
+  "stem": "Consider the curve $C:\\ y=(2x+{{c}})^{\\frac{3}{2}}+{{k|coef}}x^2$, where $x>-{{c/2|frac}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\dfrac{dy}{dx}$.",
+    "answer": "$3\\sqrt{2x+{{c}}}+{{2*k}}x$",
+    "steps": [
+     "$\\dfrac{dy}{dx}=\\dfrac{3}{2}(2x+{{c}})^{\\frac{1}{2}}(2)+{{2*k}}x=3\\sqrt{2x+{{c}}}+{{2*k}}x$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Someone claims that two of the tangents to $C$ are parallel to the straight line ${{s}}x+y+{{d}}=0$. Do you agree? Explain your answer.",
+    "answer": "{{ok2 ? 'Yes' : 'No'}}",
+    "steps": [
+     "The slope of the line is $-{{s}}$, so $3\\sqrt{2x+{{c}}}+{{2*k}}x=-{{s}}$, i.e. $3\\sqrt{2x+{{c}}}=-({{poly('x', 2*k, s)}})$.",
+     "Squaring: $9(2x+{{c}})=({{poly('x', 2*k, s)}})^2$, so ${{poly('x', 4*k^2, 4*k*s - 18, s^2 - 9*c)}}=0$",
+     "$x={{x1}}$ or $x={{x2|frac}}${{ok2 ? '' : ' (rejected, since then the right-hand side is negative or $x$ is outside the domain)'}}.",
+     "{{ok2 ? 'Both values give tangents with slope $-' : 'Hence there is only one tangent with slope $-'}}{{s}}{{ok2 ? '$, so I agree with the claim.' : '$, so I do not agree with the claim.'}}"
+    ]
+   }
+  ]
+ }
+}
