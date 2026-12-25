@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     25,
+     50,
+     75,
+     100
+    ]
+   },
+   "d": {
+    "choice": [
+     40,
+     50,
+     60
+    ]
+   },
+   "k": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "C": {
+    "expr": "20*k"
+   },
+   "M": {
+    "expr": "C*(100+u)/100"
+   },
+   "S": {
+    "expr": "M*(100-d)/100"
+   }
+  },
+  "original": {
+   "u": 75,
+   "d": 60,
+   "k": 27
+  },
+  "constraints": [
+   "abs(M - round(M)) < 1e-9",
+   "abs(S - round(S)) < 1e-9",
+   "abs(S - C) > 0"
+  ],
+  "stem": "The selling price of a souvenir is $\\${{S}}$. The souvenir is sold at a discount of ${{d}}\\%$ on its marked price. The marked price of the souvenir is ${{u}}\\%$ above its cost.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the marked price of the souvenir.",
+    "answer": "$\\${{M}}$",
+    "steps": [
+     "Marked price $\\times(1-{{d/100}})={{S}}$, so the marked price $=\\dfrac{ {{S}} }{ {{1-d/100}} }=\\${{M}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the cost of the souvenir.",
+    "answer": "$\\${{C}}$",
+    "steps": [
+     "Cost $\\times(1+{{u/100}})={{M}}$, so the cost $=\\dfrac{ {{M}} }{ {{1+u/100}} }=\\${{C}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Determine whether there is a gain or a loss after selling the souvenir. Explain your answer.",
+    "answer": "{{S > C ? \"A gain\" : \"A loss\"}}",
+    "steps": [
+     "The selling price $\\${{S}}$ is {{S > C ? \"greater\" : \"less\"}} than the cost $\\${{C}}$, so there is {{S > C ? \"a gain\" : \"a loss\"}}."
+    ]
+   }
+  ]
+ }
+}

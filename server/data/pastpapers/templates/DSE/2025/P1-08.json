@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     45,
+     54,
+     63,
+     72
+    ]
+   },
+   "m": {
+    "int": [
+     12,
+     30
+    ]
+   },
+   "x": {
+    "expr": "s/9"
+   }
+  },
+  "original": {
+   "s": 63,
+   "m": 19
+  },
+  "constraints": [
+   "3*m > 2*s/3 + 1",
+   "3*m < 4*s/3 - 1"
+  ],
+  "stem": "In the figure, $ST$ and $UV$ intersect at the point $W$. It is given that $SU\\parallel VT$ and $W$ is the mid-point of $ST$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "S": [
+     3.45,
+     3.48
+    ],
+    "T": [
+     0,
+     0
+    ],
+    "U": [
+     2.7,
+     1.17
+    ],
+    "V": [
+     0.75,
+     2.31
+    ],
+    "W": [
+     1.725,
+     1.74
+    ]
+   },
+   "items": [
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "U",
+     "to": "V"
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "U"
+    },
+    {
+     "type": "segment",
+     "from": "V",
+     "to": "T"
+    }
+   ],
+   "labels": [
+    "S",
+    "T",
+    "U",
+    "V",
+    "W"
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Prove that $\\triangle SUW\\cong\\triangle TVW$.",
+    "answer": "See the proof.",
+    "steps": [
+     "$SW=TW$ ($W$ is the mid-point of $ST$).",
+     "$\\angle SWU=\\angle TWV$ (vert. opp. $\\angle$s).",
+     "$\\angle USW=\\angle VTW$ (alt. $\\angle$s, $SU\\parallel VT$).",
+     "$\\therefore\\triangle SUW\\cong\\triangle TVW$ (ASA)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Let $X$ be a point lying on $TW$ such that $\\triangle SUW\\sim\\triangle VXW$. If $SU={{3*m}}\\text{ cm}$, $SW={{s}}\\text{ cm}$ and $WX={{x}}\\text{ cm}$, find the perimeter of $\\triangle TVX$.",
+    "answer": "${{4*m + s - x}}\\text{ cm}$",
+    "steps": [
+     "From (a): $TV=SU={{3*m}}$, $TW=SW={{s}}$ and $VW=UW$.",
+     "$\\triangle SUW\\sim\\triangle VXW$: $\\dfrac{XW}{UW}=\\dfrac{VW}{SW}$, so $UW\\cdot VW=UW^2=XW\\cdot SW={{x}}\\times{{s}}={{x*s}}$ and $UW=VW={{s/3}}$.",
+     "$\\dfrac{VX}{SU}=\\dfrac{VW}{SW}=\\dfrac{ {{s/3}} }{ {{s}} }=\\dfrac13$, so $VX={{m}}$.",
+     "$TX=TW-WX={{s}}-{{x}}={{s-x}}$. Perimeter $={{3*m}}+{{m}}+{{s-x}}={{4*m+s-x}}\\text{ cm}$"
+    ]
+   }
+  ]
+ }
+}

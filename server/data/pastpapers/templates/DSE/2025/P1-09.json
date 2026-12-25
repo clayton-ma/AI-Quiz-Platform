@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The table below shows the distribution of the numbers of pens owned by some students.",
+  "table": {
+   "header": [
+    "Number of pens",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "rows": [
+    [
+     "Number of students",
+     "9",
+     "13",
+     "2",
+     "$s$",
+     "11"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "The median of the distribution is $7$. Find the least possible value of $s$.",
+    "answer": "$10$",
+    "steps": [
+     "There are $35+s$ students; $22$ have at most $6$ pens and $24$ have at most $7$.",
+     "For the median to be $7$, the middle position(s) must lie in positions $23$–$24$: $35+s=45$, $46$ or $47$ (with $44$ the median would be $6.5$, with $48$ it would be $7.5$).",
+     "Least $s=10$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the greatest possible value of $s$.",
+    "answer": "$12$",
+    "steps": [
+     "From (a), $s\\le12$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the greatest possible standard deviation of the distribution.",
+    "answer": "$1.51$",
+    "steps": [
+     "$s=10$: s.d. $\\approx1.5127$; $s=11$: $\\approx1.5030$; $s=12$: $\\approx1.4933$.",
+     "The greatest possible standard deviation is $1.51$ (3 s.f.)."
+    ]
+   }
+  ]
+ }
+}

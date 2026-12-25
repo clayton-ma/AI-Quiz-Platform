@@ -1,0 +1,55 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     4,
+     6
+    ]
+   },
+   "b": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "B": {
+    "expr": "-(2*b+1)/(a-2)"
+   },
+   "k": {
+    "expr": "floor((2*b+1)/(a-2)) + 3"
+   },
+   "g": {
+    "expr": "ceil(B) - 1"
+   }
+  },
+  "original": {
+   "a": 6,
+   "b": 8
+  },
+  "stem": "Consider the compound inequality\n$\\dfrac{ {{a}}x+1}2<x-{{b}}$ or $3x\\le{{-3*k}}$ $\\ldots\\ldots(*)$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Solve $(*)$.",
+    "answer": "$x<{{B|frac}}$",
+    "steps": [
+     "$\\dfrac{ {{a}}x+1}2<x-{{b}}\\Rightarrow{{a}}x+1<2x-{{2*b}}\\Rightarrow{{a-2}}x<{{-2*b-1}}\\Rightarrow x<{{B|frac}}$.",
+     "$3x\\le{{-3*k}}\\Rightarrow x\\le{{-k}}$.",
+     "\"Or\" means the union: $x<{{B|frac}}$ or $x\\le{{-k}}$, i.e. $x<{{B|frac}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Write down the greatest integer satisfying $(*)$.",
+    "answer": "${{g}}$",
+    "steps": [
+     "The greatest integer less than ${{B|frac}}$ is ${{g}}$."
+    ]
+   }
+  ]
+ }
+}
