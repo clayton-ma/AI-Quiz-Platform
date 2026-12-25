@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     2,
+     4,
+     6
+    ]
+   },
+   "a": {
+    "expr": "m^2 - 1"
+   },
+   "b": {
+    "expr": "2*m"
+   },
+   "c": {
+    "expr": "m^2 + 1"
+   }
+  },
+  "original": {
+   "m": 2
+  },
+  "stem": "The figure shows a right-angled triangle where $AB:BC={{a}}:{{b}}$. Find $\\sin\\theta$.",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     3,
+     4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "${{texfrac(c, a)}}$",
+   "${{texfrac(a, b)}}$",
+   "${{texfrac(c, b)}}$",
+   "${{texfrac(a, c)}}$",
+   "${{texfrac(b, c)}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Let $AB={{a}}k$ and $BC={{b}}k$. Then $AC=\\sqrt{ {{a}}^2+{{b}}^2}\\,k={{c}}k$.",
+   "$\\sin\\theta=\\dfrac{BC}{AC}={{texfrac(b, c)}}$"
+  ]
+ }
+}

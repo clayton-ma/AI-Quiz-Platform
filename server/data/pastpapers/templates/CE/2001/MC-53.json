@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the circle $x^2+y^2-8x-6y+21=0$. Find the equation of the chord whose mid-point is $(5,2)$.",
+  "choices": [
+   "$9x+5y-55=0$",
+   "$3x+4y-23=0$",
+   "$x+y-7=0$",
+   "$x-y+3=0$",
+   "$x-y-3=0$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The centre is $(4,3)$. The line from the centre to the mid-point $(5,2)$ has slope $\\dfrac{2-3}{5-4}=-1$.",
+   "The chord is perpendicular to it, so its slope is $1$: $y-2=x-5\\Rightarrow x-y-3=0$"
+  ]
+ }
+}

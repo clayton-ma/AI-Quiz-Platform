@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is a factor of $2(a-b)^2-a^2+b^2$?",
+  "choices": [
+   "$a-3b$",
+   "$a-2b$",
+   "$a+b$",
+   "$a+3b$",
+   "$3a-b$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$2(a-b)^2-(a-b)(a+b)=(a-b)[2(a-b)-(a+b)]$",
+   "$=(a-b)(a-3b)$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)=(2x-1)(x+1)+2x+1$. Find the remainder when $f(x)$ is divided by $2x+1$.",
+  "choices": [
+   "$-1$",
+   "$-\\dfrac12$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "By the remainder theorem, the remainder is $f\\left(-\\dfrac12\\right)$.",
+   "$f\\left(-\\dfrac12\\right)=(-2)\\left(\\dfrac12\\right)+(-1)+1=-1$"
+  ]
+ }
+}

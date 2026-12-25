@@ -1,0 +1,151 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     55,
+     70
+    ]
+   },
+   "b": {
+    "int": [
+     35,
+     55
+    ]
+   },
+   "x": {
+    "expr": "90 - a + b"
+   }
+  },
+  "original": {
+   "a": 63,
+   "b": 47
+  },
+  "constraints": [
+   "abs((180 - 2*a) - (180 - a - b)) > 1e-9",
+   "abs((180 - 2*a) - (x)) > 1e-9",
+   "abs((180 - 2*a) - (90 + a - b)) > 1e-9",
+   "abs((180 - 2*a) - (2*b)) > 1e-9",
+   "abs((180 - a - b) - (x)) > 1e-9",
+   "abs((180 - a - b) - (90 + a - b)) > 1e-9",
+   "abs((180 - a - b) - (2*b)) > 1e-9",
+   "abs((x) - (90 + a - b)) > 1e-9",
+   "abs((x) - (2*b)) > 1e-9",
+   "abs((90 + a - b) - (2*b)) > 1e-9"
+  ],
+  "stem": "In the figure, $AEC$ is a diameter and $DEB$ is a straight line. Find $x$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.8192,
+     -0.5736
+    ],
+    "B": [
+     0.9455,
+     -0.3256
+    ],
+    "C": [
+     0.8192,
+     0.5736
+    ],
+    "D": [
+     -0.515,
+     0.8572
+    ],
+    "E": [
+     0.2915,
+     0.2041
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "B",
+     "label": "{{a}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "{{b}}°"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "C",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{180 - 2*a}}^\\circ$",
+    "value": "180 - 2*a"
+   },
+   {
+    "text": "${{180 - a - b}}^\\circ$",
+    "value": "180 - a - b"
+   },
+   {
+    "text": "${{x}}^\\circ$",
+    "value": "x"
+   },
+   {
+    "text": "${{90 + a - b}}^\\circ$",
+    "value": "90 + a - b"
+   },
+   {
+    "text": "${{2*b}}^\\circ$",
+    "value": "2*b"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "$\\angle ABC=90^\\circ$ (angle in semicircle), so $\\angle EBC=90^\\circ-{{b}}^\\circ={{90 - b}}^\\circ$.",
+   "$\\angle ACB=\\angle ADB={{a}}^\\circ$ (angles in the same segment).",
+   "In $\\triangle EBC$: $x=180^\\circ-{{a}}^\\circ-{{90 - b}}^\\circ={{x}}^\\circ$"
+  ]
+ }
+}

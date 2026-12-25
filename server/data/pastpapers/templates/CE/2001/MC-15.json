@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The $n$th term of a geometric sequence is $-\\dfrac{1}{2^n}$. Find the first term and the common ratio.",
+  "choices": [
+   "first term $-1$, common ratio $\\dfrac12$",
+   "first term $-\\dfrac12$, common ratio $-\\dfrac12$",
+   "first term $-\\dfrac12$, common ratio $\\dfrac12$",
+   "first term $-\\dfrac12$, common ratio $1$",
+   "first term $1$, common ratio $-\\dfrac12$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "First term $T_1=-\\dfrac{1}{2}$.",
+   "Common ratio $=\\dfrac{T_2}{T_1}=\\dfrac{-1/4}{-1/2}=\\dfrac12$"
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the inscribed circle of $\\triangle OPQ$ touches $PQ$ at $R$. Find the coordinates of $R$.",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "view": [
+    -0.8,
+    4.6,
+    -0.8,
+    5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "R": [
+     1.8,
+     1.6
+    ]
+   },
+   "labels": [
+    "R"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      4.333
+     ],
+     "to": [
+      3.4,
+      -0.533
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      1
+     ],
+     "r": 1
+    },
+    {
+     "type": "text",
+     "at": [
+      0.75,
+      4.15
+     ],
+     "text": "Q(0, 4)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.55,
+      0.3
+     ],
+     "text": "P(3, 0)"
+    }
+   ]
+  },
+  "choices": [
+   "$\\left(\\dfrac32,2\\right)$",
+   "$\\left(\\dfrac65,\\dfrac{12}5\\right)$",
+   "$\\left(\\dfrac95,\\dfrac85\\right)$",
+   "$\\left(\\dfrac97,\\dfrac{16}7\\right)$",
+   "$\\left(\\dfrac{12}7,\\dfrac{12}7\\right)$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$PQ=\\sqrt{3^2+4^2}=5$. The tangents from $P$ are equal: $PR=\\dfrac{OP+PQ-OQ}{2}=\\dfrac{3+5-4}{2}=2$.",
+   "$R$ is $\\dfrac25$ of the way from $P$ to $Q$: $R=\\left(3-\\dfrac25\\times3,\\ 0+\\dfrac25\\times4\\right)=\\left(\\dfrac95,\\dfrac85\\right)$"
+  ]
+ }
+}

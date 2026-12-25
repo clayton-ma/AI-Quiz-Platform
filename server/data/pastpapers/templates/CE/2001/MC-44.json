@@ -1,0 +1,96 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the function",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.6,
+    7.2,
+    -0.5,
+    2.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "1 - cos(x)",
+     "domain": [
+      0,
+      6.2832
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      3.1416,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.1416,
+      0
+     ],
+     "to": [
+      3.1416,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.1416,
+      -0.25
+     ],
+     "text": "π"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2832,
+      -0.25
+     ],
+     "text": "2π"
+    }
+   ]
+  },
+  "choices": [
+   "$y=\\sin\\dfrac x2$.",
+   "$y=2\\sin x$.",
+   "$y=1+\\sin x$.",
+   "$y=1+\\cos x$.",
+   "$y=1-\\cos x$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "The graph passes through $(0,0)$, $(\\pi,2)$ and $(2\\pi,0)$.",
+   "Only $y=1-\\cos x$ gives $0$ at $x=0$ and $2\\pi$, and $2$ at $x=\\pi$."
+  ]
+ }
+}

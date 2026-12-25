@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "choice": [
+     20,
+     24,
+     28,
+     30,
+     32,
+     36,
+     40
+    ]
+   },
+   "x": {
+    "expr": "45 + b/2"
+   }
+  },
+  "original": {
+   "b": 28
+  },
+  "stem": "In the figure, $O$ is the centre of the circle, $AOB$ is a straight line and $BCD$ is the tangent to the circle at $C$. Find $x$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -0.8829,
+     0.4695
+    ],
+    "B": [
+     1.8807,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     -1.4,
+     -1
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "label": "{{b}}°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "A",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "${{x - 9}}^\\circ$",
+   "${{x - 6}}^\\circ$",
+   "${{x - 3}}^\\circ$",
+   "${{x}}^\\circ$",
+   "${{x + 3}}^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Join $OC$. $OC\\perp BC$ (tangent ⊥ radius), so $\\angle COB=90^\\circ-{{b}}^\\circ={{90 - b}}^\\circ$.",
+   "$\\angle CAB=\\dfrac12\\angle COB={{(90 - b)/2}}^\\circ$ (angle at centre twice angle at circumference).",
+   "$x$ is an exterior angle of $\\triangle ACB$: $x=\\angle CAB+\\angle ABC={{(90 - b)/2}}^\\circ+{{b}}^\\circ={{x}}^\\circ$"
+  ]
+ }
+}

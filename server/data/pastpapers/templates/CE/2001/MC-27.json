@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "q": {
+    "choice": [
+     60,
+     70,
+     80,
+     90
+    ]
+   }
+  },
+  "original": {
+   "p": 40,
+   "q": 70
+  },
+  "constraints": [
+   "p + q > 100",
+   "abs((p + q - 100) - (p*(100 - q)/100)) > 1e-9",
+   "abs((p + q - 100) - ((100 - p)*(100 - q)/100)) > 1e-9",
+   "abs((p + q - 100) - (p*q/100)) > 1e-9",
+   "abs((p + q - 100) - (100 - q)) > 1e-9",
+   "abs((p*(100 - q)/100) - ((100 - p)*(100 - q)/100)) > 1e-9",
+   "abs((p*(100 - q)/100) - (p*q/100)) > 1e-9",
+   "abs((p*(100 - q)/100) - (100 - q)) > 1e-9",
+   "abs(((100 - p)*(100 - q)/100) - (p*q/100)) > 1e-9",
+   "abs(((100 - p)*(100 - q)/100) - (100 - q)) > 1e-9",
+   "abs((p*q/100) - (100 - q)) > 1e-9"
+  ],
+  "stem": "${{p}}\\%$ of the students in a class failed in a test. They had to sit for another test in which ${{q}}\\%$ of them failed again. Find the percentage of students who failed in both tests.",
+  "choices": [
+   {
+    "text": "${{p + q - 100}}\\%$",
+    "value": "p + q - 100"
+   },
+   {
+    "text": "${{p*(100 - q)/100}}\\%$",
+    "value": "p*(100 - q)/100"
+   },
+   {
+    "text": "${{(100 - p)*(100 - q)/100}}\\%$",
+    "value": "(100 - p)*(100 - q)/100"
+   },
+   {
+    "text": "${{p*q/100}}\\%$",
+    "value": "p*q/100"
+   },
+   {
+    "text": "${{100 - q}}\\%$",
+    "value": "100 - q"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "${{q}}\\%$ of the ${{p}}\\%$ who failed the first test: ${{p}}\\%\\times{{q / 100}}={{p*q/100}}\\%$"
+  ]
+ }
+}

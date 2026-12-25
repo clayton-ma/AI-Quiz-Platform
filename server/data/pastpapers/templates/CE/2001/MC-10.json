@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{a^{n-2}+a^{n-1}}{a^{n-2}}=$",
+  "choices": [
+   "$a^{n-1}$.",
+   "$a^{n-2}(1+a)$.",
+   "$1+a^{n-1}$.",
+   "$1+\\dfrac1a$.",
+   "$1+a$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{a^{n-2}(1+a)}{a^{n-2}}=1+a$"
+  ]
+ }
+}

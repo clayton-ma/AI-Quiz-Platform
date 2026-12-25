@@ -1,0 +1,44 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "b": {
+    "int": [
+     3,
+     12
+    ]
+   },
+   "t": {
+    "expr": "atand(b/a)"
+   }
+  },
+  "original": {
+   "a": 8,
+   "b": 6
+  },
+  "constraints": [
+   "a != b",
+   "abs(t - 45) > 2"
+  ],
+  "stem": "Ship $A$ is ${{a}}\\text{ km}$ due north of a light house $L$ and ship $B$ is ${{b}}\\text{ km}$ due east of $L$. Find the bearing of $B$ from $A$.",
+  "choices": [
+   "$\\text{N}{{90 - t | dp(1)}}^\\circ\\text{W}$ (correct to the nearest $0.1^\\circ$)",
+   "$\\text{N}{{t | dp(1)}}^\\circ\\text{W}$ (correct to the nearest $0.1^\\circ$)",
+   "$\\text{N}{{t | dp(1)}}^\\circ\\text{E}$ (correct to the nearest $0.1^\\circ$)",
+   "$\\text{S}{{90 - t | dp(1)}}^\\circ\\text{E}$ (correct to the nearest $0.1^\\circ$)",
+   "$\\text{S}{{t | dp(1)}}^\\circ\\text{E}$ (correct to the nearest $0.1^\\circ$)"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$B$ is south-east of $A$. At $A$, the angle between the south direction $AL$ and $AB$ is $\\theta$ with $\\tan\\theta=\\dfrac{ {{b}} }{ {{a}} }$.",
+   "$\\theta\\approx{{t | dp(1)}}^\\circ$, so the bearing is $\\text{S}{{t | dp(1)}}^\\circ\\text{E}$."
+  ]
+ }
+}

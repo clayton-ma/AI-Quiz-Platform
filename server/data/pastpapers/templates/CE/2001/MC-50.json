@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     5,
+     12
+    ]
+   }
+  },
+  "original": {
+   "k": 9
+  },
+  "stem": "In the figure, $ADB$, $BEC$ and $CFA$ are straight lines, $DF\\parallel BC$ and $DE\\parallel AC$. If the area of $\\triangle ABC$ is ${{25*k}}\\text{ cm}^2$, find the area of the parallelogram $DECF$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     3.2,
+     4.4
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     5,
+     0
+    ],
+    "D": [
+     1.28,
+     1.76
+    ],
+    "E": [
+     2,
+     0
+    ],
+    "F": [
+     4.28,
+     1.76
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "F"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.6
+     ],
+     "text": "20 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -0.6
+     ],
+     "text": "30 cm"
+    }
+   ]
+  },
+  "choices": [
+   "${{9*k}}\\text{ cm}^2$",
+   "${{12*k}}\\text{ cm}^2$",
+   "${{14*k}}\\text{ cm}^2$",
+   "${{15*k}}\\text{ cm}^2$",
+   "${{18*k}}\\text{ cm}^2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\triangle DBE\\sim\\triangle ABC$ with ratio $BE:BC=20:50=2:5$: area $=\\dfrac{4}{25}\\times{{25*k}}={{4*k}}\\text{ cm}^2$.",
+   "$DF=EC=30$, so $\\triangle ADF\\sim\\triangle ABC$ with ratio $30:50=3:5$: area $=\\dfrac{9}{25}\\times{{25*k}}={{9*k}}\\text{ cm}^2$.",
+   "Parallelogram $={{25*k}}-{{4*k}}-{{9*k}}={{12*k}}\\text{ cm}^2$"
+  ]
+ }
+}

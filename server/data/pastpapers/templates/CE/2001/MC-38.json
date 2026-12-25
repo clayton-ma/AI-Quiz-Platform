@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a>b$, which of the following must be true?\nI. $-a<-b$\nII. $a+b>b$\nIII. $a^2>b^2$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: multiplying by $-1$ reverses the inequality: true.",
+   "II: $a+b>b\\iff a>0$, not always true (e.g. $a=-1$, $b=-2$).",
+   "III: e.g. $a=1$, $b=-2$: $1<4$. Not always true. So I only."
+  ]
+ }
+}

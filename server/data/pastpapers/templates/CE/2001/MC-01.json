@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a=2-\\dfrac{1}{1+b}$, then $b=$",
+  "choices": [
+   "$\\dfrac{1-a}{a-2}$.",
+   "$\\dfrac{a-1}{a-2}$.",
+   "$\\dfrac{a+1}{a-2}$.",
+   "$\\dfrac{-a-3}{a-2}$.",
+   "$\\dfrac{1-a}{a}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{1+b}=2-a\\Rightarrow1+b=\\dfrac{1}{2-a}$",
+   "$b=\\dfrac{1}{2-a}-1=\\dfrac{1-(2-a)}{2-a}=\\dfrac{a-1}{2-a}=\\dfrac{1-a}{a-2}$"
+  ]
+ }
+}

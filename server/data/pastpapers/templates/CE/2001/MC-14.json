@@ -1,0 +1,29 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "N": {
+    "int": [
+     6,
+     15
+    ]
+   }
+  },
+  "original": {
+   "N": 10
+  },
+  "stem": "The sum of the first $n$ terms of an arithmetic sequence is $n^2$. Find the {{N}}th term of the sequence.",
+  "choices": [
+   "${{2*N - 1}}$",
+   "${{2*N + 1}}$",
+   "${{3*N - 2}}$",
+   "${{3*N + 1}}$",
+   "${{N^2}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$T_{ {{N}} }=S_{ {{N}} }-S_{ {{N - 1}} }={{N}}^2-{{N - 1}}^2={{2*N - 1}}$"
+  ]
+ }
+}

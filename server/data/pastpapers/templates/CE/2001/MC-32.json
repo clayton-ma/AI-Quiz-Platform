@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a semicircle, $AB:BD=4:3$. Find $AB$ correct to the nearest $0.1\\text{ cm}$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -3.7796,
+     0
+    ],
+    "B": [
+     3.7796,
+     0
+    ],
+    "C": [
+     2.4295,
+     2.8954
+    ],
+    "D": [
+     -0.4725,
+     3.75
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 3.7796,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3761,
+      1.875
+     ],
+     "text": "5 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$5.7\\text{ cm}$",
+   "$7.6\\text{ cm}$",
+   "$10.7\\text{ cm}$",
+   "$13.0\\text{ cm}$",
+   "$14.3\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ADB=90^\\circ$ (angle in semicircle). Let $AB=4k$ and $BD=3k$.",
+   "$AD^2=AB^2-BD^2\\Rightarrow25=16k^2-9k^2=7k^2\\Rightarrow k=\\dfrac{5}{\\sqrt7}$",
+   "$AB=\\dfrac{20}{\\sqrt7}\\approx7.6\\text{ cm}$"
+  ]
+ }
+}

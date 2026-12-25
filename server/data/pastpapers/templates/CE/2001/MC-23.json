@@ -1,0 +1,108 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the graph of $y=2x^2-9x+4$ cuts the $x$-axis at $A$ and $B$, and the $y$-axis at $C$. Find the area of $\\triangle ABC$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.8,
+    5.2,
+    -6.5,
+    6.5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     0.5,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     0,
+     4
+    ]
+   },
+   "labels": [
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0.5,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "2*x^2 - 9*x + 4",
+     "domain": [
+      -0.2,
+      4.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      5.8
+     ],
+     "text": "y = 2x² − 9x + 4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.85,
+      -0.75
+     ],
+     "text": "A"
+    }
+   ]
+  },
+  "choices": [
+   "$4$",
+   "$6$",
+   "$7$",
+   "$8$",
+   "$14$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$2x^2-9x+4=0\\Rightarrow(2x-1)(x-4)=0$: $A=\\left(\\dfrac12,0\\right)$, $B=(4,0)$.",
+   "$C=(0,4)$",
+   "Area $=\\dfrac12\\times\\left(4-\\dfrac12\\right)\\times4=7$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following is an identity / are identities?\nI. $x^2+2x+1=0$\nII. $x^2+2x+1=(x+1)^2$\nIII. $x^2+1>0$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "I is an equation: it is true only for $x=-1$.",
+   "II is true for all $x$: an identity.",
+   "III is an inequality, not an identity. So II only."
+  ]
+ }
+}

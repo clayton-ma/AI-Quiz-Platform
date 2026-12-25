@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\begin{cases}y=x^2-4x-44\\\\y=-2x+4\\end{cases}$, then $y=$",
+  "choices": [
+   "$-32$ or $52$.",
+   "$-12$ or $16$.",
+   "$-12$ or $96$.",
+   "$-8$ or $20$.",
+   "$12$ or $24$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x^2-4x-44=-2x+4\\Rightarrow x^2-2x-48=0\\Rightarrow(x-8)(x+6)=0$",
+   "$x=8\\Rightarrow y=-12$; $x=-6\\Rightarrow y=16$"
+  ]
+ }
+}

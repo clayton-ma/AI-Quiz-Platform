@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     3,
+     7
+    ]
+   }
+  },
+  "original": {
+   "k": 4
+  },
+  "stem": "If $a$, $b$ are distinct real numbers and $\\begin{cases}a^2+{{k}}a+1=0\\\\b^2+{{k}}b+1=0\\end{cases}$, find $a^2+b^2$.",
+  "choices": [
+   "$1$",
+   "${{(k - 1)^2}}$",
+   "${{k^2 - 2}}$",
+   "${{k^2}}$",
+   "${{k^2 + 2}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$a$ and $b$ are the two distinct roots of $t^2+{{k}}t+1=0$: $a+b=-{{k}}$, $ab=1$.",
+   "$a^2+b^2=(a+b)^2-2ab={{k^2}}-2={{k^2 - 2}}$"
+  ]
+ }
+}

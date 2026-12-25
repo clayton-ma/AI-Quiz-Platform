@@ -1,0 +1,118 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "x": {
+    "expr": "sqrt(p^2 + q^2 - p*q)"
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "constraints": [
+   "p < q"
+  ],
+  "stem": "In the figure, find $x$ correct to 3 significant figures.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3,
+     0
+    ],
+    "C": [
+     1,
+     1.7321
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      1.05
+     ],
+     "text": "{{p}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.45,
+      1
+     ],
+     "text": "x cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.3
+     ],
+     "text": "{{q}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{x | dp(2)}}$",
+    "value": "x"
+   },
+   {
+    "text": "${{sqrt(p^2 + q^2 - 0.8*p*q) | dp(2)}}$",
+    "value": "sqrt(p^2 + q^2 - 0.8*p*q)"
+   },
+   {
+    "text": "${{sqrt(p^2 + q^2 - p*q/2) | dp(2)}}$",
+    "value": "sqrt(p^2 + q^2 - p*q/2)"
+   },
+   {
+    "text": "${{sqrt(p^2 + q^2) | dp(2)}}$",
+    "value": "sqrt(p^2 + q^2)"
+   },
+   {
+    "text": "${{sqrt(p^2 + q^2 + p*q) | dp(2)}}$",
+    "value": "sqrt(p^2 + q^2 + p*q)"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "Cosine formula: $x^2={{p}}^2+{{q}}^2-2({{p}})({{q}})\\cos60^\\circ={{p^2 + q^2 - p*q}}$",
+   "$x=\\sqrt{ {{p^2 + q^2 - p*q}} }\\approx{{x | dp(2)}}$"
+  ]
+ }
+}

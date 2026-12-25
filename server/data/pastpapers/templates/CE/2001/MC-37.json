@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\log x^2=(\\log x)^2$, then $x=$",
+  "choices": [
+   "$1$.",
+   "$10$.",
+   "$100$.",
+   "$1$ or $10$.",
+   "$1$ or $100$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$2\\log x=(\\log x)^2\\Rightarrow\\log x(\\log x-2)=0$",
+   "$\\log x=0\\Rightarrow x=1$; $\\log x=2\\Rightarrow x=100$"
+  ]
+ }
+}

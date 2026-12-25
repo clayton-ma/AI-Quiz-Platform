@@ -1,0 +1,128 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $x=$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "V1": [
+     0,
+     0
+    ],
+    "T1": [
+     1.6789,
+     3.6005
+    ],
+    "V2": [
+     7.4,
+     0
+    ],
+    "T2": [
+     5.544,
+     5.0992
+    ],
+    "B1": [
+     0.8982,
+     -2.9476
+    ],
+    "B2": [
+     5.9542,
+     -2.5053
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "segment",
+     "from": "V1",
+     "to": "V2"
+    },
+    {
+     "type": "segment",
+     "from": "V1",
+     "to": "T1"
+    },
+    {
+     "type": "segment",
+     "from": "T1",
+     "to": "B2"
+    },
+    {
+     "type": "segment",
+     "from": "T2",
+     "to": "V2"
+    },
+    {
+     "type": "segment",
+     "from": "T2",
+     "to": "B1"
+    },
+    {
+     "type": "segment",
+     "from": "B1",
+     "to": "B2"
+    },
+    {
+     "type": "angle",
+     "at": "T1",
+     "from": "V1",
+     "to": "B2",
+     "label": "60°"
+    },
+    {
+     "type": "angle",
+     "at": "V1",
+     "from": "V2",
+     "to": "T1",
+     "label": "65°"
+    },
+    {
+     "type": "angle",
+     "at": "T2",
+     "from": "B1",
+     "to": "V2",
+     "label": "50°"
+    },
+    {
+     "type": "angle",
+     "at": "V2",
+     "from": "T2",
+     "to": "V1",
+     "label": "70°"
+    },
+    {
+     "type": "angle",
+     "at": "B1",
+     "from": "B2",
+     "to": "T2",
+     "label": "55°"
+    },
+    {
+     "type": "angle",
+     "at": "B2",
+     "from": "T1",
+     "to": "B1",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$50^\\circ$.",
+   "$55^\\circ$.",
+   "$60^\\circ$.",
+   "$65^\\circ$.",
+   "$70^\\circ$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "In the left triangle, the third angle (on the horizontal line) is $180^\\circ-60^\\circ-65^\\circ=55^\\circ$.",
+   "In the right triangle, the third angle is $180^\\circ-50^\\circ-70^\\circ=60^\\circ$.",
+   "The two slanting lines cross above the horizontal line, forming a small triangle with base angles $55^\\circ$ and $60^\\circ$; its top angle is $65^\\circ$. The lower triangle has the vertically opposite angle $65^\\circ$.",
+   "$x=180^\\circ-55^\\circ-65^\\circ=60^\\circ$"
+  ]
+ }
+}

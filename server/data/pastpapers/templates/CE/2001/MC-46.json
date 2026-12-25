@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "choice": [
+     60,
+     66,
+     69,
+     72,
+     75,
+     78,
+     81,
+     84
+    ]
+   },
+   "k": {
+    "expr": "2*e/3"
+   }
+  },
+  "original": {
+   "e": 75
+  },
+  "constraints": [
+   "abs((2*k) - (180 - e)) > 1e-9",
+   "abs((2*k) - (3*e/2)) > 1e-9",
+   "abs((2*k) - (180 - k)) > 1e-9",
+   "abs((2*k) - (2*e)) > 1e-9",
+   "abs((180 - e) - (3*e/2)) > 1e-9",
+   "abs((180 - e) - (180 - k)) > 1e-9",
+   "abs((180 - e) - (2*e)) > 1e-9",
+   "abs((3*e/2) - (180 - k)) > 1e-9",
+   "abs((3*e/2) - (2*e)) > 1e-9",
+   "abs((180 - k) - (2*e)) > 1e-9"
+  ],
+  "stem": "In the figure, $\\overset{\\frown}{AB}=\\overset{\\frown}{BC}=\\dfrac12\\overset{\\frown}{CD}$. Find $\\angle ABC$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.9397,
+     -0.342
+    ],
+    "B": [
+     -0.342,
+     -0.9397
+    ],
+    "C": [
+     0.5,
+     -0.866
+    ],
+    "D": [
+     0.766,
+     0.6428
+    ],
+    "E": [
+     1.2578,
+     -0.7997
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "E",
+     "to": "D",
+     "label": "{{e}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{2*k}}^\\circ$",
+    "value": "2*k"
+   },
+   {
+    "text": "${{180 - e}}^\\circ$",
+    "value": "180 - e"
+   },
+   {
+    "text": "${{3*e/2}}^\\circ$",
+    "value": "3*e/2"
+   },
+   {
+    "text": "${{180 - k}}^\\circ$",
+    "value": "180 - k"
+   },
+   {
+    "text": "${{2*e}}^\\circ$",
+    "value": "2*e"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\angle BAD=\\angle DCE={{e}}^\\circ$ (ext. angle of cyclic quadrilateral).",
+   "$\\angle BAD$ stands on $\\overset{\\frown}{BCD}$, which is $3$ equal parts ($\\overset{\\frown}{BC}+\\overset{\\frown}{CD}=1+2$). So each part subtends $\\dfrac{ {{e}}^\\circ}{3}$ at the circumference.",
+   "$\\angle BCA=\\angle BAC=\\dfrac{ {{e}}^\\circ}{3}={{e/3}}^\\circ$ (equal arcs), so $\\angle ABC=180^\\circ-2\\times{{e/3}}^\\circ={{180 - k}}^\\circ$"
+  ]
+ }
+}

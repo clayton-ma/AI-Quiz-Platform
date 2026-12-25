@@ -1,0 +1,88 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     2,
+     6
+    ]
+   },
+   "A": {
+    "expr": "5*s^2/(4*tand(36))"
+   }
+  },
+  "original": {
+   "s": 2
+  },
+  "stem": "The figure shows a regular pentagon. Find its area correct to the nearest $0.01\\text{ cm}^2$.",
+  "figure": {
+   "width": 150,
+   "vary": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1,
+       -1.3764
+      ],
+      [
+       1,
+       -1.3764
+      ],
+      [
+       1.618,
+       0.5257
+      ],
+      [
+       0,
+       1.7013
+      ],
+      [
+       -1.618,
+       0.5257
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.75
+     ],
+     "text": "{{s}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{0.9075*s^2 | dp(2)}}\\text{ cm}^2$",
+    "value": "0.9075*s^2"
+   },
+   {
+    "text": "${{1.47*s^2 | dp(2)}}\\text{ cm}^2$",
+    "value": "1.47*s^2"
+   },
+   {
+    "text": "${{1.545*s^2 | dp(2)}}\\text{ cm}^2$",
+    "value": "1.545*s^2"
+   },
+   {
+    "text": "${{A | dp(2)}}\\text{ cm}^2$",
+    "value": "A"
+   },
+   {
+    "text": "${{2.1275*s^2 | dp(2)}}\\text{ cm}^2$",
+    "value": "2.1275*s^2"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "Join the centre $O$ to the vertices: five isosceles triangles with apex angle $72^\\circ$.",
+   "Height of each triangle from $O$ to a side $=\\dfrac{ {{s}} }{2}\\tan54^\\circ$",
+   "Area $=5\\times\\dfrac12({{s}})\\left(\\dfrac{ {{s}} }{2}\\tan54^\\circ\\right)\\approx{{A | dp(2)}}\\text{ cm}^2$"
+  ]
+ }
+}

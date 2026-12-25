@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Suppose the graph of $y=x^2-2x-3$ is given. In order to solve the quadratic equation $2x^2-6x-3=0$, which of the following straight lines should be added to the given graph?",
+  "choices": [
+   "$y=4x$",
+   "$y=x-\\dfrac32$",
+   "$y=-x+\\dfrac32$",
+   "$y=2x-3$",
+   "$y=-2x+3$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$2x^2-6x-3=0\\Rightarrow x^2-3x-\\dfrac32=0$",
+   "$x^2-2x-3=x-\\dfrac32$, so add the line $y=x-\\dfrac32$."
+  ]
+ }
+}

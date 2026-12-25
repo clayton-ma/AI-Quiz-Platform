@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the mean deviation of the five numbers $0$, $3$, $4$, $6$ and $7$.",
+  "choices": [
+   "$0$",
+   "$\\dfrac32$",
+   "$\\dfrac{\\sqrt{10}}{2}$",
+   "$2$",
+   "$\\sqrt6$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Mean $=\\dfrac{20}{5}=4$",
+   "Mean deviation $=\\dfrac{4+1+0+2+3}{5}=2$"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "t": 2
+  },
+  "stem": "If $\\tan(90^\\circ-\\theta)={{t}}$, then $\\dfrac{\\sin^3\\theta+\\sin\\theta\\cos^2\\theta}{\\cos\\theta}=$",
+  "choices": [
+   "${{t}}$.",
+   "$\\dfrac{1}{ {{t}} }$.",
+   "$\\dfrac{1}{\\sqrt{ {{1 + t^2}} }}$.",
+   "$-\\dfrac{1}{ {{t}} }$.",
+   "$-{{t}}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\tan(90^\\circ-\\theta)=\\dfrac{1}{\\tan\\theta}={{t}}\\Rightarrow\\tan\\theta=\\dfrac1{ {{t}} }$",
+   "Expression $=\\dfrac{\\sin\\theta(\\sin^2\\theta+\\cos^2\\theta)}{\\cos\\theta}=\\tan\\theta=\\dfrac1{ {{t}} }$"
+  ]
+ }
+}

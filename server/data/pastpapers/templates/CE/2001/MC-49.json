@@ -1,0 +1,89 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The shaded region in the figure represents the solution of one of the following systems of inequalities. Which is it?",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "view": [
+    -0.8,
+    7.5,
+    -1.4,
+    7.5
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "type": "function",
+     "y": "2*x",
+     "domain": [
+      -0.3,
+      3.4
+     ]
+    },
+    {
+     "type": "function",
+     "y": "6 - x",
+     "domain": [
+      -0.5,
+      7
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      6.8
+     ],
+     "text": "2x − y = 0"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      1.2
+     ],
+     "text": "x + y = 6"
+    }
+   ]
+  },
+  "choices": [
+   "$\\begin{cases}2x-y\\le0\\\\x+y\\le6\\\\x\\ge0\\end{cases}$",
+   "$\\begin{cases}2x-y\\le0\\\\x+y\\le6\\\\y\\ge0\\end{cases}$",
+   "$\\begin{cases}2x-y\\le0\\\\x+y\\ge6\\\\y\\ge0\\end{cases}$",
+   "$\\begin{cases}2x-y\\ge0\\\\x+y\\le6\\\\y\\ge0\\end{cases}$",
+   "$\\begin{cases}2x-y\\ge0\\\\x+y\\ge6\\\\x\\ge0\\end{cases}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The region is to the right of the $y$-axis: $x\\ge0$.",
+   "It is above $y=2x$: $y\\ge2x\\iff2x-y\\le0$.",
+   "It is below $x+y=6$: $x+y\\le6$. That is A."
+  ]
+ }
+}

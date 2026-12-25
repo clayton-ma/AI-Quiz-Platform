@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "b": 3,
+   "c": 5
+  },
+  "constraints": [
+   "a != b",
+   "gcd(a, b) == 1",
+   "abs((-b*c/a) - (-a*c/b)) > 1e-9",
+   "abs((-b*c/a) - (b/(a*c))) > 1e-9",
+   "abs((-b*c/a) - (a*c/b)) > 1e-9",
+   "abs((-b*c/a) - (b*c/a)) > 1e-9",
+   "abs((-a*c/b) - (b/(a*c))) > 1e-9",
+   "abs((-a*c/b) - (a*c/b)) > 1e-9",
+   "abs((-a*c/b) - (b*c/a)) > 1e-9",
+   "abs((b/(a*c)) - (a*c/b)) > 1e-9",
+   "abs((b/(a*c)) - (b*c/a)) > 1e-9",
+   "abs((a*c/b) - (b*c/a)) > 1e-9"
+  ],
+  "stem": "If the straight lines ${{a}}x-{{b}}y+1=0$ and ${{c}}x+ky-1=0$ are perpendicular to each other, find $k$.",
+  "choices": [
+   "${{-b*c/a | frac}}$",
+   "${{-a*c/b | frac}}$",
+   "${{b/(a*c) | frac}}$",
+   "${{a*c/b | frac}}$",
+   "${{b*c/a | frac}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Slopes: $\\dfrac{ {{a}} }{ {{b}} }$ and $-\\dfrac{ {{c}} }{k}$.",
+   "Perpendicular: $\\dfrac{ {{a}} }{ {{b}} }\\times\\left(-\\dfrac{ {{c}} }{k}\\right)=-1\\Rightarrow k=\\dfrac{ {{a*c}} }{ {{b}} }={{a*c/b | frac}}$"
+  ]
+ }
+}

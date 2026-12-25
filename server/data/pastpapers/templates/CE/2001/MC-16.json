@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "choice": [
+     20000,
+     30000,
+     40000,
+     50000
+    ]
+   },
+   "I": {
+    "choice": [
+     2000,
+     3000,
+     4000,
+     5000
+    ]
+   }
+  },
+  "original": {
+   "L": 20000,
+   "I": 4000
+  },
+  "stem": "A bank offers loans at an interest rate of $18\\%$ per annum, compounded monthly. A man took a loan of $\\${{L | sep}}$ and repays the bank in monthly instalments of $\\${{I | sep}}$. Find the outstanding balance after his first instalment.",
+  "choices": [
+   "$\\${{L - I | sep}}$",
+   "$\\${{(L - I)*1015/1000 | sep}}$",
+   "$\\${{L*1015/1000 - I | sep}}$",
+   "$\\${{(L - I)*118/100 | sep}}$",
+   "$\\${{L*118/100 - I | sep}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Monthly rate $=\\dfrac{18\\%}{12}=1.5\\%$",
+   "After one month the debt is ${{L | sep}}\\times1.015=\\${{L*1015/1000 | sep}}$.",
+   "Balance $={{L*1015/1000 | sep}}-{{I | sep}}=\\${{L*1015/1000 - I | sep}}$"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "L": {
+    "choice": [
+     24,
+     30,
+     36,
+     40,
+     48,
+     60
+    ]
+   }
+  },
+  "original": {
+   "L": 36
+  },
+  "stem": "A piece of wire of length ${{L}}\\text{ cm}$ is cut into two parts. One part, $x\\text{ cm}$ long, is bent into a square and the other part is bent into a circle. If the length of a side of the square is equal to the radius of the circle, which of the following equations can be used to find $x$?",
+  "choices": [
+   "$x=\\dfrac{ {{L}}-4x}{2\\pi}$",
+   "$x=\\dfrac{ {{L}}-x}{2\\pi}$",
+   "$\\dfrac x4=\\dfrac{ {{L}}-4x}{2\\pi}$",
+   "$\\dfrac x4=\\dfrac{ {{L}}-x}{\\pi}$",
+   "$\\dfrac x4=\\dfrac{ {{L}}-x}{2\\pi}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Side of the square $=\\dfrac x4$.",
+   "The circle has circumference ${{L}}-x$, so its radius is $\\dfrac{ {{L}}-x}{2\\pi}$.",
+   "$\\dfrac x4=\\dfrac{ {{L}}-x}{2\\pi}$"
+  ]
+ }
+}

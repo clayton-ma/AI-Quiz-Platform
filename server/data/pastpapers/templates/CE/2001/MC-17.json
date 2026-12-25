@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0^\\circ<x<y<90^\\circ$, which of the following must be true?\nI. $\\sin x<\\sin y$\nII. $\\cos x<\\cos y$\nIII. $\\sin x<\\cos y$",
+  "choices": [
+   "I only",
+   "II only",
+   "I and II only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "I: $\\sin$ increases on $0^\\circ$ to $90^\\circ$, so it is true.",
+   "II: $\\cos$ decreases, so $\\cos x>\\cos y$: false.",
+   "III: e.g. $x=80^\\circ$, $y=85^\\circ$: $\\sin80^\\circ>\\cos85^\\circ$: not always true. So I only."
+  ]
+ }
+}

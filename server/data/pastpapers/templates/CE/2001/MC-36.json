@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "w": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "n": {
+    "expr": "b + w"
+   }
+  },
+  "original": {
+   "b": 2,
+   "w": 3
+  },
+  "constraints": [
+   "abs((b/n) - (w/n)) > 1e-9",
+   "abs((b/n) - (b*(b - 1)/(n*(n - 1)))) > 1e-9",
+   "abs((b/n) - (b*w/(n*(n - 1)))) > 1e-9",
+   "abs((b/n) - (1 - b*w/(n*(n - 1)))) > 1e-9",
+   "abs((w/n) - (b*(b - 1)/(n*(n - 1)))) > 1e-9",
+   "abs((w/n) - (b*w/(n*(n - 1)))) > 1e-9",
+   "abs((w/n) - (1 - b*w/(n*(n - 1)))) > 1e-9",
+   "abs((b*(b - 1)/(n*(n - 1))) - (b*w/(n*(n - 1)))) > 1e-9",
+   "abs((b*(b - 1)/(n*(n - 1))) - (1 - b*w/(n*(n - 1)))) > 1e-9",
+   "abs((b*w/(n*(n - 1))) - (1 - b*w/(n*(n - 1)))) > 1e-9"
+  ],
+  "stem": "A bag contains ${{b}}$ black balls and ${{w}}$ white balls. A boy randomly draws balls from the bag one at a time (without replacement) until a white ball appears. Find the probability that he will make at least $2$ draws.",
+  "choices": [
+   "${{b/n | frac}}$",
+   "${{w/n | frac}}$",
+   "${{b*(b - 1)/(n*(n - 1)) | frac}}$",
+   "${{b*w/(n*(n - 1)) | frac}}$",
+   "${{1 - b*w/(n*(n - 1)) | frac}}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "He makes at least $2$ draws exactly when the first ball drawn is black.",
+   "Probability $=\\dfrac{ {{b}} }{ {{n}} }={{b/n | frac}}$"
+  ]
+ }
+}

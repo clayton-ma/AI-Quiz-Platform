@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the top and bottom sides are parallel. Find $x$ correct to 3 significant figures.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     15,
+     0
+    ],
+    "C": [
+     8.7996,
+     8.5341
+    ],
+    "D": [
+     3.7996,
+     8.5341
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "D",
+     "label": "66°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "54°"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.2996,
+      9.4341
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.5,
+      -1
+     ],
+     "text": "15 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      4.867
+     ],
+     "text": "x cm"
+    }
+   ]
+  },
+  "choices": [
+   "$8.86$",
+   "$9.34$",
+   "$9.48$",
+   "$10.7$",
+   "$11.3$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Let the height be $h$. The two slanting sides cover $15-5=10\\text{ cm}$ horizontally: $h\\cot66^\\circ+h\\cot54^\\circ=10$.",
+   "$h=\\dfrac{10}{\\cot66^\\circ+\\cot54^\\circ}\\approx8.534$",
+   "$x=\\dfrac{h}{\\sin66^\\circ}\\approx9.34$"
+  ]
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The bar chart below shows the distribution of scores in a test. Find the percentage of scores which are less than $3$.",
+  "figure": {
+   "width": 280,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1.8,
+    6,
+    -3.2,
+    17.4
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      -0.6,
+      14
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "dashed": false
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      2
+     ],
+     "to": [
+      5.6,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      4
+     ],
+     "to": [
+      5.6,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      6
+     ],
+     "to": [
+      5.6,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      8
+     ],
+     "to": [
+      5.6,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      8
+     ],
+     "text": "8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      10
+     ],
+     "to": [
+      5.6,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      12
+     ],
+     "to": [
+      5.6,
+      12
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      12
+     ],
+     "text": "12"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6,
+      14
+     ],
+     "to": [
+      5.6,
+      14
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      14
+     ],
+     "text": "14"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       -0.3,
+       0
+      ],
+      [
+       0.3,
+       0
+      ],
+      [
+       0.3,
+       2
+      ],
+      [
+       -0.3,
+       2
+      ]
+     ],
+     "fill": "#333"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.9
+     ],
+     "text": "0"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       0.7,
+       0
+      ],
+      [
+       1.3,
+       0
+      ],
+      [
+       1.3,
+       4
+      ],
+      [
+       0.7,
+       4
+      ]
+     ],
+     "fill": "#333"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.9
+     ],
+     "text": "1"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       1.7,
+       0
+      ],
+      [
+       2.3,
+       0
+      ],
+      [
+       2.3,
+       10
+      ],
+      [
+       1.7,
+       10
+      ]
+     ],
+     "fill": "#333"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.9
+     ],
+     "text": "2"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       2.7,
+       0
+      ],
+      [
+       3.3,
+       0
+      ],
+      [
+       3.3,
+       12
+      ],
+      [
+       2.7,
+       12
+      ]
+     ],
+     "fill": "#333"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.9
+     ],
+     "text": "3"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       3.7,
+       0
+      ],
+      [
+       4.3,
+       0
+      ],
+      [
+       4.3,
+       8
+      ],
+      [
+       3.7,
+       8
+      ]
+     ],
+     "fill": "#333"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.9
+     ],
+     "text": "4"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       4.7,
+       0
+      ],
+      [
+       5.3,
+       0
+      ],
+      [
+       5.3,
+       4
+      ],
+      [
+       4.7,
+       4
+      ]
+     ],
+     "fill": "#333"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.9
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -2.4
+     ],
+     "text": "Score"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      16.4
+     ],
+     "text": "Frequency"
+    }
+   ]
+  },
+  "choices": [
+   "$35\\%$",
+   "$40\\%$",
+   "$50\\%$",
+   "$65\\%$",
+   "$70\\%$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Total frequency $=2+4+10+12+8+4=40$",
+   "Scores less than $3$ (scores $0,1,2$): $2+4+10=16$",
+   "Percentage $=\\dfrac{16}{40}\\times100\\%=40\\%$"
+  ]
+ }
+}

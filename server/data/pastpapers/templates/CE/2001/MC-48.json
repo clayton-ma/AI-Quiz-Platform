@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Let $f(x)=x^3+2x^2+ax+b$. If $f(x)$ is divisible by $x+1$ and $x-2$, $f(x)$ can be factorized as",
+  "choices": [
+   "$(x-1)(x+1)(x-2)$.",
+   "$(x+1)^2(x-2)$.",
+   "$(x-3)(x+1)(x-2)$.",
+   "$(x+3)(x+1)(x-2)$.",
+   "$x(x+1)(x-2)$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$f(x)=(x+1)(x-2)(x-c)$ for some $c$. The $x^2$ coefficient is $-1-c=2\\Rightarrow c=-3$.",
+   "$f(x)=(x+3)(x+1)(x-2)$"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $A$, $B$ and $C$ are points on a rectangular coordinate plane. $AC$ and $BC$ are parallel to the $x$-axis and $y$-axis respectively. If the coordinates of $C$ are $(2,1)$ and the equation of the straight line $AB$ is $y=2x+3$, find the distance between $A$ and $B$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -2,
+    4.6,
+    -0.6,
+    9.2
+   ],
+   "points": {
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     2,
+     7
+    ],
+    "C": [
+     2,
+     1
+    ]
+   },
+   "labels": [
+    "A",
+    "B"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      -0.2
+     ],
+     "to": [
+      2.6,
+      8.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.9,
+      0.6
+     ],
+     "text": "C(2, 1)"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      8.6
+     ],
+     "text": "y = 2x + 3"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt5$",
+   "$\\dfrac{3\\sqrt5}{2}$",
+   "$\\sqrt{37}$",
+   "$3\\sqrt5$",
+   "$\\sqrt{65}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$A$ has $y=1$: $1=2x+3\\Rightarrow A=(-1,1)$.",
+   "$B$ has $x=2$: $y=7\\Rightarrow B=(2,7)$.",
+   "$AB=\\sqrt{3^2+6^2}=\\sqrt{45}=3\\sqrt5$"
+  ]
+ }
+}

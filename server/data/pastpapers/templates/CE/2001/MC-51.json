@@ -1,0 +1,149 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "h": {
+    "int": [
+     3,
+     9
+    ]
+   }
+  },
+  "original": {
+   "s": 1,
+   "h": 5
+  },
+  "constraints": [
+   "abs((12*s/(5*h)) - (16*s/(5*h))) > 1e-9",
+   "abs((12*s/(5*h)) - (5*h/(16*s))) > 1e-9",
+   "abs((12*s/(5*h)) - (5*h/(12*s))) > 1e-9",
+   "abs((12*s/(5*h)) - (5*h/(9*s))) > 1e-9",
+   "abs((16*s/(5*h)) - (5*h/(16*s))) > 1e-9",
+   "abs((16*s/(5*h)) - (5*h/(12*s))) > 1e-9",
+   "abs((16*s/(5*h)) - (5*h/(9*s))) > 1e-9",
+   "abs((5*h/(16*s)) - (5*h/(12*s))) > 1e-9",
+   "abs((5*h/(16*s)) - (5*h/(9*s))) > 1e-9",
+   "abs((5*h/(12*s)) - (5*h/(9*s))) > 1e-9"
+  ],
+  "stem": "In the figure, $PC$ is a vertical pole standing on the horizontal ground $ABC$. $D$ is a point on line $AB$. If $\\angle BCA=\\angle CDB=90^\\circ$, $AC={{3*s}}\\text{ m}$, $BC={{4*s}}\\text{ m}$ and $PC={{h}}\\text{ m}$, find $\\tan\\theta$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     3.9,
+     2.4
+    ],
+    "B": [
+     4.65,
+     0.4
+    ],
+    "C": [
+     5.25,
+     2
+    ],
+    "D": [
+     4.25,
+     1.6
+    ],
+    "P": [
+     5.28,
+     4.05
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "A"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "P",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      2.56
+     ],
+     "text": "{{3*s}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      1.1
+     ],
+     "text": "{{4*s}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      3
+     ],
+     "text": "{{h}} m"
+    }
+   ]
+  },
+  "choices": [
+   "${{12*s/(5*h) | frac}}$",
+   "${{16*s/(5*h) | frac}}$",
+   "${{5*h/(16*s) | frac}}$",
+   "${{5*h/(12*s) | frac}}$",
+   "${{5*h/(9*s) | frac}}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AB=\\sqrt{ {{3*s}}^2+{{4*s}}^2}={{5*s}}\\text{ m}$.",
+   "Area of $\\triangle ABC$: $\\dfrac12AB\\cdot CD=\\dfrac12AC\\cdot BC\\Rightarrow CD=\\dfrac{ {{3*s}}\\times{{4*s}} }{ {{5*s}} }={{12*s/5}}\\text{ m}$.",
+   "$PC\\perp CD$, so $\\tan\\theta=\\dfrac{PC}{CD}=\\dfrac{ {{h}} }{ {{12*s/5}} }={{5*h/(12*s) | frac}}$"
+  ]
+ }
+}
