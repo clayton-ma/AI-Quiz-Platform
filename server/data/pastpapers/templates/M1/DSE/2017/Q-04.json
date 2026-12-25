@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "m": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "N": {
+    "int": [
+     8,
+     15
+    ]
+   },
+   "c": {
+    "choice": [
+     0.9,
+     0.95,
+     0.99
+    ]
+   },
+   "cost": {
+    "int": [
+     5,
+     30
+    ],
+    "step": 5
+   },
+   "pa": {
+    "expr": "(1 - p)^(m - 1)*p"
+   },
+   "kr": {
+    "expr": "N - log(1 - c)/log(1 - p)"
+   },
+   "km": {
+    "expr": "ceil(kr) - 1"
+   }
+  },
+  "original": {
+   "p": 0.6,
+   "m": 4,
+   "N": 10,
+   "c": 0.95,
+   "cost": 15
+  },
+  "constraints": [
+   "km >= 1",
+   "km < N",
+   "not isInteger(round(kr, 6))"
+  ],
+  "stem": "Susan plays a game. In each trial of the game, her probability of winning a doll is ${{p}}$. Susan plays the game until she wins a doll.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that Susan wins a doll at the ${{m}}$th trial in the game.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "Probability $=(1-{{p}})^{ {{m - 1}} }({{p}})\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "If Susan cannot win a doll in $k$ trials, then the probability that she wins a doll within ${{N}}$ trials in the game is greater than ${{c}}$. Find the greatest value of $k$.",
+    "answer": "$k={{km}}$",
+    "steps": [
+     "$1-(1-{{p}})^{ {{N}}-k}>{{c}}$, so ${{round(1 - p, 2)}}^{ {{N}}-k}<{{round(1 - c, 2)}}$",
+     "$({{N}}-k)\\log {{round(1 - p, 2)}}<\\log {{round(1 - c, 2)}}$, so $k<{{kr|dp(4)}}$",
+     "The greatest value of $k$ is ${{km}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "In each trial of the game, Susan has to pay $\\${{cost}}$. Find the expected amount of money she has to pay to win a doll in the game.",
+    "answer": "$\\${{round(cost/p, 2)}}$",
+    "steps": [
+     "The expected number of trials is $\\dfrac{1}{ {{p}} }$, so the expected amount $={{cost}}\\left(\\dfrac{1}{ {{p}} }\\right)\\approx\\${{round(cost/p, 2)}}$"
+    ]
+   }
+  ]
+ }
+}

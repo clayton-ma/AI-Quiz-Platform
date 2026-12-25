@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "a": {
+    "expr": "[2, 3, 5, 5, 6, 8, 12][i]"
+   },
+   "b": {
+    "expr": "[9, 8, 9, 81, 50, 36, 32][i]"
+   },
+   "h": {
+    "expr": "[3, 4, 6, 9, 10, 12, 16][i]"
+   },
+   "s": {
+    "expr": "sqrt(h - a)"
+   },
+   "h2": {
+    "expr": "-b - h"
+   },
+   "num": {
+    "expr": "h - 2*a"
+   },
+   "den": {
+    "expr": "2*s^3"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Consider the curve $C:\\ y=\\dfrac{x}{\\sqrt{x-{{a}}}}$, where $x>{{a}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\dfrac{dy}{dx}$.",
+    "answer": "$\\dfrac{x-{{2*a}}}{2(x-{{a}})^{\\frac{3}{2}}}$",
+    "steps": [
+     "$\\dfrac{dy}{dx}=\\dfrac{\\sqrt{x-{{a}}}-x\\cdot\\frac{1}{2}(x-{{a}})^{-\\frac{1}{2}}}{x-{{a}}}=\\dfrac{x-{{2*a}}}{2(x-{{a}})^{\\frac{3}{2}}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "A tangent to $C$ passes through the point $({{b}}, 0)$. Find the slope of this tangent.",
+    "answer": "${{texfrac(num, den)}}$",
+    "steps": [
+     "Let $(h, k)$ be the point of contact, where $k=\\dfrac{h}{\\sqrt{h-{{a}}}}$.",
+     "$\\dfrac{k-0}{h-{{b}}}=\\dfrac{h-{{2*a}}}{2(h-{{a}})^{\\frac{3}{2}}}$, so $2h(h-{{a}})=(h-{{2*a}})(h-{{b}})$",
+     "$h^2+{{b}}h-{{2*a*b}}=0$, so $h={{h}}$ or $h={{h2}}$ (rejected).",
+     "The slope of this tangent $=\\dfrac{ {{h}}-{{2*a}} }{2({{h}}-{{a}})^{\\frac{3}{2}}}={{texfrac(num, den)}}$"
+    ]
+   }
+  ]
+ }
+}

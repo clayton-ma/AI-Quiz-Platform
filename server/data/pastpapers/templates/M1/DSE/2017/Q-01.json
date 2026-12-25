@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.1,
+     0.16,
+     0.2
+    ]
+   },
+   "p4": {
+    "choice": [
+     0.1,
+     0.18,
+     0.2
+    ]
+   },
+   "p9": {
+    "choice": [
+     0.08,
+     0.1,
+     0.12
+    ]
+   },
+   "p5": {
+    "expr": "round(1 - k^2 - k - p2 - p4 - p9, 4)"
+   },
+   "k2": {
+    "expr": "round(k^2, 4)"
+   },
+   "EX": {
+    "expr": "round(2*p2 + 4*p4 + 5*p5 + 8*k + 9*p9, 4)"
+   },
+   "EX2": {
+    "expr": "round(4*p2 + 16*p4 + 25*p5 + 64*k + 81*p9, 4)"
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "VX": {
+    "expr": "round(EX2 - EX^2, 6)"
+   }
+  },
+  "original": {
+   "k": 0.2,
+   "p2": 0.16,
+   "p4": 0.18,
+   "p9": 0.12,
+   "c": 2,
+   "d": 3
+  },
+  "constraints": [
+   "p5 >= 0.05"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant:",
+  "table": {
+   "header": [
+    "$x$",
+    "0",
+    "2",
+    "4",
+    "5",
+    "8",
+    "9"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "$k^2$",
+     "${{p2}}$",
+     "${{p4}}$",
+     "${{p5}}$",
+     "$k$",
+     "${{p9}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $k$.",
+    "answer": "$k={{k}}$",
+    "steps": [
+     "$k^2+{{p2}}+{{p4}}+{{p5}}+k+{{p9}}=1$, so ${{poly('k', 1, 1, -round(k^2 + k, 4))}}=0$",
+     "$k={{k}}$ or $k={{round(-1 - k, 4)}}$ (rejected), so $k={{k}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find $E(X)$.",
+    "answer": "${{EX}}$",
+    "steps": [
+     "$E(X)=0({{k2}})+2({{p2}})+4({{p4}})+5({{p5}})+8({{k}})+9({{p9}})={{EX}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find $\\mathrm{Var}({{c}}-{{d}}X)$.",
+    "answer": "${{round(d^2*VX, 4)}}$",
+    "steps": [
+     "$E(X^2)=0^2({{k2}})+2^2({{p2}})+4^2({{p4}})+5^2({{p5}})+8^2({{k}})+9^2({{p9}})={{EX2}}$",
+     "$\\mathrm{Var}({{c}}-{{d}}X)={{d^2}}\\left[E(X^2)-(E(X))^2\\right]={{d^2}}({{EX2}}-{{EX}}^2)={{round(d^2*VX, 4)}}$"
+    ]
+   }
+  ]
+ }
+}

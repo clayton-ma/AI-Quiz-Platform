@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "x0": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "x1": {
+    "int": [
+     -6,
+     6
+    ]
+   },
+   "d": {
+    "int": [
+     0,
+     700
+    ]
+   },
+   "m": {
+    "expr": "-3*A*(x0 + x1)/2"
+   },
+   "n": {
+    "expr": "3*A*x0*x1"
+   },
+   "y0": {
+    "expr": "A*x0^3 + m*x0^2 + n*x0 + d"
+   },
+   "y1": {
+    "expr": "A*x1^3 + m*x1^2 + n*x1 + d"
+   },
+   "mx": {
+    "expr": "x1 < x0 ? x1 : x0"
+   },
+   "mn": {
+    "expr": "x1 < x0 ? x0 : x1"
+   },
+   "ymx": {
+    "expr": "x1 < x0 ? y1 : y0"
+   },
+   "ymn": {
+    "expr": "x1 < x0 ? y0 : y1"
+   }
+  },
+  "original": {
+   "A": 4,
+   "x0": 6,
+   "x1": -1,
+   "d": 615
+  },
+  "constraints": [
+   "x0 != x1",
+   "x0 != 0",
+   "m != 0",
+   "isInteger(m)",
+   "abs(y0) <= 2000",
+   "abs(y1) <= 2000"
+  ],
+  "stem": "Let $f(x)={{A|coef}}x^3+mx^2+nx+{{d}}$, where $m$ and $n$ are constants. It is given that $({{x0}}, {{y0}})$ is a turning point of the graph of $y=f(x)$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $m$ and $n$.",
+    "answer": "$m={{m}}$, $n={{n}}$",
+    "steps": [
+     "$f({{x0}})={{y0}}$: ${{A*x0^3}}+{{x0^2}}m{{x0|signed}}n+{{d}}={{y0}}$, so ${{x0^2}}m{{x0|signed}}n={{y0 - d - A*x0^3}}$",
+     "$f'(x)={{3*A}}x^2+2mx+n$ and $f'({{x0}})=0$: ${{2*x0}}m+n={{-3*A*x0^2}}$",
+     "Solving, $m={{m}}$ and $n={{n}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the minimum value(s) and the maximum value(s) of $f(x)$.",
+    "answer": "Minimum value ${{ymn}}$, maximum value ${{ymx}}$",
+    "steps": [
+     "$f'(x)={{poly('x', 3*A, 2*m, n)}}=0$ when $x={{x1}}$ or $x={{x0}}$.",
+     "$f'(x)>0$ for $x<{{mx}}$, $f'(x)<0$ for ${{mx}}<x<{{mn}}$ and $f'(x)>0$ for $x>{{mn}}$.",
+     "Thus, the minimum value is $f({{mn}})={{ymn}}$ and the maximum value is $f({{mx}})={{ymx}}$."
+    ]
+   }
+  ]
+ }
+}

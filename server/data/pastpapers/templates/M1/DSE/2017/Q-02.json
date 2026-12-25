@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "b": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4
+    ]
+   },
+   "c": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.6
+    ]
+   },
+   "ab": {
+    "expr": "round(c*b, 4)"
+   },
+   "ba": {
+    "expr": "round(c*b/a, 4)"
+   },
+   "ind": {
+    "expr": "abs(a - c) < 1e-9"
+   }
+  },
+  "original": {
+   "a": 0.2,
+   "b": 0.3,
+   "c": 0.6
+  },
+  "constraints": [
+   "ba <= 1"
+  ],
+  "stem": "Let $A$ and $B$ be two events. Suppose that $P(A)={{a}}$, $P(B')={{round(1 - b, 2)}}$ and $P(A|B)={{c}}$, where $B'$ is the complementary event of $B$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $P(B|A)$.",
+    "answer": "${{ba}}$",
+    "steps": [
+     "$P(B|A)=\\dfrac{P(A|B)P(B)}{P(A)}=\\dfrac{ {{c}}(1-{{round(1 - b, 2)}})}{ {{a}} }={{ba}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Are $A$ and $B$ mutually exclusive? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$P(A\\cap B)=P(A|B)P(B)={{c}}({{b}})={{ab}}\\neq 0$",
+     "Thus, $A$ and $B$ are not mutually exclusive."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Are $A$ and $B$ independent? Explain your answer.",
+    "answer": "{{ind ? 'Yes' : 'No'}}",
+    "steps": [
+     "$P(A|B)={{c}}{{ind ? '=' : '\\\\neq'}}{{a}}=P(A)$",
+     "Thus, $A$ and $B$ are {{ind ? '' : 'not '}}independent."
+    ]
+   }
+  ]
+ }
+}

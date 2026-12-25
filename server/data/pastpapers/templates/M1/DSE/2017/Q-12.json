@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     "p - 1"
+    ]
+   },
+   "r": {
+    "choice": [
+     4,
+     5,
+     8,
+     10
+    ]
+   },
+   "j": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "M": {
+    "expr": "(p - q)*r"
+   },
+   "k1": {
+    "expr": "2^j*p/q"
+   },
+   "x1": {
+    "expr": "p*(2^j - 1)/(k1 - 1)"
+   },
+   "x2": {
+    "int": [
+     "p + 1",
+     "p + 5"
+    ]
+   },
+   "k2": {
+    "expr": "(x2 - p)/(x2 - q)"
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 1,
+   "r": 8,
+   "j": 2,
+   "x2": 7
+  },
+  "constraints": [
+   "p - q >= 2",
+   "isInteger(round(x1*100, 6))",
+   "x1 > 0",
+   "x1 < q",
+   "isInteger(round(k1*100, 6)) or isInteger(k1)"
+  ],
+  "stem": "A researcher, Peter, models the number of crocodiles in a lake by $x={{p}}+\\dfrac{ {{p - q|coef}}k}{2^{\\lambda t}-k}$, where $\\lambda$ and $k$ are positive constants, $x$ is the number in thousands of crocodiles in the lake and $t\\ (\\ge 0)$ is the number of years elapsed since the start of the research.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Express $(x-{{p}})(x-{{q}})$ in terms of $\\lambda$, $k$ and $t$.",
+    "answer": "$\\dfrac{ {{(p - q)^2}}k2^{\\lambda t}}{(2^{\\lambda t}-k)^2}$",
+    "steps": [
+     "$x-{{p}}=\\dfrac{ {{p - q|coef}}k}{2^{\\lambda t}-k}$ and $x-{{q}}=\\dfrac{ {{p - q|coef}}(2^{\\lambda t})}{2^{\\lambda t}-k}$",
+     "$(x-{{p}})(x-{{q}})=\\dfrac{ {{(p - q)^2}}k2^{\\lambda t}}{(2^{\\lambda t}-k)^2}$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Peter claims that the number of crocodiles in the lake does not lie between ${{q}}$ thousand and ${{p}}$ thousand. Is the claim correct? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "Since $k>0$, $(x-{{p}})(x-{{q}})=\\dfrac{ {{(p - q)^2}}k2^{\\lambda t}}{(2^{\\lambda t}-k)^2}>0$, so $x>{{p}}$ or $x<{{q}}$.",
+     "Thus, the claim is correct."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Peter finds that $\\dfrac{dx}{dt}=\\dfrac{-\\ln 2}{ {{M}} }(x-{{p}})(x-{{q}})$. Prove that $\\lambda=\\dfrac{1}{ {{r}} }$.",
+    "answer": "",
+    "steps": [
+     "$\\dfrac{dx}{dt}=\\dfrac{-{{p - q|coef}}(\\ln 2)k\\lambda 2^{\\lambda t}}{(2^{\\lambda t}-k)^2}$",
+     "$\\dfrac{-\\ln 2}{ {{M}} }(x-{{p}})(x-{{q}})=\\dfrac{-{{(p - q)^2}}(\\ln 2)k2^{\\lambda t}}{ {{M}}(2^{\\lambda t}-k)^2}$; comparing, ${{p - q|coef}}\\lambda=\\dfrac{ {{(p - q)^2}} }{ {{M}} }$, so $\\lambda=\\dfrac{1}{ {{r}} }$."
+    ]
+   },
+   {
+    "label": "b(ii)(1)",
+    "marks": 4,
+    "text": "When $t=0$, $x={{x1}}$. Find $k$. Also determine whether the crocodiles in the lake will eventually become extinct or not. If your answer is 'yes', find the time it will take for the crocodiles to become extinct; if your answer is 'no', estimate the number of crocodiles in the lake after a very long time.",
+    "answer": "$k={{k1|frac}}$; yes, extinct in ${{j*r}}$ years",
+    "steps": [
+     "${{x1}}-{{p}}=\\dfrac{ {{p - q|coef}}k}{1-k}$, so $k={{k1|frac}}$.",
+     "When $x=0$: ${{p}}+\\dfrac{ {{(p - q)*k1|frac}} }{2^{\\frac{t}{ {{r}} }}-{{k1|frac}}}=0$, so $2^{\\frac{t}{ {{r}} }}={{2^j}}$ and $t={{j*r}}$.",
+     "Thus, the crocodiles will eventually become extinct in ${{j*r}}$ years."
+    ]
+   },
+   {
+    "label": "b(ii)(2)",
+    "marks": 3,
+    "text": "When $t=0$, $x={{x2}}$. Find $k$, and answer the same question.",
+    "answer": "$k={{k2|frac}}$; no, about ${{p}}\\,000$ crocodiles",
+    "steps": [
+     "${{x2}}-{{p}}=\\dfrac{ {{p - q|coef}}k}{1-k}$, so $k={{k2|frac}}$.",
+     "When $x=0$: $2^{\\frac{t}{ {{r}} }}={{k2*q/p|frac}}<1$, which is impossible for $t>0$. So the crocodiles will never become extinct.",
+     "As $t\\to\\infty$, $x\\to {{p}}$; after a very long time there are about ${{p}}\\,000$ crocodiles."
+    ]
+   }
+  ]
+ }
+}

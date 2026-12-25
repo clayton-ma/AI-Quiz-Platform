@@ -1,0 +1,180 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "f1": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "f2": {
+    "int": [
+     10,
+     15
+    ]
+   },
+   "f3": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "f4": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "f5": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "n": {
+    "expr": "f1 + f2 + f3 + f4 + f5"
+   },
+   "xb": {
+    "expr": "(0.75*f1 + 1.25*f2 + 1.75*f3 + 2.25*f4 + 2.75*f5)/n"
+   },
+   "sig": {
+    "choice": [
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "c2": {
+    "choice": [
+     97,
+     95,
+     98,
+     99
+    ]
+   },
+   "z2": {
+    "expr": "c2 == 97 ? 2.17 : (c2 == 95 ? 1.96 : (c2 == 98 ? 2.33 : 2.575))"
+   },
+   "W": {
+    "choice": [
+     0.2,
+     0.25,
+     0.3
+    ]
+   },
+   "nr": {
+    "expr": "(2*z2*sig/W)^2"
+   },
+   "nmin": {
+    "expr": "ceil(nr)"
+   },
+   "mu0": {
+    "real": [
+     1.3,
+     1.7
+    ],
+    "step": 0.01
+   },
+   "T": {
+    "choice": [
+     2,
+     2.2,
+     2.5
+    ]
+   },
+   "zt": {
+    "expr": "round((T - mu0)/sig, 2)"
+   },
+   "q": {
+    "expr": "0.5 - ztable(zt)"
+   },
+   "Ns": {
+    "int": [
+     12,
+     18
+    ]
+   },
+   "r": {
+    "int": [
+     5,
+     11
+    ]
+   },
+   "pp": {
+    "expr": "(r - 1)*q^2*(1 - q)^(r - 2)/(1 - (1 - q)^Ns - Ns*q*(1 - q)^(Ns - 1))"
+   }
+  },
+  "original": {
+   "f1": 11,
+   "f2": 13,
+   "f3": 8,
+   "f4": 5,
+   "f5": 3,
+   "sig": 0.4,
+   "conf": 90,
+   "c2": 97,
+   "W": 0.3,
+   "mu0": 1.48,
+   "T": 2,
+   "Ns": 15,
+   "r": 10
+  },
+  "constraints": [
+   "not isInteger(round(nr, 6))",
+   "zt > 0.3",
+   "r < Ns"
+  ],
+  "stem": "The daily times spent on homework of the students in a school follow a normal distribution with a mean of $\\mu$ hours and a standard deviation of ${{sig}}$ hour.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "A survey is conducted in the school to estimate $\\mu$. A sample of ${{n}}$ students in the school is randomly selected and their daily times spent on homework ($x$ hours) are: $0.5<x\\le 1.0$: ${{f1}}$; $1.0<x\\le 1.5$: ${{f2}}$; $1.5<x\\le 2.0$: ${{f3}}$; $2.0<x\\le 2.5$: ${{f4}}$; $2.5<x\\le 3.0$: ${{f5}}$ students. Find a ${{conf}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{xb - z*sig/sqrt(n)|dp(4)}},\\ {{xb + z*sig/sqrt(n)|dp(4)}})$",
+    "steps": [
+     "The sample mean $=\\dfrac{(0.75)({{f1}})+(1.25)({{f2}})+(1.75)({{f3}})+(2.25)({{f4}})+(2.75)({{f5}})}{ {{n}} }\\approx {{xb|sf(6)}}$ hours",
+     "A ${{conf}}\\%$ confidence interval is $\\left({{xb|sf(6)}}-{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{ {{n}} }}\\right),\\ {{xb|sf(6)}}+{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{ {{n}} }}\\right)\\right)\\approx({{xb - z*sig/sqrt(n)|dp(4)}},\\ {{xb + z*sig/sqrt(n)|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the least sample size to be taken such that the width of a ${{c2}}\\%$ confidence interval for $\\mu$ is at most ${{W}}$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "$2({{z2}})\\left(\\dfrac{ {{sig}} }{\\sqrt n}\\right)\\le {{W}}$, so $n\\ge {{nr|dp(4)}}$",
+     "The least sample size is ${{nmin}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose that $\\mu={{mu0}}$. If the daily time spent on homework of a student exceeds ${{T}}$ hours, then the student has to attend homework guidance class. If a student is randomly selected from the school, find the probability that the student has to attend homework guidance class.",
+    "answer": "${{q|dp(4)}}$",
+    "steps": [
+     "Probability $=P\\left(Z>\\dfrac{ {{T}}-{{mu0}} }{ {{sig}} }\\right)=P(Z>{{zt}})=0.5-{{ztable(zt)|dp(4)}}={{q|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "A sample of ${{Ns}}$ students is now randomly drawn from the school and their daily times spent on homework are examined one by one. Given that more than 1 student in the sample have to attend homework guidance class, find the probability that the ${{r}}$th student is the 2nd student who has to attend homework guidance class.",
+    "answer": "${{pp|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{C^{ {{r - 1}} }_1(1-{{q|dp(4)}})^{ {{r - 2}} }({{q|dp(4)}})^2}{1-(1-{{q|dp(4)}})^{ {{Ns}} }-C^{ {{Ns}} }_1(1-{{q|dp(4)}})^{ {{Ns - 1}} }({{q|dp(4)}})}\\approx {{pp|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

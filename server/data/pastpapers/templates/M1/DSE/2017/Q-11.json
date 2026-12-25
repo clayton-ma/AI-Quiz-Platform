@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "L": {
+    "choice": [
+     0.5,
+     1
+    ]
+   },
+   "h": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "U": {
+    "expr": "L + 5*h"
+   },
+   "f0": {
+    "expr": "exp(a*(L + 0*h))/(L + 0*h)"
+   },
+   "f1": {
+    "expr": "exp(a*(L + 1*h))/(L + 1*h)"
+   },
+   "f2": {
+    "expr": "exp(a*(L + 2*h))/(L + 2*h)"
+   },
+   "f3": {
+    "expr": "exp(a*(L + 3*h))/(L + 3*h)"
+   },
+   "f4": {
+    "expr": "exp(a*(L + 4*h))/(L + 4*h)"
+   },
+   "f5": {
+    "expr": "exp(a*(L + 5*h))/(L + 5*h)"
+   },
+   "TA": {
+    "expr": "h/2*(f0 + f5 + 2*(f1 + f2 + f3 + f4))"
+   },
+   "TB": {
+    "expr": "log(U/L) + a*(U - L) + a^2*(U^2 - L^2)/4"
+   },
+   "v": {
+    "expr": "round((TA + TB)/2, 3)"
+   },
+   "dl": {
+    "expr": "ceil(max(TA - v, v - TB)*1000)/1000 + 0.001"
+   }
+  },
+  "original": {
+   "a": 0.1,
+   "L": 0.5,
+   "h": 0.1
+  },
+  "stem": "Let $f(x)=\\dfrac{e^{ {{a}}x}}{x}$. Define $I=\\displaystyle\\int_{ {{L}} }^{ {{U}} }f(x)\\,dx$. In order to estimate the value of $I$, Ada suggests using trapezoidal rule with 5 sub-intervals while Billy suggests replacing $e^{ {{a}}x}$ with $1+{{a}}x+{{a^2/2}}x^2$ and then evaluating the integral.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Find the estimates of $I$ according to the suggestions of Ada and Billy respectively.",
+    "answer": "Ada: ${{TA|dp(4)}}$; Billy: ${{TB|dp(4)}}$",
+    "steps": [
+     "Ada: $I\\approx\\dfrac{1}{2}({{h}})\\left[f({{L}})+f({{U}})+2\\left(f({{L + h}})+f({{L + 2*h}})+f({{L + 3*h}})+f({{L + 4*h}})\\right)\\right]\\approx {{TA|dp(4)}}$",
+     "Billy: $I\\approx\\displaystyle\\int_{ {{L}} }^{ {{U}} }\\left(\\frac{1}{x}+{{a}}+{{a^2/2}}x\\right)dx=\\left[\\ln x+{{a}}x+{{a^2/4}}x^2\\right]_{ {{L}} }^{ {{U}} }\\approx {{TB|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 6,
+    "text": "Determine each of the two estimates in (a) is an over-estimate or an under-estimate. Explain your answer.",
+    "answer": "Ada: over-estimate; Billy: under-estimate",
+    "steps": [
+     "$f'(x)=\\dfrac{e^{ {{a}}x}({{a}}x-1)}{x^2}$, $f''(x)=\\dfrac{e^{ {{a}}x}\\left[({{a}}x-1)^2+1\\right]}{x^3}>0$ for ${{L}}\\le x\\le {{U}}$, so Ada's estimate is an over-estimate.",
+     "$e^{ {{a}}x}=1+{{a}}x+\\dfrac{({{a}}x)^2}{2!}+\\dfrac{({{a}}x)^3}{3!}+\\cdots>1+{{a}}x+{{a^2/2}}x^2$ for $x>0$, so $I$ is greater than Billy's estimate: an under-estimate."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Someone claims that the difference of $I$ and ${{v}}$ is less than ${{dl}}$. Do you agree? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "By (b), ${{TB|dp(4)}}<I<{{TA|dp(4)}}$, so ${{TB - v|dp(4)}}<I-{{v}}<{{TA - v|dp(4)}}$.",
+     "So $-{{dl}}<I-{{v}}<{{dl}}$, and I agree with the claim."
+    ]
+   }
+  ]
+ }
+}

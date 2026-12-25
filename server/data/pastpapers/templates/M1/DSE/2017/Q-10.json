@@ -1,0 +1,105 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.5,
+     3
+    ],
+    "step": 0.1
+   },
+   "a": {
+    "choice": [
+     0.35,
+     0.4,
+     0.45,
+     0.5
+    ]
+   },
+   "b": {
+    "choice": [
+     0.15,
+     0.2,
+     0.25
+    ]
+   },
+   "c": {
+    "choice": [
+     0.05,
+     0.1,
+     0.15
+    ]
+   },
+   "o": {
+    "expr": "round(1 - a - b - c, 2)"
+   },
+   "pa": {
+    "expr": "poissoncdf(lam, 4)"
+   },
+   "Q3": {
+    "expr": "3*o^2*c + 3*o*b^2 + 3*a^2*b"
+   },
+   "Q4": {
+    "expr": "4*o^3*c + 6*o^2*b^2 + 12*a^2*b*o + a^4"
+   },
+   "pb": {
+    "expr": "poissonpdf(lam, 3)*Q3"
+   },
+   "pd": {
+    "expr": "(poissonpdf(lam, 1)*c + poissonpdf(lam, 2)*(2*o*c + b^2) + pb + poissonpdf(lam, 4)*Q4)/pa"
+   }
+  },
+  "original": {
+   "lam": 2,
+   "a": 0.45,
+   "b": 0.2,
+   "c": 0.1
+  },
+  "constraints": [
+   "o >= 0.1"
+  ],
+  "stem": "A department store issues a cash coupon to a customer spending at least $\\$500$ in a transaction: $\\$50$ for $500\\le x<1000$, $\\$100$ for $1000\\le x<2000$ and $\\$200$ for $x\\ge 2000$, where $\\$x$ is the transaction amount. At the department store, ${{a*100}}\\%$, ${{b*100}}\\%$ and ${{c*100}}\\%$ of the customers each gets one cash coupon of $\\$50$, $\\$100$ and $\\$200$ respectively in a transaction. Assume that the number of transactions per minute follows a Poisson distribution with a mean of ${{lam}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that there are at most 4 transactions at the department store in a certain minute.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "Probability $=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2!}+\\dfrac{ {{lam}}^3}{3!}+\\dfrac{ {{lam}}^4}{4!}\\right)\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that there are exactly 3 transactions at the department store in a certain minute and cash coupons of total value $\\$200$ are issued.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "The coupons are $200,0,0$ or $100,100,0$ or $100,50,50$, each in 3 orders.",
+     "Probability $=\\dfrac{ {{lam}}^3e^{-{{lam}}}}{3!}\\left[3({{o}})^2({{c}})+3({{o}})({{b}})^2+3({{a}})^2({{b}})\\right]\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "If there are exactly 4 transactions at the department store in a certain minute, find the probability that cash coupons of total value $\\$200$ are issued by the department store in this minute.",
+    "answer": "${{Q4|dp(4)}}$",
+    "steps": [
+     "The coupons are $200,0,0,0$ (4 orders), $100,100,0,0$ (6 orders), $100,50,50,0$ (12 orders) or $50,50,50,50$.",
+     "Probability $=4({{o}})^3({{c}})+6({{o}})^2({{b}})^2+12({{a}})^2({{b}})({{o}})+({{a}})^4\\approx {{Q4|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "Given that there are at most 4 transactions at the department store in a certain minute, find the probability that cash coupons of total value $\\$200$ are issued by the department store in this minute.",
+    "answer": "${{pd|dp(4)}}$",
+    "steps": [
+     "1 transaction: $\\dfrac{ {{lam}}e^{-{{lam}}}}{1!}({{c}})$; 2 transactions: $\\dfrac{ {{lam}}^2e^{-{{lam}}}}{2!}\\left[2({{o}})({{c}})+({{b}})^2\\right]$; 3 by (b); 4: $\\dfrac{ {{lam}}^4e^{-{{lam}}}}{4!}({{Q4|dp(4)}})$",
+     "Probability $\\approx\\dfrac{ {{pd*pa|dp(4)}} }{ {{pa|dp(4)}} }\\approx {{pd|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
