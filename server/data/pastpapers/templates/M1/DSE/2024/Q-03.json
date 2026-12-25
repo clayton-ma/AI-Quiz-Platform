@@ -1,0 +1,87 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     10,
+     12,
+     15,
+     20
+    ]
+   },
+   "r": {
+    "choice": [
+     3,
+     4,
+     5,
+     7,
+     9
+    ]
+   },
+   "P0": {
+    "choice": [
+     0.75,
+     0.8,
+     0.85,
+     0.9,
+     0.95
+    ]
+   },
+   "c1": {
+    "expr": "n"
+   },
+   "c3": {
+    "expr": "combinations(n, 3)"
+   },
+   "g": {
+    "expr": "gcd(c1*r^2, c3)"
+   },
+   "R1": {
+    "expr": "c1*r^2/g"
+   },
+   "R2": {
+    "expr": "c3/g"
+   },
+   "bound": {
+    "expr": "log(1 - P0)/log(r/(r + 1))"
+   },
+   "kmin": {
+    "expr": "floor(bound) + 1"
+   }
+  },
+  "original": {
+   "n": 20,
+   "r": 7,
+   "P0": 0.85
+  },
+  "constraints": [
+   "not isInteger(round(bound, 6))"
+  ],
+  "stem": "When a coin is tossed, the probability of getting a tail is $p$, where $0<p<1$. When the coin is tossed ${{n}}$ times, the ratio of the probability of getting $1$ tail to the probability of getting $3$ tails is ${{R1}}:{{R2}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $p$.",
+    "answer": "$p={{texfrac(1, r + 1)}}$",
+    "steps": [
+     "$\\dfrac{C^{ {{n}} }_1p(1-p)^{ {{n - 1}} }}{C^{ {{n}} }_3p^3(1-p)^{ {{n - 3}} }}=\\dfrac{ {{R1}} }{ {{R2}} }$",
+     "$\\dfrac{ {{c1}}(1-p)^2}{ {{c3}}p^2}=\\dfrac{ {{R1}} }{ {{R2}} }$, so $(1-p)^2={{r^2}}p^2$, i.e. ${{poly('p', r^2 - 1, 2, -1)}}=0$",
+     "$p={{texfrac(1, r + 1)}}$ or $p={{texfrac(-1, r - 1)}}$ (rejected)"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The coin is tossed $k$ times. Find the least value of $k$ so that the probability of getting at least $1$ tail is greater than ${{P0}}$.",
+    "answer": "${{kmin}}$",
+    "steps": [
+     "$1-\\left(1-{{texfrac(1, r + 1)}}\\right)^k>{{P0}}$",
+     "$\\left({{texfrac(r, r + 1)}}\\right)^k<{{round(1 - P0, 2)}}$, so $k\\ln {{texfrac(r, r + 1)}}<\\ln {{round(1 - P0, 2)}}$ and $k>{{bound|dp(8)}}$",
+     "Thus, the least value of $k$ is ${{kmin}}$."
+    ]
+   }
+  ]
+ }
+}

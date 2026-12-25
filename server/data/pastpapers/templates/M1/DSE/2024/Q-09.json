@@ -1,0 +1,201 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     0.8,
+     1,
+     1.2,
+     1.5,
+     2
+    ]
+   },
+   "z1": {
+    "choice": [
+     0.25,
+     0.5,
+     0.75,
+     1
+    ]
+   },
+   "z2": {
+    "choice": [
+     1,
+     1.25,
+     1.5
+    ]
+   },
+   "mu": {
+    "real": [
+     4,
+     6
+    ],
+    "step": 0.1
+   },
+   "A": {
+    "expr": "round(mu + z1*sig, 2)"
+   },
+   "d": {
+    "expr": "round(z2*sig, 2)"
+   },
+   "pA": {
+    "expr": "round(0.5 - ztable(z1), 4)"
+   },
+   "pct1": {
+    "expr": "round(100*pA, 2)"
+   },
+   "pct2": {
+    "expr": "round(200*ztable(z2), 2)"
+   },
+   "nn": {
+    "choice": [
+     9,
+     16,
+     25,
+     36
+    ]
+   },
+   "zb": {
+    "choice": [
+     0.5,
+     1,
+     1.5,
+     2
+    ]
+   },
+   "m0": {
+    "expr": "round(mu + zb*sig/sqrt(nn), 2)"
+   },
+   "zbr": {
+    "expr": "round((m0 - mu)*sqrt(nn)/sig, 2)"
+   },
+   "pb": {
+    "expr": "round(0.5 + ztable(zbr), 4)"
+   },
+   "zc": {
+    "choice": [
+     1,
+     1.25,
+     1.5
+    ]
+   },
+   "Lc": {
+    "expr": "round(mu - zc*sig, 2)"
+   },
+   "pC": {
+    "expr": "round(0.5 - ztable(zc), 4)"
+   },
+   "pB": {
+    "expr": "round(1 - pA - pC, 4)"
+   },
+   "N": {
+    "choice": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "cC": {
+    "choice": [
+     40,
+     50
+    ]
+   },
+   "cB": {
+    "choice": [
+     70,
+     80
+    ]
+   },
+   "cA": {
+    "choice": [
+     100,
+     120
+    ]
+   },
+   "EP": {
+    "expr": "round(N*(cC*pC + cB*pB + cA*pA), 4)"
+   },
+   "t5": {
+    "expr": "combinations(N, 5)*pB^5*((pA + pC)^(N - 5) - pC^(N - 5))"
+   },
+   "t6": {
+    "expr": "N - 1 >= 6 ? combinations(N, 6)*pB^6*((pA + pC)^(N - 6) - pC^(N - 6)) : 0"
+   },
+   "t7": {
+    "expr": "N - 1 >= 7 ? combinations(N, 7)*pB^7*((pA + pC)^(N - 7) - pC^(N - 7)) : 0"
+   },
+   "t8": {
+    "expr": "N - 1 >= 8 ? combinations(N, 8)*pB^8*((pA + pC)^(N - 8) - pC^(N - 8)) : 0"
+   },
+   "t9": {
+    "expr": "N - 1 >= 9 ? combinations(N, 9)*pB^9*((pA + pC)^(N - 9) - pC^(N - 9)) : 0"
+   },
+   "pr": {
+    "expr": "t5 + t6 + t7 + t8 + t9"
+   }
+  },
+  "original": {
+   "sig": 1.2,
+   "z1": 0.5,
+   "z2": 1.25,
+   "mu": 5.1,
+   "nn": 16,
+   "zb": 1,
+   "zc": 1.25,
+   "N": 8,
+   "cC": 50,
+   "cB": 80,
+   "cA": 100
+  },
+  "constraints": [
+   "Lc > 0.5",
+   "abs(pct1 - round(pct1, 2)) < 1e-9"
+  ],
+  "stem": "The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that ${{pct1}}\\%$ of the pumpkins in the market each weighs more than ${{A}}$ kg while ${{pct2}}\\%$ of the pumpkins each weighs between $(\\mu-{{d}})$ kg and $(\\mu+{{d}})$ kg.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $\\mu$ and $\\sigma$.",
+    "answer": "$\\mu={{mu}}$, $\\sigma={{sig}}$",
+    "steps": [
+     "$P\\left(Z>\\dfrac{ {{A}}-\\mu}{\\sigma}\\right)={{pA}}$, so $P\\left(0<Z<\\dfrac{ {{A}}-\\mu}{\\sigma}\\right)={{ztable(z1)}}$ and $\\dfrac{ {{A}}-\\mu}{\\sigma}={{z1}}$",
+     "$P\\left(\\dfrac{-{{d}}}{\\sigma}<Z<\\dfrac{ {{d}} }{\\sigma}\\right)={{round(pct2/100, 4)}}$, so $P\\left(0<Z<\\dfrac{ {{d}} }{\\sigma}\\right)={{ztable(z2)}}$ and $\\dfrac{ {{d}} }{\\sigma}={{z2}}$",
+     "Solving, $\\mu={{mu}}$ and $\\sigma={{sig}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Suppose that ${{nn}}$ pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed ${{m0}}$ kg.",
+    "answer": "${{pb}}$",
+    "steps": [
+     "The required probability $=P(\\overline{X}\\le {{m0}})=P\\left(Z\\le\\dfrac{ {{m0}}-{{mu}} }{\\frac{ {{sig}} }{\\sqrt{ {{nn}} }}}\\right)=P(Z\\le {{zbr}})={{pb}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "The grades and the prices of the pumpkins in the market are: grade C ($W\\le {{Lc}}$) costs $\\${{cC}}$, grade B (${{Lc}}<W\\le {{A}}$) costs $\\${{cB}}$ and grade A ($W>{{A}}$) costs $\\${{cA}}$, where $W$ kg is the weight of a pumpkin. Suppose that ${{N}}$ pumpkins are randomly chosen in the market and these pumpkins are put into a trolley. Find the expected price of the pumpkins in the trolley.",
+    "answer": "$\\${{EP}}$",
+    "steps": [
+     "Note that $P(\\text{grade A})={{pA}}$.",
+     "$P(\\text{grade C})=P\\left(Z\\le\\dfrac{ {{Lc}}-{{mu}} }{ {{sig}} }\\right)={{pC}}$, $P(\\text{grade B})=1-{{pC}}-{{pA}}={{pB}}$",
+     "The expected price $={{N}}({{pC}}\\times {{cC}}+{{pB}}\\times {{cB}}+{{pA}}\\times {{cA}})=\\${{EP}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 3,
+    "text": "Find the probability that there are at least $5$ grade B pumpkins and at least $1$ grade A pumpkin in the trolley.",
+    "answer": "${{pr|dp(4)}}$",
+    "steps": [
+     "The required probability $=\\displaystyle\\sum_{r=5}^{ {{N - 1}} }C^{ {{N}} }_r({{pB}})^r\\left[({{pA}}+{{pC}})^{ {{N}}-r}-({{pC}})^{ {{N}}-r}\\right]\\approx {{pr|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

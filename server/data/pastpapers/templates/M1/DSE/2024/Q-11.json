@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     34
+    ]
+   },
+   "t1": {
+    "expr": "[3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4][i]"
+   },
+   "y1": {
+    "expr": "[-0.1, -0.1, 0.1, -0.1, -0.2, 0.1, 0.2, -0.2, 0.2, -0.3, -0.1, -0.2, -0.3, 0.1, -0.1, 0.1, 0.2, -0.1, -0.2, -0.3, 0.1, 0.2, -0.1, -0.2, -0.3, 0.1, -0.3, -0.1, 0.1, 0.1, 0.2, -0.1, 0.1, 0.2][i]"
+   },
+   "t0": {
+    "expr": "[2.5, 1.5, 2.5, 4.5, 4.5, 4.5, 4.5, 6, 6, 1.5, 2, 2, 2, 3.5, 5, 5, 5, 1.5, 1.5, 1.5, 1.5, 1.5, 2, 2, 2, 2, 2.5, 3.5, 4.5, 5, 5, 6, 6, 6][i]"
+   },
+   "b": {
+    "expr": "[-0.2, -0.2, -0.2, 0.04, 0.08, -0.04, -0.08, 0.05, -0.05, -0.2, -0.1, -0.2, -0.3, -0.2, 0.05, -0.05, -0.1, -0.04, -0.08, -0.12, 0.04, 0.08, -0.05, -0.1, -0.15, 0.05, -0.2, -0.2, -0.2, -0.1, -0.2, 0.05, -0.05, -0.1][i]"
+   },
+   "la": {
+    "expr": "[0.5, 0.3, 0.5, -0.18, -0.36, 0.18, 0.36, -0.3, 0.3, 0.3, 0.2, 0.4, 0.6, 0.7, -0.25, 0.25, 0.5, 0.06, 0.12, 0.18, -0.06, -0.12, 0.1, 0.2, 0.3, -0.1, 0.5, 0.7, 0.9, 0.5, 1.0, -0.3, 0.3, 0.6][i]"
+   },
+   "M": {
+    "choice": [
+     8,
+     12,
+     16,
+     20,
+     24
+    ]
+   },
+   "K": {
+    "expr": "1.25*M"
+   },
+   "P0": {
+    "expr": "(-0^2 + 10*0 + 8)*exp(la + b*0)"
+   },
+   "P1": {
+    "expr": "(-1^2 + 10*1 + 8)*exp(la + b*1)"
+   },
+   "P2": {
+    "expr": "(-2^2 + 10*2 + 8)*exp(la + b*2)"
+   },
+   "P3": {
+    "expr": "(-3^2 + 10*3 + 8)*exp(la + b*3)"
+   },
+   "P4": {
+    "expr": "(-4^2 + 10*4 + 8)*exp(la + b*4)"
+   },
+   "est": {
+    "expr": "0.5*(P0 + P4 + 2*(P1 + P2 + P3))"
+   },
+   "NI": {
+    "expr": "K*log((16*exp(1.6) + 3)/3)"
+   },
+   "S": {
+    "expr": "est + NI"
+   },
+   "Kc": {
+    "expr": "floor(S)"
+   },
+   "c2": {
+    "expr": "round(-b^2, 4)"
+   },
+   "c1": {
+    "expr": "round(10*b^2 - 4*b, 4)"
+   },
+   "c0": {
+    "expr": "round(8*b^2 + 20*b - 2, 4)"
+   }
+  },
+  "original": {
+   "i": 1,
+   "M": 16
+  },
+  "constraints": [
+   "S - Kc > 0.05"
+  ],
+  "stem": "The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that $P=a(-t^2+10t+8)e^{bt}$, where $a$ and $b$ are constants, and $t\\ (0\\le t\\le 4)$ is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $({{t1}},\\ {{y1}})$ and the intercept on the horizontal axis is ${{t0}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$.",
+    "answer": "$\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)=\\ln a+bt$",
+    "steps": [
+     "$\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)=\\ln(ae^{bt})=\\ln a+bt$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the exact values of $a$ and $b$.",
+    "answer": "$a=e^{ {{la}} }$, $b={{b}}$",
+    "steps": [
+     "${{y1}}=\\ln a+{{t1}}b$ and $0=\\ln a+{{t0}}b$",
+     "Solving, $a=e^{ {{la}} }$ and $b={{b}}$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Using the trapezoidal rule with $4$ sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day.",
+    "answer": "${{est|dp(4)}}$ mm",
+    "steps": [
+     "Let $P(t)=(-t^2+10t+8)e^{ {{la}}{{b|signed}}t}$.",
+     "The required accumulative rainfall $=\\displaystyle\\int_0^4 P(t)\\,dt\\approx\\frac{1}{2}\\left(\\frac{4-0}{4}\\right)\\left(P(0)+P(4)+2(P(1)+P(2)+P(3))\\right)\\approx {{est|dp(4)}}$ mm"
+    ]
+   },
+   {
+    "label": "d(i)",
+    "marks": 4,
+    "text": "The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that $Q=\\dfrac{ {{M}}(2t+5)e^{0.4t}}{4te^{0.4t}+3}$, where $t\\ (0\\le t\\le 4)$ is the number of hours elapsed since 7 am on that day. Find $\\displaystyle\\int Q\\,dt$.",
+    "answer": "${{K}}\\ln(4te^{0.4t}+3)+\\text{constant}$",
+    "steps": [
+     "Let $v=4te^{0.4t}+3$. Then $\\dfrac{dv}{dt}=0.8e^{0.4t}(2t+5)$.",
+     "$\\displaystyle\\int Q\\,dt={{K}}\\int\\frac{0.8e^{0.4t}(2t+5)}{4te^{0.4t}+3}\\,dt={{K}}\\int\\frac{1}{v}\\,dv={{K}}\\ln|v|+\\text{constant}={{K}}\\ln(4te^{0.4t}+3)+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "d(ii)",
+    "marks": 4,
+    "text": "Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than ${{Kc}}$ mm. Do you agree? Explain your answer.",
+    "answer": "Yes",
+    "steps": [
+     "$\\dfrac{dP}{dt}=(-2t+10)e^{ {{la}}{{b|signed}}t}+(-t^2+10t+8)e^{ {{la}}{{b|signed}}t}({{b}})$",
+     "$\\dfrac{d^2P}{dt^2}=e^{ {{la}}{{b|signed}}t}({{poly('t', c2, c1, c0)}})<0$ for $0\\le t\\le 4$, so the estimate in (c) is an under-estimate.",
+     "The sum of accumulative rainfall $>{{est|dp(7)}}+\\Big[{{K}}\\ln(4te^{0.4t}+3)\\Big]_0^4={{est|dp(7)}}+{{K}}\\ln\\left(\\dfrac{16e^{1.6}+3}{3}\\right)\\approx {{S|dp(4)}}>{{Kc}}$",
+     "Thus, the claim is agreed."
+    ]
+   }
+  ]
+ }
+}

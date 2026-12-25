@@ -1,0 +1,157 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p0": {
+    "choice": [
+     0.2,
+     0.3
+    ]
+   },
+   "p6": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "pb": {
+    "choice": [
+     0.2,
+     0.3
+    ]
+   },
+   "p15": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "b": {
+    "int": [
+     8,
+     14
+    ]
+   },
+   "c": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "a": {
+    "expr": "round(1 - p0 - p6 - pb - p15, 2)"
+   },
+   "D": {
+    "expr": "round(3*a + 6*p6 + 15*p15, 4)"
+   },
+   "Cq": {
+    "expr": "round(9*a + 36*p6 + 225*p15, 4)"
+   },
+   "A2": {
+    "expr": "round(pb - pb^2, 4)"
+   },
+   "A1": {
+    "expr": "round(-2*pb*D, 4)"
+   },
+   "A0": {
+    "expr": "round(Cq - D^2, 4)"
+   },
+   "V": {
+    "expr": "round(A2*b^2 + A1*b + A0, 4)"
+   },
+   "VC": {
+    "expr": "round(c^2*V, 4)"
+   },
+   "r2": {
+    "expr": "round(2*pb*D/A2 - b, 6)"
+   },
+   "PC": {
+    "expr": "round(a + p6, 2)"
+   },
+   "PD": {
+    "expr": "round(p6 + pb + p15, 2)"
+   },
+   "PCD": {
+    "expr": "p6"
+   },
+   "prod": {
+    "expr": "round(PC*PD, 4)"
+   },
+   "ind": {
+    "expr": "abs(prod - PCD) < 1e-9"
+   },
+   "mx": {
+    "expr": "round(1 - PC, 2)"
+   }
+  },
+  "original": {
+   "p0": 0.3,
+   "p6": 0.1,
+   "pb": 0.2,
+   "p15": 0.2,
+   "b": 8,
+   "c": 5
+  },
+  "constraints": [
+   "a >= 0.1",
+   "r2 <= 6 or r2 >= 15"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants such that $6<b<15$. It is given that $\\mathrm{Var}({{c}}X)={{VC}}$.",
+  "table": {
+   "header": [
+    "$x$",
+    "0",
+    "3",
+    "6",
+    "$b$",
+    "15"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p0}}$",
+     "$a$",
+     "${{p6}}$",
+     "${{pb}}$",
+     "${{p15}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "${{p0}}+a+{{p6}}+{{pb}}+{{p15}}=1$, so $a={{a}}$",
+     "${{c^2}}\\mathrm{Var}(X)={{VC}}$, so $\\mathrm{Var}(X)={{V}}$",
+     "$E(X)=({{p0}})(0)+({{a}})(3)+({{p6}})(6)+{{pb}}b+({{p15}})(15)={{poly('b', pb, D)}}$; $E(X^2)={{poly('b', pb, 0, Cq)}}$",
+     "${{poly('b', pb, 0, Cq)}}-({{poly('b', pb, D)}})^2={{V}}$, so ${{poly('b', A2, A1, round(A0 - V, 4))}}=0$",
+     "$b={{b}}$ or $b={{r2|dp(4)}}$ (rejected)"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Let $C$ be the event that $0<X\\le 7$. Let $D$ be the event that $4<X\\le 15$. Are $C$ and $D$ independent? Explain your answer.",
+    "answer": "{{ind ? 'Yes' : 'No'}}",
+    "steps": [
+     "$P(C)=P(X=3)+P(X=6)={{PC}}$, $P(D)=P(X=6)+P(X={{b}})+P(X=15)={{PD}}$, $P(C\\cap D)=P(X=6)={{PCD}}$",
+     "$P(C)P(D)={{prod}}{{ind ? '=' : '\\\\neq'}}{{PCD}}=P(C\\cap D)$",
+     "Thus, $C$ and $D$ are {{ind ? '' : 'not '}}independent."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Let $E$ be an event such that $P(E)\\neq 0$. If $C$ and $E$ are mutually exclusive, write down the greatest possible value of $P(E)$.",
+    "answer": "${{mx}}$",
+    "steps": [
+     "The greatest possible value of $P(E)=P(X=0)+P(X={{b}})+P(X=15)={{mx}}$"
+    ]
+   }
+  ]
+ }
+}

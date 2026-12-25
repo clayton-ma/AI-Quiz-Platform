@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     4
+    ]
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 2
+  },
+  "stem": "",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Let $e^u=(x^2+{{p|coef}}x+e)^{ {{q|coef}}x+1}$. Express $u$ in the form of $p(x)\\ln(q(x))$, where $p(x)$ and $q(x)$ are polynomials.",
+    "answer": "$u=({{q|coef}}x+1)\\ln(x^2+{{p|coef}}x+e)$",
+    "steps": [
+     "$u=\\ln(x^2+{{p|coef}}x+e)^{ {{q|coef}}x+1}=({{q|coef}}x+1)\\ln(x^2+{{p|coef}}x+e)$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Express $\\dfrac{d}{dx}e^u$ in terms of $x$.",
+    "answer": "$(x^2+{{p|coef}}x+e)^{ {{q|coef}}x+1}\\left(\\dfrac{({{q|coef}}x+1)(2x+{{p}})}{x^2+{{p|coef}}x+e}+{{q|coef}}\\ln(x^2+{{p|coef}}x+e)\\right)$",
+    "steps": [
+     "$\\dfrac{du}{dx}=\\dfrac{({{q|coef}}x+1)(2x+{{p}})}{x^2+{{p|coef}}x+e}+{{q|coef}}\\ln(x^2+{{p|coef}}x+e)$",
+     "$\\dfrac{d}{dx}e^u=e^u\\dfrac{du}{dx}=(x^2+{{p|coef}}x+e)^{ {{q|coef}}x+1}\\left(\\dfrac{({{q|coef}}x+1)(2x+{{p}})}{x^2+{{p|coef}}x+e}+{{q|coef}}\\ln(x^2+{{p|coef}}x+e)\\right)$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The equation of the curve $\\Gamma$ is $y=(x^2+{{p|coef}}x+e)^{ {{q|coef}}x+1}$. Denote the point of intersection of $\\Gamma$ and the $y$-axis by $H$. Find the equation of the tangent to $\\Gamma$ at $H$.",
+    "answer": "$y=({{q|coef}}e+{{p}})x+e$",
+    "steps": [
+     "The slope of the tangent at $x=0$ $=e^1\\left(\\dfrac{(1)({{p}})}{e}+{{q|coef}}\\ln e\\right)={{q|coef}}e+{{p}}$",
+     "When $x=0$, $y=e$.",
+     "The equation of the tangent is $y-e=({{q|coef}}e+{{p}})(x-0)$, i.e. $y=({{q|coef}}e+{{p}})x+e$"
+    ]
+   }
+  ]
+ }
+}

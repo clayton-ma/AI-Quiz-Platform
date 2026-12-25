@@ -1,0 +1,83 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "m": {
+    "int": [
+     4,
+     12
+    ]
+   },
+   "n": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "K1": {
+    "expr": "c*m - 2*n"
+   },
+   "K2": {
+    "expr": "combinations(m, 2)*c^2 + n^2"
+   },
+   "q2": {
+    "expr": "3*c^2"
+   },
+   "q1": {
+    "expr": "-(2*c^2 + 2*c*K1)"
+   },
+   "q0": {
+    "expr": "K1^2 - 4*K2"
+   },
+   "gq": {
+    "expr": "gcd(gcd(q2, abs(q1)), abs(q0))"
+   },
+   "m2": {
+    "expr": "round((2*c^2 + 2*c*K1)/(3*c^2) - m, 6)"
+   },
+   "K3n": {
+    "expr": "3*combinations(m, 3)*c^3 - n^3"
+   }
+  },
+  "original": {
+   "c": 4,
+   "m": 11,
+   "n": 10
+  },
+  "constraints": [
+   "not (isInteger(m2) and m2 > 0)",
+   "K1 != 0"
+  ],
+  "stem": "Let $n$ be a positive number.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Expand $\\dfrac{2}{e^{nx}}$ in ascending powers of $x$ as far as the term in $x^3$.",
+    "answer": "$2-2nx+n^2x^2-\\dfrac{n^3}{3}x^3+\\cdots$",
+    "steps": [
+     "$\\dfrac{2}{e^{nx}}=2e^{-nx}=2\\left(1+(-nx)+\\dfrac{(-nx)^2}{2!}+\\dfrac{(-nx)^3}{3!}+\\cdots\\right)=2-2nx+n^2x^2-\\dfrac{n^3}{3}x^3+\\cdots$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Consider the expansion of $(1+{{c}}x)^m+\\dfrac{2}{e^{nx}}$, where $m$ is a positive integer. The coefficients of $x$ and $x^2$ in the expansion are ${{K1}}$ and ${{K2}}$ respectively. Find the coefficient of $x^3$ in the expansion.",
+    "answer": "${{texfrac(K3n, 3)}}$",
+    "steps": [
+     "$(1+{{c}}x)^m=1+{{c}}mx+\\dfrac{ {{c^2}}m(m-1)}{2}x^2+\\dfrac{ {{c^3}}m(m-1)(m-2)}{6}x^3+\\cdots$",
+     "So ${{c}}m-2n={{K1}}$ and $\\dfrac{ {{c^2}}m(m-1)}{2}+n^2={{K2}}$",
+     "Eliminating $n$: ${{poly('m', q2/gq, q1/gq, q0/gq)}}=0$, so $m={{m}}$ or $m={{texfrac(round(m2*3*c^2), 3*c^2)}}$ (rejected). Hence $n={{n}}$.",
+     "The coefficient of $x^3$ $=\\dfrac{ {{c^3}}({{m}})({{m - 1}})({{m - 2}})}{6}-\\dfrac{ {{n}}^3}{3}={{texfrac(K3n, 3)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "thr": {
+    "choice": [
+     3.5,
+     4
+    ]
+   },
+   "K": {
+    "choice": [
+     5,
+     10,
+     20
+    ]
+   },
+   "r": {
+    "choice": [
+     0.5,
+     0.8,
+     0.9
+    ]
+   },
+   "T": {
+    "choice": [
+     6,
+     10,
+     12
+    ]
+   },
+   "ts": {
+    "expr": "2*log((4 + sqrt(6))/2)"
+   },
+   "g": {
+    "expr": "(2*exp(0.5*ts) - 5*exp(-0.5*ts))/(2*exp(0.5*ts) + 5*exp(-0.5*ts) - 5) + 2"
+   },
+   "yes": {
+    "expr": "g > thr"
+   },
+   "hT": {
+    "expr": "T/2"
+   },
+   "prof": {
+    "expr": "2*log((2*exp(T/2) + 5*exp(-T/2) - 5)/2) + 2*T - K/(2*log(r))*(r^(2*T + 3) - r^3)"
+   },
+   "K2": {
+    "expr": "K/2"
+   },
+   "e1": {
+    "expr": "2*T + 3"
+   },
+   "r3": {
+    "expr": "r^3"
+   }
+  },
+  "original": {
+   "thr": 4,
+   "K": 10,
+   "r": 0.8,
+   "T": 12
+  },
+  "stem": "Let $R$ be the total revenue (in thousand dollars) of an online shop. It is given that $\\dfrac{dR}{dt}=\\dfrac{2e^{0.5t}-5e^{-0.5t}}{2e^{0.5t}+5e^{-0.5t}-5}+2$, where $t\\ (t\\ge 0)$ is the number of months elapsed since the shop opens.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Does the greatest rate of change of the total revenue of the shop exceed ${{thr}}$ thousand dollars per month? Explain your answer.",
+    "answer": "{{yes ? 'Yes' : 'No'}}",
+    "steps": [
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dR}{dt}\\right)=\\dfrac{(2e^{0.5t}+5e^{-0.5t}-5)(e^{0.5t}+2.5e^{-0.5t})-(2e^{0.5t}-5e^{-0.5t})(e^{0.5t}-2.5e^{-0.5t})}{(2e^{0.5t}+5e^{-0.5t}-5)^2}=\\dfrac{20-5e^{0.5t}-12.5e^{-0.5t}}{(2e^{0.5t}+5e^{-0.5t}-5)^2}$",
+     "Setting it to $0$: $2e^t-8e^{0.5t}+5=0$, so $e^{0.5t}=\\dfrac{4+\\sqrt{6}}{2}$ or $\\dfrac{4-\\sqrt{6}}{2}$ (rejected), i.e. $t=2\\ln\\left(\\dfrac{4+\\sqrt{6}}{2}\\right)$",
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dR}{dt}\\right)>0$ before and $<0$ after, so $\\dfrac{dR}{dt}$ attains its greatest value at $t=2\\ln\\left(\\dfrac{4+\\sqrt{6}}{2}\\right)$.",
+     "The greatest rate of change $\\approx {{g|dp(4)}}{{yes ? '>' : '<'}}{{thr}}$. Thus, the greatest rate of change of the total revenue {{yes ? 'exceeds' : 'does not exceed'}} ${{thr}}$ thousand dollars per month."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 4,
+    "text": "Let $P$ be the total profit (in thousand dollars) of the shop. It is given that $\\dfrac{dP}{dt}=\\dfrac{dR}{dt}-{{K}}({{r}})^{2t+3}$, where $t\\ (t\\ge 0)$ is the number of months elapsed since the shop opens. Find the total profit of the shop in the first ${{T}}$ months since the shop opens.",
+    "answer": "${{prof|dp(4)}}$ thousand dollars",
+    "steps": [
+     "Let $u=2e^{0.5t}+5e^{-0.5t}-5$, so $\\dfrac{du}{dt}=e^{0.5t}-2.5e^{-0.5t}$.",
+     "$\\displaystyle\\int_0^{ {{T}} }\\frac{dR}{dt}\\,dt=\\int_2^{2e^{ {{hT}} }+5e^{-{{hT}}}-5}\\frac{2}{u}\\,du+\\int_0^{ {{T}} }2\\,dt=2\\ln\\left(\\frac{2e^{ {{hT}} }+5e^{-{{hT}}}-5}{2}\\right)+{{2*T}}$",
+     "$\\displaystyle\\int_0^{ {{T}} }{{K}}({{r}})^{2t+3}\\,dt={{K}}\\left[\\frac{ {{r}}^{2t+3}}{2\\ln {{r}}}\\right]_0^{ {{T}} }=\\frac{ {{K2}} }{\\ln {{r}}}({{r}}^{ {{e1}} }-{{r}}^3)$",
+     "The required profit $=2\\ln\\left(\\dfrac{2e^{ {{hT}} }+5e^{-{{hT}}}-5}{2}\\right)+{{2*T}}-\\dfrac{ {{K2}} }{\\ln {{r}}}({{r}}^{ {{e1}} }-{{r}}^3)\\approx {{prof|dp(4)}}$ thousand dollars"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Estimate the rate of change of the total profit of the shop after a very long time.",
+    "answer": "$3$ thousand dollars per month",
+    "steps": [
+     "$\\displaystyle\\lim_{t\\to\\infty}\\frac{dP}{dt}=\\lim_{t\\to\\infty}\\left(\\frac{2-5e^{-t}}{2+5e^{-t}-5e^{-0.5t}}+2\\right)-\\lim_{t\\to\\infty}{{K}}({{r}})^{2t+3}=\\frac{2-0}{2+0-0}+2-0=3$",
+     "The estimated rate of change is $3$ thousand dollars per month."
+    ]
+   }
+  ]
+ }
+}

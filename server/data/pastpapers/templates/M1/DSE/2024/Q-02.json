@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     40
+    ]
+   },
+   "Gn": {
+    "expr": "[3, 1, 4, 3, 2, 3, 7, 3, 3, 3, 2, 3, 4, 4, 4, 1, 7, 1, 3, 2, 2, 1, 3, 3, 1, 7, 3, 3, 2, 2, 7, 2, 3, 3, 7, 4, 2, 2, 2, 1][i]"
+   },
+   "Gd": {
+    "expr": "[5, 2, 5, 5, 5, 5, 10, 10, 5, 10, 5, 5, 5, 5, 5, 2, 10, 2, 10, 5, 5, 2, 5, 10, 2, 10, 10, 5, 5, 5, 10, 5, 10, 10, 10, 5, 5, 5, 5, 2][i]"
+   },
+   "Mn": {
+    "expr": "[4, 5, 2, 5, 4, 1, 5, 1, 1, 1, 5, 1, 3, 5, 5, 7, 5, 3, 1, 5, 1, 3, 4, 1, 2, 3, 4, 1, 2, 1, 2, 5, 2, 2, 5, 7, 2, 2, 4, 4][i]"
+   },
+   "Md": {
+    "expr": "[9, 8, 9, 8, 9, 9, 7, 7, 7, 7, 9, 8, 7, 9, 7, 9, 7, 8, 7, 9, 8, 8, 9, 8, 7, 8, 9, 7, 9, 8, 7, 7, 7, 7, 9, 8, 9, 9, 9, 9][i]"
+   },
+   "Fwn": {
+    "expr": "[3, 7, 1, 1, 3, 1, 1, 11, 1, 1, 7, 1, 1, 3, 1, 9, 1, 3, 3, 1, 2, 1, 1, 7, 1, 1, 11, 3, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 3, 3][i]"
+   },
+   "Fwd": {
+    "expr": "[20, 20, 20, 5, 20, 4, 4, 20, 5, 5, 20, 4, 10, 20, 10, 20, 20, 10, 5, 2, 5, 4, 10, 20, 4, 4, 20, 10, 2, 2, 5, 2, 10, 2, 4, 10, 4, 5, 10, 10][i]"
+   },
+   "Ran": {
+    "expr": "[3, 7, 1, 1, 1, 5, 5, 11, 1, 2, 7, 5, 1, 3, 1, 9, 1, 3, 6, 5, 2, 1, 1, 1, 1, 5, 11, 3, 5, 5, 2, 5, 3, 5, 5, 1, 5, 1, 1, 3][i]"
+   },
+   "Rad": {
+    "expr": "[8, 10, 4, 2, 4, 8, 6, 14, 2, 7, 12, 8, 2, 4, 2, 10, 6, 5, 7, 6, 3, 2, 4, 2, 2, 6, 14, 4, 6, 6, 3, 6, 7, 7, 6, 2, 12, 3, 2, 5][i]"
+   },
+   "PMn": {
+    "expr": "[9, 2, 27, 8, 81, 27, 7, 7, 7, 7, 9, 6, 7, 9, 7, 9, 7, 8, 7, 9, 8, 2, 27, 2, 7, 2, 27, 7, 9, 4, 7, 7, 14, 7, 9, 4, 9, 18, 27, 9][i]"
+   },
+   "PMd": {
+    "expr": "[20, 5, 140, 15, 100, 160, 40, 40, 30, 12, 16, 35, 40, 80, 20, 40, 8, 25, 60, 40, 35, 5, 50, 5, 20, 25, 100, 60, 70, 35, 50, 20, 25, 25, 80, 5, 20, 35, 50, 25][i]"
+   },
+   "Rbn": {
+    "expr": "[2, 1, 53, 4, 1, 93, 23, 11, 17, 13, 7, 81, 29, 59, 11, 13, 3, 19, 17, 11, 13, 7, 9, 1, 2, 67, 9, 7, 13, 27, 33, 3, 7, 11, 51, 1, 3, 2, 4, 17][i]"
+   },
+   "Rbd": {
+    "expr": "[5, 4, 70, 15, 25, 160, 40, 40, 30, 60, 80, 140, 40, 80, 20, 40, 40, 50, 60, 40, 35, 20, 25, 4, 5, 100, 50, 12, 35, 70, 50, 20, 50, 50, 80, 10, 10, 7, 25, 50][i]"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "In an orchestra, ${{texfrac(Gn, Gd)}}$ of the members wear glasses. Among the male members, ${{texfrac(Mn, Md)}}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is ${{texfrac(Fwn, Fwd)}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Given that a randomly selected member does not wear glasses, find the probability that the member is a female.",
+    "answer": "${{texfrac(Ran, Rad)}}$",
+    "steps": [
+     "Let $F$ be the event that the selected member is a female and $W$ be the event that the selected member wears glasses.",
+     "The required probability $=P(F\\mid W')=\\dfrac{P(F\\cap W')}{P(W')}=\\dfrac{ {{texfrac(Fwn, Fwd)}} }{1-{{texfrac(Gn, Gd)}}}={{texfrac(Ran, Rad)}}\\approx {{Ran/Rad|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Find the probability that a randomly selected member is a female wearing glasses.",
+    "answer": "${{texfrac(Rbn, Rbd)}}$",
+    "steps": [
+     "$P(F')P(W'\\mid F')=P(F'\\mid W')P(W')$: $P(F')\\left(1-{{texfrac(Mn, Md)}}\\right)=\\left(1-{{texfrac(Ran, Rad)}}\\right)\\left(1-{{texfrac(Gn, Gd)}}\\right)$",
+     "$P(F')={{texfrac(PMn, PMd)}}$",
+     "The required probability $=P(F)-P(F\\cap W')=\\left(1-{{texfrac(PMn, PMd)}}\\right)-{{texfrac(Fwn, Fwd)}}={{texfrac(Rbn, Rbd)}}\\approx {{Rbn/Rbd|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

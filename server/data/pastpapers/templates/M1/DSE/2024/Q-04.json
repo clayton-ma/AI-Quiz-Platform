@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     64,
+     81,
+     100
+    ]
+   },
+   "m": {
+    "real": [
+     10,
+     15
+    ],
+    "step": 0.5
+   },
+   "s": {
+    "choice": [
+     1.5,
+     1.75,
+     2,
+     2.5
+    ]
+   },
+   "zw": {
+    "choice": [
+     1.2,
+     1.5,
+     1.8,
+     2.1,
+     2.4
+    ]
+   },
+   "w": {
+    "expr": "round(2*zw*s/sqrt(n), 2)"
+   },
+   "zr": {
+    "expr": "round(w*sqrt(n)/(2*s), 2)"
+   },
+   "beta": {
+    "expr": "round(200*ztable(zr), 2)"
+   },
+   "nb": {
+    "choice": [
+     30,
+     36,
+     40
+    ]
+   },
+   "dm": {
+    "choice": [
+     -1,
+     -0.5,
+     0.5,
+     1
+    ]
+   },
+   "sb": {
+    "choice": [
+     1.5,
+     2,
+     2.5
+    ]
+   },
+   "mb": {
+    "expr": "m + dm"
+   },
+   "ng": {
+    "expr": "n - nb"
+   },
+   "mg": {
+    "expr": "round((n*m - nb*mb)/ng, 6)"
+   },
+   "SA": {
+    "expr": "round((n - 1)*s^2 + n*m^2, 4)"
+   },
+   "SB": {
+    "expr": "round((nb - 1)*sb^2 + nb*mb^2, 4)"
+   },
+   "num": {
+    "expr": "round(SA - SB - ng*mg^2, 4)"
+   },
+   "vg": {
+    "expr": "num/(ng - 1)"
+   },
+   "VN": {
+    "expr": "round(num*10000)"
+   },
+   "VD": {
+    "expr": "(ng - 1)*10000"
+   }
+  },
+  "original": {
+   "n": 81,
+   "m": 13,
+   "s": 1.75,
+   "zw": 1.8,
+   "nb": 36,
+   "dm": -0.5,
+   "sb": 2
+  },
+  "constraints": [
+   "isInteger(round(mg*10, 6))",
+   "vg > 0.2",
+   "abs(beta - round(beta, 2)) < 1e-9",
+   "zr > 0.5",
+   "zr < 3"
+  ],
+  "stem": "The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of ${{n}}$ students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are ${{m}}$ hours and ${{s}}$ hours respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "The width of a $\\beta\\%$ confidence interval for $\\mu$ is ${{w}}$. Find $\\beta$.",
+    "answer": "$\\beta={{beta}}$",
+    "steps": [
+     "$2z\\left(\\dfrac{ {{s}} }{\\sqrt{ {{n}} }}\\right)={{w}}$, so $z={{zr}}$",
+     "$\\therefore\\dfrac{\\beta}{2}\\%={{ztable(zr)}}$, so $\\beta={{beta}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "It is given that there are ${{nb}}$ boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are ${{mb}}$ hours and ${{sb}}$ hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample. [Hint: The sample standard deviation is $\\sqrt{\\dfrac{1}{n-1}\\left(\\displaystyle\\sum_{i=1}^{n}x_i^2-n\\overline{x}^2\\right)}$.]",
+    "answer": "$\\sqrt{ {{texfrac(VN, VD)}} }$ hours",
+    "steps": [
+     "The sample mean of the girls $=\\dfrac{({{n}})({{m}})-({{nb}})({{mb}})}{ {{n}}-{{nb}} }={{mg}}$ hours",
+     "For the boys: ${{sb}}^2=\\dfrac{1}{ {{nb - 1}} }\\left(\\sum b_i^2-({{nb}})({{mb}})^2\\right)$, so $\\sum b_i^2={{SB}}$",
+     "For all students: ${{s}}^2=\\dfrac{1}{ {{n - 1}} }\\left(\\sum c_j^2-({{n}})({{m}})^2\\right)$, so $\\sum c_j^2={{SA}}$",
+     "$s^2=\\dfrac{1}{ {{ng - 1}} }\\left(({{SA}}-{{SB}})-({{ng}})({{mg}}^2)\\right)={{texfrac(VN, VD)}}$, so $s=\\sqrt{ {{texfrac(VN, VD)}} }\\approx {{sqrt(vg)|dp(4)}}$ hours"
+    ]
+   }
+  ]
+ }
+}

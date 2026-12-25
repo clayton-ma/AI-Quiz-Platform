@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     14
+    ]
+   },
+   "L0": {
+    "expr": "[20, 3, 6, 5, 9, 8, 12, 7, 7, 7, 15, 15, 10, 20][i]"
+   },
+   "B0": {
+    "expr": "[15, 4, 8, 12, 12, 15, 16, 24, 24, 24, 20, 20, 24, 21][i]"
+   },
+   "D": {
+    "expr": "[25, 5, 10, 13, 15, 17, 20, 25, 25, 25, 25, 25, 26, 29][i]"
+   },
+   "x1": {
+    "expr": "[7, 3, 6, 5, 9, 8, 12, 7, 15, 20, 7, 15, 10, 20][i]"
+   },
+   "Lx": {
+    "expr": "[24, 4, 8, 12, 12, 15, 16, 24, 20, 15, 24, 20, 24, 21][i]"
+   },
+   "v": {
+    "choice": [
+     0.2,
+     0.5,
+     1,
+     2
+    ]
+   },
+   "D2": {
+    "expr": "D^2"
+   },
+   "rn": {
+    "expr": "round(-v*(Lx^2 - x1^2)*10)"
+   },
+   "rd": {
+    "expr": "Lx*10"
+   }
+  },
+  "original": {
+   "i": 1,
+   "v": 0.5
+  },
+  "stem": "A computer programme adjusts the length and the breadth of a rectangular digital picture, such that the length of its diagonal remains constant while its breadth decreases at the constant rate of ${{v}}\\ \\mathrm{cm\\,s^{-1}}$. Initially, the length and the breadth of the picture are ${{L0}}$ cm and ${{B0}}$ cm respectively. Denote the breadth of the picture by $x$ cm. Find the rate of change of the area of the picture when $x={{x1}}$.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 4,
+    "text": "",
+    "answer": "${{texfrac(rn, rd)}}\\ \\mathrm{cm^2\\,s^{-1}}$",
+    "steps": [
+     "The length of the diagonal $=\\sqrt{ {{L0}}^2+{{B0}}^2}={{D}}$ cm, so the length of the picture $=\\sqrt{ {{D}}^2-x^2}$ cm",
+     "Let $A\\ \\mathrm{cm^2}$ be the area of the picture. $A=x\\sqrt{ {{D2}}-x^2}$",
+     "$\\dfrac{dA}{dx}=x\\left(\\dfrac{1}{2}\\right)({{D2}}-x^2)^{-\\frac{1}{2}}(-2x)+({{D2}}-x^2)^{\\frac{1}{2}}=-x^2({{D2}}-x^2)^{-\\frac{1}{2}}+({{D2}}-x^2)^{\\frac{1}{2}}$",
+     "When $x={{x1}}$, $\\dfrac{dA}{dt}=\\dfrac{dA}{dx}\\cdot\\dfrac{dx}{dt}=\\left(-\\dfrac{ {{x1}}^2}{ {{Lx}} }+{{Lx}}\\right)(-{{v}})={{texfrac(rn, rd)}}\\approx {{rn/rd|dp(4)}}$",
+     "The required rate of change is ${{texfrac(rn, rd)}}\\ \\mathrm{cm^2\\,s^{-1}}$."
+    ]
+   }
+  ]
+ }
+}

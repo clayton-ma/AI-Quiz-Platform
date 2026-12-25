@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     12
+    ]
+   },
+   "a": {
+    "expr": "[2, 4, 5, 1, 5, 4, 5, 5, 10, 10, 4, 2][i]"
+   },
+   "b": {
+    "expr": "[1, 1, 1, 1, 2, 3, 3, 4, 3, 7, 5, 3][i]"
+   },
+   "c": {
+    "expr": "round(b/a, 2)"
+   },
+   "T": {
+    "expr": "ztable(c)"
+   },
+   "I0": {
+    "expr": "T*sqrt(2*pi)"
+   },
+   "area": {
+    "expr": "a*(exp(-c^2/2) - 1) + b*T*sqrt(2*pi)"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "constraints": [
+   "c <= 2"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Using the Standard Normal Distribution Table, evaluate $\\displaystyle\\int_0^{ {{c}} }e^{\\frac{-x^2}{2}}\\,dx$.",
+    "answer": "${{T}}\\sqrt{2\\pi}$",
+    "steps": [
+     "$\\displaystyle\\int_0^{ {{c}} }e^{\\frac{-x^2}{2}}\\,dx=\\sqrt{2\\pi}\\int_0^{ {{c}} }\\frac{1}{\\sqrt{2\\pi}}e^{\\frac{-x^2}{2}}\\,dx={{T}}\\sqrt{2\\pi}\\approx {{I0|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Consider the curve $C:\\ y=({{a|coef}}x-{{b}})e^{\\frac{-x^2}{2}}$, where $x\\ge 0$. Using the result of (a), find the area of the region bounded by $C$, the $x$-axis and the $y$-axis.",
+    "answer": "${{a|coef}}\\left(e^{-{{texfrac(b^2, 2*a^2)}}}-1\\right)+{{b|coef}}({{T}})\\sqrt{2\\pi}$",
+    "steps": [
+     "Let $u=\\dfrac{-x^2}{2}$, so $\\dfrac{du}{dx}=-x$. $\\displaystyle\\int_0^{ {{c}} }xe^{\\frac{-x^2}{2}}\\,dx=-\\int_0^{-{{texfrac(b^2, 2*a^2)}}}e^u\\,du=1-e^{-{{texfrac(b^2, 2*a^2)}}}$",
+     "$y=0$ when $x={{c}}$.",
+     "The required area $=-\\displaystyle\\int_0^{ {{c}} }({{a|coef}}x-{{b}})e^{\\frac{-x^2}{2}}\\,dx=-{{a|coef}}\\int_0^{ {{c}} }xe^{\\frac{-x^2}{2}}\\,dx+{{b|coef}}\\int_0^{ {{c}} }e^{\\frac{-x^2}{2}}\\,dx$",
+     "$={{a|coef}}\\left(e^{-{{texfrac(b^2, 2*a^2)}}}-1\\right)+{{b|coef}}({{T}})\\sqrt{2\\pi}\\approx {{area|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
