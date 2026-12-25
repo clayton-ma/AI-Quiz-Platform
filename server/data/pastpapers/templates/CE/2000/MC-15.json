@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "a": 2,
+   "d": 3
+  },
+  "stem": "The 1st and 10th terms of an arithmetic sequence are ${{a}}$ and ${{a + 9*d}}$ respectively. The 20th term of the sequence is",
+  "choices": [
+   "${{a + 19*d - 3}}$.",
+   "${{a + 19*d - 1}}$.",
+   "${{a + 19*d}}$.",
+   "${{a + 19*d + 1}}$.",
+   "${{a + 19*d + 3}}$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "${{a}}+9d={{a + 9*d}}\\Rightarrow d={{d}}$",
+   "$T_{20}={{a}}+19({{d}})={{a + 19*d}}$"
+  ]
+ }
+}

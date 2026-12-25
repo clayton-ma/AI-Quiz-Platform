@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     20
+    ]
+   }
+  },
+  "original": {
+   "p": 3,
+   "h": 2,
+   "c": 7
+  },
+  "stem": "If ${{p}}x^2+ax+{{c}}\\equiv{{p}}(x-{{h}})^2+b$, then",
+  "constraints": [
+   "c - p*h^2 != 0"
+  ],
+  "choices": [
+   "$a={{-2*p*h}}$, $b={{c - p*h^2}}$.",
+   "$a={{-2*p*h}}$, $b={{c}}$.",
+   "$a={{-2*h}}$, $b={{c - h^2}}$.",
+   "$a=0$, $b={{c - p*h^2}}$.",
+   "$a=0$, $b={{c + p*h^2}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "RHS $={{p}}x^2-{{2*p*h}}x+{{p*h^2}}+b$",
+   "Compare: $a={{-2*p*h}}$; ${{p*h^2}}+b={{c}}\\Rightarrow b={{c - p*h^2}}$"
+  ]
+ }
+}

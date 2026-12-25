@@ -1,0 +1,130 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the graph of $y=f(x)$ intersects the $x$-axis at $P$ and $Q$ only. In order to find a root of $f(x)=0$ using the method of bisection, which of the following intervals can you start with?\nI. $-1<x<0$\nII. $-1<x<1$\nIII. $1<x<2$",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1.5,
+    2.8,
+    -1.6,
+    2.4
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "-1.5*(x + 0.3)*(x - 1.4)^2",
+     "domain": [
+      -0.75,
+      2.35
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -0.08
+     ],
+     "to": [
+      -1,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      -0.08
+     ],
+     "to": [
+      1,
+      0.08
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -0.08
+     ],
+     "to": [
+      2,
+      0.08
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1,
+      -0.3
+     ],
+     "text": "−1"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.3
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      0.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      0.25
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.15,
+      1.2
+     ],
+     "text": "y = f(x)"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Bisection needs an interval whose end values of $f(x)$ have opposite signs.",
+   "I: $f(-1)>0$ and $f(0)<0$: yes. II: $f(-1)>0$ and $f(1)<0$: yes.",
+   "III: the graph only touches the $x$-axis at $Q$, so $f(1)<0$ and $f(2)<0$: no sign change. So I and II only."
+  ]
+ }
+}

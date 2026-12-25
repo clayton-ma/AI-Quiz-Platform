@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "b": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "u": {
+    "expr": "20/(a*b)"
+   }
+  },
+  "original": {
+   "a": 10,
+   "b": 8
+  },
+  "constraints": [
+   "a > b",
+   "a*b >= 40",
+   "abs((asind(u/2)) - (30*u)) > 0.2",
+   "abs((asind(u/2)) - (asind(u))) > 0.2",
+   "abs((asind(u/2)) - (60*u)) > 0.2",
+   "abs((asind(u/2)) - (30)) > 0.2",
+   "abs((30*u) - (asind(u))) > 0.2",
+   "abs((30*u) - (60*u)) > 0.2",
+   "abs((30*u) - (30)) > 0.2",
+   "abs((asind(u)) - (60*u)) > 0.2",
+   "abs((asind(u)) - (30)) > 0.2",
+   "abs((60*u) - (30)) > 0.2"
+  ],
+  "stem": "In the figure, the areas of the two triangles are equal. Find $\\theta$.",
+  "figure": {
+   "width": 330,
+   "vary": false,
+   "points": {
+    "V": [
+     0,
+     0
+    ],
+    "P8": [
+     7.9221,
+     1.1134
+    ],
+    "P10": [
+     9.6511,
+     2.6185
+    ],
+    "V2": [
+     11.5,
+     0
+    ],
+    "Q4": [
+     15.4945,
+     -0.2093
+    ],
+    "Q5": [
+     15.955,
+     2.27
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "V",
+      "P8",
+      "P10"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "V2",
+      "Q4",
+      "Q5"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "V",
+     "from": "P8",
+     "to": "P10",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "V2",
+     "from": "Q4",
+     "to": "Q5",
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.6,
+      2.3
+     ],
+     "text": "{{a}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.4,
+      -0.05
+     ],
+     "text": "{{b}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      13.1,
+      2
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      13.5,
+      -0.55
+     ],
+     "text": "4 cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{asind(u/2) | dp(1)}}^\\circ$",
+    "value": "asind(u/2)"
+   },
+   {
+    "text": "${{30*u | dp(1)}}^\\circ$",
+    "value": "30*u"
+   },
+   {
+    "text": "${{asind(u) | dp(1)}}^\\circ$",
+    "value": "asind(u)"
+   },
+   {
+    "text": "${{60*u | dp(1)}}^\\circ$",
+    "value": "60*u"
+   },
+   {
+    "text": "${{30 | dp(1)}}^\\circ$",
+    "value": "30"
+   }
+  ],
+  "correct": 0,
+  "order": "sort",
+  "steps": [
+   "$\\dfrac12({{a}})({{b}})\\sin\\theta=\\dfrac12(5)(4)\\sin30^\\circ\\Rightarrow{{a*b}}\\sin\\theta=10$",
+   "$\\sin\\theta=\\dfrac{10}{ {{a*b}} }\\Rightarrow\\theta\\approx{{asind(u/2) | dp(1)}}^\\circ$"
+  ]
+ }
+}

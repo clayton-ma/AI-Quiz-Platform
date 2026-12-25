@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB$ is tangent to the circle at $B$, $CD\\parallel AB$ and $CE=EB$. Find $\\angle DCE$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     -1.7,
+     -1
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     -0.6428,
+     0.766
+    ],
+    "D": [
+     0.6428,
+     0.766
+    ],
+    "E": [
+     -0.9397,
+     -0.342
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.7,
+      -1
+     ],
+     "to": [
+      -0.105,
+      -1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.25,
+      -1
+     ],
+     "to": [
+      1.2,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      0.766
+     ],
+     "to": [
+      0.43,
+      0.766
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0.766
+     ],
+     "to": [
+      1.6,
+      0.766
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.6991,
+      0.2467
+     ],
+     "to": [
+      -0.8537,
+      0.2881
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.7288,
+      0.1359
+     ],
+     "to": [
+      -0.8834,
+      0.1773
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4709,
+      -0.5726
+     ],
+     "to": [
+      -0.5627,
+      -0.7036
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.377,
+      -0.6384
+     ],
+     "to": [
+      -0.4688,
+      -0.7694
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "D",
+     "to": "A",
+     "label": "110°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "E"
+    }
+   ]
+  },
+  "choices": [
+   "$70^\\circ$",
+   "$75^\\circ$",
+   "$90^\\circ$",
+   "$95^\\circ$",
+   "$105^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$CD\\parallel AB$: $\\angle CDB=180^\\circ-110^\\circ=70^\\circ$ (int. angles), so $\\angle CEB=180^\\circ-70^\\circ=110^\\circ$ (opp. angles of cyclic quad. $CDBE$).",
+   "$CE=EB$: $\\angle ECB=\\angle EBC=\\dfrac{180^\\circ-110^\\circ}{2}=35^\\circ$.",
+   "Tangent-chord angle: $\\angle ABE=\\angle ECB=35^\\circ$, so $\\angle EBD=110^\\circ-35^\\circ=75^\\circ$.",
+   "$\\angle DCE=180^\\circ-\\angle EBD=105^\\circ$ (opp. angles of cyclic quad.)"
+  ]
+ }
+}

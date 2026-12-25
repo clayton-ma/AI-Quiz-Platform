@@ -1,0 +1,102 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $x$ correct to 3 significant figures.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "V": [
+     0,
+     0
+    ],
+    "P5": [
+     4.3301,
+     -2.5
+    ],
+    "P6": [
+     3.2441,
+     5.0474
+    ],
+    "W": [
+     9.5979,
+     2.1098
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "V",
+      "P5",
+      "W",
+      "P6"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "V",
+     "from": "P5",
+     "to": "P6",
+     "label": "x°"
+    },
+    {
+     "type": "angle",
+     "at": "W",
+     "from": "P6",
+     "to": "P5",
+     "label": "66°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      3.4
+     ],
+     "text": "6 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      -2
+     ],
+     "text": "5 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      4.8
+     ],
+     "text": "7 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.8,
+      -0.9
+     ],
+     "text": "7 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$63.8$",
+   "$78.5$",
+   "$84.5$",
+   "$87.3$",
+   "$89.1$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Draw the diagonal joining the ends of the two $7\\text{ cm}$ sides. Cosine formula: $d^2=7^2+7^2-2(7)(7)\\cos66^\\circ\\approx58.140$.",
+   "In the other triangle: $\\cos x^\\circ=\\dfrac{6^2+5^2-d^2}{2(6)(5)}\\approx\\dfrac{61-58.140}{60}\\approx0.04767$",
+   "$x\\approx87.3$"
+  ]
+ }
+}

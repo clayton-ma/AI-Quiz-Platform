@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A bag contains six balls which are marked with the numbers $-3$, $-2$, $-1$, $1$, $2$ and $3$ respectively. Two balls are drawn randomly from the bag. Find the probability that the sum of the numbers drawn is zero.",
+  "choices": [
+   "$\\dfrac1{30}$",
+   "$\\dfrac1{10}$",
+   "$\\dfrac15$",
+   "$\\dfrac13$",
+   "$\\dfrac12$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "There are $C^6_2=15$ equally likely pairs.",
+   "Sum zero: $\\{-3,3\\},\\{-2,2\\},\\{-1,1\\}$: $3$ pairs.",
+   "Probability $=\\dfrac{3}{15}=\\dfrac15$"
+  ]
+ }
+}

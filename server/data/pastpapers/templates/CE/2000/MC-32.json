@@ -1,0 +1,209 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a square, a triangle and a sector with areas $a\\text{ cm}^2$, $b\\text{ cm}^2$ and $c\\text{ cm}^2$ respectively. Which of the following is true?",
+  "figure": {
+   "width": 420,
+   "vary": false,
+   "view": [
+    -1.2,
+    15.8,
+    -0.9,
+    4.1
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      3.4
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.4
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      1.5
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      1.5
+     ],
+     "text": "3 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.5
+     ],
+     "text": "a cm²"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.2,
+       0
+      ],
+      [
+       9.2,
+       0
+      ],
+      [
+       7.2,
+       3.4641
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      -0.4
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      2.1
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.9,
+      2.1
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      1.3
+     ],
+     "text": "b cm²"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.4,
+      0
+     ],
+     "to": [
+      14.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.4,
+      0
+     ],
+     "to": [
+      12.4,
+      3.4641
+     ]
+    },
+    {
+     "type": "arc",
+     "center": [
+      10.4,
+      0
+     ],
+     "r": 4,
+     "from": 0,
+     "to": 60
+    },
+    {
+     "type": "text",
+     "at": [
+      12.4,
+      -0.4
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      11,
+      2.3
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      14.9,
+      2.3
+     ],
+     "text": "4 cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.8,
+      1.3
+     ],
+     "text": "c cm²"
+    }
+   ]
+  },
+  "choices": [
+   "$a>b>c$",
+   "$a>c>b$",
+   "$b>a>c$",
+   "$b>c>a$",
+   "$c>a>b$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$a=3^2=9$",
+   "The triangle is equilateral: $b=\\dfrac12(4)(4)\\sin60^\\circ=4\\sqrt3\\approx6.93$.",
+   "The sector has angle $60^\\circ$ (its radii and chord are all $4$): $c=\\dfrac{60^\\circ}{360^\\circ}\\pi(4)^2=\\dfrac{8\\pi}{3}\\approx8.38$.",
+   "$a>c>b$"
+  ]
+ }
+}

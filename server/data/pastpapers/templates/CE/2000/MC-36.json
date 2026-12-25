@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Tea $A$ and tea $B$ are mixed in the ratio $x:y$ by weight. $A$ costs $\\$80\\text{/kg}$ and $B$ costs $\\$100\\text{/kg}$. If the cost of $A$ is increased by $10\\%$ and that of $B$ is decreased by $12\\%$, the cost of the mixture per kg remains unchanged. Find $x:y$.",
+  "choices": [
+   "$1:1$",
+   "$2:3$",
+   "$3:2$",
+   "$5:6$",
+   "$6:5$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "New costs: $80\\times1.1=\\$88$ and $100\\times0.88=\\$88$, so the new mixture costs $\\$88\\text{/kg}$.",
+   "$\\dfrac{80x+100y}{x+y}=88\\Rightarrow80x+100y=88x+88y\\Rightarrow12y=8x$",
+   "$x:y=3:2$"
+  ]
+ }
+}

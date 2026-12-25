@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows a right triangular prism. The diagonal of the slanting rectangular face is $1\\text{ m}$ long and makes an angle $\\alpha$ with the slanting edge; the slanting edge makes an angle $\\beta$ with the base of the triangular end. Find its volume.",
+  "figure": {
+   "width": 320,
+   "vary": false,
+   "points": {
+    "Q1": [
+     0,
+     0
+    ],
+    "R1": [
+     0.95,
+     0.55
+    ],
+    "T1": [
+     1,
+     1.27
+    ],
+    "Q2": [
+     2.05,
+     0
+    ],
+    "R2": [
+     3,
+     0.55
+    ],
+    "T2": [
+     3.05,
+     1.27
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "Q1",
+      "Q2",
+      "T2",
+      "T1"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "Q2",
+     "to": "R2"
+    },
+    {
+     "type": "segment",
+     "from": "R2",
+     "to": "T2"
+    },
+    {
+     "type": "segment",
+     "from": "Q1",
+     "to": "T2"
+    },
+    {
+     "type": "segment",
+     "from": "Q1",
+     "to": "R1",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "R1",
+     "to": "T1",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "R1",
+     "to": "R2",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "R1",
+     "from": "T1",
+     "to": "Q1",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "R2",
+     "from": "T2",
+     "to": "Q2",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "Q1",
+     "from": "T2",
+     "to": "T1",
+     "label": "α"
+    },
+    {
+     "type": "angle",
+     "at": "Q2",
+     "from": "R2",
+     "to": "T2",
+     "label": "β"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      0.85
+     ],
+     "text": "1 m"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac13\\sin^2\\alpha\\cos\\alpha\\sin\\beta\\cos\\beta\\text{ m}^3$",
+   "$\\dfrac13\\sin\\alpha\\cos^2\\alpha\\sin\\beta\\cos\\beta\\text{ m}^3$",
+   "$\\dfrac12\\sin\\alpha\\cos\\alpha\\sin\\beta\\cos\\beta\\text{ m}^3$",
+   "$\\dfrac12\\sin^2\\alpha\\cos\\alpha\\sin\\beta\\cos\\beta\\text{ m}^3$",
+   "$\\dfrac12\\sin\\alpha\\cos^2\\alpha\\sin\\beta\\cos\\beta\\text{ m}^3$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "In the slanting face, the slanting edge $=\\cos\\alpha$ and the length of the prism $=\\sin\\alpha$.",
+   "The triangular end is right-angled with hypotenuse $\\cos\\alpha$: its legs are $\\cos\\alpha\\cos\\beta$ and $\\cos\\alpha\\sin\\beta$, so its area is $\\dfrac12\\cos^2\\alpha\\sin\\beta\\cos\\beta$.",
+   "Volume $=\\dfrac12\\cos^2\\alpha\\sin\\beta\\cos\\beta\\times\\sin\\alpha=\\dfrac12\\sin\\alpha\\cos^2\\alpha\\sin\\beta\\cos\\beta\\text{ m}^3$"
+  ]
+ }
+}

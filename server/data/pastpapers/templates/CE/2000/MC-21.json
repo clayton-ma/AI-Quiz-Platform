@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two fair dice are thrown. Find the probability that at least one \"6\" occurs.",
+  "choices": [
+   "$\\dfrac13$",
+   "$\\dfrac16$",
+   "$\\dfrac5{18}$",
+   "$\\dfrac7{36}$",
+   "$\\dfrac{11}{36}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$P(\\text{no }6)=\\dfrac56\\times\\dfrac56=\\dfrac{25}{36}$",
+   "$P(\\text{at least one }6)=1-\\dfrac{25}{36}=\\dfrac{11}{36}$"
+  ]
+ }
+}

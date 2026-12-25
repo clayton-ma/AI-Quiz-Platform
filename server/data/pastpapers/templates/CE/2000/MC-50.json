@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$A(-1,-4)$ and $B(3,4)$ are two points. The line $x-y=0$ cuts $AB$ at $P$ so that $AP:PB=r:1$. Find $r$.",
+  "choices": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$\\dfrac12$",
+   "$\\dfrac13$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$P=\\left(\\dfrac{-1+3r}{r+1},\\dfrac{-4+4r}{r+1}\\right)$ lies on $y=x$.",
+   "$-1+3r=-4+4r\\Rightarrow r=3$"
+  ]
+ }
+}

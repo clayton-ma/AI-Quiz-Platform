@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle. $EAOB$ and $EDC$ are straight lines. Find $x$.",
+  "figure": {
+   "width": 330,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0.035,
+     0.9994
+    ],
+    "D": [
+     -0.6691,
+     0.7431
+    ],
+    "E": [
+     -2.7108,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": "O",
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "O"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "C",
+     "label": "20°"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "114°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "C",
+     "to": "O",
+     "label": "x"
+    }
+   ]
+  },
+  "choices": [
+   "$40^\\circ$",
+   "$46^\\circ$",
+   "$57^\\circ$",
+   "$66^\\circ$",
+   "$68^\\circ$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$ADCB$ is a cyclic quadrilateral: $\\angle DAE=\\angle DCB=114^\\circ$ (ext. angle of cyclic quad.), so $\\angle DAO=66^\\circ$.",
+   "In $\\triangle EAD$: $\\angle ADE=180^\\circ-20^\\circ-114^\\circ=46^\\circ$.",
+   "$OA=OD$, so $\\angle ODA=\\angle OAD=66^\\circ$.",
+   "$EDC$ is straight: $x=180^\\circ-46^\\circ-66^\\circ=68^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the values of $x$ which satisfy both $x+3>0$ and $-2x<1$.",
+  "choices": [
+   "$x>-3$",
+   "$x>-\\dfrac12$",
+   "$x>\\dfrac12$",
+   "$-3<x<-\\dfrac12$",
+   "$-3<x<\\dfrac12$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x+3>0\\Rightarrow x>-3$",
+   "$-2x<1\\Rightarrow x>-\\dfrac12$",
+   "Both: $x>-\\dfrac12$"
+  ]
+ }
+}

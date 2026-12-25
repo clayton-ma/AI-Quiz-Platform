@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\left(\\dfrac{\\sqrt5}{2}+1\\right)x=\\sqrt2$, then $x=$",
+  "choices": [
+   "$2\\sqrt{10}-2$.",
+   "$2\\sqrt{10}-4\\sqrt2$.",
+   "$2\\sqrt{10}+4\\sqrt2$.",
+   "$\\dfrac{\\sqrt{10}-1}{2}$.",
+   "$\\dfrac{2\\sqrt{10}-4\\sqrt2}{3}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x=\\dfrac{\\sqrt2}{\\frac{\\sqrt5+2}{2}}=\\dfrac{2\\sqrt2}{\\sqrt5+2}$",
+   "$=\\dfrac{2\\sqrt2(\\sqrt5-2)}{(\\sqrt5+2)(\\sqrt5-2)}=\\dfrac{2\\sqrt{10}-4\\sqrt2}{1}=2\\sqrt{10}-4\\sqrt2$"
+  ]
+ }
+}

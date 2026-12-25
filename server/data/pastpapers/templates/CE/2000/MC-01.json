@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $A=\\dfrac h2(a+b)$, then $b=$",
+  "choices": [
+   "$2A-ah$.",
+   "$\\dfrac2h(A-a)$.",
+   "$\\dfrac{2A-a}{h}$.",
+   "$a-\\dfrac{2A}{h}$.",
+   "$\\dfrac{2A}{h}-a$."
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$a+b=\\dfrac{2A}{h}$",
+   "$b=\\dfrac{2A}{h}-a$"
+  ]
+ }
+}

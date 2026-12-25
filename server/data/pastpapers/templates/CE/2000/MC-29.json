@@ -1,0 +1,129 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $DAB$ is a straight line. $\\tan\\theta=$",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     4,
+     0
+    ],
+    "B": [
+     8,
+     0
+    ],
+    "C": [
+     8,
+     2.9118
+    ],
+    "D": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "D",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.8,
+      0.12
+     ],
+     "to": [
+      1.8,
+      -0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.2,
+      0.12
+     ],
+     "to": [
+      2.2,
+      -0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.8,
+      0.12
+     ],
+     "to": [
+      5.8,
+      -0.12
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.2,
+      0.12
+     ],
+     "to": [
+      6.2,
+      -0.12
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "B",
+     "to": "C",
+     "label": "20°"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$2\\tan20^\\circ$.",
+   "$\\dfrac12\\tan20^\\circ$.",
+   "$\\dfrac{2}{\\tan20^\\circ}$.",
+   "$\\dfrac{1}{2\\tan20^\\circ}$.",
+   "$\\tan40^\\circ$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $DA=AB=k$. Then $BC=DB\\tan20^\\circ=2k\\tan20^\\circ$.",
+   "$\\tan\\theta=\\dfrac{BC}{AB}=\\dfrac{2k\\tan20^\\circ}{k}=2\\tan20^\\circ$"
+  ]
+ }
+}

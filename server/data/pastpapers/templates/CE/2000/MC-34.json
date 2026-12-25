@@ -1,0 +1,30 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "k": 3
+  },
+  "stem": "If ${{k^2}}a^2-b^2=0$ and $ab<0$, then $\\dfrac{a-b}{a+b}=$",
+  "choices": [
+   "${{(1 + k)/(1 - k) | frac}}$.",
+   "${{(1 - k)/(1 + k) | frac}}$.",
+   "$0$.",
+   "${{(k - 1)/(k + 1) | frac}}$.",
+   "${{(k + 1)/(k - 1) | frac}}$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$b^2={{k^2}}a^2\\Rightarrow b=\\pm{{k}}a$. Since $ab<0$, $b=-{{k}}a$.",
+   "$\\dfrac{a-b}{a+b}=\\dfrac{a+{{k}}a}{a-{{k}}a}=\\dfrac{ {{1 + k}} }{ {{1 - k}} }={{(1 + k)/(1 - k) | frac}}$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$y$ varies directly as $x^2$ and inversely as $\\sqrt z$. If $y=1$ when $x=2$ and $z=9$, find $y$ when $x=1$ and $z=4$.",
+  "choices": [
+   "$\\dfrac23$",
+   "$\\dfrac83$",
+   "$\\dfrac16$",
+   "$\\dfrac38$",
+   "$\\dfrac9{26}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$y=\\dfrac{kx^2}{\\sqrt z}$: $1=\\dfrac{4k}{3}\\Rightarrow k=\\dfrac34$.",
+   "$y=\\dfrac34\\times\\dfrac{1}{\\sqrt4}=\\dfrac38$"
+  ]
+ }
+}

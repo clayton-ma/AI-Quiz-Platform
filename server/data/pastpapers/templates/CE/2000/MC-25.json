@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A1": {
+    "choice": [
+     12,
+     8,
+     15,
+     24
+    ]
+   },
+   "A2": {
+    "expr": "A1 == 12 ? 5 : (A1 == 8 ? 6 : (A1 == 15 ? 8 : 7))"
+   },
+   "h": {
+    "expr": "sqrt(A1^2 + A2^2)"
+   }
+  },
+  "original": {
+   "A1": 12
+  },
+  "stem": "In the figure, $PXQ$, $QYR$ and $RZP$ are semicircles with areas $A_1\\text{ cm}^2$, $A_2\\text{ cm}^2$ and $A_3\\text{ cm}^2$ respectively. If $A_1={{A1}}$ and $A_2={{A2}}$, find $A_3$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     0
+    ],
+    "Q": [
+     3.464,
+     0
+    ],
+    "R": [
+     3.464,
+     2.236
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "P",
+      "Q",
+      "R"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "R",
+     "to": "P",
+     "right": true
+    },
+    {
+     "type": "arc",
+     "center": [
+      1.732,
+      0
+     ],
+     "r": 1.732,
+     "from": 180,
+     "to": 360
+    },
+    {
+     "type": "arc",
+     "center": [
+      3.464,
+      1.118
+     ],
+     "r": 1.118,
+     "from": -90,
+     "to": 90
+    },
+    {
+     "type": "arc",
+     "center": [
+      1.732,
+      1.118
+     ],
+     "r": 2.0615,
+     "from": 32.8421,
+     "to": 212.8421
+    },
+    {
+     "type": "text",
+     "at": [
+      1.73,
+      -1.95
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.75,
+      1.118
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      2.65
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.73,
+      -0.8
+     ],
+     "text": "A₁ cm²"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      1.118
+     ],
+     "text": "A₂"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.55
+     ],
+     "text": "A₃ cm²"
+    }
+   ]
+  },
+  "choices": [
+   "${{h}}$",
+   "${{A1 + A2}}$",
+   "${{h^2}}$",
+   "${{h}}\\pi$",
+   "$\\dfrac{ {{h^2}} }{8}\\pi$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "A semicircle on a side of length $d$ has area $\\dfrac{\\pi d^2}{8}$, which is proportional to $d^2$.",
+   "By Pythagoras' theorem, $PR^2=PQ^2+QR^2$, so $A_3=A_1+A_2={{A1}}+{{A2}}={{A1 + A2}}$"
+  ]
+ }
+}

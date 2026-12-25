@@ -1,0 +1,134 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "c": 8,
+   "k": 2
+  },
+  "constraints": [
+   "k < c"
+  ],
+  "stem": "In the figure, find the area of $\\triangle ABC$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -1.8,
+    8.6,
+    -4.6,
+    9.8
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     0,
+     -2
+    ],
+    "B": [
+     5,
+     -2
+    ],
+    "C": [
+     0,
+     8
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1,
+      -2
+     ],
+     "to": [
+      6.6,
+      -2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      8.8
+     ],
+     "to": [
+      6.2,
+      -4.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      -2
+     ],
+     "text": "y = −{{k}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      -4.2
+     ],
+     "text": "2x + y = {{c}}"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{c*(c - k)/4}}$",
+    "value": "c*(c - k)/4"
+   },
+   {
+    "text": "${{(c + k)*(c - k)/4}}$",
+    "value": "(c + k)*(c - k)/4"
+   },
+   {
+    "text": "${{c^2/4}}$",
+    "value": "c^2/4"
+   },
+   {
+    "text": "${{c*(c + k)/4}}$",
+    "value": "c*(c + k)/4"
+   },
+   {
+    "text": "${{(c + k)^2/4}}$",
+    "value": "(c + k)^2/4"
+   }
+  ],
+  "correct": 4,
+  "order": "sort",
+  "steps": [
+   "$C=(0,{{c}})$ and $A=(0,-{{k}})$, so $AC={{c + k}}$.",
+   "$B$: $2x-{{k}}={{c}}\\Rightarrow x={{(c + k)/2}}$, so $AB={{(c + k)/2}}$.",
+   "Area $=\\dfrac12\\times{{(c + k)/2}}\\times{{c + k}}={{(c + k)^2/4}}$"
+  ]
+ }
+}

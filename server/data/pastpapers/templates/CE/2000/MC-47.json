@@ -1,0 +1,416 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The bar chart below shows the distribution of scores of a test. Find the mean deviation of the scores of the test.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.6,
+    6,
+    -5,
+    24.2
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ],
+     "dashed": false
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      5
+     ],
+     "to": [
+      5.6,
+      5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      10
+     ],
+     "to": [
+      5.6,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      10
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      15
+     ],
+     "to": [
+      5.6,
+      15
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      15
+     ],
+     "text": "15"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      20
+     ],
+     "to": [
+      5.6,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      20
+     ],
+     "text": "20"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      0
+     ],
+     "to": [
+      0.4,
+      20
+     ]
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       0.8,
+       0
+      ],
+      [
+       1.2,
+       0
+      ],
+      [
+       1.2,
+       5
+      ],
+      [
+       0.8,
+       5
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.8,
+       0
+      ],
+      [
+       1.2,
+       0
+      ],
+      [
+       1.2,
+       5
+      ],
+      [
+       0.8,
+       5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1.6
+     ],
+     "text": "1"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       1.8,
+       0
+      ],
+      [
+       2.2,
+       0
+      ],
+      [
+       2.2,
+       10
+      ],
+      [
+       1.8,
+       10
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.8,
+       0
+      ],
+      [
+       2.2,
+       0
+      ],
+      [
+       2.2,
+       10
+      ],
+      [
+       1.8,
+       10
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -1.6
+     ],
+     "text": "2"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       2.8,
+       0
+      ],
+      [
+       3.2,
+       0
+      ],
+      [
+       3.2,
+       15
+      ],
+      [
+       2.8,
+       15
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.8,
+       0
+      ],
+      [
+       3.2,
+       0
+      ],
+      [
+       3.2,
+       15
+      ],
+      [
+       2.8,
+       15
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -1.6
+     ],
+     "text": "3"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       3.8,
+       0
+      ],
+      [
+       4.2,
+       0
+      ],
+      [
+       4.2,
+       10
+      ],
+      [
+       3.8,
+       10
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.8,
+       0
+      ],
+      [
+       4.2,
+       0
+      ],
+      [
+       4.2,
+       10
+      ],
+      [
+       3.8,
+       10
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -1.6
+     ],
+     "text": "4"
+    },
+    {
+     "type": "shade",
+     "points": [
+      [
+       4.8,
+       0
+      ],
+      [
+       5.2,
+       0
+      ],
+      [
+       5.2,
+       5
+      ],
+      [
+       4.8,
+       5
+      ]
+     ],
+     "fill": "#888"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.8,
+       0
+      ],
+      [
+       5.2,
+       0
+      ],
+      [
+       5.2,
+       5
+      ],
+      [
+       4.8,
+       5
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -1.6
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -4
+     ],
+     "text": "score (marks)"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      22.8
+     ],
+     "text": "frequency"
+    }
+   ]
+  },
+  "choices": [
+   "$0$ mark",
+   "$\\dfrac89$ mark",
+   "$\\dfrac{2\\sqrt2}{3}$ mark",
+   "$\\dfrac{2\\sqrt3}{3}$ marks",
+   "$\\dfrac65$ marks"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Frequencies $5,10,15,10,5$ for scores $1$ to $5$: total $45$, mean $3$ (symmetric).",
+   "Mean deviation $=\\dfrac{5(2)+10(1)+15(0)+10(1)+5(2)}{45}=\\dfrac{40}{45}=\\dfrac89$"
+  ]
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "According to the figure, which of the following represents the solution of $\\begin{cases}0\\le x\\le4\\\\x\\ge y\\\\0\\le y\\le3\\end{cases}$?",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "view": [
+    -0.6,
+    5.2,
+    -0.6,
+    5.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "x",
+     "domain": [
+      0,
+      4.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      4,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.3
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      4.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4.8,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.3
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      3
+     ],
+     "text": "3"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      4.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      4.8,
+      4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.3
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      3.5
+     ],
+     "text": "VI"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3,
+      3.8
+     ],
+     "text": "V"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.75,
+      3.3
+     ],
+     "text": "IV"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2.3
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.9
+     ],
+     "text": "II"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      1.2
+     ],
+     "text": "III"
+    }
+   ]
+  },
+  "choices": [
+   "Region I",
+   "Region II",
+   "Regions I and VI",
+   "Regions II and III",
+   "Regions II, III and IV"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$x\\ge y$: below the line $y=x$ (regions II, III, IV).",
+   "$0\\le y\\le3$ removes IV (it lies above $y=3$), and $x\\le4$ holds for II and III.",
+   "Regions II and III"
+  ]
+ }
+}

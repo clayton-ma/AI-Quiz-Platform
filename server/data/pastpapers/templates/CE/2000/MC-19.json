@@ -1,0 +1,155 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a parallelogram. Find $\\angle BDE$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     5.8476,
+     0
+    ],
+    "C": [
+     7.2157,
+     3.7588
+    ],
+    "D": [
+     1.3681,
+     3.7588
+    ],
+    "E": [
+     2.7362,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5713,
+      1.9204
+     ],
+     "to": [
+      0.7969,
+      1.8384
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.165,
+      1.9204
+     ],
+     "to": [
+      1.9394,
+      1.8384
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.058,
+      3.8788
+     ],
+     "to": [
+      4.058,
+      3.6388
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.5258,
+      3.8788
+     ],
+     "to": [
+      4.5258,
+      3.6388
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5058,
+      2.1217
+     ],
+     "to": [
+      3.3516,
+      1.9379
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8641,
+      1.8209
+     ],
+     "to": [
+      3.7099,
+      1.6371
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "E",
+     "label": "40°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "B"
+    }
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$35^\\circ$",
+   "$40^\\circ$",
+   "$50^\\circ$",
+   "$55^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$DA=DE$, so $\\angle DAE=\\dfrac{180^\\circ-40^\\circ}{2}=70^\\circ$.",
+   "$\\angle DCB=\\angle DAB=70^\\circ$ (opp. angles of parallelogram), and $DB=DC$ gives $\\angle DBC=70^\\circ$, so $\\angle BDC=40^\\circ$.",
+   "$\\angle ADC=180^\\circ-70^\\circ=110^\\circ$, so $\\angle BDE=110^\\circ-40^\\circ-40^\\circ=30^\\circ$"
+  ]
+ }
+}

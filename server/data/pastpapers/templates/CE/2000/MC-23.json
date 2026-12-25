@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\{x,x+2,x+4,x+6,x+8\\}$ and $\\{x+1,x+3,x+5,x+7,x+9\\}$ are two groups of numbers. Which of the following is/are true?\nI. The two groups of numbers have the same range.\nII. The two groups of numbers have the same standard deviation.\nIII. The two groups of numbers have the same mean.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "I and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The second group is the first group with $1$ added to every number.",
+   "Adding a constant does not change the range or the standard deviation, but the mean increases by $1$. So I and II only."
+  ]
+ }
+}

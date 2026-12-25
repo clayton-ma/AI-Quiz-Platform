@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\begin{cases}y=x^2-1\\\\y=2x-2\\end{cases}$, then $y=$",
+  "choices": [
+   "$-4$.",
+   "$0$.",
+   "$1$.",
+   "$0$ or $8$.",
+   "$-4$ or $4$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$x^2-1=2x-2\\Rightarrow x^2-2x+1=0\\Rightarrow(x-1)^2=0$",
+   "$x=1$, so $y=2(1)-2=0$"
+  ]
+ }
+}

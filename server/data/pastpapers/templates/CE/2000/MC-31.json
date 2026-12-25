@@ -1,0 +1,97 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 1
+  },
+  "stem": "In the figure, $CAB$ is a semicircle and $ABCD$ is a parallelogram. Find the area of $ABCD$.",
+  "figure": {
+   "width": 240,
+   "vary": false,
+   "points": {
+    "A": [
+     -4.5769,
+     4.6154
+    ],
+    "B": [
+     -6.5,
+     0
+    ],
+    "C": [
+     6.5,
+     0
+    ],
+    "D": [
+     8.4231,
+     4.6154
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "arc",
+     "center": [
+      0,
+      0
+     ],
+     "r": 6.5,
+     "from": 0,
+     "to": 180
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -3.4,
+      2.4
+     ],
+     "text": "{{5*k}} cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.8
+     ],
+     "text": "{{13*k}} cm"
+    }
+   ]
+  },
+  "choices": [
+   "${{65*k^2}}\\text{ cm}^2$",
+   "${{60*k^2}}\\text{ cm}^2$",
+   "${{52*k^2}}\\text{ cm}^2$",
+   "${{32.5*k^2}}\\text{ cm}^2$",
+   "${{30*k^2}}\\text{ cm}^2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$BC$ is a diameter, so $\\angle BAC=90^\\circ$ (angle in semicircle).",
+   "$AC=\\sqrt{ {{13*k}}^2-{{5*k}}^2}={{12*k}}\\text{ cm}$",
+   "Area of $ABCD=2\\times\\triangle ABC=2\\times\\dfrac12({{5*k}})({{12*k}})={{60*k^2}}\\text{ cm}^2$"
+  ]
+ }
+}

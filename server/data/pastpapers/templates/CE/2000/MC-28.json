@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a rectangle. Find $CF$.",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     3.7588,
+     1.3681
+    ],
+    "C": [
+     2.9037,
+     3.7173
+    ],
+    "D": [
+     -0.8551,
+     2.3492
+    ],
+    "F": [
+     2.9037,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.6,
+      0
+     ],
+     "to": [
+      5.6,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "F",
+     "from": "C",
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": [
+      5,
+      0
+     ],
+     "to": "B",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.2,
+      1.4
+     ],
+     "text": "a cm"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      3.65
+     ],
+     "text": "b cm"
+    }
+   ]
+  },
+  "choices": [
+   "$(a+b)\\sin\\theta\\text{ cm}$",
+   "$(a+b)\\cos\\theta\\text{ cm}$",
+   "$(a\\sin\\theta+b\\cos\\theta)\\text{ cm}$",
+   "$(a\\cos\\theta+b\\sin\\theta)\\text{ cm}$",
+   "$\\sqrt{a^2+b^2}\\sin2\\theta\\text{ cm}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AB=DC=b$ makes angle $\\theta$ with the ground, so $B$ is $b\\sin\\theta$ above the ground.",
+   "$BC=AD=a$ is perpendicular to $AB$, so it makes angle $\\theta$ with the vertical: it rises a further $a\\cos\\theta$.",
+   "$CF=a\\cos\\theta+b\\sin\\theta$"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "A man bought two books at $\\$30$ and $\\$70$ respectively. He sold the first one at a profit of $20\\%$ and the second one at a loss of $10\\%$. On the whole, he",
+  "choices": [
+   "lost $1\\%$.",
+   "lost $10\\%$.",
+   "gained $1\\%$.",
+   "gained $10\\%$.",
+   "gained $13\\%$."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Selling prices: $30\\times1.2=\\$36$ and $70\\times0.9=\\$63$; total $\\$99$.",
+   "Cost $\\$100$, so he lost $\\dfrac{1}{100}=1\\%$."
+  ]
+ }
+}

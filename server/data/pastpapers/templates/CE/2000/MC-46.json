@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $\\overset{\\frown}{AB}:\\overset{\\frown}{BC}:\\overset{\\frown}{CD}=2:1:3$. Find $\\angle ADC$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.9205,
+     -0.3907
+    ],
+    "B": [
+     0.2924,
+     -0.9563
+    ],
+    "C": [
+     0.8572,
+     -0.515
+    ],
+    "D": [
+     -0.0872,
+     0.9962
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "B",
+     "label": "96°"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "A",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "$56^\\circ$",
+   "$60^\\circ$",
+   "$63^\\circ$",
+   "$72^\\circ$",
+   "$84^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle BCD=96^\\circ$ stands on arc $BAD$, so arc $BAD$ subtends $192^\\circ$ at the centre and arc $BCD$ subtends $168^\\circ$.",
+   "$\\overset{\\frown}{BC}+\\overset{\\frown}{CD}$ is $1+3=4$ parts, so one part subtends $42^\\circ$ at the centre.",
+   "$\\angle ADC$ stands on $\\overset{\\frown}{ABC}$ ($2+1=3$ parts $=126^\\circ$): $\\angle ADC=63^\\circ$"
+  ]
+ }
+}

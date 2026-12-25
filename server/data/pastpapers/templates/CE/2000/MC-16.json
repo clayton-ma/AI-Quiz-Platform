@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following could be a geometric sequence/geometric sequences?\nI. $3,3^3,3^5,3^7,\\dots$\nII. $9,99,999,9\\,999,\\dots$\nIII. $10,-100,1\\,000,-10\\,000,\\dots$",
+  "choices": [
+   "III only",
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "I: common ratio $3^2=9$.",
+   "II: $\\dfrac{99}{9}=11$ but $\\dfrac{999}{99}\\ne11$: not geometric.",
+   "III: common ratio $-10$. So I and III only."
+  ]
+ }
+}

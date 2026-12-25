@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the centre of the circle $x^2+y^2+kx+(k+1)y-3=0$ lies on $x+y+1=0$, find $k$.",
+  "choices": [
+   "$\\dfrac32$",
+   "$\\dfrac12$",
+   "$0$",
+   "$-1$",
+   "$-\\dfrac32$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Centre $=\\left(-\\dfrac k2,-\\dfrac{k+1}{2}\\right)$",
+   "$-\\dfrac k2-\\dfrac{k+1}{2}+1=0\\Rightarrow-2k-1+2=0\\Rightarrow k=\\dfrac12$"
+  ]
+ }
+}

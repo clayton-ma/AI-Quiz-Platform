@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac{(a^3b^{-1})^{-2}}{(a^{-1}b^2)^4}$.",
+  "choices": [
+   "$\\dfrac{1}{ab^3}$",
+   "$\\dfrac{1}{a^2b^3}$",
+   "$\\dfrac{1}{a^2b^6}$",
+   "$\\dfrac{1}{a^2b^9}$",
+   "$\\dfrac{a^4}{b^6}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$(a^3b^{-1})^{-2}=a^{-6}b^2$ and $(a^{-1}b^2)^4=a^{-4}b^8$.",
+   "$\\dfrac{a^{-6}b^2}{a^{-4}b^8}=a^{-2}b^{-6}=\\dfrac{1}{a^2b^6}$"
+  ]
+ }
+}

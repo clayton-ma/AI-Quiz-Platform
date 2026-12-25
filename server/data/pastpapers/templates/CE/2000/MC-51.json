@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\cos\\theta=\\dfrac1k$ and $0^\\circ<\\theta<90^\\circ$, then $\\tan(\\theta-270^\\circ)=$",
+  "choices": [
+   "$-\\dfrac{k}{\\sqrt{1-k^2}}$.",
+   "$-\\dfrac{1}{\\sqrt{k^2-1}}$.",
+   "$\\dfrac{1}{\\sqrt{k^2-1}}$.",
+   "$-\\sqrt{k^2-1}$.",
+   "$\\sqrt{k^2-1}$."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\tan(\\theta-270^\\circ)=\\tan(\\theta+90^\\circ)=-\\dfrac{1}{\\tan\\theta}$",
+   "$\\sin\\theta=\\dfrac{\\sqrt{k^2-1}}{k}$, so $\\tan\\theta=\\sqrt{k^2-1}$.",
+   "$\\tan(\\theta-270^\\circ)=-\\dfrac{1}{\\sqrt{k^2-1}}$"
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     2,
+     4,
+     5,
+     8
+    ]
+   },
+   "q": {
+    "int": [
+     3,
+     12
+    ]
+   }
+  },
+  "original": {
+   "p": 4,
+   "q": 5
+  },
+  "constraints": [
+   "q > p",
+   "abs(((p + q)/2) - (q)) > 1e-9",
+   "abs(((p + q)/2) - (2*q - p)) > 1e-9",
+   "abs(((p + q)/2) - (q^2/p)) > 1e-9",
+   "abs(((p + q)/2) - (p + q)) > 1e-9",
+   "abs((q) - (2*q - p)) > 1e-9",
+   "abs((q) - (q^2/p)) > 1e-9",
+   "abs((q) - (p + q)) > 1e-9",
+   "abs((2*q - p) - (q^2/p)) > 1e-9",
+   "abs((2*q - p) - (p + q)) > 1e-9",
+   "abs((q^2/p) - (p + q)) > 1e-9"
+  ],
+  "stem": "In the figure, $AEC$ and $BED$ are straight lines and $AB\\parallel CD$. If the area of $\\triangle ABE={{p}}\\text{ cm}^2$ and the area of $\\triangle BCE={{q}}\\text{ cm}^2$, find the area of $\\triangle CDE$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     1,
+     2.2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     4,
+     0
+    ],
+    "D": [
+     5.25,
+     2.75
+    ],
+    "E": [
+     2.3333,
+     1.2222
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.55,
+      1.21
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      1.1
+     ],
+     "to": [
+      1,
+      2.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4.6875,
+      1.5125
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.625,
+      1.375
+     ],
+     "to": [
+      5.25,
+      2.75
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{(p + q)/2}}\\text{ cm}^2$",
+    "value": "(p + q)/2"
+   },
+   {
+    "text": "${{q}}\\text{ cm}^2$",
+    "value": "q"
+   },
+   {
+    "text": "${{2*q - p}}\\text{ cm}^2$",
+    "value": "2*q - p"
+   },
+   {
+    "text": "${{q^2/p}}\\text{ cm}^2$",
+    "value": "q^2/p"
+   },
+   {
+    "text": "${{p + q}}\\text{ cm}^2$",
+    "value": "p + q"
+   }
+  ],
+  "correct": 3,
+  "order": "sort",
+  "steps": [
+   "$\\triangle ABE$ and $\\triangle CBE$ have the same height from $B$, so $AE:EC={{p}}:{{q}}$.",
+   "$AB\\parallel CD$, so $\\triangle ABE\\sim\\triangle CDE$ with ratio ${{p}}:{{q}}$.",
+   "Area of $\\triangle CDE={{p}}\\times\\left(\\dfrac{ {{q}} }{ {{p}} }\\right)^2={{q^2/p}}\\text{ cm}^2$"
+  ]
+ }
+}

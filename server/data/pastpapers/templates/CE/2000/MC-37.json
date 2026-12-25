@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac{a}{a+b}+\\dfrac{b}{b-a}+\\dfrac{2ab}{a^2-b^2}$.",
+  "choices": [
+   "$\\dfrac{a+b}{a-b}$",
+   "$-\\dfrac{a-b}{a+b}$",
+   "$\\dfrac{-a^2+b^2+4ab}{a^2-b^2}$",
+   "$\\dfrac{a^2+b^2}{a^2-b^2}$",
+   "$1$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{a(a-b)-b(a+b)+2ab}{a^2-b^2}$",
+   "$=\\dfrac{a^2-ab-ab-b^2+2ab}{a^2-b^2}=\\dfrac{a^2-b^2}{a^2-b^2}=1$"
+  ]
+ }
+}

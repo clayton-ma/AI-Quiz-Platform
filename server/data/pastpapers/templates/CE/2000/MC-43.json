@@ -1,0 +1,186 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     7
+    ]
+   }
+  },
+  "original": {
+   "m": 2,
+   "n": 5
+  },
+  "constraints": [
+   "m < n",
+   "gcd(m, n) == 1"
+  ],
+  "stem": "In the figure, $ABCDEF$ is a right triangular prism. It is cut into two parts along the plane $PQRS$, which is parallel to the face $BCDF$, and $AP:PB={{m}}:{{n}}$. Find $\\dfrac{\\text{volume of the prism }APQRES}{\\text{volume of the prism }ABCDEF}$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "points": {
+    "A": [
+     1.4,
+     1.9
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     2.4,
+     0
+    ],
+    "D": [
+     4.8,
+     0.9
+    ],
+    "E": [
+     3.8,
+     2.8
+    ],
+    "F": [
+     2.4,
+     0.9
+    ],
+    "P": [
+     1,
+     1.3571
+    ],
+    "Q": [
+     1.6857,
+     1.3571
+    ],
+    "R": [
+     4.0857,
+     2.2571
+    ],
+    "S": [
+     3.4,
+     2.2571
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       1,
+       1.3571
+      ],
+      [
+       1.6857,
+       1.3571
+      ],
+      [
+       4.0857,
+       2.2571
+      ],
+      [
+       3.4,
+       2.2571
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "F",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "E",
+     "to": "F",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "Q",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "S",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "R",
+     "dashed": true
+    }
+   ]
+  },
+  "choices": [
+   "${{m/(m + n) | frac}}$",
+   "${{m^2/n^2 | frac}}$",
+   "${{m^2/(m + n)^2 | frac}}$",
+   "${{m^3/n^3 | frac}}$",
+   "${{m^3/(m + n)^3 | frac}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Both prisms have the same length $AE$, so the ratio of volumes is the ratio of the areas of their cross-sections $\\triangle APQ$ and $\\triangle ABC$.",
+   "$PQ\\parallel BC$, so $\\triangle APQ\\sim\\triangle ABC$ with ratio $AP:AB={{m}}:{{m + n}}$.",
+   "Ratio $=\\left(\\dfrac{ {{m}} }{ {{m + n}} }\\right)^2={{m^2/(m + n)^2 | frac}}$"
+  ]
+ }
+}

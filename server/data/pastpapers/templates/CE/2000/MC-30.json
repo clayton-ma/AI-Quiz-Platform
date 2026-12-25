@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     20,
+     70
+    ]
+   }
+  },
+  "original": {
+   "b": 40
+  },
+  "constraints": [
+   "b != 45"
+  ],
+  "stem": "According to the figure, the bearing of $B$ from $C$ is",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1.9284,
+     2.2981
+    ],
+    "C": [
+     4.9926,
+     -0.2731
+    ],
+    "N": [
+     0,
+     3.4
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2.6
+     ],
+     "to": [
+      0,
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.9,
+      0
+     ],
+     "to": [
+      0.9,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      3.8
+     ],
+     "text": "N"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "C",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "N",
+     "to": "B",
+     "label": "{{b}}°"
+    }
+   ]
+  },
+  "choices": [
+   "$0{{90 - b}}^\\circ$.",
+   "${{90 + b}}^\\circ$.",
+   "${{180 - b}}^\\circ$.",
+   "${{270 + b}}^\\circ$.",
+   "${{360 - b}}^\\circ$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The bearing of $B$ from $A$ is $0{{b}}^\\circ$, i.e. $AB$ points ${{b}}^\\circ$ east of north.",
+   "$CB\\perp AB$ and $B$ is to the north-west of $C$, so $CB$ points $90^\\circ$ anticlockwise from the direction $AB$.",
+   "Bearing of $B$ from $C$ $={{b}}^\\circ+270^\\circ={{270 + b}}^\\circ$"
+  ]
+ }
+}

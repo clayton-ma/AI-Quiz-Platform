@@ -1,0 +1,123 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=CD$, $\\angle CAB=\\angle ECD$ and $\\angle ABC=\\angle CDE$. Which of the following must be true?\nI. $\\triangle ABC\\cong\\triangle CDE$\nII. $\\triangle ABC\\sim\\triangle EAC$\nIII. $EAC$ is an isosceles triangle",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "points": {
+    "A": [
+     1.1,
+     2
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3.2,
+     0
+    ],
+    "D": [
+     5.3806,
+     0.6746
+    ],
+    "E": [
+     3.0787,
+     2.8975
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6551,
+      0.9422
+     ],
+     "to": [
+      0.4449,
+      1.0578
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2548,
+      0.4519
+     ],
+     "to": [
+      4.3258,
+      0.2227
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": "D",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A"
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": "E",
+     "to": "C"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "I: $AB=CD$, $\\angle CAB=\\angle ECD$ and $\\angle ABC=\\angle CDE$, so $\\triangle ABC\\cong\\triangle CDE$ (AAS). True.",
+   "III: then $AC=CE$ (corr. sides), so $\\triangle EAC$ is isosceles. True.",
+   "II: the angles of $\\triangle EAC$ need not equal those of $\\triangle ABC$. So I and III only."
+  ]
+ }
+}

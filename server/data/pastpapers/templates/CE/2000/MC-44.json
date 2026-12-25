@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\pi$ degrees $=$",
+  "choices": [
+   "$\\dfrac{\\pi^2}{180}$ radian.",
+   "$\\dfrac{180}{\\pi^2}$ radians.",
+   "$\\dfrac{\\pi}{180}$ radian.",
+   "$180$ radians.",
+   "$1$ radian."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$1^\\circ=\\dfrac{\\pi}{180}$ radian, so $\\pi^\\circ=\\pi\\times\\dfrac{\\pi}{180}=\\dfrac{\\pi^2}{180}$ radian."
+  ]
+ }
+}

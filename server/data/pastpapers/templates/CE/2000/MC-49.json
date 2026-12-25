@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the straight line $y=mx+1$ is tangent to the circle $(x-2)^2+y^2=1$, then $m=$",
+  "choices": [
+   "$-\\dfrac43$.",
+   "$0$.",
+   "$\\dfrac43$.",
+   "$0$ or $-\\dfrac43$.",
+   "$0$ or $\\dfrac43$."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Distance from the centre $(2,0)$ to $mx-y+1=0$ equals the radius: $\\dfrac{|2m+1|}{\\sqrt{m^2+1}}=1$",
+   "$4m^2+4m+1=m^2+1\\Rightarrow3m^2+4m=0\\Rightarrow m=0$ or $-\\dfrac43$"
+  ]
+ }
+}

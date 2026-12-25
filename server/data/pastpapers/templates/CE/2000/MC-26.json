@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "S": {
+    "expr": "b^2*sind(50)*sind(60)/(2*sind(70))"
+   }
+  },
+  "original": {
+   "b": 6
+  },
+  "stem": "In the figure, find the area of the triangle correct to the nearest $0.1\\text{ cm}^2$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     6,
+     0
+    ],
+    "C": [
+     3.5544,
+     4.2359
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "50°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "A",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.5
+     ],
+     "text": "{{b}} cm"
+    }
+   ]
+  },
+  "choices": [
+   {
+    "text": "${{0.20278*b^2 | dp(1)}}\\text{ cm}^2$",
+    "value": "0.20278*b^2"
+   },
+   {
+    "text": "${{0.29722*b^2 | dp(1)}}\\text{ cm}^2$",
+    "value": "0.29722*b^2"
+   },
+   {
+    "text": "${{S | dp(1)}}\\text{ cm}^2$",
+    "value": "S"
+   },
+   {
+    "text": "${{0.41667*b^2 | dp(1)}}\\text{ cm}^2$",
+    "value": "0.41667*b^2"
+   },
+   {
+    "text": "${{0.53056*b^2 | dp(1)}}\\text{ cm}^2$",
+    "value": "0.53056*b^2"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "The third angle is $180^\\circ-50^\\circ-60^\\circ=70^\\circ$.",
+   "Sine formula: the side opposite $60^\\circ$ is $\\dfrac{ {{b}}\\sin60^\\circ}{\\sin70^\\circ}$.",
+   "Area $=\\dfrac12({{b}})\\left(\\dfrac{ {{b}}\\sin60^\\circ}{\\sin70^\\circ}\\right)\\sin50^\\circ\\approx{{S | dp(1)}}\\text{ cm}^2$"
+  ]
+ }
+}

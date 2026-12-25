@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the area of $\\triangle ABC$ is",
+  "figure": {
+   "width": 230,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.4,
+    3.9,
+    -1.6,
+    3.7
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {
+    "A": [
+     0.5236,
+     0
+    ],
+    "B": [
+     2.618,
+     0
+    ],
+    "C": [
+     1.5708,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "shade",
+     "points": [
+      [
+       0.5236,
+       0
+      ],
+      [
+       2.618,
+       0
+      ],
+      [
+       1.5708,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1 - 2*cos(2*x)",
+     "domain": [
+      0,
+      3.1416
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5708,
+      0
+     ],
+     "to": [
+      1.5708,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.1416,
+      0
+     ],
+     "to": [
+      3.1416,
+      -1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5708,
+      -0.4
+     ],
+     "text": "π/2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.25,
+      0.25
+     ],
+     "text": "π"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.7
+     ],
+     "text": "y = 1 − 2cos 2x"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac\\pi3$.",
+   "$\\dfrac{2\\pi}3$.",
+   "$\\pi$.",
+   "$\\dfrac{4\\pi}3$.",
+   "$2\\pi$."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$1-2\\cos2x=0\\Rightarrow\\cos2x=\\dfrac12\\Rightarrow x=\\dfrac\\pi6$ or $\\dfrac{5\\pi}6$, so $AB=\\dfrac{2\\pi}{3}$.",
+   "$C$ is the maximum point at $x=\\dfrac\\pi2$: $y=1-2\\cos\\pi=3$.",
+   "Area $=\\dfrac12\\times\\dfrac{2\\pi}{3}\\times3=\\pi$"
+  ]
+ }
+}

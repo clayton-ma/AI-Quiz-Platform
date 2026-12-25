@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Consider the three straight lines\n$L_1$: $6x+4y-3=0$,\n$L_2$: $y=-\\dfrac32x+4$ and\n$L_3$: $6x-4y+3=0$.\nWhich of the following is/are true?\nI. $L_1\\parallel L_2$\nII. $L_2\\parallel L_3$\nIII. $L_1\\perp L_3$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and III only",
+   "II and III only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Slopes: $L_1$: $-\\dfrac64=-\\dfrac32$; $L_2$: $-\\dfrac32$; $L_3$: $\\dfrac32$.",
+   "I is true. II is false. III: $-\\dfrac32\\times\\dfrac32=-\\dfrac94\\ne-1$, false. So I only."
+  ]
+ }
+}
