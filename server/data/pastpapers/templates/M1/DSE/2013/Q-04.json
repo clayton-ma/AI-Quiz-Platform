@@ -1,0 +1,179 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "a": {
+    "choice": [
+     0.2,
+     0.25,
+     0.3,
+     0.35,
+     0.4
+    ]
+   },
+   "b": {
+    "choice": [
+     0.1,
+     0.12,
+     0.15,
+     0.18,
+     0.2
+    ]
+   },
+   "w": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "sh": {
+    "choice": [
+     -0.3,
+     -0.25,
+     0.25,
+     0.3
+    ]
+   },
+   "y1": {
+    "expr": "round(M*(1 - a*exp(-b*2 + (w == 1 ? sh : 0)))/(1 + a*exp(-b*2 + (w == 1 ? sh : 0))), 2)"
+   },
+   "y2": {
+    "expr": "round(M*(1 - a*exp(-b*4 + (w == 2 ? sh : 0)))/(1 + a*exp(-b*4 + (w == 2 ? sh : 0))), 2)"
+   },
+   "y3": {
+    "expr": "round(M*(1 - a*exp(-b*6 + (w == 3 ? sh : 0)))/(1 + a*exp(-b*6 + (w == 3 ? sh : 0))), 2)"
+   },
+   "y4": {
+    "expr": "round(M*(1 - a*exp(-b*8 + (w == 4 ? sh : 0)))/(1 + a*exp(-b*8 + (w == 4 ? sh : 0))), 2)"
+   },
+   "y5": {
+    "expr": "round(M*(1 - a*exp(-b*10 + (w == 5 ? sh : 0)))/(1 + a*exp(-b*10 + (w == 5 ? sh : 0))), 2)"
+   },
+   "L1": {
+    "expr": "log((M - y1)/(M + y1))"
+   },
+   "L2": {
+    "expr": "log((M - y2)/(M + y2))"
+   },
+   "L3": {
+    "expr": "log((M - y3)/(M + y3))"
+   },
+   "L4": {
+    "expr": "log((M - y4)/(M + y4))"
+   },
+   "L5": {
+    "expr": "log((M - y5)/(M + y5))"
+   },
+   "yw": {
+    "expr": "[y1, y2, y3, y4, y5][w]"
+   },
+   "xw": {
+    "expr": "2*w"
+   },
+   "Lf": {
+    "expr": "w == 1 ? L2 : L1"
+   },
+   "xf": {
+    "expr": "w == 1 ? 4 : 2"
+   },
+   "Ll": {
+    "expr": "w == 5 ? L4 : L5"
+   },
+   "xl": {
+    "expr": "w == 5 ? 8 : 10"
+   },
+   "bh": {
+    "expr": "-(Ll - Lf)/(xl - xf)"
+   },
+   "lah": {
+    "expr": "Lf + bh*xf"
+   }
+  },
+  "original": {
+   "M": 8,
+   "a": 0.25,
+   "b": 0.18,
+   "w": 1,
+   "sh": -0.183
+  },
+  "constraints": [
+   "round(bh, 2) == b",
+   "round(exp(lah), 2) == a",
+   "y1 < y2",
+   "y2 < y3",
+   "y3 < y4",
+   "y4 < y5",
+   "M - y5 > 0.3",
+   "abs(log((M - yw)/(M + yw)) - (log(a) - b*xw)) > 0.15"
+  ],
+  "stem": "After launching an advertisement for $x$ weeks, the number $y$ (in thousand) of members of a club can be modelled by $y=\\dfrac{ {{M}}(1-ae^{-bx})}{1+ae^{-bx}}$, where $a$ and $b$ are positive constants and $x\\ge 0$. The values of $y$ when $x=2,4,6,8,10$ were recorded as follows:",
+  "table": {
+   "header": [
+    "$x$",
+    "2",
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "rows": [
+    [
+     "$y$",
+     "${{y1|dp(2)}}$",
+     "${{y2|dp(2)}}$",
+     "${{y3|dp(2)}}$",
+     "${{y4|dp(2)}}$",
+     "${{y5|dp(2)}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Let $u=ae^{-bx}$. Express $\\ln u$ as a linear function of $x$.",
+    "answer": "$\\ln u=\\ln a-bx$",
+    "steps": [
+     "$\\ln u=\\ln a-bx$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Find $u$ in terms of $y$.",
+    "answer": "$u=\\dfrac{ {{M}}-y}{ {{M}}+y}$",
+    "steps": [
+     "$y=\\dfrac{ {{M}}(1-u)}{1+u}$, so $y+yu={{M}}-{{M}}u$ and $u=\\dfrac{ {{M}}-y}{ {{M}}+y}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "It is known that one of the values of $y$ in the above table is incorrect. Using a graph, determine which value of $y$ is incorrect.",
+    "answer": "$y={{yw|dp(2)}}$ (at $x={{xw}}$)",
+    "steps": [
+     "By (a), $\\ln\\dfrac{ {{M}}-y}{ {{M}}+y}=\\ln a-bx$.",
+     "$x=2,4,6,8,10$: $\\ln\\dfrac{ {{M}}-y}{ {{M}}+y}\\approx {{L1|dp(2)}},\\ {{L2|dp(2)}},\\ {{L3|dp(2)}},\\ {{L4|dp(2)}},\\ {{L5|dp(2)}}$",
+     "Plotting $\\ln u$ against $x$, four of the points lie on a straight line; the point at $x={{xw}}$ does not.",
+     "So the value $y={{yw|dp(2)}}$ is incorrect."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "By removing the incorrect value of $y$, estimate the values of $a$ and $b$. Correct your answers to 2 decimal places.",
+    "answer": "$a\\approx {{a}}$, $b\\approx {{b}}$",
+    "steps": [
+     "Slope $=-b\\approx\\dfrac{ {{Ll|dp(4)}}-({{Lf|dp(4)}})}{ {{xl}}-{{xf}} }\\approx {{-bh|dp(4)}}$, so $b\\approx {{b}}$.",
+     "$y$-intercept $=\\ln a\\approx {{lah|dp(4)}}$, so $a\\approx {{exp(lah)|dp(4)}}\\approx {{a}}$."
+    ]
+   }
+  ]
+ }
+}

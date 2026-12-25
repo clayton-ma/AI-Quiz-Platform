@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     2,
+     5,
+     8
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "m": {
+    "expr": "(a + 4)/3"
+   },
+   "X": {
+    "expr": "a + m^3"
+   },
+   "Rr": {
+    "expr": "m*X^2/2 - 3*m^7/7 - 3*a*m^4/4"
+   },
+   "Rs": {
+    "expr": "9*a^2/28"
+   },
+   "AR": {
+    "expr": "k*Rr"
+   },
+   "AS": {
+    "expr": "k*Rs"
+   }
+  },
+  "original": {
+   "a": 2,
+   "k": 1
+  },
+  "stem": "Consider the curve $C:\\ y={{k|coef}}x(x-{{a}})^{\\frac{1}{3}}$ and the straight line $L$ that passes through the origin and is parallel to the tangent to $C$ at $x={{a+1}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the equation of $L$.",
+    "answer": "$y={{k*m}}x$",
+    "steps": [
+     "$\\dfrac{dy}{dx}={{k|coef}}(x-{{a}})^{\\frac{1}{3}}+{{texfrac(k, 3)}}x(x-{{a}})^{-\\frac{2}{3}}$",
+     "When $x={{a+1}}$, $\\dfrac{dy}{dx}={{k}}+{{texfrac(k*(a+1), 3)}}={{k*m}}$, so $L$ is $y={{k*m}}x$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the $x$-coordinates of the two intersecting points of $C$ and $L$.",
+    "answer": "$x=0$ or $x={{X}}$",
+    "steps": [
+     "${{k|coef}}x(x-{{a}})^{\\frac{1}{3}}={{k*m}}x$, so ${{k|coef}}x\\left[(x-{{a}})^{\\frac{1}{3}}-{{m}}\\right]=0$",
+     "$x=0$ or $x-{{a}}={{m^3}}$, i.e. $x=0$ or $x={{X}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "Find the area bounded by $C$ and $L$. [Note: For definite integrals, answers obtained by using numerical integration functions in calculators are not accepted.]",
+    "answer": "${{AR|frac}}+{{AS|frac}}\\sqrt[3]{ {{a}} }$ (${{AR + AS*cbrt(a)|dp(4)}}$)",
+    "steps": [
+     "Area $=\\displaystyle\\int_0^{ {{X}} }\\left[{{k*m}}x-{{k|coef}}x(x-{{a}})^{\\frac{1}{3}}\\right]dx$",
+     "Let $u=x-{{a}}$, $du=dx$; $x=0\\Rightarrow u=-{{a}}$, $x={{X}}\\Rightarrow u={{m^3}}$.",
+     "Area $=\\left[{{texfrac(k*m, 2)}}x^2\\right]_0^{ {{X}} }-{{k|coef}}\\displaystyle\\int_{-{{a}} }^{ {{m^3}} }\\left(u^{\\frac{4}{3}}+{{a}}u^{\\frac{1}{3}}\\right)du={{k*m*X^2/2}}-{{k|coef}}\\left[\\dfrac{3}{7}u^{\\frac{7}{3}}+{{texfrac(3*a, 4)}}u^{\\frac{4}{3}}\\right]_{-{{a}} }^{ {{m^3}} }$",
+     "$={{AR|frac}}+{{AS|frac}}\\sqrt[3]{ {{a}} }\\approx {{AR + AS*cbrt(a)|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

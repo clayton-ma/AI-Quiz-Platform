@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "al": {
+    "choice": [
+     -1,
+     -2,
+     -3
+    ]
+   },
+   "be": {
+    "choice": [
+     3,
+     4,
+     5
+    ]
+   },
+   "q": {
+    "expr": "al + be"
+   },
+   "p": {
+    "expr": "be^2"
+   },
+   "r": {
+    "expr": "be*(be - al)"
+   },
+   "T": {
+    "expr": "0.5*(log(0^2 + p) - log(q*0 + r)) + (1 < be ? (log(1^2 + p) - log(q*1 + r)) : 0) + (2 < be ? (log(2^2 + p) - log(q*2 + r)) : 0) + (3 < be ? (log(3^2 + p) - log(q*3 + r)) : 0) + (4 < be ? (log(4^2 + p) - log(q*4 + r)) : 0)"
+   },
+   "d": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "N0": {
+    "expr": "floor(-10*T) - d"
+   },
+   "f0": {
+    "expr": "(log(0^2 + p) - log(q*0 + r))"
+   },
+   "f1": {
+    "expr": "(log(1^2 + p) - log(q*1 + r))"
+   },
+   "f2": {
+    "expr": "(log(2^2 + p) - log(q*2 + r))"
+   },
+   "f3": {
+    "expr": "(log(3^2 + p) - log(q*3 + r))"
+   },
+   "f4": {
+    "expr": "(log(4^2 + p) - log(q*4 + r))"
+   }
+  },
+  "original": {
+   "al": -1,
+   "be": 4,
+   "d": 0
+  },
+  "constraints": [
+   "N0 >= 2"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Consider the function $f(x)=\\ln(x^2+{{p}})-\\ln({{poly('x', q, r)}})$ for $x>-{{texfrac(r, q)}}$. Find the range of values of $x$ such that $f(x)<0$.",
+    "answer": "${{al}}<x<{{be}}$",
+    "steps": [
+     "$\\ln(x^2+{{p}})<\\ln({{poly('x', q, r)}})$, so $x^2+{{p}}<{{poly('x', q, r)}}$",
+     "${{poly('x', 1, -q, p - r)}}<0$, i.e. $(x{{-al|signed}})(x-{{be}})<0$, so ${{al}}<x<{{be}}$."
+    ]
+   },
+   {
+    "label": "a(ii)(1)",
+    "marks": 2,
+    "text": "Consider the integral $I=\\displaystyle\\int_0^{ {{be}} }f(x)\\,dx$. Using the trapezoidal rule with ${{be}}$ subintervals, find an estimate for $I$.",
+    "answer": "$I\\approx {{T|dp(4)}}$",
+    "steps": [
+     "$h=1$: $I\\approx\\dfrac{1}{2}\\left[f(0)+f({{be}})+2\\left(f(1)+\\cdots+f({{be-1}})\\right)\\right]$",
+     "$f(0)\\approx {{f0|dp(6)}}$, $f({{be}})=0$, $f(1)\\approx {{f1|dp(6)}}$, $f(2)\\approx {{f2|dp(6)}}${{be > 3 ? concat(', $f(3)\\\\approx ', string(round(f3, 6)), '$') : ''}}{{be > 4 ? concat(', $f(4)\\\\approx ', string(round(f4, 6)), '$') : ''}}",
+     "$I\\approx {{T|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "a(ii)(2)",
+    "marks": 4,
+    "text": "Determine whether the estimate in (a)(ii)(1) is an over-estimate or under-estimate. Justify your answer.",
+    "answer": "An over-estimate",
+    "steps": [
+     "$f'(x)=\\dfrac{2x}{x^2+{{p}}}-\\dfrac{ {{q}} }{ {{poly('x', q, r)}} }$",
+     "$f''(x)=\\dfrac{2({{p}}-x^2)}{(x^2+{{p}})^2}+\\dfrac{ {{q^2}} }{({{poly('x', q, r)}})^2}$",
+     "$f''(x)>0$ for $0\\le x\\le {{be}}$ (since ${{p}}-x^2\\ge 0$), so the estimate in (1) is an over-estimate."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "A certain species of insects lives in a certain environment. Let $N(t)$ (in thousand) be the number of the insects at time $t$ (in months). Assume that $N(t)$ can be treated as a differentiable function when $N(t)>0$. The birth rate and death rate of the insects at time $t$ are equal to $10\\ln(t^2+{{p}})$ and $10\\ln({{poly('t', q, r)}})$ respectively when $N(t)>0$. It is given that $N(0)={{N0}}$. Express $N'(t)$ in terms of $t$ when $N(t)>0$.",
+    "answer": "$N'(t)=10\\ln(t^2+{{p}})-10\\ln({{poly('t', q, r)}})$",
+    "steps": [
+     "$N'(t)=$ birth rate $-$ death rate $=10\\ln(t^2+{{p}})-10\\ln({{poly('t', q, r)}})$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Jane claims that the species will not die out until $t={{be}}$. Do you agree? Justify your answer.",
+    "answer": "No",
+    "steps": [
+     "Assume the claim is true, i.e. $N(t)>0$ for $0\\le t\\le {{be}}$.",
+     "$N({{be}})-N(0)=\\displaystyle\\int_0^{ {{be}} }10f(t)\\,dt=10I<10({{T|dp(4)}})$ (the estimate is an over-estimate)",
+     "$N({{be}})<{{N0}}-{{-10*T|dp(4)}}<0$, a contradiction. So Jane's claim is false and I do not agree."
+    ]
+   }
+  ]
+ }
+}

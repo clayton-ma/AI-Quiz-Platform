@@ -1,0 +1,106 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     1.4,
+     2.4
+    ],
+    "step": 0.1
+   },
+   "nl": {
+    "int": [
+     10,
+     20
+    ]
+   },
+   "mo": {
+    "int": [
+     4,
+     9
+    ]
+   },
+   "D": {
+    "int": [
+     4,
+     6
+    ]
+   },
+   "pu": {
+    "expr": "1 - poissoncdf(lam, 2)"
+   },
+   "pb": {
+    "expr": "combinations(mo - 1, 2)*pu^3*(1 - pu)^(mo - 3)"
+   },
+   "pw": {
+    "expr": "pu^3 + (D - 3)*(1 - pu)*pu^3"
+   },
+   "pw3": {
+    "expr": "1 - binomcdf(nl, pw, 2)"
+   },
+   "MN": {
+    "expr": "['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][mo]"
+   },
+   "DN": {
+    "expr": "['April', 'May', 'June'][D-3]"
+   }
+  },
+  "original": {
+   "lam": 1.9,
+   "nl": 15,
+   "mo": 6,
+   "D": 4
+  },
+  "stem": "A lift company provides a regular maintenance service for every lift in an estate at the beginning of each month. Assume that the number of breakdowns of a lift in a month follows the Poisson distribution with mean ${{lam}}$. Suppose there are totally ${{nl}}$ lifts in the estate, and the regular maintenance service of a lift in a month is regarded as unacceptable if there are more than 2 breakdowns in that month after the regular maintenance. Assume that the monthly numbers of breakdowns of lifts are independent.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the regular maintenance service of a randomly selected lift in a certain month in the estate is unacceptable.",
+    "answer": "${{pu|dp(4)}}$",
+    "steps": [
+     "Probability $=1-e^{-{{lam}}}\\left(1+\\dfrac{ {{lam}} }{1!}+\\dfrac{ {{lam}}^2}{2!}\\right)\\approx {{pu|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "For a certain lift, find the probability that {{MN}} of 2014 is the 3rd month in 2014 such that the regular maintenance service of that lift is unacceptable.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Exactly 2 of the first ${{mo-1}}$ months are unacceptable and {{MN}} is unacceptable.",
+     "Probability $\\approx C^{ {{mo-1}} }_2({{pu|dp(4)}})^2(1-{{pu|dp(4)}})^{ {{mo-3}} }({{pu|dp(4)}})\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the expected total number of unacceptable regular maintenance services of all lifts in the estate for one year.",
+    "answer": "${{12*nl*pu|dp(4)}}$",
+    "steps": [
+     "Expected number $={{nl}}\\times 12\\times {{pu|dp(4)}}\\approx {{12*nl*pu|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d(i)",
+    "marks": 3,
+    "text": "In order to assure the quality of the maintenance service provided by the lift company, the estate management office introduces the following term in the new maintenance contract for the ${{nl}}$ lifts, which will be effective on 1st January 2015: for each lift in the estate, if the regular maintenance service is unacceptable for 3 consecutive months in the new contract period, one warning letter will be immediately issued to the lift company, provided that no warning letter has been issued for that lift before. For a randomly selected lift, find the probability that a warning letter will be issued to the lift company on or before the end of {{DN}} 2015.",
+    "answer": "${{pw|dp(4)}}$",
+    "steps": [
+     "The first 3 consecutive unacceptable months end in March{{D > 3 ? ', April' : ''}}{{D > 4 ? ', May' : ''}}{{D > 5 ? ' or June' : ''}}; each later case needs the month before the run to be acceptable.",
+     "Probability $\\approx {{pu|dp(4)}}^3+{{D == 4 ? '' : string(D - 3)}}(1-{{pu|dp(4)}})({{pu|dp(4)}})^3\\approx {{pw|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d(ii)",
+    "marks": 3,
+    "text": "Find the probability that 3 or more warning letters will be issued to the lift company on or before the end of {{DN}} 2015.",
+    "answer": "${{pw3|dp(4)}}$",
+    "steps": [
+     "Probability $\\approx 1-(1-{{pw|dp(4)}})^{ {{nl}} }-C^{ {{nl}} }_1({{pw|dp(4)}})(1-{{pw|dp(4)}})^{ {{nl-1}} }-C^{ {{nl}} }_2({{pw|dp(4)}})^2(1-{{pw|dp(4)}})^{ {{nl-2}} }\\approx {{pw3|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

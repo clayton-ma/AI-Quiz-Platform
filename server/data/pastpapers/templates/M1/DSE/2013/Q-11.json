@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     16
+    ]
+   },
+   "A": {
+    "expr": "[2, 2, 3, 3, 4, 4, 4, 4, 6, 6, 6, 6, 8, 8, 8, 8][i]"
+   },
+   "B": {
+    "expr": "[4, 2, 4, 9, 4, 2, 4, 9, 4, 2, 4, 9, 4, 2, 4, 9][i]"
+   },
+   "D": {
+    "expr": "[5, 7, 7, 10, 10, 14, 9, 13, 15, 21, 14, 20, 20, 28, 18, 26][i]"
+   },
+   "Ee": {
+    "expr": "[2, 1, 2, 3, 2, 1, 2, 3, 2, 1, 2, 3, 2, 1, 2, 3][i]"
+   },
+   "k": {
+    "expr": "[2, 2, 3, 3, 2, 2, 4, 4, 2, 2, 3, 3, 2, 2, 4, 4][i]"
+   },
+   "c": {
+    "expr": "[-2, -3, -2, -3, -4, -6, -2, -3, -6, -9, -4, -6, -8, -12, -4, -6][i]"
+   },
+   "kk": {
+    "expr": "k == 4 ? 2 : k"
+   },
+   "mu": {
+    "expr": "k == 4 ? 2 : 1"
+   },
+   "R0": {
+    "expr": "5*A*(1/k^2 - 1) - 10*D*(1/k - 1)"
+   },
+   "RC": {
+    "expr": "10*c*mu"
+   },
+   "t0": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "Y": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "nn": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c0": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "V1": {
+    "expr": "t0^2 + 2*t0 + s"
+   },
+   "V2": {
+    "expr": "(t0 + Y)^2 + 2*(t0 + Y) + s"
+   },
+   "QQ": {
+    "expr": "(log(V2)^(nn+1) - log(V1)^(nn+1))/(2*(nn+1)) + c0*Y"
+   }
+  },
+  "original": {
+   "i": 7,
+   "t0": 5,
+   "Y": 3,
+   "nn": 3,
+   "s": 3,
+   "c0": 9
+  },
+  "stem": "Let $P(t)$ and $C(t)$ (in suitable units) be the electric energy produced and consumed respectively in a city during the time period $[0, t]$, where $t$ is in years and $t\\ge 0$. It is known that $P'(t)={{A}}({{B}}-e^{-\\frac{t}{5}})$ and $C'(t)={{D}}({{Ee}}-e^{-\\frac{t}{10}})$. The redundant electric energy being generated during the time period $[0, t]$ is $R(t)$, where $R(t)=P(t)-C(t)$ and $t\\ge 0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find $t$ such that $R'(t)=0$.",
+    "answer": "$t={{10*mu}}\\ln {{kk}}$ (${{10*log(k)|dp(4)}}$)",
+    "steps": [
+     "$R'(t)=P'(t)-C'(t)={{A}}({{B}}-e^{-\\frac{t}{5}})-{{D}}({{Ee}}-e^{-\\frac{t}{10}})=0$",
+     "Let $w=e^{-\\frac{t}{10}}$, so $e^{-\\frac{t}{5}}=w^2$: ${{poly('w', -A, D, c)}}=0$",
+     "$w={{texfrac(1, k)}}$ or $w={{(D - A/k)/A}}$ (rejected as $0<w\\le 1$ for $t\\ge 0$)",
+     "$t=10\\ln {{k}}={{10*mu}}\\ln {{kk}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Show that $R'(t)$ decreases with $t$.",
+    "answer": "",
+    "steps": [
+     "$R'(t)={{-A}}e^{-\\frac{t}{5}}+{{D}}e^{-\\frac{t}{10}}{{c|signed}}$",
+     "$R''(t)={{texfrac(A, 5)}}e^{-\\frac{t}{5}}-{{texfrac(D, 10)}}e^{-\\frac{t}{10}}=\\dfrac{1}{10}e^{-\\frac{t}{10}}\\left({{2*A}}e^{-\\frac{t}{10}}-{{D}}\\right)$",
+     "Since $0<e^{-\\frac{t}{10}}\\le 1$ for $t\\ge 0$ and ${{2*A}}<{{D}}$, $R''(t)<0$ for $t\\ge 0$.",
+     "Therefore $R'(t)$ decreases with $t$."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find the total redundant electric energy generated during the period when $R'(t)>0$.",
+    "answer": "${{R0|frac}}-{{-RC}}\\ln {{kk}}$ (${{R0 + 10*c*log(k)|dp(4)}}$)",
+    "steps": [
+     "By (a) and (b), $R'(t)>0$ when $0\\le t<{{10*mu}}\\ln {{kk}}$.",
+     "Total $=\\displaystyle\\int_0^{ {{10*mu}}\\ln {{kk}} }\\left({{-A}}e^{-\\frac{t}{5}}+{{D}}e^{-\\frac{t}{10}}{{c|signed}}\\right)dt=\\left[{{5*A}}e^{-\\frac{t}{5}}-{{10*D}}e^{-\\frac{t}{10}}{{c|signed}}t\\right]_0^{ {{10*mu}}\\ln {{kk}} }$",
+     "$={{R0|frac}}-{{-RC}}\\ln {{kk}}\\approx {{R0 + 10*c*log(k)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 5,
+    "text": "The electric energy production is improved at $t={{t0}}$. Let $Q(t)$ be the electric energy produced during the period $[{{t0}}, t]$, where $t\\ge {{t0}}$, and $Q'(t)=\\dfrac{(t+1)[\\ln({{poly('t', 1, 2, s)}})]^{ {{nn}} }}{ {{poly('t', 1, 2, s)}} }+{{c0}}$. Find the total electric energy produced for the first ${{Y}}$ years after the improvement. [Note: For definite integrals, answers obtained by using numerical integration functions in calculators are not accepted.]",
+    "answer": "$\\dfrac{1}{ {{2*(nn+1)}} }\\left[(\\ln {{V2}})^{ {{nn+1}} }-(\\ln {{V1}})^{ {{nn+1}} }\\right]+{{c0*Y}}$ (${{QQ|dp(4)}}$)",
+    "steps": [
+     "Let $u=\\ln({{poly('t', 1, 2, s)}})$, so $du=\\dfrac{2t+2}{ {{poly('t', 1, 2, s)}} }dt$; $t={{t0}}\\Rightarrow u=\\ln {{V1}}$, $t={{t0+Y}}\\Rightarrow u=\\ln {{V2}}$.",
+     "$\\displaystyle\\int_{ {{t0}} }^{ {{t0+Y}} }\\frac{(t+1)[\\ln({{poly('t', 1, 2, s)}})]^{ {{nn}} }}{ {{poly('t', 1, 2, s)}} }dt=\\int_{\\ln {{V1}} }^{\\ln {{V2}} }\\frac{u^{ {{nn}} } }{2}du=\\frac{1}{ {{2*(nn+1)}} }\\left[u^{ {{nn+1}} }\\right]_{\\ln {{V1}} }^{\\ln {{V2}} }$",
+     "Total $=\\dfrac{1}{ {{2*(nn+1)}} }\\left[(\\ln {{V2}})^{ {{nn+1}} }-(\\ln {{V1}})^{ {{nn+1}} }\\right]+[{{c0}}t]_{ {{t0}} }^{ {{t0+Y}} }\\approx {{QQ|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

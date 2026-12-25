@@ -1,0 +1,156 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q0": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "q1": {
+    "choice": [
+     0.2,
+     0.3
+    ]
+   },
+   "q3": {
+    "choice": [
+     0.1,
+     0.2,
+     0.3
+    ]
+   },
+   "q5": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "q7": {
+    "expr": "round(1 - q0 - q1 - q3 - q5, 2)"
+   },
+   "r1": {
+    "choice": [
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "r2": {
+    "choice": [
+     0.2,
+     0.3
+    ]
+   },
+   "r4": {
+    "choice": [
+     0.1,
+     0.2
+    ]
+   },
+   "rm": {
+    "expr": "round(1 - r1 - r2 - r4, 2)"
+   },
+   "m": {
+    "int": [
+     5,
+     9
+    ]
+   },
+   "EY": {
+    "expr": "round(r1 + 2*r2 + 4*r4 + m*rm, 2)"
+   },
+   "PAB": {
+    "expr": "round(q0*(r1 + r2), 4)"
+   },
+   "PA": {
+    "expr": "round(q0*(r1 + r2) + q1*r1, 4)"
+   }
+  },
+  "original": {
+   "q0": 0.2,
+   "q1": 0.3,
+   "q3": 0.3,
+   "q5": 0.1,
+   "r1": 0.4,
+   "r2": 0.3,
+   "r4": 0.2,
+   "m": 6
+  },
+  "constraints": [
+   "q7 >= 0.1",
+   "rm >= 0.1"
+  ],
+  "stem": "Let $X$ and $Y$ be two independent discrete random variables with their respective probability distributions shown as follows: Suppose that $E(Y)={{EY}}$.",
+  "table": {
+   "header": [
+    "$x$",
+    "0",
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{q0}}$",
+     "${{q1}}$",
+     "${{q3}}$",
+     "${{q5}}$",
+     "${{q7}}$"
+    ],
+    [
+     "$y$",
+     "1",
+     "2",
+     "4",
+     "$m$",
+     ""
+    ],
+    [
+     "$P(Y=y)$",
+     "${{r1}}$",
+     "${{r2}}$",
+     "${{r4}}$",
+     "${{rm}}$",
+     ""
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the value of $m$.",
+    "answer": "$m={{m}}$",
+    "steps": [
+     "$E(Y)=1({{r1}})+2({{r2}})+4({{r4}})+m({{rm}})={{EY}}$, so $m={{m}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Let $A$ be the event that $X+Y\\le 2$ and $B$ be the event that $X=0$. Find $P(A)$.",
+    "answer": "${{PA}}$",
+    "steps": [
+     "$P(A)=P(X=0,Y=1)+P(X=0,Y=2)+P(X=1,Y=1)$",
+     "$={{q0}}({{r1}})+{{q0}}({{r2}})+{{q1}}({{r1}})={{PA}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Are events $A$ and $B$ independent? Justify your answer.",
+    "answer": "No",
+    "steps": [
+     "$P(A\\cap B)=P(X=0,Y=1)+P(X=0,Y=2)={{q0}}({{r1}})+{{q0}}({{r2}})={{PAB}}$",
+     "$P(A)P(B)={{PA}}({{q0}})={{round(PA*q0, 6)}}\\neq P(A\\cap B)$",
+     "Thus, $A$ and $B$ are not independent."
+    ]
+   }
+  ]
+ }
+}

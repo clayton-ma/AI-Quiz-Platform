@@ -1,0 +1,137 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     2000,
+     2500,
+     4000,
+     5000
+    ]
+   },
+   "z0": {
+    "choice": [
+     1.2,
+     1.5,
+     1.8,
+     2.0
+    ]
+   },
+   "mu": {
+    "int": [
+     20000,
+     40000
+    ],
+    "step": 1000
+   },
+   "pct": {
+    "expr": "round((0.5 + ztable(z0))*100, 2)"
+   },
+   "T": {
+    "expr": "mu + z0*sig"
+   },
+   "n": {
+    "choice": [
+     64,
+     100
+    ]
+   },
+   "z1": {
+    "choice": [
+     0.2,
+     0.4,
+     0.5
+    ]
+   },
+   "z2": {
+    "choice": [
+     1.2,
+     1.5,
+     1.6
+    ]
+   },
+   "lo": {
+    "expr": "round(mu + z1*sig/sqrt(n), 6)"
+   },
+   "hi": {
+    "expr": "round(mu + z2*sig/sqrt(n), 6)"
+   },
+   "pb": {
+    "expr": "ztable(z2) - ztable(z1)"
+   },
+   "cd": {
+    "choice": [
+     1000,
+     1500,
+     2000
+    ]
+   },
+   "zs": {
+    "choice": [
+     1.96,
+     2.17,
+     2.33
+    ]
+   },
+   "p0": {
+    "expr": "0.5 + ztable(zs)"
+   },
+   "nr": {
+    "expr": "(zs*sig/cd)^2"
+   },
+   "nmin": {
+    "expr": "ceil(nr)"
+   }
+  },
+  "original": {
+   "sig": 5000,
+   "z0": 1.8,
+   "mu": 30000,
+   "n": 100,
+   "z1": 0.4,
+   "z2": 1.6,
+   "cd": 1500,
+   "zs": 2.17
+  },
+  "constraints": [
+   "isInteger(lo)",
+   "isInteger(hi)",
+   "not isInteger(nr)",
+   "nr >= 5"
+  ],
+  "stem": "The lifetime of a randomly selected LED bulb produced by a manufacturer is assumed to be normally distributed with mean $\\mu$ hours and standard deviation ${{sig}}$ hours. It is known that ${{pct}}\\%$ of the bulbs will have a lifetime shorter than ${{T}}$ hours.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the value of $\\mu$.",
+    "answer": "$\\mu={{mu}}$",
+    "steps": [
+     "$P\\left(Z<\\dfrac{ {{T}}-\\mu}{ {{sig}} }\\right)={{0.5 + ztable(z0)|dp(4)}}$, so $\\dfrac{ {{T}}-\\mu}{ {{sig}} }={{z0}}$ and $\\mu={{mu}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Suppose a random sample of ${{n}}$ bulbs is drawn. Find the probability that the mean lifetime of the sample lies between ${{lo}}$ hours and ${{hi}}$ hours.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "$P({{lo}}<\\bar X<{{hi}})=P\\left(\\dfrac{ {{lo}}-{{mu}} }{ {{sig}}/\\sqrt{ {{n}} }}<Z<\\dfrac{ {{hi}}-{{mu}} }{ {{sig}}/\\sqrt{ {{n}} }}\\right)=P({{z1}}<Z<{{z2}})$",
+     "$={{ztable(z2)|dp(4)}}-{{ztable(z1)|dp(4)}}={{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "The manufacturer wants to select another random sample of $n$ bulbs such that the probability that the mean lifetime of the sample exceeding ${{mu - cd}}$ hours is at least ${{p0}}$. Find the least value of $n$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "$P\\left(Z>\\dfrac{ {{mu - cd}}-{{mu}} }{ {{sig}}/\\sqrt n}\\right)\\ge {{p0}}$",
+     "$-{{cd/sig}}\\sqrt n\\le -{{zs}}$, so $n\\ge {{nr|dp(4)}}$",
+     "The least value of $n$ is ${{nmin}}$."
+    ]
+   }
+  ]
+ }
+}

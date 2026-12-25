@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     80,
+     250
+    ],
+    "step": 10
+   },
+   "x": {
+    "int": [
+     "round(0.3*n)",
+     "round(0.75*n)"
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "ph": {
+    "expr": "x/n"
+   },
+   "se": {
+    "expr": "sqrt(ph*(1 - ph)/n)"
+   }
+  },
+  "original": {
+   "n": 120,
+   "x": 75,
+   "conf": 90
+  },
+  "stem": "In a random sample of ${{n}}$ swimmers in a certain beach, ${{x}}$ of them are not satisfied with the water quality of the beach. Let $p$ be the population proportion of the swimmers in this beach who are not satisfied with the water quality of the beach.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 4,
+    "text": "Find an approximate ${{conf}}\\%$ confidence interval for $p$.",
+    "answer": "$({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$",
+    "steps": [
+     "An estimate for $p$ is $\\hat p=\\dfrac{ {{x}} }{ {{n}} }\\approx {{ph|sf(4)}}$.",
+     "An approximate ${{conf}}\\%$ confidence interval for $p$ is $\\left(\\hat p-{{z}}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{ {{n}} }},\\ \\hat p+{{z}}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{ {{n}} }}\\right)\\approx({{ph - z*se|dp(4)}},\\ {{ph + z*se|dp(4)}})$"
+    ]
+   }
+  ]
+ }
+}

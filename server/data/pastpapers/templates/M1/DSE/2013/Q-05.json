@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "j": {
+    "int": [
+     0,
+     2
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "lo": {
+    "expr": "['1', 'e', 'e^2'][j+1]"
+   },
+   "hi": {
+    "expr": "k == 1 ? 'e' : concat('e^', string(k))"
+   },
+   "tA": {
+    "expr": "k == 1 ? '' : concat(k == 2 ? '' : string(k - 1), 'e^', string(k))"
+   },
+   "tB": {
+    "expr": "j == 0 ? (k == 1 ? '1' : '+1') : (j == 1 ? '' : '-e^2')"
+   },
+   "V": {
+    "expr": "(k - 1)*exp(k) - (j - 1)*exp(j)"
+   }
+  },
+  "original": {
+   "j": 0,
+   "k": 1
+  },
+  "constraints": [
+   "k > j"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find $\\dfrac{d}{dx}(x\\ln x)$.",
+    "answer": "$\\ln x+1$",
+    "steps": [
+     "$\\dfrac{d}{dx}(x\\ln x)=(1)\\ln x+x\\left(\\dfrac{1}{x}\\right)=\\ln x+1$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Use (a) to evaluate $\\displaystyle\\int_{ {{lo}} }^{ {{hi}} }\\ln x\\,dx$.",
+    "answer": "${{tA}}{{tB}}$",
+    "steps": [
+     "$\\ln x=\\dfrac{d}{dx}(x\\ln x)-1$",
+     "$\\displaystyle\\int_{ {{lo}} }^{ {{hi}} }\\ln x\\,dx=[x\\ln x]_{ {{lo}} }^{ {{hi}} }-\\int_{ {{lo}} }^{ {{hi}} }1\\,dx=[x\\ln x-x]_{ {{lo}} }^{ {{hi}} }$",
+     "$=\\left({{hi}}\\ln {{hi}}-{{hi}}\\right)-\\left({{lo}}\\ln {{lo}}-{{lo}}\\right)={{tA}}{{tB}}$"
+    ]
+   }
+  ]
+ }
+}

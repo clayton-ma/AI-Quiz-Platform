@@ -1,0 +1,69 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "int": [
+     6,
+     9
+    ]
+   },
+   "B": {
+    "choice": [
+     1.2,
+     1.5,
+     1.8,
+     2.1,
+     2.4,
+     2.7
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     6
+    ]
+   },
+   "s": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "t0": {
+    "expr": "s^2 - c"
+   },
+   "p0": {
+    "expr": "A - B/s"
+   },
+   "R": {
+    "expr": "2^p0*log(2)*B/(2*s^3)"
+   }
+  },
+  "original": {
+   "A": 8,
+   "B": 2.1,
+   "c": 4,
+   "s": 3
+  },
+  "constraints": [
+   "t0 >= 1",
+   "isInteger(round(p0*1000, 6))"
+  ],
+  "stem": "The population $p$ (in million) of a city at time $t$ (in years) can be modelled by $p={{A}}-\\dfrac{ {{B}} }{\\sqrt{t+{{c}}}}$ for $t\\ge 0$. An environment study indicates that, when the population is $p$ million, the concentration of carbon dioxide in the air is given by $C=2^p$ units.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 4,
+    "text": "Find the rate of change of the concentration of carbon dioxide in the air at $t={{t0}}$.",
+    "answer": "${{R|dp(4)}}$ units/year",
+    "steps": [
+     "$\\dfrac{dp}{dt}=\\dfrac{ {{B}} }{2(t+{{c}})^{\\frac{3}{2}}}$",
+     "$\\dfrac{dC}{dp}=2^p\\ln 2$",
+     "$\\dfrac{dC}{dt}=\\dfrac{dC}{dp}\\cdot\\dfrac{dp}{dt}=2^p\\ln 2\\cdot\\dfrac{ {{B}} }{2(t+{{c}})^{\\frac{3}{2}}}$",
+     "When $t={{t0}}$, $p={{A}}-\\dfrac{ {{B}} }{ {{s}} }={{p0|dp(4)}}$, so $\\dfrac{dC}{dt}=2^{ {{p0|dp(4)}} }\\ln 2\\cdot\\dfrac{ {{B}} }{2({{s^2}})^{\\frac{3}{2}}}\\approx {{R|dp(4)}}$ units/year."
+    ]
+   }
+  ]
+ }
+}

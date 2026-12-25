@@ -1,0 +1,153 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     0.6,
+     0.8,
+     1.0,
+     1.2
+    ]
+   },
+   "n1": {
+    "choice": [
+     49,
+     64
+    ]
+   },
+   "xb": {
+    "real": [
+     4.5,
+     5.2
+    ],
+    "step": 0.01
+   },
+   "w": {
+    "expr": "round(1.96*sig/sqrt(n1), 3)"
+   },
+   "L": {
+    "expr": "round(xb - w, 3)"
+   },
+   "U": {
+    "expr": "round(xb + w, 3)"
+   },
+   "sh": {
+    "choice": [
+     -0.3,
+     -0.2,
+     -0.1,
+     0,
+     0.1,
+     0.2
+    ]
+   },
+   "S2": {
+    "expr": "round(73.5 + 15*sh, 2)"
+   },
+   "cm": {
+    "expr": "(xb*n1 + S2)/(n1 + 15)"
+   },
+   "e99": {
+    "expr": "2.575*sig/sqrt(n1 + 15)"
+   },
+   "mu0": {
+    "expr": "round(xb, 1)"
+   },
+   "z1": {
+    "choice": [
+     0.25,
+     0.5,
+     0.75
+    ]
+   },
+   "z2": {
+    "choice": [
+     1.5,
+     1.75,
+     2
+    ]
+   },
+   "c1": {
+    "expr": "round(mu0 + z1*sig, 2)"
+   },
+   "c2": {
+    "expr": "round(mu0 + z2*sig, 2)"
+   },
+   "pL": {
+    "expr": "0.5 + ztable(z1)"
+   },
+   "pH": {
+    "expr": "0.5 - ztable(z2)"
+   },
+   "pM": {
+    "expr": "round(1 - pL - pH, 4)"
+   },
+   "PP": {
+    "expr": "combinations(20, 18)*pL^18*(2*pM*pH + pM^2) + 20*pL^19*pM"
+   }
+  },
+  "original": {
+   "sig": 0.8,
+   "n1": 49,
+   "xb": 4.82,
+   "sh": 0,
+   "z1": 0.5,
+   "z2": 1.75
+  },
+  "constraints": [
+   "U - L > 0.2"
+  ],
+  "stem": "The cholesterol levels (in suitable units) of the adults in a city are assumed to be normally distributed with mean $\\mu$ and variance $\\sigma^2$. From a random sample of ${{n1}}$ adults, a $95\\%$ confidence interval for $\\mu$ is found to be $({{L}},\\ {{U}})$.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Find the value of $\\sigma$.",
+    "answer": "$\\sigma={{sig}}$",
+    "steps": [
+     "$2\\times 1.96\\times\\dfrac{\\sigma}{\\sqrt{ {{n1}} }}={{U}}-{{L}}$, so $\\sigma={{sig}}$."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Find the mean of the sample.",
+    "answer": "${{xb}}$",
+    "steps": [
+     "Mean $=\\dfrac{ {{L}}+{{U}} }{2}={{xb}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Another sample of 15 adults is randomly selected and their cholesterol levels are recorded as follows: ${{3.6 + sh|dp(1)}}$, ${{3.8 + sh|dp(1)}}$, ${{3.9 + sh|dp(1)}}$, ${{4.3 + sh|dp(1)}}$, ${{4.3 + sh|dp(1)}}$, ${{4.5 + sh|dp(1)}}$, ${{4.8 + sh|dp(1)}}$, ${{5.0 + sh|dp(1)}}$, ${{5.1 + sh|dp(1)}}$, ${{5.2 + sh|dp(1)}}$, ${{5.3 + sh|dp(1)}}$, ${{5.5 + sh|dp(1)}}$, ${{5.8 + sh|dp(1)}}$, ${{6.0 + sh|dp(1)}}$, ${{6.4 + sh|dp(1)}}$. The two samples are then combined. Construct a $99\\%$ confidence interval for $\\mu$ using the combined sample.",
+    "answer": "$({{cm - e99|dp(4)}},\\ {{cm + e99|dp(4)}})$",
+    "steps": [
+     "Combined sample mean $=\\dfrac{ {{xb}}\\times {{n1}}+{{S2}} }{ {{n1}}+15}\\approx {{cm|sf(6)}}$",
+     "A $99\\%$ confidence interval for $\\mu$ is $\\left({{cm|sf(6)}}-2.575\\times\\dfrac{ {{sig}} }{\\sqrt{ {{n1+15}} }},\\ {{cm|sf(6)}}+2.575\\times\\dfrac{ {{sig}} }{\\sqrt{ {{n1+15}} }}\\right)\\approx({{cm - e99|dp(4)}},\\ {{cm + e99|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 1,
+    "text": "A health organisation classifies the cholesterol level of an adult to be low, medium and high if his/her cholesterol value is respectively at most ${{c1}}$, between ${{c1}}$ and ${{c2}}$, and at least ${{c2}}$. Suppose $\\mu={{mu0}}$. Find the probability that the cholesterol level of a randomly selected adult in the city is low.",
+    "answer": "${{pL|dp(4)}}$",
+    "steps": [
+     "$P(X\\le {{c1}})=P\\left(Z\\le\\dfrac{ {{c1}}-{{mu0}} }{ {{sig}} }\\right)=P(Z\\le {{z1}})\\approx {{pL|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 4,
+    "text": "A sample of 20 adults is randomly selected in the city. Find the probability that there are more than 17 adults with low cholesterol level and at least 1 adult with medium cholesterol level in this sample.",
+    "answer": "${{PP|dp(4)}}$",
+    "steps": [
+     "$P(\\text{high})=P(X\\ge {{c2}})=P(Z\\ge {{z2}})\\approx {{pH|dp(4)}}$",
+     "$P(\\text{medium})\\approx 1-{{pL|dp(4)}}-{{pH|dp(4)}}={{pM|dp(4)}}$",
+     "Probability $\\approx C^{20}_{18}({{pL|dp(4)}})^{18}\\left[C^2_1({{pM|dp(4)}})({{pH|dp(4)}})+({{pM|dp(4)}})^2\\right]+C^{20}_{19}({{pL|dp(4)}})^{19}({{pM|dp(4)}})\\approx {{PP|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}
