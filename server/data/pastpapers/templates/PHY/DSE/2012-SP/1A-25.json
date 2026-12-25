@@ -1,0 +1,81 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "P1": {
+    "expr": "[1.2, 1.5, 1, 1.2, 2][ti]"
+   },
+   "h1": {
+    "expr": "[250, 200, 300, 180, 150][ti]"
+   },
+   "P2": {
+    "expr": "[0.25, 0.2, 0.3, 0.25, 0.18][ti]"
+   },
+   "h2": {
+    "expr": "[80, 100, 60, 120, 90][ti]"
+   },
+   "P3": {
+    "expr": "[0.15, 0.12, 0.2, 0.15, 0.1][ti]"
+   },
+   "h3": {
+    "expr": "[60, 80, 50, 90, 100][ti]"
+   },
+   "c": {
+    "expr": "[0.86, 0.95, 1.1, 0.9, 0.86][ti]"
+   },
+   "E": {
+    "expr": "P1*h1 + P2*h2 + P3*h3"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The table shows three electrical appliances which Clara used in a certain month. Calculate the cost of electricity used. Note: 1 kW h of electricity costs $ {{c}}.",
+  "table": {
+   "header": [
+    "Appliance",
+    "Rating",
+    "Duration"
+   ],
+   "rows": [
+    [
+     "Air-conditioner",
+     "220 V, {{P1*1000}} W",
+     "{{h1}} hours"
+    ],
+    [
+     "television",
+     "220 V, {{P2*1000}} W",
+     "{{h2}} hours"
+    ],
+    [
+     "computer",
+     "220 V, {{P3*1000}} W",
+     "{{h3}} hours"
+    ]
+   ]
+  },
+  "choices": [
+   "$ {{E*c*0.22|dp(2)}}",
+   "$ {{E*c*0.2608|dp(2)}}",
+   "$ {{E*c|dp(2)}}",
+   "$ {{(P1 + P2 + P3)*(h1 + h2 + h3)*c|dp(2)}}"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$E = {{P1}}({{h1}}) + {{P2}}({{h2}}) + {{P3}}({{h3}}) = {{E}}$ kW h",
+   "Cost $= {{E}} \\times {{c}} = \\${{E*c|dp(2)}}$",
+   "(D multiplies the total power by the total hours.)"
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

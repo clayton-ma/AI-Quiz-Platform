@@ -1,0 +1,125 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "eg": {
+    "choice": [
+     40,
+     35,
+     45
+    ]
+   },
+   "ei": {
+    "choice": [
+     75,
+     80,
+     85
+    ]
+   },
+   "cg": {
+    "choice": [
+     0.25,
+     0.2,
+     0.3
+    ]
+   },
+   "ci": {
+    "choice": [
+     0.9,
+     1,
+     1.1
+    ]
+   },
+   "T0": {
+    "choice": [
+     25,
+     20,
+     22
+    ]
+   },
+   "m": {
+    "choice": [
+     1,
+     1.5,
+     2
+    ]
+   },
+   "Q": {
+    "expr": "m*4200*(100 - T0)"
+   }
+  },
+  "original": {
+   "eg": 40,
+   "ei": 75,
+   "cg": 0.25,
+   "ci": 0.9,
+   "T0": 25,
+   "m": 1
+  },
+  "stem": "Gas cookers and induction cookers are common domestic cooking devices. Their typical conversion efficiencies and costs are tabulated below.",
+  "table": {
+   "header": [
+    "Cooking device",
+    "Conversion efficiency",
+    "Cost"
+   ],
+   "rows": [
+    [
+     "Gas cooker",
+     "{{eg}}%",
+     "$ {{cg|dp(2)}} per MJ"
+    ],
+    [
+     "Induction cooker",
+     "{{ei}}%",
+     "$ {{ci|dp(2)}} per kW h"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Explain how an induction cooker generates heat in a cooking vessel placed on it.",
+    "answer": "An alternating current in the coil under the cooker produces a changing magnetic field. This induces eddy currents in the metal base of the vessel, which heat it (I²R heating).",
+    "steps": [
+     "A high-frequency a.c. in the coil gives a rapidly changing magnetic field through the vessel’s base.",
+     "Eddy currents are induced in the (ferromagnetic) metal base; their heating effect warms the vessel directly."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Give a reason why the conversion efficiency of gas cookers is much lower than that of induction cookers.",
+    "answer": "Much of the heat from the gas flame is lost to the surrounding air (by convection and radiation) instead of going into the vessel.",
+    "steps": [
+     "The flame heats the air around the pot; much of the hot gas escapes past the sides, while an induction cooker generates heat in the vessel itself."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 4,
+    "text": "A gas cooker and an induction cooker are each used to heat up {{m}} kg of water at room temperature of {{T0}}°C to boiling. Calculate the cost of doing this for each cooker. Given: specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹",
+    "answer": "Gas: $ {{Q/(eg/100)/1e6*cg|dp(3)}}; induction: $ {{Q/(ei/100)/3.6e6*ci|dp(3)}}",
+    "steps": [
+     "$Q = mc\\Delta T = {{m}} \\times 4200 \\times (100 - {{T0}}) = {{Q|sci(3)}}$ J",
+     "Gas: input $= \\dfrac{ {{Q|sci(3)}} }{ {{eg/100}} } = {{Q/(eg/100)/1e6|sf(3)}}$ MJ; cost $= {{Q/(eg/100)/1e6|sf(3)}} \\times {{cg}} = \\${{Q/(eg/100)/1e6*cg|dp(3)}}$",
+     "Induction: input $= \\dfrac{ {{Q|sci(3)}} }{ {{ei/100}} } = {{Q/(ei/100)|sci(3)}}$ J $= {{Q/(ei/100)/3.6e6|sf(3)}}$ kW h; cost $= \\${{Q/(ei/100)/3.6e6*ci|dp(3)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The European Commission is preparing to replace incandescent light bulbs across most of Europe by compact fluorescent light bulbs (CFLs) or light emitting diodes (LEDs). State TWO advantages and TWO disadvantages of such a move.",
+    "answer": "Advantages: higher efficiency (less electricity used, lower CO₂ emission); longer lifetime. Disadvantages: higher price; CFLs contain mercury (disposal problem) / may take time to reach full brightness / different colour of light.",
+    "steps": [
+     "Advantages: much higher luminous efficacy, saving energy and reducing emissions; longer lifetime (fewer replacements).",
+     "Disadvantages: higher initial cost; CFLs contain toxic mercury, need warm-up time and may not work with dimmers; light colour can be less pleasing."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

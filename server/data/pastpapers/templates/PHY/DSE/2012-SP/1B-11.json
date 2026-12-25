@@ -1,0 +1,126 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "choice": [
+     480000,
+     450000,
+     500000,
+     460000
+    ]
+   },
+   "u": {
+    "choice": [
+     2600,
+     2800,
+     3000,
+     2500
+    ]
+   },
+   "dm": {
+    "choice": [
+     1150,
+     1200,
+     1100,
+     1250
+    ]
+   },
+   "rr": {
+    "choice": [
+     6710000,
+     6670000,
+     6750000,
+     6800000
+    ]
+   },
+   "N": {
+    "choice": [
+     14,
+     10,
+     12,
+     15
+    ]
+   },
+   "F": {
+    "expr": "dm*u/0.5"
+   },
+   "a": {
+    "expr": "(F - M*9.81)/M"
+   },
+   "v": {
+    "expr": "sqrt(9.81*(6.37e6)^2/rr)"
+   },
+   "Tp": {
+    "expr": "2*pi*rr/v"
+   }
+  },
+  "original": {
+   "M": 480000,
+   "u": 2600,
+   "dm": 1150,
+   "rr": 6710000,
+   "N": 14
+  },
+  "constraints": [
+   "a > 0.5"
+  ],
+  "stem": "A spacecraft with an astronaut on board is launched on a rocket. The rocket with the spacecraft has an initial mass of ${{M|sci(3)}}$ kg at take-off. The rocket engine expels hot exhaust gas at a constant speed of {{u}} m s⁻¹ downwards relative to the rocket. Assume that ${{dm|sci(3)}}$ kg of gas is expelled in the first 0.5 s. (Neglect air resistance.)",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Calculate the average thrust (the upward force) acting on the rocket due to the exhaust gas during the first 0.5 s.",
+    "answer": "${{F|sci(3)}}$ N",
+    "steps": [
+     "$F = \\dfrac{\\Delta(mv)}{\\Delta t} = \\dfrac{ {{dm|sci(3)}} \\times {{u}} }{0.5} = {{F|sci(3)}}$ N"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Draw and label an arrow for each force acting on the rocket. Assuming that the change in mass of the rocket during the first 0.5 s is negligible, estimate the acceleration of the rocket.",
+    "answer": "Forces: thrust (upward) and weight (downward). a = {{a|sf(3)}} m s⁻²",
+    "steps": [
+     "Two forces: the thrust F upward and the weight Mg downward.",
+     "$F - Mg = Ma \\Rightarrow a = \\dfrac{ {{F|sci(3)}} - {{M|sci(3)}}(9.81)}{ {{M|sci(3)}} } = {{a|sf(3)}}$ m s⁻²"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "The spacecraft of mass 7.80 × 10³ kg now enters a circular orbit of radius r around the Earth. Show that the speed of the spacecraft in the orbit is given by $v = \\sqrt{\\dfrac{gR_E^2}{r}}$, where $R_E$ is the radius of the Earth.",
+    "answer": "GMm/r² = mv²/r with GM = gR_E² gives v² = gR_E²/r.",
+    "steps": [
+     "Gravity provides the centripetal force: $\\dfrac{GMm}{r^2} = \\dfrac{mv^2}{r} \\Rightarrow v^2 = \\dfrac{GM}{r}$",
+     "At the Earth’s surface $mg = \\dfrac{GMm}{R_E^2} \\Rightarrow GM = gR_E^2$, so $v = \\sqrt{\\dfrac{gR_E^2}{r}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "How long does it take for the spacecraft to orbit the Earth {{N}} times? Given: radius of the orbit r = ${{rr|sci(3)}}$ m, radius of the Earth R_E = 6.37 × 10⁶ m",
+    "answer": "${{N*Tp|sci(3)}}$ s",
+    "steps": [
+     "$v = \\sqrt{\\dfrac{9.81(6.37 \\times 10^6)^2}{ {{rr|sci(3)}} }} = {{v|sf(4)}}$ m s⁻¹",
+     "$T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi({{rr|sci(3)}})}{ {{v|sf(4)}} } = {{Tp|sf(4)}}$ s",
+     "${{N}}T = {{N*Tp|sci(3)}}$ s ($\\approx {{N*Tp/3600|sf(3)}}$ h)"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Give ONE reason why an aircraft is unable to fly in space like a rocket.",
+    "answer": "There is no air in space: the aircraft’s engines need oxygen from the air to burn fuel, and its wings need air to produce lift.",
+    "steps": [
+     "An aircraft relies on air: its jet engines take in air (oxygen) and its wings need air flow for lift. Space is a vacuum."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM3",
+  "FM5",
+  "FM7"
+ ]
+}

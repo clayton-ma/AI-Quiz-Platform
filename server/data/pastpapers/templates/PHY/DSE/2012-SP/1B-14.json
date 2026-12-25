@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A0": {
+    "choice": [
+     1200000,
+     1000000,
+     1500000,
+     800000
+    ]
+   },
+   "Ab": {
+    "choice": [
+     200,
+     150,
+     250
+    ]
+   },
+   "tm": {
+    "expr": "30*log(A0/Ab)/log(2)"
+   }
+  },
+  "original": {
+   "A0": 1200000,
+   "Ab": 200
+  },
+  "stem": "In April 1986, a disastrous nuclear accident happened at the Chernobyl Nuclear Power Station. A large quantity of various radioactive substances was released and spread to neighbouring countries. The radiation levels recorded in these countries were much higher than the normal background count rate.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "State ONE source of background radiation.",
+    "answer": "Cosmic rays (or radon gas in the air / rocks and soil / food).",
+    "steps": [
+     "e.g. cosmic radiation from outer space; radon gas from rocks and building materials."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "One of the radioactive isotopes released was caesium-137. It is produced by: $^{235}_{92}\\mathrm{U} + ^{1}_{0}\\mathrm{n} \\rightarrow ^{137}_{55}\\mathrm{Cs} + ^{95}_{37}\\mathrm{Rb} + x\\,^{1}_{0}\\mathrm{n}$. What is the value of x?",
+    "answer": "4",
+    "steps": [
+     "Mass numbers: $235 + 1 = 137 + 95 + x \\Rightarrow x = 4$ (atomic numbers: $92 = 55 + 37$ ✓)"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the energy released in the fission of one U-235 nuclide in MeV. Given: masses U-235 = 235.0439 u, Cs-137 = 136.9071 u, Rb-95 = 94.9399 u, n = 1.0087 u; 1 u is equivalent to 931 MeV",
+    "answer": "159 MeV",
+    "steps": [
+     "$\\Delta m = (235.0439 + 1.0087) - (136.9071 + 94.9399 + 4 \\times 1.0087) = 0.1708$ u",
+     "$E = 0.1708 \\times 931 = 159$ MeV"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "The half-life of Cs-137 is 30 years. A soil sample contaminated by Cs-137 has an activity of ${{A0|sci(2)}}$ Bq. A physicist comments that the contaminated sample will affect the environment for more than {{floor(tm/50)*50}} years. Justify the physicist’s claim with calculations. It is known that the activity of an uncontaminated soil sample is {{Ab}} Bq.",
+    "answer": "It takes about {{tm|sf(3)}} years for the activity to fall to {{Ab}} Bq, which is more than {{floor(tm/50)*50}} years.",
+    "steps": [
+     "$A = A_0\\left(\\tfrac{1}{2}\\right)^{t/30}$: ${{Ab}} = {{A0|sci(2)}}\\left(\\tfrac{1}{2}\\right)^{t/30}$",
+     "$t = 30 \\times \\dfrac{\\ln({{A0/Ab|sf(4)}})}{\\ln 2} = {{tm|sf(3)}}$ years",
+     "This exceeds {{floor(tm/50)*50}} years, so the claim is justified."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2"
+ ]
+}

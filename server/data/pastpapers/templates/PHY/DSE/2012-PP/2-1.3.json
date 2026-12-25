@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about retrograde motion of planets is correct?",
+  "choices": [
+   "Retrograde motion can only be observed at locations near the equator.",
+   "Only planets closer to the Sun than the Earth exhibit retrograde motion.",
+   "During retrograde motion, an observer on Earth sees the planet move from east to west over the course of several weeks or months.",
+   "The geocentric model cannot explain the retrograde motion of planets."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Planets normally drift eastward against the stars; during retrograde motion they move westward (east to west) for weeks or months. C.",
+   "It is seen from anywhere on Earth, by both inner and outer planets, and Ptolemy explained it with epicycles."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

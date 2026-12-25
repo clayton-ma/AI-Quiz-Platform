@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The wavelength of the radiation emitted when an electron of an atom drops from the jth excited state of energy E_j to a lower kth excited state of energy E_k is",
+  "choices": [
+   "$\\dfrac{E_j - E_k}{h}$",
+   "$\\dfrac{E_j - E_k}{hc}$",
+   "$\\dfrac{hc}{E_j - E_k}$",
+   "$\\dfrac{hc}{E_j} - \\dfrac{hc}{E_k}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$E_j - E_k = hf = \\dfrac{hc}{\\lambda} \\Rightarrow \\lambda = \\dfrac{hc}{E_j - E_k}$. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

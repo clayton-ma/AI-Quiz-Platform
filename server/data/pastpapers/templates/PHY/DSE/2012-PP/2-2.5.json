@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A beam of electrons is incident on a thin film of crystal. A pattern of bright and dark rings is observed on a fluorescent screen. Which physical phenomenon explains the formation of the pattern?",
+  "choices": [
+   "Photoelectric effect",
+   "Electron diffraction",
+   "Ionization of atoms",
+   "Lotus effect"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The rings are a diffraction pattern: the electrons behave as waves diffracted by the crystal lattice. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

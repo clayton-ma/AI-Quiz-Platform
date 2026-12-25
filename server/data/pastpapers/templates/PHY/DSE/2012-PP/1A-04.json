@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The sprinkler system on a rooftop is able to spray small water droplets onto the rooftop which can lower the temperature of the rooftop on hot sunny days. Which of the following explanations about the sprinkler system is/are reasonable?\n(1) Water is a good conductor, which conducts heat quickly.\n(2) Water has a high specific heat capacity, absorbing a lot of energy when its temperature rises.\n(3) Water has a high specific latent heat of vaporization, absorbing a lot of energy when it evaporates.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Water is a poor conductor of heat. Not reasonable.",
+   "(2) and (3) The droplets absorb much energy as they warm up and much more as they evaporate. (2) and (3) only."
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

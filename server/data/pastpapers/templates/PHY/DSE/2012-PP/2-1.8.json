@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "(Same four radiation curves: peaks at successively longer wavelengths from A to D.) Which of the following statements about the stars are correct?\n(1) The area under the curve is proportional to the surface temperature of that star.\n(2) The colours of the four stars are different.\n(3) If stars C and D have the same luminosity, star D has a larger radius.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) The area gives the power per unit area, $\\propto T^4$, not T. Wrong.",
+   "(2) Different peak wavelengths: different colours. Correct.",
+   "(3) $L = 4\\pi R^2\\sigma T^4$: D is cooler, so for the same L its radius must be larger. Correct. C."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

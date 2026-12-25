@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     8,
+     7,
+     9,
+     7.5,
+     8.5
+    ]
+   }
+  },
+  "original": {
+   "V": 8
+  },
+  "stem": "Josephine conducts an investigation on transformers. Primary and secondary coils are wound on two soft-iron C-cores to form a transformer, with an a.c. power supply connected to the primary and voltmeters across both coils. She varies the input voltage V₁ and records the output voltage V₂.",
+  "table": {
+   "header": [
+    "V₁ / V",
+    "1.5",
+    "3.0",
+    "4.5",
+    "6.0"
+   ],
+   "rows": [
+    [
+     "V₂ / V",
+     "2.5",
+     "5.1",
+     "7.6",
+     "10.0"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "The graph of V₂ against V₁ is a straight line through the origin. Draw a conclusion for this investigation.",
+    "answer": "The output voltage V₂ is directly proportional to the input voltage V₁ (V₂ ≈ 1.68 V₁).",
+    "steps": [
+     "A straight line through the origin: V₂ ∝ V₁. Slope ≈ 10.0/6.0 ≈ 1.68."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Deduce the value of V₂ that will be produced when V₁ equals ${{V|sfz(2)}}$ V.",
+    "answer": "{{1.68*V|sf(3)}} V",
+    "steps": [
+     "$V_2 = 1.68 \\times {{V}} \\approx {{1.68*V|sf(3)}}$ V (by extrapolating the line)"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Josephine wants to study the relationship between the output voltage and the number of turns in the secondary coil of the transformer. Describe how she can conduct the experiment.",
+    "answer": "Keep the input voltage (and the primary coil) fixed. Change the number of turns of the secondary coil (e.g. by winding wire with different numbers of turns) and record V₂ for each; plot V₂ against the number of secondary turns.",
+    "steps": [
+     "Control: same primary coil, same input voltage V₁.",
+     "Vary the number of secondary turns N₂ and measure V₂ each time; plot V₂ against N₂."
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "Josephine adds a bulb across the secondary coil. Suggest how Josephine can estimate the efficiency of the transformer. State the measurement(s) she must take. Additional apparatus may be used if necessary.",
+    "answer": "Connect an a.c. ammeter in the primary circuit and one in the secondary circuit. Measure V₁, I₁, V₂ and I₂. Efficiency = V₂I₂ / (V₁I₁) × 100%.",
+    "steps": [
+     "Add a.c. ammeters to measure the primary current I₁ and the secondary current I₂.",
+     "Read V₁ and V₂ from the voltmeters.",
+     "Efficiency $= \\dfrac{V_2I_2}{V_1I_1} \\times 100\\%$"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

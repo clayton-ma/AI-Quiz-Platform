@@ -1,0 +1,43 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "cX": {
+    "choice": [
+     101,
+     98,
+     105,
+     95
+    ]
+   },
+   "cY": {
+    "choice": [
+     400,
+     350,
+     500,
+     300
+    ]
+   }
+  },
+  "original": {
+   "cX": 101,
+   "cY": 400
+  },
+  "stem": "A radioactive source is placed in a lead box in front of a uniform magnetic field pointing into the paper. GM tube X is straight ahead of the source and GM tube Y is below the straight-through direction. The count rates recorded by the GM tubes at X and Y are {{cX}} counts per minute and {{cY}} counts per minute respectively. Which of the following deductions must be correct?",
+  "choices": [
+   "The source does not emit α radiation.",
+   "The source emits β radiation.",
+   "The source emits γ radiation.",
+   "The background count rate is about 100 counts per minute."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Radiation is deflected downward towards Y by the field into the paper: for a positive particle moving right, F = qv × B points up, so the deflected particles are negative: β. B must be correct.",
+   "The count at X (about {{cX}}) could be background or γ: neither can be concluded for sure. α particles may simply have been stopped."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

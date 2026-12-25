@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A simple pendulum is held at rest in a horizontal position. It is then released with the string taut. Which statement about the tension in the string is not correct when the pendulum reaches its vertical position?",
+  "choices": [
+   "The tension equals the weight of the pendulum bob in magnitude.",
+   "The tension attains its greatest value.",
+   "The tension does not depend on the length of the pendulum.",
+   "The tension depends on the mass of the pendulum bob."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Energy: $mgl = \\tfrac{1}{2}mv^2 \\Rightarrow v^2 = 2gl$",
+   "At the bottom $T - mg = \\dfrac{mv^2}{l} = 2mg \\Rightarrow T = 3mg$: greatest, independent of l, proportional to m. A is not correct."
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

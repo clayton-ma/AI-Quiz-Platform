@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The Coefficient of Performance (COP) of a heat pump is",
+  "choices": [
+   "the ratio of energy absorbed from the cold reservoir to the energy rejected to the hot reservoir.",
+   "the heat energy rejected to the hot reservoir per unit work input.",
+   "the ratio between the total energy input to the useful work done.",
+   "the ratio between the extra work input to the total energy input."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "For a heat pump, $\\text{COP} = \\dfrac{Q_H}{W}$: heat delivered to the hot reservoir per unit work input. B."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

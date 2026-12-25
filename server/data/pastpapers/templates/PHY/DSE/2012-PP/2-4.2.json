@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following features of the middle ear amplify the pressure?\n(1) The middle ear is filled with air.\n(2) The ear bones form a lever system.\n(3) The area of the ear drum is larger than that of the oval window.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The ossicles act as a lever, increasing the force; the force is concentrated from the large ear drum onto the small oval window, increasing the pressure. (2) and (3).",
+   "The air only equalizes pressure on both sides of the drum. C."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

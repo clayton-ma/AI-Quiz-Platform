@@ -1,0 +1,551 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     2,
+     1.5,
+     2.5,
+     3,
+     1
+    ]
+   }
+  },
+  "original": {
+   "s": 2
+  },
+  "stem": "A longitudinal wave travels to the right through a medium containing a series of particles 1 to 13, whose equilibrium positions (dotted lines) are {{s}} cm apart. The figure shows the positions of the particles at a certain instant: particles 2 to 5 are crowded together, and so are particles 9 to 12. Which of the following statements about the wave at the instant shown is/are correct?\n(1) The wavelength of the longitudinal wave is {{8*s}} cm.\n(2) Particles 8 and 10 are moving in the same direction.\n(3) Particle 3 is momentarily at rest.",
+  "figure": {
+   "width": 420,
+   "equal": true,
+   "view": [
+    -0.8,
+    13.8,
+    -1.6,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.2
+     ],
+     "to": [
+      0,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      2.6
+     ],
+     "text": "1"
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      0.05
+     ],
+     "text": "1"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      2.2
+     ],
+     "to": [
+      1,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2.6
+     ],
+     "text": "2"
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.5,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.05
+     ],
+     "text": "2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      2.2
+     ],
+     "to": [
+      2,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      2.6
+     ],
+     "text": "3"
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.4,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.05
+     ],
+     "text": "3"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      2.2
+     ],
+     "to": [
+      3,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2.6
+     ],
+     "text": "4"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.2,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.2,
+      0.05
+     ],
+     "text": "4"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      2.2
+     ],
+     "to": [
+      4,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      2.6
+     ],
+     "text": "5"
+    },
+    {
+     "type": "circle",
+     "center": [
+      4,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      0.05
+     ],
+     "text": "5"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      2.2
+     ],
+     "to": [
+      5,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      2.6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "circle",
+     "center": [
+      5.5,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      0.05
+     ],
+     "text": "6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2.2
+     ],
+     "to": [
+      6,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      2.6
+     ],
+     "text": "7"
+    },
+    {
+     "type": "circle",
+     "center": [
+      7,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      0.05
+     ],
+     "text": "7"
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      2.2
+     ],
+     "to": [
+      7,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      2.6
+     ],
+     "text": "8"
+    },
+    {
+     "type": "circle",
+     "center": [
+      8.5,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      0.05
+     ],
+     "text": "8"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      2.2
+     ],
+     "to": [
+      8,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      2.6
+     ],
+     "text": "9"
+    },
+    {
+     "type": "circle",
+     "center": [
+      9.9,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      9.9,
+      0.05
+     ],
+     "text": "9"
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      2.2
+     ],
+     "to": [
+      9,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9,
+      2.6
+     ],
+     "text": "10"
+    },
+    {
+     "type": "circle",
+     "center": [
+      10.6,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.6,
+      0.05
+     ],
+     "text": "10"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      2.2
+     ],
+     "to": [
+      10,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      2.6
+     ],
+     "text": "11"
+    },
+    {
+     "type": "circle",
+     "center": [
+      11.4,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.4,
+      0.05
+     ],
+     "text": "11"
+    },
+    {
+     "type": "segment",
+     "from": [
+      11,
+      2.2
+     ],
+     "to": [
+      11,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      11,
+      2.6
+     ],
+     "text": "12"
+    },
+    {
+     "type": "circle",
+     "center": [
+      12.2,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.2,
+      0.05
+     ],
+     "text": "12"
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      2.2
+     ],
+     "to": [
+      12,
+      1.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      12,
+      2.6
+     ],
+     "text": "13"
+    },
+    {
+     "type": "circle",
+     "center": [
+      13,
+      0.5
+     ],
+     "r": 0.1,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      13,
+      0.05
+     ],
+     "text": "13"
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -0.7
+     ],
+     "to": [
+      12.4,
+      -0.7
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      9.2,
+      -1.1
+     ],
+     "text": "direction of propagation"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Compression centres are at particles 3 and 11 (8 spacings apart): λ = 8 × {{s}} = {{8*s}} cm. (1) correct.",
+   "8 and 10 lie on opposite sides of the compression centre 11 … 9 region: one is displaced right and the other left, and they move in opposite directions. (2) wrong.",
+   "Particle 3 is at a compression centre: zero displacement, maximum speed. (3) wrong. A."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

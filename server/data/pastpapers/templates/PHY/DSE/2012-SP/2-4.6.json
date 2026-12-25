@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Why is a rotating anode used in an X-ray tube?",
+  "choices": [
+   "To save energy",
+   "To dissipate heat more efficiently",
+   "To produce better image resolution",
+   "To produce a more intense X-ray beam"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Over 99% of the electron energy becomes heat. A rotating anode spreads the heat over a larger area, so the target does not melt. B."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

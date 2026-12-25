@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "(For questions 4.4 and 4.5) The table shows the acoustic impedances and the densities of three different media X, Y and Z. Arrange the speed of sound in the three media, v_X, v_Y and v_Z, in descending order.",
+  "table": {
+   "header": [
+    "Medium",
+    "Acoustic impedance / 10⁶ Rayl",
+    "Density / kg m⁻³"
+   ],
+   "rows": [
+    [
+     "X",
+     "1.48",
+     "1000"
+    ],
+    [
+     "Y",
+     "1.63",
+     "1058"
+    ],
+    [
+     "Z",
+     "1.66",
+     "1060"
+    ]
+   ]
+  },
+  "choices": [
+   "$v_X > v_Y > v_Z$",
+   "$v_Y > v_X > v_Z$",
+   "$v_Z > v_X > v_Y$",
+   "$v_Z > v_Y > v_X$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$Z = \\rho v \\Rightarrow v = \\dfrac{Z}{\\rho}$: $v_X = 1480$, $v_Y = 1541$, $v_Z = 1566$ m s⁻¹.",
+   "$v_Z > v_Y > v_X$. D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

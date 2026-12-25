@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "VW": {
+    "expr": "[1, 2, 0, 1, 2, 3, -1, 2, 0, 1][ti]"
+   },
+   "VX": {
+    "expr": "[5, 6, 4, 4, 5, 8, 3, 7, 3, 6][ti]"
+   },
+   "VY": {
+    "expr": "[5, 6, 4, 6, 7, 6, 3, 5, 5, 4][ti]"
+   },
+   "VZ": {
+    "expr": "VX + VY - VW"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The figure shows four points W, X, Y and Z in a uniform electric field. WXZY is a square (W and Z opposite corners, X and Y opposite corners). The electric potential at W, X and Y are {{VW}} V, {{VX}} V and {{VY}} V respectively. What is the electric potential at Z?",
+  "figure": {
+   "width": 160,
+   "equal": true,
+   "view": [
+    -1.6,
+    1.6,
+    -1.4,
+    1.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       -1
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      -1,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.3,
+      0
+     ],
+     "text": "W"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      1.25
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.3,
+      0
+     ],
+     "text": "Z"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.25
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{VW}} V",
+   "{{(VX + VY)/2 + VW}} V",
+   "{{VZ}} V",
+   "{{VX + VY + VW}} V"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "In a uniform field the potential changes linearly with position, and WX is parallel and equal to YZ.",
+   "$V_Z - V_Y = V_X - V_W \\Rightarrow V_Z = {{VX}} + {{VY}} - {{VW}} = {{VZ}}$ V"
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

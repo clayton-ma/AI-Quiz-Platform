@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m1": {
+    "choice": [
+     1000,
+     1200,
+     800
+    ]
+   },
+   "v1": {
+    "choice": [
+     20,
+     15,
+     25
+    ]
+   },
+   "m2": {
+    "choice": [
+     1500,
+     1000,
+     2000
+    ]
+   },
+   "v2": {
+    "choice": [
+     10,
+     12,
+     8,
+     15
+    ]
+   },
+   "p": {
+    "expr": "m1*v1 - m2*v2"
+   },
+   "V": {
+    "expr": "abs(m1*v1 - m2*v2)/(m1 + m2)"
+   },
+   "W2": {
+    "expr": "(m1*v1 + m2*v2)/(m1 + m2)"
+   }
+  },
+  "original": {
+   "m1": 1000,
+   "v1": 20,
+   "m2": 1500,
+   "v2": 10
+  },
+  "constraints": [
+   "abs(m1*v1 - m2*v2) > 1000"
+  ],
+  "stem": "A car P of mass {{m1}} kg moves with a speed of {{v1}} m s⁻¹ and makes a head-on collision with a car Q of mass {{m2}} kg, which was moving with a speed of {{v2}} m s⁻¹ in the opposite direction before the collision. The two cars stick together after the collision. Find their common velocity immediately after the collision.",
+  "choices": [
+   "{{V|sf(3)}} m s⁻¹ along the original direction of P",
+   "{{V|sf(3)}} m s⁻¹ along the original direction of Q",
+   "{{W2|sf(3)}} m s⁻¹ along the original direction of P",
+   "{{W2|sf(3)}} m s⁻¹ along the original direction of Q"
+  ],
+  "correct": "p > 0 ? 0 : 1",
+  "order": "fixed",
+  "steps": [
+   "Taking P’s direction as positive: ${{m1}}({{v1}}) - {{m2}}({{v2}}) = ({{m1}} + {{m2}})v$",
+   "$v = \\dfrac{ {{p}} }{ {{m1 + m2}} } = {{p/(m1 + m2)|sf(3)}}$ m s⁻¹: {{V|sf(3)}} m s⁻¹ along the original direction of {{p > 0 ? 'P' : 'Q'}}."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In the circuit below, three identical light bulbs are connected to a cell and a resistor. Switch X is connected across the first bulb; the other two bulbs (one of them P) are in parallel, and switch Y is in series with the bulb that is not P. Under what conditions will light bulb P have the maximum brightness?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.6,
+    -1.8,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      2.6,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "cell",
+     "from": [
+      2.6,
+      2
+     ],
+     "to": [
+      3,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      2
+     ],
+     "to": [
+      4.4,
+      2
+     ]
+    },
+    {
+     "type": "component",
+     "kind": "resistor",
+     "from": [
+      4.4,
+      2
+     ],
+     "to": [
+      5.6,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      2
+     ],
+     "to": [
+      7,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      2
+     ],
+     "to": [
+      7,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      1.4,
+      0
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      0
+     ],
+     "text": "~"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0
+     ],
+     "to": [
+      1.1,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7,
+      0
+     ],
+     "to": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0
+     ],
+     "to": [
+      0.8,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      0.8
+     ],
+     "to": [
+      1.2,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.2,
+      0.8
+     ],
+     "to": [
+      1.6,
+      1.1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.7,
+      0.8
+     ],
+     "to": [
+      2,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0.8
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      1.25
+     ],
+     "text": "X"
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.5
+     ],
+     "to": [
+      3,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0.5
+     ],
+     "to": [
+      3.6,
+      0.5
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.9,
+      0.5
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      0.5
+     ],
+     "to": [
+      4.6,
+      0.5
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      0.5
+     ],
+     "to": [
+      5,
+      0.8
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.1,
+      0.5
+     ],
+     "to": [
+      5.6,
+      0.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.9,
+      1
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      0.5
+     ],
+     "to": [
+      5.6,
+      -1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      -1
+     ],
+     "to": [
+      3.6,
+      -1
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.9,
+      -1
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.2,
+      -1
+     ],
+     "to": [
+      5.6,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9,
+      -1.55
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.6,
+      0
+     ],
+     "to": [
+      7,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Switch X",
+    "Switch Y"
+   ],
+   "rows": [
+    [
+     "A.",
+     "closed",
+     "open"
+    ],
+    [
+     "B.",
+     "closed",
+     "closed"
+    ],
+    [
+     "C.",
+     "open",
+     "open"
+    ],
+    [
+     "D.",
+     "open",
+     "closed"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Closing X short-circuits the first bulb, lowering the total resistance.",
+   "Opening Y removes the bulb in parallel with P, so all the current flows through P.",
+   "Both make P’s current as large as possible: X closed, Y open. A."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

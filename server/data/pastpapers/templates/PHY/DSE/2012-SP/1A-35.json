@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "On which of the following does the activity of a radioactive source depend?\n(1) the nature of the nuclear radiation emitted by the source\n(2) the half-life of the source\n(3) the number of active nuclides in the source",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$A = kN = \\dfrac{\\ln 2}{t_{1/2}}N$: depends on the half-life and the number of undecayed nuclei, not on the type of radiation. D."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

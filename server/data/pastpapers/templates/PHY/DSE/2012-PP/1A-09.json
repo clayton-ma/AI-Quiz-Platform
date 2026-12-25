@@ -1,0 +1,241 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Blocks P, Q and R, connected by light inextensible threads (R–T₂–Q–T₁–P), are placed on a smooth horizontal surface. A constant force F is applied to P so that the whole system travels to the right with acceleration. A lump of plasticine is placed on Q and it moves together with Q. If the applied force F remains unchanged, how would the tensions T₁ and T₂ in the two threads change?",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.4,
+    9.2,
+    -0.5,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      8.4,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.2,
+       0
+      ],
+      [
+       1.4,
+       0
+      ],
+      [
+       1.4,
+       1
+      ],
+      [
+       0.2,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      0.5
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0.5
+     ],
+     "to": [
+      3.2,
+      0.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.3,
+      0.8
+     ],
+     "text": "T₂"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.2,
+       0
+      ],
+      [
+       4.4,
+       0
+      ],
+      [
+       4.4,
+       1
+      ],
+      [
+       3.2,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      0.5
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0.5
+     ],
+     "to": [
+      6.2,
+      0.5
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      0.8
+     ],
+     "text": "T₁"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.2,
+       0
+      ],
+      [
+       7.4,
+       0
+      ],
+      [
+       7.4,
+       1
+      ],
+      [
+       6.2,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.8,
+      0.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.4,
+      0.5
+     ],
+     "to": [
+      8.9,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.8,
+      0.8
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.8,
+      2.3
+     ],
+     "to": [
+      3.8,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.9,
+      2.1
+     ],
+     "text": "plasticine"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Tension T₁",
+    "Tension T₂"
+   ],
+   "rows": [
+    [
+     "A.",
+     "increase",
+     "decrease"
+    ],
+    [
+     "B.",
+     "increase",
+     "increase"
+    ],
+    [
+     "C.",
+     "decrease",
+     "decrease"
+    ],
+    [
+     "D.",
+     "decrease",
+     "increase"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The total mass increases, so $a = \\dfrac{F}{m_{total}}$ decreases.",
+   "$T_2 = m_Ra$: decreases.",
+   "For P: $F - T_1 = m_Pa$, so $T_1 = F - m_Pa$ increases. A."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

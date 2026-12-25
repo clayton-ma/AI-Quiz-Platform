@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The image of a clock seen in a plane mirror shows the hour hand pointing just past 8 and the minute hand just past 12 (as if the time were 8:02). What is the time displayed by the clock?",
+  "choices": [
+   "3:58",
+   "4:02",
+   "7:58",
+   "8:02"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A plane mirror reverses left and right. The minute hand just past 12 on the image is really just before 12 (58 minutes).",
+   "The hour hand just past 8 is really just before 4. The time is 3:58. A."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

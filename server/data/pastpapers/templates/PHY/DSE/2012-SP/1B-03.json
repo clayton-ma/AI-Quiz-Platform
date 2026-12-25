@@ -1,0 +1,292 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     10,
+     12,
+     11,
+     9
+    ]
+   },
+   "th": {
+    "choice": [
+     40,
+     35,
+     30,
+     38
+    ]
+   },
+   "h": {
+    "choice": [
+     1.6,
+     1.5,
+     1.2,
+     1
+    ]
+   },
+   "vC": {
+    "expr": "sqrt(u^2 - 2*9.81*h)"
+   },
+   "H": {
+    "expr": "(u*sind(th))^2/(2*9.81)"
+   },
+   "R": {
+    "expr": "u^2*sind(2*th)/9.81"
+   }
+  },
+  "original": {
+   "u": 10,
+   "th": 40,
+   "h": 1.6
+  },
+  "constraints": [
+   "H > h + 0.2"
+  ],
+  "stem": "A ball is kicked from A and moves with an initial velocity of {{u}} m s⁻¹ at an angle of {{th}}° to the horizontal. The ball then just passes over a block of height {{h}} m at C, reaches the highest point D, and finally hits the ground at E at the foot of a goal. (Neglect air resistance and the size of the ball.)",
+  "figure": {
+   "width": 360,
+   "equal": false,
+   "view": [
+    -0.6,
+    10.6,
+    -0.7,
+    4.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0
+     ],
+     "to": [
+      10.4,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.38*x*(10 - x)/2.4*0.6",
+     "domain": [
+      0,
+      10
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.8,
+       0
+      ],
+      [
+       3.1,
+       0
+      ],
+      [
+       3.1,
+       2.1
+      ],
+      [
+       2.8,
+       2.1
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      0
+     ],
+     "to": [
+      3.5,
+      2.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      2.1
+     ],
+     "to": [
+      3.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      1.1
+     ],
+     "text": "{{h}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      0.4
+     ],
+     "text": "block"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.95,
+      2.1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.95,
+      2.45
+     ],
+     "text": "C"
+    },
+    {
+     "type": "point",
+     "at": [
+      5,
+      2.375
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      2.75
+     ],
+     "text": "D"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.4
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.95,
+      -0.4
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -0.4
+     ],
+     "text": "E"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      0
+     ],
+     "to": [
+      10,
+      3.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      3.2
+     ],
+     "to": [
+      10.4,
+      3.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      10.1,
+      3.5
+     ],
+     "text": "goal"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.9,
+      0.75
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      0.25
+     ],
+     "text": "{{th}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.8,
+      1
+     ],
+     "text": "{{u}} m s⁻¹"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Draw an arrow to indicate the direction of acceleration of the ball at C.",
+    "answer": "Vertically downwards.",
+    "steps": [
+     "Only gravity acts on the ball, so its acceleration is g, vertically downward, at every point including C."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "For a projectile of initial velocity u that makes an angle θ with the horizontal, show that its horizontal range is given by u² sin 2θ / g. Hence, or otherwise, find another angle of projection such that the ball can still reach E with the same initial speed of {{u}} m s⁻¹. (Given: 2 sin θ cos θ = sin 2θ)",
+    "answer": "{{90 - th}}°",
+    "steps": [
+     "Time of flight: $0 = u\\sin\\theta\\, t - \\tfrac{1}{2}gt^2 \\Rightarrow t = \\dfrac{2u\\sin\\theta}{g}$",
+     "Range $R = u\\cos\\theta \\cdot t = \\dfrac{2u^2\\sin\\theta\\cos\\theta}{g} = \\dfrac{u^2\\sin2\\theta}{g}$",
+     "$\\sin2\\theta = \\sin(180° - 2\\theta)$, so $\\theta' = 90° - {{th}}° = {{90 - th}}°$ gives the same range (${{R|sf(3)}}$ m)."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Calculate the speed of the ball at C.",
+    "answer": "{{vC|sf(3)}} m s⁻¹",
+    "steps": [
+     "Energy conservation: $\\tfrac{1}{2}mv^2 = \\tfrac{1}{2}mu^2 - mgh$",
+     "$v = \\sqrt{ {{u}}^2 - 2(9.81)({{h}})} = {{vC|sf(3)}}$ m s⁻¹"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM4"
+ ]
+}

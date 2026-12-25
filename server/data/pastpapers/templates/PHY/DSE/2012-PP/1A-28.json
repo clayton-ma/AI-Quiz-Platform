@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two identical resistors are connected in series to a cell of e.m.f. V and negligible internal resistance. The power dissipated by each resistor is P. If the two resistors are now connected in parallel across the same cell, what is the power dissipated by each resistor?",
+  "choices": [
+   "2P",
+   "4P",
+   "8P",
+   "16P"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In series each has p.d. $V/2$: $P = \\dfrac{(V/2)^2}{R} = \\dfrac{V^2}{4R}$.",
+   "In parallel each has p.d. V: $\\dfrac{V^2}{R} = 4P$. B."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

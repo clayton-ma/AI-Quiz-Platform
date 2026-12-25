@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following pairs of forces is/are example(s) of action and reaction?\n(1) The centripetal force keeping a satellite in orbit round the earth and the weight of the satellite.\n(2) The air resistance acting on an object falling through the air with terminal velocity and the weight of the object.\n(3) The forces of attraction experienced by two parallel wires carrying currents in the same direction.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "An action-reaction pair acts on two different bodies, of the same type.",
+   "(1) The weight is the centripetal force: same force. (2) Both act on the same object (balanced forces).",
+   "(3) The wires pull on each other: an action-reaction pair. B."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

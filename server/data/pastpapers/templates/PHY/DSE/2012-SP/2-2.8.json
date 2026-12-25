@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Graphite is a conductor because of the ‘delocalization’ of electrons. Where are these delocalized electrons?",
+  "choices": [
+   "formed on the surface of graphite.",
+   "formed within the carbon layers of graphite.",
+   "formed homogeneously within graphite.",
+   "formed in a ‘sea’ of positive ions."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Each carbon atom uses three electrons for bonds within its layer; the fourth is delocalized and moves freely within that carbon layer. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

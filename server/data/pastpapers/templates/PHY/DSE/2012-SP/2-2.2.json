@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     10,
+     5,
+     8,
+     12,
+     4,
+     20
+    ]
+   },
+   "lam": {
+    "expr": "1240/E"
+   }
+  },
+  "original": {
+   "E": 10
+  },
+  "stem": "The equivalent wavelength of a photon of energy {{E}} eV is",
+  "choices": [
+   "{{lam*1.718|sf(3)}} nm",
+   "{{lam|sf(3)}} nm",
+   "{{lam*0.2065|sf(3)}} nm",
+   "{{lam/(2*pi)|sf(3)}} nm"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{hc}{E} = \\dfrac{6.63 \\times 10^{-34} \\times 3 \\times 10^8}{ {{E}} \\times 1.6 \\times 10^{-19}} = {{lam*1e-9|sci(3)}}$ m $= {{lam|sf(3)}}$ nm"
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

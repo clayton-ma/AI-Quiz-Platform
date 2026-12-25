@@ -1,0 +1,60 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "e": {
+    "choice": [
+     30,
+     25,
+     35,
+     40
+    ]
+   },
+   "Pk": {
+    "choice": [
+     360,
+     300,
+     500,
+     400
+    ]
+   },
+   "v": {
+    "choice": [
+     10,
+     12,
+     8,
+     11
+    ]
+   },
+   "A": {
+    "expr": "Pk*1e3/(e/100*0.5*1.2*v^3)"
+   }
+  },
+  "original": {
+   "e": 30,
+   "Pk": 360,
+   "v": 10
+  },
+  "constraints": [
+   "sqrt(A/pi) >= 8 and sqrt(A/pi) <= 60"
+  ],
+  "stem": "A wind turbine has an overall efficiency of {{e}}% and its output power is {{Pk}} kW when the wind blows normally at the turbine with a constant velocity of {{v}} m s⁻¹. Find the length of the blades of the wind turbine. Given: density of air = 1.2 kg m⁻³",
+  "choices": [
+   "{{sqrt(A*e/100/pi)*e/100|sf(2)}} m",
+   "{{sqrt(0.5*1.2*v^3*e/100/pi)|sf(2)}} m",
+   "{{sqrt(A*e/100/pi)|sf(3)}} m",
+   "{{sqrt(A/pi)|sf(3)}} m"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Input power $= \\dfrac{ {{Pk}} \\times 10^{3} }{ {{e/100}} } = {{Pk*1e3/(e/100)|sci(3)}}$ W $= \\tfrac{1}{2}\\rho Av^3$",
+   "$A = \\dfrac{ {{Pk*1e3/(e/100)|sci(3)}} }{0.5(1.2)({{v}})^3} = {{A|sf(4)}}$ m²",
+   "$A = \\pi L^2 \\Rightarrow L = \\sqrt{\\dfrac{ {{A|sf(4)}} }{\\pi}} = {{sqrt(A/pi)|sf(3)}}$ m",
+   "(C forgets the efficiency.)"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

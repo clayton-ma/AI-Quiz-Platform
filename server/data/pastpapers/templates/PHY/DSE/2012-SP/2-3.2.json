@@ -1,0 +1,133 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A light source is a perpendicular distance h above a horizontal surface. The illuminance (unit: lux) of a point on the surface at a distance R from the source, where the line from the source makes an angle θ with the vertical, is directly proportional to",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.6,
+    3.6,
+    -0.6,
+    2.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0
+     ],
+     "to": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      2.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      2.5
+     ],
+     "text": "light source"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.2
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1.1
+     ],
+     "text": "h"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.2
+     ],
+     "to": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.35
+     ],
+     "text": "R"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      -0.35
+     ],
+     "text": "point"
+    },
+    {
+     "type": "arc",
+     "center": [
+      0,
+      2.2
+     ],
+     "r": 0.5,
+     "from": 270,
+     "to": 310
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.45
+     ],
+     "text": "θ"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "cos²θ / R²",
+   "cos²θ / h²",
+   "cos³θ / h²",
+   "cos³θ / R²"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$E = \\dfrac{I\\cos\\theta}{R^2}$ (inverse square and the cosine law)",
+   "$R = \\dfrac{h}{\\cos\\theta} \\Rightarrow E = \\dfrac{I\\cos^3\\theta}{h^2}$. C."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

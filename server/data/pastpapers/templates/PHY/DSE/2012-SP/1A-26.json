@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "If a 15 A fuse is installed in the plug of an electric kettle of rating ‘220 V, 900 W’, state what happens when the kettle is plugged in and switched on.",
+  "choices": [
+   "The kettle will not operate.",
+   "The kettle will be short-circuited.",
+   "The output power of the kettle will be increased.",
+   "The chance of the kettle being damaged by an excessive current will be increased."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The normal current is 900/220 ≈ 4.1 A, so the kettle works normally.",
+   "But a 15 A fuse would not blow until the current is far above normal, so a fault current could damage the kettle. D."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

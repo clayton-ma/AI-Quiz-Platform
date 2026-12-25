@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following is NOT contained in the astronomical object shown in the figure (a photograph of a barred spiral galaxy)?",
+  "choices": [
+   "Cluster of galaxies",
+   "Nebula",
+   "Star",
+   "Star cluster"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The object is a galaxy. It contains stars, star clusters and nebulae, but a cluster of galaxies contains many galaxies, not the reverse. A."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

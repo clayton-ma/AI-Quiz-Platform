@@ -1,0 +1,75 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "kV": {
+    "choice": [
+     50,
+     100,
+     80,
+     200,
+     60
+    ]
+   }
+  },
+  "original": {
+   "kV": 50
+  },
+  "stem": "Electrons are used in a transmission electron microscope (TEM).",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "An electron is accelerated from rest through a potential difference V (in V). Show that its final de Broglie wavelength λ (in nm) is given by $\\lambda \\approx \\dfrac{1.23}{\\sqrt{V}}$.",
+    "answer": "λ = h/√(2meV) = 1.23 × 10⁻⁹/√V m = 1.23/√V nm",
+    "steps": [
+     "$eV = \\dfrac{p^2}{2m} \\Rightarrow p = \\sqrt{2meV}$",
+     "$\\lambda = \\dfrac{h}{p} = \\dfrac{6.63 \\times 10^{-34}}{\\sqrt{2(9.11 \\times 10^{-31})(1.60 \\times 10^{-19})V}} = \\dfrac{1.23 \\times 10^{-9}}{\\sqrt{V}}$ m $= \\dfrac{1.23}{\\sqrt{V}}$ nm"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "In a TEM, electrons are accelerated by a potential difference of {{kV}} kV. Estimate the final de Broglie wavelength of the electrons.",
+    "answer": "${{1.23/sqrt(kV*1000)|sci(3)}}$ nm",
+    "steps": [
+     "$\\lambda = \\dfrac{1.23}{\\sqrt{ {{kV*1000}} }} = {{1.23/sqrt(kV*1000)|sci(3)}}$ nm"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Describe how the electrons are focused in the TEM and explain how the image of the sample is formed.",
+    "answer": "Magnetic lenses (current-carrying coils) focus the electron beam. The beam passes through a very thin sample; different parts scatter/absorb electrons differently, and the transmitted electrons are focused by further magnetic lenses onto a fluorescent screen (or detector) to form the image.",
+    "steps": [
+     "Electrons are focused by magnetic fields from current-carrying coils (magnetic lenses).",
+     "The beam is transmitted through a very thin sample; denser regions scatter more electrons.",
+     "Objective and projector lenses focus the transmitted electrons onto a fluorescent screen, where brighter and darker regions form the image."
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 2,
+    "text": "Suggest ONE method to increase the resolving power of the TEM. Explain.",
+    "answer": "Increase the accelerating voltage: the electrons get a shorter de Broglie wavelength, so diffraction is less and finer detail can be resolved.",
+    "steps": [
+     "A higher accelerating p.d. gives a shorter wavelength ($\\lambda \\propto 1/\\sqrt{V}$).",
+     "Less diffraction means a smaller minimum resolvable separation: higher resolving power."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "State ONE daily life application of nanotechnology and discuss any potential health risks associated with it.",
+    "answer": "e.g. sunscreens with nano-sized TiO₂/ZnO particles (or silver nanoparticles in antibacterial clothing). Risk: nanoparticles are so small they may pass through the skin or be inhaled into the lungs and enter cells, with unknown toxic effects.",
+    "steps": [
+     "Example: nano-TiO₂ in sunscreen, nano-silver in antibacterial products, self-cleaning glass coatings.",
+     "Nanoparticles can penetrate skin or be inhaled, entering cells and the bloodstream; their long-term toxicity is not well known."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

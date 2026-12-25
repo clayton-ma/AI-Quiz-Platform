@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about different microscopes is/are correct?\n(1) The resolution of an optical microscope will increase if red light instead of blue light is used to illuminate the specimen.\n(2) A transmission electron microscope (TEM) uses magnetic field to focus the electron beam.\n(3) Only specimens that conduct electricity can be studied by a scanning tunnelling microscope (STM).",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Red light has a longer wavelength: worse resolution. Wrong.",
+   "(2) TEMs use magnetic lenses. Correct.",
+   "(3) STM needs a tunnelling current, so the specimen must conduct. Correct. D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

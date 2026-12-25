@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which part of the body is most clearly imaged with ultrasound?",
+  "choices": [
+   "lung",
+   "bone",
+   "liver",
+   "intestine"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Air in the lungs and intestine, and bone, reflect or absorb almost all the ultrasound. Soft organs such as the liver are imaged well. C."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

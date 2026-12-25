@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Power is transmitted over long distances at high alternating voltages. Which statements are correct?\n(1) Alternating voltages can be stepped up or down efficiently by transformers.\n(2) For a given transmitted power, the current will be reduced if a high voltage is adopted.\n(3) The power loss in the transmission cables will be reduced if a high voltage is adopted.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Transformers work only with a.c. (1). $P = VI$: a higher V gives a smaller I (2), and the cable loss $I^2R$ falls (3). D."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

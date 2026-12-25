@@ -1,0 +1,141 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "As shown, a ray of light travels from medium 1 to medium 2, bending towards the normal, and then enters medium 3, bending away from the normal so that it travels in medium 3 at a larger angle to the normal than in medium 1. The boundaries are parallel to each other. Arrange the speed of light, c, in the three media in ascending order.",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.4,
+    3.6,
+    -1.2,
+    2.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      1.4
+     ],
+     "to": [
+      2.6,
+      1.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.8,
+      0
+     ],
+     "to": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      2.4
+     ],
+     "to": [
+      0,
+      1.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.4
+     ],
+     "to": [
+      0.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0
+     ],
+     "to": [
+      2,
+      -0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0,
+      0.9
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      0.5
+     ],
+     "to": [
+      0.5,
+      -0.5
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      2
+     ],
+     "text": "medium 1"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.7
+     ],
+     "text": "medium 2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.6
+     ],
+     "text": "medium 3"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$c_3 < c_2 < c_1$",
+   "$c_3 < c_1 < c_2$",
+   "$c_2 < c_3 < c_1$",
+   "$c_2 < c_1 < c_3$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Snell’s law: $\\dfrac{\\sin\\theta}{c}$ is the same in every medium, so the larger the angle to the normal, the faster the light.",
+   "The angle is smallest in 2 and largest in 3: $c_2 < c_1 < c_3$. D."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

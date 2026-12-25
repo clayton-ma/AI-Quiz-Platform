@@ -1,0 +1,162 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "v": {
+    "choice": [
+     14,
+     12,
+     16,
+     20
+    ]
+   },
+   "tr": {
+    "choice": [
+     0.8,
+     0.6,
+     0.7
+    ]
+   },
+   "ts": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   }
+  },
+  "original": {
+   "v": 14,
+   "tr": 0.8,
+   "ts": 5
+  },
+  "stem": "Patrick is driving along a straight horizontal road. At time t = 0, he observes that an accident has happened. He then applies the brakes to stop his car with uniform deceleration. The speed stays at {{v}} m s⁻¹ until t = {{tr}} s and then falls uniformly to zero at t = ${{ts|sfz(2)}}$ s. Find the distance travelled by the car from time t = 0 to ${{ts|sfz(2)}}$ s.",
+  "figure": {
+   "width": 240,
+   "equal": false,
+   "view": [
+    -1,
+    6.6,
+    -2.4,
+    24
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      22
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      23
+     ],
+     "text": "v / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.3,
+      -1.8
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "v"
+     ],
+     "to": [
+      "tr",
+      "v"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "tr",
+      "v"
+     ],
+     "to": [
+      "ts",
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "tr",
+      0
+     ],
+     "to": [
+      "tr",
+      "v"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "v"
+     ],
+     "text": "{{v}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "tr",
+      -1.6
+     ],
+     "text": "{{tr}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "ts",
+      -1.6
+     ],
+     "text": "{{ts|sfz(2)}}"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{0.5*v*(ts - tr)|sf(3)}} m",
+   "{{v*tr + 0.5*v*(ts - tr)|sf(3)}} m",
+   "{{v*tr + 0.5*v*ts|sf(3)}} m",
+   "{{v*tr + v*ts|sf(3)}} m"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Distance = area under the v-t graph.",
+   "$= {{v}} \\times {{tr}} + \\tfrac{1}{2} \\times {{v}} \\times ({{ts}} - {{tr}}) = {{v*tr|sf(3)}} + {{0.5*v*(ts - tr)|sf(3)}} = {{v*tr + 0.5*v*(ts - tr)|sf(3)}}$ m"
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

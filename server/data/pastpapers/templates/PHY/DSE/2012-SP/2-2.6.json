@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     400,
+     450,
+     350,
+     300,
+     500,
+     480
+    ]
+   },
+   "Ep": {
+    "expr": "6.63e-34*3e8/(lam*1e-9)/1e-19"
+   },
+   "n": {
+    "expr": "(Ep > 3.4) + (Ep > 4.0) + (Ep > 4.6) + (Ep > 5.9) + (Ep > 8.0)"
+   }
+  },
+  "original": {
+   "lam": 400
+  },
+  "constraints": [
+   "n >= 1 and n <= 4"
+  ],
+  "stem": "The work functions W of five metals are tabulated below. When monochromatic light of wavelength {{lam}} nm is incident on each of the metals, how many of them would exhibit photoelectric emission?",
+  "table": {
+   "header": [
+    "Metal",
+    "Caesium",
+    "Barium",
+    "Calcium",
+    "Magnesium",
+    "Beryllium"
+   ],
+   "rows": [
+    [
+     "W / 10⁻¹⁹ J",
+     "3.4",
+     "4.0",
+     "4.6",
+     "5.9",
+     "8.0"
+    ]
+   ]
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": "n - 1",
+  "order": "fixed",
+  "steps": [
+   "$E = \\dfrac{hc}{\\lambda} = \\dfrac{6.63 \\times 10^{-34} \\times 3 \\times 10^8}{ {{lam}} \\times 10^{-9}} = {{Ep|sf(3)}} \\times 10^{-19}$ J",
+   "Emission occurs when E > W: {{n}} metal(s)."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

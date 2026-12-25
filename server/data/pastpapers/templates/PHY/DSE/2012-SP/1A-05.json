@@ -1,0 +1,167 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Tn": {
+    "choice": [
+     10,
+     8,
+     12,
+     15
+    ]
+   },
+   "a": {
+    "choice": [
+     70,
+     75,
+     65,
+     80
+    ]
+   }
+  },
+  "original": {
+   "Tn": 10,
+   "a": 70
+  },
+  "stem": "A fish is hung on a light string tied between two vertical poles; each half of the string makes an angle of {{a}}° with its pole (the vertical), as shown. The tension in the string is {{Tn}} N. Find the total weight of the fish and the hook.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -3,
+    3,
+    -0.4,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -3,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -2.6,
+       0
+      ],
+      [
+       -2.45,
+       0
+      ],
+      [
+       -2.45,
+       3
+      ],
+      [
+       -2.6,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.45,
+       0
+      ],
+      [
+       2.6,
+       0
+      ],
+      [
+       2.6,
+       3
+      ],
+      [
+       2.45,
+       3
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2.45,
+      2.6
+     ],
+     "to": [
+      0,
+      "2.6 - 2.45/tand(a)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.45,
+      2.6
+     ],
+     "to": [
+      0,
+      "2.6 - 2.45/tand(a)"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "2.6 - 2.45/tand(a)"
+     ],
+     "to": [
+      0,
+      "2.0 - 2.45/tand(a)"
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      "1.7 - 2.45/tand(a)"
+     ],
+     "r": 0.3
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.1,
+      2.2
+     ],
+     "text": "{{a}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.1,
+      2.2
+     ],
+     "text": "{{a}}°"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{2*Tn}} sin {{a}}° N",
+   "{{2*Tn}} cos {{a}}° N",
+   "{{Tn}} sin {{a}}° N",
+   "{{Tn}} cos {{a}}° N"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Each half of the string pulls up with a vertical component T cos {{a}}°.",
+   "$W = 2T\\cos{{a}}° = {{2*Tn}}\\cos{{a}}°$ N. B."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Cecilia uses a magnifying glass to read some small print. Which diagram shows how the image of the print is formed?\nA: convex lens, object inside F, virtual upright magnified image on the same side; B: convex lens, real inverted image on the other side; C: concave lens with a virtual magnified image; D: concave lens with a real inverted image.",
+  "figure": {
+   "width": 440,
+   "equal": true,
+   "view": [
+    -0.8,
+    15.6,
+    -1.4,
+    2.3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      2
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.4,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.72,
+       0
+      ],
+      [
+       1.716,
+       0.233
+      ],
+      [
+       1.704,
+       0.45
+      ],
+      [
+       1.685,
+       0.636
+      ],
+      [
+       1.66,
+       0.779
+      ],
+      [
+       1.631,
+       0.869
+      ],
+      [
+       1.6,
+       0.9
+      ],
+      [
+       1.569,
+       0.869
+      ],
+      [
+       1.54,
+       0.779
+      ],
+      [
+       1.515,
+       0.636
+      ],
+      [
+       1.496,
+       0.45
+      ],
+      [
+       1.484,
+       0.233
+      ],
+      [
+       1.48,
+       0
+      ],
+      [
+       1.484,
+       -0.233
+      ],
+      [
+       1.496,
+       -0.45
+      ],
+      [
+       1.515,
+       -0.636
+      ],
+      [
+       1.54,
+       -0.779
+      ],
+      [
+       1.569,
+       -0.869
+      ],
+      [
+       1.6,
+       -0.9
+      ],
+      [
+       1.631,
+       -0.869
+      ],
+      [
+       1.66,
+       -0.779
+      ],
+      [
+       1.685,
+       -0.636
+      ],
+      [
+       1.704,
+       -0.45
+      ],
+      [
+       1.716,
+       -0.233
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.85,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.2
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      0
+     ],
+     "to": [
+      0.4,
+      1.4
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.25,
+      1.1
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      2
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      7.4,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.72,
+       0
+      ],
+      [
+       5.716,
+       0.233
+      ],
+      [
+       5.704,
+       0.45
+      ],
+      [
+       5.685,
+       0.636
+      ],
+      [
+       5.66,
+       0.779
+      ],
+      [
+       5.631,
+       0.869
+      ],
+      [
+       5.6,
+       0.9
+      ],
+      [
+       5.569,
+       0.869
+      ],
+      [
+       5.54,
+       0.779
+      ],
+      [
+       5.515,
+       0.636
+      ],
+      [
+       5.496,
+       0.45
+      ],
+      [
+       5.484,
+       0.233
+      ],
+      [
+       5.48,
+       0
+      ],
+      [
+       5.484,
+       -0.233
+      ],
+      [
+       5.496,
+       -0.45
+      ],
+      [
+       5.515,
+       -0.636
+      ],
+      [
+       5.54,
+       -0.779
+      ],
+      [
+       5.569,
+       -0.869
+      ],
+      [
+       5.6,
+       -0.9
+      ],
+      [
+       5.631,
+       -0.869
+      ],
+      [
+       5.66,
+       -0.779
+      ],
+      [
+       5.685,
+       -0.636
+      ],
+      [
+       5.704,
+       -0.45
+      ],
+      [
+       5.716,
+       -0.233
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.85,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.4,
+      0.2
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      7,
+      0
+     ],
+     "to": [
+      7,
+      -1.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7.2,
+      -1.1
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.6,
+      2
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      11.4,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       9.45,
+       0.9
+      ],
+      [
+       9.75,
+       0.9
+      ],
+      [
+       9.65,
+       0
+      ],
+      [
+       9.75,
+       -0.9
+      ],
+      [
+       9.45,
+       -0.9
+      ],
+      [
+       9.55,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9,
+      0
+     ],
+     "to": [
+      9,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.85,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.4,
+      0.2
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.4,
+      0
+     ],
+     "to": [
+      8.4,
+      1.4
+     ],
+     "arrow": true,
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.25,
+      1.1
+     ],
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "at": [
+      11.6,
+      2
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      0
+     ],
+     "to": [
+      15.4,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       13.45,
+       0.9
+      ],
+      [
+       13.75,
+       0.9
+      ],
+      [
+       13.65,
+       0
+      ],
+      [
+       13.75,
+       -0.9
+      ],
+      [
+       13.45,
+       -0.9
+      ],
+      [
+       13.55,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13,
+      0
+     ],
+     "to": [
+      13,
+      0.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      12.85,
+      -0.25
+     ],
+     "text": "O"
+    },
+    {
+     "type": "text",
+     "at": [
+      14.4,
+      0.2
+     ],
+     "text": "F"
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      0
+     ],
+     "to": [
+      15,
+      -1.1
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      15.2,
+      -1.1
+     ],
+     "text": "I"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A magnifying glass is a convex lens with the object within its focal length.",
+   "The image is virtual, upright and magnified, on the same side as the object. A."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

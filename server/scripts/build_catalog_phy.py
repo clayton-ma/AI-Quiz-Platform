@@ -36,9 +36,12 @@ ELECTIVE_TOPIC = {"A": "AST", "B": "ATW", "C": "ENE", "D": "MED"}
 # paper label -> list of (part, file relative to --source, first page, last page) ; pages 1-based, inclusive,
 # None = whole file. part: "1A" | "1B" | "2" ("1" = Sections A and B in one file).
 PAPERS = {
-    "2012 SP": [("1", "Sample Paper/SamplePaper-PHY-Paper1-E.pdf", None, None),
+    "2012 SP": [("1A", "Sample Paper/SamplePaper-PHY-Paper1-E.pdf", 2, 12),
+                ("1B", "Sample Paper/SamplePaper-PHY-Paper1-E.pdf", 15, 34),
                 ("2", "Sample Paper/SamplePaper-PHY-Paper2-E.pdf", None, None)],
-    "2012 PP": [("1", "Practice Paper/PP-phy-E.pdf", None, None)],  # pages set by PAGE_SPLITS
+    "2012 PP": [("1A", "Practice Paper/PP-phy-E.pdf", 2, 16),
+                ("1B", "Practice Paper/PP-phy-E.pdf", 21, 42),
+                ("2", "Practice Paper/PP-phy-E.pdf", 45, 63)],
     "2012": [("1A", "2012 HKDSE Physics/HKDSE PHY 2012 Paper 1A.pdf", None, None),
              ("1B", "2012 HKDSE Physics/HKDSE PHY 2012 Paper 1B.pdf", None, None),
              ("2", "2012 HKDSE Physics/HKDSE PHY 2012 Paper 2.pdf", None, None)],
@@ -86,6 +89,8 @@ FOOTER = re.compile(
 STOP = re.compile(r"END OF (SECTION|PAPER)|List of data, formulae|^\s*Section B\s*$", re.I)
 MC_START = re.compile(r"^\s*\*?\s*(\d{1,2})\s*[.,](?!\d)\s*(\S|$)")
 P2_MC_START = re.compile(r"^\s*\*?\s*([1-4])\s*\.\s*([1-9])\b(?!\.\d)")
+# Sample Paper 2 numbers its questions "A1." ... "A8." (MC) and "A9." (structured)
+P2_LETTER_START = re.compile(r"^\s*\*?\s*([A-D])\s*([1-9])\s*\.(?!\d)")
 P2_SQ_START = re.compile(r"^\s*Q\s*\.?\s*([1-4])\s*[:：.]", re.I)
 MARKS = re.compile(r"\((\d{1,2})\s*marks?\)", re.I)
 
@@ -228,6 +233,16 @@ def find_starts(pages, part):
                     starts.append((part, expect, pno, y0))
                     expect += 1
             else:
+                m = P2_LETTER_START.match(text)
+                if m:
+                    sec, n = "ABCD".index(m.group(1)) + 1, int(m.group(2))
+                    if n == 9 and sec == p2_expect[0] and p2_expect[1] > 8:
+                        starts.append(("2Q", sec, pno, y0))
+                        p2_expect = (sec + 1, 1)
+                    elif (sec, n) == p2_expect:
+                        starts.append(("2M", float(f"{sec}.{n}"), pno, y0))
+                        p2_expect = (sec, n + 1)
+                    continue
                 m = P2_SQ_START.match(text)
                 if m and int(m.group(1)) == p2_expect[0] and p2_expect[1] > 8:
                     starts.append(("2Q", int(m.group(1)), pno, y0))

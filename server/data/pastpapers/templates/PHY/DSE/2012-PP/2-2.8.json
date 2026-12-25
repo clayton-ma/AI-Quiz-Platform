@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following are possible means by which nano particles could get into the human body?\n(1) The skin having direct contact with nano particles.\n(2) Inhaling nano particles into the lungs while breathing.\n(3) Ingesting food containing nano particles.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Nano particles are small enough to enter through the skin, the lungs and the digestive system. D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

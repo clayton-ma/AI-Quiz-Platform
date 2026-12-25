@@ -1,0 +1,99 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E0": {
+    "choice": [
+     126,
+     200,
+     50,
+     80
+    ]
+   },
+   "dE": {
+    "choice": [
+     2400,
+     3000,
+     1800,
+     4800,
+     3600
+    ]
+   },
+   "tm": {
+    "choice": [
+     2,
+     3
+    ]
+   },
+   "Vp": {
+    "choice": [
+     15,
+     14,
+     18,
+     16
+    ]
+   },
+   "Pw": {
+    "expr": "dE/(tm*60)"
+   },
+   "I": {
+    "expr": "Pw/12"
+   }
+  },
+  "original": {
+   "E0": 126,
+   "dE": 2400,
+   "tm": 2,
+   "Vp": 15
+  },
+  "constraints": [
+   "abs(2*I - 5) > 0.3",
+   "abs(Vp/sqrt(2) - 12) > 0.3"
+  ],
+  "stem": "A 12 V heater is operated under a steady d.c. voltage of 12 V. The energy consumed by the heater in {{tm}} minutes is measured by a joulemeter. The initial and final readings of the joulemeter are {{E0}} J and {{E0 + dE}} J respectively.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Estimate the electrical power of the heater.",
+    "answer": "{{Pw|sf(3)}} W",
+    "steps": [
+     "$P = \\dfrac{E}{t} = \\dfrac{ {{E0 + dE}} - {{E0}} }{ {{tm*60}} } = {{Pw|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Hence, find the current through the heater.",
+    "answer": "{{I|sf(3)}} A",
+    "steps": [
+     "$I = \\dfrac{P}{V} = \\dfrac{ {{Pw|sf(3)}} }{12} = {{I|sf(3)}}$ A"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "A 5 A fuse is installed in the power supply. Explain whether the fuse will blow if another identical heater is connected in parallel with the original heater.",
+    "answer": "Total current = 2 × {{I|sf(3)}} = {{2*I|sf(3)}} A, {{2*I > 5 ? 'more than 5 A, so the fuse will blow.' : 'less than 5 A, so the fuse will not blow.'}}",
+    "steps": [
+     "Each heater still has 12 V across it and draws {{I|sf(3)}} A.",
+     "Total current = {{2*I|sf(3)}} A {{2*I > 5 ? '> 5 A: the fuse blows.' : '< 5 A: the fuse does not blow.'}}"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "The heater is now connected to a sinusoidal a.c. power supply. The peak value of the voltage of the a.c. power supply is {{Vp}} V. How would the output power of the heater change?",
+    "answer": "{{Vp/sqrt(2) < 12 ? 'Decreases' : 'Increases'}}: the r.m.s. voltage is {{Vp/sqrt(2)|sf(3)}} V, {{Vp/sqrt(2) < 12 ? 'less' : 'more'}} than 12 V.",
+    "steps": [
+     "$V_{rms} = \\dfrac{ {{Vp}} }{\\sqrt{2}} = {{Vp/sqrt(2)|sf(3)}}$ V",
+     "This is {{Vp/sqrt(2) < 12 ? 'smaller' : 'larger'}} than 12 V, so the power output {{Vp/sqrt(2) < 12 ? 'decreases' : 'increases'}}."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2",
+  "EM4"
+ ]
+}

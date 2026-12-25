@@ -1,0 +1,37 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "Lr": {
+    "expr": "[1000, 800, 1500, 600, 2000, 1200, 400][ti]"
+   },
+   "Ts": {
+    "expr": "[3900, 3500, 4000, 3600, 3800, 3700, 3400][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A star has a luminosity {{Lr}} times that of the Sun and its surface temperature is {{Ts}} K. The star is a",
+  "choices": [
+   "supernova.",
+   "white dwarf.",
+   "blue giant star.",
+   "red giant star."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A temperature of about {{Ts}} K is cool (red), yet the luminosity is {{Lr}} times the Sun’s, so it must be very large: a red giant."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

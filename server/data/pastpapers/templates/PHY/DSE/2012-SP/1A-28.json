@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows a simple motor: a coil between the poles of a magnet, connected through a rheostat to a battery box. Which of these changes would increase the turning effect of the coil?\n(1) using a stronger magnet\n(2) reducing the resistance of the rheostat\n(3) using a coil with a smaller number of turns",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Torque ∝ BINA. A stronger magnet (larger B) and a smaller rheostat resistance (larger I) increase it; fewer turns decrease it. A."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

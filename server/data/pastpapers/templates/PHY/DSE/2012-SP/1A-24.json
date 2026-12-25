@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two conducting spheres are hanging freely in air by insulating threads. In which of the following will the two spheres attract each other? (‘N’ denotes that the sphere is uncharged.)\n(1) + and −\n(2) + and N\n(3) − and N",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Opposite charges attract. (1).",
+   "A charged sphere induces opposite charge on the near side of an uncharged conductor, so it attracts it. (2) and (3). D."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

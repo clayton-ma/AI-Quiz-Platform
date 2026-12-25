@@ -1,0 +1,77 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "f": {
+    "expr": "[25, 20, 30, 25, 15, 20, 30, 25, 20, 15][ti]"
+   },
+   "lam": {
+    "expr": "[0.8, 1, 0.6, 1.2, 1, 0.8, 1.2, 0.5, 0.6, 1.2][ti]"
+   },
+   "PR": {
+    "expr": "[8, 8, 9, 6, 7, 10, 8, 8, 8, 10][ti]"
+   },
+   "QR": {
+    "expr": "[10, 10, 12, 9, 10, 12, 11, 10, 11.3, 11.8][ti]"
+   },
+   "con": {
+    "expr": "[0, 1, 1, 0, 1, 0, 0, 1, 0, 0][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "(a) Two rectangular barriers are put into a ripple tank. A vibrator vibrating at {{f}} Hz produces water waves with straight wavefronts. The wavelength of the water waves is {{lam}} cm. Circular wavefronts are observed after the water waves pass through the opening between the two barriers.\n(b) P, Q and R are three points in a ripple tank such that PR = {{PR}} cm and QR = {{QR}} cm. A dipper is put at P to produce circular water waves of wavelength {{lam}} cm.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Name the wave phenomenon that takes place when the water waves pass through the opening.",
+    "answer": "Diffraction",
+    "steps": [
+     "Waves spreading out after passing through a gap: diffraction."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Calculate the speed of the water waves in the ripple tank.",
+    "answer": "{{f*lam|sf(3)}} cm s⁻¹",
+    "steps": [
+     "$v = f\\lambda = {{f}} \\times {{lam}} = {{f*lam|sf(3)}}$ cm s⁻¹"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "If the experiment is repeated using a higher vibrator frequency, describe the changes, if any, in the wave pattern.",
+    "answer": "The wavelength decreases (wavefronts closer together) and the waves diffract (spread out) less.",
+    "steps": [
+     "Same speed, higher f: shorter wavelength.",
+     "Compared with the gap width the wavelength is smaller, so the degree of diffraction decreases."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Another identical dipper, vibrating in phase with the one at P, is later put at Q. Explain the change, if any, in the amplitude of the water wave at R.",
+    "answer": "{{con == 1 ? 'Path difference is a whole number of wavelengths: constructive interference, so the amplitude at R increases.' : 'Path difference is an odd number of half wavelengths: destructive interference, so the amplitude at R decreases.'}}",
+    "steps": [
+     "Path difference $= QR - PR = {{QR}} - {{PR}} = {{QR - PR|sf(3)}}$ cm $= {{(QR - PR)/lam|sf(3)}}\\lambda$",
+     "{{con == 1 ? 'A whole number of wavelengths: the waves arrive in phase, constructive interference.' : 'A half-odd number of wavelengths: the waves arrive in antiphase, destructive interference.'}}",
+     "So the amplitude at R {{con == 1 ? 'increases' : 'decreases'}}."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM1",
+  "WM3"
+ ]
+}

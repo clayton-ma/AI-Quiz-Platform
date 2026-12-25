@@ -1,0 +1,95 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     0.3,
+     0.25,
+     0.4,
+     0.2
+    ]
+   },
+   "T1": {
+    "choice": [
+     25,
+     20,
+     22
+    ]
+   },
+   "T2": {
+    "choice": [
+     37,
+     40,
+     35,
+     45
+    ]
+   },
+   "Pw": {
+    "expr": "q*2500*(T2 - T1)/60"
+   }
+  },
+  "original": {
+   "q": 0.3,
+   "T1": 25,
+   "T2": 37
+  },
+  "stem": "Figure 1.1 shows a solar water heating system. The heater is made from a glass-covered wooden box and the copper pipe inside is painted black. The heater is put on an inclined surface below the water storage tank. Oil circulates between the heater and the water storage tank via the copper pipe: it rises from the heater up to the tank and returns down to the bottom of the heater.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Explain why the copper pipe inside the box is painted black.",
+    "answer": "A black surface is a good absorber of (infra-red) radiation.",
+    "steps": [
+     "Black surfaces absorb radiation well, so the pipe absorbs more energy from the sunlight."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "Explain why the wooden box is covered by a sheet of glass.",
+    "answer": "The cover reduces heat loss by convection of air (the warm air is trapped).",
+    "steps": [
+     "The glass lets sunlight in but traps the warm air, reducing heat loss by convection."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Explain why the oil circulates in the system in the direction indicated (rising from the heater to the tank).",
+    "answer": "The oil in the pipe inside the box is heated, becomes less dense and rises; cooler, denser oil from the tank sinks to replace it (convection).",
+    "steps": [
+     "Heated oil expands and becomes less dense, so it rises up the pipe to the tank.",
+     "Cooler, denser oil from the tank moves down to replace it: a convection current."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "When the oil flows through the pipe in the heater at a rate of {{q}} kg per minute, the temperature of the oil rises from {{T1}}°C to {{T2}}°C. Determine the power absorbed by the oil. Given: specific heat capacity of oil = 2500 J kg⁻¹ °C⁻¹",
+    "answer": "{{Pw|sf(3)}} W",
+    "steps": [
+     "In 1 minute: $E = mc\\Delta T = {{q}} \\times 2500 \\times ({{T2}} - {{T1}}) = {{Pw*60|sf(4)}}$ J",
+     "$P = \\dfrac{E}{t} = \\dfrac{ {{Pw*60|sf(4)}} }{60} = {{Pw|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "If the wooden box is sealed and made air-tight, how would the air pressure inside change when temperature increases? Explain briefly in terms of kinetic theory. No mathematical derivation is required.",
+    "answer": "The pressure increases: the molecules’ average KE (speed) increases, so they hit the walls more frequently and more violently.",
+    "steps": [
+     "The pressure increases with temperature.",
+     "A higher temperature means a higher average kinetic energy (speed) of the air molecules.",
+     "They hit the walls more often and with greater change in momentum, so the pressure is larger."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3",
+  "HG4"
+ ]
+}

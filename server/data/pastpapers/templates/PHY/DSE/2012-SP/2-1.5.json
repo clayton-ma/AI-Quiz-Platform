@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statement is INCORRECT?",
+  "choices": [
+   "Planets move around stars in elliptical orbits.",
+   "Comets move around the Sun in elliptical orbits.",
+   "The cube of the orbital period of a planet is proportional to the square of the length of its semi-major axis around the Sun.",
+   "For a given planet orbiting around the Sun, the speed of the planet increases as its distance from the Sun decreases."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Kepler’s third law: $T^2 \\propto a^3$ (the square of the period is proportional to the cube of the semi-major axis). C has it reversed."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

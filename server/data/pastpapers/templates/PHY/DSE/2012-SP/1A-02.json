@@ -1,0 +1,193 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The graph shows the variation in temperature of equal masses of two substances P and Q when they are separately heated by identical heaters, starting at room temperature. Q’s temperature rises more steeply at first and then levels off for a long time at a lower temperature; P rises less steeply, levels off briefly at a higher temperature, then rises again. Which deduction is correct?",
+  "figure": {
+   "width": 300,
+   "equal": false,
+   "view": [
+    -1.6,
+    8,
+    -0.8,
+    5.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      7.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      5.1
+     ],
+     "text": "temperature"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.4,
+      -0.4
+     ],
+     "text": "time"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.9,
+      1
+     ],
+     "text": "room temp."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      1,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      2.4
+     ],
+     "to": [
+      4.4,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      2.4
+     ],
+     "to": [
+      6.8,
+      3.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.8,
+      3.7
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      2.6,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.6,
+      3
+     ],
+     "to": [
+      3.6,
+      3
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      3
+     ],
+     "to": [
+      4.6,
+      4.2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.6,
+      4.2
+     ],
+     "to": [
+      5.4,
+      4.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.5,
+      4.45
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.6,
+      1.5
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      2.7
+     ],
+     "text": "Q"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The melting point of P is lower than that of Q.",
+   "The specific heat capacity of P in solid state is larger than that of Q.",
+   "The specific latent heat of fusion of P is larger than that of Q.",
+   "The energy required to raise the temperature of P from room temperature to boiling point is more than that of Q."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Same mass, same power: a gentler initial slope means a larger specific heat capacity. P rises more slowly in the solid state: larger c. B.",
+   "P’s plateau (melting) is at a higher temperature and is shorter (smaller latent heat), so A and C are wrong."
+  ]
+ },
+ "topics": [
+  "HG2",
+  "HG3"
+ ]
+}

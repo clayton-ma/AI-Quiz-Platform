@@ -1,0 +1,158 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "A": {
+    "choice": [
+     20,
+     15,
+     25,
+     10
+    ]
+   },
+   "I": {
+    "choice": [
+     1,
+     0.8,
+     0.9
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     20,
+     40,
+     25
+    ]
+   },
+   "e": {
+    "choice": [
+     12,
+     15,
+     18
+    ]
+   },
+   "P0": {
+    "expr": "A*I*1000*e/100"
+   }
+  },
+  "original": {
+   "A": 20,
+   "I": 1,
+   "th": 30,
+   "e": 12
+  },
+  "stem": "Estimate the electrical power output of a {{A}} m² horizontal solar panel when it is illuminated with sunlight of intensity {{I}} kW m⁻² at an angle of {{th}}° to the vertical. Given: efficiency of the solar panel = {{e}}%",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -2.2,
+    2.4,
+    -0.6,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.6,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       1.6,
+       0.15
+      ],
+      [
+       -1.6,
+       0.15
+      ]
+     ],
+     "fill": "#777"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "solar panel"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-0.4 - 2*sind(th)",
+      "0.15 + 2*cosd(th)"
+     ],
+     "to": [
+      -0.4,
+      0.15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "0.4 - 2*sind(th)",
+      "0.15 + 2*cosd(th)"
+     ],
+     "to": [
+      0.4,
+      0.15
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.15
+     ],
+     "to": [
+      0,
+      2.2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      1.6
+     ],
+     "text": "{{th}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.6,
+      2.2
+     ],
+     "text": "sunlight"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{P0*sind(th)|sf(4)}} W",
+   "{{P0*tand(th)|sf(4)}} W",
+   "{{P0*cosd(th)|sf(4)}} W",
+   "{{P0|sf(4)}} W"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The component of the intensity normal to the panel is $I\\cos{{th}}°$.",
+   "$P = \\eta IA\\cos\\theta = {{e/100}} \\times {{I*1000}} \\times {{A}} \\times \\cos{{th}}° = {{P0*cosd(th)|sf(4)}}$ W"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "H": {
+    "expr": "[80, 45, 125, 180, 20, 125, 80, 245][ti]"
+   },
+   "dt": {
+    "expr": "[1, 1, 1, 2, 1, 2, 2, 1][ti]"
+   },
+   "tP": {
+    "expr": "sqrt(2*H/10)"
+   },
+   "sQ": {
+    "expr": "5*(tP - dt)^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "Two small identical objects P and Q are released from rest from the top of a building {{H}} m above the ground. Q is released {{dt}} s after P. Neglecting air resistance, what is the maximum vertical separation between P and Q in the air? (Take g = 10 m s⁻².)",
+  "choices": [
+   "{{5*dt^2}} m",
+   "{{10*dt^2}} m",
+   "{{H - sQ}} m",
+   "{{sQ}} m"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The separation grows as long as both fall; it is largest when P lands.",
+   "P lands at $t = \\sqrt{\\dfrac{2({{H}})}{10}} = {{tP}}$ s. Q has then fallen for ${{tP - dt}}$ s: $\\tfrac{1}{2}(10)({{tP - dt}})^2 = {{sQ}}$ m.",
+   "Separation $= {{H}} - {{sQ}} = {{H - sQ}}$ m"
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

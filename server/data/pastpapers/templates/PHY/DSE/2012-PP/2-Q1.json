@@ -1,0 +1,281 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "choice": [
+     0.55,
+     0.44,
+     0.66,
+     0.5
+    ]
+   },
+   "rk": {
+    "choice": [
+     10,
+     8,
+     12
+    ]
+   },
+   "th": {
+    "choice": [
+     1.6,
+     1.2,
+     2
+    ]
+   },
+   "dY": {
+    "choice": [
+     950,
+     800,
+     1100
+    ]
+   },
+   "v": {
+    "expr": "3e8*s/656.28"
+   },
+   "M": {
+    "expr": "v^2*rk*3.08e19/6.67e-11"
+   }
+  },
+  "original": {
+   "s": 0.55,
+   "rk": 10,
+   "th": 1.6,
+   "dY": 950
+  },
+  "stem": "(a) We observe a galaxy X edge-on. X has negligible velocity relative to the Earth. Points A and B, on opposite sides, are both {{rk}} kpc from the centre. The wavelengths of the H-alpha lines from the hydrogen gas at points A and B are {{656.28 + s|sf(5)}} nm and {{656.28 - s|sf(5)}} nm respectively. The wavelength of the H-alpha line measured in the laboratory is 656.28 nm. (1 pc = 3.08 × 10¹⁶ m)",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -3.4,
+    3.4,
+    -1,
+    1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3,
+       0
+      ],
+      [
+       2.898,
+       0.116
+      ],
+      [
+       2.598,
+       0.225
+      ],
+      [
+       2.121,
+       0.318
+      ],
+      [
+       1.5,
+       0.39
+      ],
+      [
+       0.776,
+       0.435
+      ],
+      [
+       0,
+       0.45
+      ],
+      [
+       -0.776,
+       0.435
+      ],
+      [
+       -1.5,
+       0.39
+      ],
+      [
+       -2.121,
+       0.318
+      ],
+      [
+       -2.598,
+       0.225
+      ],
+      [
+       -2.898,
+       0.116
+      ],
+      [
+       -3,
+       0
+      ],
+      [
+       -2.898,
+       -0.116
+      ],
+      [
+       -2.598,
+       -0.225
+      ],
+      [
+       -2.121,
+       -0.318
+      ],
+      [
+       -1.5,
+       -0.39
+      ],
+      [
+       -0.776,
+       -0.435
+      ],
+      [
+       0,
+       -0.45
+      ],
+      [
+       0.776,
+       -0.435
+      ],
+      [
+       1.5,
+       -0.39
+      ],
+      [
+       2.121,
+       -0.318
+      ],
+      [
+       2.598,
+       -0.225
+      ],
+      [
+       2.898,
+       -0.116
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      -2.2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -2.2,
+      0.3
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      0.3
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.1,
+      -0.25
+     ],
+     "text": "{{rk}} kpc"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.1,
+      -0.25
+     ],
+     "text": "{{rk}} kpc"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 1,
+    "text": "Determine the speed of the hydrogen gas at point A along the line of sight of an observer on the Earth.",
+    "answer": "${{v|sci(3)}}$ m s⁻¹",
+    "steps": [
+     "$v = c\\dfrac{\\Delta\\lambda}{\\lambda_0} = 3 \\times 10^{8} \\times \\dfrac{ {{s}} }{656.28} = {{v|sci(3)}}$ m s⁻¹"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 2,
+    "text": "Briefly explain at which point, A or B, the hydrogen gas is moving towards the Earth.",
+    "answer": "B: its H-alpha line is blue-shifted (shorter than 656.28 nm).",
+    "steps": [
+     "At B the wavelength is shorter than the laboratory value: blue shift.",
+     "So the gas at B moves towards the Earth (A recedes)."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 2,
+    "text": "Assuming that the hydrogen gas at points A and B are moving in a circular path around the centre of X, and that the mass of X is concentrated at its centre, estimate the mass of X.",
+    "answer": "${{M|sci(3)}}$ kg",
+    "steps": [
+     "$\\dfrac{GMm}{r^2} = \\dfrac{mv^2}{r} \\Rightarrow M = \\dfrac{v^2r}{G}$",
+     "$r = {{rk}} \\times 10^{3} \\times 3.08 \\times 10^{16} = {{rk*3.08e19|sci(3)}}$ m",
+     "$M = \\dfrac{({{v|sci(3)}})^2({{rk*3.08e19|sci(3)}})}{6.67 \\times 10^{-11}} = {{M|sci(3)}}$ kg"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Observations were made on another galaxy Y (seen edge-on, with points C, D and E along it). The angular separation between points C and E is {{th}}°. Given that Y is {{dY}} kpc from the Earth, express the separation between C and E in kpc.",
+    "answer": "{{dY*th*pi/180|sf(3)}} kpc",
+    "steps": [
+     "Small angle: $x = d\\theta = {{dY}} \\times {{th}} \\times \\dfrac{\\pi}{180} = {{dY*th*pi/180|sf(3)}}$ kpc"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 1,
+    "text": "Further observations show that the velocities of hydrogen gas at points D and E along the line of sight of an observer on the Earth are about the same. What could be inferred about the mass distribution of Y? Assume that the hydrogen gas at points D and E are moving in circular paths around the centre of Y.",
+    "answer": "The mass of Y is not concentrated at its centre: it is spread out (extended distribution, e.g. dark matter).",
+    "steps": [
+     "For a central mass, v ∝ 1/√r: the outer gas would be slower.",
+     "Equal speeds mean the enclosed mass grows with r: the mass is spread out, not concentrated at the centre."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Briefly explain how we can estimate the surface temperature of a star by analyzing its radiation.",
+    "answer": "A star’s radiation approximates a black-body curve, whose shape (peak wavelength) depends on temperature: find λ_max and use Wien’s law λ_max T = constant.",
+    "steps": [
+     "The star’s spectrum is approximately a black-body radiation curve.",
+     "The black-body spectrum depends on temperature: measure the peak wavelength and apply Wien’s law."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

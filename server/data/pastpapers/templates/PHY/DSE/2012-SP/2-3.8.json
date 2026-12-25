@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A fuel cell cannot be classified as a Renewable Energy Source because",
+  "choices": [
+   "it is a secondary energy source.",
+   "its supply is limited.",
+   "it is from fossil sources.",
+   "the time scale for regeneration is too long."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A fuel cell converts the chemical energy of a fuel (e.g. hydrogen, which must itself be produced using other energy) into electricity. It is a secondary energy source, not a primary renewable one. A."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

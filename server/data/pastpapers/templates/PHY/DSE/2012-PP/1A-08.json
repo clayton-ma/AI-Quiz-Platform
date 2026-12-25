@@ -1,0 +1,113 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Wt": {
+    "choice": [
+     100,
+     80,
+     120,
+     50
+    ]
+   },
+   "F": {
+    "choice": [
+     60,
+     30,
+     40,
+     20
+    ]
+   }
+  },
+  "original": {
+   "Wt": 100,
+   "F": 60
+  },
+  "constraints": [
+   "F < Wt"
+  ],
+  "stem": "A block of weight {{Wt}} N is placed on a horizontal table and a vertical force of {{F}} N is exerted upwards on the block. Which of the following statements is/are correct?\n(1) The weight of the block is balanced by the force exerted on the block by the table.\n(2) The weight of the block and the force exerted on the table by the block are equal in magnitude.\n(3) The force exerted on the table by the block and the force exerted on the block by the table are an action-reaction pair.",
+  "figure": {
+   "width": 200,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -0.4,
+    2.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0
+     ],
+     "to": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -0.6,
+       0
+      ],
+      [
+       0.6,
+       0
+      ],
+      [
+       0.6,
+       0.8
+      ],
+      [
+       -0.6,
+       0.8
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.8
+     ],
+     "to": [
+      0,
+      1.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      2
+     ],
+     "text": "{{F}} N"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Normal reaction R = {{Wt}} − {{F}} = {{Wt - F}} N, so the weight is balanced by R and the {{F}} N force together. (1) wrong.",
+   "The block pushes on the table with {{Wt - F}} N, not {{Wt}} N. (2) wrong.",
+   "The forces between block and table are an action-reaction pair. (3) correct. B."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

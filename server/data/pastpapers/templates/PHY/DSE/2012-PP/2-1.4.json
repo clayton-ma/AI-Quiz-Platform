@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "If the acceleration due to gravity on the Moon’s surface is 1/6 of that on the Earth’s surface, what is the gravitational potential energy with respect to the surface of the Moon for an object of mass m which is 1 m above the Moon’s surface?\nGiven: R = radius of the Moon (>> 1 m); M = mass of the Moon; G = the universal gravitational constant; g = acceleration due to gravity (close to the Earth)",
+  "choices": [
+   "$-\\dfrac{mg}{6}$",
+   "$\\dfrac{mg}{6}$",
+   "$-\\dfrac{GMm}{R}$",
+   "$\\dfrac{GMm}{R}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Near the surface the field is uniform, $g_M = \\dfrac{g}{6}$. Taking the surface as zero, $PE = mg_Mh = \\dfrac{mg}{6}(1) = \\dfrac{mg}{6}$ (positive, above the reference). B."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

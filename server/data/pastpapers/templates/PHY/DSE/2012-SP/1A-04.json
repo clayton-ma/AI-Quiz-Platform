@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two vessels contain hydrogen gas and oxygen gas respectively. Both gases have the same pressure and temperature and are assumed to be ideal. Which of the following physical quantities must be the same for the two gases?",
+  "choices": [
+   "The volume of the gas",
+   "The mass per unit volume of the gas",
+   "The r.m.s. speed of the gas molecules",
+   "The number of gas molecules per unit volume"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$pV = NkT \\Rightarrow \\dfrac{N}{V} = \\dfrac{p}{kT}$: the same p and T give the same number of molecules per unit volume. D.",
+   "The densities and r.m.s. speeds differ because the molecular masses differ."
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

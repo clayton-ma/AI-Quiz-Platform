@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Technetium-99m has a half-life of 6 hours, and a biological half-life of 3 hours. A patient is given an injection of technetium-99m at 12:00 noon. Which of the following statements is/are correct?\n(1) At 3:00 pm, the number of undecayed technetium nuclei in the patient’s body is less than half of the initial value.\n(2) All the technetium nuclei will be removed from the body by biological processes by 6:00 pm.\n(3) All the technetium nuclei removed from the body by biological processes are decayed.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{T_E} = \\dfrac{1}{6} + \\dfrac{1}{3} \\Rightarrow T_E = 2$ h: after 3 h less than half remains. (1) correct.",
+   "(2) Biological removal is exponential too, not complete in 6 h. Wrong.",
+   "(3) Nuclei excreted are not necessarily decayed. Wrong. A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

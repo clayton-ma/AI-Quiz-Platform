@@ -1,0 +1,66 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m1": {
+    "choice": [
+     50,
+     40,
+     60,
+     30,
+     80
+    ]
+   },
+   "m2": {
+    "choice": [
+     350,
+     300,
+     250,
+     400
+    ]
+   },
+   "T1": {
+    "choice": [
+     20,
+     10,
+     25,
+     15
+    ]
+   },
+   "T2": {
+    "choice": [
+     80,
+     85,
+     90,
+     75
+    ]
+   },
+   "Tf": {
+    "expr": "(m1*3800*T1 + m2*4200*T2)/(m1*3800 + m2*4200)"
+   }
+  },
+  "original": {
+   "m1": 50,
+   "m2": 350,
+   "T1": 20,
+   "T2": 80
+  },
+  "stem": "Peter adds {{m1}} g of milk at {{T1}}°C to {{m2}} g of tea at {{T2}}°C, what is the final temperature of the mixture?\nGiven: Specific heat capacity of milk = 3800 J kg⁻¹ °C⁻¹; specific heat capacity of tea = 4200 J kg⁻¹ °C⁻¹",
+  "choices": [
+   "${{(T1 + T2)/2|sfz(3)}}$°C",
+   "${{(m1*T1 + m2*T2)/(m1 + m2)|sfz(3)}}$°C",
+   "${{Tf|sfz(3)}}$°C",
+   "${{T2 - (T2 - Tf)*0.38|sfz(3)}}$°C"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Heat gained by milk = heat lost by tea: $({{m1/1000}})(3800)(T - {{T1}}) = ({{m2/1000}})(4200)({{T2}} - T)$",
+   "$T = \\dfrac{ {{m1*3.8}}({{T1}}) + {{m2*4.2}}({{T2}}) }{ {{m1*3.8}} + {{m2*4.2}} } = {{Tf|sfz(3)}}$°C",
+   "(A is the plain average and B ignores the specific heat capacities.)"
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

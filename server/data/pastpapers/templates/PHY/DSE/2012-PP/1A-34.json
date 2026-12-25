@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about α and β particles is/are correct?\n(1) The mass of an α particle is greater than that of a β particle.\n(2) α particles have a stronger penetrating power than β particles.\n(3) An α source can discharge a positively charged metal sphere nearby.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) An α particle (≈ 4 u) is about 7000 times as massive as an electron. Correct.",
+   "(2) α particles are the least penetrating. Wrong.",
+   "(3) α particles strongly ionize the air; the ions neutralize the sphere’s charge. Correct. C."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

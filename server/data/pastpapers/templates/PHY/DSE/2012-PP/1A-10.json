@@ -1,0 +1,443 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "As shown in Figure (a), a block slides down along a smooth inclined plane from rest and then moves on to rough horizontal ground. Its speed-time graph is a straight line rising to a peak and then a straight line falling to zero (solid lines). Which of the following speed-time graphs (in dotted lines) best represents the motion of the block if it is released at a higher position on the plane instead? Assume that the friction between the ground and the block remains unchanged.",
+  "figure": {
+   "width": 440,
+   "equal": true,
+   "view": [
+    -0.9,
+    17,
+    -0.6,
+    3.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      3.2
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.6,
+      -0.3
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      3.4
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.8,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      2
+     ],
+     "to": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.8,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.8,
+      2.6
+     ],
+     "to": [
+      2.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.3,
+      0
+     ],
+     "to": [
+      4.3,
+      3.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.3,
+      0
+     ],
+     "to": [
+      7.9,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      3.2
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.9,
+      -0.3
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      3.4
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.3,
+      0
+     ],
+     "to": [
+      5.1,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.1,
+      2
+     ],
+     "to": [
+      6.699999999999999,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.3,
+      0
+     ],
+     "to": [
+      5.1,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.1,
+      2.6
+     ],
+     "to": [
+      7.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.6,
+      0
+     ],
+     "to": [
+      8.6,
+      3.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.6,
+      0
+     ],
+     "to": [
+      12.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      3.2
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.2,
+      -0.3
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.1,
+      3.4
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.6,
+      0
+     ],
+     "to": [
+      9.4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9.4,
+      2
+     ],
+     "to": [
+      11,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      9.4,
+      2
+     ],
+     "to": [
+      10.2,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.2,
+      2.6
+     ],
+     "to": [
+      11,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12.9,
+      0
+     ],
+     "to": [
+      12.9,
+      3.2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      12.9,
+      0
+     ],
+     "to": [
+      16.5,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      12.700000000000001,
+      3.2
+     ],
+     "text": "v"
+    },
+    {
+     "type": "text",
+     "at": [
+      16.5,
+      -0.3
+     ],
+     "text": "t"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.700000000000001,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.4,
+      3.4
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      12.9,
+      0
+     ],
+     "to": [
+      13.700000000000001,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.700000000000001,
+      2
+     ],
+     "to": [
+      15.3,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.7,
+      2
+     ],
+     "to": [
+      14.3,
+      2.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.3,
+      2.6
+     ],
+     "to": [
+      16.4,
+      0
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "On the smooth slope the acceleration (g sin θ) is unchanged, so the rising line has the same slope; starting higher it simply lasts longer and reaches a higher peak.",
+   "On the rough ground the deceleration is unchanged: the falling line is parallel to the original one, ending later. D."
+  ]
+ },
+ "topics": [
+  "FM2"
+ ]
+}

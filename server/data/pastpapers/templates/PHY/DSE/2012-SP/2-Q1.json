@@ -1,0 +1,163 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "th": {
+    "choice": [
+     5.8,
+     5,
+     6.4,
+     5.4
+    ]
+   },
+   "d": {
+    "choice": [
+     2000,
+     1800,
+     2200
+    ]
+   },
+   "lo": {
+    "choice": [
+     374.13,
+     374.3,
+     373.9,
+     374.5
+    ]
+   },
+   "R": {
+    "expr": "d*(th/2/60)*pi/180"
+   },
+   "v": {
+    "expr": "3e5*(375.99 - lo)/375.99"
+   },
+   "age": {
+    "expr": "R*3.08e13/v/3.156e7"
+   }
+  },
+  "original": {
+   "th": 5.8,
+   "d": 2000,
+   "lo": 374.13
+  },
+  "stem": "The Crab Nebula is an expanding, roughly spherical shell of gas in the constellation Taurus. According to a recent study, its average apparent angular size is {{th}} arc minute. The whole nebula has negligible velocity relative to the Earth, and the nebula is at a distance of {{d}} pc from the Earth. The wavelength of an O III spectral line found in the spectrum of the light emitted by the gas moving towards the Earth from around the middle part of the Crab Nebula is {{lo|dp(2)}} nm along the line of sight of an observer on the Earth. The wavelength of the same spectral line observed in the laboratory is 375.99 nm.",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.4,
+    3.4,
+    -2.2,
+    2.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.8
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1.4
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "core"
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.6,
+      0
+     ],
+     "to": [
+      3,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      0.3
+     ],
+     "text": "towards Earth"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      2
+     ],
+     "text": "expanding shell of gas"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "What is the radius of the Crab Nebula? Give your answer to two significant figures in parsecs.",
+    "answer": "{{R|sf(2)}} pc",
+    "steps": [
+     "Angular radius $= \\dfrac{ {{th}} }{2}' = \\dfrac{ {{th/2}} }{60} \\times \\dfrac{\\pi}{180} = {{(th/2/60)*pi/180|sci(3)}}$ rad",
+     "$R = d\\theta = {{d}} \\times {{(th/2/60)*pi/180|sci(3)}} = {{R|sf(2)}}$ pc"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Calculate the speed of that gas which is moving towards the Earth. Give your answer in km s⁻¹ to two significant figures.",
+    "answer": "${{v|sci(2)}}$ km s⁻¹",
+    "steps": [
+     "$\\Delta\\lambda = 375.99 - {{lo}} = {{375.99 - lo|dp(2)}}$ nm (blue shift)",
+     "$v = c\\dfrac{\\Delta\\lambda}{\\lambda_0} = 3.00 \\times 10^5 \\times \\dfrac{ {{375.99 - lo|dp(2)}} }{375.99} = {{v|sci(2)}}$ km s⁻¹"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 3,
+    "text": "The Crab Nebula was formed by the explosion of a star whose size was negligible compared with the present size of the nebula. Estimate the age of the Crab Nebula. Give your answer to two significant figures in years. State the assumption made in your calculation.",
+    "answer": "≈ {{age|sf(2)}} years, assuming the gas has expanded at a constant speed.",
+    "steps": [
+     "$t = \\dfrac{R}{v} = \\dfrac{ {{R|sf(3)}} \\times 3.08 \\times 10^{16} }{ {{v|sf(3)}} \\times 10^3} = {{age*3.156e7|sci(3)}}$ s",
+     "$= \\dfrac{ {{age*3.156e7|sci(3)}} }{3.16 \\times 10^7} \\approx {{age|sf(2)}}$ years",
+     "Assumption: the expansion speed of the shell has been constant since the explosion."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 2,
+    "text": "Actually, the Chinese observed the stellar explosion which created the Crab Nebula in 1054 A.D. and so we know that its age is about 950 years. Give a possible reason to explain why the Crab Nebula’s age estimated in (c)(i) is longer than 950 years.",
+    "answer": "The expansion has not been at constant speed: the gas was faster in the past (it is decelerated by the surrounding material), so using today’s speed overestimates the age.",
+    "steps": [
+     "If the gas moved faster earlier (slowed by interstellar material or gravity), the real time to reach radius R is shorter than R/v_now. So the estimate is too long."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

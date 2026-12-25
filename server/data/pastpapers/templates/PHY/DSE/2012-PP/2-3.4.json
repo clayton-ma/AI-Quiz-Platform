@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "Q1": {
+    "expr": "[6200, 5000, 7000, 6000, 5500][ti]"
+   },
+   "Q2": {
+    "expr": "[4400, 4000, 5000, 4800, 3600][ti]"
+   },
+   "Q3": {
+    "expr": "[8600, 8000, 9000, 7200, 8100][ti]"
+   },
+   "A1": {
+    "expr": "[20, 25, 18, 22, 15][ti]"
+   },
+   "A2": {
+    "expr": "[480, 400, 500, 450, 420][ti]"
+   },
+   "A3": {
+    "expr": "[140, 120, 150, 128, 165][ti]"
+   },
+   "O": {
+    "expr": "(Q1 + Q2 + Q3)/(A1 + A2 + A3)"
+   },
+   "S": {
+    "expr": "Q1/A1 + Q2/A2 + Q3/A3"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "The table below shows the data of a house. Calculate the Overall Thermal Transfer Value of the house.",
+  "table": {
+   "header": [
+    "",
+    "Windows",
+    "Walls",
+    "Roof"
+   ],
+   "rows": [
+    [
+     "Rate of heat transfer / W",
+     "{{Q1}}",
+     "{{Q2}}",
+     "{{Q3}}"
+    ],
+    [
+     "Total area / m²",
+     "{{A1}}",
+     "{{A2}}",
+     "{{A3}}"
+    ]
+   ]
+  },
+  "choices": [
+   "{{O|sf(2)}} W m⁻²",
+   "{{S/3|sf(3)}} W m⁻²",
+   "{{Q1/A1|sf(3)}} W m⁻²",
+   "{{S|sf(3)}} W m⁻²"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\text{OTTV} = \\dfrac{\\text{total rate of heat transfer}}{\\text{total area}} = \\dfrac{ {{Q1}} + {{Q2}} + {{Q3}} }{ {{A1}} + {{A2}} + {{A3}} } = {{O|sf(3)}}$ W m⁻²",
+   "(D adds the three rates per unit area; B averages them; C is the windows alone.)"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

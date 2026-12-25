@@ -1,0 +1,35 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     4.53,
+     5.2,
+     8,
+     3.4,
+     11
+    ]
+   }
+  },
+  "original": {
+   "E": 4.53
+  },
+  "stem": "The ionization energy for a hydrogen atom in ground state is 13.6 eV. A photon of energy {{E}} eV strikes a hydrogen atom in ground state. The hydrogen atom will",
+  "choices": [
+   "not be excited to a higher energy level.",
+   "be excited to the first excited state.",
+   "be excited to the third excited state.",
+   "be ionized."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The smallest excitation is $13.6 - \\dfrac{13.6}{4} = 10.2$ eV (to n = 2).",
+   "{{E}} eV is less than 10.2 eV and matches no transition, so the photon is not absorbed: no excitation. A."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I1": {
+    "choice": [
+     1,
+     0.5,
+     1.5,
+     2,
+     0.4
+    ]
+   }
+  },
+  "original": {
+   "I1": 1
+  },
+  "stem": "In the circuit, three branches are connected in parallel across a cell: the cell branch with ammeter A₃, a branch with one bulb and ammeter A₂, and a branch with two bulbs in series and ammeter A₁. The bulbs are identical. The reading of ammeter A₁ is {{I1}} A. Find the readings of ammeters A₂ and A₃.",
+  "table": {
+   "header": [
+    "",
+    "Reading of A₂",
+    "Reading of A₃"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{2*I1}} A",
+     "{{2*I1}} A"
+    ],
+    [
+     "B.",
+     "{{2*I1}} A",
+     "{{3*I1}} A"
+    ],
+    [
+     "C.",
+     "{{I1/2}} A",
+     "{{I1}} A"
+    ],
+    [
+     "D.",
+     "{{I1/2}} A",
+     "{{1.5*I1}} A"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The single bulb has half the resistance of two bulbs in series and the same p.d.: A₂ = 2 × {{I1}} = {{2*I1}} A.",
+   "A₃ carries the total: {{I1}} + {{2*I1}} = {{3*I1}} A. B."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

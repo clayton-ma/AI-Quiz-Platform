@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A point light source with luminous flux F is illuminating a point P on a table surface. P is a distance r from the source and the line from the source to P makes an angle θ with the vertical (the normal to the table). The illuminance at point P is",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.6,
+    3.4,
+    -0.5,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.2,
+      2.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      2.7
+     ],
+     "text": "point light source"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      2.4
+     ],
+     "to": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      2.4
+     ],
+     "to": [
+      0.2,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      1.8
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      1.4
+     ],
+     "text": "r"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      -0.3
+     ],
+     "text": "P"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "$\\dfrac{F\\cos\\theta}{4\\pi r^2}$",
+   "$\\dfrac{F\\cos^2\\theta}{4\\pi r^2}$",
+   "$\\dfrac{F\\cos(90° - \\theta)}{4\\pi r^2}$",
+   "$\\dfrac{F\\cos^2(90° - \\theta)}{4\\pi r^2}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "At distance r the flux spreads over $4\\pi r^2$: illuminance normal to the ray $\\dfrac{F}{4\\pi r^2}$.",
+   "The table’s normal makes θ with the ray, so $E = \\dfrac{F\\cos\\theta}{4\\pi r^2}$. A."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

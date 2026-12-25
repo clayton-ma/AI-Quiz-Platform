@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In an experiment on the photoelectric effect, a beam of monochromatic light is directed onto a metal plate to liberate electrons. The velocity of the fastest photoelectrons emitted is",
+  "choices": [
+   "directly proportional to the frequency of the incident light.",
+   "directly proportional to the intensity of the incident light.",
+   "independent of the nature of metal.",
+   "independent of the intensity of the incident light."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\tfrac{1}{2}mv_{max}^2 = hf - \\phi$: depends on f and the metal (φ), not on intensity. (KE is linear in f, so v is not proportional to f.) D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

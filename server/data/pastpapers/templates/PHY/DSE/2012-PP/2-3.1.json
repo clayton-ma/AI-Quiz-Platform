@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A 100 W filament light bulb and a 22 W compact fluorescent lamp both produce a luminous flux of 1600 lm. Which of the following statements about the two light sources is/are correct?\n(1) Both light sources give out the same amount of energy in the form of electromagnetic waves in 1 s.\n(2) 78 J of electrical energy is converted to heat in the filament light bulb in 1 s.\n(3) Both light sources have the same brightness to the human eye when observed from the same distance.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "(1) Same luminous flux is not the same radiated power: the filament bulb emits much more infra-red. Wrong.",
+   "(2) 100 − 22 = 78 J compares two different lamps; it is not the heat produced in the bulb. Wrong.",
+   "(3) Equal luminous flux means equal brightness to the eye. Correct. B."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

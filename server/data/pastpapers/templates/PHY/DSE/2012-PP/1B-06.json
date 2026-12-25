@@ -1,0 +1,24 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The following apparatus is provided: a low voltage power supply, a ray box with a single slit, a full circle protractor and a semi-circular glass block.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 5,
+    "text": "Describe how to use the above apparatus to measure the critical angle of the semi-circular glass block.",
+    "answer": "Place the block on the protractor with the centre of its straight edge at the protractor’s centre; aim a ray from the ray box through the curved side towards the centre; increase the angle of incidence until the refracted ray just grazes along the straight edge (angle of refraction 90°); read this angle of incidence from the protractor: it is the critical angle.",
+    "steps": [
+     "Connect the ray box to the power supply and switch it on.",
+     "Put the semi-circular block on the protractor so that the centre of its straight edge is at the centre of the protractor.",
+     "Direct a single ray through the curved side towards the centre (so it is not bent on entering).",
+     "Vary the angle of incidence until the refracted ray emerges along the straight edge (refraction angle 90°).",
+     "Read the angle of incidence from the protractor: this is the critical angle."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

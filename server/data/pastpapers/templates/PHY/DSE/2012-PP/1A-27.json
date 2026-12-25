@@ -1,0 +1,58 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     3,
+     6,
+     4.5,
+     1.5
+    ]
+   },
+   "r0": {
+    "choice": [
+     2,
+     1,
+     1.5,
+     0.5
+    ]
+   },
+   "RL": {
+    "choice": [
+     10,
+     8,
+     12,
+     6
+    ]
+   },
+   "Rp": {
+    "expr": "RL*10000/(RL + 10000)"
+   },
+   "V": {
+    "expr": "E*Rp/(Rp + r0)"
+   }
+  },
+  "original": {
+   "E": 3,
+   "r0": 2,
+   "RL": 10
+  },
+  "stem": "A battery of e.m.f. ${{E|sfz(2)}}$ V and internal resistance ${{r0|sfz(2)}}$ Ω is connected to a light bulb of resistance ${{RL|sfz(3)}}$ Ω. A voltmeter of internal resistance 10 kΩ is connected in parallel with the light bulb. What is the reading of the voltmeter?",
+  "choices": [
+   "${{E - E*r0/RL|sfz(2)}}$ V",
+   "${{V|sfz(2)}}$ V",
+   "${{V*1.16|sfz(2)}}$ V",
+   "${{E|sfz(2)}}$ V"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Bulb ∥ voltmeter: $\\dfrac{ {{RL}} \\times 10000}{ {{RL}} + 10000} = {{Rp|sf(4)}}$ Ω (the voltmeter hardly matters).",
+   "$V = E\\dfrac{R}{R + r} = {{E}} \\times \\dfrac{ {{Rp|sf(4)}} }{ {{Rp|sf(4)}} + {{r0}} } = {{V|sfz(2)}}$ V"
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

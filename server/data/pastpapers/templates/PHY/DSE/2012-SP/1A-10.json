@@ -1,0 +1,79 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Rd": {
+    "choice": [
+     150,
+     120,
+     100,
+     200
+    ]
+   },
+   "d": {
+    "choice": [
+     0.25,
+     0.2,
+     0.1,
+     0.4
+    ]
+   },
+   "Wt": {
+    "expr": "2*Rd"
+   },
+   "Q": {
+    "expr": "Wt*(0.5 - d)/(1 - d)"
+   }
+  },
+  "original": {
+   "Rd": 150,
+   "d": 0.25
+  },
+  "stem": "A uniform plank of length 1 m is supported at its two ends by two spring balances P and Q. The readings of the two balances are both {{Rd}} N. P is now moved {{d}} m towards Q. Find the new readings of P and Q.",
+  "table": {
+   "header": [
+    "",
+    "Reading of P / N",
+    "Reading of Q / N"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{Q|sf(3)}}",
+     "{{Wt - Q|sf(3)}}"
+    ],
+    [
+     "B.",
+     "{{Rd}}",
+     "{{Rd}}"
+    ],
+    [
+     "C.",
+     "{{Wt - Q|sf(3)}}",
+     "{{Q|sf(3)}}"
+    ],
+    [
+     "D.",
+     "{{Wt - Q|sf(3)}}",
+     "{{Rd}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Weight of plank W = {{Wt}} N, acting at its midpoint.",
+   "Moments about P: $Q({{1 - d}}) = {{Wt}}(0.5 - {{d}}) \\Rightarrow Q = {{Q|sf(3)}}$ N",
+   "$P = {{Wt}} - {{Q|sf(3)}} = {{Wt - Q|sf(3)}}$ N. C."
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

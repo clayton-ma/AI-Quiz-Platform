@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "When monochromatic light is passed through a diffraction grating, a pattern of maxima and minima is observed. θ is the angle between the two first-order maxima. Which combination would produce the largest angle θ between the first-order maxima?",
+  "table": {
+   "header": [
+    "",
+    "Grating (lines per mm)",
+    "Colour of light used"
+   ],
+   "rows": [
+    [
+     "A.",
+     "200",
+     "blue"
+    ],
+    [
+     "B.",
+     "200",
+     "red"
+    ],
+    [
+     "C.",
+     "400",
+     "blue"
+    ],
+    [
+     "D.",
+     "400",
+     "red"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$d\\sin\\theta = \\lambda$: a larger angle needs a smaller d (more lines per mm) and a longer λ (red). D."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

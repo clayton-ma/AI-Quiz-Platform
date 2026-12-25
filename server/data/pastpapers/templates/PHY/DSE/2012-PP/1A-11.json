@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "vX": {
+    "choice": [
+     17,
+     15,
+     12,
+     18,
+     14
+    ]
+   },
+   "h": {
+    "choice": [
+     2,
+     2.4,
+     1.8,
+     2.2
+    ]
+   },
+   "v": {
+    "expr": "sqrt(vX^2 + 2*9.81*h)"
+   }
+  },
+  "original": {
+   "vX": 17,
+   "h": 2
+  },
+  "stem": "A football player kicks a ball on the ground. The ball leaves the ground with speed v and hits the bar at X with a speed of {{vX}} m s⁻¹. X is {{h}} m above the ground. Neglecting air resistance, what is the value of v?",
+  "choices": [
+   "${{sqrt(vX^2 - 2*9.81*h)|sfz(3)}}$ m s⁻¹",
+   "${{v|sfz(3)}}$ m s⁻¹",
+   "${{v*1.0487|sfz(3)}}$ m s⁻¹",
+   "${{vX + sqrt(2*9.81*h)|sfz(3)}}$ m s⁻¹"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Energy: $\\tfrac{1}{2}mv^2 = \\tfrac{1}{2}m({{vX}})^2 + mg({{h}})$",
+   "$v = \\sqrt{ {{vX}}^2 + 2(9.81)({{h}}) } = {{v|sf(3)}}$ m s⁻¹"
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     0.2,
+     0.1,
+     0.3,
+     0.4,
+     0.5
+    ]
+   }
+  },
+  "original": {
+   "m": 0.2
+  },
+  "stem": "A ball of mass {{m}} kg is released from rest. It hits the ground and rebounds. The velocity-time graph of the ball is shown: v rises uniformly from 0 to 4 m s⁻¹ at t = 0.4 s, changes to −2 m s⁻¹ at t = 0.5 s, then rises uniformly to 0 at t = 0.6 s. Which of the following statements are correct?\n(1) The magnitude of the change in momentum of the ball during the collision is {{6*m|sf(3)}} kg m s⁻¹.\n(2) The magnitude of the average force acting on the ball by the ground during the collision is {{60*m|sf(3)}} N.\n(3) There is mechanical energy loss during the collision.",
+  "figure": {
+   "width": 280,
+   "equal": false,
+   "view": [
+    -0.12,
+    0.8,
+    -4.8,
+    7.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      -4
+     ],
+     "to": [
+      0.1,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -4
+     ],
+     "to": [
+      0.2,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      -4
+     ],
+     "to": [
+      0.3,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      -4
+     ],
+     "to": [
+      0.4,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      -4
+     ],
+     "to": [
+      0.5,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.6,
+      -4
+     ],
+     "to": [
+      0.6,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      -4
+     ],
+     "to": [
+      0.7,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -4
+     ],
+     "to": [
+      0.7,
+      -4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      0.7,
+      -2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      0.7,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      0.7,
+      4
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      6
+     ],
+     "to": [
+      0.7,
+      6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -4.2
+     ],
+     "to": [
+      0,
+      6.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.76,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.05,
+      7
+     ],
+     "text": "v / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.76,
+      -0.5
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      -4
+     ],
+     "text": "-4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      -2
+     ],
+     "text": "-2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      0
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      2
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      4
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.05,
+      6
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.2,
+      -0.5
+     ],
+     "text": "0.2"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      -0.5
+     ],
+     "text": "0.4"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -0.5
+     ],
+     "text": "0.6"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.4,
+      4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.4,
+      4
+     ],
+     "to": [
+      0.5,
+      -2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.5,
+      -2
+     ],
+     "to": [
+      0.6,
+      0
+     ]
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\Delta p = m(v - u) = {{m}}(-2 - 4)$: magnitude ${{6*m|sf(3)}}$ kg m s⁻¹. (1) correct.",
+   "$\\dfrac{\\Delta p}{\\Delta t} = \\dfrac{ {{6*m|sf(3)}} }{0.1} = {{60*m|sf(3)}}$ N is the net force. The ground’s force is ${{60*m|sf(3)}} + mg = {{60*m + 9.81*m|sf(3)}}$ N. (2) wrong.",
+   "The speed falls from 4 to 2 m s⁻¹: KE is lost. (3) correct. B."
+  ]
+ },
+ "topics": [
+  "FM5"
+ ]
+}

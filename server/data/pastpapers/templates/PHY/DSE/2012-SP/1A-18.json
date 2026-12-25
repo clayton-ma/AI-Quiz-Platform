@@ -1,0 +1,112 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the shape of a transverse wave travelling to the right along a string at a certain instant: P is at a crest, Q is at the equilibrium position and R is at a trough. Which statement about the motion of the particles P, Q and R on the string at this instant is correct?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -0.4,
+    6.8,
+    -1.3,
+    1.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "sin(2*pi*(x - 0.5)/3)",
+     "domain": [
+      0.5,
+      6
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      1.25,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.25,
+      1.3
+     ],
+     "text": "P"
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.3
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "point",
+     "at": [
+      2.75,
+      -1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      -1.25
+     ],
+     "text": "R"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      1.3
+     ],
+     "to": [
+      5,
+      1.3
+     ],
+     "arrow": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "Particle P is moving downwards.",
+   "Particle Q is stationary.",
+   "Particle R attains its maximum acceleration.",
+   "P and Q are in phase."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "P at a crest is momentarily at rest; Q at equilibrium moves fastest; P and Q are a quarter-cycle apart.",
+   "R at a trough has maximum displacement, so maximum acceleration. C."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

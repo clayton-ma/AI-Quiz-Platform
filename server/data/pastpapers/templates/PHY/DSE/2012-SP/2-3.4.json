@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of these is NOT an advantage of Battery Electric Vehicle?",
+  "choices": [
+   "zero emission",
+   "low energy cost per kilometre covered",
+   "long mileage range",
+   "energy security by diversifying energy sources"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Battery electric vehicles have a limited range per charge (low energy density of batteries). C."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

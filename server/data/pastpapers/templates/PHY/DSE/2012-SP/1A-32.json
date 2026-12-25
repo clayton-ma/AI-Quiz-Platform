@@ -1,0 +1,241 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the location of an isolated charge +Q at a corner of a square grid of unit spacing. The size (in an arbitrary unit) of the electric field strength is marked at certain points: 360 at 1 unit to the right of +Q, 40 at 3 units to the right, and 72 at the point 2 units right and 1 unit up. X is 1 unit right and 2 units up; Y is 3 units right and 1 unit up. What is the size (in the same arbitrary unit) of the electric field strength at X and Y?",
+  "figure": {
+   "width": 220,
+   "equal": true,
+   "view": [
+    -0.6,
+    4.6,
+    -0.6,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      3.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      0
+     ],
+     "to": [
+      2,
+      3.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3,
+      3.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      0
+     ],
+     "to": [
+      4,
+      3.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      4.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      4.4,
+      1
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2
+     ],
+     "to": [
+      4.4,
+      2
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3
+     ],
+     "to": [
+      4.4,
+      3
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 0.15,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.35
+     ],
+     "text": "+Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "360"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.3
+     ],
+     "text": "40"
+    },
+    {
+     "type": "point",
+     "at": [
+      2,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.65,
+      1.25
+     ],
+     "text": "72"
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      2.3
+     ],
+     "text": "X"
+    },
+    {
+     "type": "point",
+     "at": [
+      3,
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3.25,
+      1.3
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "electric field strength at X",
+    "electric field strength at Y"
+   ],
+   "rows": [
+    [
+     "A.",
+     "72",
+     "30"
+    ],
+    [
+     "B.",
+     "72",
+     "36"
+    ],
+    [
+     "C.",
+     "90",
+     "30"
+    ],
+    [
+     "D.",
+     "90",
+     "36"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$E \\propto \\dfrac{1}{r^2}$, with $E = 360$ at $r = 1$.",
+   "X: $r^2 = 1 + 4 = 5$, $E = 72$. Y: $r^2 = 9 + 1 = 10$, $E = 36$. B."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

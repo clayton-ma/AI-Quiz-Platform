@@ -1,0 +1,76 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I": {
+    "choice": [
+     0.5,
+     0.3,
+     0.4,
+     0.6
+    ]
+   },
+   "rr": {
+    "choice": [
+     1,
+     1.5,
+     2,
+     0.8
+    ]
+   },
+   "mu": {
+    "choice": [
+     1500,
+     1000,
+     2000
+    ]
+   },
+   "B": {
+    "expr": "2e-7*I/(rr/100)*mu"
+   }
+  },
+  "original": {
+   "I": 0.5,
+   "rr": 1,
+   "mu": 1500
+  },
+  "stem": "An earth leakage circuit breaker is installed in a domestic circuit. The live and the neutral wires pass through the centre of a soft iron ring of mean radius {{rr}} cm. A 100-turn coil C with cross-section area 0.8 cm² is wound on the ring and connected to the solenoid of a relay switch S. In case of an earth leakage in the domestic circuit such that the currents in the neutral wire and the live wire differ by {{I}} A or more, the relay switch S opens and disconnects the mains supply. To reconnect the supply, S has to be reset manually.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Explain why S opens when there is a leakage current of {{I}} A from the load to the Earth.",
+    "answer": "Normally the live and neutral currents are equal and opposite, so their magnetic fields in the ring cancel. With leakage the currents differ, so there is a net alternating magnetic field in the ring. The changing flux through coil C induces an e.m.f. and a current in the solenoid, which energises it and pulls the relay switch S open.",
+    "steps": [
+     "No leakage: equal and opposite currents in live and neutral give zero net magnetic field in the ring.",
+     "With leakage the currents differ, giving a net a.c. magnetic field (changing flux) in the soft iron ring.",
+     "The changing flux induces an e.m.f. in coil C; the induced current magnetises the solenoid, which attracts the relay and opens S."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Calculate the magnetic field B through coil C when there is a leakage current of {{I}} A from the load to the Earth. The magnetic field due to a current-carrying conductor is {{mu}} times larger in soft iron.",
+    "answer": "${{B|sci(3)}}$ T",
+    "steps": [
+     "Net current {{I}} A. In air: $B_0 = \\dfrac{\\mu_0 I}{2\\pi r} = \\dfrac{4\\pi \\times 10^{-7} \\times {{I}} }{2\\pi \\times {{rr/100}} } = {{B/mu|sci(3)}}$ T",
+     "In soft iron: $B = {{mu}} \\times {{B/mu|sci(3)}} = {{B|sci(3)}}$ T"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Electrical appliances are usually equipped with fuses. When a short circuit occurs between the live and neutral wires, the fuse blows but the earth leakage circuit breaker does not operate. Explain these observations.",
+    "answer": "The short circuit makes a very large current flow, which melts the fuse. But the current in the live wire still equals that in the neutral wire (no current goes to Earth), so the magnetic fields still cancel in the ring and no e.m.f. is induced in C.",
+    "steps": [
+     "A short circuit gives a very large current, so the fuse melts.",
+     "The same large current flows in live and neutral wires: the net field in the ring is still zero, no e.m.f. is induced in C, and S stays closed."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM3",
+  "EM4"
+ ]
+}

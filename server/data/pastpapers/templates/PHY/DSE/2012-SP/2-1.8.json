@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     7
+    ]
+   },
+   "Lr": {
+    "expr": "[1000, 800, 1500, 600, 2000, 1200, 400][ti]"
+   },
+   "Ts": {
+    "expr": "[3900, 3500, 4000, 3600, 3800, 3700, 3400][ti]"
+   },
+   "k": {
+    "expr": "sqrt(Lr)*(5800/Ts)^2"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "A star has a luminosity {{Lr}} times that of the Sun and its surface temperature is {{Ts}} K. What is the radius of the star? (Assume that the surface temperature of the Sun is 5800 K and that all stars are blackbody emitters.)",
+  "choices": [
+   "{{sqrt(Lr)*(Ts/5800)^2|sf(2)}} times the radius of the Sun",
+   "{{sqrt(Lr)*Ts/5800|sf(2)}} times the radius of the Sun",
+   "{{k|sf(2)}} times the radius of the Sun",
+   "{{Lr*(5800/Ts)^4|sf(2)}} times the radius of the Sun"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$L = 4\\pi R^2\\sigma T^4 \\Rightarrow \\dfrac{R}{R_\\odot} = \\sqrt{\\dfrac{L}{L_\\odot}}\\left(\\dfrac{T_\\odot}{T}\\right)^2$",
+   "$= \\sqrt{ {{Lr}} } \\times \\left(\\dfrac{5800}{ {{Ts}} }\\right)^2 = {{k|sf(3)}}$"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

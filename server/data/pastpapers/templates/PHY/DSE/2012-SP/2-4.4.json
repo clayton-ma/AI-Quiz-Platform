@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "t1": {
+    "expr": "['Fat', 'Fat', 'Muscle', 'Fat', 'Blood'][ti]"
+   },
+   "t2": {
+    "expr": "['Muscle', 'Blood', 'Bone', 'Bone', 'Bone'][ti]"
+   },
+   "Z1": {
+    "expr": "[1380400, 1380400, 1700080, 1380400, 1609250][ti]"
+   },
+   "Z2": {
+    "expr": "[1700080, 1609250, 7808000, 7808000, 7808000][ti]"
+   },
+   "I0": {
+    "choice": [
+     10,
+     20,
+     5
+    ]
+   },
+   "Rr": {
+    "expr": "((Z2 - Z1)/(Z2 + Z1))^2"
+   }
+  },
+  "original": {
+   "ti": 1,
+   "I0": 10
+  },
+  "stem": "Ultrasound of intensity {{I0}} mW cm⁻² is incident normally at a {{t1}}-{{t2}} interface (travelling from {{t1}} into {{t2}}). Use the table of tissue data. What is the intensity of the ultrasound reflected from the interface?",
+  "table": {
+   "header": [
+    "Tissue",
+    "Speed of sound in tissue / m s⁻¹",
+    "Density / kg m⁻³"
+   ],
+   "rows": [
+    [
+     "Fat",
+     "1450",
+     "952"
+    ],
+    [
+     "Blood",
+     "1570",
+     "1025"
+    ],
+    [
+     "Muscle",
+     "1580",
+     "1076"
+    ],
+    [
+     "Bone",
+     "3050",
+     "2560"
+    ]
+   ]
+  },
+  "choices": [
+   "{{I0*Rr|sf(2)}} mW cm⁻²",
+   "{{I0*Rr*3.06|sf(2)}} mW cm⁻²",
+   "{{I0*Rr*6.22|sf(2)}} mW cm⁻²",
+   "{{I0*Rr*8.26|sf(2)}} mW cm⁻²"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$Z = \\rho v$: $Z_1 = {{Z1|sci(4)}}$, $Z_2 = {{Z2|sci(4)}}$ kg m⁻² s⁻¹",
+   "$\\dfrac{I_r}{I_0} = \\left(\\dfrac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2 = {{Rr|sf(3)}}$",
+   "$I_r = {{I0}} \\times {{Rr|sf(3)}} = {{I0*Rr|sf(2)}}$ mW cm⁻²"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

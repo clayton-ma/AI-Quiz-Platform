@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "Two metal rods, X and Y, of uniform cross-sectional area are made of the same material and have the same volume. The length and resistance of X are l and R respectively. What is the resistance of Y if it has a length of {{k}}l?",
+  "choices": [
+   "R/{{k^2}}",
+   "R/{{k}}",
+   "{{k}}R",
+   "{{k^2}}R"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Same volume: length ×{{k}} means area ÷{{k}}.",
+   "$R = \\dfrac{\\rho l}{A}$: $R_Y = \\dfrac{\\rho({{k}}l)}{A/{{k}}} = {{k^2}}R$"
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

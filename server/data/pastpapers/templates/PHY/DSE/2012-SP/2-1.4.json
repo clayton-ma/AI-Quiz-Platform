@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "According to Ptolemy’s geocentric model,",
+  "choices": [
+   "Jupiter moves in a circular orbit around the Earth.",
+   "The Earth-Venus distance is always smaller than the Earth-Sun distance.",
+   "The Earth-Mars distance is always smaller than the Earth-Sun distance.",
+   "It is not possible to observe Jupiter at mid-night."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In Ptolemy’s model, Venus moves on an epicycle whose centre always lies on the Earth–Sun line, between the Earth and the Sun. So Venus is always nearer than the Sun. B.",
+   "Planets move on epicycles (not simple circles); Mars and Jupiter lie beyond the Sun and can be seen at midnight."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

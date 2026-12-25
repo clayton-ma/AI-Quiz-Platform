@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements concerning the celestial sphere model can be used to explain why stars in the east are rising and stars in the west are setting?",
+  "choices": [
+   "The celestial sphere rotates from west to east with a period of a day.",
+   "The celestial sphere rotates from east to west with a period of a day.",
+   "Stars move on the celestial sphere from west to east with a period of a year.",
+   "Stars move on the celestial sphere from east to west with a period of a year."
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Daily motion: the whole celestial sphere appears to turn from east to west once a day (a reflection of the Earth’s west-to-east spin), so stars rise in the east and set in the west. B."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

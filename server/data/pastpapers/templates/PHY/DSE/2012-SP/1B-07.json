@@ -1,0 +1,23 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Amy uses the motor of a toy fan as a simple generator. She connects a bulb to the two terminals of the motor. The bulb lights up when the blades are turned rapidly.",
+  "parts": [
+   {
+    "label": "",
+    "marks": 4,
+    "text": "Explain why the bulb lights up and state the energy conversion taking place in this process.",
+    "answer": "Turning the blades rotates the coil in the magnetic field of the motor’s magnet. The magnetic flux through the coil changes, so an e.m.f. is induced (electromagnetic induction), and the induced current flows through the bulb. Energy conversion: kinetic (mechanical) energy of the blades → electrical energy → light and heat (internal) energy in the bulb.",
+    "steps": [
+     "The motor has a coil inside a magnetic field from a permanent magnet.",
+     "Turning the blades rotates the coil, so the magnetic flux linking it changes.",
+     "By Faraday’s law an e.m.f. is induced; the closed circuit carries an induced current through the bulb, which lights up.",
+     "Energy: mechanical (kinetic) energy → electrical energy → light (and heat) energy."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

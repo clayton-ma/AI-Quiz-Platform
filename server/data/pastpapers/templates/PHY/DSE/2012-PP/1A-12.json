@@ -1,0 +1,340 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A uniform rod XY hinged at X is kept horizontal by a light string. M is the midpoint of XY. In which of the following arrangements will the tension T in the string be the smallest?\nA: string at Y at 45° to the rod; B: string at Y at 30° to the rod; C: string at M, vertical; D: string at M at 45° to the rod.",
+  "figure": {
+   "width": 420,
+   "equal": true,
+   "view": [
+    -0.8,
+    17.4,
+    -0.6,
+    2.7
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      2.4
+     ],
+     "text": "A."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       -0.1
+      ],
+      [
+       3,
+       -0.1
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0,
+      -0.05
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.05
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.25,
+      -0.05
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      1.5857864376269049,
+      1.414213562373095
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      2.205025253169417,
+      0.35
+     ],
+     "text": "45°"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      2.4
+     ],
+     "text": "B."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.4,
+       -0.1
+      ],
+      [
+       7.4,
+       -0.1
+      ],
+      [
+       7.4,
+       0
+      ],
+      [
+       4.4,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      4.4,
+      -0.05
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      4.15,
+      -0.05
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.65,
+      -0.05
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.4,
+      0
+     ],
+     "to": [
+      5.667949192431123,
+      0.9999999999999999
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      6.493782217350893,
+      0.35
+     ],
+     "text": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.4,
+      2.4
+     ],
+     "text": "C."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8.8,
+       -0.1
+      ],
+      [
+       11.8,
+       -0.1
+      ],
+      [
+       11.8,
+       0
+      ],
+      [
+       8.8,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      8.8,
+      -0.05
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      8.55,
+      -0.05
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.05,
+      -0.05
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      10.100000000000001,
+      0.25
+     ],
+     "text": "M"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.3,
+      0
+     ],
+     "to": [
+      10.3,
+      2
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      10.700000000000001,
+      0.35
+     ],
+     "text": "T"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.799999999999999,
+      2.4
+     ],
+     "text": "D."
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       13.2,
+       -0.1
+      ],
+      [
+       16.2,
+       -0.1
+      ],
+      [
+       16.2,
+       0
+      ],
+      [
+       13.2,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      13.2,
+      -0.05
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      12.95,
+      -0.05
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      16.45,
+      -0.05
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      14.5,
+      0.25
+     ],
+     "text": "M"
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.7,
+      0
+     ],
+     "to": [
+      16.114213562373095,
+      1.414213562373095
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      15.594974746830584,
+      0.35
+     ],
+     "text": "45°"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Moments about X: $T\\sin\\theta \\times d = W \\times \\tfrac{L}{2}$, where d is the distance from X to the string.",
+   "A: $T = \\dfrac{W}{2\\sin45°} = 0.71W$. B: $T = \\dfrac{W}{2\\sin30°} = W$. C: $T = W$. D: $T = \\dfrac{W}{\\sin45°} = 1.41W$.",
+   "A gives the smallest tension."
+  ]
+ },
+ "topics": [
+  "FM6"
+ ]
+}

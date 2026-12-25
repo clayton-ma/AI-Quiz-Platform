@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A man is rotating with constant speed inside a cylindrical ‘rotor’ and he remains pressed against the wall. The floor of the ‘rotor’ is smooth. Which of the following forces provides the centripetal force for the man?",
+  "choices": [
+   "the weight of the man",
+   "the frictional force from the wall",
+   "the normal reaction from the wall",
+   "the supporting force from the floor"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The centripetal force is horizontal, towards the axis. Weight, wall friction and floor support are vertical.",
+   "Only the wall’s normal reaction points towards the axis. C."
+  ]
+ },
+ "topics": [
+  "FM7"
+ ]
+}

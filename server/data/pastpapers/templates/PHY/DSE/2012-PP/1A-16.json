@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following phenomena demonstrates that light is an electromagnetic wave?",
+  "choices": [
+   "Light carries energy.",
+   "Light reflects when it meets a polished metal surface.",
+   "Light bends when it travels across a boundary from one medium into another.",
+   "Light can travel from the Sun to the Earth."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Mechanical waves also carry energy, reflect and refract; they all need a medium.",
+   "Light travelling through the vacuum of space from the Sun shows it is an electromagnetic wave. D."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

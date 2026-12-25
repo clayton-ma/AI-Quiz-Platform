@@ -1,0 +1,331 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Three identical point charges q (dots) are situated on a line of equally spaced points as shown: charges at positions 1, 3 and 5, point X at position 2 and point Y at position 8. Which of the following descriptions about the direction and magnitude of the electric field E at X and at Y is correct?",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -0.4,
+    9.6,
+    -1.2,
+    1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0.5,
+       -0.3
+      ],
+      [
+       1.5,
+       -0.3
+      ],
+      [
+       1.5,
+       0.3
+      ],
+      [
+       0.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.5,
+       -0.3
+      ],
+      [
+       2.5,
+       -0.3
+      ],
+      [
+       2.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       2.5,
+       -0.3
+      ],
+      [
+       3.5,
+       -0.3
+      ],
+      [
+       3.5,
+       0.3
+      ],
+      [
+       2.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.5,
+       -0.3
+      ],
+      [
+       4.5,
+       -0.3
+      ],
+      [
+       4.5,
+       0.3
+      ],
+      [
+       3.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.5,
+       -0.3
+      ],
+      [
+       5.5,
+       -0.3
+      ],
+      [
+       5.5,
+       0.3
+      ],
+      [
+       4.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       5.5,
+       -0.3
+      ],
+      [
+       6.5,
+       -0.3
+      ],
+      [
+       6.5,
+       0.3
+      ],
+      [
+       5.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       6.5,
+       -0.3
+      ],
+      [
+       7.5,
+       -0.3
+      ],
+      [
+       7.5,
+       0.3
+      ],
+      [
+       6.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       7.5,
+       -0.3
+      ],
+      [
+       8.5,
+       -0.3
+      ],
+      [
+       8.5,
+       0.3
+      ],
+      [
+       7.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       8.5,
+       -0.3
+      ],
+      [
+       9.5,
+       -0.3
+      ],
+      [
+       9.5,
+       0.3
+      ],
+      [
+       8.5,
+       0.3
+      ]
+     ],
+     "dashed": true
+    },
+    {
+     "type": "circle",
+     "center": [
+      1,
+      0
+     ],
+     "r": 0.13,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3,
+      0
+     ],
+     "r": 0.13,
+     "fill": "#000"
+    },
+    {
+     "type": "circle",
+     "center": [
+      5,
+      0
+     ],
+     "r": 0.13,
+     "fill": "#000"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      0
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      0.6
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      0.6
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      -0.8
+     ],
+     "text": "q"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Direction",
+    "Magnitude"
+   ],
+   "rows": [
+    [
+     "A.",
+     "Same",
+     "E_X > E_Y"
+    ],
+    [
+     "B.",
+     "Same",
+     "E_X < E_Y"
+    ],
+    [
+     "C.",
+     "Opposite",
+     "E_X > E_Y"
+    ],
+    [
+     "D.",
+     "Opposite",
+     "E_X < E_Y"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Take one spacing = 1 unit and $k = \\dfrac{q}{4\\pi\\varepsilon_0}$.",
+   "At X: the charges at 1 and 3 give equal and opposite fields; the charge at 5 (3 units) gives $\\dfrac{k}{9}$ to the left. $E_X = 0.111k$, leftwards.",
+   "At Y: all three push to the right: $k(\\tfrac{1}{49} + \\tfrac{1}{25} + \\tfrac{1}{9}) = 0.172k$.",
+   "Opposite directions, E_X < E_Y. D."
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

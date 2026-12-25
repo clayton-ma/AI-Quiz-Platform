@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements is/are correct?\n(1) Photoelectric effect is an evidence that light possesses particle nature.\n(2) Electron diffraction suggests that electrons can behave like waves.\n(3) The line spectrum of atomic hydrogen suggests that the atom has discrete energy levels.",
+  "choices": [
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "All three are correct: photons explain the photoelectric effect; diffraction is a wave property; discrete lines mean discrete energy differences. D."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

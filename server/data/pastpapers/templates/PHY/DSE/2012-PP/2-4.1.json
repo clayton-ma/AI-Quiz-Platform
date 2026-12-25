@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "fp": {
+    "choice": [
+     60,
+     50,
+     80,
+     40,
+     100
+    ]
+   },
+   "Pd": {
+    "expr": "-100/fp"
+   }
+  },
+  "original": {
+   "fp": 60
+  },
+  "stem": "The far point of Phoebe’s eye is at {{fp}} cm and its lens-to-retina distance is 2.5 cm. What is the power of the corrective lens that she should wear?",
+  "choices": [
+   "${{Pd*1.2|sfz(2)}}$ D",
+   "${{Pd|sfz(2)}}$ D",
+   "+${{-Pd|sfz(2)}}$ D",
+   "+${{-Pd*1.2|sfz(2)}}$ D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "She is short-sighted: a diverging lens must form a virtual image of distant objects at her far point.",
+   "$f = -{{fp}}$ cm: $P = \\dfrac{1}{f} = \\dfrac{1}{-{{fp/100}}} = {{Pd|sf(2)}}$ D (the 2.5 cm is not needed)."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

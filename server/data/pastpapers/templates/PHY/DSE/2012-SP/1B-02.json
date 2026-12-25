@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     1400,
+     1200,
+     1600,
+     1500
+    ]
+   },
+   "t": {
+    "choice": [
+     9.3,
+     8.5,
+     10.2,
+     11
+    ]
+   },
+   "KE": {
+    "expr": "0.5*m*27.8^2"
+   }
+  },
+  "original": {
+   "m": 1400,
+   "t": 9.3
+  },
+  "stem": "In a road test, John drives his car along a straight horizontal road. The car takes {{t}} s to accelerate from rest to 100 km h⁻¹. The total mass of John and his car is {{m}} kg. (Note: 100 km h⁻¹ = 27.8 m s⁻¹)",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the total kinetic energy of John and his car when travelling at 100 km h⁻¹. Hence estimate the average output power of the car during this acceleration.",
+    "answer": "KE = ${{KE|sci(3)}}$ J; P ≈ ${{KE/t|sci(3)}}$ W",
+    "steps": [
+     "$KE = \\tfrac{1}{2}mv^2 = \\tfrac{1}{2}({{m}})(27.8)^2 = {{KE|sci(3)}}$ J",
+     "$P = \\dfrac{KE}{t} = \\dfrac{ {{KE|sci(3)}} }{ {{t}} } = {{KE/t|sci(3)}}$ W"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "A similar road test is conducted on an inclined road. The car now takes more than {{t}} s to accelerate from rest to 100 km h⁻¹ up the road. Assume the output power of the car remains unchanged. Explain why it takes a longer time for the car to accelerate up an inclined road than along a horizontal road.",
+    "answer": "Going up the slope, part of the work done by the engine is converted into gravitational potential energy as well as KE. More energy is needed to reach the same speed, so at the same power it takes longer.",
+    "steps": [
+     "Up an incline, the car gains GPE as well as the same KE.",
+     "Total energy needed is larger; with the same power (energy per unit time) the time needed is longer. (Equivalently, the component of weight along the slope reduces the net force and the acceleration.)"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM4"
+ ]
+}

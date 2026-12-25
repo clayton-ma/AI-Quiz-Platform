@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about radionuclide planar imaging is/are incorrect?\n(1) Radionuclide planar images provide functional information about the organ.\n(2) Radiation of radionuclide planar imaging stays shorter inside our body than that of X-ray radiographic imaging.\n(3) Tracers are used to absorb radiation.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "(1) Correct: tracer uptake shows organ function.",
+   "(2) Incorrect: the tracer stays in the body for hours, whereas X-rays pass in an instant.",
+   "(3) Incorrect: tracers emit radiation (γ rays). D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

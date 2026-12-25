@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of these actions reduces the heat gained in the summer by buildings in Hong Kong?",
+  "choices": [
+   "Increase the OTTV values of the building envelope",
+   "Apply solar films on windows to reduce solar heat gain",
+   "Minimise internal heat gain from indoor activities",
+   "Improve the air-tightness of the building envelope"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Heat gained by the building through its envelope is reduced by a lower OTTV. Solar films cut the solar radiation transmitted through windows. B.",
+   "Increasing OTTV increases heat gain; internal gains are not heat gained through the envelope."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

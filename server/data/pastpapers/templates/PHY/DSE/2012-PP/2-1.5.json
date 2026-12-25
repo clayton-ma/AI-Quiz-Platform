@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A satellite of mass m is in a circular orbit of radius r around a planet of mass M and radius R. What is the extra kinetic energy required by the satellite to escape the gravitational attraction of the planet? Given: G = the universal gravitational constant",
+  "choices": [
+   "$\\dfrac{GMm}{2r}$",
+   "$\\dfrac{GMm}{r}$",
+   "$\\dfrac{GMm}{2R}$",
+   "$\\dfrac{GMm}{R}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "In orbit: $E = \\text{KE} + \\text{PE} = \\dfrac{GMm}{2r} - \\dfrac{GMm}{r} = -\\dfrac{GMm}{2r}$",
+   "To escape, E must reach 0: extra KE $= \\dfrac{GMm}{2r}$. A."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

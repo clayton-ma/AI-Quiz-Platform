@@ -1,0 +1,229 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mg": {
+    "choice": [
+     0.07,
+     0.05,
+     0.1,
+     0.08
+    ]
+   },
+   "V": {
+    "choice": [
+     4000,
+     3000,
+     5000
+    ]
+   },
+   "th": {
+    "choice": [
+     2,
+     3,
+     1.5,
+     2.5
+    ]
+   },
+   "q": {
+    "expr": "mg*1e-3*9.81*0.1*tand(th)/V"
+   }
+  },
+  "original": {
+   "mg": 0.07,
+   "V": 4000,
+   "th": 2
+  },
+  "stem": "Two large vertical parallel metal plates, each in a slotted base, are placed on a polystyrene tile. The plates are connected to the positive (left) and negative (right) terminals of an EHT supply respectively. The plates’ separation d = 10 cm. A small charged ball is suspended by a nylon thread and is placed midway between the plates. The thread makes an angle θ to the vertical when the ball is in equilibrium.",
+  "figure": {
+   "width": 240,
+   "equal": true,
+   "view": [
+    -2.4,
+    2.4,
+    -0.6,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       -1.6,
+       0
+      ],
+      [
+       -1.4,
+       0
+      ],
+      [
+       -1.4,
+       2.6
+      ],
+      [
+       -1.6,
+       2.6
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.4,
+       0
+      ],
+      [
+       1.6,
+       0
+      ],
+      [
+       1.6,
+       2.6
+      ],
+      [
+       1.4,
+       2.6
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "text",
+     "at": [
+      -1.5,
+      2.9
+     ],
+     "text": "+"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      2.9
+     ],
+     "text": "−"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.8
+     ],
+     "to": [
+      0.4,
+      1.2
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0.4,
+      1.1
+     ],
+     "r": 0.12,
+     "fill": "#000"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.8
+     ],
+     "to": [
+      0,
+      1.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      2
+     ],
+     "text": "θ"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      -0.3
+     ],
+     "to": [
+      1.4,
+      -0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      -0.3
+     ],
+     "to": [
+      -1.4,
+      -0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -0.55
+     ],
+     "text": "d = 10 cm"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Describe the free-body diagram of the forces acting on the charged ball, and state the direction of the electric field between the plates.",
+    "answer": "Weight W (vertically down), tension T (along the thread, up towards the support) and electric force F (horizontal, towards the negative plate); the field points from the positive plate to the negative plate (to the right).",
+    "steps": [
+     "Three forces: weight W downward, tension T along the thread, electric force F horizontal.",
+     "The field points from the + plate to the − plate."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 1,
+    "text": "Express tan θ in terms of the electric force F acting on the ball and the weight W of the ball.",
+    "answer": "tan θ = F / W",
+    "steps": [
+     "Resolving: $T\\sin\\theta = F$ and $T\\cos\\theta = W$, so $\\tan\\theta = \\dfrac{F}{W}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "Given that the mass of the ball is {{mg}} g. When the voltage between the plates is {{V}} V, θ = {{th}}°. Estimate the magnitude of the charge carried by the ball. Assume that the electric field between the plates is uniform.",
+    "answer": "${{q|sci(3)}}$ C",
+    "steps": [
+     "$F = qE = \\dfrac{qV}{d}$, so $\\tan\\theta = \\dfrac{qV}{mgd}$",
+     "$q = \\dfrac{mgd\\tan\\theta}{V} = \\dfrac{({{mg}} \\times 10^{-3})(9.81)(0.1)\\tan{{th}}°}{ {{V}} } = {{q|sci(3)}}$ C"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Using the setup, suggest a simple method to test whether the electric field between the plates is uniform.",
+    "answer": "Move the polystyrene tile (or the support of the thread) so that the ball is placed at different positions between the plates; if θ stays the same everywhere, the field is uniform.",
+    "steps": [
+     "Move the ball to different positions between the plates (move the tile or the thread’s support).",
+     "Observe θ each time: an unchanged θ means the same force, i.e. a uniform field."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM1"
+ ]
+}

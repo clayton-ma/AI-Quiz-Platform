@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows the main parts of an electric iron: the live wire L passes through a switch and a fuse to contact point X of the heating element, and the neutral wire N connects at contact point Y; the metal case is earthed. In which of the following situations will the fuse blow when the switch is closed?",
+  "choices": [
+   "The heating element is broken and becomes an open circuit.",
+   "The earth wire is worn out and becomes disconnected.",
+   "The insulation at contact point X is worn out so that the wire touches the metal case.",
+   "The insulation at contact point Y is worn out so that the wire touches the metal case."
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The fuse blows only when a very large current flows.",
+   "If the live side (X) touches the earthed case, a short circuit through the earth wire draws a huge current: the fuse blows. C.",
+   "An open element stops the current; a broken earth wire alone or the neutral touching the case gives no large current."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

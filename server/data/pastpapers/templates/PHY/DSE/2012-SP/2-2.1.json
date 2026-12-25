@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of these conclusions could NOT be deduced from Rutherford’s scattering experiment?\n(1) Alpha particles are helium nuclei.\n(2) There are discrete energy levels in an atom.\n(3) The positive charge in an atom is confined to a very small region.",
+  "choices": [
+   "(1) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The scattering showed a tiny, dense, positively charged nucleus: (3) can be deduced.",
+   "It says nothing about what α particles are or about energy levels: (1) and (2). C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

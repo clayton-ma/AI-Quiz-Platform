@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "(Using the same table of media X, Y and Z.) What is the intensity reflection coefficient between medium X and medium Z for normal incidence?",
+  "table": {
+   "header": [
+    "Medium",
+    "Acoustic impedance / 10⁶ Rayl",
+    "Density / kg m⁻³"
+   ],
+   "rows": [
+    [
+     "X",
+     "1.48",
+     "1000"
+    ],
+    [
+     "Y",
+     "1.63",
+     "1058"
+    ],
+    [
+     "Z",
+     "1.66",
+     "1060"
+    ]
+   ]
+  },
+  "choices": [
+   "$7.97 \\times 10^{-4}$",
+   "$8.48 \\times 10^{-4}$",
+   "$3.29 \\times 10^{-3}$",
+   "$5.73 \\times 10^{-2}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\alpha = \\left(\\dfrac{Z_2 - Z_1}{Z_2 + Z_1}\\right)^2 = \\left(\\dfrac{1.66 - 1.48}{1.66 + 1.48}\\right)^2 = (0.0573)^2 = 3.29 \\times 10^{-3}$. C.",
+   "(D forgets to square; B uses the densities instead of the impedances.)"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

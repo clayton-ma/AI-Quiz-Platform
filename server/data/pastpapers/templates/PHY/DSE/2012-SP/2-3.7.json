@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "In estimating the maximum power available from a wind turbine, what is assumed to be true?\n(1) The density of air is constant.\n(2) The direction of wind relative to the orientation of the turbine is unchanged.\n(3) The area swept by the turbine is constant.",
+  "choices": [
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$P_{max} = \\tfrac{1}{2}\\rho Av^3$ assumes constant ρ, a constant swept area A, and wind blowing perpendicular to the blades (unchanged direction). D."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

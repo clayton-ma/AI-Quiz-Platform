@@ -1,0 +1,51 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "For the following nuclear reaction, state the type of reaction and determine the energy released.\n$^{2}_{1}\\mathrm{H} + ^{3}_{1}\\mathrm{H} \\rightarrow ^{4}_{2}\\mathrm{He} + ^{1}_{0}\\mathrm{n}$\nGiven: mass of ²H = 2.014 u, mass of ³H = 3.016 u, mass of ⁴He = 4.003 u, mass of ¹n = 1.009 u",
+  "table": {
+   "header": [
+    "",
+    "Type of reaction",
+    "Energy released"
+   ],
+   "rows": [
+    [
+     "A.",
+     "fusion",
+     "0.018 MeV"
+    ],
+    [
+     "B.",
+     "fusion",
+     "16.76 MeV"
+    ],
+    [
+     "C.",
+     "fission",
+     "0.018 MeV"
+    ],
+    [
+     "D.",
+     "fission",
+     "16.76 MeV"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Two light nuclei join into a heavier one: fusion.",
+   "$\\Delta m = 2.014 + 3.016 - 4.003 - 1.009 = 0.018$ u",
+   "$E = 0.018 \\times 931 = 16.76$ MeV. B."
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "One end of a piece of string is fixed to a wall. A wave pulse travels along the string at a speed of 0.5 m s⁻¹ towards the fixed end. At t = 0 s the pulse occupies the 0.2 m of string between 0.4 m and 0.6 m from the wall: a crest (0.4–0.6 m from the wall, back half) followed by a trough (the front half, 0.4–0.5 m from the wall). P is a point on the string 0.1 m from the wall.",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -0.12,
+    0.82,
+    -0.05,
+    0.1
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      -0.04
+     ],
+     "to": [
+      0.7,
+      0.09
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.76,
+      0.08
+     ],
+     "text": "wall"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.05,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + (x >= 0.1 and x <= 0.2 ? 0.035*sin(pi*(x - 0.1)/0.1) : (x > 0.2 and x <= 0.30000000000000004 ? -0.02*sin(pi*(x - 0.2)/0.1) : 0))",
+     "domain": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.25,
+      0.05
+     ],
+     "to": [
+      0.4,
+      0.05
+     ],
+     "arrow": true
+    },
+    {
+     "type": "point",
+     "at": [
+      0.6,
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      -0.015
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.07,
+      0.02
+     ],
+     "text": "t = 0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.1,
+      -0.03
+     ],
+     "to": [
+      0.2,
+      -0.03
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.2,
+      -0.03
+     ],
+     "to": [
+      0.1,
+      -0.03
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.15,
+      -0.042
+     ],
+     "text": "0.1 m"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Draw the shape of the wave pulse at t = 1 s.",
+    "answer": "The pulse has moved 0.5 m: its front half (trough) has already been reflected and inverted at the wall, so it overlaps the incident crest in the 0.1 m next to the wall. The string shows a single crest of larger height (the two crests superpose) between the wall and 0.1 m from the wall, with zero displacement at the wall.",
+    "steps": [
+     "In 1 s the pulse travels 0.5 × 1 = 0.5 m.",
+     "The front reached the wall at t = 0.4/0.5 = 0.8 s. A fixed end reflects the pulse inverted, so the reflected trough becomes a crest travelling back.",
+     "At t = 1 s the incident crest (within 0.1 m of the wall) and the inverted reflected trough (also within 0.1 m) overlap: one crest within 0.1 m of the wall."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Sketch a graph of the displacement of point P (0.1 m from the wall) during the period t = 0 s to t = 1 s.",
+    "answer": "Zero from t = 0 to 0.6 s; a negative (trough) displacement from 0.6 s to 0.8 s; a positive (crest) displacement from 0.8 s to 1.0 s.",
+    "steps": [
+     "The front of the pulse is 0.3 m from P, so it arrives at t = 0.3/0.5 = 0.6 s: displacement zero before that.",
+     "The trough (0.1 m long) passes P in 0.1/0.5 = 0.2 s: negative displacement from 0.6 s to 0.8 s.",
+     "The crest then passes from 0.8 s to 1.0 s: positive displacement. (The reflected pulse reaches P only at t = 1.0 s.)"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

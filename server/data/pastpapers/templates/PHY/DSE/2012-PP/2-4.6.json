@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about a fibre optic endoscope is incorrect?",
+  "choices": [
+   "Tissue samples can be obtained at the same time for further examination.",
+   "Coherent bundle fibres are used for image transport.",
+   "The cladding of the optical fibre must have a smaller refractive index than the glass fibre inside.",
+   "The critical angle of the optical fibre should be as large as possible."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A small critical angle (large index difference) makes total internal reflection easier, so the critical angle should be small, not large. D is incorrect."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Mary wants to estimate the useful output power of a microwave oven. She is provided with a beaker, water, a thermometer, a stop-watch and an electronic balance.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 5,
+    "text": "Describe how Mary should conduct the experiment. Specify all measurements Mary has to take. State EITHER one precaution taken OR one assumption made when conducting this experiment. Write down an equation for calculating the useful output power.",
+    "answer": "Measure the mass m of water in a (plastic) beaker and its initial temperature T₁. Heat it in the oven for a measured time t (e.g. 1 minute), stir and measure the final temperature T₂. P = mc(T₂ − T₁)/t, where c is the specific heat capacity of water. Precaution: stir the water before reading the temperature / do not put metal in the oven. Assumption: no energy is lost to the surroundings or absorbed by the beaker.",
+    "steps": [
+     "Measure the mass m of water using the balance and its initial temperature T₁.",
+     "Heat the water in the oven for a time t measured by the stop-watch, take it out, stir and record the final temperature T₂.",
+     "Precaution: stir before reading; use a non-metallic container. Assumption: all microwave energy goes into the water, none lost to the surroundings.",
+     "$P = \\dfrac{mc(T_2 - T_1)}{t}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "The value obtained by Mary is found to be smaller than the rated power of the oven. Suggest one possible reason to account for this difference.",
+    "answer": "Energy is lost to the surroundings (or absorbed by the container), or the rated power is the input power, part of which is wasted in the oven itself.",
+    "steps": [
+     "Not all the input electrical energy reaches the water: some heats the beaker, the air and the oven, or is lost from the water while heating."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 1,
+    "text": "Explain whether increasing the mass of water used in the experiment would improve the accuracy of the experiment.",
+    "answer": "Yes. A larger mass gives a smaller temperature rise, so the water stays closer to room temperature and loses less heat to the surroundings (the percentage loss is smaller).",
+    "steps": [
+     "With more water the temperature rise is smaller, so the rate of heat loss to the surroundings is smaller. The result is more accurate (the time could be lengthened to keep the temperature rise measurable)."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Ia": {
+    "choice": [
+     1e-8,
+     2e-8,
+     5e-9,
+     4e-8
+    ]
+   },
+   "pc": {
+    "choice": [
+     5,
+     2,
+     10,
+     4
+    ]
+   },
+   "phi": {
+    "expr": "6.63e-34*3e8/5.27e-7"
+   }
+  },
+  "original": {
+   "Ia": 1e-8,
+   "pc": 5
+  },
+  "stem": "(a) In studying the photoelectrons emitted from sodium, it was found that no photoelectrons were emitted when the wavelength of the incident light was longer than $5.27 \\times 10^{-7}$ m.\n(b) A photoelectric smoke detector consists of a light source S, a photocell C and an alarm circuit. When smoke enters the detector, light from S is scattered by the smoke particles and enters C. Photoelectrons are produced in C when light is incident on its sodium surface. The alarm is triggered when the photoelectric current is larger than $ {{Ia|sci(1)}} $ A.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Explain why the wave model of light cannot account for this phenomenon.",
+    "answer": "In the wave model the energy depends on intensity (amplitude), so any frequency should eject electrons if the light is intense enough or shines long enough; this contradicts the observed threshold wavelength.",
+    "steps": [
+     "Wave theory: the energy delivered depends on intensity/amplitude, not frequency.",
+     "So photoelectrons should be emitted at any wavelength if the light were intense enough (or after enough time): no threshold expected."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Determine the work function for sodium. Express your answer in electron-volts.",
+    "answer": "{{phi/1.6e-19|sf(3)}} eV",
+    "steps": [
+     "At threshold KE = 0: $\\phi = hf_0 = \\dfrac{hc}{\\lambda_0}$",
+     "$\\phi = \\dfrac{6.63 \\times 10^{-34} \\times 3 \\times 10^{8}}{5.27 \\times 10^{-7}} = {{phi|sci(3)}}$ J",
+     "$= \\dfrac{ {{phi|sci(3)}} }{1.6 \\times 10^{-19}} = {{phi/1.6e-19|sf(3)}}$ eV"
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "What is the physical meaning of work function?",
+    "answer": "The minimum energy needed to release an electron from the metal surface (against the attraction of the metal).",
+    "steps": [
+     "Minimum energy required to remove an electron from the surface of the metal."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "If {{pc}}% of the photons incident on the sodium surface of C emit photoelectrons, what is the minimum number of photons incident on the sodium surface of C in 1 s when the alarm is triggered?",
+    "answer": "${{Ia/1.6e-19/(pc/100)|sci(3)}}$",
+    "steps": [
+     "Electrons per second $= \\dfrac{I}{e} = \\dfrac{ {{Ia|sci(1)}} }{1.6 \\times 10^{-19}} = {{Ia/1.6e-19|sci(3)}}$",
+     "Photons per second $= \\dfrac{ {{Ia/1.6e-19|sci(3)}} }{ {{pc/100}} } = {{Ia/1.6e-19/(pc/100)|sci(3)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Peter claimed that the detector will become more sensitive if a light source of the same type as S but of higher intensity is used. Comment on his suggestion.",
+    "answer": "Correct: a more intense source emits more photons, so a smaller amount of smoke scatters enough photons into C to reach the trigger current.",
+    "steps": [
+     "A more intense source of the same type emits more photons per second.",
+     "Less smoke is then needed to scatter enough photons into C: the detector is more sensitive. The claim is correct."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

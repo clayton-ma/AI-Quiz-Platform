@@ -1,0 +1,218 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     8
+    ]
+   },
+   "k": {
+    "expr": "[1.5, 1.6, 1.2, 1.8, 1.5, 2, 1.4, 2.4][ti]"
+   },
+   "tau": {
+    "expr": "[2, 2, 2, 3, 2.5, 2.5, 2, 3][ti]"
+   },
+   "lk": {
+    "expr": "100*(1 - k/tau)"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "stem": "As the gas in a vessel of fixed volume is heated, it gradually leaks out. The gas in the vessel changes from state X (pressure p, absolute temperature T) to state Y (pressure {{k}}p, absolute temperature {{tau}}T) along a straight path XY in the plot of pressure against absolute temperature. What percentage of the original mass of the gas leaks out from the vessel in this process?",
+  "figure": {
+   "width": 240,
+   "equal": false,
+   "view": [
+    -0.9,
+    4,
+    -0.6,
+    3
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      2.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.8,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      2.9
+     ],
+     "text": "pressure"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      0.25
+     ],
+     "text": "abs. temp."
+    },
+    {
+     "type": "point",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      "tau",
+      "k"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      1
+     ],
+     "to": [
+      "tau",
+      "k"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      1.2
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      "tau + 0.1",
+      "k + 0.2"
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      1,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "k"
+     ],
+     "to": [
+      "tau",
+      "k"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "tau",
+      0
+     ],
+     "to": [
+      "tau",
+      "k"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.35,
+      1
+     ],
+     "text": "p"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      "k"
+     ],
+     "text": "{{k}}p"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.3
+     ],
+     "text": "T"
+    },
+    {
+     "type": "text",
+     "at": [
+      "tau",
+      -0.3
+     ],
+     "text": "{{tau}}T"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "{{round(lk) - 15}}%",
+   "{{round(lk) - 5}}%",
+   "{{round(lk)}}%",
+   "{{round(100*(1 - 1/tau))}}%"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$pV = \\dfrac{m}{M}RT$ with fixed V: $m \\propto \\dfrac{p}{T}$",
+   "$\\dfrac{m_Y}{m_X} = \\dfrac{ {{k}}p/{{tau}}T}{p/T} = {{k/tau|sf(3)}}$",
+   "Leaked: $1 - {{k/tau|sf(3)}} = {{lk|sf(3)}}\\%$"
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

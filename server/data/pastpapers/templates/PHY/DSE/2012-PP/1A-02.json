@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A training pool B is located next to the main pool A. The training pool B has a smaller area and is shallower. If the pools are under the sunlight at the same time, which of the following statements about the rise in the water temperature of the two pools is correct? Assume that the initial water temperatures of the pools are the same.",
+  "choices": [
+   "The water temperature of training pool B rises faster because it is shallower.",
+   "The water temperature of training pool B rises faster because it has a smaller surface area.",
+   "The water temperature of main pool A rises faster because it is deeper.",
+   "The water temperature of main pool A rises faster because it has a larger surface area."
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The solar power received is proportional to the surface area A, and the mass of water is proportional to A × depth.",
+   "$\\dfrac{\\Delta T}{t} = \\dfrac{P}{mc} \\propto \\dfrac{A}{A d\\,c} = \\dfrac{1}{dc}$: the shallower pool B warms faster, whatever its area. A."
+  ]
+ },
+ "topics": [
+  "HG2"
+ ]
+}

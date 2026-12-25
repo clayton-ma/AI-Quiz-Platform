@@ -1,0 +1,41 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     18,
+     17.8,
+     3,
+     5.2,
+     9.5,
+     30,
+     2.8,
+     39.5
+    ]
+   },
+   "Tp": {
+    "expr": "a^1.5"
+   }
+  },
+  "original": {
+   "a": 18
+  },
+  "stem": "The average of the closest and farthest distances of a comet from the Sun is {{a}} AU. What is its orbital period?",
+  "choices": [
+   "{{a^(2/3)|sf(2)}} yr",
+   "{{a}} yr",
+   "{{Tp|sf(2)}} yr",
+   "{{(2*a)^1.5*0.926|sf(2)}} yr"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The average distance is the semi-major axis: $a = {{a}}$ AU.",
+   "Kepler’s third law in years and AU: $T^2 = a^3 \\Rightarrow T = {{a}}^{1.5} = {{Tp|sf(3)}}$ yr"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

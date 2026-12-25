@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ti": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "e1": {
+    "expr": "[4, 3, 5, 2, 3][ti]"
+   },
+   "e0": {
+    "expr": "[6, 5, 8, 6, 7][ti]"
+   },
+   "ke": {
+    "expr": "[3, 3, 4, 5, 5][ti]"
+   },
+   "p1": {
+    "expr": "[2, 2, 3, 4, 4][ti]"
+   },
+   "p2": {
+    "expr": "[3, 3, 4, 5, 5][ti]"
+   }
+  },
+  "original": {
+   "ti": 1
+  },
+  "constraints": [],
+  "stem": "The energy levels of a certain atom are 0, −{{e1}}E and −{{e0}}E (ground state). Which of these may undergo an inelastic collision with the atom in its ground state?\n(1) an electron with kinetic energy {{ke}}E\n(2) a photon with energy {{p1}}E\n(3) a photon with energy {{p2}}E",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Excitation energies from the ground state: {{e0 - e1}}E (to −{{e1}}E) and {{e0}}E (ionization).",
+   "(1) An electron can give part of its energy: {{ke}}E ≥ {{e0 - e1}}E, so it can excite the atom.",
+   "(2) A photon must be absorbed whole: {{p1}}E matches the {{e0 - e1}}E gap. (3) {{p2}}E matches no gap and is below {{e0}}E, so it is not absorbed. C."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

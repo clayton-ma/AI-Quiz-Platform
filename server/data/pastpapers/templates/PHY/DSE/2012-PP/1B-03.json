@@ -1,0 +1,280 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "mX": {
+    "choice": [
+     0.03,
+     0.05,
+     0.02,
+     0.04
+    ]
+   },
+   "mY": {
+    "choice": [
+     0.04,
+     0.06,
+     0.05,
+     0.03
+    ]
+   },
+   "vY": {
+    "choice": [
+     3,
+     2.5,
+     2,
+     3.5
+    ]
+   },
+   "d": {
+    "choice": [
+     1.2,
+     1,
+     1.5,
+     0.9
+    ]
+   },
+   "vX": {
+    "expr": "mY*vY/mX"
+   },
+   "h": {
+    "expr": "vX^2/(2*9.81)"
+   },
+   "tf": {
+    "expr": "d/vY"
+   },
+   "H": {
+    "expr": "0.5*9.81*tf^2"
+   }
+  },
+  "original": {
+   "mX": 0.03,
+   "mY": 0.04,
+   "vY": 3,
+   "d": 1.2
+  },
+  "constraints": [
+   "h >= 0.2 and h <= 1.5",
+   "H >= 0.3 and H <= 1.5"
+  ],
+  "stem": "A smooth curved rail PQR is fixed on a horizontal bench. P is at a height h above the bench surface. A small metal ball X of mass {{mX}} kg is released from rest at P. When ball X reaches R, it moves horizontally and collides head-on with another metal ball Y of mass {{mY}} kg which is initially at rest on the rail. Immediately after the collision, ball X comes to rest while ball Y moves off the bench horizontally with a speed of {{vY}} m s⁻¹. Neglect air resistance.",
+  "figure": {
+   "width": 320,
+   "equal": true,
+   "view": [
+    -0.4,
+    6.4,
+    -0.4,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       3.6,
+       0
+      ],
+      [
+       3.6,
+       1.3
+      ],
+      [
+       0,
+       1.3
+      ]
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      -0.2,
+      0
+     ],
+     "to": [
+      6.2,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.3 + 1.6*((2.4 - x)/2.2)^2",
+     "domain": [
+      0.2,
+      2.4
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2.4,
+      1.3
+     ],
+     "to": [
+      3.6,
+      1.3
+     ]
+    },
+    {
+     "type": "point",
+     "at": [
+      0.2,
+      2.9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      3.05
+     ],
+     "text": "P"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.2,
+      1.75
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.4,
+      1.55
+     ],
+     "text": "R"
+    },
+    {
+     "type": "circle",
+     "center": [
+      3.45,
+      1.42
+     ],
+     "r": 0.12
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      1.8
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      2.6
+     ],
+     "text": "X"
+    },
+    {
+     "type": "function",
+     "y": "1.3 - 1.3*((x - 3.6)/1.2)^2",
+     "domain": [
+      3.6,
+      4.8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.8,
+      -0.3
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.8,
+      0.6
+     ],
+     "text": "H"
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      -0.25
+     ],
+     "to": [
+      4.8,
+      -0.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      -0.3
+     ],
+     "text": "{{d}} m"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8,
+      0.6
+     ],
+     "text": "bench"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "What is the speed of ball X just before it collides with ball Y?",
+    "answer": "{{vX|sf(3)}} m s⁻¹",
+    "steps": [
+     "Momentum: ${{mX}}v = {{mY}} \\times {{vY}} \\Rightarrow v = {{vX|sf(3)}}$ m s⁻¹"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the value of h.",
+    "answer": "{{h|sf(3)}} m",
+    "steps": [
+     "$mgh = \\tfrac{1}{2}mv^2 \\Rightarrow h = \\dfrac{v^2}{2g} = \\dfrac{ {{vX|sf(3)}}^2}{2 \\times 9.81} = {{h|sf(3)}}$ m"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Ball Y lands on the ground at S which is at a horizontal distance of {{d}} m from the bench. Find the height H of the bench.",
+    "answer": "{{H|sf(3)}} m",
+    "steps": [
+     "Time of flight $t = \\dfrac{ {{d}} }{ {{vY}} } = {{tf|sf(3)}}$ s",
+     "$H = \\tfrac{1}{2}gt^2 = 0.5 \\times 9.81 \\times {{tf|sf(3)}}^2 = {{H|sf(3)}}$ m"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "Ball X is now released at Q such that ball Y moves off the bench horizontally with a smaller speed after collision. Would the time of flight of ball Y change? Explain briefly.",
+    "answer": "No. The time of flight depends only on the vertical motion: the vertical displacement H and the initial vertical velocity (zero) are unchanged.",
+    "steps": [
+     "The time of flight is unchanged.",
+     "It is independent of the horizontal speed: the vertical drop and the initial vertical velocity (zero) are the same."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM4",
+  "FM5"
+ ]
+}

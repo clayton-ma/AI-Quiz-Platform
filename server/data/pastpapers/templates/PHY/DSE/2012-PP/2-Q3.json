@@ -1,0 +1,115 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Aw": {
+    "choice": [
+     2,
+     1.5,
+     3,
+     2.5
+    ]
+   },
+   "To": {
+    "choice": [
+     36,
+     34,
+     33,
+     35
+    ]
+   },
+   "Ti": {
+    "choice": [
+     24,
+     25,
+     22
+    ]
+   },
+   "Cc": {
+    "choice": [
+     2.54,
+     3.5,
+     2,
+     3
+    ]
+   },
+   "tm": {
+    "choice": [
+     5,
+     10,
+     15
+    ]
+   }
+  },
+  "original": {
+   "Aw": 2,
+   "To": 36,
+   "Ti": 24,
+   "Cc": 2.54,
+   "tm": 5
+  },
+  "stem": "(a) The heat transfer through a window can be reduced by using double-glazed glass (two glass layers with air between). Single layer window: thickness 0.01 m, U-value 5.7 W m⁻² K⁻¹. Double-glazed window: thickness 0.03 m (0.01 m for each glass layer), U-value 2.8 W m⁻² K⁻¹. Both are made from the same type of glass.\n(b) An air-conditioner is installed in a room to keep the room cool. Its energy label shows: annual energy consumption (cooling) 1106 kWh based on 1200 hrs/yr operation; cooling capacity = {{Cc}} kW.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Suggest two reasons why the thermal transmittance of the double-glazed window is smaller than that of the single layer window.",
+    "answer": "The air layer between the panes is a very poor conductor (good insulator); the double-glazed window is thicker.",
+    "steps": [
+     "The trapped air has a much lower thermal conductivity than glass.",
+     "The double-glazed window is thicker overall."
+    ]
+   },
+   {
+    "label": "a(ii)(1)",
+    "marks": 1,
+    "text": "On a hot sunny afternoon, the temperatures outside and inside a room are {{To}}°C and {{Ti}}°C respectively. If the double-glazed window is used in the room and the area of the window is {{Aw}} m², estimate the rate of heat transfer due to conduction through this window.",
+    "answer": "{{2.8*Aw*(To - Ti)|sf(3)}} W",
+    "steps": [
+     "$\\dfrac{Q}{t} = UA\\Delta T = 2.8 \\times {{Aw}} \\times ({{To}} - {{Ti}}) = {{2.8*Aw*(To - Ti)|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "a(ii)(2)",
+    "marks": 2,
+    "text": "Briefly explain whether the actual rate of heat transfer will be higher or lower than your answer in part (1).",
+    "answer": "Higher: heat also enters by other means, e.g. radiation (sunlight) through the glass.",
+    "steps": [
+     "Heat is also transferred by radiation (sunlight passing through the window).",
+     "So the actual rate is higher."
+    ]
+   },
+   {
+    "label": "a(iii)",
+    "marks": 1,
+    "text": "Other than using double-glazed windows, suggest one method to reduce the heat flow through windows.",
+    "answer": "Use solar control (reflective) window film, or draw blinds/curtains.",
+    "steps": [
+     "e.g. stick solar control film on the window, or draw the blinds."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Briefly explain how the refrigerant in an air-conditioner absorbs heat from the room.",
+    "answer": "The refrigerant evaporates in the evaporator (indoors), absorbing latent heat of vaporization from the room air.",
+    "steps": [
+     "The liquid refrigerant evaporates in the indoor evaporator.",
+     "Evaporation takes in latent heat of vaporization from the room."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Estimate the amount of heat that can be removed from the room by the air-conditioner in {{tm}} minutes.",
+    "answer": "${{Cc*1e3*tm*60|sci(3)}}$ J",
+    "steps": [
+     "$Q = Pt = {{Cc}} \\times 10^{3} \\times {{tm}} \\times 60 = {{Cc*1e3*tm*60|sci(3)}}$ J"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

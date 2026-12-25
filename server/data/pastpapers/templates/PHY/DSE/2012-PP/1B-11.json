@@ -1,0 +1,85 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Th": {
+    "choice": [
+     136,
+     120,
+     150,
+     100
+    ]
+   },
+   "C0": {
+    "choice": [
+     1000,
+     800,
+     1200
+    ]
+   },
+   "bg": {
+    "choice": [
+     50,
+     40,
+     60
+    ]
+   },
+   "Cf": {
+    "choice": [
+     250,
+     200,
+     300
+    ]
+   },
+   "kk": {
+    "expr": "log(2)/Th"
+   },
+   "t": {
+    "expr": "Th*log((C0 - bg)/(Cf - bg))/log(2)"
+   }
+  },
+  "original": {
+   "Th": 136,
+   "C0": 1000,
+   "bg": 50,
+   "Cf": 250
+  },
+  "stem": "The decay of radioactive isotope protactinium-238 (²³⁸Pa) has a half-life of approximately {{Th}} s. A sample of ²³⁸Pa is put in front of a GM tube and the initial count rate is {{C0}} counts per minute. The background count rate is {{bg}} counts per minute.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "It is known that the decay of ²³⁸Pa does not emit γ radiation. Suggest a simple test to verify the radiation from ²³⁸Pa is β radiation but not α radiation.",
+    "answer": "Put the GM tube close to the sample and note the count rate; insert a sheet of paper between them (or move the tube more than 5 cm away): no significant drop shows there is no α. (A few mm of aluminium would then stop the β radiation.)",
+    "steps": [
+     "Place the GM tube close to the sample and note the count rate.",
+     "Insert a piece of paper (or move the tube beyond 5 cm in air).",
+     "The count rate shows no significant change: no α radiation, so the radiation is β."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Estimate the decay constant of ²³⁸Pa.",
+    "answer": "${{kk|sci(3)}}$ s⁻¹",
+    "steps": [
+     "$k = \\dfrac{\\ln 2}{t_{1/2}} = \\dfrac{\\ln 2}{ {{Th}} } = {{kk|sci(3)}}$ s⁻¹"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Hence, or otherwise, estimate the time taken for the count rate to drop to {{Cf}} counts per minute.",
+    "answer": "{{t|sf(3)}} s",
+    "steps": [
+     "Corrected count rates: ${{C0}} - {{bg}} = {{C0 - bg}}$ and ${{Cf}} - {{bg}} = {{Cf - bg}}$ counts min⁻¹",
+     "${{Cf - bg}} = {{C0 - bg}}e^{-kt} \\Rightarrow t = \\dfrac{1}{k}\\ln\\dfrac{ {{C0 - bg}} }{ {{Cf - bg}} } = {{t|sf(3)}}$ s"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "RN1",
+  "RN2"
+ ]
+}

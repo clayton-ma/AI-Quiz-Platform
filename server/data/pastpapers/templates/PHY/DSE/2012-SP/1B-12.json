@@ -1,0 +1,285 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "pz": {
+    "choice": [
+     1.5,
+     1.2,
+     2,
+     1.8
+    ]
+   },
+   "pa": {
+    "choice": [
+     3.8,
+     3.5,
+     4.2,
+     3
+    ]
+   },
+   "pl": {
+    "choice": [
+     25,
+     20,
+     18,
+     22
+    ]
+   },
+   "cz": {
+    "expr": "pz/1.9"
+   },
+   "ca": {
+    "expr": "pa/4.6"
+   },
+   "cl": {
+    "expr": "pl/8.4"
+   }
+  },
+  "original": {
+   "pz": 1.5,
+   "pa": 3.8,
+   "pl": 25
+  },
+  "stem": "Iris studies the lifetime of AA-size cells used to power a bulb. She connects a cell and a switch to the bulb and uses a voltage sensor (connected to a data-logger) to measure the voltage across the bulb. The bulb lights up as long as the voltage across it is above 0.6 V. From her graph of voltage against time, the voltage across the bulb falls below 0.6 V after about 1.9 hours for a zinc-carbon cell, 4.6 hours for an alkaline cell and 8.4 hours for a lithium cell.",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -1.2,
+    10.6,
+    -0.32,
+    1.35
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      1.25
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      10.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      1.3
+     ],
+     "text": "Voltage / V"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.6,
+      -0.25
+     ],
+     "text": "Time / hour"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.1
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.1
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.1
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      8,
+      -0.1
+     ],
+     "text": "8"
+    },
+    {
+     "type": "text",
+     "at": [
+      10,
+      -0.1
+     ],
+     "text": "10"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.2
+     ],
+     "text": "0.2"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.4
+     ],
+     "text": "0.4"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.6
+     ],
+     "text": "0.6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      0.8
+     ],
+     "text": "0.8"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      1
+     ],
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.45,
+      1.2
+     ],
+     "text": "1.2"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.6
+     ],
+     "to": [
+      10,
+      0.6
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "x < 1.9 ? 0.95 - 0.18*x : (x < 4.5 ? 0.61 - 0.17*(x - 1.9) : 0.12)",
+     "domain": [
+      0,
+      9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1.9,
+      0.27
+     ],
+     "text": "zinc-carbon"
+    },
+    {
+     "type": "function",
+     "y": "x < 4.3 ? 1.05 - 0.05*x : (x < 4.9 ? 0.835 - 0.95*(x - 4.3) : 0.1)",
+     "domain": [
+      0,
+      9
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0.75
+     ],
+     "text": "alkaline"
+    },
+    {
+     "type": "function",
+     "y": "x < 8.0 ? 1.08 - 0.02*x : (x < 9 ? 0.92 - 0.85*(x - 8) : 0.08)",
+     "domain": [
+      0,
+      10
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      6.5,
+      0.85
+     ],
+     "text": "lithium"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Draw a circuit diagram to illustrate how the apparatus is connected, using the symbol of a voltmeter (V) to denote the voltage sensor and the data-logger.",
+    "answer": "The cell, the switch and the bulb are connected in series in a single loop; the voltage sensor (V) is connected in parallel across the bulb.",
+    "steps": [
+     "Series loop: cell → switch → bulb → back to cell.",
+     "Voltage sensor connected across (in parallel with) the bulb."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "A salesman claims that the lifetime of a lithium cell for lighting up the bulb is five times that of an alkaline cell. Determine whether the claim is correct or not.",
+    "answer": "Not correct: 8.4/4.6 ≈ 1.8 times, not 5 times.",
+    "steps": [
+     "Lifetimes (voltage above 0.6 V): lithium ≈ 8.4 h, alkaline ≈ 4.6 h",
+     "$\\dfrac{8.4}{4.6} \\approx 1.8$, far less than 5. The claim is wrong."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "The prices per cell are: zinc-carbon $ {{pz}}, alkaline $ {{pa}}, lithium $ {{pl}}. Which type of cells is the best buy, in terms of the cost per hour for lighting up the bulb? Show your calculations.",
+    "answer": "{{cz <= ca and cz <= cl ? 'zinc-carbon' : (ca <= cl ? 'alkaline' : 'lithium')}}",
+    "steps": [
+     "zinc-carbon: $\\dfrac{ {{pz}} }{1.9} = {{cz|dp(2)}}$ $/h",
+     "alkaline: $\\dfrac{ {{pa}} }{4.6} = {{ca|dp(2)}}$ $/h",
+     "lithium: $\\dfrac{ {{pl}} }{8.4} = {{cl|dp(2)}}$ $/h",
+     "The lowest cost per hour: {{cz <= ca and cz <= cl ? 'zinc-carbon' : (ca <= cl ? 'alkaline' : 'lithium')}}."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "u": {
+    "choice": [
+     5,
+     4,
+     6
+    ]
+   },
+   "m": {
+    "choice": [
+     1.4,
+     1.5,
+     1.25,
+     1.6,
+     1.2
+    ]
+   },
+   "f": {
+    "expr": "u*m/(m - 1)"
+   }
+  },
+  "original": {
+   "u": 5,
+   "m": 1.4
+  },
+  "stem": "A drop of liquid is placed on a thin glass slide above a plastic ruler. Looking through the liquid drop, a magnified upright image of the number ‘9’ on the ruler is seen. On the graph paper (one large square = 5 mm), the object ‘9’ (10 mm tall) stands on the principal axis {{u}} mm from the liquid drop.",
+  "figure": {
+   "width": 340,
+   "equal": true,
+   "view": [
+    -31,
+    31,
+    -12,
+    18
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      -10
+     ],
+     "to": [
+      -30,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -25,
+      -10
+     ],
+     "to": [
+      -25,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -20,
+      -10
+     ],
+     "to": [
+      -20,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -15,
+      -10
+     ],
+     "to": [
+      -15,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -10,
+      -10
+     ],
+     "to": [
+      -10,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -5,
+      -10
+     ],
+     "to": [
+      -5,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -10
+     ],
+     "to": [
+      0,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      -10
+     ],
+     "to": [
+      5,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -10
+     ],
+     "to": [
+      10,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      15,
+      -10
+     ],
+     "to": [
+      15,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -10
+     ],
+     "to": [
+      20,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      25,
+      -10
+     ],
+     "to": [
+      25,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      30,
+      -10
+     ],
+     "to": [
+      30,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      -10
+     ],
+     "to": [
+      30,
+      -10
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      -5
+     ],
+     "to": [
+      30,
+      -5
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      0
+     ],
+     "to": [
+      30,
+      0
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      5
+     ],
+     "to": [
+      30,
+      5
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      10
+     ],
+     "to": [
+      30,
+      10
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -30,
+      15
+     ],
+     "to": [
+      30,
+      15
+     ],
+     "color": "#bbb"
+    },
+    {
+     "type": "segment",
+     "from": [
+      -31,
+      0
+     ],
+     "to": [
+      31,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -10
+     ],
+     "to": [
+      0,
+      15
+     ],
+     "width": 2
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-u",
+      0
+     ],
+     "to": [
+      "-u",
+      10
+     ],
+     "arrow": true,
+     "width": 2
+    },
+    {
+     "type": "text",
+     "at": [
+      "-u",
+      -2
+     ],
+     "text": "object"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -11.5
+     ],
+     "text": "liquid drop"
+    },
+    {
+     "type": "text",
+     "at": [
+      24,
+      2
+     ],
+     "text": "principal axis"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "A lens can be used to produce an image with the same nature as that produced by the liquid drop. State the type of lens and explain your answer.",
+    "answer": "A convex lens: only a convex lens can produce a magnified (upright, virtual) image.",
+    "steps": [
+     "The image is magnified, upright and virtual: produced by a convex lens with the object inside its focal length."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "The linear magnification of the number ‘9’ is {{m}}. Take the number ‘9’ as the object: locate the image of the object and find the focal length of the liquid drop by a construction ray. You may neglect the effect due to the thin glass slide.",
+    "answer": "Image: upright, {{10*m|sf(3)}} mm tall, {{u*m|sf(3)}} mm from the drop on the object’s side; focal length ≈ {{f|sf(3)}} mm",
+    "steps": [
+     "Virtual image on the same side: $v = {{m}} \\times {{u}} = {{u*m|sf(3)}}$ mm, height ${{m}} \\times 10 = {{10*m|sf(3)}}$ mm.",
+     "A ray from the top of the object parallel to the axis refracts at the drop; extended backwards it passes through the top of the image. Where the refracted ray crosses the axis is the focus.",
+     "Check: $\\dfrac{1}{f} = \\dfrac{1}{ {{u}} } - \\dfrac{1}{ {{u*m|sf(3)}} } \\Rightarrow f = {{f|sf(3)}}$ mm"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If the refractive index of the liquid becomes smaller, explain the change, if any, in the focal length of the liquid drop.",
+    "answer": "The focal length increases: rays parallel to the axis are bent less towards the axis, so they meet the axis farther away.",
+    "steps": [
+     "A smaller refractive index bends the rays less.",
+     "Parallel rays converge farther from the drop: a longer focal length."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about sound waves is/are correct?\n(1) Sound waves are longitudinal waves.\n(2) Sound waves are electromagnetic waves.\n(3) Sound waves cannot travel in a vacuum.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Sound is a longitudinal mechanical wave needing a medium. (1) and (3). D."
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following statements about an electric hotplate and an induction cooker is/are correct?\n(1) Both cookers make use of the heating effect of a current.\n(2) Only metal cooking pots can be used for both cookers.\n(3) In general, an induction cooker has a higher energy efficiency than an electric hotplate.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "(1) The hotplate’s element and the induced eddy currents in the pot both heat by current. Correct.",
+   "(2) A hotplate can heat any pot (e.g. glass). Wrong.",
+   "(3) An induction cooker heats the pot directly, wasting less heat. Correct. C."
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

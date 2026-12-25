@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which diagram shows the magnetic field pattern around a flat circular current-carrying coil, in the plane perpendicular to the coil through its centre (current out of the paper on the left, into the paper on the right)?\nA: closed loops around each wire, joining into lines that pass straight through the centre; B: lines curving outward from the wires, away from the centre; C: lines running from one wire to the other; D: loops that enclose both wires together.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Near each wire the field lines are circles around it; between the wires the fields add along the axis, giving almost straight lines through the centre. A."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

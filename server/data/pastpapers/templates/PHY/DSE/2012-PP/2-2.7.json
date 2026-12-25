@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V": {
+    "choice": [
+     76,
+     50,
+     100,
+     60,
+     80,
+     120
+    ]
+   },
+   "lam": {
+    "expr": "6.63e-34/sqrt(2*9.11e-31*1.6e-19*V*1e3)"
+   }
+  },
+  "original": {
+   "V": 76
+  },
+  "stem": "Estimate the wavelength of electrons when they are accelerated in a transmission electron microscope (TEM) with a voltage of {{V}} kV.",
+  "choices": [
+   "$ {{6.63e-34/(9.11e-31*3e8)|sci(2)}} $ m",
+   "$ {{lam|sci(2)}} $ m",
+   "$ {{lam*sqrt(1000)|sci(2)}} $ m",
+   "$ {{lam*2155|sci(2)}} $ m"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$eV = \\dfrac{p^2}{2m} \\Rightarrow \\lambda = \\dfrac{h}{\\sqrt{2meV}}$",
+   "$\\lambda = \\dfrac{6.63 \\times 10^{-34}}{\\sqrt{2(9.11 \\times 10^{-31})(1.6 \\times 10^{-19})({{V}} \\times 10^{3})}} = {{lam|sci(2)}}$ m",
+   "(C uses V in kV instead of V; A is h/(m_e c).)"
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which statements about Radionuclide Imaging (RNI) are correct?\n(1) The image resolution of a radionuclide image is far worse than that of an X-ray image.\n(2) RNI relies on its ability for the study of function rather than structure.\n(3) A bone scan that shows a hot spot (i.e. intense increase uptake of tracer) in the bone reveals the existence of a tumour.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "(1) and (2) are correct: RNI gives poor resolution but shows physiological function.",
+   "(3) A hot spot shows increased activity, which may be a fracture, infection or arthritis, not necessarily a tumour. A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

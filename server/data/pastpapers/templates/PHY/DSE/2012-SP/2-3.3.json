@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "E": {
+    "choice": [
+     200,
+     190,
+     210,
+     180
+    ]
+   },
+   "P": {
+    "choice": [
+     1000,
+     500,
+     1200,
+     800,
+     2000
+    ]
+   },
+   "m": {
+    "expr": "P*1e6/(E*1.6e-13)*235*1.66e-27"
+   }
+  },
+  "original": {
+   "E": 200,
+   "P": 1000
+  },
+  "stem": "If each fission of uranium-235 liberates {{E}} MeV of energy, how much uranium-235 must undergo fission per second to generate a power of {{P}} MW?",
+  "choices": [
+   "${{m*1.64e-19|sci(2)}}$ kg",
+   "${{m*1.8e-5|sci(2)}}$ kg",
+   "${{m*4.26e-3|sci(2)}}$ kg",
+   "${{m|sci(2)}}$ kg"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Fissions per second: $N = \\dfrac{ {{P}} \\times 10^6}{ {{E}} \\times 1.6 \\times 10^{-13}} = {{P*1e6/(E*1.6e-13)|sci(3)}}$",
+   "Mass of one U-235 atom $= 235 \\times 1.66 \\times 10^{-27} = 3.90 \\times 10^{-25}$ kg",
+   "$m = {{P*1e6/(E*1.6e-13)|sci(3)}} \\times 3.90 \\times 10^{-25} = {{m|sci(2)}}$ kg"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

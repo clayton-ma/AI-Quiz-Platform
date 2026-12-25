@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Kelvin is standing on a balance inside a lift. The readings of the balance are R₁ when the lift moves upwards with a uniform speed, R₂ when it moves downwards with a uniform speed, and R₃ when it moves upwards with an acceleration. Which relationship is correct?",
+  "choices": [
+   "$R_1 = R_2 > R_3$",
+   "$R_3 > R_1 = R_2$",
+   "$R_1 > R_2 > R_3$",
+   "$R_3 > R_1 > R_2$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "At uniform velocity (up or down) R = mg: R₁ = R₂.",
+   "Accelerating upward: R − mg = ma, so R₃ > mg. B."
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

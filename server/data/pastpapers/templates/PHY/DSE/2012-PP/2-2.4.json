@@ -1,0 +1,32 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "k": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "original": {
+   "k": 2
+  },
+  "stem": "The de Broglie wavelength of a particle at speed v is λ. If the speed of the particle is {{k == 2 ? 'doubled' : k == 3 ? 'tripled' : 'increased four times'}}, the de Broglie wavelength is",
+  "choices": [
+   "λ / {{k^2}}",
+   "λ / {{k}}",
+   "λ",
+   "{{k}}λ"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\lambda = \\dfrac{h}{mv} \\propto \\dfrac{1}{v}$: speed ×{{k}} gives $\\lambda/{{k}}$. B."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

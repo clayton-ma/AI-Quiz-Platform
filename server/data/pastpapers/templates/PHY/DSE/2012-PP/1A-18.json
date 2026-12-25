@@ -1,0 +1,371 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Two pulses, X (a trough, nearer the wall) and Y (a crest), are travelling to the right along a string which is fixed at one end to the wall. Which of the following is a possible waveform of the string after the two pulses reflect?\nA: Y trough farther from the wall, X crest nearer; B: Y crest farther, X trough nearer; C: X crest farther from the wall, Y trough nearer; D: X trough farther, Y crest nearer. (All moving to the left.)",
+  "figure": {
+   "width": 440,
+   "equal": true,
+   "view": [
+    -0.8,
+    17.2,
+    -1.4,
+    1.9
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1.5
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0
+     ],
+     "to": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3,
+      0
+     ],
+     "to": [
+      3.6,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.6,
+      -1.2
+     ],
+     "to": [
+      3.6,
+      1.3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + -1*0.8*sin(pi*(x - 0.6)/0.8)",
+     "domain": [
+      0.6,
+      1.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -1.1
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "function",
+     "y": "0 + 1*0.8*sin(pi*(x - 2.2)/0.8)",
+     "domain": [
+      2.2,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1.1
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.1000000000000005,
+      1.5
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0
+     ],
+     "to": [
+      5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      5.800000000000001,
+      0
+     ],
+     "to": [
+      6.6000000000000005,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      7.4,
+      0
+     ],
+     "to": [
+      8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -1.2
+     ],
+     "to": [
+      8,
+      1.3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + 1*0.8*sin(pi*(x - 5)/0.8)",
+     "domain": [
+      5,
+      5.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      1.1
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "function",
+     "y": "0 + -1*0.8*sin(pi*(x - 6.6000000000000005)/0.8)",
+     "domain": [
+      6.6000000000000005,
+      7.4
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      -1.1
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.5,
+      1.5
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.8,
+      0
+     ],
+     "to": [
+      9.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10.200000000000001,
+      0
+     ],
+     "to": [
+      11,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      11.8,
+      0
+     ],
+     "to": [
+      12.4,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      12.4,
+      -1.2
+     ],
+     "to": [
+      12.4,
+      1.3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + 1*0.8*sin(pi*(x - 9.4)/0.8)",
+     "domain": [
+      9.4,
+      10.200000000000001
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      9.8,
+      1.1
+     ],
+     "text": "X"
+    },
+    {
+     "type": "function",
+     "y": "0 + -1*0.8*sin(pi*(x - 11)/0.8)",
+     "domain": [
+      11,
+      11.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      11.4,
+      -1.1
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.899999999999999,
+      1.5
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      0
+     ],
+     "to": [
+      13.799999999999999,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      14.6,
+      0
+     ],
+     "to": [
+      15.399999999999999,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      16.2,
+      0
+     ],
+     "to": [
+      16.8,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      16.8,
+      -1.2
+     ],
+     "to": [
+      16.8,
+      1.3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0 + -1*0.8*sin(pi*(x - 13.799999999999999)/0.8)",
+     "domain": [
+      13.799999999999999,
+      14.6
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      14.2,
+      -1.1
+     ],
+     "text": "X"
+    },
+    {
+     "type": "function",
+     "y": "0 + 1*0.8*sin(pi*(x - 15.399999999999999)/0.8)",
+     "domain": [
+      15.399999999999999,
+      16.2
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      15.799999999999999,
+      1.1
+     ],
+     "text": "Y"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "At a fixed end each pulse is reflected inverted: trough X becomes a crest and crest Y becomes a trough.",
+   "X reaches the wall first, so after reflection it travels ahead (farther from the wall) and Y follows behind it, nearer the wall. C."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

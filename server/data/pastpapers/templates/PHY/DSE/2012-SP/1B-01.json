@@ -1,0 +1,74 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "V0": {
+    "choice": [
+     0.01,
+     0.02,
+     0.015
+    ]
+   },
+   "p0": {
+    "choice": [
+     100,
+     120,
+     90,
+     150
+    ]
+   },
+   "k": {
+    "choice": [
+     2,
+     3,
+     1.5,
+     2.5
+    ]
+   },
+   "p1": {
+    "expr": "p0/k"
+   }
+  },
+  "original": {
+   "V0": 0.01,
+   "p0": 100,
+   "k": 2
+  },
+  "stem": "A balloon containing {{V0}} m³ of gas at a pressure of {{p0}} kPa is placed inside a chamber connected to a vacuum pump. Air is slowly pumped out from the chamber while the temperature remains unchanged.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Explain, in terms of molecular motion, how the gas inside the balloon exerts a pressure on its inner surface.",
+    "answer": "The gas molecules move randomly and collide with the inner surface; each collision changes the molecule’s momentum, so the wall exerts a force on it and, by Newton’s third law, the molecules exert a force (per unit area: pressure) on the wall.",
+    "steps": [
+     "Molecules are in constant random motion and keep hitting the inner surface of the balloon.",
+     "Each collision reverses the momentum normal to the surface, so a force acts on the surface. Force per unit area is the pressure."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the final pressure inside the balloon when its volume becomes {{k}} times the original volume.",
+    "answer": "{{p1|sf(3)}} kPa",
+    "steps": [
+     "Boyle’s law (constant T): $p_1V_1 = p_2V_2$",
+     "$p_2 = \\dfrac{ {{p0}} \\times {{V0}} }{ {{k*V0}} } = {{p1|sf(3)}}$ kPa"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Sketch a graph to show the relationship between the pressure p inside the balloon and the volume V of the balloon.",
+    "answer": "A smooth curve (hyperbola) with p decreasing as V increases, passing through ({{V0}} m³, {{p0}} kPa) and ({{k*V0}} m³, {{p1|sf(3)}} kPa); pV is constant.",
+    "steps": [
+     "$pV = {{p0*V0|sf(3)}}$ kPa m³ is constant, so p is inversely proportional to V.",
+     "The graph is a curve falling as V increases, through ({{V0}}, {{p0}}) and ({{k*V0}}, {{p1|sf(3)}}), never meeting the axes."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "HG4"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m0": {
+    "choice": [
+     5.7,
+     4.8,
+     6.4,
+     8,
+     3.6
+    ]
+   },
+   "t": {
+    "choice": [
+     4,
+     3,
+     5,
+     2
+    ]
+   },
+   "m": {
+    "expr": "m0*0.5^(t/6)"
+   }
+  },
+  "original": {
+   "m0": 5.7,
+   "t": 4
+  },
+  "stem": "The half-life of Tc-99m is 6 hours. A patient is given an injection containing ${{m0}} \\times 10^{-18}$ kg of Tc-99m and the scan is taken {{t}} hours after the injection. Calculate how much Tc-99m remains undecayed when the scan is taken.",
+  "choices": [
+   "${{m0/2|sf(2)}} \\times 10^{-18}$ kg",
+   "${{m*0.917|sf(2)}} \\times 10^{-18}$ kg",
+   "${{m|sf(2)}} \\times 10^{-18}$ kg",
+   "${{m0*(1 - t/12)|sf(2)}} \\times 10^{-18}$ kg"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$m = m_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = {{m0}} \\times 10^{-18} \\times \\left(\\tfrac{1}{2}\\right)^{ {{t}}/6}$",
+   "$= {{m|sf(3)}} \\times 10^{-18}$ kg"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

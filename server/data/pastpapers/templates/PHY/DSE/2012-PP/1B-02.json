@@ -1,0 +1,220 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "choice": [
+     4,
+     5,
+     3,
+     6
+    ]
+   },
+   "v": {
+    "choice": [
+     3,
+     2,
+     4,
+     2.5
+    ]
+   },
+   "ta": {
+    "choice": [
+     2,
+     1.5,
+     2.5
+    ]
+   },
+   "a": {
+    "expr": "v/ta"
+   }
+  },
+  "original": {
+   "m": 4,
+   "v": 3,
+   "ta": 2
+  },
+  "stem": "A parcel of mass {{m}} kg is being raised from the ground by a light string connected to a motor at the rooftop of a building. The speed-time graph of the parcel for the first 5 s is shown: the speed rises uniformly from 0 to {{v}} m s⁻¹ in the first {{ta}} s and then stays at {{v}} m s⁻¹ until t = 5 s. Neglect air resistance.",
+  "figure": {
+   "width": 260,
+   "equal": false,
+   "view": [
+    -0.8,
+    6.4,
+    -0.8,
+    5.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      4.8
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.4,
+      5
+     ],
+     "text": "v / m s⁻¹"
+    },
+    {
+     "type": "text",
+     "at": [
+      6,
+      -0.45
+     ],
+     "text": "t / s"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.25,
+      -0.3
+     ],
+     "text": "0"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "ta",
+      "v"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ta",
+      "v"
+     ],
+     "to": [
+      5,
+      "v"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      "v"
+     ],
+     "to": [
+      "ta",
+      "v"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "ta",
+      0
+     ],
+     "to": [
+      "ta",
+      "v"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      5,
+      0
+     ],
+     "to": [
+      5,
+      "v"
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      "v"
+     ],
+     "text": "{{v}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      "ta",
+      -0.4
+     ],
+     "text": "{{ta}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      5,
+      -0.4
+     ],
+     "text": "5"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the tension in the string at time t = 1 s.",
+    "answer": "{{m*(9.81 + a)|sf(3)}} N",
+    "steps": [
+     "$a = \\dfrac{ {{v}} }{ {{ta}} } = {{a|sf(3)}}$ m s⁻²",
+     "$T - mg = ma \\Rightarrow T = {{m}}(9.81 + {{a|sf(3)}}) = {{m*(9.81 + a)|sf(3)}}$ N"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Calculate the output power of the motor between t = {{ta}} s and 5 s.",
+    "answer": "{{m*9.81*v|sf(3)}} W",
+    "steps": [
+     "At constant speed, $T = mg = {{m*9.81|sf(4)}}$ N",
+     "$P = Fv = {{m*9.81|sf(4)}} \\times {{v}} = {{m*9.81*v|sf(3)}}$ W"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "At t = 5 s, the string suddenly breaks. Describe the subsequent motion of the parcel.",
+    "answer": "It continues to rise, decelerating at g, comes to rest momentarily, then falls freely under gravity (accelerating at g) to the ground.",
+    "steps": [
+     "The parcel is moving up at {{v}} m s⁻¹, so it first rises, slowing down at g, and comes to rest momentarily.",
+     "It then falls freely with acceleration g."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "FM2",
+  "FM3",
+  "FM4"
+ ]
+}

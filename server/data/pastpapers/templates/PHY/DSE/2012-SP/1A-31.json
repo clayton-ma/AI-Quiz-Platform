@@ -1,0 +1,202 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The figure shows conducting rods PQ (on the right; P at the bottom, Q at the top) and RS (on the left; R at the top, S at the bottom) placed on two smooth, parallel, horizontal conducting rails. A uniform magnetic field is directed into the plane of the paper. PQ is given an initial velocity to the right and left to roll. Which statement is INCORRECT?",
+  "figure": {
+   "width": 280,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.2,
+    -0.6,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      2.6
+     ],
+     "to": [
+      6,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0.4
+     ],
+     "to": [
+      6,
+      0.4
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       1.4,
+       0.1
+      ],
+      [
+       1.6,
+       0.1
+      ],
+      [
+       1.6,
+       2.9
+      ],
+      [
+       1.4,
+       2.9
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       3.9,
+       0.1
+      ],
+      [
+       4.1,
+       0.1
+      ],
+      [
+       4.1,
+       2.9
+      ],
+      [
+       3.9,
+       2.9
+      ]
+     ],
+     "fill": "#999"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      3.2
+     ],
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.25
+     ],
+     "text": "S"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      3.2
+     ],
+     "text": "Q"
+    },
+    {
+     "type": "text",
+     "at": [
+      4,
+      -0.25
+     ],
+     "text": "P"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      1.5
+     ],
+     "to": [
+      5.4,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      0.9
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.5,
+      2.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      0.9
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.75,
+      2.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      0.9
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.2,
+      2.1
+     ],
+     "text": "×"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.6,
+      1.5
+     ],
+     "text": "B"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "The induced current is in the direction PQRS.",
+   "The magnetic force acting on rod PQ is towards the left.",
+   "Rod RS starts moving towards the right.",
+   "Rod PQ moves with a uniform speed."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Right-hand rule: in PQ moving right with B into the paper the current flows from P to Q, around Q → R → S → P. A is correct.",
+   "Lenz’s law: the force on PQ opposes its motion (left). B correct. RS (current downward) feels a force to the right. C correct.",
+   "PQ is slowed down by the magnetic force, so its speed is not uniform. D is incorrect."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

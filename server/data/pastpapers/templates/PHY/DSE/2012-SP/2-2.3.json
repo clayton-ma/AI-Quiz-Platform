@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The ionization potential of a hydrogen atom is 13.6 V. How much energy is required to excite an electron from the ground state to the first excited state in a hydrogen atom?",
+  "choices": [
+   "10.2 eV",
+   "6.8 eV",
+   "3.4 eV",
+   "1.9 eV"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$E_n = -\\dfrac{13.6}{n^2}$ eV: $E_1 = -13.6$ eV, $E_2 = -3.4$ eV",
+   "$\\Delta E = -3.4 - (-13.6) = 10.2$ eV"
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

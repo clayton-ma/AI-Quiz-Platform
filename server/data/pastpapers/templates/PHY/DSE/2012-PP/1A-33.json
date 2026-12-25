@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A square metal frame of side length L is placed inside a uniform magnetic field B (into the paper), perpendicular to the field. What is the change in magnetic flux through the frame when it is rotated about the axis XY (in its plane) by 90° and 180° respectively?",
+  "table": {
+   "header": [
+    "",
+    "90°",
+    "180°"
+   ],
+   "rows": [
+    [
+     "A.",
+     "0",
+     "0"
+    ],
+    [
+     "B.",
+     "0",
+     "2BL²"
+    ],
+    [
+     "C.",
+     "BL²",
+     "0"
+    ],
+    [
+     "D.",
+     "BL²",
+     "2BL²"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Initial flux $\\Phi = BL^2$. After 90° the frame is parallel to B: $\\Phi = 0$, change $BL^2$.",
+   "After 180° the flux is $-BL^2$: change $2BL^2$. D."
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "fA": {
+    "choice": [
+     1000,
+     750,
+     610,
+     1300,
+     1600
+    ]
+   },
+   "fF": {
+    "choice": [
+     94,
+     99,
+     105,
+     88
+    ]
+   }
+  },
+  "original": {
+   "fA": 1000,
+   "fF": 94
+  },
+  "stem": "The display panel of a radio shows the broadcasting frequencies of two radio channels: channel R₁ on the AM band at {{fA}} kHz and channel R₂ on the FM band at {{fF}} MHz. Given: speed of electromagnetic waves = 3.00 × 10⁸ m s⁻¹",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the wavelength of the radio waves used by channel R₁.",
+    "answer": "{{3e5/fA|sf(3)}} m",
+    "steps": [
+     "$\\lambda = \\dfrac{c}{f} = \\dfrac{3.00 \\times 10^8}{ {{fA}} \\times 10^3} = {{3e5/fA|sf(3)}}$ m"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Anita’s house is surrounded by hills and at her house, the reception of one of the two radio channels is better. For which radio channel is the reception better? Explain your answer.",
+    "answer": "R₁. Its wavelength ({{3e5/fA|sf(3)}} m) is much longer than that of R₂ ({{300/fF|sf(3)}} m), so it diffracts more round the hills.",
+    "steps": [
+     "R₂: $\\lambda = \\dfrac{3.00 \\times 10^8}{ {{fF}} \\times 10^6} = {{300/fF|sf(3)}}$ m, much shorter than R₁’s.",
+     "The longer the wavelength compared with the size of the obstacle, the more the wave diffracts. R₁ (AM) bends round the hills, so its reception is better."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM4"
+ ]
+}

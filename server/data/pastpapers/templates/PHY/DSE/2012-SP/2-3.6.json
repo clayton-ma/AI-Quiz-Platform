@@ -1,0 +1,45 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "S": {
+    "choice": [
+     1367,
+     1360,
+     1370,
+     1350
+    ]
+   },
+   "d": {
+    "choice": [
+     1.5,
+     1.49,
+     1.52
+    ]
+   },
+   "Pw": {
+    "expr": "S*4*pi*(d*1e11)^2"
+   }
+  },
+  "original": {
+   "S": 1367,
+   "d": 1.5
+  },
+  "stem": "The solar constant is {{S}} W m⁻² (power per unit area from the Sun reaching the outer atmosphere) and the Earth-Sun distance is ${{d*1e11|sci(3)}}$ m (i.e. 1 AU). Estimate the total radiation power of the Sun.",
+  "choices": [
+   "${{Pw|sci(2)}}$ W",
+   "${{Pw*0.0828|sci(2)}}$ W",
+   "${{Pw*0.0595|sci(2)}}$ W",
+   "${{Pw/(16*pi)|sci(2)}}$ W"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The Sun’s power spreads over a sphere of radius 1 AU: $P = S \\times 4\\pi d^2$",
+   "$= {{S}} \\times 4\\pi({{d*1e11|sci(3)}})^2 = {{Pw|sci(2)}}$ W"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

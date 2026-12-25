@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of these is a nuclear fusion reaction?",
+  "choices": [
+   "$^{235}_{92}\\mathrm{U} + \\mathrm{n} \\rightarrow ^{144}_{56}\\mathrm{Ba} + ^{90}_{36}\\mathrm{Kr} + 2\\mathrm{n}$",
+   "$^{2}_{1}\\mathrm{H} + ^{3}_{1}\\mathrm{H} \\rightarrow ^{4}_{2}\\mathrm{He} + \\mathrm{n}$",
+   "$^{14}_{7}\\mathrm{N} + \\mathrm{n} \\rightarrow ^{14}_{6}\\mathrm{C} + ^{1}_{1}\\mathrm{H}$",
+   "$^{238}_{92}\\mathrm{U} \\rightarrow ^{234}_{90}\\mathrm{Th} + \\alpha$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Fusion joins two light nuclei into a heavier one: deuterium + tritium → helium. B. (A is fission, C a transmutation, D α decay.)"
+  ]
+ },
+ "topics": [
+  "RN2"
+ ]
+}

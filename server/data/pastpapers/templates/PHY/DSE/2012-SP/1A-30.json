@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A student wants to measure the resistance of a resistor R and sets up a circuit with a battery box, a switch, a rheostat, an ammeter and a voltmeter: the battery’s positive terminal is wired to the ammeter’s negative terminal, and the voltmeter’s leads go from one side of R to the far side of the rheostat. The student made which of these mistakes setting up the circuit?\n(1) The polarity of the ammeter was reversed.\n(2) The polarity of the voltmeter was reversed.\n(3) The voltmeter was connected across both R and the rheostat.",
+  "choices": [
+   "(1) only",
+   "(2) only",
+   "(1) and (3) only",
+   "(2) and (3) only"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Current enters the ammeter at its − terminal: its polarity is reversed. (1).",
+   "The voltmeter measures the p.d. across R and the rheostat together, not across R alone. (3). C."
+  ]
+ },
+ "topics": [
+  "EM2"
+ ]
+}

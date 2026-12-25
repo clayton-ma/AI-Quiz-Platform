@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Lx": {
+    "choice": [
+     45,
+     60,
+     30,
+     90,
+     75
+    ]
+   },
+   "A": {
+    "choice": [
+     2,
+     4,
+     6
+    ]
+   }
+  },
+  "original": {
+   "Lx": 45,
+   "A": 2
+  },
+  "stem": "String XY is fixed at both ends. The distance between X and Y is {{Lx}} cm. Two identical sinusoidal waves travel along XY in opposite directions and form a stationary wave with three loops; P is an antinode. The figure shows the string when P is {{A}} mm, its maximum displacement, from the equilibrium position. What is the amplitude and wavelength of each of the travelling waves on the string?",
+  "table": {
+   "header": [
+    "",
+    "Amplitude",
+    "Wavelength"
+   ],
+   "rows": [
+    [
+     "A.",
+     "{{A/2}} mm",
+     "{{Lx*2/3}} cm"
+    ],
+    [
+     "B.",
+     "{{A/2}} mm",
+     "{{Lx/3}} cm"
+    ],
+    [
+     "C.",
+     "{{A}} mm",
+     "{{Lx*2/3}} cm"
+    ],
+    [
+     "D.",
+     "{{A}} mm",
+     "{{Lx/3}} cm"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "At an antinode the two waves add: 2a = {{A}} mm, so each travelling wave has amplitude {{A/2}} mm.",
+   "Three loops = $1.5\\lambda = {{Lx}}$ cm $\\Rightarrow \\lambda = {{Lx*2/3}}$ cm. A."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}

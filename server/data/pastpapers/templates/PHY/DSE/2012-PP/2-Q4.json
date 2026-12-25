@@ -1,0 +1,100 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     3,
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "n": 3
+  },
+  "stem": "The table below shows the linear attenuation coefficient, µ, of X-rays for different tissues.",
+  "table": {
+   "header": [
+    "Tissue",
+    "bone",
+    "liver",
+    "muscle",
+    "lung",
+    "air"
+   ],
+   "rows": [
+    [
+     "Linear attenuation coefficient / cm⁻¹",
+     "4.00",
+     "0.85",
+     "0.84",
+     "0.20",
+     "0.10"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Suggest one reason to explain why the linear attenuation coefficient of the lung is smaller than that of the liver.",
+    "answer": "The lung is filled with air: it has a much lower density.",
+    "steps": [
+     "The lung contains mostly air, so its density is low."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Show that the half-value thickness = ln 2 / µ.",
+    "answer": "I₀/2 = I₀e^(−µx½) ⇒ e^(µx½) = 2 ⇒ x½ = ln 2 / µ",
+    "steps": [
+     "$I = I_0e^{-\\mu x}$; at the half-value thickness $\\dfrac{I_0}{2} = I_0e^{-\\mu x_{1/2}}$",
+     "$e^{\\mu x_{1/2}} = 2 \\Rightarrow x_{1/2} = \\dfrac{\\ln 2}{\\mu}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "The intensity of a beam of X-ray drops to 1/{{2^n}} of its initial value after passing through a lung. Estimate the thickness of the lung.",
+    "answer": "{{n*log(2)/0.2|sf(3)}} cm",
+    "steps": [
+     "1/{{2^n}} is ${{n}}$ half-value thicknesses: $x = {{n}} \\times \\dfrac{\\ln 2}{0.20} = {{n*log(2)/0.2|sf(3)}}$ cm"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 2,
+    "text": "In an X-ray radiographic image of a patient’s chest, explain why the bones appear white in colour.",
+    "answer": "Bone has a high linear attenuation coefficient, so very little X-ray passes through to blacken the film: those regions stay white.",
+    "steps": [
+     "Bone has a high attenuation coefficient: little X-ray gets through.",
+     "The film behind the bone is hardly exposed, so it looks white."
+    ]
+   },
+   {
+    "label": "e",
+    "marks": 2,
+    "text": "Artificial contrast medium is sometimes used to highlight an organ in X-ray radiographic imaging. Suggest two properties that an artificial contrast medium should have.",
+    "answer": "A high linear attenuation coefficient (high atomic number); non-toxic / easily excreted, causing no adverse reaction.",
+    "steps": [
+     "High attenuation coefficient, to contrast with soft tissue.",
+     "Non-toxic and easily removed from the body."
+    ]
+   },
+   {
+    "label": "f",
+    "marks": 1,
+    "text": "Suggest one advantage of X-ray radiographic imaging over CT scan.",
+    "answer": "Lower radiation dose to the patient (or: faster, cheaper, more widely available).",
+    "steps": [
+     "Any one: less radiation dose; quick; cheap; widely available."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

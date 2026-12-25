@@ -1,0 +1,42 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Ignition coil. An ignition coil is used to produce sparks from the battery of a car to ignite the fuel in the engine. It produces high-voltage pulses from a low-voltage d.c. supply. It consists of two coils of insulated copper wire wound around a common iron core. The primary coil is made from relatively few (tens or hundreds) turns of thick copper wire; the secondary coil typically consists of many (thousands) turns of thin copper wire. When an electric current is passed through the primary coil, a magnetic field is created; the iron core guides most of it to the secondary coil. When the current in the primary coil is suddenly interrupted, a high voltage pulse of many thousand volts is developed across the secondary coil, often sufficient to produce a spark.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Explain why a voltage is developed across the secondary coil when the current in the primary coil is suddenly interrupted.",
+    "answer": "The magnetic field (flux) through the secondary coil changes (collapses), so an e.m.f. is induced across it (electromagnetic induction).",
+    "steps": [
+     "Interrupting the primary current makes the magnetic flux linking the secondary coil change rapidly.",
+     "By Faraday’s law an e.m.f. is induced across the secondary coil."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Suggest two reasons why the voltage developed across the secondary coil is very large.",
+    "answer": "The secondary has far more turns than the primary; the flux collapses in a very short time (very large rate of change of flux).",
+    "steps": [
+     "Many more turns in the secondary coil.",
+     "A very large rate of change of flux, as the current is cut off very quickly."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Explain why thick wire should be used to construct the primary coil.",
+    "answer": "Thick wire has a small resistance, so the primary current is large and the magnetic field (and its change) is strong, giving a large induced voltage.",
+    "steps": [
+     "Thick wire has a smaller resistance.",
+     "So the primary current is larger.",
+     "A larger current gives a stronger magnetic field, hence a larger change of flux and a larger secondary voltage."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "EM4"
+ ]
+}

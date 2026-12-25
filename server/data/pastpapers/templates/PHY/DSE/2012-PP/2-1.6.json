@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "American astronomer Hubble discovered that the recession velocities v of galaxies are proportional to their distances d from the Earth, v = Hd, where H is the Hubble constant. Which of the following is not a unit of the Hubble constant?",
+  "choices": [
+   "km s⁻¹ Mpc⁻¹",
+   "m s⁻¹ ly⁻¹",
+   "s",
+   "s⁻¹"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "H = v/d has units of speed ÷ distance, e.g. km s⁻¹ Mpc⁻¹ or m s⁻¹ ly⁻¹, which reduce to s⁻¹.",
+   "The second (s) is not a unit of H. C."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

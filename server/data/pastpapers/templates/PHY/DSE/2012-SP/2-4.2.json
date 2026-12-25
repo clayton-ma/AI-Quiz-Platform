@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of these contribute to the attenuation of ultrasound when it passes through body tissues?\n(1) interference\n(2) scattering\n(3) absorption",
+  "choices": [
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Attenuation is due to absorption (energy converted to heat) and scattering (also reflection). Interference does not remove energy from the beam overall. B."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

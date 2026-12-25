@@ -1,0 +1,39 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "choice": [
+     0.314,
+     0.287,
+     0.545,
+     0.772,
+     0.379,
+     0.258
+    ]
+   },
+   "d": {
+    "expr": "3.26/p"
+   }
+  },
+  "original": {
+   "p": 0.314
+  },
+  "stem": "In 1838, German astronomer Bessel announced that the parallax of 61 Cygni is {{p}} arcseconds. What is the distance of 61 Cygni from the Earth according to Bessel’s measurement? (1 pc = 3.26 ly)",
+  "choices": [
+   "{{1/(3.26*p)|sf(2)}} ly",
+   "{{3.26*p|sf(3)}} ly",
+   "{{1/p|sf(3)}} ly",
+   "{{d|sf(4)}} ly"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$d = \\dfrac{1}{p} = \\dfrac{1}{ {{p}} } = {{1/p|sf(4)}}$ pc",
+   "$= {{1/p|sf(4)}} \\times 3.26 = {{d|sf(4)}}$ ly"
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

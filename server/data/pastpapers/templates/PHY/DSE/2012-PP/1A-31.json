@@ -1,0 +1,231 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I": {
+    "choice": [
+     1,
+     2,
+     1.5,
+     0.8
+    ]
+   },
+   "Lr": {
+    "choice": [
+     0.5,
+     0.4,
+     0.6
+    ]
+   },
+   "B": {
+    "choice": [
+     5,
+     4,
+     8
+    ]
+   },
+   "th": {
+    "choice": [
+     30,
+     40,
+     50,
+     20
+    ]
+   },
+   "F": {
+    "expr": "B*1e-3*I*Lr*sind(th)"
+   },
+   "Fc": {
+    "expr": "B*1e-3*I*Lr*cosd(th)"
+   }
+  },
+  "original": {
+   "I": 1,
+   "Lr": 0.5,
+   "B": 5,
+   "th": 30
+  },
+  "constraints": [
+   "th != 45"
+  ],
+  "stem": "The figure below shows a current of ${{I|sfz(2)}}$ A flowing (up to the right) in a metal rod of length {{Lr}} m. The rod is placed inside a region with a uniform magnetic field of strength {{B}} mT pointing to the right, and the rod makes {{th}}° with the field. What is the direction and the magnitude of the magnetic force acting on the rod?",
+  "figure": {
+   "width": 260,
+   "equal": true,
+   "view": [
+    -2.6,
+    3.6,
+    -1.8,
+    1.8
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -1.5
+     ],
+     "to": [
+      2.2,
+      -1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.9
+     ],
+     "to": [
+      2.2,
+      -0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      -0.3
+     ],
+     "to": [
+      2.2,
+      -0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0.3
+     ],
+     "to": [
+      2.2,
+      0.3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      0.9
+     ],
+     "to": [
+      2.2,
+      0.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -2,
+      1.5
+     ],
+     "to": [
+      2.2,
+      1.5
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      "-1.8*cosd(th)",
+      "-1.8*sind(th)"
+     ],
+     "to": [
+      "1.8*cosd(th)",
+      "1.8*sind(th)"
+     ],
+     "width": 4
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      "0.5*cosd(th)",
+      "0.5*sind(th)"
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.6,
+      0.4
+     ],
+     "text": "{{I|sfz(2)}} A"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      0.15
+     ],
+     "text": "{{th}}°"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      0
+     ],
+     "text": "{{B}} mT"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Direction",
+    "Magnitude"
+   ],
+   "rows": [
+    [
+     "A.",
+     "into the paper",
+     "${{F|sci(3)}}$ N"
+    ],
+    [
+     "B.",
+     "out of the paper",
+     "${{F|sci(3)}}$ N"
+    ],
+    [
+     "C.",
+     "into the paper",
+     "${{Fc|sci(3)}}$ N"
+    ],
+    [
+     "D.",
+     "out of the paper",
+     "${{Fc|sci(3)}}$ N"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$F = BIL\\sin\\theta = ({{B}} \\times 10^{-3})({{I}})({{Lr}})\\sin{{th}}° = {{F|sci(3)}}$ N",
+   "Fleming’s left-hand rule (field to the right, current up and to the right): the force is into the paper. A."
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

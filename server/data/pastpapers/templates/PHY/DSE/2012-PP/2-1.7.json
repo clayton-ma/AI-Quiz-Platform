@@ -1,0 +1,139 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "(For questions 1.7 and 1.8) The figure shows the radiation curves (intensity against wavelength) of four stars A, B, C and D, whose peaks lie at successively longer wavelengths (A shortest, D longest). Which star has the highest surface temperature?",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -0.3,
+    3.4,
+    -0.5,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3.4
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.35,
+      3.5
+     ],
+     "text": "Intensity"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      -0.35
+     ],
+     "text": "Wavelength / 10⁻⁶ m"
+    },
+    {
+     "type": "function",
+     "y": "0.87249/(x^5*(exp(14388/(x*10000)) - 1))",
+     "domain": [
+      0.12,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "4.3261/(x^5*(exp(14388/(x*7000)) - 1))",
+     "domain": [
+      0.12,
+      3
+     ]
+    },
+    {
+     "type": "function",
+     "y": "18.613/(x^5*(exp(14388/(x*5000)) - 1))",
+     "domain": [
+      0.12,
+      3
+     ],
+     "dashed": true
+    },
+    {
+     "type": "function",
+     "y": "55.058/(x^5*(exp(14388/(x*3800)) - 1))",
+     "domain": [
+      0.12,
+      3
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.42,
+      3.15
+     ],
+     "text": "star A"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.62,
+      2.65
+     ],
+     "text": "star B"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.85,
+      2.15
+     ],
+     "text": "star C"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.62
+     ],
+     "text": "star D"
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "star A",
+   "star B",
+   "star C",
+   "star D"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Wien’s law: $\\lambda_{max}T = \\text{constant}$. The shortest peak wavelength (star A) means the highest temperature. A."
+  ]
+ },
+ "topics": [
+  "AST"
+ ]
+}

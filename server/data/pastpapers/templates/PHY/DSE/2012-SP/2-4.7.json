@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which criteria are essential when choosing radioactive sources as medical tracers in human bodies?\n(1) The sources should have a short half-life.\n(2) The radiation emitted should have a weak ionizing power.\n(3) The radiation emitted should not be deflected by an electric field.",
+  "choices": [
+   "(1) and (2) only",
+   "(1) and (3) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "A short half-life limits the dose; weakly ionizing (γ) radiation does little damage and escapes the body to be detected. (1) and (2).",
+   "Not being deflected by an electric field is irrelevant to its use. A."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

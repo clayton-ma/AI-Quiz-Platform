@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     0.0013,
+     0.001,
+     0.002
+    ]
+   },
+   "n": {
+    "choice": [
+     1e+25,
+     2e+25,
+     5e+24
+    ]
+   },
+   "I": {
+    "choice": [
+     0.4,
+     0.2,
+     0.5
+    ]
+   },
+   "V": {
+    "choice": [
+     0.00002,
+     0.00003,
+     0.00001,
+     0.00004
+    ]
+   },
+   "B": {
+    "expr": "V*n*1.6e-19*t/I"
+   }
+  },
+  "original": {
+   "t": 0.0013,
+   "n": 1e+25,
+   "I": 0.4,
+   "V": 0.00002
+  },
+  "constraints": [
+   "B >= 0.02 and B <= 0.6"
+  ],
+  "stem": "A Hall probe is placed in a uniform magnetic field. The slice of semiconductor inside the Hall probe is $ {{t|sci(2)}} $ m thick and has $ {{n|sci(1)}} $ charge carriers per cubic metre. When a steady current of {{I}} A passes through the slice, a Hall voltage of $ {{V|sci(1)}} $ V is set up. What is the magnetic field strength detected by the probe? Assume that the magnitude of the charge of each charge carrier is $1.6 \\times 10^{-19}$ C.",
+  "choices": [
+   "{{B|sf(3)}} T",
+   "{{1/B/10|sf(3)}} T",
+   "{{B*10|sf(3)}} T",
+   "{{1/B|sf(3)}} T"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$V_H = \\dfrac{BI}{nQt} \\Rightarrow B = \\dfrac{V_HnQt}{I}$",
+   "$B = \\dfrac{({{V|sci(1)}})({{n|sci(1)}})(1.6 \\times 10^{-19})({{t|sci(2)}})}{ {{I}} } = {{B|sf(3)}}$ T"
+  ]
+ },
+ "topics": [
+  "EM3"
+ ]
+}

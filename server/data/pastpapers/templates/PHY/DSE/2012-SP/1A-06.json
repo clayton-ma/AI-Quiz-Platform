@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "F": {
+    "choice": [
+     5,
+     6,
+     8,
+     10
+    ]
+   },
+   "m": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "a": {
+    "choice": [
+     2,
+     1.5,
+     1,
+     3
+    ]
+   }
+  },
+  "original": {
+   "F": 5,
+   "m": 1,
+   "a": 2
+  },
+  "constraints": [
+   "F - m*a > 0.5"
+  ],
+  "stem": "A {{m}} kg block is pulled by a horizontal force of {{F}} N and moves with an acceleration of {{a}} m s⁻² on a rough horizontal plane. Find the frictional force acting on the block.",
+  "choices": [
+   "zero",
+   "{{m*a}} N",
+   "{{F - m*a}} N",
+   "{{F + m*a}} N"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$F - f = ma \\Rightarrow f = {{F}} - {{m}}({{a}}) = {{F - m*a}}$ N"
+  ]
+ },
+ "topics": [
+  "FM3"
+ ]
+}

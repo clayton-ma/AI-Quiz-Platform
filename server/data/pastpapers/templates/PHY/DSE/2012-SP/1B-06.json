@@ -1,0 +1,191 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "PY": {
+    "choice": [
+     5.1,
+     4.8,
+     5.5,
+     6
+    ]
+   },
+   "lam": {
+    "choice": [
+     0.34,
+     0.3,
+     0.4,
+     0.25
+    ]
+   },
+   "QY": {
+    "expr": "PY + 2*lam"
+   }
+  },
+  "original": {
+   "PY": 5.1,
+   "lam": 0.34
+  },
+  "stem": "Two identical loudspeakers P and Q are connected to the same signal generator. A is the mid-point of PQ. A microphone connected to a CRO is moved along a line BC parallel to PQ, where B is directly opposite A. The amplitude of the CRO trace increases as the loudness of the sound detected increases. Moving from B towards C, the amplitude is largest at B, falls to a minimum (not zero) at X, rises to a maximum at Y, and then falls again.",
+  "figure": {
+   "width": 340,
+   "equal": false,
+   "view": [
+    -0.4,
+    6.6,
+    -0.6,
+    3.4
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0
+     ],
+     "to": [
+      6.2,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.3,
+      0
+     ],
+     "to": [
+      0.3,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      0.9,
+      3.2
+     ],
+     "text": "amplitude"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      -0.4
+     ],
+     "text": "position"
+    },
+    {
+     "type": "function",
+     "y": "1.4 + 1.1*cos(2*pi*(x - 0.3)/2.2)*(1 - 0.06*(x - 0.3))",
+     "domain": [
+      0.3,
+      5.8
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.3,
+      -0.4
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.4,
+      -0.4
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.5,
+      -0.4
+     ],
+     "text": "first max"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.7,
+      -0.4
+     ],
+     "text": "Y"
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.7,
+      0
+     ],
+     "to": [
+      4.7,
+      2.1
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.4,
+      0
+     ],
+     "to": [
+      1.4,
+      0.35
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      5.8,
+      -0.4
+     ],
+     "text": "C"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 2,
+    "text": "Explain why the loudness of the sound varies along BC.",
+    "answer": "The sounds from P and Q interfere. Where the path difference is a whole number of wavelengths they arrive in phase (constructive interference: loud); where it is an odd number of half wavelengths they arrive in antiphase (destructive interference: soft).",
+    "steps": [
+     "P and Q are coherent sources (same signal generator), so the waves interfere.",
+     "Constructive interference (path difference nλ) gives loud sound; destructive interference (path difference (n + ½)λ) gives soft sound."
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 1,
+    "text": "State ONE reason why the amplitude of the CRO trace is NOT zero at position X.",
+    "answer": "The amplitudes of the two waves arriving at X are not equal (X is at different distances from P and Q), or sound is reflected from the surroundings.",
+    "steps": [
+     "Complete cancellation needs equal amplitudes. At X the distances from P and Q differ, so the two amplitudes differ (reflected sound from walls also reaches X)."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If PY = ${{PY|sfz(3)}}$ m and QY = ${{QY|sfz(3)}}$ m, find the wavelength of the sound.",
+    "answer": "${{lam|sfz(2)}}$ m",
+    "steps": [
+     "Y is the second maximum from the central maximum at B, so $QY - PY = 2\\lambda$.",
+     "$2\\lambda = {{QY}} - {{PY}} = {{2*lam}}$ m $\\Rightarrow \\lambda = {{lam}}$ m"
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM3",
+  "WM4"
+ ]
+}

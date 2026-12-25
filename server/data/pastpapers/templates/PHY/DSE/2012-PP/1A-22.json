@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "y0": {
+    "choice": [
+     5,
+     4,
+     6,
+     3
+    ]
+   },
+   "l1": {
+    "choice": [
+     600,
+     650,
+     500
+    ]
+   },
+   "l2": {
+    "choice": [
+     450,
+     400,
+     550,
+     480
+    ]
+   }
+  },
+  "original": {
+   "y0": 5,
+   "l1": 600,
+   "l2": 450
+  },
+  "constraints": [
+   "l1 != l2"
+  ],
+  "stem": "In a Young’s double slit experiment, a monochromatic light source of wavelength {{l1}} nm is used. The fringe separation is {{y0}} mm on the screen. If the slit separation is halved and a monochromatic light source of wavelength {{l2}} nm is used instead, what is the new fringe separation?",
+  "choices": [
+   "{{y0*l2/l1/2|sf(2)}} mm",
+   "{{y0*l1/l2/2|sf(2)}} mm",
+   "{{y0*l2/l1*2|sf(2)}} mm",
+   "{{y0*l1/l2*2|sf(3)}} mm"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$y = \\dfrac{\\lambda D}{a}$: $y \\propto \\dfrac{\\lambda}{a}$",
+   "$y' = {{y0}} \\times \\dfrac{ {{l2}} }{ {{l1}} } \\times 2 = {{y0*l2/l1*2|sf(3)}}$ mm"
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

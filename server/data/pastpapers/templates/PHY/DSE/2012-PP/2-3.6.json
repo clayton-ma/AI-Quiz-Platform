@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "The difference in mass between a uranium-238 nucleus and its constituent nucleons is 1.88482 u. Determine the binding energy per nucleon of a uranium-238 nucleus. (1 u = 931 MeV)",
+  "choices": [
+   "2.08 MeV",
+   "7.37 MeV",
+   "448.59 MeV",
+   "1754.77 MeV"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Binding energy $= 1.88482 \\times 931 = 1754.77$ MeV",
+   "Per nucleon $= \\dfrac{1754.77}{238} = 7.37$ MeV. B.",
+   "(D is the total binding energy; C multiplies the mass defect by 238.)"
+  ]
+ },
+ "topics": [
+  "ENE"
+ ]
+}

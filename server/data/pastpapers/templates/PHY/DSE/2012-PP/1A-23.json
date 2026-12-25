@@ -1,0 +1,54 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "choice": [
+     590,
+     550,
+     600,
+     500,
+     620
+    ]
+   },
+   "N": {
+    "choice": [
+     400,
+     350,
+     300,
+     420
+    ]
+   },
+   "a3": {
+    "expr": "asind(3*lam*1e-9*N*1e3)"
+   },
+   "a4": {
+    "expr": "asind(4*lam*1e-9*N*1e3)"
+   }
+  },
+  "original": {
+   "lam": 590,
+   "N": 400
+  },
+  "constraints": [
+   "4*lam*N*1e-6 < 0.99"
+  ],
+  "stem": "Yellow light of wavelength {{lam}} nm is incident normally on a diffraction grating with {{N}} lines per mm. Find the difference in angular positions for the third order and the fourth order bright fringes.",
+  "choices": [
+   "{{asind(lam*1e-9*N*1e3)|sf(3)}}°",
+   "{{a4 - a3|sf(3)}}°",
+   "{{a3|sf(3)}}°",
+   "{{a4|sf(3)}}°"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$d = \\dfrac{1}{ {{N}} }$ mm $= {{1e-3/N|sci(3)}}$ m; $d\\sin\\theta = n\\lambda$",
+   "$\\sin\\theta_3 = \\dfrac{3 \\times {{lam}} \\times 10^{-9} }{ {{1e-3/N|sci(3)}} }\\Rightarrow \\theta_3 = {{a3|sf(3)}}°$",
+   "$\\theta_4 = {{a4|sf(3)}}°$; difference $= {{a4 - a3|sf(3)}}°$"
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

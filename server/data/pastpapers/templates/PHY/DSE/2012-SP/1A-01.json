@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Cynthia places a piece of carpet on a tiled floor. After a while, she stands in bare feet with one foot on the tiled floor and the other on the carpet. She feels that the tiled floor is colder than the carpet. Which of the following best explains this phenomenon?",
+  "choices": [
+   "The tile is a better insulator of heat than the carpet.",
+   "The tile is at a lower temperature than the carpet.",
+   "The specific heat capacity of the tile is smaller than that of the carpet.",
+   "Energy transfers from Cynthia’s foot to the tile at a greater rate than that to the carpet."
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Both are at room temperature, but the tile is a better conductor, so heat flows from the foot to the tile faster. That faster loss feels colder. D."
+  ]
+ },
+ "topics": [
+  "HG3"
+ ]
+}

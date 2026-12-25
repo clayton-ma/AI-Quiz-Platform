@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A Young’s double-slit experiment was performed using a monochromatic light source. Which change would result in a greater fringe separation on the screen?\n(1) Using monochromatic light source of longer wavelength\n(2) Using double slit with greater slit separation\n(3) Using double slit with larger slit width",
+  "choices": [
+   "(1) only",
+   "(1) and (2) only",
+   "(2) and (3) only",
+   "(1), (2) and (3)"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$y = \\dfrac{\\lambda D}{a}$: a longer λ increases y; a larger a decreases it; the slit width does not appear (it affects brightness). (1) only."
+  ]
+ },
+ "topics": [
+  "WM3"
+ ]
+}

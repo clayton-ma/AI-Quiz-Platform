@@ -1,0 +1,216 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     50,
+     55,
+     45,
+     60
+    ]
+   },
+   "t": {
+    "choice": [
+     0.15,
+     0.12,
+     0.2,
+     0.18
+    ]
+   },
+   "d": {
+    "expr": "1500*t/2*sind(a)"
+   },
+   "ri": {
+    "expr": "asind(sind(90 - a)*340/1500)"
+   }
+  },
+  "original": {
+   "a": 50,
+   "t": 0.15
+  },
+  "stem": "A ship equipped with sonar emits ultrasonic waves of frequency 25 kHz into the sea. The waves propagate at an angle of {{a}}° to the surface of the sea and are reflected from a submarine back to the ship after {{t}} s. Some of the reflected waves meet the sea surface at X at an angle of incidence of {{90 - a}}°.\nGiven: speed of sound in air = 340 m s⁻¹, speed of sound in sea water = 1500 m s⁻¹",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.6,
+    7.6,
+    -3.6,
+    1.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      -0.4,
+      0
+     ],
+     "to": [
+      6,
+      0
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       1.4,
+       0
+      ],
+      [
+       1.2,
+       -0.3
+      ],
+      [
+       0.2,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0.7,
+      0.4
+     ],
+     "text": "ship"
+    },
+    {
+     "type": "segment",
+     "from": [
+      0.7,
+      -0.3
+     ],
+     "to": [
+      "0.7 + 3/tand(a)",
+      -3
+     ],
+     "dashed": false
+    },
+    {
+     "type": "text",
+     "at": [
+      1.55,
+      -0.3
+     ],
+     "text": "{{a}}°"
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       "0.2 + 3/tand(a)",
+       -3.1
+      ],
+      [
+       "1.4 + 3/tand(a)",
+       -3.1
+      ],
+      [
+       "1.4 + 3/tand(a)",
+       -2.9
+      ],
+      [
+       "0.2 + 3/tand(a)",
+       -2.9
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.8 + 3/tand(a)",
+      -3.45
+     ],
+     "text": "submarine"
+    },
+    {
+     "type": "segment",
+     "from": [
+      "0.7 + 3/tand(a)",
+      -3
+     ],
+     "to": [
+      "0.7 + 6/tand(a)",
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "point",
+     "at": [
+      "0.7 + 6/tand(a)",
+      0
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      "0.9 + 6/tand(a)",
+      0.3
+     ],
+     "text": "X"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      -0.4
+     ],
+     "text": "sea"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.4,
+      0.4
+     ],
+     "text": "air"
+    }
+   ],
+   "vary": false
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate the vertical distance of the submarine beneath the sea surface.",
+    "answer": "{{d|sf(3)}} m",
+    "steps": [
+     "One-way distance $= \\dfrac{1500 \\times {{t}}}{2} = {{1500*t/2|sf(4)}}$ m along the path",
+     "Depth $= {{1500*t/2|sf(4)}} \\sin{{a}}° = {{d|sf(3)}}$ m"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Calculate the angle of refraction in air at X.",
+    "answer": "{{ri|sf(3)}}°",
+    "steps": [
+     "$\\dfrac{\\sin\\theta_a}{\\sin\\theta_w} = \\dfrac{v_a}{v_w}$",
+     "$\\sin\\theta_a = \\sin{{90 - a}}° \\times \\dfrac{340}{1500} = {{sind(90 - a)*340/1500|sf(3)}} \\Rightarrow \\theta_a = {{ri|sf(3)}}°$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Is it possible for ultrasonic waves, at certain angles of incidence, to undergo total internal reflection when they go from sea water to the air? Explain.",
+    "answer": "No. Sound travels slower in air than in water, so the wave bends towards the normal on entering air; the angle of refraction is always smaller than the angle of incidence and never reaches 90°.",
+    "steps": [
+     "Total internal reflection needs the wave to pass into a medium where it travels faster.",
+     "Sound is slower in air (340 m s⁻¹) than in sea water (1500 m s⁻¹), so it bends towards the normal: no critical angle exists."
+    ]
+   }
+  ]
+ },
+ "topics": [
+  "WM2",
+  "WM4"
+ ]
+}

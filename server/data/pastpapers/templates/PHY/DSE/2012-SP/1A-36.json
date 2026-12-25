@@ -1,0 +1,62 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Different absorbers are placed in turn between a radioactive source and a Geiger-Muller tube. Three readings are taken for each absorber. The following data are obtained. What type(s) of radiation does the source emit?",
+  "table": {
+   "header": [
+    "Absorber",
+    "Count rate / s⁻¹",
+    "",
+    ""
+   ],
+   "rows": [
+    [
+     "–",
+     "200",
+     "205",
+     "198"
+    ],
+    [
+     "paper",
+     "197",
+     "202",
+     "206"
+    ],
+    [
+     "5 mm aluminium",
+     "112",
+     "108",
+     "111"
+    ],
+    [
+     "25 mm lead",
+     "60",
+     "62",
+     "58"
+    ],
+    [
+     "50 mm lead",
+     "34",
+     "36",
+     "34"
+    ]
+   ]
+  },
+  "choices": [
+   "β only",
+   "γ only",
+   "β and γ only",
+   "α, β and γ"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Paper: no drop, so no α.",
+   "5 mm aluminium: a large drop, so β is present.",
+   "Counts remain behind lead and fall with thickness: γ is present. β and γ only. C."
+  ]
+ },
+ "topics": [
+  "RN1"
+ ]
+}

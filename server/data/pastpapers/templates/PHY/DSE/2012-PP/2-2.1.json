@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "Which of the following can be concluded from the Rutherford scattering experiment?\n(1) The nucleus of an atom consists of protons and neutrons.\n(2) The nucleus of an atom is very small compared to the size of the atom.\n(3) Electromagnetic waves emitted from atoms of gases are of specific frequencies.",
+  "choices": [
+   "(2) only",
+   "(3) only",
+   "(1) and (2) only",
+   "(1) and (3) only"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Most α particles pass straight through and a few bounce back: the positive charge and most of the mass are in a tiny nucleus. (2).",
+   "It says nothing about protons and neutrons or line spectra. A."
+  ]
+ },
+ "topics": [
+  "ATW"
+ ]
+}

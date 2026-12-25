@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "I1": {
+    "choice": [
+     0.01,
+     0.001,
+     0.1,
+     0.005
+    ]
+   },
+   "I2": {
+    "choice": [
+     0.000006,
+     0.000002,
+     0.00005,
+     8e-7
+    ]
+   },
+   "d": {
+    "expr": "10*log10(I1/I2)"
+   }
+  },
+  "original": {
+   "I1": 0.01,
+   "I2": 0.000006
+  },
+  "constraints": [
+   "d >= 15 and d <= 60"
+  ],
+  "stem": "The sound intensity of a machine is {{I1}} W m⁻². By adding a noise barrier, the sound intensity is reduced to $ {{I2|sci(1)}} $ W m⁻². Find the reduction in the sound intensity level. Given: threshold of hearing = $1 \\times 10^{-12}$ W m⁻²",
+  "choices": [
+   "{{round(d)}} dB",
+   "{{round(10*log10(I2/1e-12))}} dB",
+   "{{round(10*log10(I1/1e-12)) - 12}} dB",
+   "{{round(10*log10(I1/1e-12))}} dB"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\Delta L = 10\\log\\dfrac{I_1}{I_2} = 10\\log\\dfrac{ {{I1}} }{ {{I2|sci(1)}} } = {{d|sf(3)}}$ dB",
+   "(B is the final level and D the initial level.)"
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

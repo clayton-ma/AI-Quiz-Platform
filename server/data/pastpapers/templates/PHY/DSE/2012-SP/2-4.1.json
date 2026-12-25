@@ -1,0 +1,50 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A man places his spectacles on a book. Seen through the lenses, the print appears smaller than the print seen directly. What kind of lenses does he wear and what defect of vision does he have?",
+  "table": {
+   "header": [
+    "",
+    "Lenses",
+    "Defect of vision"
+   ],
+   "rows": [
+    [
+     "A.",
+     "converging lenses",
+     "long-sightedness"
+    ],
+    [
+     "B.",
+     "converging lenses",
+     "short-sightedness"
+    ],
+    [
+     "C.",
+     "diverging lenses",
+     "long-sightedness"
+    ],
+    [
+     "D.",
+     "diverging lenses",
+     "short-sightedness"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "A lens that makes the print look diminished is a diverging (concave) lens.",
+   "Diverging lenses correct short-sightedness. D."
+  ]
+ },
+ "topics": [
+  "MED"
+ ]
+}

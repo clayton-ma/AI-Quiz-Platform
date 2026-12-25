@@ -1,0 +1,351 @@
+{
+ "template": {
+  "version": 1,
+  "stem": "A student studies the relationship between the object distance u and the image distance v of a convex lens. A graph of 1/v against 1/u is a straight line with negative slope, cutting both axes. If the lens is replaced by another convex lens of shorter focal length, which of the following graphs (in dotted lines) would be obtained?",
+  "figure": {
+   "width": 440,
+   "equal": true,
+   "view": [
+    -0.8,
+    17.6,
+    -0.6,
+    3.6
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      3.2,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.1,
+      3.3
+     ],
+     "text": "1/v"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.4,
+      -0.3
+     ],
+     "text": "1/u"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.2,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.5,
+      3.3
+     ],
+     "text": "A."
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1.7
+     ],
+     "to": [
+      1.7,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      1
+     ],
+     "to": [
+      1,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0
+     ],
+     "to": [
+      4.4,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      0
+     ],
+     "to": [
+      7.6000000000000005,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      4.300000000000001,
+      3.3
+     ],
+     "text": "1/v"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.800000000000001,
+      -0.3
+     ],
+     "text": "1/u"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.2,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.9000000000000004,
+      3.3
+     ],
+     "text": "B."
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      1.7
+     ],
+     "to": [
+      6.1000000000000005,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.4,
+      1.7
+     ],
+     "to": [
+      5.4,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.8,
+      0
+     ],
+     "to": [
+      8.8,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.8,
+      0
+     ],
+     "to": [
+      12,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      8.700000000000001,
+      3.3
+     ],
+     "text": "1/v"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.200000000000001,
+      -0.3
+     ],
+     "text": "1/u"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.600000000000001,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.3,
+      3.3
+     ],
+     "text": "C."
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.8,
+      1.7
+     ],
+     "to": [
+      10.5,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8.8,
+      1.7
+     ],
+     "to": [
+      11.6,
+      0
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      0
+     ],
+     "to": [
+      13.2,
+      3
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      0
+     ],
+     "to": [
+      16.4,
+      0
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      13.1,
+      3.3
+     ],
+     "text": "1/v"
+    },
+    {
+     "type": "text",
+     "at": [
+      16.599999999999998,
+      -0.3
+     ],
+     "text": "1/u"
+    },
+    {
+     "type": "text",
+     "at": [
+      13,
+      -0.25
+     ],
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "at": [
+      12.7,
+      3.3
+     ],
+     "text": "D."
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      1.7
+     ],
+     "to": [
+      14.899999999999999,
+      0
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      13.2,
+      2.7
+     ],
+     "to": [
+      15.9,
+      0
+     ],
+     "dashed": true
+    }
+   ],
+   "vary": false
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{f}$: a line of slope −1 cutting both axes at $\\dfrac{1}{f}$.",
+   "A shorter f makes 1/f larger: a parallel line farther from the origin. D."
+  ]
+ },
+ "topics": [
+  "WM2"
+ ]
+}

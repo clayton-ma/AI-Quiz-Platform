@@ -1,0 +1,261 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "t": {
+    "choice": [
+     0.05,
+     0.1,
+     0.025,
+     0.04
+    ]
+   },
+   "f": {
+    "expr": "40*0.05/t/16"
+   }
+  },
+  "original": {
+   "t": 0.05
+  },
+  "stem": "The solid curve shows a transverse wave at a certain instant; the vertical grid lines are 2.0 cm apart and one wavelength spans 8 grid spaces. After {{t}} s, the wave has travelled a distance of 2.0 cm and is indicated by the dashed curve. Find the wavelength and frequency of the wave.",
+  "figure": {
+   "width": 300,
+   "equal": true,
+   "view": [
+    -0.5,
+    21,
+    -2.8,
+    3.2
+   ],
+   "points": {},
+   "items": [
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2.6
+     ],
+     "to": [
+      0,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      2,
+      -2.6
+     ],
+     "to": [
+      2,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      4,
+      -2.6
+     ],
+     "to": [
+      4,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      -2.6
+     ],
+     "to": [
+      6,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      -2.6
+     ],
+     "to": [
+      8,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      10,
+      -2.6
+     ],
+     "to": [
+      10,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      12,
+      -2.6
+     ],
+     "to": [
+      12,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      14,
+      -2.6
+     ],
+     "to": [
+      14,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      16,
+      -2.6
+     ],
+     "to": [
+      16,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      18,
+      -2.6
+     ],
+     "to": [
+      18,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      20,
+      -2.6
+     ],
+     "to": [
+      20,
+      2.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      20,
+      0
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.8*sin(2*pi*(x - 2)/16)",
+     "domain": [
+      0,
+      20
+     ]
+    },
+    {
+     "type": "function",
+     "y": "1.8*sin(2*pi*(x - 4)/16)",
+     "domain": [
+      0,
+      20
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6,
+      2.9
+     ],
+     "to": [
+      8,
+      2.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      8,
+      2.9
+     ],
+     "to": [
+      6,
+      2.9
+     ],
+     "arrow": true
+    },
+    {
+     "type": "text",
+     "at": [
+      7,
+      3.15
+     ],
+     "text": "2.0 cm"
+    }
+   ],
+   "vary": false
+  },
+  "table": {
+   "header": [
+    "",
+    "Wavelength / cm",
+    "Frequency / Hz"
+   ],
+   "rows": [
+    [
+     "A.",
+     "8",
+     "{{f|sf(3)}}"
+    ],
+    [
+     "B.",
+     "16",
+     "{{f|sf(3)}}"
+    ],
+    [
+     "C.",
+     "8",
+     "{{2*f|sf(3)}}"
+    ],
+    [
+     "D.",
+     "16",
+     "{{2*f|sf(3)}}"
+    ]
+   ]
+  },
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "One wavelength spans 8 grid spaces: λ = 16 cm.",
+   "$v = \\dfrac{2.0}{ {{t}} } = {{2/t|sf(3)}}$ cm s⁻¹; $f = \\dfrac{v}{\\lambda} = \\dfrac{ {{2/t|sf(3)}} }{16} = {{f|sf(3)}}$ Hz. B."
+  ]
+ },
+ "topics": [
+  "WM1"
+ ]
+}
