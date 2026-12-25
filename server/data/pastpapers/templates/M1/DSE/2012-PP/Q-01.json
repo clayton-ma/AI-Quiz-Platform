@@ -1,0 +1,68 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "b": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "r1": {
+    "int": [
+     -6,
+     "3*b-1"
+    ],
+    "not": [
+     0
+    ]
+   },
+   "r2": {
+    "expr": "6*b - r1"
+   },
+   "K": {
+    "expr": "(6*b^2 - r1*r2)/2"
+   }
+  },
+  "original": {
+   "b": 2,
+   "r1": 4
+  },
+  "constraints": [
+   "K != 0",
+   "isInteger(K)"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Expand $({{b|coef}}x+1)^3$.",
+    "answer": "${{poly('x', b^3, 3*b^2, 3*b, 1)}}$",
+    "steps": [
+     "$({{b|coef}}x+1)^3=({{b|coef}}x)^3+3({{b|coef}}x)^2+3({{b|coef}}x)+1={{poly('x', b^3, 3*b^2, 3*b, 1)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 1,
+    "text": "Expand $e^{-ax}$ in ascending powers of $x$ as far as the term in $x^2$, where $a$ is a constant.",
+    "answer": "$1-ax+\\dfrac{a^2}{2}x^2$",
+    "steps": [
+     "$e^{-ax}=1+(-ax)+\\dfrac{(-ax)^2}{2!}+\\cdots=1-ax+\\dfrac{a^2x^2}{2}+\\cdots$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "If the coefficient of $x^2$ in the expansion of $\\dfrac{({{b|coef}}x+1)^3}{e^{ax}}$ is ${{K}}$, find the value(s) of $a$.",
+    "answer": "$a={{r1}}$ or $a={{r2}}$",
+    "steps": [
+     "$\\dfrac{({{b|coef}}x+1)^3}{e^{ax}}=(1+{{3*b}}x+{{3*b^2}}x^2+\\cdots)\\left(1-ax+\\dfrac{a^2}{2}x^2+\\cdots\\right)$",
+     "Coefficient of $x^2$: ${{3*b^2}}-{{3*b}}a+\\dfrac{a^2}{2}={{K}}$",
+     "$a^2-{{6*b}}a+{{6*b^2-2*K}}=0$, i.e. $(a-{{r1}})(a-{{r2}})=0$, so $a={{r1}}$ or $a={{r2}}$."
+    ]
+   }
+  ]
+ }
+}

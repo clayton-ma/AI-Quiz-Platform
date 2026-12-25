@@ -1,0 +1,82 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     10,
+     30
+    ]
+   },
+   "c": {
+    "expr": "floor(p*(log(100)+log(200)+2*(log(104)+log(116)+log(136)+log(164)))/16/(4/3 - 2/sqrt(11) + 2/(33*sqrt(11))))"
+   },
+   "A": {
+    "expr": "c*(4/3 - 2/sqrt(11) + 2/(33*sqrt(11)))"
+   },
+   "f0": {
+    "expr": "p*log(100)/16"
+   },
+   "f2": {
+    "expr": "p*log(104)/16"
+   },
+   "f4": {
+    "expr": "p*log(116)/16"
+   },
+   "f6": {
+    "expr": "p*log(136)/16"
+   },
+   "f8": {
+    "expr": "p*log(164)/16"
+   },
+   "f10": {
+    "expr": "p*log(200)/16"
+   },
+   "B": {
+    "expr": "f0 + 2*(f2 + f4 + f6 + f8) + f10"
+   }
+  },
+  "original": {
+   "p": 15
+  },
+  "constraints": [
+   "B > A",
+   "B < 1.01*A"
+  ],
+  "stem": "An engineer models the rates of the production of an alloy in the first 10 weeks by two new machines $A$ and $B$ respectively by $$\\frac{dx}{dt}=\\frac{ {{c}}t}{(t+1)^{\\frac{5}{2}}}\\quad\\text{and}\\quad\\frac{dy}{dt}=\\frac{ {{p}}\\ln(t^2+100)}{16}\\qquad\\text{for } 0\\le t\\le 10,$$ where $x$ (in million kg) and $y$ (in million kg) are the amount of the alloy produced by machines $A$ and $B$ respectively, and $t$ (in weeks) is the time elapsed since the beginning of the production.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Using the substitution $u=t+1$, find the amount of the alloy produced by machine $A$ in the first 10 weeks.",
+    "answer": "${{A|dp(4)}}$ million kg",
+    "steps": [
+     "Let $u=t+1$, $du=dt$; $t=0\\Rightarrow u=1$, $t=10\\Rightarrow u=11$.",
+     "$\\displaystyle\\int_0^{10}\\frac{ {{c}}t}{(t+1)^{\\frac{5}{2}}}dt=\\int_1^{11}\\frac{ {{c}}(u-1)}{u^{\\frac{5}{2}}}du=\\int_1^{11}\\left({{c}}u^{-\\frac{3}{2}}-{{c}}u^{-\\frac{5}{2}}\\right)du$",
+     "$=\\left[-{{2*c}}u^{-\\frac{1}{2}}+{{texfrac(2*c, 3)}}u^{-\\frac{3}{2}}\\right]_1^{11}\\approx {{A|dp(4)}}$ million kg"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Using the trapezoidal rule with 5 sub-intervals, estimate the amount of the alloy produced by machine $B$ in the first 10 weeks.",
+    "answer": "${{B|dp(4)}}$ million kg",
+    "steps": [
+     "$\\displaystyle\\int_0^{10}\\frac{ {{p}}\\ln(t^2+100)}{16}dt\\approx\\frac{2}{2}\\cdot\\frac{ {{p}} }{16}\\left\\{\\ln 100+\\ln 200+2\\left[\\ln 104+\\ln 116+\\ln 136+\\ln 164\\right]\\right\\}$",
+     "$\\approx {{B|dp(4)}}$ million kg"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 4,
+    "text": "The engineer uses the results of (a) and (b) to claim that machine $B$ is more productive than machine $A$ in the first 10 weeks. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "$\\dfrac{d}{dt}\\left(\\dfrac{dy}{dt}\\right)=\\dfrac{ {{p}}t}{8(t^2+100)}$, and $\\dfrac{d^2}{dt^2}\\left(\\dfrac{dy}{dt}\\right)=\\dfrac{ {{p}}(100-t^2)}{8(t^2+100)^2}>0$ for $0<t<10$.",
+     "So the graph of $\\dfrac{dy}{dt}$ is concave upwards and ${{B|dp(4)}}$ is an over-estimate of the amount produced by $B$.",
+     "Although ${{B|dp(4)}}>{{A|dp(4)}}$, the actual amount from $B$ may be less than ${{A|dp(4)}}$: it is uncertain whether $B$ is more productive. The claim is not agreed."
+    ]
+   }
+  ]
+ }
+}

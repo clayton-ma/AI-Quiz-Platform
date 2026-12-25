@@ -1,0 +1,61 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     11
+    ]
+   },
+   "c": {
+    "expr": "[1,4,5,7,8,3,8,11,15,16,9][i]"
+   },
+   "m": {
+    "expr": "[2,4,4,5,5,5,7,7,7,7,6][i]"
+   },
+   "k": {
+    "expr": "sqrt(m^2 - 3*c)"
+   },
+   "x1": {
+    "expr": "((6*c + 2*m^2) + 2*m*k)/18"
+   },
+   "x2": {
+    "expr": "((6*c + 2*m^2) - 2*m*k)/18"
+   },
+   "y1": {
+    "expr": "x1*sqrt(2*x1 - c)"
+   },
+   "y2": {
+    "expr": "x2*sqrt(2*x2 - c)"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Consider the curve $C:\\ y=x({{poly('x', 2, -c)}})^{\\frac{1}{2}}$, where $x>{{c/2|frac}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\dfrac{dy}{dx}$.",
+    "answer": "$\\dfrac{dy}{dx}=\\dfrac{ {{poly('x', 3, -c)}} }{\\sqrt{ {{poly('x', 2, -c)}} }}$",
+    "steps": [
+     "$\\dfrac{dy}{dx}=({{poly('x', 2, -c)}})^{\\frac{1}{2}}+x\\cdot\\dfrac{1}{2}({{poly('x', 2, -c)}})^{-\\frac{1}{2}}(2)=\\dfrac{({{poly('x', 2, -c)}})+x}{\\sqrt{ {{poly('x', 2, -c)}} }}=\\dfrac{ {{poly('x', 3, -c)}} }{\\sqrt{ {{poly('x', 2, -c)}} }}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Using (a), find the equations of the two tangents to the curve $C$ which are parallel to the straight line ${{m}}x-y=0$.",
+    "answer": "$y={{m}}x{{y1 - m*x1|sfrac}}$ and $y={{m}}x{{y2 - m*x2|sfrac}}$",
+    "steps": [
+     "The tangents have slope ${{m}}$: $\\dfrac{ {{poly('x', 3, -c)}} }{\\sqrt{ {{poly('x', 2, -c)}} }}={{m}}$, so $({{poly('x', 3, -c)}})^2={{m^2}}({{poly('x', 2, -c)}})$.",
+     "${{poly('x', 9, -(6*c + 2*m^2), c^2 + m^2*c)}}=0$, so $x={{x1|frac}}$ or $x={{x2|frac}}$ (both $>{{c/2|frac}}$ and give $3x-{{c}}>0$).",
+     "At $x={{x1|frac}}$, $y={{y1|frac}}$: $y-{{y1|frac}}={{m}}\\left(x-{{x1|frac}}\\right)$, i.e. $y={{m}}x{{y1 - m*x1|sfrac}}$.",
+     "At $x={{x2|frac}}$, $y={{y2|frac}}$: $y-{{y2|frac}}={{m}}\\left(x-{{x2|frac}}\\right)$, i.e. $y={{m}}x{{y2 - m*x2|sfrac}}$."
+    ]
+   }
+  ]
+ }
+}

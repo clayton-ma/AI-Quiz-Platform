@@ -1,0 +1,168 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "Rp": {
+    "int": [
+     80,
+     92
+    ]
+   },
+   "m1": {
+    "real": [
+     5.5,
+     8
+    ],
+    "step": 0.1
+   },
+   "s1": {
+    "choice": [
+     1,
+     1.2,
+     1.5
+    ]
+   },
+   "z0": {
+    "choice": [
+     0.25,
+     0.5,
+     0.75
+    ]
+   },
+   "c0": {
+    "expr": "round(m1 - z0*s1, 1)"
+   },
+   "za": {
+    "expr": "round((m1 - c0)/s1, 2)"
+   },
+   "pa": {
+    "expr": "0.5 + ztable(za)"
+   },
+   "n": {
+    "choice": [
+     10,
+     12,
+     15
+    ]
+   },
+   "zb": {
+    "expr": "round((m1 - c0)/(s1/sqrt(n)), 2)"
+   },
+   "z1": {
+    "choice": [
+     0.6,
+     0.7,
+     0.8,
+     0.9,
+     1
+    ]
+   },
+   "s2": {
+    "choice": [
+     0.6,
+     0.8,
+     1
+    ]
+   },
+   "z2": {
+    "choice": [
+     1.5,
+     1.6,
+     1.8,
+     2
+    ]
+   },
+   "pc1": {
+    "expr": "round((0.5 - ztable(z1))*100, 2)"
+   },
+   "pc2": {
+    "expr": "round((0.5 - ztable(z2))*100, 2)"
+   },
+   "k": {
+    "expr": "m1 - z1*s1"
+   },
+   "mu": {
+    "expr": "m1 - z1*s1 - z2*s2"
+   },
+   "zr": {
+    "expr": "round((mu - m1)/s1, 2)"
+   },
+   "pr": {
+    "expr": "Rp/100*(0.5 + ztable(zr))"
+   },
+   "pe": {
+    "expr": "(1 - Rp/100)*0.5"
+   },
+   "pw": {
+    "expr": "pr + pe"
+   }
+  },
+  "original": {
+   "Rp": 88,
+   "m1": 6.6,
+   "s1": 1.2,
+   "z0": 0.5,
+   "n": 12,
+   "z1": 0.8,
+   "s2": 0.8,
+   "z2": 1.8
+  },
+  "constraints": [
+   "mu > 1",
+   "abs(c0 - (m1 - z0*s1)) < 0.06"
+  ],
+  "stem": "In a supermarket, there are two cashier counters: a regular counter and an express counter. It is known that ${{Rp}}\\%$ of customers pay at the regular counter. It is found that the waiting time for a customer to pay at the regular counter follows the normal distribution with mean ${{m1}}$ minutes and standard deviation ${{s1}}$ minutes.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that the waiting time for a customer to pay at the regular counter is more than ${{c0}}$ minutes.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "$P(X>{{c0}})=P\\left(Z>\\dfrac{ {{c0}}-{{m1}} }{ {{s1}} }\\right)\\approx P(Z>-{{za|dp(2)}})=0.5+{{ztable(za)|dp(4)}}={{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 3,
+    "text": "Suppose ${{n}}$ customers who pay at the regular counter are randomly selected. Assume that their waiting times are independent. Find the probability that there are more than ${{n-2}}$ of the ${{n}}$ customers each having a waiting time of more than ${{c0}}$ minutes.",
+    "answer": "${{binompdf(n, pa, n-1) + pa^n|dp(4)}}$",
+    "steps": [
+     "The number of such customers follows $B({{n}},\\ {{pa|dp(4)}})$.",
+     "Probability $=C^{ {{n}} }_{ {{n-1}} }({{pa|dp(4)}})^{ {{n-1}} }(1-{{pa|dp(4)}})+({{pa|dp(4)}})^{ {{n}} }\\approx {{binompdf(n, pa, n-1) + pa^n|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Find the probability that the average waiting time of the ${{n}}$ customers is more than ${{c0}}$ minutes.",
+    "answer": "${{0.5 + ztable(zb)|dp(4)}}$",
+    "steps": [
+     "$\\bar X\\sim N\\left({{m1}},\\ \\dfrac{ {{s1}}^2}{ {{n}} }\\right)$",
+     "$P(\\bar X>{{c0}})=P\\left(Z>\\dfrac{ {{c0}}-{{m1}} }{ {{s1}}/\\sqrt{ {{n}} }}\\right)\\approx P(Z>-{{zb|dp(2)}})=0.5+{{ztable(zb)|dp(4)}}={{0.5 + ztable(zb)|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 4,
+    "text": "It is found that the waiting time for a customer to pay at the express counter follows the normal distribution with mean $\\mu$ minutes and standard deviation ${{s2}}$ minutes. It is known that exactly ${{pc1|dp(2)}}\\%$ of the customers at the regular counter wait less than $k$ minutes, while exactly ${{pc2|dp(2)}}\\%$ of the customers at the express counter wait more than $k$ minutes. Find $k$ and $\\mu$.",
+    "answer": "$k={{k}}$, $\\mu={{mu}}$",
+    "steps": [
+     "$P\\left(Z<\\dfrac{k-{{m1}} }{ {{s1}} }\\right)={{pc1/100}}$, so $\\dfrac{k-{{m1}} }{ {{s1}} }=-{{z1}}$ and $k={{k}}$.",
+     "$P\\left(Z>\\dfrac{ {{k}}-\\mu}{ {{s2}} }\\right)={{pc2/100}}$, so $\\dfrac{ {{k}}-\\mu}{ {{s2}} }={{z2}}$ and $\\mu={{mu}}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 4,
+    "text": "Two customers are randomly selected. Assume that their waiting times are independent. Given that both of them wait more than $\\mu$ minutes to pay, find the probability that exactly one of them pays at the regular counter.",
+    "answer": "${{2*pr*pe/pw^2|dp(4)}}$",
+    "steps": [
+     "Regular counter: $P(X>{{mu}})=P\\left(Z>\\dfrac{ {{mu}}-{{m1}} }{ {{s1}} }\\right)=P(Z>{{zr}})=0.5+{{ztable(zr)|dp(4)}}$. Express counter: $P(Y>\\mu)=0.5$.",
+     "P(a customer waits more than $\\mu$) $={{Rp/100}}({{0.5 + ztable(zr)|dp(4)}})+{{1 - Rp/100}}(0.5)\\approx {{pw|dp(4)}}$",
+     "Required probability $=\\dfrac{2({{Rp/100}})({{0.5 + ztable(zr)|dp(4)}})({{1 - Rp/100}})(0.5)}{({{pw|dp(4)}})^2}\\approx {{2*pr*pe/pw^2|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "int": [
+     8,
+     20
+    ]
+   },
+   "v": {
+    "int": [
+     4,
+     16
+    ]
+   },
+   "c": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "d": {
+    "int": [
+     1,
+     9
+    ]
+   },
+   "xb": {
+    "int": [
+     30,
+     80
+    ]
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     96,
+     97,
+     98,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : (conf == 96 ? 2.05 : (conf == 97 ? 2.17 : (conf == 98 ? 2.33 : 2.575))))"
+   }
+  },
+  "original": {
+   "n": 10,
+   "v": 8,
+   "c": 2,
+   "d": 7,
+   "xb": 50,
+   "conf": 97
+  },
+  "stem": "A random sample of size ${{n}}$ is drawn from a normal population with mean $\\mu$ and variance ${{v}}$. Let $\\bar X$ be the mean of the sample.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Calculate $\\mathrm{Var}({{c}}\\bar X+{{d}})$.",
+    "answer": "${{c^2*v/n|sf(4)}}$",
+    "steps": [
+     "$\\mathrm{Var}(\\bar X)=\\dfrac{ {{v}} }{ {{n}} }$, so $\\mathrm{Var}({{c}}\\bar X+{{d}})={{c}}^2\\,\\mathrm{Var}(\\bar X)={{c^2}}\\left(\\dfrac{ {{v}} }{ {{n}} }\\right)\\approx {{c^2*v/n|sf(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Suppose the mean of the sample is ${{xb}}$. Construct a ${{conf}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{xb - z*sqrt(v/n)|dp(4)}},\\ {{xb + z*sqrt(v/n)|dp(4)}})$",
+    "steps": [
+     "For a ${{conf}}\\%$ confidence interval, $z={{z}}$.",
+     "$\\left({{xb}}-{{z}}\\cdot\\dfrac{\\sqrt{ {{v}} }}{\\sqrt{ {{n}} }},\\ {{xb}}+{{z}}\\cdot\\dfrac{\\sqrt{ {{v}} }}{\\sqrt{ {{n}} }}\\right)=({{xb - z*sqrt(v/n)|dp(4)}},\\ {{xb + z*sqrt(v/n)|dp(4)}})$"
+    ]
+   }
+  ]
+ }
+}

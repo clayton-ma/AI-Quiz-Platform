@@ -1,0 +1,70 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "bA": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "bB": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "Nr": {
+    "choice": [
+     30,
+     60,
+     90,
+     120
+    ]
+   },
+   "pr": {
+    "expr": "(bA + bB)/10"
+   }
+  },
+  "original": {
+   "bA": 2,
+   "bB": 1,
+   "Nr": 60
+  },
+  "constraints": [
+   "bA != bB",
+   "isInteger(Nr*bA/(bA+bB))"
+  ],
+  "stem": "In a game, there are two bags, $A$ and $B$, each containing 5 balls. Bag $A$ contains ${{5-bA}}$ red and ${{bA}}$ blue balls, while bag $B$ contains ${{5-bB}}$ red and ${{bB}}$ blue balls. A player first chooses a bag at random and then draws a ball randomly from the bag. The player will be rewarded if the ball drawn is blue. The ball is then replaced for the next player's turn.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Find the probability that a player is rewarded in a particular game.",
+    "answer": "${{pr}}$",
+    "steps": [
+     "P(rewarded) $=\\dfrac{1}{2}\\cdot\\dfrac{ {{bA}} }{5}+\\dfrac{1}{2}\\cdot\\dfrac{ {{bB}} }{5}={{pr}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Two players participate in the game. Given that at least one of them is rewarded, find the probability that both of them are rewarded.",
+    "answer": "${{pr^2/(1-(1-pr)^2)|frac}}$",
+    "steps": [
+     "P(both rewarded | at least one rewarded) $=\\dfrac{({{pr}})^2}{1-(1-{{pr}})^2}=\\dfrac{ {{pr^2}} }{ {{1-(1-pr)^2}} }={{pr^2/(1-(1-pr)^2)|frac}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "If ${{Nr}}$ players are rewarded, find the expected number of players among them having drawn a blue ball from bag $A$.",
+    "answer": "${{Nr*bA/(bA+bB)}}$",
+    "steps": [
+     "P(bag $A$ | rewarded) $=\\dfrac{\\frac{1}{2}\\cdot\\frac{ {{bA}} }{5}}{ {{pr}} }={{bA/(bA+bB)|frac}}$",
+     "Expected number $={{Nr}}\\times {{bA/(bA+bB)|frac}}={{Nr*bA/(bA+bB)}}$"
+    ]
+   }
+  ]
+ }
+}

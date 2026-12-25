@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "ae": {
+    "choice": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "a": {
+    "expr": "ae == 0 ? e : ae"
+   },
+   "A": {
+    "expr": "ae == 0 ? 'e' : ae"
+   },
+   "area": {
+    "expr": "(1 + a)*log(a) - 2*a + 2"
+   }
+  },
+  "original": {
+   "ae": 0
+  },
+  "stem": "Consider the two curves $C_1:\\ y=1-\\dfrac{ {{A}} }{e^x}$ and $C_2:\\ y=e^x-{{A}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the $x$-coordinates of all the points of intersection of $C_1$ and $C_2$.",
+    "answer": "$x=0$ or $x={{ae == 0 ? '1' : concat('\\\\ln ', string(ae))}}$",
+    "steps": [
+     "$1-\\dfrac{ {{A}} }{e^x}=e^x-{{A}}\\implies (e^x)^2-({{A}}+1)e^x+{{A}}=0\\implies (e^x-1)(e^x-{{A}})=0$",
+     "$e^x=1$ or ${{A}}$, so $x=0$ or $x={{ae == 0 ? '1' : concat('\\\\ln ', string(ae))}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the area of the region bounded by $C_1$ and $C_2$.",
+    "answer": "${{ae == 0 ? '3-e' : concat(string(1+ae), '\\\\ln ', string(ae), '-', string(2*ae - 2))}}$",
+    "steps": [
+     "For $0<x<{{ae == 0 ? '1' : concat('\\\\ln ', string(ae))}}$, $C_1$ lies above $C_2$. Area $=\\displaystyle\\int_0^{ {{ae == 0 ? '1' : concat('\\\\ln ', string(ae))}} }\\left[1-{{A}}e^{-x}-(e^x-{{A}})\\right]dx=\\left[x+{{A}}e^{-x}-e^x+{{A}}x\\right]_0^{ {{ae == 0 ? '1' : concat('\\\\ln ', string(ae))}} }$",
+     "$={{ae == 0 ? '(1+1-e+e)-(0+e-1+0)=3-e' : concat(string(1+ae), '\\\\ln ', string(ae), '+1-', string(ae), '-(', string(ae), '-1)=', string(1+ae), '\\\\ln ', string(ae), '-', string(2*ae - 2))}}\\approx {{area|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

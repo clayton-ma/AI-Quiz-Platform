@@ -1,0 +1,73 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "n": {
+    "choice": [
+     20,
+     24,
+     30,
+     36
+    ]
+   },
+   "p": {
+    "choice": [
+     0.02,
+     0.03,
+     0.04,
+     0.05
+    ]
+   },
+   "j": {
+    "int": [
+     4,
+     8
+    ]
+   },
+   "q": {
+    "expr": "1 - (1-p)^n - n*p*(1-p)^(n-1)"
+   }
+  },
+  "original": {
+   "n": 30,
+   "p": 0.04,
+   "j": 6
+  },
+  "constraints": [
+   "q > 0.08"
+  ],
+  "stem": "Eggs from a farm are packed in boxes of ${{n}}$. The probability that a randomly selected egg is rotten is ${{p}}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that a box contains more than 1 rotten egg.",
+    "answer": "${{q|dp(4)}}$",
+    "steps": [
+     "The number of rotten eggs in a box follows $B({{n}},\\ {{p}})$.",
+     "P(more than 1) $=1-({{1-p}})^{ {{n}} }-C^{ {{n}} }_1({{1-p}})^{ {{n-1}} }({{p}})\\approx {{q|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Boxes of eggs are inspected one by one. Find the probability that the 1st box containing more than 1 rotten egg is the ${{j}}$th box inspected.",
+    "answer": "${{(1-q)^(j-1)*q|dp(4)}}$",
+    "steps": [
+     "The first ${{j-1}}$ boxes each contain at most 1 rotten egg and the ${{j}}$th box contains more than 1.",
+     "Probability $=(1-{{q|dp(4)}})^{ {{j-1}} }({{q|dp(4)}})\\approx {{(1-q)^(j-1)*q|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "What is the expected number of boxes inspected until a box containing more than 1 rotten egg is found?",
+    "answer": "${{1/q|dp(4)}}$",
+    "steps": [
+     "The number of boxes inspected follows a geometric distribution with $p\\approx {{q|dp(4)}}$.",
+     "Expected number $=\\dfrac{1}{p}\\approx\\dfrac{1}{ {{q|dp(4)}} }\\approx {{1/q|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

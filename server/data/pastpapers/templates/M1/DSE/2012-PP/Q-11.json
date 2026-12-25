@@ -1,0 +1,131 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     -1,
+     -2
+    ]
+   },
+   "k": {
+    "int": [
+     15,
+     30
+    ]
+   },
+   "P0": {
+    "int": [
+     20,
+     50
+    ]
+   },
+   "d1": {
+    "expr": "round(k*1*exp(a*1/20), 2)"
+   },
+   "d2": {
+    "expr": "round(k*2*exp(a*2/20), 2)"
+   },
+   "d3": {
+    "expr": "round(k*3*exp(a*3/20), 2)"
+   },
+   "d4": {
+    "expr": "round(k*4*exp(a*4/20), 2)"
+   },
+   "l1": {
+    "expr": "round(log(d1/1), 2)"
+   },
+   "l2": {
+    "expr": "round(log(d2/2), 2)"
+   },
+   "l3": {
+    "expr": "round(log(d3/3), 2)"
+   },
+   "l4": {
+    "expr": "round(log(d4/4), 2)"
+   },
+   "Cc": {
+    "expr": "P0 + 400*k/a^2"
+   }
+  },
+  "original": {
+   "a": -1,
+   "k": 24,
+   "P0": 30
+  },
+  "stem": "A researcher models the rate of change of the population size of a kind of insects in a forest by $$P'(t)=kte^{\\frac{a}{20}t},$$ where $P(t)$, in thousands, is the population size, $t$ $(\\ge 0)$ is the time measured in weeks since the start of the research, and $a$, $k$ are integers. The following table shows some values of $t$ and $P'(t)$.",
+  "table": {
+   "header": [
+    "$t$",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rows": [
+    [
+     "$P'(t)$",
+     "${{d1|dp(2)}}$",
+     "${{d2|dp(2)}}$",
+     "${{d3|dp(2)}}$",
+     "${{d4|dp(2)}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 1,
+    "text": "Express $\\ln\\dfrac{P'(t)}{t}$ as a linear function of $t$.",
+    "answer": "$\\ln\\dfrac{P'(t)}{t}=\\dfrac{a}{20}t+\\ln k$",
+    "steps": [
+     "$\\dfrac{P'(t)}{t}=ke^{\\frac{a}{20}t}$, so $\\ln\\dfrac{P'(t)}{t}=\\dfrac{a}{20}t+\\ln k$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "By plotting a suitable straight line, estimate the integers $a$ and $k$.",
+    "answer": "$a={{a}}$, $k={{k}}$",
+    "steps": [
+     "At $t=1,2,3,4$: $\\ln\\dfrac{P'(t)}{t}\\approx {{l1|dp(2)}},\\ {{l2|dp(2)}},\\ {{l3|dp(2)}},\\ {{l4|dp(2)}}$.",
+     "Plotting $\\ln\\dfrac{P'(t)}{t}$ against $t$ gives a straight line with slope $\\approx {{(l4 - l1)/3|dp(2)}}$ and vertical-axis intercept $\\approx {{l1 - (l4 - l1)/3|dp(2)}}$.",
+     "$\\dfrac{a}{20}\\approx {{(l4 - l1)/3|dp(2)}}$, so $a={{a}}$ (an integer); $\\ln k\\approx {{l1 - (l4 - l1)/3|dp(2)}}$, so $k\\approx e^{ {{l1 - (l4 - l1)/3|dp(2)}} }\\approx {{k}}$."
+    ]
+   },
+   {
+    "label": "c(i)",
+    "marks": 2,
+    "text": "Suppose that $P(0)={{P0}}$. Using the estimates in (b), find the value of $t$ such that the rate of change of the population size of the insect is the greatest.",
+    "answer": "$t={{-20/a}}$",
+    "steps": [
+     "$P'(t)={{k}}te^{ {{texfrac(a, 20)}}t}$, $P''(t)={{k}}e^{ {{texfrac(a, 20)}}t}+{{k}}t\\left({{texfrac(a, 20)}}\\right)e^{ {{texfrac(a, 20)}}t}={{k}}e^{ {{texfrac(a, 20)}}t}\\left(1-{{texfrac(-a, 20)}}t\\right)$",
+     "$P''(t)=0$ when $t={{-20/a}}$; $P''(t)>0$ for $t<{{-20/a}}$ and $P''(t)<0$ for $t>{{-20/a}}$, so the rate of change is greatest at $t={{-20/a}}$."
+    ]
+   },
+   {
+    "label": "c(ii)",
+    "marks": 4,
+    "text": "Find $\\dfrac{d}{dt}\\left(te^{\\frac{a}{20}t}\\right)$ and hence, or otherwise, find $P(t)$.",
+    "answer": "$\\dfrac{d}{dt}\\left(te^{ {{texfrac(a, 20)}}t}\\right)=e^{ {{texfrac(a, 20)}}t}-{{texfrac(-a, 20)}}te^{ {{texfrac(a, 20)}}t}$; $P(t)={{20*k/a}}te^{ {{texfrac(a, 20)}}t}-{{400*k/a^2}}e^{ {{texfrac(a, 20)}}t}+{{Cc}}$",
+    "steps": [
+     "$\\dfrac{d}{dt}\\left(te^{ {{texfrac(a, 20)}}t}\\right)=e^{ {{texfrac(a, 20)}}t}-{{texfrac(-a, 20)}}te^{ {{texfrac(a, 20)}}t}$",
+     "So $te^{ {{texfrac(a, 20)}}t}={{-20/a}}\\left[e^{ {{texfrac(a, 20)}}t}-\\dfrac{d}{dt}\\left(te^{ {{texfrac(a, 20)}}t}\\right)\\right]$, and integrating: $\\displaystyle\\int te^{ {{texfrac(a, 20)}}t}dt={{-20/a}}\\left[{{20/a}}e^{ {{texfrac(a, 20)}}t}-te^{ {{texfrac(a, 20)}}t}\\right]+C$",
+     "$\\displaystyle\\int te^{ {{texfrac(a, 20)}}t}dt={{20/a}}te^{ {{texfrac(a, 20)}}t}-{{400/a^2}}e^{ {{texfrac(a, 20)}}t}+C$",
+     "$P(t)={{k}}\\displaystyle\\int te^{ {{texfrac(a, 20)}}t}dt={{20*k/a}}te^{ {{texfrac(a, 20)}}t}-{{400*k/a^2}}e^{ {{texfrac(a, 20)}}t}+C$",
+     "$P(0)={{P0}}$: $-{{400*k/a^2}}+C={{P0}}$, so $C={{Cc}}$ and $P(t)={{20*k/a}}te^{ {{texfrac(a, 20)}}t}-{{400*k/a^2}}e^{ {{texfrac(a, 20)}}t}+{{Cc}}$."
+    ]
+   },
+   {
+    "label": "c(iii)",
+    "marks": 2,
+    "text": "Estimate the population size after a very long time. [Hint: You may use the fact that $\\lim\\limits_{t\\to\\infty}\\dfrac{t}{e^{mt}}=0$ for any positive constant $m$.]",
+    "answer": "${{Cc}}$ thousand",
+    "steps": [
+     "As $t\\to\\infty$, $te^{ {{texfrac(a, 20)}}t}=\\dfrac{t}{e^{ {{texfrac(-a, 20)}}t}}\\to 0$ and $e^{ {{texfrac(a, 20)}}t}\\to 0$.",
+     "So $P(t)\\to {{Cc}}$: the population size will be about ${{Cc}}$ thousand."
+    ]
+   }
+  ]
+ }
+}

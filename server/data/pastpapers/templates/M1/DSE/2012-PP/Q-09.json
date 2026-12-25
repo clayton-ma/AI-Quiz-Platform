@@ -1,0 +1,52 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "real": [
+     0.3,
+     0.8
+    ],
+    "step": 0.1
+   },
+   "d": {
+    "real": [
+     0.05,
+     0.25
+    ],
+    "step": 0.01
+   }
+  },
+  "original": {
+   "c": 0.6,
+   "d": 0.12
+  },
+  "constraints": [
+   "d < c - 0.1"
+  ],
+  "stem": "Suppose $A$ and $B$ are two events. Let $A'$ and $B'$ be the complementary events of $A$ and $B$ respectively. It is given that $P(A\\mid B')={{c}}$, $P(A\\cap B)={{d}}$ and $P(A\\cap B')=k$, where $k>0$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $P(A)$, $P(B)$ and $P(A\\cup B)$ in terms of $k$.",
+    "answer": "$P(A)={{d}}+k$, $P(B)=1-{{texfrac(10, c*10)}}k$, $P(A\\cup B)=1-{{texfrac(10 - c*10, c*10)}}k$",
+    "steps": [
+     "$P(A)=P(A\\cap B)+P(A\\cap B')={{d}}+k$",
+     "$P(A\\mid B')=\\dfrac{P(A\\cap B')}{P(B')}$: ${{c}}=\\dfrac{k}{1-P(B)}$, so $P(B)=1-{{texfrac(10, c*10)}}k$.",
+     "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=({{d}}+k)+\\left(1-{{texfrac(10, c*10)}}k\\right)-{{d}}=1-{{texfrac(10 - c*10, c*10)}}k$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "If $A$ and $B$ are independent, find the value of $k$.",
+    "answer": "$k={{c-d}}$",
+    "steps": [
+     "Independent: $P(A)=P(A\\mid B')$, so ${{d}}+k={{c}}$.",
+     "$k={{c-d}}$"
+    ]
+   }
+  ]
+ }
+}
