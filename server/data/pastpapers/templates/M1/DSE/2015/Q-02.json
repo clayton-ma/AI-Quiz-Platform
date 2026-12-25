@@ -1,0 +1,72 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ]
+   },
+   "r": {
+    "choice": [
+     0.4,
+     0.5,
+     0.6,
+     0.7
+    ]
+   },
+   "q": {
+    "choice": [
+     0,
+     0,
+     0.05,
+     0.1
+    ]
+   },
+   "nn": {
+    "expr": "round(r*(1 - a), 4)"
+   },
+   "nb": {
+    "expr": "round((1 - a)*(1 - r), 4)"
+   },
+   "b": {
+    "expr": "round(nb + q, 4)"
+   }
+  },
+  "original": {
+   "a": 0.3,
+   "r": 0.6,
+   "q": 0
+  },
+  "constraints": [
+   "q <= a",
+   "b <= 0.9"
+  ],
+  "stem": "$A$ and $B$ are two events. Suppose that $P(A)={{a}}$, $P(B)={{b}}$ and $P(B'|A')={{r}}$, where $A'$ and $B'$ are the complementary events of $A$ and $B$ respectively.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 4,
+    "text": "Find $P(A'\\cap B')$ and $P(A'\\cap B)$.",
+    "answer": "$P(A'\\cap B')={{nn}}$, $P(A'\\cap B)={{nb}}$",
+    "steps": [
+     "$P(A'\\cap B')=P(B'|A')P(A')={{r}}(1-{{a}})={{nn}}$",
+     "$P(A'\\cap B)=P(A')-P(A'\\cap B')=1-{{a}}-{{nn}}={{nb}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Are $A$ and $B$ mutually exclusive? Explain your answer.",
+    "answer": "{{q == 0 ? 'Yes' : 'No'}}",
+    "steps": [
+     "$P(B)=P(A\\cap B)+P(A'\\cap B)$, so $P(A\\cap B)={{b}}-{{nb}}={{q}}$.",
+     "{{q == 0 ? 'Since $P(A\\\\cap B)=0$, $A$ and $B$ are mutually exclusive.' : 'Since $P(A\\\\cap B)\\\\neq 0$, $A$ and $B$ are not mutually exclusive.'}}"
+    ]
+   }
+  ]
+ }
+}

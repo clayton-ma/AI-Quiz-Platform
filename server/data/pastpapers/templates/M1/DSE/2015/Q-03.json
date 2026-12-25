@@ -1,0 +1,78 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "w": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "y": {
+    "int": [
+     "w + 1",
+     7
+    ]
+   },
+   "m": {
+    "int": [
+     5,
+     15
+    ]
+   },
+   "k": {
+    "int": [
+     1,
+     "m - 1"
+    ]
+   },
+   "N": {
+    "expr": "(w + y)*m"
+   },
+   "Y": {
+    "expr": "w*k + y*(m - k)"
+   }
+  },
+  "original": {
+   "w": 2,
+   "y": 5,
+   "m": 13,
+   "k": 5
+  },
+  "constraints": [
+   "gcd(k, m) == 1",
+   "N <= 120"
+  ],
+  "stem": "A bag contains ${{w}}$ white balls and ${{y}}$ yellow balls. In a survey, each interviewee draws a ball randomly from the bag. If a white ball is drawn, then the interviewee considers the question 'Are you a smoker?'. If a yellow ball is drawn, then the interviewee considers the question 'Are you a non-smoker?'. Finally, the interviewee answers either 'Yes' or 'No'. Let $p$ be the probability that a randomly selected interviewee is a smoker.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Express, in terms of $p$, the probability that a randomly selected interviewee answers 'Yes'.",
+    "answer": "$\\dfrac{ {{y}}-{{y - w}}p}{ {{w + y}} }$",
+    "steps": [
+     "P(Yes) $=\\dfrac{ {{w}} }{ {{w + y}} }p+\\dfrac{ {{y}} }{ {{w + y}} }(1-p)=\\dfrac{ {{y}}-{{y - w}}p}{ {{w + y}} }$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "In this survey, ${{Y}}$ out of ${{N}}$ interviewees answer 'Yes'. Find $p$.",
+    "answer": "$p={{texfrac(k, m)}}$ (${{k/m|dp(4)}}$)",
+    "steps": [
+     "$\\dfrac{ {{y}}-{{y - w}}p}{ {{w + y}} }=\\dfrac{ {{Y}} }{ {{N}} }$, so $p={{texfrac(k, m)}}\\approx {{k/m|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 2,
+    "text": "Given that an interviewee answers 'No', find the probability that the interviewee is a non-smoker.",
+    "answer": "${{texfrac(w*(m - k), N - Y)}}$ (${{w*(m - k)/(N - Y)|dp(4)}}$)",
+    "steps": [
+     "A non-smoker answers 'No' only when a white ball is drawn.",
+     "Probability $=\\dfrac{\\frac{ {{w}} }{ {{w + y}} }\\left(1-{{texfrac(k, m)}}\\right)}{1-\\frac{ {{Y}} }{ {{N}} }}={{texfrac(w*(m - k), N - Y)}}\\approx {{w*(m - k)/(N - Y)|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

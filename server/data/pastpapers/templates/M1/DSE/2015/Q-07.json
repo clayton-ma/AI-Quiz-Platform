@@ -1,0 +1,65 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "i": {
+    "int": [
+     1,
+     10
+    ]
+   },
+   "a": {
+    "expr": "[2, 3, 8, 6, 7, 12, 15, 24, 3, 5][i]"
+   },
+   "x0": {
+    "expr": "[2, 1, 1, 2, 3, 2, 1, 1, 4, 4][i]"
+   },
+   "s": {
+    "expr": "sqrt(a*x0^2 + 1)"
+   },
+   "y0": {
+    "expr": "x0*s"
+   },
+   "g": {
+    "expr": "gcd(2*a*x0^2 + 1, s)"
+   },
+   "mn": {
+    "expr": "(2*a*x0^2 + 1)/g"
+   },
+   "md": {
+    "expr": "s/g"
+   },
+   "cc": {
+    "expr": "md*y0 - mn*x0"
+   }
+  },
+  "original": {
+   "i": 1
+  },
+  "stem": "Consider the curve $C:\\ y=x\\sqrt{ {{a}}x^2+1}$.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $\\dfrac{dy}{dx}$.",
+    "answer": "$\\dfrac{ {{2*a}}x^2+1}{\\sqrt{ {{a}}x^2+1}}$",
+    "steps": [
+     "$\\dfrac{dy}{dx}=\\sqrt{ {{a}}x^2+1}+x\\cdot\\dfrac{1}{2}({{a}}x^2+1)^{-\\frac{1}{2}}({{2*a}}x)=\\dfrac{ {{2*a}}x^2+1}{\\sqrt{ {{a}}x^2+1}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 5,
+    "text": "Two of the tangents to $C$ are perpendicular to the straight line ${{md}}x+{{mn}}y=0$. Find the equations of the two tangents.",
+    "answer": "${{mn}}x-{{md|coef}}y{{cc|signed}}=0$ and ${{mn}}x-{{md|coef}}y{{-cc|signed}}=0$",
+    "steps": [
+     "The slope of the line is $-{{texfrac(md, mn)}}$, so the slope of each tangent is ${{texfrac(mn, md)}}$.",
+     "$\\dfrac{ {{2*a}}x^2+1}{\\sqrt{ {{a}}x^2+1}}={{texfrac(mn, md)}}$, so ${{md^2}}({{2*a}}x^2+1)^2={{mn^2}}({{a}}x^2+1)$",
+     "${{poly('x', 4*a^2*md^2, 0, 4*a*md^2 - mn^2*a, 0, md^2 - mn^2)}}=0$, so $x={{x0}}$ or $x=-{{x0}}$.",
+     "At $({{x0}}, {{y0}})$: $y-{{y0}}={{texfrac(mn, md)}}(x-{{x0}})$, i.e. ${{mn}}x-{{md|coef}}y{{cc|signed}}=0$",
+     "At $(-{{x0}}, -{{y0}})$: $y+{{y0}}={{texfrac(mn, md)}}(x+{{x0}})$, i.e. ${{mn}}x-{{md|coef}}y{{-cc|signed}}=0$"
+    ]
+   }
+  ]
+ }
+}

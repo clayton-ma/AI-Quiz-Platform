@@ -1,0 +1,148 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "sig": {
+    "choice": [
+     12,
+     15,
+     16,
+     20
+    ]
+   },
+   "sh": {
+    "int": [
+     -5,
+     5
+    ]
+   },
+   "xb": {
+    "expr": "1716/25 + sh"
+   },
+   "conf": {
+    "choice": [
+     90,
+     95,
+     99
+    ]
+   },
+   "z": {
+    "expr": "conf == 90 ? 1.645 : (conf == 95 ? 1.96 : 2.575)"
+   },
+   "c2": {
+    "choice": [
+     90,
+     95,
+     97.5,
+     99
+    ]
+   },
+   "z2": {
+    "expr": "c2 == 90 ? 1.645 : (c2 == 95 ? 1.96 : (c2 == 97.5 ? 2.24 : 2.575))"
+   },
+   "W": {
+    "int": [
+     6,
+     12
+    ]
+   },
+   "nr": {
+    "expr": "(2*z2*sig/W)^2"
+   },
+   "nmin": {
+    "expr": "floor(nr) + 1"
+   },
+   "mu0": {
+    "int": [
+     60,
+     75
+    ]
+   },
+   "zt": {
+    "choice": [
+     1.25,
+     1.5,
+     1.75,
+     2
+    ]
+   },
+   "T": {
+    "expr": "mu0 + zt*sig"
+   },
+   "pt": {
+    "expr": "0.5 - ztable(zt)"
+   },
+   "Nc": {
+    "int": [
+     10,
+     15
+    ]
+   },
+   "kk": {
+    "choice": [
+     1,
+     2
+    ]
+   },
+   "pk": {
+    "expr": "1 - binomcdf(Nc, pt, kk)"
+   }
+  },
+  "original": {
+   "sig": 16,
+   "sh": 0,
+   "conf": 95,
+   "c2": 97.5,
+   "W": 9,
+   "mu0": 66,
+   "zt": 1.5,
+   "Nc": 12,
+   "kk": 2
+  },
+  "constraints": [
+   "isInteger(T)",
+   "not isInteger(nr)"
+  ],
+  "stem": "The speeds of cars passing a checkpoint on a highway follow a normal distribution with a mean of $\\mu$ km/h and a standard deviation of ${{sig}}$ km/h.",
+  "parts": [
+   {
+    "label": "a(i)",
+    "marks": 4,
+    "text": "A survey on the speeds of cars to estimate $\\mu$ is conducted. A random sample of 25 cars is taken and their speeds (in km/h) are: ${{60 + sh}}$, ${{60 + sh}}$, ${{61 + sh}}$, ${{61 + sh}}$, ${{61 + sh}}$, ${{62 + sh}}$, ${{62 + sh}}$, ${{63 + sh}}$, ${{64 + sh}}$, ${{64 + sh}}$, ${{65 + sh}}$, ${{65 + sh}}$, ${{66 + sh}}$, ${{66 + sh}}$, ${{67 + sh}}$, ${{71 + sh}}$, ${{71 + sh}}$, ${{72 + sh}}$, ${{73 + sh}}$, ${{75 + sh}}$, ${{75 + sh}}$, ${{76 + sh}}$, ${{83 + sh}}$, ${{86 + sh}}$, ${{87 + sh}}$. Find a ${{conf}}\\%$ confidence interval for $\\mu$.",
+    "answer": "$({{xb - z*sig/5|dp(4)}},\\ {{xb + z*sig/5|dp(4)}})$",
+    "steps": [
+     "The sample mean $={{xb}}$ km/h.",
+     "A ${{conf}}\\%$ confidence interval for $\\mu$ is $\\left({{xb}}-{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{25}}\\right),\\ {{xb}}+{{z}}\\left(\\dfrac{ {{sig}} }{\\sqrt{25}}\\right)\\right)=({{xb - z*sig/5|dp(4)}},\\ {{xb + z*sig/5|dp(4)}})$"
+    ]
+   },
+   {
+    "label": "a(ii)",
+    "marks": 3,
+    "text": "Find the least sample size to be taken such that the width of a ${{c2}}\\%$ confidence interval for $\\mu$ is less than ${{W}}$.",
+    "answer": "${{nmin}}$",
+    "steps": [
+     "$2({{z2}})\\left(\\dfrac{ {{sig}} }{\\sqrt n}\\right)<{{W}}$, so $n>{{nr|dp(4)}}$",
+     "The least sample size is ${{nmin}}$."
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "Suppose that $\\mu={{mu0}}$. If the speed of a car passing the checkpoint exceeds ${{T}}$ km/h, a penalty ticket will be issued. If a car passes the checkpoint, find the probability that a penalty ticket will be issued.",
+    "answer": "${{pt|dp(4)}}$",
+    "steps": [
+     "Probability $=P\\left(Z>\\dfrac{ {{T}}-{{mu0}} }{ {{sig}} }\\right)=P(Z>{{zt}})=0.5-{{ztable(zt)|dp(4)}}={{pt|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 3,
+    "text": "If ${{Nc}}$ cars pass the checkpoint, find the probability that more than ${{kk}}$ penalty tickets will be issued.",
+    "answer": "${{pk|dp(4)}}$",
+    "steps": [
+     "Probability $=1-(1-{{pt|dp(4)}})^{ {{Nc}} }-C^{ {{Nc}} }_1({{pt|dp(4)}})(1-{{pt|dp(4)}})^{ {{Nc - 1}} }{{kk == 2 ? concat('-C^{', string(Nc), '}_2(', string(round(pt, 4)), ')^2(1-', string(round(pt, 4)), ')^{', string(Nc - 2), '}') : ''}}\\approx {{pk|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

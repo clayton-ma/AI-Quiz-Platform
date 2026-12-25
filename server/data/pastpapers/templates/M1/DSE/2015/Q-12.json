@@ -1,0 +1,94 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "K": {
+    "choice": [
+     100,
+     150,
+     200,
+     250
+    ]
+   },
+   "e": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "a": {
+    "expr": "2^e"
+   },
+   "t0": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "b": {
+    "expr": "-e/t0"
+   },
+   "H": {
+    "int": [
+     24,
+     72
+    ],
+    "step": 12
+   }
+  },
+  "original": {
+   "K": 200,
+   "e": 2,
+   "t0": 4,
+   "H": 48
+  },
+  "constraints": [
+   "isInteger(round(b*100, 6))",
+   "H > t0",
+   "e != t0"
+  ],
+  "stem": "In an experiment, the temperature (in $^\\circ$C) of a certain liquid can be modelled by $S=\\dfrac{ {{K}} }{1+a2^{bt}}$, where $a$ and $b$ are constants and $t$ is the number of hours elapsed since the start of the experiment.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Express $\\ln\\left(\\dfrac{ {{K}} }{S}-1\\right)$ as a linear function of $t$.",
+    "answer": "$\\ln\\left(\\dfrac{ {{K}} }{S}-1\\right)=(b\\ln 2)t+\\ln a$",
+    "steps": [
+     "$\\dfrac{ {{K}} }{S}-1=a2^{bt}$, so $\\ln\\left(\\dfrac{ {{K}} }{S}-1\\right)=(b\\ln 2)t+\\ln a$"
+    ]
+   },
+   {
+    "label": "b(i)",
+    "marks": 2,
+    "text": "It is found that the intercepts on the vertical axis and the horizontal axis of the graph of the linear function obtained in (a) are $\\ln {{a}}$ and ${{t0}}$ respectively. Find $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "$\\ln a=\\ln {{a}}$, so $a={{a}}$.",
+     "$b\\ln 2=\\dfrac{0-\\ln {{a}}}{ {{t0}}-0}$, so $b={{b}}$."
+    ]
+   },
+   {
+    "label": "b(ii)",
+    "marks": 4,
+    "text": "Find $\\dfrac{dS}{dt}$ and $\\dfrac{d^2S}{dt^2}$.",
+    "answer": "$\\dfrac{dS}{dt}=\\dfrac{ {{-K*a*b}}(\\ln 2)2^{ {{b}}t}}{(1+{{a}}(2^{ {{b}}t}))^2}$, $\\dfrac{d^2S}{dt^2}=\\dfrac{-{{K*a*b^2}}(\\ln 2)^2 2^{ {{b}}t}\\left(1-{{a}}(2^{ {{b}}t})\\right)}{(1+{{a}}(2^{ {{b}}t}))^3}$",
+    "steps": [
+     "$\\dfrac{dS}{dt}=\\dfrac{-{{K}}({{a}})2^{ {{b}}t}({{b}})\\ln 2}{(1+{{a}}(2^{ {{b}}t}))^2}=\\dfrac{ {{-K*a*b}}(\\ln 2)2^{ {{b}}t}}{(1+{{a}}(2^{ {{b}}t}))^2}$",
+     "By the quotient rule, $\\dfrac{d^2S}{dt^2}=\\dfrac{-{{K*a*b^2}}(\\ln 2)^2 2^{ {{b}}t}\\left(1-{{a}}(2^{ {{b}}t})\\right)}{(1+{{a}}(2^{ {{b}}t}))^3}$"
+    ]
+   },
+   {
+    "label": "b(iii)",
+    "marks": 3,
+    "text": "Describe how $S$ and $\\dfrac{dS}{dt}$ vary during the first ${{H}}$ hours after the start of the experiment. Explain your answer.",
+    "answer": "$S$ increases for $0\\le t\\le {{H}}$; $\\dfrac{dS}{dt}$ increases for $0\\le t\\le {{t0}}$ and decreases for ${{t0}}\\le t\\le {{H}}$.",
+    "steps": [
+     "$\\dfrac{dS}{dt}>0$ for $0\\le t\\le {{H}}$, so $S$ increases for $0\\le t\\le {{H}}$.",
+     "$\\dfrac{d^2S}{dt^2}=0$ when ${{a}}(2^{ {{b}}t})=1$, i.e. $t={{t0}}$; $\\dfrac{d^2S}{dt^2}>0$ for $0\\le t<{{t0}}$ and $<0$ for ${{t0}}<t\\le {{H}}$.",
+     "So $\\dfrac{dS}{dt}$ increases for $0\\le t\\le {{t0}}$ and decreases for ${{t0}}\\le t\\le {{H}}$."
+    ]
+   }
+  ]
+ }
+}

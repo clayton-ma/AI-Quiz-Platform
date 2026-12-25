@@ -1,0 +1,98 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "q": {
+    "choice": [
+     0.6,
+     0.7,
+     0.75,
+     0.8
+    ]
+   },
+   "s": {
+    "choice": [
+     2,
+     3,
+     5
+    ]
+   },
+   "B": {
+    "choice": [
+     6,
+     7,
+     8,
+     10
+    ]
+   },
+   "n": {
+    "choice": [
+     4,
+     5
+    ]
+   },
+   "e": {
+    "int": [
+     0,
+     3
+    ]
+   },
+   "T": {
+    "expr": "s*n + 2*(B - s) - e"
+   },
+   "pa": {
+    "expr": "q^(n - 1)*(1 - q)"
+   },
+   "pb": {
+    "expr": "1 - q^n - n*q^(n - 1)*(1 - q)"
+   },
+   "pc": {
+    "expr": "(1 - q)*(1 - q^(n - 1))/pb"
+   }
+  },
+  "original": {
+   "q": 0.75,
+   "s": 3,
+   "B": 7,
+   "n": 4,
+   "e": 0
+  },
+  "constraints": [
+   "B > s",
+   "e < B - s",
+   "T > s*n + (B - s)"
+  ],
+  "stem": "A manufacturer of brand $B$ biscuits starts a promotion plan by giving one reward points card in each packet of biscuits. It is found that ${{q*100}}\\%$ of the packets of brand $B$ biscuits contain ${{s}}$-point cards and the rest contain ${{B}}$-point cards. A total of ${{T}}$ points or more can be exchanged for a gift coupon. John buys ${{n}}$ packets of brand $B$ biscuits and he opens them one by one.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find the probability that John gets the first ${{B}}$-point card when the ${{n}}$th packet of brand $B$ biscuits has been opened.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "Probability $=({{q}})^{ {{n - 1}} }(1-{{q}})\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the probability that John can exchange for a gift coupon.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "With $j$ cards of ${{B}}$ points, the total is ${{s*n}}+{{B - s}}j\\ge {{T}}$ only when $j\\ge 2$.",
+     "Probability $=1-\\left[({{q}})^{ {{n}} }+C^{ {{n}} }_1({{q}})^{ {{n - 1}} }(1-{{q}})\\right]\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Given that John can exchange for a gift coupon, find the probability that he gets a ${{B}}$-point card when the ${{n}}$th packet of brand $B$ biscuits has been opened.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "He needs a ${{B}}$-point card in the ${{n}}$th packet and at least one in the first ${{n - 1}}$ packets.",
+     "Probability $=\\dfrac{\\left(1-({{q}})^{ {{n - 1}} }\\right)(1-{{q}})}{ {{pb|dp(4)}} }\\approx {{pc|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

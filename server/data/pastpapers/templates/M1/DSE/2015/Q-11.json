@@ -1,0 +1,109 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     2,
+     4
+    ]
+   },
+   "h": {
+    "int": [
+     1,
+     2
+    ]
+   },
+   "b": {
+    "expr": "a + 5*h"
+   },
+   "f0": {
+    "expr": "log(exp((a + 0*h)) - (a + 0*h))"
+   },
+   "f1": {
+    "expr": "log(exp((a + 1*h)) - (a + 1*h))"
+   },
+   "f2": {
+    "expr": "log(exp((a + 2*h)) - (a + 2*h))"
+   },
+   "f3": {
+    "expr": "log(exp((a + 3*h)) - (a + 3*h))"
+   },
+   "f4": {
+    "expr": "log(exp((a + 4*h)) - (a + 4*h))"
+   },
+   "f5": {
+    "expr": "log(exp((a + 5*h)) - (a + 5*h))"
+   },
+   "T": {
+    "expr": "h/2*(f0 + f5 + 2*(f1 + f2 + f3 + f4))"
+   },
+   "G": {
+    "expr": "(b - a) - log((1 + b)/(1 + a))"
+   },
+   "d": {
+    "int": [
+     0,
+     1
+    ]
+   },
+   "c": {
+    "expr": "floor(T/G) - d"
+   },
+   "Yt": {
+    "expr": "c*G"
+   }
+  },
+  "original": {
+   "a": 2,
+   "h": 2,
+   "d": 0
+  },
+  "constraints": [
+   "c >= 2",
+   "T - Yt > 0.2"
+  ],
+  "stem": "An engineer models the rates of change of the amount of oil produced (in hundred barrels per day) by oil companies $X$ and $Y$ respectively by $f(t)=\\ln(e^t-t)$ and $g(t)=\\dfrac{ {{c}}t}{1+t}$, where $t\\ ({{a}}\\le t\\le {{b}})$ is the time measured in days.",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Using the trapezoidal rule with 5 sub-intervals, estimate the total amount of oil produced by oil company $X$ from $t={{a}}$ to $t={{b}}$.",
+    "answer": "${{T|dp(4)}}$ hundred barrels",
+    "steps": [
+     "Total $=\\displaystyle\\int_{ {{a}} }^{ {{b}} }f(t)\\,dt\\approx\\frac{ {{h}} }{2}\\left[f({{a}})+f({{b}})+2\\left(f({{a + h}})+f({{a + 2*h}})+f({{a + 3*h}})+f({{a + 4*h}})\\right)\\right]$",
+     "$\\approx {{T|dp(4)}}$ hundred barrels"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Determine whether the estimate in (a) is an over-estimate or an under-estimate. Explain your answer.",
+    "answer": "An under-estimate",
+    "steps": [
+     "$f'(t)=\\dfrac{e^t-1}{e^t-t}$, $f''(t)=\\dfrac{(e^t-t)e^t-(e^t-1)^2}{(e^t-t)^2}=\\dfrac{e^t(2-t)-1}{(e^t-t)^2}$",
+     "$f''(t)<0$ for ${{a}}\\le t\\le {{b}}$ (since $2-t\\le 0$), so the estimate in (a) is an under-estimate."
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 3,
+    "text": "Find $\\displaystyle\\int\\frac{t}{1+t}dt$.",
+    "answer": "$t-\\ln(1+t)+\\text{constant}$",
+    "steps": [
+     "$\\dfrac{t}{1+t}=1-\\dfrac{1}{1+t}$, so $\\displaystyle\\int\\frac{t}{1+t}dt=t-\\ln(1+t)+\\text{constant}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "The engineer claims that the total amount of oil produced by oil company $X$ from $t={{a}}$ to $t={{b}}$ is less than that of oil company $Y$. Do you agree? Explain your answer.",
+    "answer": "No",
+    "steps": [
+     "Total for $Y$ $={{c}}\\displaystyle\\int_{ {{a}} }^{ {{b}} }\\frac{t}{1+t}dt={{c}}\\left[t-\\ln(1+t)\\right]_{ {{a}} }^{ {{b}} }\\approx {{Yt|dp(4)}}<{{T|dp(4)}}$",
+     "By (b), the total for $X$ is greater than ${{T|dp(4)}}$, so it is greater than that of $Y$. I do not agree with the claim."
+    ]
+   }
+  ]
+ }
+}

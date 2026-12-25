@@ -1,0 +1,64 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "int": [
+     1,
+     3
+    ]
+   },
+   "n": {
+    "int": [
+     3,
+     6
+    ]
+   },
+   "k": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "c1": {
+    "expr": "n*c^(n-1)"
+   },
+   "c2": {
+    "expr": "combinations(n, 2)*c^(n-2)"
+   },
+   "K": {
+    "expr": "c2 - k*c1 + k^2/2*c^n"
+   }
+  },
+  "original": {
+   "c": 2,
+   "n": 5,
+   "k": 4
+  },
+  "constraints": [
+   "K != 0"
+  ],
+  "stem": "",
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Expand $e^{-{{k}}x}$ in ascending powers of $x$ as far as the term in $x^2$.",
+    "answer": "$1-{{k}}x+{{k^2/2|frac}}x^2-\\cdots$",
+    "steps": [
+     "$e^{-{{k}}x}=1+(-{{k}}x)+\\dfrac{(-{{k}}x)^2}{2!}+\\cdots=1-{{k}}x+{{k^2/2|frac}}x^2-\\cdots$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 3,
+    "text": "Find the coefficient of $x^2$ in the expansion of $\\dfrac{({{c}}+x)^{ {{n}} }}{e^{ {{k}}x}}$.",
+    "answer": "${{K|frac}}$",
+    "steps": [
+     "$({{c}}+x)^{ {{n}} }={{c^n}}+{{c1}}x+{{c2}}x^2+\\cdots$",
+     "Coefficient of $x^2$ in $({{c}}+x)^{ {{n}} }e^{-{{k}}x}$ $=(1)({{c2}})+(-{{k}})({{c1}})+({{k^2/2|frac}})({{c^n}})={{K|frac}}$"
+    ]
+   }
+  ]
+ }
+}

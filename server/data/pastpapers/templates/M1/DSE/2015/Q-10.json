@@ -1,0 +1,179 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "lam": {
+    "real": [
+     2,
+     4.5
+    ],
+    "step": 0.1
+   },
+   "p1": {
+    "choice": [
+     0.1,
+     0.12,
+     0.15,
+     0.2
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.5,
+     0.6,
+     0.65,
+     0.7
+    ]
+   },
+   "p3": {
+    "choice": [
+     0.05,
+     0.08,
+     0.1
+    ]
+   },
+   "p4": {
+    "choice": [
+     0.02,
+     0.04,
+     0.05
+    ]
+   },
+   "p5": {
+    "choice": [
+     0.01,
+     0.02,
+     0.03
+    ]
+   },
+   "p6": {
+    "choice": [
+     0.01,
+     0.02
+    ]
+   },
+   "p7": {
+    "expr": "round(1 - p1 - p2 - p3 - p4 - p5 - p6, 2)"
+   },
+   "kc": {
+    "int": [
+     6,
+     10
+    ]
+   },
+   "r": {
+    "choice": [
+     2,
+     3,
+     4
+    ]
+   },
+   "pa": {
+    "expr": "poissoncdf(lam, 3)"
+   },
+   "pb": {
+    "expr": "combinations(kc - 1, r - 1)*p2^r*(1 - p2)^(kc - r)"
+   },
+   "P3": {
+    "expr": "poissonpdf(lam, 3)"
+   },
+   "pc": {
+    "expr": "P3*p2^3"
+   },
+   "pd": {
+    "expr": "P3*(p2^3 + 6*p1*p2*p3 + 3*p1^2*p4)"
+   },
+   "pe": {
+    "expr": "(poissonpdf(lam, 1)*p6 + poissonpdf(lam, 2)*(2*p1*p5 + 2*p2*p4 + p3^2) + pd)/pa"
+   }
+  },
+  "original": {
+   "lam": 3.2,
+   "p1": 0.12,
+   "p2": 0.7,
+   "p3": 0.08,
+   "p4": 0.04,
+   "p5": 0.03,
+   "p6": 0.02,
+   "kc": 8,
+   "r": 3
+  },
+  "constraints": [
+   "p7 >= 0.01"
+  ],
+  "stem": "The number of customers buying tickets at cinema $A$ in a minute can be modelled by a Poisson distribution with a mean of ${{lam}}$. The probability distribution of the number of tickets bought by a customer at cinema $A$ is shown in the following table:",
+  "table": {
+   "header": [
+    "Number of tickets bought",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "$\\ge 7$"
+   ],
+   "rows": [
+    [
+     "Probability",
+     "${{p1}}$",
+     "${{p2}}$",
+     "${{p3}}$",
+     "${{p4}}$",
+     "${{p5}}$",
+     "${{p6}}$",
+     "${{p7}}$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 3,
+    "text": "Find the probability that fewer than 4 customers buy tickets at cinema $A$ in a certain minute.",
+    "answer": "${{pa|dp(4)}}$",
+    "steps": [
+     "Probability $=e^{-{{lam}}}\\left(1+{{lam}}+\\dfrac{ {{lam}}^2}{2!}+\\dfrac{ {{lam}}^3}{3!}\\right)\\approx {{pa|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 2,
+    "text": "Find the probability that the ${{kc}}$th customer buying tickets at cinema $A$ is the {{['', 'second', 'third', 'fourth'][r]}} customer who buys 2 tickets.",
+    "answer": "${{pb|dp(4)}}$",
+    "steps": [
+     "Probability $=C^{ {{kc - 1}} }_{ {{r - 1}} }({{p2}})^{ {{r - 1}} }(1-{{p2}})^{ {{kc - r}} }({{p2}})\\approx {{pb|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "c",
+    "marks": 2,
+    "text": "Find the probability that exactly 3 customers buy tickets at cinema $A$ in a certain minute and each of them buys 2 tickets.",
+    "answer": "${{pc|dp(4)}}$",
+    "steps": [
+     "Probability $=\\dfrac{ {{lam}}^3e^{-{{lam}}}}{3!}({{p2}})^3\\approx {{pc|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "d",
+    "marks": 3,
+    "text": "Find the probability that exactly 3 customers buy tickets at cinema $A$ in a certain minute and they buy a total of 6 tickets.",
+    "answer": "${{pd|dp(4)}}$",
+    "steps": [
+     "The tickets bought are $2,2,2$, or $1,2,3$ in any order, or $1,1,4$ in any order.",
+     "Probability $=\\dfrac{ {{lam}}^3e^{-{{lam}}}}{3!}\\left[({{p2}})^3+3!({{p1}})({{p2}})({{p3}})+3({{p1}})^2({{p4}})\\right]\\approx {{pd|dp(4)}}$"
+    ]
+   },
+   {
+    "label": "e",
+    "marks": 3,
+    "text": "Given that fewer than 4 customers buy tickets at cinema $A$ in a certain minute, find the probability that they buy a total of 6 tickets.",
+    "answer": "${{pe|dp(4)}}$",
+    "steps": [
+     "1 customer: $\\dfrac{ {{lam}}e^{-{{lam}}}}{1!}({{p6}})$; 2 customers: $\\dfrac{ {{lam}}^2e^{-{{lam}}}}{2!}\\left[2({{p1}})({{p5}})+2({{p2}})({{p4}})+({{p3}})^2\\right]$; 3 customers: by (d).",
+     "Probability $\\approx\\dfrac{ {{poissonpdf(lam, 1)*p6 + poissonpdf(lam, 2)*(2*p1*p5 + 2*p2*p4 + p3^2) + pd|dp(4)}} }{ {{pa|dp(4)}} }\\approx {{pe|dp(4)}}$"
+    ]
+   }
+  ]
+ }
+}

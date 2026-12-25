@@ -1,0 +1,120 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p1": {
+    "choice": [
+     0.05,
+     0.08,
+     0.1
+    ]
+   },
+   "p2": {
+    "choice": [
+     0.1,
+     0.15,
+     0.2
+    ]
+   },
+   "p4": {
+    "choice": [
+     0.3,
+     0.4,
+     0.45
+    ]
+   },
+   "a": {
+    "choice": [
+     0.1,
+     0.15,
+     0.2,
+     0.25,
+     0.3
+    ]
+   },
+   "b": {
+    "expr": "round(1 - p1 - p2 - p4 - a, 2)"
+   },
+   "EX": {
+    "expr": "round(2*p1 + 3*p2 + 5*a + 7*p4 + 9*b, 4)"
+   },
+   "EX2": {
+    "expr": "round(4*p1 + 9*p2 + 25*a + 49*p4 + 81*b, 4)"
+   },
+   "c": {
+    "int": [
+     2,
+     8
+    ]
+   },
+   "d": {
+    "int": [
+     2,
+     5
+    ]
+   },
+   "EY2": {
+    "expr": "round(c^2 - 2*c*d*EX + d^2*EX2, 4)"
+   },
+   "VY": {
+    "expr": "round(EY2 - (c - d*EX)^2, 4)"
+   }
+  },
+  "original": {
+   "p1": 0.08,
+   "p2": 0.15,
+   "p4": 0.45,
+   "a": 0.25,
+   "c": 6,
+   "d": 5
+  },
+  "constraints": [
+   "b >= 0.05",
+   "a != b"
+  ],
+  "stem": "The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants. It is given that $E(X)={{EX}}$.",
+  "table": {
+   "header": [
+    "$x$",
+    "2",
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "rows": [
+    [
+     "$P(X=x)$",
+     "${{p1}}$",
+     "${{p2}}$",
+     "$a$",
+     "${{p4}}$",
+     "$b$"
+    ]
+   ]
+  },
+  "parts": [
+   {
+    "label": "a",
+    "marks": 2,
+    "text": "Find $a$ and $b$.",
+    "answer": "$a={{a}}$, $b={{b}}$",
+    "steps": [
+     "${{p1}}+{{p2}}+a+{{p4}}+b=1$ and $2({{p1}})+3({{p2}})+5a+7({{p4}})+9b={{EX}}$",
+     "Solving, $a={{a}}$ and $b={{b}}$."
+    ]
+   },
+   {
+    "label": "b",
+    "marks": 4,
+    "text": "Find $E(({{c}}-{{d}}X)^2)$ and $\\mathrm{Var}({{c}}-{{d}}X)$.",
+    "answer": "$E(({{c}}-{{d}}X)^2)={{EY2}}$, $\\mathrm{Var}({{c}}-{{d}}X)={{VY}}$",
+    "steps": [
+     "$E(X^2)=4({{p1}})+9({{p2}})+25({{a}})+49({{p4}})+81({{b}})={{EX2}}$",
+     "$E(({{c}}-{{d}}X)^2)=E({{c^2}}-{{2*c*d}}X+{{d^2}}X^2)={{c^2}}-{{2*c*d}}({{EX}})+{{d^2}}({{EX2}})={{EY2}}$",
+     "$\\mathrm{Var}({{c}}-{{d}}X)=E(({{c}}-{{d}}X)^2)-({{c}}-{{d}}E(X))^2={{EY2}}-({{round(c - d*EX, 4)}})^2={{VY}}$"
+    ]
+   }
+  ]
+ }
+}
