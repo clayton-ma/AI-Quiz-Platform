@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $\\cos\\theta$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     2.625,
+     1.4524
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.15,
+      1.05
+     ],
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      0.95
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.3
+     ],
+     "text": "4"
+    }
+   ]
+  },
+  "choices": [
+   "$-\\dfrac14$",
+   "$\\dfrac{11}{16}$",
+   "$\\dfrac34$",
+   "$\\dfrac78$",
+   "$\\dfrac{\\sqrt{77}}9$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "By the cosine formula, $\\cos\\theta=\\dfrac{3^2+4^2-2^2}{2(3)(4)}=\\dfrac{21}{24}=\\dfrac78$"
+  ]
+ }
+}

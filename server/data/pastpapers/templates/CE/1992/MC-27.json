@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ST$ is a tangent to the smaller circle at $A$. $ABC$ is a straight line. If $\\angle TAD=2x$ and $\\angle DPC=3x$, find $x$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     -0.9659,
+     -0.2588
+    ],
+    "B": [
+     0.4119,
+     0.9112
+    ],
+    "C": [
+     1.9185,
+     2.1906
+    ],
+    "D": [
+     0.7491,
+     -0.6625
+    ],
+    "P": [
+     1.0962,
+     1.8835
+    ],
+    "S": [
+     -1.3541,
+     1.1901
+    ],
+    "T": [
+     -0.6294,
+     -1.5145
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "P",
+    "S",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "circle",
+     "center": [
+      2.1,
+      0.45
+     ],
+     "r": 1.75
+    },
+    {
+     "type": "segment",
+     "from": "S",
+     "to": "T"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "D"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "T",
+     "to": "D",
+     "label": "2x"
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "D",
+     "to": "C",
+     "label": "3x"
+    }
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$36^\\circ$",
+   "$40^\\circ$",
+   "$42^\\circ$",
+   "$45^\\circ$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ABD=\\angle TAD=2x$ (angle in alternate segment).",
+   "$\\angle DBC=180^\\circ-2x$ (adj. $\\angle$s on st. line), and $\\angle DBC=\\angle DPC=3x$ (angles in the same segment).",
+   "$180^\\circ-2x=3x\\Rightarrow x=36^\\circ$"
+  ]
+ }
+}

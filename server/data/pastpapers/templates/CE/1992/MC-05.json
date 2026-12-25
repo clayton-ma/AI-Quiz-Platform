@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\log_{10}b=1+\\dfrac12\\log_{10}a$, then $b=$",
+  "choices": [
+   "$10\\sqrt a$",
+   "$10+\\sqrt a$",
+   "$5a$",
+   "$\\dfrac a2$",
+   "$1+\\dfrac a2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\log_{10}b=\\log_{10}10+\\log_{10}\\sqrt a=\\log_{10}(10\\sqrt a)$",
+   "$b=10\\sqrt a$"
+  ]
+ }
+}

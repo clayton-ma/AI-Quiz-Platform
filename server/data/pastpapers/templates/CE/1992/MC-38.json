@@ -1,0 +1,114 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "From the figure, if $\\alpha\\le x\\le\\beta$, then",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.5,
+    5,
+    -0.8,
+    4.6
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "points": {},
+   "items": [
+    {
+     "type": "function",
+     "y": "-x^2 + 5*x - 2",
+     "domain": [
+      0.45,
+      4.55
+     ]
+    },
+    {
+     "type": "function",
+     "y": "0.5*x + 1.5",
+     "domain": [
+      -0.3,
+      4.6
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1,
+      0
+     ],
+     "to": [
+      1,
+      2
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.5,
+      0
+     ],
+     "to": [
+      3.5,
+      3.25
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      -0.35
+     ],
+     "text": "α"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.5,
+      -0.35
+     ],
+     "text": "β"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.3,
+      4
+     ],
+     "text": "y = mx + k"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.6,
+      4.2
+     ],
+     "text": "y = ax² + bx + c"
+    }
+   ],
+   "labels": []
+  },
+  "choices": [
+   "$ax^2+(b-m)x+(c-k)\\le0$",
+   "$ax^2+(b-m)x+(c-k)<0$",
+   "$ax^2+(b-m)x+(c-k)=0$",
+   "$ax^2+(b-m)x+(c-k)>0$",
+   "$ax^2+(b-m)x+(c-k)\\ge0$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "For $\\alpha\\le x\\le\\beta$ the parabola is on or above the line: $ax^2+bx+c\\ge mx+k$.",
+   "$ax^2+(b-m)x+(c-k)\\ge0$"
+  ]
+ }
+}

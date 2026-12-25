@@ -1,0 +1,56 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "h": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "k": {
+    "int": [
+     -3,
+     3
+    ]
+   },
+   "c": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "m0": {
+    "choice": [
+     -1,
+     1,
+     2,
+     -2
+    ]
+   }
+  },
+  "original": {
+   "h": 2,
+   "k": 1,
+   "c": 5,
+   "m0": -1
+  },
+  "constraints": [
+   "k - h*m0 != 0"
+  ],
+  "stem": "If the line $y=mx{{k - h*m0 | signed}}$ divides the circle $x^2+y^2{{-2*h | signed}}x{{-2*k | signed}}y-{{c}}=0$ into two equal parts, find $m$.",
+  "choices": [
+   "${{-1/4*m0 | frac}}$",
+   "${{m0}}$",
+   "$0$",
+   "${{-5/4*m0 | frac}}$",
+   "${{-2*m0}}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The line must pass through the centre $({{h}},{{k}})$.",
+   "${{k}}={{h}}m{{k - h*m0 | signed}}\\Rightarrow m={{m0}}$"
+  ]
+ }
+}

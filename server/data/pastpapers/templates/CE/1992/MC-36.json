@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following intervals must contain a root of $2x^3-x^2-x-3=0$?\nI. $-1<x<1$\nII. $0<x<2$\nIII. $1<x<3$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Let $f(x)=2x^3-x^2-x-3$: $f(-1)=-5$, $f(0)=-3$, $f(1)=-3$, $f(2)=7$, $f(3)=39$.",
+   "Sign changes: $f(0)<0<f(2)$ and $f(1)<0<f(3)$, so II and III must contain a root; I need not."
+  ]
+ }
+}

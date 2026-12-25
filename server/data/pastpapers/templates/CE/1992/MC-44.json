@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "By selling an article at $10\\%$ discount off the marked price, a shop still makes $20\\%$ profit. If the cost price of the article is $\\$19\\,800$, then the marked price is",
+  "choices": [
+   "$\\$21\\,600$",
+   "$\\$26\\,136$",
+   "$\\$26\\,400$",
+   "$\\$27\\,225$",
+   "$\\$27\\,500$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Selling price $=19\\,800\\times1.2=\\$23\\,760$",
+   "Marked price $=\\dfrac{23\\,760}{0.9}=\\$26\\,400$"
+  ]
+ }
+}

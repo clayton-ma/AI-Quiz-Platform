@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac{\\sqrt5+1}{\\sqrt5-1}-\\dfrac{\\sqrt5-1}{\\sqrt5+1}=$",
+  "choices": [
+   "$0$",
+   "$\\dfrac12$",
+   "$3$",
+   "$\\sqrt5$",
+   "$\\dfrac12+\\sqrt5$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{(\\sqrt5+1)^2-(\\sqrt5-1)^2}{5-1}=\\dfrac{4\\sqrt5}4=\\sqrt5$"
+  ]
+ }
+}

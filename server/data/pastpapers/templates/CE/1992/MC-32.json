@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The table shows the mean marks of two classes of students in a test. A student in Class A has scored $91$ marks. It is found that his score was wrongly recorded as $19$ in the calculation of the mean mark for Class A in the table. Find the correct mean mark of the $80$ students in the two classes.",
+  "table": {
+   "header": [
+    "",
+    "Number of students",
+    "Mean mark"
+   ],
+   "rows": [
+    [
+     "Class A",
+     "38",
+     "72"
+    ],
+    [
+     "Class B",
+     "42",
+     "54"
+    ]
+   ]
+  },
+  "choices": [
+   "$61.65$",
+   "$62.55$",
+   "$63$",
+   "$63.45$",
+   "$63.9$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Total marks $=38\\times72+42\\times54+(91-19)=2736+2268+72=5076$",
+   "Mean $=\\dfrac{5076}{80}=63.45$"
+  ]
+ }
+}

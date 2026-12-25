@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $0<k<h$, which of the following circles intersect(s) the $y$-axis?\nI. $(x-h)^2+(y-k)^2=k^2$\nII. $(x-h)^2+(y-k)^2=h^2$\nIII. $(x-h)^2+(y-k)^2=h^2+k^2$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Each centre is $(h,k)$, at distance $h$ from the $y$-axis. The circle meets the $y$-axis when its radius $\\ge h$.",
+   "I: $k<h$, no. II: radius $h$, touches. III: $\\sqrt{h^2+k^2}>h$, yes. Answer: II and III only."
+  ]
+ }
+}

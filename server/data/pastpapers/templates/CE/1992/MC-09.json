@@ -1,0 +1,22 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a$ and $b$ are greater than 1, which of the following statements is/are true?\nI. $\\sqrt{a+b}=\\sqrt a+\\sqrt b$\nII. $(a^{-1}+b^{-1})^{-1}=a+b$\nIII. $a^2b^3=(ab)^6$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "None of them"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "I: $(\\sqrt a+\\sqrt b)^2=a+b+2\\sqrt{ab}\\ne a+b$. False.",
+   "II: $(a^{-1}+b^{-1})^{-1}=\\dfrac{ab}{a+b}$. False.",
+   "III: $(ab)^6=a^6b^6$. False. None of them."
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "How many integers $x$ satisfy the inequality $6x^2-7x-20\\le0$?",
+  "choices": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$",
+   "$4$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$(3x+4)(2x-5)\\le0\\Rightarrow-\\dfrac43\\le x\\le\\dfrac52$",
+   "Integers: $-1,0,1,2$, i.e. $4$ of them."
+  ]
+ }
+}

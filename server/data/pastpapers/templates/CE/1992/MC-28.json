@@ -1,0 +1,49 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "q": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "p": 2,
+   "q": 3
+  },
+  "stem": "If the two lines ${{p}}x-y+1=0$ and $ax+{{q}}y-1=0$ do not intersect, then $a=$",
+  "choices": [
+   "${{-p*q}}$",
+   "${{-p}}$",
+   "${{p}}$",
+   "${{q}}$",
+   "${{p*q}}$"
+  ],
+  "constraints": [
+   "abs((-p*q) - (-p)) > 1e-9",
+   "abs((-p*q) - (p)) > 1e-9",
+   "abs((-p*q) - (q)) > 1e-9",
+   "abs((-p*q) - (p*q)) > 1e-9",
+   "abs((-p) - (p)) > 1e-9",
+   "abs((-p) - (q)) > 1e-9",
+   "abs((-p) - (p*q)) > 1e-9",
+   "abs((p) - (q)) > 1e-9",
+   "abs((p) - (p*q)) > 1e-9",
+   "abs((q) - (p*q)) > 1e-9"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Parallel lines have equal slopes: ${{p}}=-\\dfrac a{ {{q}} }$.",
+   "$a={{-p*q}}$"
+  ]
+ }
+}

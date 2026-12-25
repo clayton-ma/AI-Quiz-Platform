@@ -1,0 +1,38 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "M": {
+    "choice": [
+     100,
+     120,
+     60
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "M": 100,
+   "n": 5
+  },
+  "stem": "If the price of an orange rises by $\\$1$, then ${{n}}$ fewer oranges could be bought for $\\${{M}}$. Which of the following equations gives the original price $\\$x$ of an orange?",
+  "choices": [
+   "$\\dfrac{ {{M}} }{x+1}={{n}}$",
+   "$\\dfrac{ {{M}} }{x+1}-\\dfrac{ {{M}} }x={{n}}$",
+   "$\\dfrac{ {{M}} }x-\\dfrac{ {{M}} }{x+1}={{n}}$",
+   "$\\dfrac{ {{M}} }{x-1}-\\dfrac{ {{M}} }x={{n}}$",
+   "$\\dfrac{ {{M}} }x-\\dfrac{ {{M}} }{x-1}={{n}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Originally $\\dfrac{ {{M}} }x$ oranges; after the rise $\\dfrac{ {{M}} }{x+1}$ oranges.",
+   "$\\dfrac{ {{M}} }x-\\dfrac{ {{M}} }{x+1}={{n}}$"
+  ]
+ }
+}

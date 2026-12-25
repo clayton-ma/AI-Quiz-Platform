@@ -1,0 +1,119 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a square of side $a$ and $BDEF$ is a rhombus. $CEF$ is a straight line. Find the length of the perpendicular from $B$ to $DE$.",
+  "figure": {
+   "width": 210,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "B": [
+     2,
+     2
+    ],
+    "C": [
+     2,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     2.7321,
+     0.7321
+    ],
+    "F": [
+     4.7321,
+     2.7321
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "B",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": [
+      2.366,
+      0.634
+     ],
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      2.366,
+      0.634
+     ],
+     "from": "B",
+     "to": "D",
+     "right": true
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      2.3
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      1
+     ],
+     "text": "a"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac12a$",
+   "$\\dfrac{2a}{\\sqrt3}$",
+   "$\\dfrac a{\\sqrt2}$",
+   "$\\dfrac{\\sqrt3}2a$",
+   "$a$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "Area of rhombus $BDEF=BD\\times$ (distance between $BD$ and $EF$). $EF$ passes through $C$, whose distance from $BD$ is $\\dfrac a{\\sqrt2}$, and $BD=\\sqrt2a$, so the area is $a^2$.",
+   "Also area $=DE\\times h=\\sqrt2a\\times h$, so $h=\\dfrac{a^2}{\\sqrt2a}=\\dfrac a{\\sqrt2}$"
+  ]
+ }
+}

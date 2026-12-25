@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Simplify $\\dfrac{\\overbrace{n\\times n\\times\\cdots\\times n}^{n\\text{ times}}}{\\underbrace{n+n+\\cdots+n}_{n\\text{ terms}}}$.",
+  "choices": [
+   "$n^{n-2}$",
+   "$n^{\\frac n2}$",
+   "$n-2$",
+   "$\\dfrac n2$",
+   "$1$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$=\\dfrac{n^n}{n\\cdot n}=n^{n-2}$"
+  ]
+ }
+}

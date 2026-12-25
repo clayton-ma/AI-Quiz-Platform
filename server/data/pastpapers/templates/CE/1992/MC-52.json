@@ -1,0 +1,127 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $O$ is the centre of the circle, and $AC$ and $BD$ are perpendicular to the line $CD$. If the diameter $AOB$ rotates about $O$, which of the following is/are constant?\nI. $\\theta+\\phi$\nII. $AC+BD$\nIII. $AC\\times BD$",
+  "figure": {
+   "width": 160,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     1.8
+    ],
+    "A": [
+     -0.7794,
+     1.35
+    ],
+    "B": [
+     0.7794,
+     2.25
+    ],
+    "C": [
+     -0.7794,
+     0
+    ],
+    "D": [
+     0.7794,
+     0
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      1.8
+     ],
+     "r": 0.9
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "B"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      -1.4,
+      0
+     ],
+     "to": [
+      1.4,
+      0
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "C",
+     "from": [
+      1,
+      0
+     ],
+     "to": "A",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "D",
+     "from": [
+      2,
+      0
+     ],
+     "to": "B",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "B",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "A",
+     "to": "D",
+     "label": "φ"
+    }
+   ]
+  },
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$AC\\parallel BD$, so $\\theta+\\phi=180^\\circ$ (int. $\\angle$s): I is constant.",
+   "$AC+BD=2\\times$ (distance from $O$ to $CD$), since $O$ is the mid-point of $AB$: II is constant.",
+   "If $O$ is at height $d$ and $AB$ makes angle $\\alpha$ with $CD$, then $AC\\times BD=(d-r\\sin\\alpha)(d+r\\sin\\alpha)=d^2-r^2\\sin^2\\alpha$, which varies: III is not constant."
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, find $\\tan\\theta$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "L": [
+     0,
+     0
+    ],
+    "R": [
+     3,
+     0
+    ],
+    "T": [
+     1.2764,
+     0.6095
+    ]
+   },
+   "labels": [],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "L",
+      "R",
+      "T"
+     ]
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "L",
+     "to": "R",
+     "label": "135°"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "T",
+     "to": "L",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      0.45,
+      0.5
+     ],
+     "text": "√2"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.5,
+      -0.25
+     ],
+     "text": "3"
+    }
+   ]
+  },
+  "choices": [
+   "$\\dfrac13$",
+   "$\\dfrac1{\\sqrt8}$",
+   "$\\dfrac38$",
+   "$\\sqrt{\\dfrac27}$",
+   "$\\dfrac1{\\sqrt2}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "Sine formula: $\\dfrac{\\sin\\theta}{\\sqrt2}=\\dfrac{\\sin135^\\circ}3\\Rightarrow\\sin\\theta=\\dfrac{\\sqrt2}3\\times\\dfrac{\\sqrt2}2=\\dfrac13$",
+   "$\\theta$ is acute, so $\\cos\\theta=\\dfrac{\\sqrt8}3$ and $\\tan\\theta=\\dfrac1{\\sqrt8}$"
+  ]
+ }
+}

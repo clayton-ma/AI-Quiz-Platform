@@ -1,0 +1,53 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "P": {
+    "choice": [
+     10000,
+     20000,
+     5000
+    ]
+   },
+   "r": {
+    "int": [
+     3,
+     8
+    ]
+   }
+  },
+  "original": {
+   "P": 10000,
+   "r": 4
+  },
+  "stem": "A sum of $\\${{P | sep}}$ is deposited at ${{r}}\\%$ p.a., compounded yearly. Find the interest earned in the *second year*.",
+  "choices": [
+   {
+    "text": "$\\${{P*r*r/10000 | sep}}$",
+    "value": "P*r*r/10000"
+   },
+   {
+    "text": "$\\${{P*r/100 | sep}}$",
+    "value": "P*r/100"
+   },
+   {
+    "text": "$\\${{P*(1+r/100)*r/100 | sep}}$",
+    "value": "P*(1+r/100)*r/100"
+   },
+   {
+    "text": "$\\${{2*P*r/100 | sep}}$",
+    "value": "2*P*r/100"
+   },
+   {
+    "text": "$\\${{2*P*r/100 + P*r*r/10000 | sep}}$",
+    "value": "2*P*r/100 + P*r*r/10000"
+   }
+  ],
+  "correct": 2,
+  "order": "sort",
+  "steps": [
+   "Amount after the first year $=\\${{P | sep}}\\times{{1+r/100}}=\\${{P*(1+r/100) | sep}}$",
+   "Interest in the second year $=\\${{P*(1+r/100) | sep}}\\times{{r/100}}=\\${{P*(1+r/100)*r/100 | sep}}$"
+  ]
+ }
+}

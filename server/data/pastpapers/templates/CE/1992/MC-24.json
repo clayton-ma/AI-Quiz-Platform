@@ -1,0 +1,132 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "choice": [
+     28,
+     32,
+     36,
+     40
+    ]
+   },
+   "b": {
+    "int": [
+     36,
+     50
+    ]
+   }
+  },
+  "original": {
+   "a": 36,
+   "b": 42
+  },
+  "constraints": [
+   "b - a/2 > 5",
+   "abs((b) - (a)) > 1e-9",
+   "abs((b) - (b - a/2)) > 1e-9",
+   "abs((b) - (b/2)) > 1e-9",
+   "abs((b) - (a/2)) > 1e-9",
+   "abs((a) - (b - a/2)) > 1e-9",
+   "abs((a) - (b/2)) > 1e-9",
+   "abs((a) - (a/2)) > 1e-9",
+   "abs((b - a/2) - (b/2)) > 1e-9",
+   "abs((b - a/2) - (a/2)) > 1e-9",
+   "abs((b/2) - (a/2)) > 1e-9"
+  ],
+  "stem": "In the figure, $O$ is the centre of the circle, $\\angle AOB={{a}}^\\circ$ and $\\angle OBC={{b}}^\\circ$. Find $\\theta$.",
+  "figure": {
+   "width": 180,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "A": [
+     -1.9225,
+     0.5513
+    ],
+    "B": [
+     -1.8794,
+     -0.684
+    ],
+    "C": [
+     0.8767,
+     -1.7976
+    ]
+   },
+   "labels": [
+    "O",
+    "A",
+    "B",
+    "C"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "C"
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "O"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "C"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "C",
+     "to": "O",
+     "label": "θ"
+    },
+    {
+     "type": "angle",
+     "at": "O",
+     "from": "A",
+     "to": "B",
+     "label": "{{a}}°"
+    },
+    {
+     "type": "angle",
+     "at": "B",
+     "from": "C",
+     "to": "O",
+     "label": "{{b}}°"
+    }
+   ]
+  },
+  "choices": [
+   "${{b}}^\\circ$",
+   "${{a}}^\\circ$",
+   "${{b - a/2}}^\\circ$",
+   "${{b/2}}^\\circ$",
+   "${{a/2}}^\\circ$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$\\angle ACB=\\dfrac12\\angle AOB={{a/2}}^\\circ$ (angle at centre twice angle at circumference). Let $AC$ meet $BO$ at $X$.",
+   "In $\\triangle BXC$: $\\angle BXC=180^\\circ-{{b}}^\\circ-{{a/2}}^\\circ={{180-b-a/2}}^\\circ$, and $\\angle AXO=\\angle BXC$ (vert. opp.).",
+   "In $\\triangle AXO$: $\\theta=180^\\circ-{{a}}^\\circ-{{180-b-a/2}}^\\circ={{b-a/2}}^\\circ$"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $ABCD$ is a square with side $6$. If $BE=CE=5$, find $AE$.",
+  "figure": {
+   "width": 200,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     6
+    ],
+    "B": [
+     6,
+     6
+    ],
+    "C": [
+     6,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     10,
+     3
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "B",
+      "E",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "E"
+    },
+    {
+     "type": "text",
+     "at": [
+      3,
+      6.4
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.4,
+      3
+     ],
+     "text": "6"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.3,
+      5
+     ],
+     "text": "5"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.3,
+      1
+     ],
+     "text": "5"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sqrt{61}$",
+   "$9$",
+   "$10$",
+   "$6\\sqrt3$",
+   "$\\sqrt{109}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "$E$ lies on the perpendicular bisector of $BC$, at distance $\\sqrt{5^2-3^2}=4$ from $BC$.",
+   "$AE^2=(6+4)^2+3^2=109\\Rightarrow AE=\\sqrt{109}$"
+  ]
+ }
+}

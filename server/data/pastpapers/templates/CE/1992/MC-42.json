@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Find the $(2n)$th term of the G.P. $-\\dfrac12,1,-2,4,\\dots$",
+  "choices": [
+   "$2^{2n}$",
+   "$-2^{2n}$",
+   "$-2^{2n-3}$",
+   "$2^{2n-2}$",
+   "$-2^{2n-2}$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$a=-\\dfrac12$, $r=-2$: $T_{2n}=-\\dfrac12(-2)^{2n-1}=-\\dfrac12\\left(-2^{2n-1}\\right)=2^{2n-2}$"
+  ]
+ }
+}

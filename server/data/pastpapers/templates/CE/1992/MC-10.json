@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a:b=2:3$, $a:c=3:4$ and $b:d=5:2$, find $c:d$.",
+  "choices": [
+   "$1:5$",
+   "$16:45$",
+   "$10:3$",
+   "$20:9$",
+   "$5:1$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "Let $a=6$: then $b=9$, $c=8$, $d=\\dfrac25\\times9=\\dfrac{18}5$.",
+   "$c:d=8:\\dfrac{18}5=40:18=20:9$"
+  ]
+ }
+}

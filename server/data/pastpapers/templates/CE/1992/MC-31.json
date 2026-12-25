@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The mid-points of the sides of a triangle are $(3,4)$, $(2,0)$ and $(4,2)$. Which of the following points is a vertex of the triangle?",
+  "choices": [
+   "$(3.5,3)$",
+   "$(3,2)$",
+   "$(3,1)$",
+   "$(1.5,2)$",
+   "$(1,2)$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Each vertex equals (sum of two mid-points) − (third mid-point).",
+   "$(3,4)+(2,0)-(4,2)=(1,2)$; the others are $(5,6)$ and $(3,-2)$."
+  ]
+ }
+}

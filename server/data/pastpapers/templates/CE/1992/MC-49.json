@@ -1,0 +1,184 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "c": {
+    "choice": [
+     4,
+     6,
+     8,
+     10
+    ]
+   }
+  },
+  "original": {
+   "c": 6
+  },
+  "stem": "In $\\triangle ABC$, $\\angle A=30^\\circ$, $c={{c}}$. If it is possible to draw two distinct triangles as shown in the figure, find the range of values of $a$.",
+  "figure": {
+   "width": 260,
+   "vary": false,
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       2.6,
+       1.5
+      ],
+      [
+       1.28,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      [
+       4.6,
+       0
+      ],
+      [
+       7.2,
+       1.5
+      ],
+      [
+       8.52,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "angle",
+     "at": [
+      0,
+      0
+     ],
+     "from": [
+      1.28,
+      0
+     ],
+     "to": [
+      2.6,
+      1.5
+     ],
+     "label": "30°"
+    },
+    {
+     "type": "angle",
+     "at": [
+      4.6,
+      0
+     ],
+     "from": [
+      8.52,
+      0
+     ],
+     "to": [
+      7.2,
+      1.5
+     ],
+     "label": "30°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.15,
+      -0.25
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.6,
+      1.75
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      1,
+      1.05
+     ],
+     "text": "c = {{c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.449999999999999,
+      -0.25
+     ],
+     "text": "A"
+    },
+    {
+     "type": "text",
+     "at": [
+      7.199999999999999,
+      1.75
+     ],
+     "text": "B"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.6,
+      1.05
+     ],
+     "text": "c = {{c}}"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.28,
+      -0.25
+     ],
+     "text": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.52,
+      -0.25
+     ],
+     "text": "C"
+    },
+    {
+     "type": "text",
+     "at": [
+      2.2,
+      0.75
+     ],
+     "text": "a"
+    },
+    {
+     "type": "text",
+     "at": [
+      8.05,
+      0.75
+     ],
+     "text": "a"
+    }
+   ]
+  },
+  "choices": [
+   "$0<a<{{c/2}}$",
+   "$0<a<{{c}}$",
+   "${{c/2}}<a<{{c}}$",
+   "$a>{{c/2}}$",
+   "$a>{{c}}$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "The distance from $B$ to line $AC$ is $c\\sin30^\\circ={{c/2}}$.",
+   "Two triangles exist when ${{c/2}}<a<{{c}}$ (the circle of radius $a$ about $B$ cuts the ray from $A$ twice)."
+  ]
+ }
+}

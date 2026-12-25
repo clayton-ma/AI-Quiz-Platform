@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "p": {
+    "int": [
+     1,
+     5
+    ]
+   },
+   "q": {
+    "int": [
+     1,
+     6
+    ]
+   }
+  },
+  "original": {
+   "p": 1,
+   "q": 2
+  },
+  "constraints": [
+   "p != q"
+  ],
+  "stem": "For what value(s) of $x$ does the equality $\\dfrac{(x+{{p}})(x-{{q}})}{x-{{q}}}=x+{{p}}$ hold?",
+  "choices": [
+   "${{-p}}$ only",
+   "${{q}}$ only",
+   "Any value",
+   "Any value except ${{-p}}$",
+   "Any value except ${{q}}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "For $x\\ne{{q}}$ we may cancel $x-{{q}}$ and the equality holds.",
+   "At $x={{q}}$ the left side is not defined: any value except ${{q}}$."
+  ]
+ }
+}

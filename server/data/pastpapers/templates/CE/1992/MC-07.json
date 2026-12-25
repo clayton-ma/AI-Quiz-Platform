@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $\\dfrac ab=\\dfrac cd=k$ and $a,b,c,d$ are positive, then which of the following must be true?",
+  "choices": [
+   "$\\dfrac{a+c}{b+d}=k$",
+   "$ab=cd=k$",
+   "$ac=bd=k$",
+   "$a=c=k$",
+   "$\\dfrac{ac}{bd}=k$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$a=kb$ and $c=kd$, so $a+c=k(b+d)$.",
+   "$\\dfrac{a+c}{b+d}=k$"
+  ]
+ }
+}

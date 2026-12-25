@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In which two quadrants will the solution(s) of $\\sin\\theta\\cos\\theta<0$ lie?",
+  "choices": [
+   "In quadrants I and II only",
+   "In quadrants I and III only",
+   "In quadrants II and III only",
+   "In quadrants II and IV only",
+   "In quadrants III and IV only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$\\sin\\theta$ and $\\cos\\theta$ have opposite signs in quadrants II ($\\sin>0,\\cos<0$) and IV ($\\sin<0,\\cos>0$)."
+  ]
+ }
+}

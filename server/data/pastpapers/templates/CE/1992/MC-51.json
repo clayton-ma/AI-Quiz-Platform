@@ -1,0 +1,116 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     30,
+     70
+    ]
+   }
+  },
+  "original": {
+   "a": 40
+  },
+  "constraints": [
+   "a % 2 == 0",
+   "abs((a/2) - (a/2+5)) > 1e-9",
+   "abs((a/2) - (a/2+10)) > 1e-9",
+   "abs((a/2) - (a/2+15)) > 1e-9",
+   "abs((a/2) - (a/2+20)) > 1e-9",
+   "abs((a/2+5) - (a/2+10)) > 1e-9",
+   "abs((a/2+5) - (a/2+15)) > 1e-9",
+   "abs((a/2+5) - (a/2+20)) > 1e-9",
+   "abs((a/2+10) - (a/2+15)) > 1e-9",
+   "abs((a/2+10) - (a/2+20)) > 1e-9",
+   "abs((a/2+15) - (a/2+20)) > 1e-9",
+   "a != 50"
+  ],
+  "stem": "In the figure, $EB$ and $EC$ are the angle bisectors of $\\angle ABC$ and $\\angle ACD$ respectively. If $\\angle A={{a}}^\\circ$, find $\\angle E$.",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "points": {
+    "A": [
+     2.2981,
+     3.9805
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     3,
+     0
+    ],
+    "D": [
+     4.2,
+     0
+    ],
+    "E": [
+     5.8191,
+     3.3596
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "D"
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "E"
+    },
+    {
+     "type": "segment",
+     "from": "C",
+     "to": "E"
+    },
+    {
+     "type": "angle",
+     "at": "A",
+     "from": "B",
+     "to": "C",
+     "label": "{{a}}°"
+    },
+    {
+     "type": "angle",
+     "at": "E",
+     "from": "B",
+     "to": "C",
+     "label": "?"
+    }
+   ]
+  },
+  "choices": [
+   "${{a/2}}^\\circ$",
+   "${{a/2+5}}^\\circ$",
+   "${{a/2+10}}^\\circ$",
+   "${{a/2+15}}^\\circ$",
+   "${{a/2+20}}^\\circ$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Let $\\angle ABC=2x$, $\\angle ACD=2y$. Exterior angle of $\\triangle ABC$: $2y=2x+{{a}}^\\circ$.",
+   "Exterior angle of $\\triangle EBC$: $y=x+\\angle E$, so $\\angle E=y-x=\\dfrac{ {{a}}^\\circ}2={{a/2}}^\\circ$"
+  ]
+ }
+}

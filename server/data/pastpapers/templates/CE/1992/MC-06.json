@@ -1,0 +1,40 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "m": {
+    "int": [
+     2,
+     3
+    ]
+   },
+   "n": {
+    "int": [
+     2,
+     5
+    ]
+   }
+  },
+  "original": {
+   "m": 2,
+   "n": 3
+  },
+  "constraints": [
+   "m != n"
+  ],
+  "stem": "Which of the following is a factor of ${{m*m}}(a+b)^2-{{n*n}}(a-b)^2$?",
+  "choices": [
+   "${{m+n}}b{{m-n | sc}}a$",
+   "${{m+n}}b+a$",
+   "$-a-b$",
+   "${{n*n+m*m}}b-{{m+n}}a$",
+   "${{n*n+m*m}}a-{{m+n}}b$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "Difference of squares: $[{{m}}(a+b)]^2-[{{n}}(a-b)]^2$",
+   "$=[{{m}}(a+b)-{{n}}(a-b)][{{m}}(a+b)+{{n}}(a-b)]=({{m+n}}b{{m-n | sc}}a)({{m+n}}a{{m-n | sc}}b)$"
+  ]
+ }
+}

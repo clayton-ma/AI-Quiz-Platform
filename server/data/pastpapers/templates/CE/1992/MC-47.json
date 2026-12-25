@@ -1,0 +1,161 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $AB=4$, $BC=2$ and $CG=4$. If $\\theta$ is the angle between the diagonals $AG$ and $BH$ of the cuboid, then",
+  "figure": {
+   "width": 190,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0
+    ],
+    "C": [
+     5,
+     0.7
+    ],
+    "D": [
+     1,
+     0.7
+    ],
+    "E": [
+     0,
+     4
+    ],
+    "F": [
+     4,
+     4
+    ],
+    "G": [
+     5,
+     4.7
+    ],
+    "H": [
+     1,
+     4.7
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "F",
+      "E"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "E",
+      "H",
+      "G",
+      "F"
+     ]
+    },
+    {
+     "type": "polyline",
+     "points": [
+      "B",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "D",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "C",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "D",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "A",
+     "to": "G",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "B",
+     "to": "H",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": [
+      2.5,
+      2.35
+     ],
+     "from": "A",
+     "to": "B",
+     "label": "θ"
+    },
+    {
+     "type": "text",
+     "at": [
+      2,
+      -0.35
+     ],
+     "text": "4"
+    },
+    {
+     "type": "text",
+     "at": [
+      4.75,
+      0.15
+     ],
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.3,
+      2.7
+     ],
+     "text": "4"
+    }
+   ]
+  },
+  "choices": [
+   "$\\sin\\dfrac\\theta2=\\dfrac23$",
+   "$\\sin\\dfrac\\theta2=\\dfrac34$",
+   "$\\sin\\dfrac\\theta2=\\dfrac13$",
+   "$\\sin\\theta=\\dfrac23$",
+   "$\\sin\\theta=\\dfrac34$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$AG=BH=\\sqrt{4^2+2^2+4^2}=6$; they bisect each other at $X$, so $XA=XB=3$.",
+   "In isosceles $\\triangle XAB$ with $AB=4$: $\\sin\\dfrac\\theta2=\\dfrac{2}{3}$"
+  ]
+ }
+}

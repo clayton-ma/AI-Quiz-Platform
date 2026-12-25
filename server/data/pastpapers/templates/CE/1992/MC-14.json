@@ -1,0 +1,122 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, $TP$ and $TQ$ are tangent to the circle of radius $3\\text{ cm}$ and $\\angle PTQ=60^\\circ$. Find the length of the minor arc $PQ$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "P": [
+     -0.866,
+     -0.5
+    ],
+    "Q": [
+     0.866,
+     -0.5
+    ],
+    "T": [
+     0,
+     -2
+    ]
+   },
+   "labels": [
+    "O",
+    "P",
+    "Q",
+    "T"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      -1.299,
+      0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      -2
+     ],
+     "to": [
+      1.299,
+      0.25
+     ]
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "P",
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": "O",
+     "to": "Q",
+     "dashed": true
+    },
+    {
+     "type": "angle",
+     "at": "P",
+     "from": "O",
+     "to": "T",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "Q",
+     "from": "T",
+     "to": "O",
+     "right": true
+    },
+    {
+     "type": "angle",
+     "at": "T",
+     "from": "Q",
+     "to": "P",
+     "label": "60°"
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.55,
+      -0.05
+     ],
+     "text": "3 cm"
+    }
+   ]
+  },
+  "choices": [
+   "$3\\pi\\text{ cm}$",
+   "$2\\pi\\text{ cm}$",
+   "$\\dfrac{3\\pi}2\\text{ cm}$",
+   "$\\pi\\text{ cm}$",
+   "$\\dfrac\\pi2\\text{ cm}$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "In quadrilateral $OPTQ$, $\\angle POQ=360^\\circ-90^\\circ-90^\\circ-60^\\circ=120^\\circ$.",
+   "Minor arc $PQ=3\\times\\dfrac{2\\pi}3=2\\pi\\text{ cm}$"
+  ]
+ }
+}

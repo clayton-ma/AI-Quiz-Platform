@@ -1,0 +1,110 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "s": {
+    "int": [
+     2,
+     6
+    ]
+   }
+  },
+  "original": {
+   "s": 4
+  },
+  "stem": "In the figure, the equilateral triangle $ACE$ of side ${{s}}\\text{ cm}$ is inscribed in the circle. Find the area of the inscribed regular hexagon $ABCDEF$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "A": [
+     0,
+     2
+    ],
+    "F": [
+     1.7321,
+     1
+    ],
+    "E": [
+     1.7321,
+     -1
+    ],
+    "D": [
+     0,
+     -2
+    ],
+    "C": [
+     -1.7321,
+     -1
+    ],
+    "B": [
+     -1.7321,
+     1
+    ],
+    "O": [
+     0,
+     0
+    ]
+   },
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "O"
+   ],
+   "items": [
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 2
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "type": "polygon",
+     "points": [
+      "A",
+      "C",
+      "E"
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      0,
+      -1.25
+     ],
+     "text": "{{s}} cm"
+    }
+   ]
+  },
+  "choices": [
+   "${{s*s/2 | coef}}\\sqrt3\\text{ cm}^2$",
+   "${{s*s/2 | coef}}\\sqrt2\\text{ cm}^2$",
+   "${{s*s/4 | coef}}\\sqrt3\\text{ cm}^2$",
+   "${{s*s/4 | coef}}\\sqrt2\\text{ cm}^2$",
+   "${{s*s}}\\text{ cm}^2$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "The hexagon consists of $\\triangle ACE$ and three triangles ($ABC$, $CDE$, $EFA$) which together have the same area as $\\triangle ACE$.",
+   "Area $=2\\times\\dfrac{\\sqrt3}4\\times{{s}}^2={{s*s/2 | coef}}\\sqrt3\\text{ cm}^2$"
+  ]
+ }
+}

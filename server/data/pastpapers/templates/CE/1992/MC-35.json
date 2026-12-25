@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If the quadratic equation $ax^2-2bx+c=0$ has two equal roots, which of the following is/are true?\nI. $a,b,c$ form an arithmetic progression.\nII. $a,b,c$ form a geometric progression.\nIII. Both roots are $\\dfrac ba$.",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "Equal roots: $4b^2-4ac=0\\Rightarrow b^2=ac$, so $a,b,c$ form a G.P. (II true; I not necessarily).",
+   "The double root is $\\dfrac{2b}{2a}=\\dfrac ba$ (III true)."
+  ]
+ }
+}

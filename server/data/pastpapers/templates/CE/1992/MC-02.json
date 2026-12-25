@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $a=1-\\dfrac1{1-b}$, then $b=$",
+  "choices": [
+   "$1-\\dfrac1{1-a}$",
+   "$1-\\dfrac1{1+a}$",
+   "$1+\\dfrac1{1-a}$",
+   "$1+\\dfrac1{1+a}$",
+   "$-1+\\dfrac1{1+a}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$1-a=\\dfrac1{1-b}\\Rightarrow1-b=\\dfrac1{1-a}$",
+   "$b=1-\\dfrac1{1-a}$"
+  ]
+ }
+}

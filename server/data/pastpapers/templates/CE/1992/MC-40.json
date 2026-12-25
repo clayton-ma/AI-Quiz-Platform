@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The L.C.M. of $P$ and $Q$ is $12ab^3c^2$. The L.C.M. of $X,Y$ and $Z$ is $30a^2b^3c$. What is the L.C.M. of $P,Q,X,Y$ and $Z$?",
+  "choices": [
+   "$360a^3b^6c^3$",
+   "$60a^2b^3c^2$",
+   "$60ab^3c^2$",
+   "$6a^2b^3c$",
+   "$6ab^3c$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "L.C.M. of $12ab^3c^2$ and $30a^2b^3c$: $\\text{L.C.M.}(12,30)=60$ and the highest powers $a^2b^3c^2$.",
+   "$60a^2b^3c^2$"
+  ]
+ }
+}

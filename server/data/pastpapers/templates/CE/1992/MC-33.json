@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Two cards are drawn randomly from five cards $A,B,C,D$ and $E$. Find the probability that card $A$ is drawn while card $C$ is not.",
+  "choices": [
+   "$\\dfrac3{25}$",
+   "$\\dfrac3{20}$",
+   "$\\dfrac4{25}$",
+   "$\\dfrac6{25}$",
+   "$\\dfrac3{10}$"
+  ],
+  "correct": 4,
+  "order": "fixed",
+  "steps": [
+   "There are ${}_5C_2=10$ equally likely pairs. Pairs with $A$ but not $C$: $AB,AD,AE$.",
+   "Probability $=\\dfrac3{10}$"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {
+   "a": {
+    "int": [
+     1,
+     4
+    ]
+   },
+   "b": {
+    "int": [
+     2,
+     4
+    ]
+   }
+  },
+  "original": {
+   "a": 1,
+   "b": 2
+  },
+  "stem": "The greatest value of ${{a}}-{{b}}\\sin\\theta$ is",
+  "choices": [
+   "${{a+b+2}}$",
+   "${{a+b}}$",
+   "${{a}}$",
+   "$0$",
+   "${{a-b}}$"
+  ],
+  "constraints": [
+   "abs((a+b+2) - (a+b)) > 1e-9",
+   "abs((a+b+2) - (a)) > 1e-9",
+   "abs((a+b+2) - (0)) > 1e-9",
+   "abs((a+b+2) - (a-b)) > 1e-9",
+   "abs((a+b) - (a)) > 1e-9",
+   "abs((a+b) - (0)) > 1e-9",
+   "abs((a+b) - (a-b)) > 1e-9",
+   "abs((a) - (0)) > 1e-9",
+   "abs((a) - (a-b)) > 1e-9",
+   "abs((0) - (a-b)) > 1e-9"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\sin\\theta\\ge-1$, so ${{a}}-{{b}}\\sin\\theta\\le{{a}}+{{b}}={{a+b}}$ (when $\\sin\\theta=-1$)."
+  ]
+ }
+}

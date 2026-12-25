@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Coffee $A$ and coffee $B$ are mixed in the ratio $x:y$ by weight. $A$ costs $\\$50$/kg and $B$ costs $\\$40$/kg. If the cost of $A$ is increased by $10\\%$ while that of $B$ is decreased by $15\\%$, the cost of the mixture per kg remains unchanged. Find $x:y$.",
+  "choices": [
+   "$2:3$",
+   "$5:6$",
+   "$6:5$",
+   "$3:2$",
+   "$55:34$"
+  ],
+  "correct": 2,
+  "order": "fixed",
+  "steps": [
+   "$50x+40y=55x+34y\\Rightarrow6y=5x$",
+   "$x:y=6:5$"
+  ]
+ }
+}

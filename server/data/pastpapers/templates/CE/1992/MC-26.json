@@ -1,0 +1,101 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "In the figure, the circle is inscribed in a regular pentagon. $P$, $Q$ and $R$ are points of contact. Find $\\theta$.",
+  "figure": {
+   "width": 170,
+   "vary": false,
+   "points": {
+    "P": [
+     0,
+     -1
+    ],
+    "Q": [
+     0.9511,
+     -0.309
+    ],
+    "R": [
+     0.5878,
+     0.809
+    ]
+   },
+   "labels": [
+    "P",
+    "Q",
+    "R"
+   ],
+   "items": [
+    {
+     "type": "polygon",
+     "points": [
+      [
+       0,
+       1.2361
+      ],
+      [
+       -1.1756,
+       0.382
+      ],
+      [
+       -0.7265,
+       -1
+      ],
+      [
+       0.7265,
+       -1
+      ],
+      [
+       1.1756,
+       0.382
+      ]
+     ]
+    },
+    {
+     "type": "circle",
+     "center": [
+      0,
+      0
+     ],
+     "r": 1
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "R"
+    },
+    {
+     "type": "segment",
+     "from": "P",
+     "to": "Q"
+    },
+    {
+     "type": "segment",
+     "from": "R",
+     "to": "Q"
+    },
+    {
+     "type": "angle",
+     "at": "R",
+     "from": "P",
+     "to": "Q",
+     "label": "θ"
+    }
+   ]
+  },
+  "choices": [
+   "$30^\\circ$",
+   "$32^\\circ$",
+   "$35^\\circ$",
+   "$36^\\circ$",
+   "$45^\\circ$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The points of contact are the midpoints of the sides, so adjacent ones subtend $\\dfrac{360^\\circ}5=72^\\circ$ at the centre. $P$ and $Q$ are adjacent.",
+   "$\\theta=\\dfrac12\\times72^\\circ=36^\\circ$ (angle at circumference)"
+  ]
+ }
+}

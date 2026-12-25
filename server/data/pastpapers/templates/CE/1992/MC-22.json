@@ -1,0 +1,164 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "The figure shows the graph of the function",
+  "figure": {
+   "width": 220,
+   "vary": false,
+   "equal": false,
+   "view": [
+    -0.6,
+    7,
+    -1.5,
+    8.2
+   ],
+   "axes": {
+    "x": "x",
+    "y": "y",
+    "origin": "O",
+    "ticks": 0
+   },
+   "items": [
+    {
+     "type": "function",
+     "y": "pi + tan(x)",
+     "domain": [
+      0,
+      1.4507963267948965
+     ]
+    },
+    {
+     "type": "function",
+     "y": "pi + tan(x)",
+     "domain": [
+      1.6907963267948967,
+      4.59238898038469
+     ]
+    },
+    {
+     "type": "function",
+     "y": "pi + tan(x)",
+     "domain": [
+      4.83238898038469,
+      6.283185307179586
+     ]
+    },
+    {
+     "type": "segment",
+     "from": [
+      1.5707963267948966,
+      -1.4
+     ],
+     "to": [
+      1.5707963267948966,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      3.141592653589793,
+      -1.4
+     ],
+     "to": [
+      3.141592653589793,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      4.71238898038469,
+      -1.4
+     ],
+     "to": [
+      4.71238898038469,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      6.283185307179586,
+      -1.4
+     ],
+     "to": [
+      6.283185307179586,
+      8
+     ],
+     "dashed": true
+    },
+    {
+     "type": "segment",
+     "from": [
+      0,
+      3.141592653589793
+     ],
+     "to": [
+      6.283185307179586,
+      3.141592653589793
+     ],
+     "dashed": true
+    },
+    {
+     "type": "text",
+     "at": [
+      -0.3,
+      3.141592653589793
+     ],
+     "text": "π"
+    },
+    {
+     "type": "text",
+     "at": [
+      1.8207963267948966,
+      -0.5
+     ],
+     "text": "π/2"
+    },
+    {
+     "type": "text",
+     "at": [
+      3.3415926535897933,
+      -0.5
+     ],
+     "text": "π"
+    },
+    {
+     "type": "text",
+     "at": [
+      5.0123889803846895,
+      -0.5
+     ],
+     "text": "3π/2"
+    },
+    {
+     "type": "text",
+     "at": [
+      6.583185307179586,
+      -0.5
+     ],
+     "text": "2π"
+    }
+   ]
+  },
+  "choices": [
+   "$\\tan(x+\\pi)$",
+   "$\\tan(x-\\pi)$",
+   "$\\pi\\tan x$",
+   "$\\pi+\\tan x$",
+   "$\\pi-\\tan x$"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "The graph is the curve $y=\\tan x$ (increasing branches, asymptotes at $\\dfrac\\pi2$ and $\\dfrac{3\\pi}2$) moved up by $\\pi$: it passes through $(0,\\pi)$ and $(\\pi,\\pi)$.",
+   "$y=\\pi+\\tan x$"
+  ]
+ }
+}

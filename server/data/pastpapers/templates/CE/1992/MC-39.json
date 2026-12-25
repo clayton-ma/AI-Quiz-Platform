@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Under which of the following conditions *must* the mean of $n$ consecutive positive integers also be an integer?",
+  "choices": [
+   "$n$ is any positive integer",
+   "$n$ is any positive odd integer",
+   "$n$ is any positive even integer",
+   "$n$ is any multiple of 3",
+   "$n$ is the square of any positive integer"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "The mean of $m+1,\\dots,m+n$ is $m+\\dfrac{n+1}2$.",
+   "It is an integer exactly when $n$ is odd."
+  ]
+ }
+}

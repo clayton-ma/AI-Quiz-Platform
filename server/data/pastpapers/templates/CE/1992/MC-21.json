@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "If $A+B+C=180^\\circ$, then $1+\\cos A\\cos(B+C)=$",
+  "choices": [
+   "$0$",
+   "$\\sin^2A$",
+   "$1+\\cos^2A$",
+   "$1+\\sin A\\cos A$",
+   "$1-\\sin A\\cos A$"
+  ],
+  "correct": 1,
+  "order": "fixed",
+  "steps": [
+   "$\\cos(B+C)=\\cos(180^\\circ-A)=-\\cos A$",
+   "$1+\\cos A(-\\cos A)=1-\\cos^2A=\\sin^2A$"
+  ]
+ }
+}

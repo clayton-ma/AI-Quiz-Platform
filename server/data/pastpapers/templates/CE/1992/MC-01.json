@@ -1,0 +1,20 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "$\\dfrac1a+\\dfrac1b=$",
+  "choices": [
+   "$\\dfrac{a+b}{ab}$",
+   "$\\dfrac{ab}{a+b}$",
+   "$\\dfrac1{ab}$",
+   "$\\dfrac2{a+b}$",
+   "$\\dfrac1{a+b}$"
+  ],
+  "correct": 0,
+  "order": "fixed",
+  "steps": [
+   "$\\dfrac1a+\\dfrac1b=\\dfrac{b}{ab}+\\dfrac{a}{ab}=\\dfrac{a+b}{ab}$"
+  ]
+ }
+}

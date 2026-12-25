@@ -1,0 +1,21 @@
+{
+ "template": {
+  "version": 1,
+  "vars": {},
+  "original": {},
+  "stem": "Which of the following equations has/have solutions?\nI. $2\\cos^2\\theta-\\sin^2\\theta=1$\nII. $2\\cos^2\\theta-\\sin^2\\theta=2$\nIII. $2\\cos^2\\theta-\\sin^2\\theta=3$",
+  "choices": [
+   "I only",
+   "II only",
+   "III only",
+   "I and II only",
+   "II and III only"
+  ],
+  "correct": 3,
+  "order": "fixed",
+  "steps": [
+   "$2\\cos^2\\theta-\\sin^2\\theta=3\\cos^2\\theta-1$, which takes all values from $-1$ to $2$.",
+   "So I and II have solutions, III does not."
+  ]
+ }
+}
